@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T11:30:48.969Z",
-    "sourceReviewGeneratedAt": "2026-12-02T11:29:26.896Z",
-    "sourceCandidatesGeneratedAt": "2026-12-02T11:21:31.204Z",
+    "generatedAt": "2026-12-02T12:24:15.515Z",
+    "sourceReviewGeneratedAt": "2026-12-02T12:23:00.760Z",
+    "sourceCandidatesGeneratedAt": "2026-12-02T12:21:33.544Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 59,
-    "visualInputCount": 60,
+    "freshCandidateInputCount": 187,
+    "visualInputCount": 188,
     "enabled": true,
-    "eligibleCount": 60,
+    "eligibleCount": 188,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 7,
-      "gamecube": 0,
-      "ps1-ps2": 49,
-      "bundle": 4,
-      "other": 0
+      "zelda-other": 8,
+      "gamecube": 39,
+      "ps1-ps2": 129,
+      "bundle": 10,
+      "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 3,
+      "zelda-other": 1,
+      "gamecube": 3,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 5,
-      "gamecube": 0,
-      "ps1-ps2": 46,
-      "bundle": 3,
-      "other": 0
+      "zelda-other": 7,
+      "gamecube": 36,
+      "ps1-ps2": 128,
+      "bundle": 9,
+      "other": 2
     },
-    "completedCount": 4,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 54,
+    "deferredByBudget": 182,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 10,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,24 +56,24 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 5,
+      "primaryApiRequests": 4,
       "fallbackApiRequests": 5,
       "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 3,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 2
+      "listingTimeouts": 1
     },
     "itemCount": 4,
     "promotedVisualOnlyReviewCount": 4
@@ -81,325 +81,17 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11056932119",
-      "title": "Lot 5 van 10 tweedehandsgames voor PS 2",
-      "price": "35.00",
+      "listingId": "11044719760",
+      "title": "Lot jeux game cube",
+      "price": "50.00",
       "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11056932119-lot-5-van-10-tweedehandsgames-voor-ps-2",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11044719760-lot-jeux-game-cube",
       "components": [
         {
-          "label": "Downtown Run",
+          "label": "Kelly Slater's Pro Surfer",
           "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "DRIV3R",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Gran Turismo 3 A-spec",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Gran Turismo 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Monster Trux Extreme Arena Edition",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "MotoGP 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Myth Makers Orbs of Doom",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Myth Makers Super Kart GP",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed ProStreet",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Red Faction",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Downtown Run",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "DRIV3R",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Gran Turismo 3 A-spec",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Gran Turismo 4",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Monster Trux Extreme Arena Edition",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "MotoGP 4",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Myth Makers Orbs of Doom",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Myth Makers Super Kart GP",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed ProStreet",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Red Faction",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 10,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 35,
-        "signals": {
-          "totalUnits": 10,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2857
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "114d714bc45fadb085252355712644c6803e398b2c1a72f2f5b3a11f92e07b37"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11056892543",
-      "title": "Lot 3 van 10 tweedehandsgames voor PS2",
-      "price": "35.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11056892543-lot-3-van-10-tweedehandsgames-voor-ps2",
-      "components": [
-        {
-          "label": "Medal of Honor Frontline",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -409,34 +101,10 @@
           ]
         },
         {
-          "label": "SOCOM 3: U.S. Navy SEALs",
+          "label": "Sonic Heroes",
           "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SOCOM II: U.S. Navy SEALs",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SOCOM: U.S. Navy SEALs",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
+          "platform": "GameCube",
+          "edition": "Player's Choice",
           "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -447,7 +115,7 @@
         {
           "label": "Tom Clancy's Ghost Recon",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -457,57 +125,9 @@
           ]
         },
         {
-          "label": "Tom Clancy's Rainbow Six 3",
+          "label": "Winnie l'Ourson à la Recherche des Souvenirs Oubliés",
           "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tom Clancy's Splinter Cell Double Agent",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tom Clancy's Splinter Cell Pandora Tomorrow",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "True Crime: New York City",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "True Crime: Streets of LA",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -523,8 +143,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Medal of Honor Frontline",
-            "platform": "PS2",
+            "title": "Kelly Slater's Pro Surfer",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -537,36 +157,9 @@
             ]
           },
           {
-            "title": "SOCOM 3: U.S. Navy SEALs",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SOCOM II: U.S. Navy SEALs",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SOCOM: U.S. Navy SEALs",
-            "platform": "PS2",
+            "title": "Sonic Heroes",
+            "platform": "GameCube",
+            "edition": "Player's Choice",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -580,7 +173,7 @@
           },
           {
             "title": "Tom Clancy's Ghost Recon",
-            "platform": "PS2",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -593,64 +186,8 @@
             ]
           },
           {
-            "title": "Tom Clancy's Rainbow Six 3",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tom Clancy's Splinter Cell Double Agent",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tom Clancy's Splinter Cell Pandora Tomorrow",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "True Crime: New York City",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "True Crime: Streets of LA",
-            "platform": "PS2",
+            "title": "Winnie l'Ourson à la Recherche des Souvenirs Oubliés",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -663,20 +200,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 10,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 35,
+        "effectiveListingPrice": 50,
         "signals": {
-          "totalUnits": 10,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.5,
+          "bundleUnitPrice": 12.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2857
+          "identifiedValueDensity": 0.08
         },
         "evidence": {
           "positive": {
@@ -685,7 +222,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
+            "listingWideAskingPrice": 50,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -693,21 +230,133 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "977a8440b9bc0ac9ae1dd4c5e12f3d48d8c6dcaeb44e1e68aad573c9f1506e69"
+      "visualInputFingerprint": "07272c89ba9cf3f632b822ca65f88d36ca255b62c8d28dd4836d831bdf31e6b9"
     },
     {
       "source": "vinted",
-      "listingId": "11056866087",
-      "title": "Lot 2 van 10 games PS2",
-      "price": "35.00",
+      "listingId": "11043696141",
+      "title": "Lot de 2 Jeux Gamecube HS : Pokemon Colosseum + Star Wars Rebel Strike complet en VF",
+      "price": "55.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11056866087-lot-2-van-10-games-ps2",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11043696141-lot-de-2-jeux-gamecube-hs-pokemon-colosseum-star-wars-rebel-strike-complet-en-vf",
       "components": [
         {
-          "label": "The Da Vinci Code",
+          "label": "Pokémon Colosseum",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Star Wars: Rogue Squadron III - Rebel Strike",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Pokémon Colosseum",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Star Wars: Rogue Squadron III - Rebel Strike",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 55,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 27.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0364
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 55,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "19333809812f0e77834a303249472040ef27fbe252d32b6c96f361a80e283bd1"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11047161610",
+      "title": "Jeux Nintendo Gamecube au détail ou en lot",
+      "price": "400.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11047161610-jeux-nintendo-gamecube-au-detail-ou-en-lot",
+      "components": [
+        {
+          "label": "Def Jam Vendetta",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Final Fantasy Crystal Chronicles",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -717,9 +366,21 @@
           ]
         },
         {
-          "label": "De Sims 2 Huisdieren",
+          "label": "Godzilla: Destroy All Monsters Melee",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Power Tennis",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -729,9 +390,21 @@
           ]
         },
         {
-          "label": "Dora The Explorer - Reis Naar De Paarse Planeet",
+          "label": "Mario Superstar Baseball",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sonic Heroes",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -741,9 +414,9 @@
           ]
         },
         {
-          "label": "Dynasty Warriors 2",
+          "label": "Star Wars Jedi Knight II: Jedi Outcast",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -753,9 +426,9 @@
           ]
         },
         {
-          "label": "FIFA Street",
+          "label": "Star Wars Rogue Leader: Rogue Squadron II",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -765,9 +438,9 @@
           ]
         },
         {
-          "label": "Harry Potter en de Vuurbeker",
+          "label": "Star Wars: The Clone Wars",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -777,9 +450,9 @@
           ]
         },
         {
-          "label": "Killzone",
+          "label": "Super Mario Sunshine",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -789,9 +462,9 @@
           ]
         },
         {
-          "label": "The Sims",
+          "label": "Super Smash Bros. Melee",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -801,9 +474,9 @@
           ]
         },
         {
-          "label": "Speed Challenge Jacques Villeneuve's Racing Vision",
+          "label": "Tales of Symphonia",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -813,9 +486,9 @@
           ]
         },
         {
-          "label": "SSX On Tour",
+          "label": "WarioWare, Inc.: Mega Party Games!",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -831,8 +504,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Da Vinci Code",
-            "platform": "PS2",
+            "title": "Def Jam Vendetta",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Final Fantasy Crystal Chronicles",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -845,8 +532,22 @@
             ]
           },
           {
-            "title": "De Sims 2 Huisdieren",
-            "platform": "PS2",
+            "title": "Godzilla: Destroy All Monsters Melee",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Power Tennis",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -859,8 +560,22 @@
             ]
           },
           {
-            "title": "Dora The Explorer - Reis Naar De Paarse Planeet",
-            "platform": "PS2",
+            "title": "Mario Superstar Baseball",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sonic Heroes",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -873,8 +588,8 @@
             ]
           },
           {
-            "title": "Dynasty Warriors 2",
-            "platform": "PS2",
+            "title": "Star Wars Jedi Knight II: Jedi Outcast",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -887,8 +602,8 @@
             ]
           },
           {
-            "title": "FIFA Street",
-            "platform": "PS2",
+            "title": "Star Wars Rogue Leader: Rogue Squadron II",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -901,8 +616,8 @@
             ]
           },
           {
-            "title": "Harry Potter en de Vuurbeker",
-            "platform": "PS2",
+            "title": "Star Wars: The Clone Wars",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -915,8 +630,8 @@
             ]
           },
           {
-            "title": "Killzone",
-            "platform": "PS2",
+            "title": "Super Mario Sunshine",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -929,8 +644,8 @@
             ]
           },
           {
-            "title": "The Sims",
-            "platform": "PS2",
+            "title": "Super Smash Bros. Melee",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -943,8 +658,8 @@
             ]
           },
           {
-            "title": "Speed Challenge Jacques Villeneuve's Racing Vision",
-            "platform": "PS2",
+            "title": "Tales of Symphonia",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -957,8 +672,8 @@
             ]
           },
           {
-            "title": "SSX On Tour",
-            "platform": "PS2",
+            "title": "WarioWare, Inc.: Mega Party Games!",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -971,20 +686,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 10,
+        "parsedComponentCount": 13,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 35,
+        "effectiveListingPrice": 400,
         "signals": {
-          "totalUnits": 10,
+          "totalUnits": 13,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.5,
+          "bundleUnitPrice": 30.77,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2857
+          "identifiedValueDensity": 0.0325
         },
         "evidence": {
           "positive": {
@@ -993,7 +708,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
+            "listingWideAskingPrice": 400,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -1001,39 +716,107 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cc1bf1b18f2f178995559fdc76b3a1113999f9ac2273f98776a80ff00042f837"
+      "visualInputFingerprint": "56178ed7229cb903f38b645763c4946a1f5273facb8da2ad42c4e1c1ff739e59"
     },
     {
       "source": "vinted",
-      "listingId": "11056966355",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1 version vintage",
-      "price": "34.99",
+      "listingId": "11057607032",
+      "title": "Pack 2 Juegos PS2: Digimon World 4 + EyeToy: Play (PlayStation 2 PAL)",
+      "price": "19.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11056966355-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage",
-      "components": [],
-      "risks": [
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11057607032-pack-2-juegos-ps2-digimon-world-4-eyetoy-play-playstation-2-pal",
+      "components": [
         {
-          "type": "fake-risk",
-          "label": "Unofficial multi-game bootleg cartridge and case",
-          "platform": "GBA",
+          "label": "Digimon World 4",
+          "type": "game",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.98,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "EyeToy: Play",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
         }
       ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Digimon World 4",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "EyeToy: Play",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 19,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 9.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1053
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 19,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "35d186b997b73e831a3cafaa996083a7f4e7fab7b6c282ccecc8768f5b90426c"
+      "visualInputFingerprint": "df2bc2f4d97546780e29fc62cde5601bfca63d02022080480ad2cd20f0217319"
     }
   ]
 }

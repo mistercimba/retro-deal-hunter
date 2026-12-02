@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-02T11:29:26.896Z
+Generated: 2026-12-02T12:23:00.760Z
 Detail provider: direct-browser
-New candidates received: 124
+New candidates received: 210
 Carried from previous queue: 299
-Review queue considered: 423
-Uncached candidates before retention: 422
+Review queue considered: 509
+Uncached candidates before retention: 509
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 122 (0 stale + 122 over capacity)
+Evicted by queue retention: 209 (0 stale + 209 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Lot 2 Jeux Zelda Gamecube Jap | 80.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 Jeux Zelda Gamecube Jap - Je vends un lot de 2 Jeux Zelda pour la Gamecube en Japonais. The Legend of Zelda - Four Swords+ The Legend of Zelda - Takt of Wind Prix : 80e. Voir les photos pour l'… | — | [Open on Vinted](https://www.vinted.pt/items/10881406444-lot-2-jeux-zelda-gamecube-jap) |
+| Zelda GBA | Lot jeux Zelda sur GBA | 24.00 EUR | — | GBA confirmed | Lot jeux Zelda sur GBA - Lot de 2 jeux Zelda sur Game Boy Advance : • A Link to the Past and Four Swords • The Minish Cap Jeux répro du ction, fonctionnels et testés. Sauvegarde normalement, idéal po… | — | [Open on Vinted](https://www.vinted.pt/items/11006064807-lot-jeux-zelda-sur-gba) |
 
 ## Deferred
 
-- Lot jeux Zelda sur GBA — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche R4 Nintendo DS - 450 Jeux Préinstallés – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Fourreau Pack Game Boy Zelda Tetris — remains in bounded persistent queue; detail budget exhausted for this run
 - R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -56,9 +55,9 @@ Terminal detail failures evicted: 0
 - Jeu vidéo Zelda II: The Adventure of Link - Nintendo disk famicom - nes Japon - IDOC14 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Classics The Legend of Zelda Europe — remains in bounded persistent queue; detail budget exhausted for this run
 - Déco murale réplique XL jeu"Zelda" NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES Classics — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES instruction booklet — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda NES Classics — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Boy Advance Sp + Jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 Jeux Zelda Game Boy Color - Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (nes-ZL-FRA) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -304,6 +303,7 @@ Terminal detail failures evicted: 0
 - Lot jeux Sims PC et GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Lot de 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de vis et pièces métalliques internes dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube – FIFA 2003, FIFA 2004 et NBA 2004 🎮 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -311,7 +311,6 @@ Terminal detail failures evicted: 0
 - Lot gamecube game cube nintendo gc jeux les sims pochette boite mini cd fifa 2005 jaquette — remains in bounded persistent queue; detail budget exhausted for this run
 - vis et pièces internes en métal en lot dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube : FIFA Football 2003 & FIFA 06 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,9 +322,6 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
-- Pochette Zelda Nintendo Switch 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda: Link's Awakening - Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot accessoires Nintendo switch 2 — Obvious non-game/accessory/packaging listing
+- Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 6 jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
