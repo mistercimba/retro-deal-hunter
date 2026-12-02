@@ -1,0 +1,150 @@
+// Discord digest: one short message after each successful Vinted, OLX or CeX run.
+// Replaces the owner's external ChatGPT summary task. Deterministic, no AI, no state:
+// every section only uses what that run produced, so nothing is re-posted later.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+export const DISCORD_LIMIT = 2000;
+const TOP_LISTINGS = 8;
+const TOP_CEX_LINES = 12;
+
+const SOURCES = Object.freeze({
+  vinted: { label: '🟣 **Vinted**', workflow: 'Vinted Retro Search' },
+  olx: { label: '🟢 **OLX**', workflow: 'OLX Retro Search' },
+  cex: { label: '🔴 **CeX**', workflow: 'CeX Value Scout' },
+});
+
+export function sourceForWorkflow(name) {
+  return Object.entries(SOURCES).find(([, value]) => value.workflow === name)?.[0] ?? null;
+}
+
+const euro = (value) => {
+  const n = Number(value);
+  return Number.isFinite(n) ? `${n.toLocaleString('pt-PT', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })} €` : '? €';
+};
+const clip = (text, max) => {
+  const clean = String(text ?? '').replace(/\s+/g, ' ').trim();
+  return clean.length > max ? `${clean.slice(0, max - 1)}…` : clean;
+};
+const time = (iso) => new Date(iso).toLocaleTimeString('pt-PT', { timeZone: 'Europe/Lisbon', hour: '2-digit', minute: '2-digit' });
+const link = (url) => `<${url}>`; // angle brackets suppress Discord link previews
+const isFresh = (generatedAt, runStartedAt) => {
+  const g = Date.parse(generatedAt ?? ''), s = Date.parse(runStartedAt ?? '');
+  return Number.isFinite(g) && Number.isFinite(s) && g >= s;
+};
+
+function dealLines(shortlist, source) {
+  return (shortlist?.items ?? [])
+    .filter((item) => item?.source === source && Array.isArray(item?.notification?.deltas) && item.notification.deltas.length > 0)
+    .map((item) => `${item.class} — ${clip(item.title, 70)} — **${euro(item.askPrice)}** (ref. ${euro(item.conservativeReferenceEur)}) ${link(item.url)}`);
+}
+
+export function buildVintedDigest({ delta, shortlist, priceDrops, runStartedAt }) {
+  if (!isFresh(delta?.meta?.generatedAt, runStartedAt)) return null;
+  const items = (delta.items ?? []).filter((item) => item?.changeType === 'new');
+  const lines = [`${SOURCES.vinted.label} · ${time(delta.meta.generatedAt)} — ${items.length} anúncios novos`];
+  const deals = isFresh(shortlist?.meta?.generatedAt, runStartedAt) ? dealLines(shortlist, 'vinted') : [];
+  if (deals.length) lines.push('', '**Negócios**', ...deals);
+  const drops = isFresh(priceDrops?.meta?.generatedAt, runStartedAt)
+    ? (priceDrops.items ?? []).slice(0, 5).map((d) => `📉 ${clip(d.title, 60)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(d.price ?? d.currentPrice)}** ${link(d.url)}`)
+    : [];
+  if (drops.length) lines.push('', '**Descidas de preço**', ...drops);
+  const top = [...items].sort((a, b) => (b.priority ?? 0) - (a.priority ?? 0)).slice(0, TOP_LISTINGS)
+    .map((item) => `• [${item.platform ?? item.category ?? '?'}] ${clip(item.title, 60)} — **${euro(item.price)}** ${link(item.url)}`);
+  if (top.length) lines.push('', '**Mais relevantes**', ...top);
+  return lines.join('\n');
+}
+
+export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt }) {
+  if (!isFresh(candidates?.meta?.generatedAt, runStartedAt)) return null;
+  // OLX has no reliable publication date; a listing detailed during this run and not rejected is "new here".
+  const started = Date.parse(runStartedAt);
+  const fresh = (candidates.items ?? []).filter((item) => Date.parse(item?.fetchedAt ?? '') >= started
+    && !String(item?.verdict ?? '').startsWith('REJECT') && (item.priority ?? 0) > 0);
+  const lines = [`${SOURCES.olx.label} · ${time(candidates.meta.generatedAt)} — ${fresh.length} anúncios analisados e não rejeitados nesta execução`];
+  const deals = isFresh(shortlist?.meta?.generatedAt, runStartedAt) ? dealLines(shortlist, 'olx') : [];
+  if (deals.length) lines.push('', '**Negócios**', ...deals);
+  const drops = isFresh(priceDrops?.meta?.generatedAt, runStartedAt)
+    ? (priceDrops.items ?? []).slice(0, 5).map((d) => `📉 ${clip(d.title, 60)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(d.price ?? d.currentPrice)}** ${link(d.url)}`)
+    : [];
+  if (drops.length) lines.push('', '**Descidas de preço**', ...drops);
+  const top = [...fresh].sort((a, b) => (b.priority ?? 0) - (a.priority ?? 0)).slice(0, TOP_LISTINGS)
+    .map((item) => `• [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.effectivePrice ?? item.price)}** ${link(item.url)}`);
+  if (top.length) lines.push('', '**Mais relevantes**', ...top);
+  return lines.join('\n');
+}
+
+const CEX_LABELS = Object.freeze({
+  NEW_ONLINE: '🆕 Entrou', RESTOCK: '🔁 Voltou ao stock', OUT_OF_STOCK: '✅ Vendido / esgotou',
+  SELL_PRICE_DROP: '📉 Desceu', CASH_PRICE_INCREASE: '💶 Paga mais em dinheiro', VOUCHER_PRICE_INCREASE: '🎟️ Paga mais em vale',
+});
+const CEX_ORDER = ['NEW_ONLINE', 'RESTOCK', 'SELL_PRICE_DROP', 'OUT_OF_STOCK', 'CASH_PRICE_INCREASE', 'VOUCHER_PRICE_INCREASE'];
+
+export function buildCexDigest({ events, runStartedAt }) {
+  if (!isFresh(events?.meta?.generatedAt, runStartedAt) || events.meta.status !== 'ok' || events.meta.bootstrap) return null;
+  const all = events.events ?? [];
+  const counts = CEX_ORDER.map((type) => [type, all.filter((e) => e.type === type).length]).filter(([, n]) => n > 0);
+  const lines = [`${SOURCES.cex.label} · ${time(events.meta.generatedAt)} — ${all.length} mudanças no catálogo`];
+  if (counts.length) lines.push(counts.map(([type, n]) => `${CEX_LABELS[type]}: ${n}`).join(' · '));
+  const alerts = (events.dealAlerts ?? []).slice(0, 5).map((a) => `🔥 ${clip(a.boxName ?? a.title, 60)} [${a.platform ?? '?'}] — **${euro(a.currentPrice ?? a.sellPrice)}** ${link(a.cexUrl ?? a.url)}`);
+  if (alerts.length) lines.push('', '**Alertas de preço**', ...alerts);
+  const detail = [...all].sort((a, b) => CEX_ORDER.indexOf(a.type) - CEX_ORDER.indexOf(b.type)).slice(0, TOP_CEX_LINES).map((e) => {
+    const price = e.type === 'SELL_PRICE_DROP' ? ` ${euro(e.previousPrice)} → **${euro(e.currentPrice)}**`
+      : e.currentPrice != null ? ` **${euro(e.currentPrice)}**` : '';
+    return `${CEX_LABELS[e.type] ?? e.type}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}]${price} ${link(e.cexUrl)}`;
+  });
+  if (detail.length) lines.push('', ...detail);
+  return lines.join('\n');
+}
+
+export function fitDiscord(text) {
+  if (text.length <= DISCORD_LIMIT) return text;
+  const lines = text.split('\n');
+  while (lines.length > 1 && lines.join('\n').length > DISCORD_LIMIT - 2) lines.pop();
+  return `${lines.join('\n')}\n…`;
+}
+
+async function readJson(root, file) {
+  try { return JSON.parse(await fs.readFile(path.join(root, file), 'utf8')); } catch { return null; }
+}
+
+export async function buildDigest({ source, root, runStartedAt }) {
+  if (source === 'vinted') {
+    return buildVintedDigest({ delta: await readJson(root, 'data/fresh-delta-vinted.json'), shortlist: await readJson(root, 'data/deal-shortlist.json'),
+      priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt });
+  }
+  if (source === 'olx') {
+    return buildOlxDigest({ candidates: await readJson(root, 'data/olx-candidates.json'), shortlist: await readJson(root, 'data/deal-shortlist.json'),
+      priceDrops: await readJson(root, 'data/olx-price-drops.json'), runStartedAt });
+  }
+  if (source === 'cex') return buildCexDigest({ events: await readJson(root, 'data/cex-catalog-events.json'), runStartedAt });
+  return null;
+}
+
+export async function sendDigest({ webhookUrl, content, fetcher = fetch }) {
+  if (!/^https:\/\/(discord\.com|discordapp\.com)\/api\/webhooks\//.test(webhookUrl ?? '')) throw new Error('Discord webhook is not configured');
+  // One attempt, no retry: a duplicate digest is worse than a missing one.
+  const response = await fetcher(`${webhookUrl}?wait=true`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(10_000),
+    body: JSON.stringify({ content: fitDiscord(content), allowed_mentions: { parse: [] }, flags: 4 }),
+  });
+  return response.status;
+}
+
+async function main([command, ...args]) {
+  if (command !== 'run') throw new Error('usage: discord-digest.mjs run <workflow name> <run started at ISO>');
+  const [workflowName, runStartedAt] = args;
+  const source = sourceForWorkflow(workflowName);
+  if (!source) { console.log(`No digest for workflow "${workflowName}".`); return; }
+  const content = await buildDigest({ source, root: process.cwd(), runStartedAt });
+  if (!content) { console.log(`No fresh ${source} output for the run started at ${runStartedAt}; nothing sent.`); return; }
+  if (process.env.DIGEST_DRY_RUN === 'true') { console.log(fitDiscord(content)); return; }
+  const status = await sendDigest({ webhookUrl: process.env.DISCORD_SHADOW_WEBHOOK_URL, content });
+  console.log(`Discord digest for ${source}: HTTP ${status}, ${fitDiscord(content).length} characters.`);
+  if (status < 200 || status >= 300) process.exitCode = 1;
+}
+
+if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
+  main(process.argv.slice(2)).catch((error) => { console.error(error.message); process.exitCode = 1; });
+}
