@@ -68,6 +68,8 @@ Suppressed listings are filtered early enough to avoid unnecessary detail/CeX/Pr
 
 > **Status: ACTIVE — DIRECT PROVIDER VALIDATED.** Normal external-scheduler run #131 / Actions `35068025938` completed end-to-end on 2026-09-16 using the first-party browser provider for both discovery and detail, published Fresh and heavy outputs, and used zero Scrappa requests/credits. Scrappa is not part of the normal Vinted path.
 
+**Since 2026-12-02 (public repository):** Vinted runs from the native GitHub cron `20 7-23 * * *` — hourly at :20 from 07 to 23 UTC. The external scheduler is optional; manual dispatch still works. The text below describes the earlier private-repository cadence.
+
 The primary production clock is an external scheduler dispatch at **07:20 and 19:20 UTC**. GitHub Actions retains `50 7,19 * * *` at **07:50 and 19:50 UTC** only as a 30-minute-late fallback. Manual `workflow_dispatch` remains supported and defaults to a forced run. There is deliberately no push-triggered Vinted scan.
 
 Successful external/manual production runs persist `data/vinted-production-run.json`. A same-slot external retry deduplicates only against a valid successful production run for that slot; a prior-slot success never suppresses the next slot. The native fallback skips when successful external/manual state covers its current slot. Missing, invalid, stale, failed, or future state, a newer failed/cancelled dispatch, and an unavailable Actions API all execute conservatively so deduplication cannot lose a scan.
@@ -84,6 +86,8 @@ Vinted discovery rotates the configured searches under the fixed budget rather t
 The persistent detail queue keeps at most 300 candidates by retention tier and objective priority. Queue age breaks equal-priority storage ties and provides the existing bounded fairness bonus for detail selection; an old lower-priority candidate cannot evict a higher-priority fresh lead merely through accumulated deferrals.
 
 ### OLX Retro Search
+
+**Since 2026-12-02 (public repository):** OLX runs from the native GitHub cron `23 2-23/3 * * *` — every 3 hours at :23. The text below describes the earlier cadence.
 
 OLX production is externally dispatched at **05:23, 11:23, 17:23 and 23:23 UTC**. `.github/workflows/olx-search.yml` retains GitHub-native recovery checkpoints at **11:53 and 23:53 UTC**; each runs a Linux policy gate and only starts the Ubuntu 24.04 Heavy with Xvfb and headful Edge when recovery is required. It supports forced manual runs and conservatively executes when the corresponding external production state is missing, stale or failed. There is deliberately no push-triggered OLX production scan.
 

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 
-const expectedCron = '53 11,23 * * *';
+const expectedCron = '23 2-23/3 * * *';
 const workflow = await fs.readFile(
   new URL('../.github/workflows/olx-search.yml', import.meta.url),
   'utf8'
@@ -31,21 +31,15 @@ assert.ok(scheduleBlock.startsWith('  schedule:'), 'OLX workflow must retain its
 assert.deepEqual(
   configuredCrons,
   [expectedCron],
-  'OLX must have exactly one native recovery schedule at :53 on two daily checkpoints.'
+  'OLX runs from one native schedule every 3 hours at :23 (public repository since 2026-12-02).'
 );
 
 const [minute, hours, dayOfMonth, month, dayOfWeek] = configuredCrons[0].split(' ');
-assert.equal(minute, '53', 'Native recovery checkpoints must wait 30 minutes after their external :23 slots.');
-assert.deepEqual(
-  hours.split(',').map(Number),
-  [11, 23],
-  'OLX native recovery must run only after the midday and midnight external checkpoints.'
-);
-assert.deepEqual([dayOfMonth, month, dayOfWeek], ['*', '*', '*'], 'OLX must retain daily recovery coverage.');
-assert.match(workflow, /External OLX cadence: :23 at 05:00, 11:00, 17:00, and 23:00 UTC \(external scheduler\)/,
-  'The four real external production slots must remain explicitly documented.');
-assert.match(workflow, /Native recovery checkpoints: 11:53 and 23:53 UTC/,
-  'The reduced two-checkpoint native safety net must remain explicit.');
+assert.equal(minute, '23', 'OLX production slots run at :23.');
+assert.equal(hours, '2-23/3', 'OLX runs at 02, 05, 08, 11, 14, 17, 20 and 23 UTC.');
+assert.deepEqual([dayOfMonth, month, dayOfWeek], ['*', '*', '*'], 'OLX must retain daily coverage.');
+assert.match(workflow, /OLX cadence: native schedule at :23 every 3 hours \(02-23 UTC\)/,
+  'The native production cadence must remain explicitly documented.');
 
 console.log(`OLX workflow schedule test passed: ${expectedCron}`);
 

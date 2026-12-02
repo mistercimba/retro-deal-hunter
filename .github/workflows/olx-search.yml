@@ -15,7 +15,7 @@ on:
         default: true
         type: boolean
   schedule:
-    - cron: '53 11,23 * * *'
+    - cron: '23 2-23/3 * * *'
 
 permissions:
   contents: write
@@ -54,8 +54,8 @@ jobs:
           echo "trigger_source=${SOURCE}" >> "$GITHUB_OUTPUT"
           echo "Trigger source: ${SOURCE}"
           echo "Event schedule: ${EVENT_SCHEDULE}"
-          echo "External OLX cadence: :23 at 05:00, 11:00, 17:00, and 23:00 UTC (external scheduler)"
-          echo "Native recovery checkpoints: 11:53 and 23:53 UTC"
+          echo "OLX cadence: native schedule at :23 every 3 hours (02-23 UTC)"
+          echo "External scheduler: optional; manual dispatch remains available"
 
       - name: Sync policy basis to latest main
         run: |

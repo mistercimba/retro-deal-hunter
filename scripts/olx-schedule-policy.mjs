@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 
-export const PRODUCTION_UTC_HOURS = [5, 11, 17, 23];
+export const PRODUCTION_UTC_HOURS = [2, 5, 8, 11, 14, 17, 20, 23];
 export const EXTERNAL_RETRY_DEDUP_MINUTES = 20;
 
 export function latestProductionSlot(now) {

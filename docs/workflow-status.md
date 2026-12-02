@@ -8,6 +8,8 @@ The normal external-scheduler run #131 / Actions `35068025938` on 2026-09-16 val
 
 ### Production clocks
 
+**Since 2026-12-02 (public repository):** Vinted runs from the native GitHub cron `20 7-23 * * *` — hourly at :20 from 07 to 23 UTC. The external scheduler is optional; manual dispatch still works. The text below describes the earlier private-repository cadence.
+
 - **Primary:** an external scheduler dispatches `vinted-search.yml` at **07:20 and 19:20 UTC** with `trigger_source=external_scheduler` and `force=false`.
 - **Fallback:** native GitHub cron `50 7,19 * * *` runs at **07:50 and 19:50 UTC**, 30 minutes after each primary slot.
 - **Manual:** `workflow_dispatch` remains available with `trigger_source=manual`; its `force` input defaults to `true`, so an ordinary UI dispatch always executes.

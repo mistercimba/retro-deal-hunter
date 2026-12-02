@@ -4,7 +4,7 @@ import { decideRun, latestProductionSlot } from './vinted-schedule-policy.mjs';
 const state = (completedAt, overrides = {}) => ({ version: 1, status: 'success', triggerSource: 'external_scheduler', completedAt, ...overrides });
 
 assert.equal(latestProductionSlot(new Date('2026-09-02T19:50:00Z')).toISOString(), '2026-09-02T19:20:00.000Z');
-assert.equal(latestProductionSlot(new Date('2026-09-02T07:19:00Z')).toISOString(), '2026-09-01T19:20:00.000Z');
+assert.equal(latestProductionSlot(new Date('2026-09-02T07:19:00Z')).toISOString(), '2026-09-01T23:20:00.000Z');
 assert.equal(decideRun({ state: state('2026-09-02T19:30:00Z'), now: new Date('2026-09-02T19:50:00Z') }).execute, false, 'fallback skips after same-slot external success');
 assert.equal(decideRun({ state: state('2026-09-02T19:30:00Z', { triggerSource: 'manual' }), now: new Date('2026-09-02T19:50:00Z') }).execute, false, 'fallback skips after same-slot manual success');
 assert.equal(decideRun({ state: state('2026-09-02T07:40:00Z'), now: new Date('2026-09-02T19:50:00Z') }).execute, true, 'previous-slot success cannot suppress a new slot');
