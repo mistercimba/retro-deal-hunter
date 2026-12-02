@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T14:25:23.864Z",
+    "generatedAt": "2026-12-02T17:24:22.750Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 24,
-    "feedbackSuppressedCount": 172,
+    "feedbackSuppressedCount": 170,
     "feedbackSuppressedReasons": {
-      "terminal-card:per-item-catalogue": 11,
+      "terminal-card:per-item-catalogue": 12,
       "terminal-card:standalone-accessory": 59,
-      "terminal-card:unsupported-platform": 98,
+      "terminal-card:unsupported-platform": 95,
       "terminal-card:wanted-only": 4
     },
-    "directLinksFound": 1624,
-    "candidates": 6,
-    "eligible": 115,
-    "newCandidates": 6,
+    "directLinksFound": 1619,
+    "candidates": 3,
+    "eligible": 95,
+    "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18333,
-    "reviewQueueRemaining": 18333,
+    "detailDeferred": 18316,
+    "reviewQueueRemaining": 18316,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -52,7 +52,7 @@
           "query": "zelda nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 78,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -75,7 +75,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -108,7 +108,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 75,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -118,7 +118,7 @@
           "query": "gamecube consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -130,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 4,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -140,8 +140,8 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
-          "seenStreak": 0,
+          "uniqueIds": 85,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -173,7 +173,7 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 61,
+          "uniqueIds": 59,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -196,7 +196,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -229,7 +229,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -251,7 +251,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -295,7 +295,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -317,7 +317,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 4,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -327,7 +327,7 @@
           "query": "nintendo ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -372,7 +372,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 44,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -394,7 +394,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -405,7 +405,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -415,7 +415,7 @@
           "query": "consola sega",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -426,7 +426,7 @@
           "query": "jogos mega drive",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,20 +469,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 91,
-      "attemptedListings": 5,
-      "completedThisRun": 67,
-      "cacheHitsThisRun": 62,
+      "queuedForVisual": 110,
+      "attemptedListings": 6,
+      "completedThisRun": 16,
+      "cacheHitsThisRun": 10,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 23,
-      "noImagesThisRun": 1,
-      "imagesSelected": 28,
+      "deferredThisRun": 94,
+      "noImagesThisRun": 0,
+      "imagesSelected": 31,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 69373,
+      "elapsedMs": 45054,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -492,17 +492,16 @@
         "primaryApiRequests": 2,
         "fallbackApiRequests": 6,
         "primaryTransientRetries": 1,
-        "fallbackTransientRetries": 1,
-        "transientRetries": 2,
+        "fallbackTransientRetries": 0,
+        "transientRetries": 1,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 187,
-        "deferred": 23,
-        "no-images": 1
+        "deferred": 94,
+        "completed": 138
       }
     },
     "qualityFilterVersion": 5,
@@ -511,7 +510,7 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 6,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -520,41 +519,43 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJKgyx",
-      "url": "https://www.olx.pt/d/anuncio/lote-676-cartas-magic-the-gathering-mtg-1-mtica-12-raras-em-destaque-IDJKgyx.html",
-      "title": "Lote 676 Cartas Magic The Gathering (MTG) — 1 Mítica + 12 Raras em Destaque",
-      "description": "Vendo lote de 676 cartas originais de Magic: The Gathering (MTG), ideal para Commander (EDH), construção de decks, draft/cube ou coleção. Cartas em destaque no lote (676 cartas no total): 1 Mítica 12 Raras Restantes 663 cartas: Uncommons, Commons e seleção variada para decks e coleção Detalhes: Total: 676 cartas Condição: cartas bem conservadas, prontas a jogar ou integrar em decks, valor aproximado do lote na casa dos 45€ pela trend do cardmarket Possível entrega em mão em algumas zonas de Lisboa / Odivelas ou envio por correio (portes a cargo do comprador) Não tenho qualquer interesse em trocas e envios à cobrança, pelo que mensagens com esses pedidos não serão respondidas bem como o valor já se encontrar no mínimo de venda. Registado desde Jul 2013 no OLX, Veja também os meus outros anúncios. Obrigado.",
-      "price": 30,
+      "id": "IDHRusw",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-support-zelda-edition-IDHRusw.html",
+      "title": "Nintendo switch support Zelda edition",
+      "description": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores acresce os portes por ctt registado para que possa seguir a encomenda. Envie mensagem privada se estiver interessado ou mesmo até se quiser noutra versão e/ou cor",
+      "price": 22,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/cso0pahacrpi2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/cso0pahacrpi2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/583juuwu755l2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/3v0rnddrf92i-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/cso0pahacrpi2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4fdvasy7m87j1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/udlk6wij7kui1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v1xarqaaydx62-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T14:31:20.442Z",
+      "fetchedAt": "2026-12-02T17:29:40.617Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lote 676 Cartas Magic The Gathering (MTG) — 1 Mítica + 12 Raras em Destaque",
-        "advertisedPlatform": null,
-        "advertisedPrice": 30,
+        "advertisedTitle": "Nintendo switch support Zelda edition",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 22,
         "currency": "EUR",
-        "description": "Vendo lote de 676 cartas originais de Magic: The Gathering (MTG), ideal para Commander (EDH), construção de decks, draft/cube ou coleção. Cartas em destaque no lote (676 cartas no total): 1 Mítica 12 Raras Restantes 663 cartas: Uncommons, Commons e seleção variada para decks e coleção Detalhes: Total: 676 cartas Condição: cartas bem conservadas, prontas a jogar ou integrar em decks, valor aproximado do lote na casa dos 45€ pela trend do cardmarket Possível entrega em mão em algumas zonas de Lisboa / Odivelas ou envio por correio (portes a cargo do comprador) Não tenho qualquer interesse em trocas e envios à cobrança, pelo que mensagens com esses pedidos não serão respondidas bem como o valor já se encontrar no mínimo de venda. Registado desde Jul 2013 no OLX, Veja também os meus outros anúncios. Obrigado.",
+        "description": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores acresce os portes por ctt registado para que possa seguir a encomenda. Envie mensagem privada se estiver interessado ou mesmo até se quiser noutra versão e/ou cor",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/cso0pahacrpi2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/583juuwu755l2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/3v0rnddrf92i-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/cso0pahacrpi2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4fdvasy7m87j1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/udlk6wij7kui1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v1xarqaaydx62-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 12,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -570,8 +571,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote 676 Cartas Magic The Gathering (MTG) — 1 Mítica + 12 Raras em Destaque",
-          "advertisedPlatform": null,
+          "advertisedTitle": "Nintendo switch support Zelda edition",
+          "advertisedPlatform": "Switch",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -585,357 +586,30 @@
         "visualEvidenceStatus": "deferred",
         "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       },
-      "platform": "Magic Bulk",
-      "identifiedTarget": "Magic Bulk",
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 130,
-      "matchedQueryEvidence": [
-        {
-          "label": "Magic Bulk",
-          "query": "coleção cartas magic",
-          "overlapTerms": [
-            "cartas",
-            "magic"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Magic Bulk",
-          "query": "lote cartas magic",
-          "overlapTerms": [
-            "lote",
-            "cartas",
-            "magic"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Magic bulk",
-      "priority": 130,
-      "dealScore": 165,
-      "effectivePrice": 30,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Magic Bulk",
-          "query": "coleção cartas magic"
-        },
-        {
-          "label": "Magic Bulk",
-          "query": "lote cartas magic"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 45,
-            "status": "unknown",
-            "evidence": "Vendo lote de 676 cartas originais de Magic: The Gathering (MTG), ideal para Commander (EDH), construção de decks, draft/cube ou coleção. Cartas em destaque no lote (676 cartas no total): 1 Mítica 12 Raras Restantes 663 "
-          }
-        ],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-01T23:24:41.436Z",
-        "detailSelectedAt": "2026-12-02T05:30:20.162Z",
-        "detailFetchedAt": "2026-12-02T14:31:20.442Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJ1IfI",
-      "url": "https://www.olx.pt/d/anuncio/lote-9-jogos-wii-diverso-dana-e-desporto-em-famlia-IDJ1IfI.html",
-      "title": "Lote 9 Jogos Wii - Diversão, Dança e Desporto em Família",
-      "description": "Lote de 9 jogos originais Nintendo Wii, perfeitos para jogar com amigos ou em família. Diversão, Dança e Desporto: - Big Beach Sports - Fun Park Party - Family Ski - Offroad Extreme - Zumba Fitness Party - Kylie Sing & Dance - FIFA 12 - Copa Mundial FIFA 2010 - Academy of Champions Football Todos testados e a funcionar. Ideal para quem está a começar a sua biblioteca de jogos Wii sem querer gastar muito. Em excelente estado, posso enviar mais fotos por mensagem (o Olx não permite a colocação de todas as imagens) Preferência para entrega em mãos na zona do Estoril. Para mais acessórios e jogos Wii, veja os meus outros anúncios.",
-      "price": 39,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/i4y4shbjnvmc1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i4y4shbjnvmc1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i4y4shbjnvmc1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-02T14:32:06.692Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote 9 Jogos Wii - Diversão, Dança e Desporto em Família",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 39,
-        "currency": "EUR",
-        "description": "Lote de 9 jogos originais Nintendo Wii, perfeitos para jogar com amigos ou em família. Diversão, Dança e Desporto: - Big Beach Sports - Fun Park Party - Family Ski - Offroad Extreme - Zumba Fitness Party - Kylie Sing & Dance - FIFA 12 - Copa Mundial FIFA 2010 - Academy of Champions Football Todos testados e a funcionar. Ideal para quem está a começar a sua biblioteca de jogos Wii sem querer gastar muito. Em excelente estado, posso enviar mais fotos por mensagem (o Olx não permite a colocação de todas as imagens) Preferência para entrega em mãos na zona do Estoril. Para mais acessórios e jogos Wii, veja os meus outros anúncios.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i4y4shbjnvmc1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i4y4shbjnvmc1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 9,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "querer gastar muito"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "Lote 9 Jogos Wii",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 9,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Big Beach Sports",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Fun Park Party",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Family Ski",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Offroad Extreme",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Zumba Fitness Party",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Kylie Sing & Dance",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 12",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Copa Mundial de la FIFA Sudáfrica 2010",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Academy of Champions Football",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote 9 Jogos Wii - Diversão, Dança e Desporto em Família",
-          "advertisedPlatform": "Wii",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 130,
+      "discoveryPriority": 100,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote gamecube",
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
           "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "overlapTerms": [
-            "lote",
-            "wii"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo",
-          "overlapTerms": [
-            "lote"
+            "zelda"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
       "priority": 125,
-      "dealScore": 100,
-      "effectivePrice": 39,
+      "dealScore": 105,
+      "effectivePrice": 22,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 39,
-        "effectivePrice": 39,
+        "advertisedPrice": 22,
+        "effectivePrice": 22,
         "saleMode": "advertised",
         "note": null
       },
@@ -943,16 +617,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "lote gamecube"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
         }
       ],
       "verdict": "REVIEW",
@@ -965,480 +631,21 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 39,
+        "headlinePriceEur": 22,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 39,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
-        "detailSelectedAt": "2026-11-29T17:30:27.877Z",
-        "detailFetchedAt": "2026-12-02T14:32:06.692Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 2
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJmYR9",
-      "url": "https://www.olx.pt/d/anuncio/lote-jogos-sega-dreamcast-originais-classicos-IDJmYR9.html",
-      "title": "Lote Jogos Sega Dreamcast Originais - Classicos",
-      "description": "Lote de jogos originais para Sega Dreamcast em bom estado. Todos a funcionar sem problemas. Vários títulos clássicos da consola retro (ver fotos). Ideal para colecionadores. Todos incluem capa e manual.",
-      "price": 60,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/37a1grozsda61-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-02T14:31:53.522Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote Jogos Sega Dreamcast Originais - Classicos",
-        "advertisedPlatform": "Dreamcast",
-        "advertisedPrice": 60,
-        "currency": "EUR",
-        "description": "Lote de jogos originais para Sega Dreamcast em bom estado. Todos a funcionar sem problemas. Vários títulos clássicos da consola retro (ver fotos). Ideal para colecionadores. Todos incluem capa e manual.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/37a1grozsda61-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "problemas"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Sega GT",
-            "platform": "Dreamcast",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "UEFA Dream Soccer",
-            "platform": "Dreamcast",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Snow Surfers",
-            "platform": "Dreamcast",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "3 games",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote Jogos Sega Dreamcast Originais - Classicos",
-          "advertisedPlatform": "Dreamcast",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Dreamcast",
-      "identifiedTarget": "Dreamcast",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote jogos retro",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote snes",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega",
-          "overlapTerms": [
-            "lote",
-            "sega"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 100,
-      "effectivePrice": 60,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 60,
-        "effectivePrice": 60,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote jogos retro"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote snes"
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 60,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 60,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-11-30T17:24:22.460Z",
-        "detailSelectedAt": "2026-12-01T05:32:09.161Z",
-        "detailFetchedAt": "2026-12-02T14:31:53.522Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 2
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJJ4iM",
-      "url": "https://www.olx.pt/d/anuncio/pack-acessrios-nintendo-wii-base-4-comandos-volantes-conversor-hdmi-capas-suporte-jogo-IDJJ4iM.html",
-      "title": "Pack acessórios nintendo Wii (base 4 comandos + volantes + conversor HDMI + capas + suporte + jogo)",
-      "description": "Este é o melhor pack para quem já tem uma Wii e quer fazer um upgrade completo (também posso remover algum item caso não precise de tudo): ​Vendo lote completo de acessórios para Nintendo Wii, tudo testado e pronto a usar: • Estação de Carregamento Quádrupla (4 slots): Base de carregamento para até 4 comandos Wii Remote em simultâneo (liga diretamente na porta USB traseira da consola e mantém passagem USB livre para não perder essa entrada). • Tampas de Bateria Próprias + Baterias Recarregáveis: Inclui 3 baterias recarregáveis (colocam-se no compartimento do comando exatamente como pilhas normais) e 2 tampas traseiras próprias com contactos metálicos para encaixar e carregar diretamente na estação sem precisar de tirar as pilhas. • Conversor AV (RCA) para HDMI com Seletor: Permite ligar a Wii a televisores e monitores modernos por cabo HDMI, com botão físico seletor de resolução (720p / 1080p HD), acompanhado dos respetivos cabos (HDMI + Mini-USB). • Suporte Vertical Original Nintendo Wii (cinzento): Base oficial para colocar a consola na vertical com total estabilidade (como mostrado na 2.ª foto). • 3 Volantes para Wii Remote (estilo Mario Kart): 2 volantes brancos completos + 1 volante de encaixe para jogos de corridas. • 3 Capas de Silicone Protetoras: Capas transparentes de proteção contra quedas e riscos para os comandos Wii Remote. • Jogo Físico Original: Disco de jogo para Nintendo Wii (Wii Sports). ​OPÇÕES EXTRA (NÃO INCLUÍDAS NO PACK BASE, DISPONÍVEIS À PARTE): • Consola Nintendo Wii Completa: 40,00 € (inclui consola, todos os cabos de ligação e alimentação, 1 comando Wii Remote, 1 Nunchuk e 1 capa de silicone protetora). • Comandos Wii Remote extra: 17 € cada. • Nunchuks extra: 5,00 € cada. • Capas de silicone protetoras extra: 0,25 € cada. • Capas de silicone protetoras (versão longa para usar com Wii MotionPlus): 0,35 € cada (4.ª foto) Não enviem propostaa mais baixas que a cex (5° imagem)",
-      "price": 25,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/583iu8tvljc02-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/583iu8tvljc02-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ptl0el5s3lt61-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/3dajadubmfxa1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2il8xh8ayvqn1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/55vvaxwxvfn71-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/583iu8tvljc02-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-02T11:17:58.504Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pack acessórios nintendo Wii (base 4 comandos + volantes + conversor HDMI + capas + suporte + jogo)",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 25,
-        "currency": "EUR",
-        "description": "Este é o melhor pack para quem já tem uma Wii e quer fazer um upgrade completo (também posso remover algum item caso não precise de tudo): ​Vendo lote completo de acessórios para Nintendo Wii, tudo testado e pronto a usar: • Estação de Carregamento Quádrupla (4 slots): Base de carregamento para até 4 comandos Wii Remote em simultâneo (liga diretamente na porta USB traseira da consola e mantém passagem USB livre para não perder essa entrada). • Tampas de Bateria Próprias + Baterias Recarregáveis: Inclui 3 baterias recarregáveis (colocam-se no compartimento do comando exatamente como pilhas normais) e 2 tampas traseiras próprias com contactos metálicos para encaixar e carregar diretamente na estação sem precisar de tirar as pilhas. • Conversor AV (RCA) para HDMI com Seletor: Permite ligar a Wii a televisores e monitores modernos por cabo HDMI, com botão físico seletor de resolução (720p / 1080p HD), acompanhado dos respetivos cabos (HDMI + Mini-USB). • Suporte Vertical Original Nintendo Wii (cinzento): Base oficial para colocar a consola na vertical com total estabilidade (como mostrado na 2.ª foto). • 3 Volantes para Wii Remote (estilo Mario Kart): 2 volantes brancos completos + 1 volante de encaixe para jogos de corridas. • 3 Capas de Silicone Protetoras: Capas transparentes de proteção contra quedas e riscos para os comandos Wii Remote. • Jogo Físico Original: Disco de jogo para Nintendo Wii (Wii Sports). ​OPÇÕES EXTRA (NÃO INCLUÍDAS NO PACK BASE, DISPONÍVEIS À PARTE): • Consola Nintendo Wii Completa: 40,00 € (inclui consola, todos os cabos de ligação e alimentação, 1 comando Wii Remote, 1 Nunchuk e 1 capa de silicone protetora). • Comandos Wii Remote extra: 17 € cada. • Nunchuks extra: 5,00 € cada. • Capas de silicone protetoras extra: 0,25 € cada. • Capas de silicone protetoras (versão longa para usar com Wii MotionPlus): 0,35 € cada (4.ª foto) Não enviem propostaa mais baixas que a cex (5° imagem)",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/583iu8tvljc02-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ptl0el5s3lt61-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/3dajadubmfxa1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2il8xh8ayvqn1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/55vvaxwxvfn71-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/583iu8tvljc02-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": 17,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "precisar de tirar as pilhas"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Nintendo Wii Console",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Wii Quad Charging Station with Remotes and Battery Packs",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Wii Steering Wheels",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Wii Nunchuks",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Wii Sports",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack acessórios nintendo Wii (base 4 comandos + volantes + conversor HDMI + capas + suporte + jogo)",
-          "advertisedPlatform": "Wii",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "price-per-item",
-            "severity": "high",
-            "message": "Description states 17 EUR per item; advertised price is not a whole-lot price."
-          },
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 120,
-      "matchedQueryEvidence": [],
-      "dealType": "Bundle",
-      "priority": 120,
-      "dealScore": 70,
-      "effectivePrice": 25,
-      "priceNote": "Descrição indica 17 EUR cada",
-      "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": null,
-        "saleMode": "per-item",
-        "note": "Descrição indica 17 EUR cada"
-      },
-      "skipAutomatedValuation": true,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
+        "effectivePriceEur": 22,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [
           {
-            "priceEur": 40,
+            "priceEur": 22,
             "status": "unknown",
-            "evidence": "Consola Nintendo Wii Completa: 40,00 € (inclui consola, todos os cabos de ligação e alimentação, 1 comando Wii Remote, 1 Nunchuk e 1 capa de silicone protetora)."
+            "evidence": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores ac"
           },
           {
-            "priceEur": 17,
+            "priceEur": 21,
             "status": "unknown",
-            "evidence": "Comandos Wii Remote extra: 17 € cada."
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Nunchuks extra: 5,00 € cada."
-          },
-          {
-            "priceEur": 0.25,
-            "status": "unknown",
-            "evidence": "Capas de silicone protetoras extra: 0,25 € cada."
-          },
-          {
-            "priceEur": 0.35,
-            "status": "unknown",
-            "evidence": "Capas de silicone protetoras (versão longa para usar com Wii MotionPlus): 0,35 € cada (4.ª foto) Não enviem propostaa mais baixas que a cex (5° imagem)"
+            "evidence": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores ac"
           }
         ],
         "conditionNotes": [
@@ -1449,140 +656,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-11-22T23:24:33.592Z",
-        "detailSelectedAt": "2026-12-02T11:16:00.055Z",
-        "detailFetchedAt": "2026-12-02T11:17:58.504Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 38
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDDY21f",
-      "url": "https://www.olx.pt/d/anuncio/zelda-i-o-incio-por-ana-isabel-neves-IDDY21f.html",
-      "title": "Zelda I-O Início por Ana Isabel Neves",
-      "description": "Como novo portes normais gráti",
-      "price": 10,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/uipzejwyyls31-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/uipzejwyyls31-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/uipzejwyyls31-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-02T14:31:01.004Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Zelda I-O Início por Ana Isabel Neves",
-        "advertisedPlatform": null,
-        "advertisedPrice": 10,
-        "currency": "EUR",
-        "description": "Como novo portes normais gráti",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/uipzejwyyls31-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/uipzejwyyls31-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda I-O Início por Ana Isabel Neves",
-          "advertisedPlatform": null,
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
-      },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda NES",
-          "query": "zelda nes",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 15,
-      "effectivePrice": 10,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Zelda NES",
-          "query": "zelda nes"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-02T14:25:23.864Z",
-        "detailSelectedAt": "2026-12-02T14:30:55.901Z",
-        "detailFetchedAt": "2026-12-02T14:31:01.004Z",
+        "firstDirectObservedAt": "2026-12-02T17:24:22.750Z",
+        "detailSelectedAt": "2026-12-02T17:29:35.915Z",
+        "detailFetchedAt": "2026-12-02T17:29:40.617Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1593,33 +669,39 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJe6X7",
-      "url": "https://www.olx.pt/d/anuncio/zelda-quadro-3d-IDJe6X7.html",
-      "title": "Zelda - Quadro 3D",
-      "description": "Como novo, em bom estado. Entrego na zona de Benfica. Não envio por correio.",
-      "price": 10,
+      "id": "IDJKjtg",
+      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-phantom-hourglass-nintendo-ds-completo-IDJKjtg.html",
+      "title": "The Legend of Zelda: Phantom Hourglass Nintendo DS completo",
+      "description": "Jogo para Nintendo DS, da minha coleção pessoal, muito estimado e em bom estado, completamente funcional. Caixa e manual em Francês, jogo em diversos idiomas para escolha. Envio rápido e cuidadoso, desconto para conjuntos Entrega em mão na zona da Areosa/Antas ou Cedofeita, mediante combina prévia. Portes a cargo do comprador.",
+      "price": 33,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/mwjdpiqkoctp2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/jpxhfi8zzdqp2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/mwjdpiqkoctp2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/mdzr6a86peau1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/mwjdpiqkoctp2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/jpxhfi8zzdqp2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/p3v6v1itg0gz2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ngm64r9fp3i43-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2t121x0sq20k-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gudwdt0wddch-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/jpxhfi8zzdqp2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T14:31:02.481Z",
+      "fetchedAt": "2026-12-02T17:31:04.180Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Zelda - Quadro 3D",
-        "advertisedPlatform": null,
-        "advertisedPrice": 10,
+        "advertisedTitle": "The Legend of Zelda: Phantom Hourglass Nintendo DS completo",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 33,
         "currency": "EUR",
-        "description": "Como novo, em bom estado. Entrego na zona de Benfica. Não envio por correio.",
+        "description": "Jogo para Nintendo DS, da minha coleção pessoal, muito estimado e em bom estado, completamente funcional. Caixa e manual em Francês, jogo em diversos idiomas para escolha. Envio rápido e cuidadoso, desconto para conjuntos Entrega em mão na zona da Areosa/Antas ou Cedofeita, mediante combina prévia. Portes a cargo do comprador.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/mwjdpiqkoctp2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/mdzr6a86peau1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/mwjdpiqkoctp2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/jpxhfi8zzdqp2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/p3v6v1itg0gz2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ngm64r9fp3i43-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2t121x0sq20k-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gudwdt0wddch-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/jpxhfi8zzdqp2-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -1641,8 +723,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda - Quadro 3D",
-          "advertisedPlatform": null,
+          "advertisedTitle": "The Legend of Zelda: Phantom Hourglass Nintendo DS completo",
+          "advertisedPlatform": "DS",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1656,16 +738,16 @@
         "visualEvidenceStatus": "deferred",
         "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
+      "platform": "DS",
+      "identifiedTarget": "DS",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 105,
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes",
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
           "overlapTerms": [
             "zelda"
           ],
@@ -1673,13 +755,13 @@
         }
       ],
       "dealType": "Single",
-      "priority": 105,
-      "dealScore": 15,
-      "effectivePrice": 10,
+      "priority": 125,
+      "dealScore": 40,
+      "effectivePrice": 33,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
+        "advertisedPrice": 33,
+        "effectivePrice": 33,
         "saleMode": "advertised",
         "note": null
       },
@@ -1687,8 +769,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes"
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
         }
       ],
       "verdict": "REVIEW",
@@ -1701,9 +783,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
+        "headlinePriceEur": 33,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
+        "effectivePriceEur": 33,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1713,9 +795,148 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-02T14:25:23.864Z",
-        "detailSelectedAt": "2026-12-02T14:30:55.901Z",
-        "detailFetchedAt": "2026-12-02T14:31:02.481Z",
+        "firstDirectObservedAt": "2026-12-02T17:24:22.750Z",
+        "detailSelectedAt": "2026-12-02T17:29:35.915Z",
+        "detailFetchedAt": "2026-12-02T17:31:04.180Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJKjOm",
+      "url": "https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-switch-IDJKjOm.html",
+      "title": "Zelda Breath of the Wild (Switch)",
+      "description": "The Legend of Zelda: Breath of the Wild é um videojogo de aventura para a consola Nintendo Switch. No top dos melhores jogos da Switch de todos os tempos. Também vendo outros jogos, vejam o meu perfil. Preços podem ser negociado na compra de vários. Entrega em mãos na zona da Amadora, Sintra, Lisboa, etc",
+      "price": 35,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/kr7hs7u4serz1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/kr7hs7u4serz1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ky3rzu3b8bvd3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8174xh368qbh-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/kr7hs7u4serz1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T17:31:23.627Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Zelda Breath of the Wild (Switch)",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 35,
+        "currency": "EUR",
+        "description": "The Legend of Zelda: Breath of the Wild é um videojogo de aventura para a consola Nintendo Switch. No top dos melhores jogos da Switch de todos os tempos. Também vendo outros jogos, vejam o meu perfil. Preços podem ser negociado na compra de vários. Entrega em mãos na zona da Amadora, Sintra, Lisboa, etc",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/kr7hs7u4serz1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ky3rzu3b8bvd3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8174xh368qbh-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/kr7hs7u4serz1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Zelda Breath of the Wild (Switch)",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 125,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 40,
+      "effectivePrice": 35,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 35,
+        "effectivePrice": 35,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 35,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 35,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-02T17:24:22.750Z",
+        "detailSelectedAt": "2026-12-02T17:29:35.915Z",
+        "detailFetchedAt": "2026-12-02T17:31:23.627Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1725,5 +946,5 @@
       }
     }
   ],
-  "generationId": "bb8f3360-92a8-4d67-abea-d52de9b266d0"
+  "generationId": "fcf16025-b735-42f2-a24a-c95d64dda3b9"
 }

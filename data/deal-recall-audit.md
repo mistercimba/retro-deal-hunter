@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-02T17:23:25.684Z
+Generated: 2026-12-02T17:32:27.793Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 12; selected 12; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 5; selected 5; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -194,8 +194,8 @@ Reconciled: eligible true; selected true; deferred true
 | [Pack Disney Infinity 1.0 Nintendo Wii + 7 Figuras + Extras (Excelente Estado)](https://www.olx.pt/d/anuncio/pack-disney-infinity-1-0-nintendo-wii-7-figuras-extras-excelente-estado-IDJFliP.html) | Bundles, High Priority | 2026-10-25T05:23:57.378Z | 2026-10-25T17:29:59.577Z | 12.101 | 2 | — | detail-queue-capacity |
 | [Pack - 6 Jogos - Gameboy Advance / Color](https://www.olx.pt/d/anuncio/pack-6-jogos-gameboy-advance-color-IDJFiiA.html) | Bundles, High Priority | 2026-10-25T05:23:57.378Z | 2026-10-25T17:29:59.577Z | 12.101 | 2 | — | detail-queue-capacity |
 | [8 Jogos Nintendo DS](https://www.olx.pt/d/anuncio/8-jogos-nintendo-ds-IDGJRU1.html) | Bundles, High Priority | 2026-11-26T17:24:35.002Z | 2026-11-27T05:30:35.884Z | 12.1 | 2 | — | detail-queue-capacity |
-| [[NOVO] Bundle Completo Edição Nintendo Switch OLED – Zelda: Tears of the Kingdom](https://www.olx.pt/d/anuncio/novo-bundle-completo-edio-nintendo-switch-oled-zelda-tears-of-the-kingdom-IDJGhiQ.html) | Zelda, Bundles, High Priority | 2026-11-27T17:24:31.539Z | 2026-11-28T05:30:29.151Z | 12.099 | 2 | Pass | detail-queue-capacity |
 | [Nintendo Wii Desl0queada + 12 jogos](https://www.olx.pt/d/anuncio/nintendo-wii-desl0queada-12-jogos-IDJJEyT.html) | Bundles, High Priority | 2026-11-27T17:24:31.539Z | 2026-11-28T05:30:29.151Z | 12.099 | 2 | — | detail-queue-capacity |
+| [[NOVO] Bundle Completo Edição Nintendo Switch OLED – Zelda: Tears of the Kingdom](https://www.olx.pt/d/anuncio/novo-bundle-completo-edio-nintendo-switch-oled-zelda-tears-of-the-kingdom-IDJGhiQ.html) | Zelda, Bundles, High Priority | 2026-11-27T17:24:31.539Z | 2026-11-28T05:30:29.151Z | 12.099 | 2 | Pass | detail-queue-capacity |
 | [Lote 2 Jogos - PlayStation 2 - Sing Star](https://www.olx.pt/d/anuncio/lote-2-jogos-playstation-2-sing-star-IDJInKq.html) | PS1/PS2, Bundles, High Priority | 2026-11-17T23:24:49.988Z | 2026-11-18T11:30:44.516Z | 12.098 | 2 | — | detail-queue-capacity |
 | [PS2 Games Lot x7 – Transformers, Killzone, Spider-Man 2 & More](https://www.olx.pt/d/anuncio/ps2-games-lot-x7-transformers-killzone-spider-man-2-more-IDJIoqJ.html) | PS1/PS2, Bundles, High Priority | 2026-11-17T23:24:49.988Z | 2026-11-18T11:30:44.516Z | 12.098 | 2 | — | detail-queue-capacity |
 | [PS2 Kids Games Lot x4 – Ice Age 2, Monsters Inc, Dog's Life & More](https://www.olx.pt/d/anuncio/ps2-kids-games-lot-x4-ice-age-2-monsters-inc-dogs-life-more-IDJIoq6.html) | PS1/PS2, Bundles, High Priority | 2026-11-17T23:24:49.988Z | 2026-11-18T11:30:44.516Z | 12.098 | 2 | — | detail-queue-capacity |
@@ -437,33 +437,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1021
-- **Known timing timelines (historical + rigorous):** 693
+- **Current known timing rows:** 2
+- **Current post-deploy instrumented rows:** 2
+- **Persisted snapshot/history rows considered:** 1022
+- **Known timing timelines (historical + rigorous):** 695
 - **Excluded pre-deploy timing timelines:** 63
-- **Unique post-deploy instrumented timelines:** 630
-- **Complete T0 → T4 timelines:** 77 / 30 minimum
+- **Unique post-deploy instrumented timelines:** 632
+- **Complete T0 → T4 timelines:** 79 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 630 | 77 | 22.9% | 74.011 | 77.04 |
-| High Priority | 556 | 58 | 24.3% | 63.972 | 50.142 |
+| All eligible | 632 | 79 | 23.1% | 74.011 | 77.04 |
+| High Priority | 558 | 60 | 24.6% | 63.972 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
-| Zelda | 167 | 50 | 51.5% | 12.063 | 12.229 |
+| Zelda | 169 | 52 | 52.1% | 12.063 | 12.229 |
 | GameCube | 4 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 193 | 0 | 15.5% | 76.936 | 88.133 |
 | Bundles | 385 | 11 | 15.1% | 72.122 | 51.194 |
 
 ## Run metrics
 
-- **eligible_total:** 12
-- **selected_total:** 12
+- **eligible_total:** 5
+- **selected_total:** 5
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 0
-- **fresh_unattempted_selected:** 0
+- **fresh_unattempted_total:** 2
+- **fresh_unattempted_selected:** 2
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -477,27 +477,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 4
+- **bundle_deferred:** 3
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 12
+- **eligible_retry_state_partial_bundle:** 3
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 12
-- **retry_selected_share:** 1
+- **retry_selected_total:** 3
+- **retry_selected_share:** 0.6
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 11 | 0 | 0 | 0 | 0.05 |
-| queue_to_first_valuation_attempt | 12 | 0 | 0 | 0 | 0 |
-| discovery_to_first_reference_found | 77 | 6.17 | 12.2 | 44.11 | 144.23 |
+| discovery_to_queue | 5 | 0 | 0.02 | 0.02 | 0.02 |
+| queue_to_first_valuation_attempt | 5 | 0 | 0 | 0 | 0 |
+| discovery_to_first_reference_found | 79 | 6.12 | 12.2 | 44.11 | 144.23 |
 | discovery_to_shortlist_watch_or_better | 14 | 6.19 | 24.2 | 42.22 | 77.04 |
-| t0_to_t1_detail_selection | 630 | 6.12 | 24.53 | 74.01 | 1439.92 |
-| t1_to_t2_detail_fetch | 630 | 0.03 | 0.05 | 0.07 | 329.99 |
-| t2_to_t3_first_reference | 77 | 0.07 | 0.09 | 0.11 | 39.07 |
-| t3_to_t4_final_decision | 77 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 259 | 6.2 | 42.2 | 77.04 | 288.83 |
+| t0_to_t1_detail_selection | 632 | 6.12 | 24.53 | 74.01 | 1439.92 |
+| t1_to_t2_detail_fetch | 632 | 0.03 | 0.05 | 0.07 | 329.99 |
+| t2_to_t3_first_reference | 79 | 0.06 | 0.09 | 0.11 | 39.07 |
+| t3_to_t4_final_decision | 79 | 0 | 0 | 0 | 0 |
+| t0_to_t4_time_to_deal | 261 | 6.2 | 42.18 | 77.04 | 288.83 |
 
 ## PriceCharting backlog / debt
 
