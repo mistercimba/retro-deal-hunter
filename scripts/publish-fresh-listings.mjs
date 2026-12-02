@@ -278,6 +278,7 @@ export async function publishOlxFreshListings({
       currency: item.currency,
       platform: evidence.platform,
       url: item.url,
+      photoUrl: item.image ?? (Array.isArray(item.images) ? item.images[0] : null),
       firstSeenAt: now,
       category: match?.label ?? null,
       priority: Math.max(0, ...(item.matches ?? []).map((entry) => Number(entry.priority) || 0)),
