@@ -1,0 +1,39 @@
+name: Marketplace valuation queue audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out recent history
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 100
+          filter: blob:none
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Validate audit tool
+        run: node scripts/test-report-marketplace-valuation-queue.mjs
+      - name: Measure queue
+        run: |
+          node scripts/report-marketplace-valuation-queue.mjs \
+            --json marketplace-valuation-queue-audit.json \
+            --markdown marketplace-valuation-queue-audit.md \
+            --history-commits 5
+      - name: Write summary
+        run: cat marketplace-valuation-queue-audit.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload audit reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: marketplace-valuation-queue-audit
+          path: |
+            marketplace-valuation-queue-audit.json
+            marketplace-valuation-queue-audit.md

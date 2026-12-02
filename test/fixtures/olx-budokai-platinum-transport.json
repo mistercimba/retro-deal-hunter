@@ -1,0 +1,169 @@
+{
+  "provenance": {
+    "mainCommit": "44e8037324dae12dacd87f1616f435a47d742b27",
+    "listingKey": "olx:IDGJjHy",
+    "visualCacheKey": "673509eabdb7bdf212b8e7e79586465b36ad083f03aad625a209ca7ab3a1e21e",
+    "visualCapturedAt": "2026-09-09T09:31:25.861Z",
+    "snapshotFinalizedAt": "2026-09-10T09:33:52.547Z",
+    "sourcePaths": [
+      "data/olx-visual-cache.json",
+      "data/olx-detail-cache.json",
+      "data/marketplace-valuation-queue.json"
+    ]
+  },
+  "listing": {
+    "id": "IDGJjHy",
+    "title": "PlayStation 2 - PS2 Consola + Cartão de Memória + 5 jogos",
+    "description": "Vendo PlayStation 2, com dois comandos, cartão de memória, cabo de alimentação e jogos. Vendo apenas o conjunto completo. Jogos: FR - FIRE PRO WRESTLING RETURNS DRAGONBALL Z Budokai Tenkaichi 3 THE ITALIAN JOB TIF - This is Football 2005 PRO EVOLUTION SOCCER 4",
+    "platform": "PS2",
+    "price": 60,
+    "currency": "EUR",
+    "isBundle": true
+  },
+  "listingEvidence": {
+    "textEvidence": {
+      "bundle": true,
+      "perItemPrice": null,
+      "materialFromPhotos": false,
+      "statedCount": null,
+      "soldSignal": false,
+      "exclusionSignal": false,
+      "positiveVisualInclusion": false,
+      "exclusions": []
+    },
+    "visualEvidence": [
+      {
+        "type": "console",
+        "label": "PlayStation 2 Slim Console",
+        "platform": "PS2",
+        "edition": null,
+        "region": null,
+        "confidence": 0.99,
+        "sourceImageIndex": 0,
+        "count": 0,
+        "excluded": false,
+        "blocksAutomatedValuation": false,
+        "reproRisk": false,
+        "fakeRisk": false,
+        "packagingOnly": false
+      },
+      {
+        "type": "game",
+        "label": "Fire Pro Wrestling Returns",
+        "platform": "PS2",
+        "edition": null,
+        "region": "PAL",
+        "confidence": 0.99,
+        "sourceImageIndex": 1,
+        "count": 0,
+        "excluded": false,
+        "blocksAutomatedValuation": false,
+        "reproRisk": false,
+        "fakeRisk": false,
+        "packagingOnly": false
+      },
+      {
+        "type": "accessory",
+        "label": "PlayStation 2 8MB Memory Card",
+        "platform": "PS2",
+        "edition": null,
+        "region": null,
+        "confidence": 0.99,
+        "sourceImageIndex": 2,
+        "count": 0,
+        "excluded": false,
+        "blocksAutomatedValuation": false,
+        "reproRisk": false,
+        "fakeRisk": false,
+        "packagingOnly": false
+      },
+      {
+        "type": "game",
+        "label": "Dragon Ball Z: Budokai Tenkaichi 3",
+        "platform": "PS2",
+        "edition": "Platinum",
+        "region": "PAL",
+        "confidence": 0.99,
+        "sourceImageIndex": 3,
+        "count": 0,
+        "excluded": false,
+        "blocksAutomatedValuation": false,
+        "reproRisk": false,
+        "fakeRisk": false,
+        "packagingOnly": false
+      }
+    ],
+    "conflicts": []
+  },
+  "published": {
+    "component": {
+      "title": "Dragon Ball Z: Budokai Tenkaichi 3",
+      "platform": "PS2",
+      "completeness": "Unknown",
+      "mediaCondition": "unknown",
+      "condition": "Unknown",
+      "quantity": 1,
+      "evidence": "visual",
+      "confidence": "0.99",
+      "sourceImageIndex": 3,
+      "sourceImageIndexes": [
+        3
+      ]
+    },
+    "query": "Dragon Ball Z: Budokai Tenkaichi 3",
+    "confidence": "none",
+    "match": null,
+    "alternatives": [
+      {
+        "boxId": "3296580803903",
+        "boxName": "Dragon Ball Z Budokai Tenkaichi 3",
+        "categoryName": "Wii Jogos"
+      },
+      {
+        "boxId": "SLEGPS2S501B",
+        "boxName": "Dragonball Z Budokai Tenkaichi 3, + Manual, Caixa",
+        "categoryName": "Playstation2 Raridades"
+      },
+      {
+        "boxId": "SLEGPS2S501A",
+        "boxName": "Dragonball Z Budokai Tenkaichi 3, Perfeito",
+        "categoryName": "Playstation2 Raridades"
+      },
+      {
+        "boxId": "SLEGPS2S501C",
+        "boxName": "Dragonball Z Budokai Tenkaichi 3, Sem Manual, Caixa",
+        "categoryName": "Playstation2 Raridades"
+      }
+    ]
+  },
+  "catalogBoxes": [
+    {
+      "boxId": "SLEGPS2S501B",
+      "boxName": "Dragonball Z Budokai Tenkaichi 3, + Manual, Caixa",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Raridades",
+      "productKind": "game"
+    },
+    {
+      "boxId": "SLEGPS2S501A",
+      "boxName": "Dragonball Z Budokai Tenkaichi 3, Perfeito",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Raridades",
+      "productKind": "game"
+    },
+    {
+      "boxId": "SLEGPS2S501C",
+      "boxName": "Dragonball Z Budokai Tenkaichi 3, Sem Manual, Caixa",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Raridades",
+      "productKind": "game"
+    },
+    {
+      "boxId": "3296580803903",
+      "boxName": "Dragon Ball Z Budokai Tenkaichi 3",
+      "platform": "Wii",
+      "categoryName": "Wii Jogos",
+      "productKind": "game"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+name: PriceCharting PAL Refresh
+
+on:
+  schedule:
+    - cron: '17 4 1 * *'
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: 'PAL platform to refresh (ALL keeps the existing full refresh)'
+        required: true
+        default: 'ALL'
+        type: choice
+        options:
+          - ALL
+          - PS1
+          - PS2
+          - NES
+          - SNES
+          - N64
+          - GameCube
+          - Wii
+          - Wii U
+          - Switch
+          - Game Boy
+          - GBC
+          - GBA
+          - DS
+          - 3DS
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pricecharting-pal-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      PRICECHARTING_PLATFORM: ${{ inputs.platform || 'ALL' }}
+
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Sync to latest main and record generation basis
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          echo "PRICECHARTING_PUBLISH_BASIS_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          echo "Running PriceCharting PAL refresh from $(git rev-parse --short HEAD)"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install scraper dependency
+        run: pip install -r tools/pricecharting-pal-scraper/requirements.txt
+
+      - name: Confirm Chrome
+        run: google-chrome --version
+
+      - name: Capture previous full catalog
+        run: |
+          if [ "$PRICECHARTING_PLATFORM" = "ALL" ]; then
+            cp data/reference/pricecharting-pal-catalog.json "$RUNNER_TEMP/pricecharting-pal-catalog-before.json"
+          else
+            echo "Scoped refresh: full-catalog reconciliation is intentionally skipped."
+          fi
+
+      - name: Scrape PAL PriceCharting catalogs
+        run: |
+          if [ "$PRICECHARTING_PLATFORM" = "ALL" ]; then
+            python3 tools/pricecharting-pal-scraper/scrape.py
+          else
+            python3 tools/pricecharting-pal-scraper/scrape.py --platform "$PRICECHARTING_PLATFORM"
+          fi
+
+      - name: Validate and promote snapshot
+        run: |
+          if [ "$PRICECHARTING_PLATFORM" = "ALL" ]; then
+            node scripts/build-pricecharting-pal-catalog.mjs
+          else
+            node scripts/build-pricecharting-pal-catalog.mjs --platform "$PRICECHARTING_PLATFORM"
+          fi
+
+      - name: Reconcile targeted PAL supplement
+        run: |
+          if [ "$PRICECHARTING_PLATFORM" = "ALL" ]; then
+            node scripts/pricecharting-pal-reconcile.mjs \
+              --previous "$RUNNER_TEMP/pricecharting-pal-catalog-before.json"
+          else
+            echo "Scoped refresh: supplement preserved without reconciliation."
+          fi
+
+      - name: Build searchable PriceCharting index
+        run: node scripts/build-pricecharting-pal-search-index.mjs
+
+      - name: Validate repository after promotion
+        run: |
+          node scripts/test-build-pricecharting-pal-catalog.mjs
+          node scripts/test-pricecharting-platform-refresh.mjs
+          node scripts/test-pricecharting-pal-refresh-workflow.mjs
+          node scripts/test-pricecharting-pal-reconcile.mjs
+          node scripts/test-pricecharting-pal-search-index.mjs
+          npm run check
+
+      - name: Commit validated catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- data/reference/pricecharting-pal-catalog.json data/reference/pricecharting-pal-supplement.json 'data/reference/pricecharting-pal-search-*.txt'
+          git add -A -- data/pricecharting-pal-reconciliation.json data/pricecharting-pal-reconciliation.md 2>/dev/null || true
+
+          if git diff --cached --quiet; then
+            echo "No validated PAL catalog changes to commit."
+            exit 0
+          fi
+
+          if [ "$PRICECHARTING_PLATFORM" = "ALL" ]; then
+            MESSAGE="Update and reconcile PAL PriceCharting catalog"
+          else
+            MESSAGE="Refresh PAL PriceCharting $PRICECHARTING_PLATFORM catalog"
+          fi
+          git commit -m "$MESSAGE"
+
+          # The scraper's raw payload is an intentionally ignored intermediate.
+          # Remove that identified file explicitly; never use reset/clean to hide
+          # generated changes before validating the publish tree.
+          RAW_SNAPSHOT="data/reference/pricecharting-pal-raw.json"
+          if [ -e "$RAW_SNAPSHOT" ]; then
+            echo "Removing ignored intermediate PAL raw snapshot: $RAW_SNAPSHOT"
+            rm -f "$RAW_SNAPSHOT"
+          fi
+
+          if ! git diff --quiet || ! git diff --cached --quiet || [ -n "$(git status --short --untracked-files=all)" ]; then
+            echo "::error::Unexpected tracked or untracked changes remain after committing validated PAL outputs."
+            git status --short --untracked-files=all
+            exit 1
+          fi
+
+          git fetch origin main
+          PUBLISH_BASIS_PROFILE=pricecharting-pal \
+            PUBLISH_BASIS_SHA="$PRICECHARTING_PUBLISH_BASIS_SHA" \
+            node scripts/publish-basis-guard.mjs
+          git rebase origin/main
+          git push origin HEAD:main

@@ -1,0 +1,21 @@
+# Retro deal shortlist
+
+Generated: 2026-12-02T07:25:04.218Z
+Source valuation: 2026-12-02T07:25:03.529Z
+Opportunities: 10/74 evaluated
+Globally notifiable this run: 0
+
+> Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
+
+| Deal | Score | Notify | Source | Listing | Ask | Condition | PriceCharting | CeX sell | CeX cash | Conservative ref | Ratio / spread | Link |
+|---|---:|---|---|---|---:|---|---:|---:|---:|---:|---|---|
+| 🔥 GRANDA BLAST | 88 | no material delta | vinted | Pack Zelda Oracle seasons/ages GBC. Funda expositora | 13,00 € | Unknown | Loose — | 83,00 € | 37,00 € | 83,00 € (CeX sell) | 15.7% / 70,00 € | [Open listing](https://www.vinted.pt/items/10923596984-pack-zelda-oracle-seasonsages-gbc-funda-expositora) |
+| 🔥 GRANDA BLAST | 88 | no material delta | vinted | Pack 2 juegos zelda the minish cap + zelda a link tho the past & four swords gba game voy advance | 19,98 € | Unknown | Loose — | 110,00 € | 59,00 € | 110,00 € (CeX sell) | 18.2% / 90,02 € | [Open listing](https://www.vinted.pt/items/10436131776-pack-2-juegos-zelda-the-minish-cap-zelda-a-link-tho-the-past-four-swords-gba-game-voy-advance) |
+| 🔥 GRANDA BLAST | 88 | no material delta | vinted | Pack 2 juegos gba zelda the minish cap + zelda a link tho the past and four swords game boy advance | 19,98 € | Unknown | Loose — | 110,00 € | 59,00 € | 110,00 € (CeX sell) | 18.2% / 90,02 € | [Open listing](https://www.vinted.pt/items/10487535181-pack-2-juegos-gba-zelda-the-minish-cap-zelda-a-link-tho-the-past-and-four-swords-game-boy-advance) |
+| 🔥 GRANDA BLAST | 82 | no material delta | vinted | JP pack 2 zelda ocarina majora - Nintendo 64 | 22,00 € | Unknown | Loose — | 105,00 € | 53,00 € | 105,00 € (CeX sell) | 20.9% / 83,00 € | [Open listing](https://www.vinted.pt/items/10372960870-jp-pack-2-zelda-ocarina-majora-nintendo-64) |
+| 🔥 Strong Deal | 77 | no material delta | vinted | Lot Jeux DS 3ds | 10,00 € | Unknown | Loose — | 37,00 € | 12,00 € | 37,00 € (CeX sell) | 27.0% / 27,00 € | [Open listing](https://www.vinted.pt/items/10556364592-lot-jeux-ds-3ds) |
+| 🔥 Strong Deal | 66 | no material delta | olx | 4 jogos Nintendo Ds | 20,00 € | Unknown | Loose — | 62,00 € | 21,00 € | 62,00 € (CeX sell) | 32.3% / 42,00 € | [Open listing](https://www.olx.pt/d/anuncio/4-jogos-nintendo-ds-IDBOmJy.html) |
+| 🔥 Strong Deal | 66 | no material delta | olx | 4 jogos nintendo switch | 25,00 € | Unknown | Loose — | 72,00 € | 28,00 € | 72,00 € (CeX sell) | 34.7% / 47,00 € | [Open listing](https://www.olx.pt/d/anuncio/4-jogos-nintendo-switch-IDJHRzg.html) |
+| 👀 Watch | 52 | no material delta | olx | Nintendo DS/3DS - 2 jogos | 13,00 € | Unknown | Loose — | 30,00 € | 10,00 € | 30,00 € (CeX sell) | 43.3% / 17,00 € | [Open listing](https://www.olx.pt/d/anuncio/nintendo-ds-3ds-2-jogos-IDFLbdF.html) |
+| 👀 Watch | 52 | no material delta | olx | Lego super heróis lote 1 +2 - switch | 30,00 € | Unknown | Loose — | 60,00 € | 28,00 € | 60,00 € (CeX sell) | 50.0% / 30,00 € | [Open listing](https://www.olx.pt/d/anuncio/lego-super-heris-lote-1-2-switch-IDJBsS7.html) |
+| 👀 Watch | 50 | no material delta | olx | Zelda tears of the kingdom - Switch 2 | 40,00 € | Unknown | Loose — | 68,00 € | 32,00 € | 68,00 € (CeX sell) | 58.8% / 28,00 € | [Open listing](https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-switch-2-IDJFqgu.html) |

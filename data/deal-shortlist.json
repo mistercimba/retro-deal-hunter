@@ -1,0 +1,529 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-02T07:25:04.218Z",
+    "sourceGeneratedAt": "2026-12-02T07:25:03.529Z",
+    "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
+    "valuationReportPolicyComponents": {
+      "cexMatcher": "m23",
+      "bundleParser": "v5",
+      "pricechartingMatcher": "pc3-local-first",
+      "pricechartingLocalMatcher": "pc-local-7",
+      "valuation": "v6",
+      "dealScore": "v4"
+    },
+    "status": "current",
+    "evaluatedCount": 74,
+    "opportunityCount": 10,
+    "limit": 10,
+    "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
+    "publisherRun": {
+      "workflow": "Vinted Retro Search",
+      "workflowId": "333396246",
+      "runId": "46831855984",
+      "runAttempt": 1,
+      "event": "workflow_dispatch",
+      "triggerSource": "external_scheduler",
+      "forced": false
+    },
+    "notificationStateVersion": 1,
+    "notificationCount": 0,
+    "huntPriorities": {
+      "version": 1,
+      "status": "ok",
+      "mode": "shadow",
+      "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
+      "source": "Mario Retro Collection OS / HUNT PRIORITIES",
+      "matchedItemCount": 0,
+      "matchedTargetCount": 0
+    }
+  },
+  "items": [
+    {
+      "source": "vinted",
+      "id": "10923596984",
+      "url": "https://www.vinted.pt/items/10923596984-pack-zelda-oracle-seasonsages-gbc-funda-expositora",
+      "title": "Pack Zelda Oracle seasons/ages GBC. Funda expositora",
+      "platform": "GBC",
+      "askPrice": 13,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 83,
+        "cashEur": 37,
+        "voucherEur": 48
+      },
+      "conservativeReferenceEur": 83,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1566,
+      "absoluteSpreadEur": 70,
+      "score": 88,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 15.7% of the conservative reference (70.00 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:10923596984",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-11-24T07:26:14.344Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "10436131776",
+      "url": "https://www.vinted.pt/items/10436131776-pack-2-juegos-zelda-the-minish-cap-zelda-a-link-tho-the-past-four-swords-gba-game-voy-advance",
+      "title": "Pack 2 juegos zelda the minish cap + zelda a link tho the past & four swords gba game voy advance",
+      "platform": "GBA",
+      "askPrice": 19.98,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 110,
+        "cashEur": 59,
+        "voucherEur": 74
+      },
+      "conservativeReferenceEur": 110,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1816,
+      "absoluteSpreadEur": 90.02,
+      "score": 88,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 18.2% of the conservative reference (90.02 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:10436131776",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-10-21T08:35:50.749Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "10487535181",
+      "url": "https://www.vinted.pt/items/10487535181-pack-2-juegos-gba-zelda-the-minish-cap-zelda-a-link-tho-the-past-and-four-swords-game-boy-advance",
+      "title": "Pack 2 juegos gba zelda the minish cap + zelda a link tho the past and four swords game boy advance",
+      "platform": "GBA",
+      "askPrice": 19.98,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 110,
+        "cashEur": 59,
+        "voucherEur": 74
+      },
+      "conservativeReferenceEur": 110,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1816,
+      "absoluteSpreadEur": 90.02,
+      "score": 88,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 18.2% of the conservative reference (90.02 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:10487535181",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-10-22T19:25:24.775Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "10372960870",
+      "url": "https://www.vinted.pt/items/10372960870-jp-pack-2-zelda-ocarina-majora-nintendo-64",
+      "title": "JP pack 2 zelda ocarina majora - Nintendo 64",
+      "platform": "N64",
+      "askPrice": 22,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 105,
+        "cashEur": 53,
+        "voucherEur": 67
+      },
+      "conservativeReferenceEur": 105,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.2095,
+      "absoluteSpreadEur": 83,
+      "score": 82,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 21% of the conservative reference (83.00 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:10372960870",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-10-14T13:11:26.857Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "10556364592",
+      "url": "https://www.vinted.pt/items/10556364592-lot-jeux-ds-3ds",
+      "title": "Lot Jeux DS 3ds",
+      "platform": "3DS",
+      "askPrice": 10,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 37,
+        "cashEur": 12,
+        "voucherEur": 17
+      },
+      "conservativeReferenceEur": 37,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.2703,
+      "absoluteSpreadEur": 27,
+      "score": 77,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 27% of the conservative reference (27.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:10556364592",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-11-02T19:26:25.821Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "olx",
+      "id": "IDBOmJy",
+      "url": "https://www.olx.pt/d/anuncio/4-jogos-nintendo-ds-IDBOmJy.html",
+      "title": "4 jogos Nintendo Ds",
+      "platform": "DS",
+      "askPrice": 20,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 62,
+        "cashEur": 21,
+        "voucherEur": 27
+      },
+      "conservativeReferenceEur": 62,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.3226,
+      "absoluteSpreadEur": 42,
+      "score": 66,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 32.3% of the conservative reference (42.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: medium.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "olx:IDBOmJy",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-10-11T02:28:26.226Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "olx",
+      "id": "IDJHRzg",
+      "url": "https://www.olx.pt/d/anuncio/4-jogos-nintendo-switch-IDJHRzg.html",
+      "title": "4 jogos nintendo switch",
+      "platform": "Switch",
+      "askPrice": 25,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 72,
+        "cashEur": 28,
+        "voucherEur": 38
+      },
+      "conservativeReferenceEur": 72,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.3472,
+      "absoluteSpreadEur": 47,
+      "score": 66,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 34.7% of the conservative reference (47.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: medium.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used).",
+        "Games-only buyer profile: included games alone qualify as 🔥 Strong Deal."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "olx:IDJHRzg",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-11-13T11:36:38.866Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-alone-justify-alert",
+          "kind": "mixed-bundle",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "olx",
+      "id": "IDFLbdF",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-ds-3ds-2-jogos-IDFLbdF.html",
+      "title": "Nintendo DS/3DS - 2 jogos",
+      "platform": "3DS",
+      "askPrice": 13,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 30,
+        "cashEur": 10,
+        "voucherEur": 13
+      },
+      "conservativeReferenceEur": 30,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.4333,
+      "absoluteSpreadEur": 17,
+      "score": 52,
+      "class": "👀 Watch",
+      "reasons": [
+        "Ask is 43.3% of the conservative reference (17.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: medium.",
+        "Identity confirmation: confirmed via triage+high-cex."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "olx:IDFLbdF",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-09-14T19:42:17.594Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "olx",
+      "id": "IDJBsS7",
+      "url": "https://www.olx.pt/d/anuncio/lego-super-heris-lote-1-2-switch-IDJBsS7.html",
+      "title": "Lego super heróis lote 1 +2 - switch",
+      "platform": "Switch",
+      "askPrice": 30,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 60,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 60,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.5,
+      "absoluteSpreadEur": 30,
+      "score": 52,
+      "class": "👀 Watch",
+      "reasons": [
+        "Ask is 50% of the conservative reference (30.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: medium.",
+        "Identity confirmation: confirmed via triage+high-cex."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "olx:IDJBsS7",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-09-27T11:37:20.841Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "olx",
+      "id": "IDJFqgu",
+      "url": "https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-switch-2-IDJFqgu.html",
+      "title": "Zelda tears of the kingdom - Switch 2",
+      "platform": "Switch",
+      "askPrice": 40,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 68,
+        "cashEur": 32,
+        "voucherEur": 40
+      },
+      "conservativeReferenceEur": 68,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.5882,
+      "absoluteSpreadEur": 28,
+      "score": 50,
+      "class": "👀 Watch",
+      "reasons": [
+        "Ask is 58.8% of the conservative reference (28.00 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: medium.",
+        "Identity confirmation: confirmed via triage+high-cex."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "olx:IDJFqgu",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-10-25T23:35:38.701Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    }
+  ]
+}

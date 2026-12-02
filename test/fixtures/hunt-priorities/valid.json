@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "generatedAt": "2026-09-15T12:00:00Z",
+  "source": "fixture",
+  "mode": "shadow",
+  "targets": [
+    {
+      "id": "n64:paper-mario:pal:game",
+      "sourceItemId": "NOVO",
+      "platform": "N64",
+      "title": "Paper Mario",
+      "aliases": [],
+      "targetType": "game",
+      "priority": "P1",
+      "state": "active",
+      "region": "PAL",
+      "conditions": [
+        {
+          "label": "Loose",
+          "maxPayEur": 95,
+          "dealTargetEur": 76,
+          "basis": "PAL loose",
+          "confidence": "Medium"
+        }
+      ],
+      "sourcePlan": "N64 PLAN",
+      "confidence": "Medium",
+      "auditDate": "2026-09-15"
+    },
+    {
+      "id": "nds:pokemon-black-2:pal:game",
+      "platform": "DS",
+      "title": "Pokémon Black 2",
+      "targetType": "game",
+      "priority": "P1",
+      "state": "active",
+      "region": "PAL",
+      "conditions": [{ "label": "Loose", "maxPayEur": 90, "dealTargetEur": 72 }],
+      "fulfillment": { "groupId": "nds:pokemon-bw2-one-of", "rule": "any" }
+    },
+    {
+      "id": "nds:pokemon-white-2:pal:game",
+      "platform": "DS",
+      "title": "Pokémon White 2",
+      "targetType": "game",
+      "priority": "P1",
+      "state": "active",
+      "region": "PAL",
+      "conditions": [{ "label": "Loose", "maxPayEur": 90, "dealTargetEur": 72 }],
+      "fulfillment": { "groupId": "nds:pokemon-bw2-one-of", "rule": "any" }
+    },
+    {
+      "id": "ps1:vanishing-point:decision",
+      "platform": "PS1",
+      "title": "Vanishing Point",
+      "targetType": "verification",
+      "priority": null,
+      "state": "hold",
+      "conditions": []
+    },
+    {
+      "id": "nds:999:pal-policy",
+      "platform": "DS",
+      "title": "999: Nine Hours, Nine Persons, Nine Doors",
+      "targetType": "game",
+      "priority": null,
+      "state": "excluded",
+      "conditions": []
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-02T07:24:58.819Z",
+    "sourceReviewGeneratedAt": "2026-12-02T07:24:03.598Z",
+    "sourceCandidatesGeneratedAt": "2026-12-02T07:21:51.538Z",
+    "phaseBudgetMs": 180000,
+    "listingBudgetMs": 25000,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 140,
+    "visualInputCount": 141,
+    "enabled": true,
+    "eligibleCount": 141,
+    "selectedCount": 6,
+    "cachedReuseCount": 0,
+    "rankedByBucket": {
+      "zelda-nes": 0,
+      "zelda-other": 8,
+      "gamecube": 1,
+      "ps1-ps2": 115,
+      "bundle": 17,
+      "other": 0
+    },
+    "selectedByBucket": {
+      "zelda-nes": 0,
+      "zelda-other": 2,
+      "gamecube": 1,
+      "ps1-ps2": 2,
+      "bundle": 1,
+      "other": 0
+    },
+    "deferredByBucket": {
+      "zelda-nes": 0,
+      "zelda-other": 6,
+      "gamecube": 0,
+      "ps1-ps2": 113,
+      "bundle": 16,
+      "other": 0
+    },
+    "completedCount": 5,
+    "failedCount": 0,
+    "deferredCount": 1,
+    "notConfiguredCount": 0,
+    "deferredByBudget": 135,
+    "maxListings": 6,
+    "maxImages": 6,
+    "provider": "gemini-vinted-visual-resilient",
+    "providerStats": {
+      "apiRequests": 8,
+      "maxListings": 6,
+      "model": "gemini-3.7-flash",
+      "thinkingLevel": "low",
+      "cachePath": "D:\\a\\vinted-retro-search\\vinted-retro-search\\data\\vinted-visual-cache.json",
+      "minRequestIntervalMs": 7000,
+      "circuitBreakerOpen": false,
+      "maxApiRequests": 10,
+      "primaryModel": "gemini-3.7-flash",
+      "fallbackModel": "gemini-3.5-flash-lite",
+      "activeModel": "gemini-3.5-flash-lite",
+      "primaryApiRequests": 3,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 1,
+      "maxTransientRetries": 2,
+      "retryBaseMs": 1500,
+      "fallbackOn429": true,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
+      "primaryCircuitBreakerOpen": true,
+      "fallbackCircuitBreakerOpen": false,
+      "circuitBreakerReason": null,
+      "resilienceCircuitBreakerOpen": false,
+      "resilienceCircuitBreakerReason": null,
+      "listingBudgetMs": 25000,
+      "listingCalls": 6,
+      "listingTimeouts": 1
+    },
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
+  },
+  "items": [
+    {
+      "source": "vinted",
+      "listingId": "11041472177",
+      "title": "🎮 JEU: Fisherman's Challenge Konami PlayStation 2 ® PS2 lot PS Play Station 2 Two",
+      "price": "5.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11041472177-jeu-fishermans-challenge-konami-playstation-2-r-ps2-lot-ps-play-station-2-two",
+      "components": [
+        {
+          "label": "Fisherman's Challenge",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Fisherman's Challenge",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 5,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "a58bf0a181857d2feaf7cd77f45729a15a2f154fa6387511b93a396846a8dfc0"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11041390359",
+      "title": "🎮 JEU: Driving Émotion Type-S PlayStation 2 ® PS2 lot PS Play Station 2 Two",
+      "price": "7.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11041390359-jeu-driving-emotion-type-s-playstation-2-r-ps2-lot-ps-play-station-2-two",
+      "components": [
+        {
+          "label": "Driving Emotion Type-S",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Driving Emotion Type-S",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 7,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 7,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1429
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 7,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "6e88287c752144dcbd7f28964ba9392f86f4c8e5170a0e1dc1cae8270499e8bc"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11047627493",
+      "title": "Lot jeux vidéo",
+      "price": "8.00",
+      "currency": "EUR",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11047627493-lot-jeux-video",
+      "components": [
+        {
+          "label": "Jonah Lomu Rugby",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Jonah Lomu Rugby",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 8,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 8,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.125
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 8,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "8c712c641930b89b01efda75249d91db6ede0b18b6166d0015e91595d3ff1537"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11037522950",
+      "title": "Lot 11 Nintendo GameCube games PAL waardevol (PAL)",
+      "price": "120.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11037522950-lot-11-nintendo-gamecube-games-pal-waardevol-pal",
+      "components": [
+        {
+          "label": "Harry Potter en de Geheime Kamer",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Harry Potter en de Gekeerde Steen",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Party 4",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Party 5",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Spyro: A Hero's Tail",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Spyro: Enter the Dragonfly",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario Strikers",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Monkey Ball",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "WarioWare, Inc.: Mega Party Games!",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Harry Potter en de Geheime Kamer",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Harry Potter en de Gekeerde Steen",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Party 4",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Party 5",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Spyro: A Hero's Tail",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Spyro: Enter the Dragonfly",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Mario Strikers",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Monkey Ball",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "WarioWare, Inc.: Mega Party Games!",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 9,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 120,
+        "signals": {
+          "totalUnits": 9,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 13.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.075
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 120,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "3d4a7fa2114e54e3b32c359838dfa5d0da5cee32e5bf50803abcc167511262cc"
+    }
+  ]
+}

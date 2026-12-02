@@ -1,0 +1,604 @@
+{
+  "meta": {
+    "generatedAt": "2026-09-17T09:43:31.421Z",
+    "valuationReportPolicyVersion": "cexMatcher:m21|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
+    "valuationReportPolicyComponents": {
+      "cexMatcher": "m21",
+      "bundleParser": "v5",
+      "pricechartingMatcher": "pc3-local-first",
+      "pricechartingLocalMatcher": "pc-local-7",
+      "valuation": "v6",
+      "dealScore": "v4"
+    },
+    "searchApi": "https://search.webuy.io/1/indexes/*/queries",
+    "searchIndex": "prod_cex_pt",
+    "matcherVersion": "m21",
+    "listingCount": 1,
+    "queryCount": 0,
+    "newRequestCount": 0,
+    "cacheHitCount": 0,
+    "errorCount": 0,
+    "maxNewQueries": 8,
+    "cacheTtlHours": 24,
+    "queueSelection": {
+      "eligibleCount": 0,
+      "selectedCount": 0,
+      "currentRunPriorityEligible": 0,
+      "currentRunPrioritySelected": 0,
+      "currentRunPriorityDeferred": 0,
+      "neverAttemptedSelected": 0,
+      "olderNeverAttemptedSelected": 0,
+      "retrySelectedTotal": 0,
+      "retrySelectedShare": 0,
+      "byRetryState": {},
+      "bySource": {},
+      "deferredByQueueCapacity": 0,
+      "pricechartingRetryEligible": 0,
+      "pricechartingRetrySelected": 0,
+      "pricechartingRetryReservedCapacity": 0,
+      "pricechartingRetryReservedSelected": 0,
+      "pricechartingRetryOverflowSelected": 0,
+      "pricechartingRetryDeferredBySchedulingCap": 0,
+      "nonBundleTargetRepairs": 0,
+      "cexHttpRequestsByRetryState": {},
+      "pricechartingHttpRequestsByQueueWork": {
+        "new": 0,
+        "retry": 0
+      },
+      "zeroExternalAttemptBudgetDeferrals": 0
+    },
+    "marketplacePricecharting": {
+      "matcherVersion": "pc3-local-first",
+      "mode": "local-first-readonly-legacy-cache-fallback",
+      "configuredBudget": 0,
+      "httpAttempts": 0,
+      "candidateCount": 0,
+      "localCatalogSkips": 0,
+      "cacheHits": 0,
+      "freshCacheHits": 0,
+      "staleValuesUsed": 0,
+      "staleRefreshAttempts": 0,
+      "canonicalDirectFastPathHits": 0,
+      "lowOpportunitySkips": 0,
+      "dealDetectionNecessary": 0,
+      "httpAttemptsSaved": 0,
+      "cacheSkips": 0,
+      "unsupportedSkips": 0,
+      "successfulFills": 0,
+      "completedNegatives": 0,
+      "completedErrors": 0,
+      "deferredByBudget": 0,
+      "legacyErrorsIgnored": 0,
+      "stopReason": "network-refresh-retired",
+      "httpAttemptsByQueueWork": {
+        "new": 0,
+        "retry": 0
+      }
+    }
+  },
+  "items": [
+    {
+      "source": "olx",
+      "id": "IDJ8XqQ",
+      "url": "https://www.olx.pt/d/anuncio/consola-sega-mega-drive-ii-IDJ8XqQ.html",
+      "title": "Consola Sega Mega Drive II Paredes",
+      "description": "",
+      "platform": "Mega Drive",
+      "price": 80,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "dealType": "Console lead",
+        "confidence": "title",
+        "score": null,
+        "verdict": "SERP title-only valuation eligible",
+        "reasons": [
+          "Fresh evidence: title-platform"
+        ],
+        "warnings": [
+          "Indexed title/price only; no direct OLX detail, description or image evidence is available."
+        ]
+      },
+      "bundleParse": null,
+      "queueKey": "olx:IDJ8XqQ",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Consola Sega Mega Drive II Paredes",
+          "platform": "Mega Drive",
+          "expectedProductKind": "hardware",
+          "quantity": 1,
+          "fetchedAt": "2026-09-15T06:38:35.882Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "SSEGMEGG2001",
+            "boxName": "Sega Mega Game II, Caixa (Consola)",
+            "categoryName": "Mega Drive Consolas",
+            "sellPrice": 120,
+            "cashPrice": 75,
+            "exchangePrice": 87,
+            "availability": [],
+            "stores": [],
+            "score": 110,
+            "titleScore": 0.8,
+            "platformMatch": true,
+            "productKind": "hardware",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=SSEGMEGG2001"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SSEGMEGG2002",
+              "boxName": "Sega Mega Game II, Sem Caixa (Consola)",
+              "categoryName": "Mega Drive Consolas",
+              "sellPrice": 80,
+              "cashPrice": 44,
+              "exchangePrice": 54,
+              "availability": [],
+              "stores": [],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGMEGG2002"
+            },
+            {
+              "boxId": "SSEGMD2002",
+              "boxName": "Sega Mega Drive II (Sem Jogo), Sem Caixa",
+              "categoryName": "Mega Drive Consolas",
+              "sellPrice": 85,
+              "cashPrice": 38,
+              "exchangePrice": 49,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Maia Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Coimbra"
+              ],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": true
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGMD2002"
+            },
+            {
+              "boxId": "SSEGMD2001",
+              "boxName": "Sega Mega Drive II (Sem Jogo), Caixa",
+              "categoryName": "Mega Drive Consolas",
+              "sellPrice": 120,
+              "cashPrice": 75,
+              "exchangePrice": 87,
+              "availability": [],
+              "stores": [],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": true
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGMD2001"
+            },
+            {
+              "boxId": "SSEGMEGG2003",
+              "boxName": "Sega Mega Game II, Descontada (Consola)",
+              "categoryName": "Mega Drive Consolas",
+              "sellPrice": 70,
+              "cashPrice": 38,
+              "exchangePrice": 47,
+              "availability": [],
+              "stores": [],
+              "score": 102.7,
+              "titleScore": 0.727,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGMEGG2003"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 120,
+      "cexCashTotal": 75,
+      "cexVoucherTotal": 87,
+      "cexBaselineSellTotal": 120,
+      "cexDiscountPct": 33.3,
+      "cexBaselineDiscountPct": 33.3,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 80,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.86573
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-09-04T22:23:23Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Mega Drive",
+              "queryTitle": "Consola Sega Mega Drive II Paredes",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": 120,
+          "cashTotal": 75,
+          "voucherTotal": 87,
+          "identitySellTotal": 120,
+          "identityCashTotal": 75,
+          "identityVoucherTotal": 87
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 1,
+          "cexConditionCompatibleCount": 1,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": true,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "other",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Consola Sega Mega Drive II Paredes",
+              "platform": "Mega Drive",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": 120,
+        "conservativeReferenceSource": "CeX sell",
+        "marketValue": {
+          "referenceEur": 120,
+          "source": "CeX sell",
+          "askSpreadEur": 40,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "full-high-confidence",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 1,
+          "fullCompatibleCoverage": true,
+          "allHighConfidence": true,
+          "cashEur": 75,
+          "voucherEur": 87,
+          "cashSpreadEur": -5,
+          "voucherSpreadEur": 7,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": true,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": true
+        }
+      },
+      "dealScore": {
+        "score": 28,
+        "class": "Pass",
+        "askReferenceRatio": 0.6667,
+        "absoluteSpreadEur": 40,
+        "components": {
+          "economics": 22,
+          "identification": 0,
+          "valuationCoverage": 7,
+          "cexMatchConfidence": 3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 0,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "Ask is 66.7% of the conservative reference (40.00 EUR spread).",
+          "other supported target priority contributes 0 points.",
+          "Identification confidence: unknown.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "Condition is inferred as Unknown and receives less trust.",
+          "Games-only buyer profile suppresses ordinary console hardware."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "console",
+          "specialHardware": false,
+          "allowAlert": false,
+          "reason": "ordinary-console-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": true,
+          "realizableReference": true,
+          "identificationConfidence": "unknown",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "other supported target",
+          "inferredCondition": "Unknown",
+          "mediaType": "other",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "1/1",
+          "cexIdentityMatchCoverage": "1/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": true,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "console",
+          "buyerProfileAllowsAlert": false
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    }
+  ],
+  "errors": [],
+  "generationId": "0710fd3a-da3e-4150-bcdf-dce69b092a83"
+}

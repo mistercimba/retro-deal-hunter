@@ -1,0 +1,47 @@
+name: Discord Shadow Canary Tests
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  deterministic-canary-contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Check and run deterministic Discord canary tests
+        run: |
+          node --check scripts/discord-shadow-canary.mjs
+          node --check scripts/render-discord-shadow-payload.mjs
+          node --check scripts/test-discord-shadow-payload.mjs
+          node --check scripts/test-discord-shadow-canary.mjs
+          node --check scripts/prepare-discord-shadow-intents.mjs
+          node --check scripts/test-discord-shadow-intents.mjs
+          node --check scripts/test-discord-shadow-current-shortlist.mjs
+          node --check scripts/test-discord-shadow-manual-nosend-contract.mjs
+          node --check scripts/discord-shadow-alert-flow.mjs
+          node --check scripts/test-discord-shadow-alert-flow.mjs
+          node scripts/test-discord-shadow-alert-flow.mjs
+          node scripts/test-discord-shadow-canary.mjs
+          node scripts/test-discord-shadow-payload.mjs
+          node scripts/test-discord-shadow-intents.mjs
+          node scripts/test-discord-shadow-current-shortlist.mjs
+          node scripts/test-discord-shadow-manual-nosend-contract.mjs
+          node --check scripts/discord-natural-alerts.mjs
+          node --check scripts/test-discord-natural-alerts.mjs
+          node scripts/test-discord-natural-alerts.mjs
+          node --check scripts/discord-synthetic-canary.mjs
+          node --check scripts/test-discord-synthetic-canary.mjs
+          node scripts/test-discord-synthetic-canary.mjs

@@ -1,0 +1,118 @@
+{
+  "provenance": {
+    "producerRun": "37215092636",
+    "publicationCommit": "5544d03a508205a5c3475b6c5f3f8ae9b7dd6536",
+    "cacheBlob": "54e710779aa422955692ffd1724dc0bd3082c32b",
+    "projection": "Exact visual context and matching cache entry; listing ID/URL and unrelated fields omitted."
+  },
+  "detail": {
+    "title": "Lego super heróis lote 1 +2 - switch",
+    "description": "Em estado perfeito Envio por correio ou entrego em mão na zona de Coimbra. . Veja mais jogos do seu interesse no meu perfil para possíveis lotes.",
+    "price": 30,
+    "listingEvidence": {
+      "schemaVersion": 5,
+      "advertisedTitle": "Lego super heróis lote 1 +2 - switch",
+      "advertisedPlatform": "Switch",
+      "advertisedPrice": 30,
+      "currency": "EUR",
+      "description": "Em estado perfeito Envio por correio ou entrego em mão na zona de Coimbra. . Veja mais jogos do seu interesse no meu perfil para possíveis lotes.",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/86wj8h9rnz602-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gpgp9oilg10b3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/r508s518rj9p3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/y2st9mo7qfxm1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/86wj8h9rnz602-PT/image;s=1200x0;r=90"
+      ],
+      "textEvidence": {
+        "bundle": true,
+        "perItemPrice": null,
+        "materialFromPhotos": false,
+        "statedCount": null,
+        "soldSignal": false,
+        "exclusionSignal": false,
+        "positiveVisualInclusion": false,
+        "exclusions": []
+      },
+      "visualEvidence": [],
+      "visualTitle": null,
+      "visualPlatform": null,
+      "visualEdition": null,
+      "visualRegion": null,
+      "visualConfidence": null,
+      "identityStatus": "unresolved",
+      "identityReasons": [],
+      "identity": {
+        "policyVersion": "identity-v1",
+        "advertisedTitle": "Lego super heróis lote 1 +2 - switch",
+        "advertisedPlatform": "Switch",
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "status": "unresolved",
+        "reasons": []
+      },
+      "conflicts": [],
+      "confidence": "text-only",
+      "visualEvidenceStatus": "deferred",
+      "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+    }
+  },
+  "cache": {
+    "version": 1,
+    "entries": {
+      "0038fd7cb00d2dada0ec30dd503bf3b149cfcc4572ebcf996e87dcfb428be19e": {
+        "createdAt": "2026-09-27T11:36:48.554Z",
+        "model": "gemini-3.5-flash-lite",
+        "findings": [
+          {
+            "type": "game",
+            "label": "Lego Marvel Super Heroes",
+            "platform": "Nintendo Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": null,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego Marvel Super Heroes 2",
+            "platform": "Nintendo Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": null,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Lego Super Heroes Lot of 2 Switch Games",
+            "platform": "Nintendo Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ]
+      }
+    }
+  }
+}

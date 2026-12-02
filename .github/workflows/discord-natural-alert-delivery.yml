@@ -1,0 +1,130 @@
+name: Discord Natural Alert Delivery
+
+on:
+  workflow_run:
+    workflows:
+      - OLX Retro Search
+      - Vinted Retro Search
+    types:
+      - completed
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  deliver-one-current-alert:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_branch == 'main'
+    # Shared with shortlist publishers; held across checkout, qualification, POST and outcome commit.
+    concurrency:
+      group: cex-shared-state
+      cancel-in-progress: false
+      queue: max
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    environment:
+      name: discord-shadow-canary
+    steps:
+      - name: Check out the published main state
+        uses: actions/checkout@v5
+        # Shallow, blob-less, sparse checkout: the sender only needs scripts/, data/ and
+        # config/. Full history plus the Collection covers took ~2 of the 3 allowed minutes
+        # and cancelled most runs before qualification.
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            data
+            config
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Qualify exact natural producer output and select one new intent
+        id: qualify
+        env:
+          EVENT_PATH: ${{ github.event_path }}
+          TEMP_DIR: ${{ runner.temp }}
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          node scripts/discord-natural-alerts.mjs qualify
+          "$EVENT_PATH" data/deal-shortlist.json "$GITHUB_WORKSPACE"
+          "$TEMP_DIR/discord-natural-qualification.json"
+
+      - name: Prepare one-shot dedupe claim before sending
+        if: steps.qualify.outputs.has_candidate == 'true'
+        env:
+          TEMP_DIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "discord-natural-alert-${GITHUB_RUN_ID}" origin/main
+          node scripts/discord-natural-alerts.mjs reserve \
+            "$TEMP_DIR/discord-natural-qualification.json" \
+            data/discord-delivery-state.json
+          push_delivery_state() {
+            git add data/discord-delivery-state.json
+            git diff --cached --quiet && return 0
+            git commit -m "Record Discord natural alert delivery state"
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then return 0; fi
+            done
+            echo "Could not publish Discord dedupe claim; refusing to send."
+            return 1
+          }
+          push_delivery_state
+
+      - name: Send one allowlisted listing alert
+        id: send
+        if: steps.qualify.outputs.has_candidate == 'true'
+        env:
+          TEMP_DIR: ${{ runner.temp }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_REF: ${{ github.ref }}
+          GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+          DISCORD_NATURAL_ALERT_ENVIRONMENT: discord-shadow-canary
+          DISCORD_NATURAL_ALERT_CONFIRMATION: AUTHORIZE_DISCORD_NATURAL_ALERT
+          DISCORD_SHADOW_WEBHOOK_URL: ${{ secrets.DISCORD_SHADOW_WEBHOOK_URL }}
+        run: >-
+          node scripts/discord-natural-alerts.mjs send
+          "$TEMP_DIR/discord-natural-qualification.json"
+          "$TEMP_DIR/discord-natural-send-result.json"
+
+      - name: Persist outcome and acknowledge only an HTTP 2xx
+        if: always() && steps.qualify.outputs.has_candidate == 'true' && steps.send.outcome == 'success'
+        env:
+          TEMP_DIR: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          node scripts/discord-natural-alerts.mjs finish \
+            "$TEMP_DIR/discord-natural-qualification.json" \
+            "$TEMP_DIR/discord-natural-send-result.json" \
+            data/discord-delivery-state.json
+          git add data/discord-delivery-state.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Acknowledge Discord natural alert outcome"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          echo "Could not publish Discord delivery outcome. The existing one-shot claim prevents a duplicate send."
+          exit 1
+
+      - name: Record aggregate delivery result
+        if: always() && steps.qualify.outcome == 'success'
+        env:
+          TEMP_DIR: ${{ runner.temp }}
+        run: >-
+          node scripts/discord-natural-alerts.mjs summary
+          "$TEMP_DIR/discord-natural-qualification.json"
+          "$TEMP_DIR/discord-natural-send-result.json"

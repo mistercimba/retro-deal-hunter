@@ -1,0 +1,104 @@
+name: Discord Shadow Canary
+
+on:
+  workflow_dispatch:
+    inputs:
+      send_enabled:
+        description: 'Must remain false until separate dated real-send approval'
+        required: true
+        type: boolean
+        default: false
+      send_confirmation:
+        description: 'Keep NO_SEND unless a separate real-send approval exists'
+        required: true
+        type: choice
+        options:
+          - NO_SEND
+          - AUTHORIZE_DISCORD_SHADOW_SEND
+        default: NO_SEND
+
+permissions:
+  actions: read
+
+jobs:
+  verify-environment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      verified: ${{ steps.verify.outputs.verified }}
+    steps:
+      - name: Require the protected main ref
+        env:
+          EXPECTED_REF: refs/heads/main
+        run: |
+          if [ "$GITHUB_REF" != "$EXPECTED_REF" ]; then
+            echo "Discord shadow canary requires the protected main ref."
+            exit 1
+          fi
+
+      - name: Verify the pre-existing Environment before binding it
+        id: verify
+        env:
+          GH_TOKEN: ${{ github.token }}
+          API_URL: ${{ github.api_url }}
+          REPOSITORY: ${{ github.repository }}
+          ENVIRONMENT_NAME: discord-shadow-canary
+        run: |
+          status=$(curl --silent --show-error --output /dev/null --write-out '%{http_code}' \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H 'Accept: application/vnd.github+json' \
+            "$API_URL/repos/$REPOSITORY/environments/$ENVIRONMENT_NAME")
+          if [ "$status" != 200 ]; then
+            echo "Required Discord shadow Environment is unavailable; refusing to continue."
+            exit 1
+          fi
+          echo "verified=true" >> "$GITHUB_OUTPUT"
+
+  canary:
+    needs: verify-environment
+    if: needs.verify-environment.outputs.verified == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    environment:
+      name: discord-shadow-canary
+    permissions:
+      contents: read
+    outputs:
+      intents_path: ${{ steps.shadow.outputs.intents_path }}
+      intents_count: ${{ steps.shadow.outputs.intents_count }}
+      intents_olx: ${{ steps.shadow.outputs.source_olx }}
+      intents_vinted: ${{ steps.shadow.outputs.source_vinted }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Prepare final eligible intents without sending
+        id: prepare
+        env:
+          INPUT_PATH: data/deal-shortlist.json
+          OUTPUT_PATH: ${{ runner.temp }}/discord-shadow-intents.json
+        run: node scripts/prepare-discord-shadow-intents.mjs "$INPUT_PATH" "$OUTPUT_PATH"
+
+      - name: Build bounded redacted alert intents without sending
+        id: shadow
+        env:
+          INPUT_PATH: ${{ steps.prepare.outputs.intents_path }}
+          OUTPUT_PATH: ${{ runner.temp }}/discord-shadow-alert-flow.json
+        run: node scripts/discord-shadow-alert-flow.mjs "$INPUT_PATH" "$OUTPUT_PATH"
+
+      - name: Render allowlisted Discord payload in runner temp
+        id: payload
+        env:
+          INPUT_PATH: ${{ runner.temp }}/discord-shadow-alert-flow.json
+        run: node scripts/render-discord-shadow-payload.mjs "$INPUT_PATH"
+
+      - name: Deliver bounded alerts to the private test destination
+        if: inputs.send_enabled == true && inputs.send_confirmation == 'AUTHORIZE_DISCORD_SHADOW_SEND' && steps.payload.outputs.intent_count != '0'
+        env:
+          DISCORD_SHADOW_CANARY_ENVIRONMENT: discord-shadow-canary
+          GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+          DISCORD_SHADOW_WEBHOOK_URL: ${{ secrets.DISCORD_SHADOW_WEBHOOK_URL }}
+          DISCORD_SHADOW_SEND_ENABLED: ${{ inputs.send_enabled }}
+          DISCORD_SHADOW_SEND_CONFIRMATION: ${{ inputs.send_confirmation }}
+          DISCORD_SHADOW_INTENTS_JSON: ${{ steps.payload.outputs.intents_json }}
+        run: node scripts/discord-shadow-canary.mjs

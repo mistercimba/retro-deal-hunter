@@ -1,0 +1,111 @@
+name: PriceCharting Targeted Refresh
+
+on:
+  workflow_dispatch:
+    inputs:
+      platform:
+        description: PAL platform
+        required: true
+        type: choice
+        options:
+          - PS1
+          - PS2
+          - NES
+          - SNES
+          - N64
+          - GameCube
+          - Wii
+          - Wii U
+          - Switch
+          - Game Boy
+          - GBC
+          - GBA
+          - DS
+          - 3DS
+      title:
+        description: Game title to repair in the local PAL catalog
+        required: true
+        type: string
+      max_requests:
+        description: Maximum PriceCharting HTTP requests for this one product
+        required: true
+        default: '4'
+        type: choice
+        options:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+      force:
+        description: Refresh even when the product already resolves locally
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pricecharting-targeted-refresh
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Sync to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          echo "PRICECHARTING_TARGETED_PUBLISH_BASIS_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          echo "Running targeted PriceCharting refresh from $(git rev-parse --short HEAD)"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Validate targeted refresh
+        run: |
+          node --check scripts/pricecharting-pal-supplement.mjs
+          node --check scripts/pricecharting-targeted-refresh.mjs
+          node --check scripts/refresh-pricecharting-product.mjs
+          node --check scripts/publish-basis-guard.mjs
+          node --check scripts/test-pricecharting-pal-supplement.mjs
+          node scripts/test-pricecharting-pal-supplement.mjs
+          node --check scripts/test-pricecharting-targeted-refresh.mjs
+          node scripts/test-pricecharting-targeted-refresh.mjs
+
+      - name: Refresh one PAL product
+        env:
+          PC_PLATFORM: ${{ inputs.platform }}
+          PC_TITLE: ${{ inputs.title }}
+          PC_MAX_REQUESTS: ${{ inputs.max_requests }}
+          PC_FORCE: ${{ inputs.force }}
+        run: |
+          args=("$PC_PLATFORM" "$PC_TITLE" "--max-requests=$PC_MAX_REQUESTS" "--delay-ms=1200")
+          if [ "$PC_FORCE" = "true" ]; then args+=("--force"); fi
+          node scripts/refresh-pricecharting-product.mjs "${args[@]}"
+
+      - name: Commit supplement repair
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reference/pricecharting-pal-supplement.json
+
+          if git diff --cached --quiet; then
+            echo "No PriceCharting supplement change to commit."
+            exit 0
+          fi
+
+          git commit -m "Repair PriceCharting PAL supplement"
+          git fetch origin main
+          PUBLISH_BASIS_PROFILE=pricecharting-targeted node scripts/publish-basis-guard.mjs "$PRICECHARTING_TARGETED_PUBLISH_BASIS_SHA" origin/main
+          git rebase origin/main
+          git push origin HEAD:main

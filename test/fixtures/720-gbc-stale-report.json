@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "generatedAt": "2026-08-01T00:00:00.000Z",
+    "valuationReportPolicyVersion": "cexMatcher:m3|pricechartingMatcher:pc1|valuation:v0|dealScore:v0"
+  },
+  "items": [
+    {
+      "source": "olx",
+      "id": "720-gbc-regression",
+      "title": "720º - Game Boy Color",
+      "platform": "GBC",
+      "price": 5,
+      "lookups": [{ "query": "720º", "platform": "GBC", "confidence": "high", "match": { "boxName": "Game Boy Color Console", "sellPrice": 80 } }],
+      "valuation": { "askPrice": 5, "conservativeReferenceEur": 80 },
+      "dealScore": { "class": "🔥 GRANDA BLAST", "score": 91 }
+    }
+  ]
+}

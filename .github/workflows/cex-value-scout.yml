@@ -1,0 +1,101 @@
+name: CeX Value Scout
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '40 1,5,9,13,17,21 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cex-value-scout
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  scout:
+    concurrency:
+      group: cex-shared-state
+      cancel-in-progress: false
+      queue: max
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Sync to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          echo "CEX_SCOUT_PUBLISH_BASIS_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          echo "Running CeX value scout from $(git rev-parse --short HEAD)"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Preflight production entrypoints
+        run: |
+          node --check scripts/publish-basis-guard.mjs
+          node --check scripts/cex-value-scout.mjs
+          node --check scripts/cex-search-client.mjs
+          node --check scripts/cex-lookup-index.mjs
+          node --check scripts/cex-value-scout-local.mjs
+          node --check scripts/cex-value-scout-filter.mjs
+          node --check scripts/cex-value-scout-pagination.mjs
+          node --check scripts/cex-variant-signals.mjs
+          node --check scripts/cex-catalog-events.mjs
+          node --check scripts/pricecharting-local-miss-report-cache.mjs
+          node --check scripts/report-pricecharting-local-misses.mjs
+          node --check scripts/report-cex-catalog-events.mjs
+          node --check scripts/report-cex-store-stock.mjs
+          node --check scripts/catalog-observability.mjs
+
+      - name: Scan CeX Portugal against local PAL catalog
+        env:
+          CEX_SCOUT_HITS_PER_PAGE: '100'
+          CEX_SCOUT_DELAY_MS: '100'
+          CEX_SCOUT_MIN_PRICE: '1'
+        run: |
+          npm run scout:cex
+          node scripts/report-pricecharting-local-misses.mjs
+          node scripts/report-cex-catalog-events.mjs
+          node scripts/report-cex-store-stock.mjs
+          node scripts/catalog-observability.mjs
+
+      - name: Commit scout results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cex-value-scout.json data/cex-value-scout.md data/cex-value-cache.json data/reference/cex-pt-catalog.json data/reference/cex-lookup data/pricecharting-local-miss-report.json data/pricecharting-local-miss-report.md data/cex-event-state.json data/cex-catalog-events.json data/cex-catalog-events.md data/cex-store-index.json data/cex-single-store-stock.json data/cex-stores data/catalog-observability-state.json data/catalog-health-report.json data/catalog-health-report.md 2>/dev/null || true
+
+          if git diff --cached --quiet; then
+            echo "No CeX value scout changes to commit."
+            exit 0
+          fi
+
+          git commit -m "Update CeX value scout"
+
+          if ! git diff --quiet || ! git diff --cached --quiet; then
+            echo "::error::Unexpected tracked changes remain after committing CeX scout outputs."
+            git status --short
+            exit 1
+          fi
+
+          git fetch origin main
+          PUBLISH_BASIS_PROFILE=cex-scout node scripts/publish-basis-guard.mjs "$CEX_SCOUT_PUBLISH_BASIS_SHA" origin/main
+          git rebase origin/main
+
+          if ! git push origin HEAD:main; then
+            git fetch origin main
+            if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
+              echo "CeX scout output already published by an equivalent concurrent run."
+              exit 0
+            fi
+            echo "::error::CeX scout push failed and origin/main does not equal the generated commit."
+            exit 1
+          fi

@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "generatedAt": "2026-09-15T12:05:36.270Z",
+  "status": "partial-window",
+  "exactRecallPercent": null,
+  "exactRecallUnavailableReason": "Direct OLX discovery is unavailable, so there is no legitimate contemporaneous listing-level ground truth. Historical direct discovery and current SERP recovery have materially different query breadth and filtering.",
+  "comparison": {
+    "windowDays": 7,
+    "observedSerpWindowHours": 89.76,
+    "maturity": "partial-window",
+    "currentSerpUniqueSafeListings": 32,
+    "currentSerpUniqueSafeListingsPerDayDirectional": 8.56,
+    "historicalDirectUniqueFirstSeen": 1325,
+    "historicalDirectUniqueFirstSeenPerDay": 189.29,
+    "directionalNewListingRateRatio": 0.045,
+    "warning": "Directional rate ratio is not recall: SERP rows require a recent indexed result with reliable own-price evidence, while historical direct seen-state covered the much broader 62-search direct surface."
+  },
+  "bucketCoverage": {
+    "currentSerp": {
+      "3ds": 1,
+      "bundle": 4,
+      "console-hardware": 4,
+      "ds": 1,
+      "game-boy": 1,
+      "gamecube": 3,
+      "other-targeted": 7,
+      "ps1": 4,
+      "ps2": 14,
+      "sega": 1,
+      "wii": 1,
+      "zelda": 2
+    },
+    "historicalDirect": {
+      "3ds": 60,
+      "bundle": 73,
+      "console-hardware": 28,
+      "ds": 114,
+      "game-boy": 33,
+      "gamecube": 17,
+      "gba": 6,
+      "gbc": 3,
+      "n64": 3,
+      "nes": 22,
+      "other-targeted": 381,
+      "ps1": 66,
+      "ps2": 370,
+      "sega": 101,
+      "snes": 12,
+      "wii": 146,
+      "wii-u": 4,
+      "zelda": 22
+    }
+  },
+  "providerAgeAtFirstObservationMinutes": {
+    "count": 32,
+    "p50": 7200,
+    "p95": 10080,
+    "max": 10080,
+    "note": "This is provider-reported listing age when first observed by the recovery lane. Relative Google snippets are rounded and therefore approximate; absolute dates have day-level precision."
+  },
+  "recoveryRuns": {
+    "count": 62,
+    "totals": {
+      "providerRequests": 186,
+      "successfulRequests": 185,
+      "errorCount": 1,
+      "safeCards": 318,
+      "duplicateAppearancesAcrossQueries": 0,
+      "firstObservedThisRun": 32,
+      "evidenceBackedCandidates": 142,
+      "evidenceRejected": 88,
+      "feedNew": 13,
+      "globallyNotifiable": 9
+    },
+    "queryFamilies": [
+      {
+        "label": "SERP handheld Sega Wii",
+        "runs": 62,
+        "resultAppearances": 49,
+        "errors": 1
+      },
+      {
+        "label": "SERP Nintendo retro",
+        "runs": 62,
+        "resultAppearances": 198,
+        "errors": 0
+      },
+      {
+        "label": "SERP PlayStation retro",
+        "runs": 62,
+        "resultAppearances": 71,
+        "errors": 0
+      }
+    ]
+  },
+  "historicalDirectProfile": {
+    "sampleRuns": 3,
+    "runs": [
+      {
+        "commit": "337bc19d7fd04d3cbbab7f290d94aa0dafd8cb12",
+        "generatedAt": "2026-09-10T21:28:30.597Z",
+        "searchCount": 62,
+        "searchRequests": 100,
+        "directLinksFound": 2147,
+        "eligible": 234,
+        "newOrReevaluatedCandidates": 13,
+        "detailAttempts": 90,
+        "detailSuccesses": 90
+      },
+      {
+        "commit": "e2c6ea0ec5e9673dd4d8898f29f34fe8f653dda2",
+        "generatedAt": "2026-09-11T05:28:04.823Z",
+        "searchCount": 62,
+        "searchRequests": 100,
+        "directLinksFound": 2164,
+        "eligible": 38,
+        "newOrReevaluatedCandidates": 5,
+        "detailAttempts": 90,
+        "detailSuccesses": 90
+      },
+      {
+        "commit": "d4bcb883cfaee077bc42859a4bf249583903155b",
+        "generatedAt": "2026-09-11T07:28:22.410Z",
+        "searchCount": 62,
+        "searchRequests": 100,
+        "directLinksFound": 2164,
+        "eligible": 114,
+        "newOrReevaluatedCandidates": 4,
+        "detailAttempts": 90,
+        "detailSuccesses": 90
+      }
+    ],
+    "averages": {
+      "searchCount": 62,
+      "searchRequests": 100,
+      "directLinksFound": 2158.33,
+      "eligible": 128.67,
+      "newOrReevaluatedCandidates": 7.33,
+      "detailAttempts": 90,
+      "detailSuccesses": 90
+    }
+  },
+  "downstreamTiming": null,
+  "nextEvidenceGate": "Use bucket gaps and provider-age distribution directionally; wait for a full comparison window before treating rate differences as stable."
+}

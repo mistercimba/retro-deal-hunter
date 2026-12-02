@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "directHealthyCutoff": "2026-09-11T07:28:22.410Z",
+  "comparisonWindowDays": 7,
+  "serpRetentionDays": 14,
+  "serpMaxListings": 3000,
+  "healthyRuns": [
+    {
+      "commit": "337bc19d7fd04d3cbbab7f290d94aa0dafd8cb12",
+      "generatedAt": "2026-09-10T21:28:30.597Z",
+      "searchCount": 62,
+      "searchRequests": 100,
+      "directLinksFound": 2147,
+      "eligible": 234,
+      "newOrReevaluatedCandidates": 13,
+      "detailAttempts": 90,
+      "detailSuccesses": 90
+    },
+    {
+      "commit": "e2c6ea0ec5e9673dd4d8898f29f34fe8f653dda2",
+      "generatedAt": "2026-09-11T05:28:04.823Z",
+      "searchCount": 62,
+      "searchRequests": 100,
+      "directLinksFound": 2164,
+      "eligible": 38,
+      "newOrReevaluatedCandidates": 5,
+      "detailAttempts": 90,
+      "detailSuccesses": 90
+    },
+    {
+      "commit": "d4bcb883cfaee077bc42859a4bf249583903155b",
+      "generatedAt": "2026-09-11T07:28:22.410Z",
+      "searchCount": 62,
+      "searchRequests": 100,
+      "directLinksFound": 2164,
+      "eligible": 114,
+      "newOrReevaluatedCandidates": 4,
+      "detailAttempts": 90,
+      "detailSuccesses": 90
+    }
+  ],
+  "notes": [
+    "The direct baseline is historical profile evidence, not contemporaneous ground truth for SERP recall.",
+    "OLX direct discovery used 62 configured searches and a 100-request budget; SERP recovery uses three bounded indexed searches every 30 minutes, so raw result volumes are not directly comparable.",
+    "Exact listing-level recall must remain null while direct OLX discovery is unavailable unless another legitimate contemporaneous ground-truth source is added."
+  ]
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "name": "multiline whole lot",
+    "description": "Lote completo, preço pelo lote\n- Zelda: Wind Waker / Limited Edition\n- Luigi's Mansion\nPortes a cargo do comprador",
+    "mode": "whole-lot",
+    "format": "newline",
+    "titles": [
+      "Zelda: Wind Waker / Limited Edition",
+      "Luigi's Mansion"
+    ],
+    "title": "Lote completo de jogos",
+    "effectiveListingPrice": 50,
+    "marketplace": "olx"
+  },
+  {
+    "name": "semicolon lot",
+    "description": "Vendo tudo: Silent Hill 2; 2x Resident Evil 4 Steelbook; envio por CTT",
+    "mode": "whole-lot",
+    "format": "semicolon",
+    "titles": [
+      "Silent Hill 2",
+      "Resident Evil 4 Steelbook"
+    ],
+    "title": "Bundle Silent Hill e Resident Evil",
+    "effectiveListingPrice": 60,
+    "marketplace": "olx"
+  },
+  {
+    "name": "per-item catalogue",
+    "description": "Preços individuais, vendo separado:\n1. Mario Kart 8 - €20 cada\n2. Zelda BOTW - €30 cada\nPagamento por MB Way",
+    "mode": "per-item",
+    "format": "numbered-list",
+    "titles": [
+      "Mario Kart 8",
+      "Zelda BOTW"
+    ],
+    "title": "Jogos PS4 à unidade",
+    "effectiveListingPrice": 20,
+    "marketplace": "olx"
+  },
+  {
+    "name": "all for price bullets",
+    "description": "All for €45 • Metroid Prime • Pikmin 2 / Player's Choice",
+    "mode": "whole-lot",
+    "format": "bullet",
+    "titles": [
+      "Metroid Prime",
+      "Pikmin 2 / Player's Choice"
+    ],
+    "title": "Bundle GameCube",
+    "effectiveListingPrice": 45,
+    "marketplace": "olx"
+  },
+  {
+    "name": "clear delimiter ignores logistics",
+    "description": "Includes: Halo 2 + Fable / Classics + Forza Motorsport\nShipping: €5\nPayment: cash",
+    "mode": "unknown",
+    "format": "clear-delimiter",
+    "titles": [
+      "Halo 2",
+      "Fable / Classics",
+      "Forza Motorsport"
+    ],
+    "title": "Jogos Xbox incluídos",
+    "effectiveListingPrice": 35,
+    "marketplace": "olx"
+  },
+  {
+    "name": "title-led seven-game PS2 lot",
+    "title": "Lote de 7 jogos originais PS2",
+    "description": "• Gran Turismo 4\n• Tekken 5\n• God of War\n• Ratchet & Clank 3\n• Jak 3\n• Metal Gear Solid 3\n• Final Fantasy X",
+    "effectiveListingPrice": 55,
+    "marketplace": "olx",
+    "mode": "whole-lot",
+    "format": "bullet",
+    "titles": [
+      "Gran Turismo 4",
+      "Tekken 5",
+      "God of War",
+      "Ratchet & Clank 3",
+      "Jak 3",
+      "Metal Gear Solid 3",
+      "Final Fantasy X"
+    ]
+  },
+  {
+    "name": "seller catalogue with individual prices",
+    "title": "Jogos PS2 disponíveis",
+    "description": "Lista de preços:\n• Gran Turismo 4 - €8\n• Tekken 5 - €12\n• God of War - €15",
+    "effectiveListingPrice": 8,
+    "marketplace": "vinted",
+    "mode": "per-item",
+    "format": "bullet",
+    "titles": [
+      "Gran Turismo 4",
+      "Tekken 5",
+      "God of War"
+    ]
+  },
+  {
+    "name": "partly sold lot",
+    "title": "Lote de 3 jogos PS2",
+    "description": "• Gran Turismo 4\n• Tekken 5 - vendido\n• God of War",
+    "effectiveListingPrice": 25,
+    "marketplace": "olx",
+    "mode": "per-item",
+    "format": "bullet",
+    "titles": [
+      "Gran Turismo 4",
+      "Tekken 5 - vendido",
+      "God of War"
+    ]
+  },
+  {
+    "name": "mixed whole-lot and per-item contradiction",
+    "title": "Pack de 3 jogos PS2",
+    "description": "Tudo por €30, ou €12 cada:\n• Gran Turismo 4\n• Tekken 5\n• God of War",
+    "effectiveListingPrice": 30,
+    "marketplace": "vinted",
+    "mode": "per-item",
+    "format": "bullet",
+    "titles": [
+      "Gran Turismo 4",
+      "Tekken 5",
+      "God of War"
+    ]
+  }
+]
