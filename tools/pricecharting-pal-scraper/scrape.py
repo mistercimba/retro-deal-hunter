@@ -279,6 +279,10 @@ def scrape_platform(
     return games, meta
 
 
+class IncompleteCatalogError(Exception):
+    pass
+
+
 PLATFORM_ATTEMPTS = 3
 RETRY_WAIT_SECONDS = (15, 45)
 
@@ -297,8 +301,12 @@ def scrape_platform_with_retries(
     scrape = scrape or scrape_platform
     for attempt in range(1, attempts + 1):
         try:
-            return scrape(driver, platform, **kwargs)
-        except Exception as error:  # Selenium timeouts and page-load errors
+            games, meta = scrape(driver, platform, **kwargs)
+            if not meta.get("complete", True) and attempt < attempts:
+                # Lazy-load stalled (e.g. Wii 1050/1480): the build step would reject it anyway.
+                raise IncompleteCatalogError(f"loaded {meta.get('loadedRows')} of {meta.get('expectedTotal')}")
+            return games, meta
+        except Exception as error:  # Selenium timeouts, page-load errors, stalled lazy-load
             if attempt == attempts:
                 raise
             wait = RETRY_WAIT_SECONDS[min(attempt - 1, len(RETRY_WAIT_SECONDS) - 1)]
@@ -339,7 +347,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--stable-checks",
         type=int,
-        default=5,
+        default=10,
         help="Stop after this many scroll checks with no new rows.",
     )
     parser.add_argument("--max-scrolls", type=int, default=500, help="Safety cap per platform.")
