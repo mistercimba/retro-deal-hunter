@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-02T19:22:45.225Z
+Generated: 2026-12-02T20:22:53.328Z
 Detail provider: direct-browser
-New candidates received: 98
+New candidates received: 136
 Carried from previous queue: 299
-Review queue considered: 397
-Uncached candidates before retention: 397
+Review queue considered: 435
+Uncached candidates before retention: 435
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 97 (0 stale + 97 over capacity)
+Evicted by queue retention: 135 (0 stale + 135 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,13 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda Game Boy | Fourreau Pack Game Boy Zelda Tetris (non officiel) | 30.00 EUR | — | Game Boy confirmed | Fourreau Pack Game Boy Zelda Tetris (non officiel) - Fourreau Pack Game Boy Zelda Tetris non officiel Imprimé par un professionnel. Pas de VintedGo | — | [Open on Vinted](https://www.vinted.pt/items/11046205305-fourreau-pack-game-boy-zelda-tetris-non-officiel) |
+| Zelda DS | R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda | 34.50 EUR | — | DS explicit/inferred in search listing | R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda - Retrouvez les incontournables de Nintendo sur une seule carte multijeux ! 🔥 Plus de 340 jeux annoncés, dont : * Pokémon * Ma… | — | [Open on Vinted](https://www.vinted.pt/items/11033416603-r4-cartouche-nintendo-ds-dsi-3ds-340-jeux-pokemon-mario-zelda) |
 
 ## Deferred
 
-- R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -75,6 +75,7 @@ Terminal detail failures evicted: 0
 - Vend jeu Zelda II The Adventure of Link, cartouche loose NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Vend notice Zelda NES FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link - NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II : The Adventure of Link Nintendo NES – cartouche dorée + fourreau (PAL FRA) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link NES - Version originale NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +325,3 @@ Terminal detail failures evicted: 0
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes et notices Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot Console Nintendo Gamecube + 2 Manettes + 1 Carte Mémoire & 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run

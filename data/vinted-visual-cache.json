@@ -1,6 +1,146 @@
 {
   "version": 1,
   "entries": {
+    "84252ade46e70b24d3134667730fd9ade6f8234988baef26db03d277fb6a5dc8": {
+      "createdAt": "2026-12-02T20:23:31.695Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "R4 flashcard",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 3,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "console",
+          "label": "Nintendo DS Lite",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": true,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "aea05af96abeaf65f32b3631ddf4f024cf0c16b2a503e57ffa2fb0420c2b3703": {
+      "createdAt": "2026-12-02T20:23:24.049Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "e1d56579637a45731f033f79f1b95cbc65753e317243653cf4b1b7b3412ac1f9": {
+      "createdAt": "2026-12-02T20:23:17.155Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Primal",
+          "platform": "PlayStation 2",
+          "edition": "Édition Collector",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "cdc3f3a82b237e10ec74f689ada214f6dd40f0d1cf291c9757eb8c818eee286e": {
+      "createdAt": "2026-12-02T20:23:10.192Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Need for Speed Poursuite Infernale 2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "482aea61d1ab775cbba02778d8fb5faed0b50b2f60d1e4a85fe86752c194cd8c": {
+      "createdAt": "2026-12-02T20:23:04.237Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "PowerA Enhanced Wired Controller - Zelda",
+          "platform": "Nintendo Switch",
+          "edition": "Zelda",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Lot of 3 items",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 3,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "dd204b6ca69b2d88246cfc084162c43ee998e665729cc410987951a7882e77ee": {
+      "createdAt": "2026-12-02T20:22:56.052Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Zelda II: The Adventure of Link",
+          "platform": "NES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "b992de625c50332c5f1ac0d41fb3a05ca2a5dac71c5911fa9a57b263ae79e3c2": {
       "createdAt": "2026-12-02T19:23:23.613Z",
       "model": "gemini-3.5-flash-lite",
@@ -34919,5 +35059,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-02T19:23:23.613Z"
+  "updatedAt": "2026-12-02T20:23:31.695Z"
 }
