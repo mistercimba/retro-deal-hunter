@@ -1,6 +1,165 @@
 {
   "version": 1,
   "entries": {
+    "a8215f88df8af0a28340e22bb1a281438fd23afdb4732768ae36f7cd84401263": {
+      "createdAt": "2026-12-02T11:40:43.490Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Ocarina of Time",
+          "platform": "Nintendo Switch 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.5,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "18b060be67ed4ba608511ad45dd0d70732bfe7ed04a442c8ac8a53d74757c907": {
+      "createdAt": "2026-12-02T11:40:39.699Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Ocarina of Time",
+          "platform": "Nintendo Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.5,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "e0129061a4ec683c3b53e0d98c325158f57075767681c25eeb634b2504584072": {
+      "createdAt": "2026-12-02T11:40:30.217Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "PlayStation",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "console",
+          "label": "FunStation",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "2 consoles",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "c8b4cdc841af783d8db051fea1addf7d7d788a1d2bddc9e4579dcf9fadaccdbb": {
+      "createdAt": "2026-12-02T11:40:27.070Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "SEGA Mega Drive Classic Game Console (AtGames)",
+          "platform": "Mega Drive",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "SEGA Mega Drive Wired Controllers",
+          "platform": "Mega Drive",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "AV to HDMI Converter and Cables",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Bundle overview showing console, 2 controllers, power supply, AV-HDMI converter and cables",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 6,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "3636205cb3955142805a117414e25fe3121c5cd02e6ad4b2cb9766e0c45afa5a": {
       "createdAt": "2026-12-02T11:19:30.904Z",
       "model": "gemini-3.5-flash-lite",
@@ -121220,5 +121379,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-02T11:19:30.904Z"
+  "updatedAt": "2026-12-02T11:40:43.490Z"
 }

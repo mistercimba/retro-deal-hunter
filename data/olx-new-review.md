@@ -1,13 +1,13 @@
 # New OLX retro candidates
 
-Generated: 2026-12-02T11:10:56.349Z
+Generated: 2026-12-02T11:32:11.293Z
 Candidates: 4
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed; Magic means a real bulk/collection, not tiny lots or accessories.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | Mega Drive | 14 Jogos Mega Drive e Master System | 19,90 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/14-jogos-mega-drive-e-master-system-IDHZXe4.html) |
-| Bundle | Switch | [NOVO] Bundle Completo Edição Nintendo Switch OLED – Zelda: Tears of the Kingdom | 600,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/novo-bundle-completo-edio-nintendo-switch-oled-zelda-tears-of-the-kingdom-IDJGhiQ.html) |
-| Bundle | Wii | Pack acessórios nintendo Wii (base 4 comandos + volantes + conversor HDMI + capas + suporte + jogo) | 25,00 EUR (Descrição indica 17 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/pack-acessrios-nintendo-wii-base-4-comandos-volantes-conversor-hdmi-capas-suporte-jogo-IDJJ4iM.html) |
-| Single | Zelda | Zelda " The legend of breath of the wild" | 40,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-the-legend-of-breath-of-the-wild-IDJEwWM.html) |
+| Bundle | DS | 2 Jogos Nintendo Ds | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-IDHddAL.html) |
+| Bundle | 3DS | Lote Jogos Nintendo 3DS e DS Originais (Sem Caixa) | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-jogos-nintendo-3ds-e-ds-originais-sem-caixa-IDIQM1A.html) |
+| Single | Switch | Zelda Ocarina of Time - Jogo Switch 2 | 59,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-jogo-switch-2-IDJIzNk.html) |
+| Single | Switch | Zelda - jogo para Nintendo switch 2 | 60,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-jogo-para-nintendo-switch-2-IDJIKTp.html) |
