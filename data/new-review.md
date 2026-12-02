@@ -1,31 +1,32 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-02T22:22:45.582Z
+Generated: 2026-12-02T23:22:38.166Z
 Detail provider: direct-browser
-New candidates received: 96
+New candidates received: 88
 Carried from previous queue: 299
-Review queue considered: 395
-Uncached candidates before retention: 394
+Review queue considered: 387
+Uncached candidates before retention: 387
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 94 (0 stale + 94 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 87 (0 stale + 87 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes regroupées ici. Une unique cartouche. Cette compilation Zelda demeure la plus complète jamais sortie sur GBA — de la NES or… | — | [Open on Vinted](https://www.vinted.pt/items/11056966355-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
 
 ## Deferred
 
 - Nintendo Switch lite : Lot Housse Zelda Breath of the wild + 11 Gamecase — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +324,4 @@ No queued candidates have item details available yet.
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Zelda collection GameCube — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Soporte para juegos PS2 — Obvious non-game/accessory/packaging listing
+- Lote 6 Jogos Playstation 2 — remains in bounded persistent queue; detail budget exhausted for this run

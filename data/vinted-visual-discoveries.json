@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T22:23:40.487Z",
-    "sourceReviewGeneratedAt": "2026-12-02T22:22:45.582Z",
-    "sourceCandidatesGeneratedAt": "2026-12-02T22:21:30.221Z",
+    "generatedAt": "2026-12-02T23:23:18.192Z",
+    "sourceReviewGeneratedAt": "2026-12-02T23:22:38.166Z",
+    "sourceCandidatesGeneratedAt": "2026-12-02T23:21:24.789Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 95,
-    "visualInputCount": 95,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 82,
+    "visualInputCount": 83,
     "enabled": true,
-    "eligibleCount": 95,
+    "eligibleCount": 83,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 3,
-      "ps1-ps2": 82,
+      "gamecube": 5,
+      "ps1-ps2": 68,
       "bundle": 9,
       "other": 0
     },
@@ -31,8 +31,8 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 79,
+      "gamecube": 4,
+      "ps1-ps2": 65,
       "bundle": 8,
       "other": 0
     },
@@ -40,12 +40,12 @@
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 89,
+    "deferredByBudget": 77,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 2,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,26 +75,62 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11065093296",
-      "title": "Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC",
-      "price": "40.00",
+      "listingId": "11065919547",
+      "title": "Lot de 5 jeux PlayStation PS2 et PS5 – Dragon Ball Z, GTA, Devil May Cry",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11065093296-lot-2-jeux-gamecube-japonais-ntsc-j-complets-naruto-4-bleach-gc",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11065919547-lot-de-5-jeux-playstation-ps2-et-ps5-dragon-ball-z-gta-devil-may-cry",
       "components": [
         {
-          "label": "Bleach GC: Tasogare ni Mamieru Shinigami",
+          "label": "Devil May Cry",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Dragon Ball Z: Budokai 2",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Dragon Ball Z: Budokai Tenkaichi 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Grand Theft Auto: San Andreas",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -103,42 +139,80 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Bleach GC: Tasogare ni Mamieru Shinigami",
-            "platform": "GameCube",
+            "title": "Devil May Cry",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Dragon Ball Z: Budokai 2",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Dragon Ball Z: Budokai Tenkaichi 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Grand Theft Auto: San Andreas",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 4,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 70,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 40,
+          "bundleUnitPrice": 17.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
+          "identifiedValueDensity": 0.0571
         },
         "evidence": {
           "positive": {
@@ -147,367 +221,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "156525de10d96204cfc01790319c16ce4a111a4ce3a0b44db3c7dc611ce89238"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11065124002",
-      "title": "Pack de 12 Juegos para PlayStation 2 (PS2)",
-      "price": "14.50",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11065124002-pack-de-12-juegos-para-playstation-2-ps2",
-      "components": [
-        {
-          "label": "Buzz!: El Gran Reto",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Demo Disc 50",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Demo Disc 52",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 07",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 08",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NBA Live 08",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NBA Live 2003",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NBA Live 2004",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NBA Live 2005",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar La Edad de Oro del Pop Español",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar Pop Hits 40 Principales",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar R&B",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Buzz!: El Gran Reto",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Demo Disc 50",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Demo Disc 52",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 07",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 08",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NBA Live 08",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NBA Live 2003",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NBA Live 2004",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NBA Live 2005",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar La Edad de Oro del Pop Español",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar Pop Hits 40 Principales",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar R&B",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 12,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 14.5,
-        "signals": {
-          "totalUnits": 12,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1.21,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.8276
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 14.5,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -515,48 +229,108 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e4bc05cd235d7f1bfd6647a56c231e84605dd38afef7d97c23d3e4196b4f5328"
+      "visualInputFingerprint": "631c46543b3ce678b06121ac9391ae9f3e29cbad5ab24e26da1b388bc0ffff86"
     },
     {
       "source": "vinted",
-      "listingId": "11064526011",
-      "title": "Lot jeux ps2",
-      "price": "22.00",
+      "listingId": "11065963432",
+      "title": "Lot Sony PlayStation 2 Slim avec jeux et accessoires",
+      "price": "103.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11064526011-lot-jeux-ps2",
+      "url": "https://www.vinted.pt/items/11065963432-lot-sony-playstation-2-slim-avec-jeux-et-accessoires",
       "components": [
         {
-          "label": "Call of Duty 2: Big Red One",
-          "type": "game",
+          "label": "Buzz! Buzzers",
+          "type": "accessory",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Dynasty Warriors 2",
-          "type": "game",
+          "label": "Memory Card",
+          "type": "accessory",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Tekken 5",
+          "label": "PlayStation 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sony PlayStation 2 Slim",
+          "type": "console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Buzz! The Mega Quiz",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Def Jam: Fight for NY",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Ratchet & Clank 2",
           "type": "game",
           "platform": "PS2",
           "edition": "Platinum",
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Play",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -569,35 +343,91 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Call of Duty 2: Big Red One",
+            "title": "Buzz! Buzzers",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Dynasty Warriors 2",
+            "title": "Memory Card",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Tekken 5",
+            "title": "PlayStation 2 Controller",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sony PlayStation 2 Slim",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Buzz! The Mega Quiz",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Def Jam: Fight for NY",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Ratchet & Clank 2",
             "platform": "PS2",
             "edition": "Platinum",
             "completeness": "Unknown",
@@ -605,27 +435,41 @@
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Play",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 8,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 22,
+        "effectiveListingPrice": 103,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 8,
           "boxedUnits": 0,
-          "bundleUnitPrice": 7.33,
+          "bundleUnitPrice": 12.88,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1364
+          "identifiedValueDensity": 0.0777
         },
         "evidence": {
           "positive": {
@@ -634,7 +478,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 22,
+            "listingWideAskingPrice": 103,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -642,24 +486,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2ff49bbbcbc6b7f01fb130e85e1becb714f8f3d7a6037077bb60d0a278a8a6d6"
+      "visualInputFingerprint": "aa220fb2e1bade1a5e0e62fd64d7f069c0a17144048157f68d0b1101006954b3"
     },
     {
       "source": "vinted",
-      "listingId": "11065044830",
-      "title": "Tapis Dance multi console/PC + lot jeux DDR PS2 complets très bon état",
-      "price": "45.00",
+      "listingId": "10854161829",
+      "title": "Prince of Persia Les Deux Royaumes GameCube – Complet PAL FR – Ubisoft",
+      "price": "16.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11065044830-tapis-dance-multi-consolepc-lot-jeux-ddr-ps2-complets-tres-bon-etat",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/10854161829",
       "components": [
         {
-          "label": "FutureMax Active Gaming Deluxe Dance Pad V3 Multi Platform",
-          "type": "accessory",
-          "platform": null,
-          "edition": "Deluxe Dance Pad V3",
-          "region": null,
-          "confidence": 0.95,
+          "label": "Prince of Persia Les Deux Royaumes",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -672,15 +516,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "FutureMax Active Gaming Deluxe Dance Pad V3 Multi Platform",
-            "platform": null,
-            "edition": "Deluxe Dance Pad V3",
+            "title": "Prince of Persia Les Deux Royaumes",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -698,13 +541,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 45,
+        "effectiveListingPrice": 16,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 45,
+          "bundleUnitPrice": 16,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0222
+          "identifiedValueDensity": 0.0625
         },
         "evidence": {
           "positive": {
@@ -713,7 +556,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
+            "listingWideAskingPrice": 16,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -721,7 +564,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "34972dbbfcc902f12902eb2d594fef734d4ff192c5fefc15b739383cc575a961"
+      "visualInputFingerprint": "4f893068001b87c293d4ddf7cf543217d57d2b1b35ba8585e88c94f4105bf23a"
     }
   ]
 }
