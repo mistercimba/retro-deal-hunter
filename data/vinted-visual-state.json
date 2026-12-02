@@ -1,7 +1,569 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T10:37:24.757Z",
+  "updatedAt": "2026-12-02T10:50:00.438Z",
   "items": {
+    "11056723851": {
+      "fingerprint": "550f5472d9a3f63f8a1e4e11853a1ae9f3f51c368cf721fb318a92dfd0ab6fb6",
+      "analyzedAt": "2026-12-02T10:49:50.962Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "The Legend Of Zelda Breath Of the Wild Switch",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": "34.99",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/06_01873_e3kvdHTqu4VQH2boFXvQLTNH/310x430/d358012b.webp?s=34e9c9649bd314fba86b81a5d786f38119c04d42"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda: Breath of the Wild",
+        "visualPlatform": "Switch",
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "The Legend Of Zelda Breath Of the Wild Switch",
+          "advertisedPlatform": "Switch",
+          "visualTitle": "The Legend of Zelda: Breath of the Wild",
+          "visualPlatform": "Switch",
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 34.99,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 34.99,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0286
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 34.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11056698982": {
+      "fingerprint": "e9b2dbd2a2bfbab12a85525e4cbbd7e24ca8a589c0f14135c23a5bf863e1b594",
+      "analyzedAt": "2026-12-02T10:49:44.526Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot de 2 jeux Nintendo Switch",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": "18.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/06_01526_SFN5kcJg9B4AKNXG2LY27SgE/310x430/5d602ebc.webp?s=672e3a9386eee1c1d9136074f4acdeada40c61e5"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Avatar The Last Airbender: Quest for Balance",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "game",
+            "label": "Gigantosaurus The Game",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "item-count",
+            "label": "Lot de 2 jeux Nintendo Switch",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot de 2 jeux Nintendo Switch",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": true
+    },
+    "11056649566": {
+      "fingerprint": "bd94f6a9338068e18db091a643a2f139a30a77654f80d5815378a6ab081bde9e",
+      "analyzedAt": "2026-12-02T10:49:38.495Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Castlevania Chronicles PlayStation 1 ps1",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": "150.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_0119d_LLxV6kUL5vYfYUid567WjUBe/310x430/7fc80980.webp?s=675e857bcf7ad237360fcd213ce1ac405a5945f9"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Castlevania Chronicles",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Castlevania Chronicles",
+        "visualPlatform": "PlayStation",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "mismatch",
+        "identityReasons": [
+          {
+            "type": "platform-mismatch",
+            "advertised": "PS1",
+            "visual": "PlayStation"
+          }
+        ],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Castlevania Chronicles PlayStation 1 ps1",
+          "advertisedPlatform": "PS1",
+          "visualTitle": "Castlevania Chronicles",
+          "visualPlatform": "PlayStation",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "mismatch",
+          "reasons": [
+            {
+              "type": "platform-mismatch",
+              "advertised": "PS1",
+              "visual": "PlayStation"
+            }
+          ]
+        },
+        "conflicts": [
+          {
+            "type": "metadata-mismatch",
+            "code": "METADATA_MISMATCH",
+            "severity": "high",
+            "message": "High-confidence visual identity contradicts the advertised listing metadata.",
+            "reasons": [
+              {
+                "type": "platform-mismatch",
+                "advertised": "PS1",
+                "visual": "PlayStation"
+              }
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": true
+    },
+    "10992867744": {
+      "fingerprint": "76b16afc361ba45f58fbac1e8432393c6e37b3ccd54c71a1cf8e3519a37607da",
+      "analyzedAt": "2026-12-02T10:49:34.118Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "The Legend of Zelda Collection GBA 7 jeux en 1",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": "34.99",
+        "currency": "EUR",
+        "description": "The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette compilation. Une cartouche unique. Cette compilation Zelda réunit le plus grand nombre de titres jamais publiés sur GBA — des débuts sur NES aux exclusivités GBC et GBA, tout l'héritage de Link rassemblé dans un seul jeu.\n\nLes jeux inclus sont :\n\nThe Legend of Zelda The Minish Cap (GBA)\nThe Legend of Zelda A Link to the Past & Four Swords (GBA)\nThe Legend of Zelda (NES original)\nThe Legend of Zelda 2 (NES original)\nThe Legend of Zelda Link's Awakening DX (GBC)\nThe Legend of Zelda Oracle of Ages (GBC)\nThe Legend of Zelda Oracle of Seasons (GBC)\nlangue anglais",
+        "images": [
+          "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
+          "https://images1.vinted.net/t/02_01738_Pt8AdhcofRi9A5ezmrnGiFoS/f800/a7ec334a.webp?s=72aa5125901587de24f0062f922533b52ce7dabc",
+          "https://images1.vinted.net/t/04_00e9d_gsAu7sjSXiHrNsmszJggY5Vy/f800/5555186a.webp?s=fb2af1f8e92656e5083b54557a215bb52e22aaf4",
+          "https://images1.vinted.net/t/06_0128c_J78NPLkx8C2xhpEdb4HmmSv6/f800/9e98c253.webp?s=9dea9135b6f9ee1bb955f68f9e5202fca3208cb4",
+          "https://images1.vinted.net/t/05_024c4_khyGGJp4fx6k95KRgHnWp7L9/f800/d5ccd806.webp?s=b5cd0aa7e28369719418d78b63c62dc512b4da8c",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
+          "https://images1.vinted.net/t/05_02226_nqZi88v8Nrn6QeJpQs7VBqP9/f800/c84b2c82.webp?s=fea3d381e684ac1a3734898afedf6375f2850a32",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.0b9c25uc5513t.svg",
+          "https://images1.vinted.net/t/02_01738_Pt8AdhcofRi9A5ezmrnGiFoS/310x430/a7ec334a.webp?s=33344d3f65c944c11b1078dcbb04c3b0ebf4bd19"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 7,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda Collection",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": true,
+            "fakeRisk": true,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda Collection",
+        "visualPlatform": "GBA",
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": 0.95,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "The Legend of Zelda Collection GBA 7 jeux en 1",
+          "advertisedPlatform": "GBA",
+          "visualTitle": "The Legend of Zelda Collection",
+          "visualPlatform": "GBA",
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": 0.95,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": true
+    },
+    "11056637227": {
+      "fingerprint": "2eb495d1dae8ebbd8b62967f242ddf73b103e39aea907fea119b1f21bdf5dfe8",
+      "analyzedAt": "2026-12-02T10:49:23.062Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo NES avec le jeu Zelda",
+        "advertisedPlatform": "NES",
+        "advertisedPrice": "145.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/01_00764_BuJV5rxraX1Z6DJjcP52uDbA/310x430/5e450d6a.webp?s=94810c6e7ef3224332e4a9d8cd4e4c2bbda68ae1"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo Entertainment System",
+            "platform": "NES",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda",
+            "platform": "NES",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "NES Controller",
+            "platform": "NES",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo NES avec le jeu Zelda",
+          "advertisedPlatform": "NES",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "NES Controller",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Entertainment System",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Legend of Zelda",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 145,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 48.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0207
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 145,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
     "11056336022": {
       "fingerprint": "e5b51cd3a4c4c4e4c0b3987d95192fa3b807069225714a798c58a1e79911b6d6",
       "analyzedAt": "2026-12-02T10:37:24.756Z",
