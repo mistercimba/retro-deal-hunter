@@ -14,8 +14,8 @@ export const SYNTHETIC_CANARY_ENVIRONMENT = 'discord-shadow-canary';
 export const SYNTHETIC_ALERT_CONTENT = '🧪 TEST/SYNTHETIC — Discord delivery canary\nNo marketplace listing; transport and HTTP 2xx acknowledgement check only.';
 
 const SOURCES = Object.freeze({
-  336785638: { source: 'olx', workflow: 'OLX Retro Search', statePath: 'data/olx-production-run.json', hours: [5, 11, 17, 23], minute: 23 },
-  333396246: { source: 'vinted', workflow: 'Vinted Retro Search', statePath: 'data/vinted-production-run.json', hours: [7, 19], minute: 20 },
+  438107273: { source: 'olx', workflow: 'OLX Retro Search', statePath: 'data/olx-production-run.json', hours: [5, 11, 17, 23], minute: 23 },
+  438107285: { source: 'vinted', workflow: 'Vinted Retro Search', statePath: 'data/vinted-production-run.json', hours: [7, 19], minute: 20 },
 });
 const FINAL_CLASSES = new Set(['🔥 Strong Deal', '🔥 GRANDA BLAST']);
 const validDate = (value) => Number.isFinite(Date.parse(value ?? ''));
