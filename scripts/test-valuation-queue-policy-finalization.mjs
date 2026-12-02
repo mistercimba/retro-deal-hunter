@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { normalizeMarketplaceValuationQueue, recordOutcome } from './marketplace-valuation-queue-core.mjs';
+import { buildMarketplaceValuationReportView } from './marketplace-valuation-report-view.mjs';
+import { VALUATION_REPORT_POLICY_VERSION } from './valuation-report-policy.mjs';
+
+const fixture = JSON.parse(await readFile(new URL('../test/fixtures/valuation-queue-legacy-policy-finalization.json', import.meta.url), 'utf8'));
+const { item, evaluated } = fixture;
+assert.notEqual(item.valuationReportPolicyVersion, VALUATION_REPORT_POLICY_VERSION, 'real queued work still carried m21');
+const source = { version: 5, items: { [item.key]: item }, snapshots: {}, snapshotHistory: {} };
+const before = structuredClone(source);
+const queue = normalizeMarketplaceValuationQueue(source);
+const migrated = queue.items[item.key];
+assert.equal(migrated.valuationReportPolicyVersion, VALUATION_REPORT_POLICY_VERSION);
+assert.notEqual(migrated.observationFingerprint, item.observationFingerprint, 'policy is part of observation identity');
+assert.equal(migrated.firstQueuedAt, item.firstQueuedAt);
+assert.deepEqual(migrated.bundleTargets, item.bundleTargets);
+assert.equal(migrated.retry.attempts, item.retry.attempts);
+assert.equal(migrated.retry.nextEligibleRetryAt, item.retry.nextEligibleRetryAt);
+assert.deepEqual(source, before, 'normalization does not mutate persisted input');
+assert.equal(normalizeMarketplaceValuationQueue(queue).items[item.key].observationFingerprint, migrated.observationFingerprint, 'migration is idempotent');
+recordOutcome(queue, migrated, structuredClone(evaluated), 'fully-valued', '2026-10-01T19:25:09.979Z');
+assert.equal(queue.snapshots[item.key].valuationReportPolicyVersion, VALUATION_REPORT_POLICY_VERSION);
+const nextReport = buildMarketplaceValuationReportView({ valuationQueue: queue });
+assert.equal(nextReport.length, 1, 'newly evaluated snapshot survives the following report');
+assert.equal(nextReport[0].dealScore.class, evaluated.dealScore.class);
+assert.deepEqual(nextReport[0].lookups, evaluated.lookups, 'actual query results and strict matches remain unchanged');
+
+const historical = structuredClone(queue.snapshots[item.key]);
+historical.valuationReportPolicyVersion = item.valuationReportPolicyVersion;
+const untouched = normalizeMarketplaceValuationQueue({ version: 5, items: {}, snapshots: { [item.key]: historical } });
+assert.equal(untouched.snapshots[item.key].valuationReportPolicyVersion, item.valuationReportPolicyVersion, 'old completed snapshots are not relabelled without evaluation');
+assert.equal(buildMarketplaceValuationReportView({ valuationQueue: untouched }).length, 0, 'stale snapshot remains fail-closed');
+console.log('Active valuation policy migration and durable finalization regression passed.');

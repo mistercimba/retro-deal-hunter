@@ -1,0 +1,526 @@
+{
+  "version": 6,
+  "generatedAt": "2026-09-17T09:43:31.421Z",
+  "scheduleIntervalHours": 2,
+  "runContext": {
+    "githubEventName": "workflow_dispatch",
+    "cexHttpBudget": 8,
+    "pricechartingBudget": 0,
+    "queueCapacity": 24,
+    "queueSelection": {
+      "eligibleCount": 0,
+      "selectedCount": 0,
+      "currentRunPriorityEligible": 0,
+      "currentRunPrioritySelected": 0,
+      "currentRunPriorityDeferred": 0,
+      "neverAttemptedSelected": 0,
+      "olderNeverAttemptedSelected": 0,
+      "retrySelectedTotal": 0,
+      "retrySelectedShare": 0,
+      "byRetryState": {},
+      "bySource": {},
+      "deferredByQueueCapacity": 0,
+      "pricechartingRetryEligible": 0,
+      "pricechartingRetrySelected": 0,
+      "pricechartingRetryReservedCapacity": 0,
+      "pricechartingRetryReservedSelected": 0,
+      "pricechartingRetryOverflowSelected": 0,
+      "pricechartingRetryDeferredBySchedulingCap": 0
+    }
+  },
+  "reconciliation": {
+    "eligibleMatchesQueueSelection": true,
+    "selectedMatchesQueueSelection": true,
+    "deferredMatchesQueueSelection": true
+  },
+  "methodology": {
+    "estimatedRunsWaited": "floor(queue age / 2-hour OLX Heavy cadence); exact same-run detail selection uses persisted detailDeferredRunsBeforeSelection for instrumented rows.",
+    "discoveryAt": "T0 is the Direct review-queue firstDiscoveredAt captured before detail selection; olx-seen.firstSeenAt is not used for T0 because it is written only after detail/triage.",
+    "firstReferenceFound": "For timingVersion=1 rows, firstReferenceFoundAt is monotonic and set only when a conservative reference first exists; legacy rows remain unknown.",
+    "shortlistLatency": "For timingVersion=1 rows, firstDecisionAt / firstWatchOrBetterAt are monotonic and set only on a final valuation outcome; legacy rows remain unknown.",
+    "nulls": "null means the required timestamp or value is not reliably persisted.",
+    "leftCensoring": "dealTiming.version=1 may preserve trustworthy pre-deploy Direct discovery timestamps when an old queue entry is selected later; the rigorous sample explicitly requires firstDirectObservedAt >= 2026-09-14T14:06:35.000Z. Earlier timing rows remain historical diagnostics only and are excluded from strata, latency percentiles, SLO violations and the volume gate.",
+    "persistedTimingHistory": "Completed instrumented timelines are read from the valuation queue snapshots/snapshotHistory for aggregate timing only; current run backlog/selection metrics continue to use only the current eligible queue population."
+  },
+  "metrics": {
+    "eligible_total": 0,
+    "selected_total": 0,
+    "deferred_total": 0,
+    "fresh_unattempted_total": 0,
+    "fresh_unattempted_selected": 0,
+    "fresh_unattempted_deferred_by_capacity": 0,
+    "never_attempted_deferred_total": 0,
+    "never_attempted_deferred_zeldas": 0,
+    "never_attempted_deferred_gamecube": 0,
+    "never_attempted_deferred_ps1_ps2": 0,
+    "never_attempted_deferred_bundles": 0,
+    "never_attempted_deferred_high_priority": 0,
+    "never_attempted_deferred_max_capacity_deferrals": 0,
+    "strategic_high_priority_deferred_gt_1_run": 0,
+    "first_valuation_gt_1_run": 0,
+    "first_valuation_gt_2_runs": 0,
+    "cex_deferred": 0,
+    "pricecharting_deferred": 0,
+    "bundle_deferred": 0,
+    "eligible_retry_state_cex_deferred": 0,
+    "eligible_retry_state_pricecharting_deferred": 0,
+    "eligible_retry_state_partial_bundle": 0,
+    "pc_only_incomplete_but_already_alertable": 0,
+    "retry_selected_total": 0,
+    "retry_selected_share": null
+  },
+  "latencyDistributionsHours": {
+    "discovery_to_queue": {
+      "count": 0,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "max": null
+    },
+    "queue_to_first_valuation_attempt": {
+      "count": 0,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "max": null
+    },
+    "discovery_to_first_reference_found": {
+      "status": "unknown",
+      "count": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "max": null
+    },
+    "discovery_to_shortlist_watch_or_better": {
+      "status": "unknown",
+      "count": null,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "max": null
+    },
+    "t0_to_t1_detail_selection": {
+      "count": 0,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "max": null
+    },
+    "t1_to_t2_detail_fetch": {
+      "count": 0,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "max": null
+    },
+    "t2_to_t3_first_reference": {
+      "count": 0,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "max": null
+    },
+    "t3_to_t4_final_decision": {
+      "count": 0,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "max": null
+    },
+    "t0_to_t4_time_to_deal": {
+      "count": 0,
+      "p50": null,
+      "p75": null,
+      "p90": null,
+      "max": null
+    }
+  },
+  "pricechartingDebt": {
+    "metrics": {
+      "pc_backlog_total": 0,
+      "pc_backlog_with_known_cex_reference": 0,
+      "pc_backlog_with_full_cex_coverage": 0,
+      "pc_backlog_without_cex_reference": 0,
+      "pc_backlog_already_watch_or_better": 0,
+      "pc_backlog_already_strong_or_better": 0,
+      "pc_backlog_already_granda_blast": 0,
+      "pc_backlog_already_pass_low_opportunity": 0,
+      "pc_backlog_cex_discount_ge_35": 0,
+      "pc_backlog_cex_discount_ge_50": 0,
+      "pc_backlog_cex_discount_ge_70": 0,
+      "pc_backlog_age_gt_1_run": 0,
+      "pc_backlog_age_gt_2_runs": 0,
+      "pc_backlog_age_gt_6_runs": 0,
+      "pc_pass_total": 0,
+      "pc_pass_score_0_19": 0,
+      "pc_pass_score_20_24": 0,
+      "pc_pass_score_25_29": 0,
+      "pc_pass_with_full_cex_coverage": 0,
+      "pc_pass_with_cex_cash_below_ask": 0,
+      "pc_pass_tiny_absolute_spread": 0,
+      "pc_pass_disc_only_or_foreign_penalty": 0,
+      "pc_pass_unknown_condition_only_penalty": 0,
+      "pc_pass_high_priority_targets": 0,
+      "pc_pass_age_gt_6_runs": 0
+    },
+    "categories": {
+      "PC required for deal detection": 0,
+      "PC only required for valuation completeness": 0,
+      "already classified Pass / low-opportunity PC debt": 0,
+      "unknown due insufficient persisted evidence": 0
+    },
+    "buckets": {
+      "age_runs": {
+        "0-1": 0,
+        "2-6": 0,
+        "7+": 0,
+        "unknown": 0
+      },
+      "attempts": {
+        "0": 0,
+        "1": 0,
+        "2-3": 0,
+        "4+": 0
+      },
+      "target_priority": {
+        "0": 0,
+        "1-4": 0,
+        "5+": 0
+      },
+      "cex_discount_pct": {
+        "<35": 0,
+        "35-49": 0,
+        "50-69": 0,
+        "70+": 0,
+        "unknown": 0
+      }
+    },
+    "top20ByEconomicOpportunity": [],
+    "passAudit": {
+      "buckets": {
+        "SAFE_PASS": 0,
+        "BORDERLINE_PASS": 0,
+        "UNKNOWN_PASS": 0
+      },
+      "items": [],
+      "top20Borderline": []
+    }
+  },
+  "records": [],
+  "topDeferred": [],
+  "topNeverAttemptedDeferred": [],
+  "timingSample": {
+    "sampleStartAt": "2026-09-14T14:06:35.000Z",
+    "currentKnownTimingRows": 0,
+    "currentInstrumentedTimelines": 0,
+    "persistedSnapshotRowsConsidered": 0,
+    "persistedPostDeployTimelines": 0,
+    "knownTimingTimelines": 0,
+    "excludedPreDeployTimelines": 0,
+    "instrumentedTimelines": 0,
+    "completeT0T4Timelines": 0,
+    "minimumCompleteTimelinesForVerdict": 30,
+    "volumeGateMet": false,
+    "normalHeavyRunGate": "tracked separately; do not infer scheduled-run count from listing timestamps"
+  },
+  "timingStrata": {
+    "All eligible": {
+      "count": 0,
+      "completeTimelines": 0,
+      "sameRunDetailSelectionRate": null,
+      "sameRunSelected": 0,
+      "selectedWithTiming": 0,
+      "t0_to_t1": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t1_to_t2": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t2_to_t3": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t3_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t0_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      }
+    },
+    "High Priority": {
+      "count": 0,
+      "completeTimelines": 0,
+      "sameRunDetailSelectionRate": null,
+      "sameRunSelected": 0,
+      "selectedWithTiming": 0,
+      "t0_to_t1": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t1_to_t2": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t2_to_t3": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t3_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t0_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      }
+    },
+    "Zelda NES": {
+      "count": 0,
+      "completeTimelines": 0,
+      "sameRunDetailSelectionRate": null,
+      "sameRunSelected": 0,
+      "selectedWithTiming": 0,
+      "t0_to_t1": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t1_to_t2": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t2_to_t3": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t3_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t0_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      }
+    },
+    "Zelda": {
+      "count": 0,
+      "completeTimelines": 0,
+      "sameRunDetailSelectionRate": null,
+      "sameRunSelected": 0,
+      "selectedWithTiming": 0,
+      "t0_to_t1": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t1_to_t2": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t2_to_t3": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t3_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t0_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      }
+    },
+    "GameCube": {
+      "count": 0,
+      "completeTimelines": 0,
+      "sameRunDetailSelectionRate": null,
+      "sameRunSelected": 0,
+      "selectedWithTiming": 0,
+      "t0_to_t1": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t1_to_t2": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t2_to_t3": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t3_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t0_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      }
+    },
+    "PS1/PS2": {
+      "count": 0,
+      "completeTimelines": 0,
+      "sameRunDetailSelectionRate": null,
+      "sameRunSelected": 0,
+      "selectedWithTiming": 0,
+      "t0_to_t1": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t1_to_t2": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t2_to_t3": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t3_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t0_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      }
+    },
+    "Bundles": {
+      "count": 0,
+      "completeTimelines": 0,
+      "sameRunDetailSelectionRate": null,
+      "sameRunSelected": 0,
+      "selectedWithTiming": 0,
+      "t0_to_t1": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t1_to_t2": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t2_to_t3": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t3_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "t0_to_t4": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      }
+    }
+  },
+  "strategicSameRunViolations": [],
+  "timingHistoryRecords": [],
+  "generationId": "0710fd3a-da3e-4150-bcdf-dce69b092a83"
+}

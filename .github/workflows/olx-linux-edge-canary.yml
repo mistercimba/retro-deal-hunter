@@ -1,0 +1,54 @@
+name: OLX Linux Edge Canary
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: olx-retro-search
+  cancel-in-progress: false
+
+jobs:
+  canary:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Verify headed display support
+        run: |
+          command -v xvfb-run
+          command -v microsoft-edge || command -v microsoft-edge-stable || test -x /usr/bin/microsoft-edge || test -x /usr/bin/microsoft-edge-stable || test -x /opt/microsoft/msedge/msedge
+
+      - name: Resolve and report Microsoft Edge
+        id: edge
+        run: |
+          EDGE_PATH="$(command -v microsoft-edge || command -v microsoft-edge-stable || true)"
+          for candidate in /usr/bin/microsoft-edge /usr/bin/microsoft-edge-stable /opt/microsoft/msedge/msedge; do
+            if [ -z "$EDGE_PATH" ] && [ -x "$candidate" ]; then EDGE_PATH="$candidate"; fi
+          done
+          test -n "$EDGE_PATH"
+          echo "path=$EDGE_PATH" >> "$GITHUB_OUTPUT"
+          "$EDGE_PATH" --version
+          uname -a
+          cat /etc/os-release
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Install pinned browser controller
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
+
+      - name: Run bounded headed Edge canary
+        env:
+          EDGE_PATH: ${{ steps.edge.outputs.path }}
+          OLX_CANARY_XVFB: '1'
+        run: xvfb-run -a node scripts/probe-olx-linux-edge-canary.mjs config/olx-searches.json

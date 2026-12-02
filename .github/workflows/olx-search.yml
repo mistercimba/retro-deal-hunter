@@ -1,0 +1,287 @@
+name: OLX Retro Search
+
+on:
+  workflow_dispatch:
+    inputs:
+      trigger_source:
+        description: 'Who requested this run? External schedulers must select external_scheduler.'
+        required: true
+        default: manual
+        type: choice
+        options: [manual, external_scheduler]
+      force:
+        description: 'Force this dispatch to execute without external-retry deduplication (manual UI default).'
+        required: true
+        default: true
+        type: boolean
+  schedule:
+    - cron: '53 11,23 * * *'
+
+permissions:
+  contents: write
+  actions: read
+
+run-name: "OLX (${{ github.event_name == 'schedule' && 'native schedule fallback' || inputs.trigger_source }})"
+
+concurrency:
+  group: olx-retro-search
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      execute: ${{ steps.decision.outputs.execute }}
+      trigger_source: ${{ steps.trigger.outputs.trigger_source }}
+      reason: ${{ steps.decision.outputs.reason }}
+      last_success_at: ${{ steps.decision.outputs.last_success_at }}
+      last_success_age_minutes: ${{ steps.decision.outputs.last_success_age_minutes }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Classify trigger and cadence
+        id: trigger
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule || 'not scheduled' }}
+        run: |
+          if [ "${EVENT_NAME}" = schedule ]; then SOURCE=native_schedule_fallback
+          elif [ "${{ inputs.trigger_source }}" = external_scheduler ]; then SOURCE=external_scheduler
+          else SOURCE=manual; fi
+          echo "trigger_source=${SOURCE}" >> "$GITHUB_OUTPUT"
+          echo "Trigger source: ${SOURCE}"
+          echo "Event schedule: ${EVENT_SCHEDULE}"
+          echo "External OLX cadence: :23 at 05:00, 11:00, 17:00, and 23:00 UTC (external scheduler)"
+          echo "Native recovery checkpoints: 11:53 and 23:53 UTC"
+
+      - name: Sync policy basis to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          echo "Evaluating OLX policy from $(git rev-parse --short HEAD)"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Decide whether OLX Heavy is required
+        id: decision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ] && [ "${{ inputs.force }}" = true ]; then
+            echo 'execute=true' >> "$GITHUB_OUTPUT"
+            echo 'reason=forced dispatch' >> "$GITHUB_OUTPUT"
+            echo 'last_success_at=not consulted' >> "$GITHUB_OUTPUT"
+            echo 'last_success_age_minutes=unknown' >> "$GITHUB_OUTPUT"
+            echo 'Scan decision: execute (forced dispatch)'
+            exit 0
+          fi
+          if ! curl --fail --silent --show-error \
+            -H "Authorization: Bearer ${GH_TOKEN}" -H 'Accept: application/vnd.github+json' \
+            "${GITHUB_API_URL}/repos/${GITHUB_REPOSITORY}/actions/workflows/olx-search.yml/runs?per_page=30" > /tmp/olx-workflow-runs.json; then
+            echo 'execute=true' >> "$GITHUB_OUTPUT"
+            echo 'reason=Actions API unavailable; conservatively executing' >> "$GITHUB_OUTPUT"
+            echo 'last_success_at=not consulted' >> "$GITHUB_OUTPUT"
+            echo 'last_success_age_minutes=unknown' >> "$GITHUB_OUTPUT"
+            echo 'Actions API unavailable; conservatively executing fallback.'
+            exit 0
+          fi
+          OLX_WORKFLOW_RUNS_PATH=/tmp/olx-workflow-runs.json \
+            OLX_DECISION_MODE="${{ github.event_name == 'schedule' && 'native_fallback' || 'external_retry' }}" \
+            node scripts/olx-schedule-policy.mjs decide
+
+      - name: Report gate outcome
+        run: |
+          if [ "${{ steps.decision.outputs.execute }}" = true ]; then OUTCOME=execute; else OUTCOME=deduplicated; fi
+          echo "Trigger source: ${{ steps.trigger.outputs.trigger_source }}"
+          echo "Gate outcome: ${OUTCOME}"
+          echo "Decision reason: ${{ steps.decision.outputs.reason }}"
+          echo "Last successful production scan: ${{ steps.decision.outputs.last_success_at }}"
+          echo "Last-success age (minutes): ${{ steps.decision.outputs.last_success_age_minutes }}"
+          echo "Gate execution: Linux policy-only; no Playwright, Edge, OLX request, shared-state lock, or publication."
+
+  search:
+    needs: gate
+    if: needs.gate.outputs.execute == 'true'
+    concurrency:
+      group: cex-shared-state
+      cancel-in-progress: false
+      queue: max
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    env:
+      OLX_TRIGGER_SOURCE: ${{ needs.gate.outputs.trigger_source }}
+      OLX_GATE_REASON: ${{ needs.gate.outputs.reason }}
+      OLX_GATE_LAST_SUCCESS_AT: ${{ needs.gate.outputs.last_success_at }}
+      OLX_GATE_LAST_SUCCESS_AGE_MINUTES: ${{ needs.gate.outputs.last_success_age_minutes }}
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Report accepted gate decision
+        run: |
+          echo "Trigger source: ${OLX_TRIGGER_SOURCE}"
+          echo "Gate decision: execute"
+          echo "Decision reason: ${OLX_GATE_REASON}"
+          echo "Last successful production scan: ${OLX_GATE_LAST_SUCCESS_AT}"
+          echo "Last-success age (minutes): ${OLX_GATE_LAST_SUCCESS_AGE_MINUTES}"
+          echo "Execution: GitHub-hosted Ubuntu 24.04 with one reused ordinary headful Microsoft Edge session under Xvfb"
+
+      - name: Sync to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          echo "OLX_PUBLISH_BASIS_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          echo "Running OLX search from $(git rev-parse --short HEAD)"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Install hosted browser controller
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
+
+      - name: Preflight Linux headed browser
+        run: |
+          command -v xvfb-run
+          EDGE_PATH="${OLX_EDGE_PATH:-}"
+          if [ -z "$EDGE_PATH" ]; then
+            for candidate in /usr/bin/microsoft-edge /usr/bin/microsoft-edge-stable /opt/microsoft/msedge/msedge; do
+              if [ -x "$candidate" ]; then EDGE_PATH="$candidate"; break; fi
+            done
+          fi
+          if [ -z "$EDGE_PATH" ] || [ ! -x "$EDGE_PATH" ]; then
+            echo "Microsoft Edge executable was not found on ubuntu-24.04." >&2
+            exit 1
+          fi
+          EDGE_VERSION="$("$EDGE_PATH" --version)"
+          if [ -z "$EDGE_VERSION" ]; then
+            echo "Microsoft Edge version could not be read." >&2
+            exit 1
+          fi
+          echo "OLX_EDGE_PATH=$EDGE_PATH" >> "$GITHUB_ENV"
+          echo "OLX_EDGE_VERSION=$EDGE_VERSION" >> "$GITHUB_ENV"
+          echo "Runner OS: $(uname -a)"
+          echo "Edge executable: $EDGE_PATH"
+          echo "Edge version: $EDGE_VERSION"
+          echo "Headed browser display: xvfb-run -a"
+
+      - name: Preflight production entrypoints
+        run: |
+          bash -n scripts/pull-rebase-notification-state.sh
+          node --check scripts/publish-basis-guard.mjs
+          node --check scripts/olx-schedule-policy.mjs
+          node --check scripts/prune-operational-state.mjs
+          node --check scripts/olx-phase-timing.mjs
+          node --check scripts/olx-source-health.mjs
+          node --check scripts/probe-olx-source.mjs
+          node --check scripts/olx-playwright-fetch.mjs
+          node --check scripts/olx-fetch-client.mjs
+          node --check scripts/search-olx.mjs
+          node --check scripts/refine-olx-output.mjs
+          node --check scripts/resurface-price-drops.mjs
+          node --check scripts/enrich-cex-semantic.mjs
+          node --check scripts/olx-visual-provider-gemini-resilient.mjs
+
+      - name: Search OLX Portugal
+        env:
+          OLX_PHASE_TIMING: '1'
+          OLX_FETCH_TRANSPORT: 'edge-playwright-headful'
+          OLX_BROWSER_TIMEOUT_MS: '30000'
+          OLX_BROWSER_SETTLE_MS: '1500'
+          OLX_BROWSER_IDLE_CLOSE_MS: '5000'
+          OLX_SEARCH_QUERY_LIMIT: '38'
+          OLX_SEARCH_REQUEST_BUDGET: '60'
+          OLX_DETAIL_LIMIT: '90'
+          OLX_SEARCH_DELAY_MS: '700'
+          OLX_DETAIL_DELAY_MS: '900'
+          OLX_CACHE_TTL_HOURS: '6'
+          OLX_FETCH_TIMEOUT_MS: '30000'
+          OLX_FETCH_MAX_ATTEMPTS: '3'
+          OLX_FETCH_BACKOFF_MS: '500'
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OLX_VISUAL_PRIMARY_MODEL: 'gemini-3.7-flash'
+          OLX_VISUAL_FALLBACK_MODEL: 'gemini-3.5-flash-lite'
+          OLX_VISUAL_FALLBACK_ON_429: 'true'
+          OLX_VISUAL_MAX_LISTINGS: '8'
+          OLX_VISUAL_PHASE_BUDGET_MS: '180000'
+          OLX_VISUAL_MAX_IMAGES_PER_LISTING: '6'
+          OLX_VISUAL_CACHE_PATH: 'data/olx-visual-cache.json'
+          OLX_VISUAL_TIMEOUT_MS: '60000'
+          OLX_VISUAL_IMAGE_TIMEOUT_MS: '12000'
+          OLX_VISUAL_MAX_INLINE_BYTES: '14680064'
+          OLX_VISUAL_MIN_REQUEST_INTERVAL_MS: '7000'
+          OLX_VISUAL_MAX_TRANSIENT_RETRIES: '2'
+          OLX_VISUAL_RETRY_BASE_MS: '1500'
+          OLX_VISUAL_THINKING_LEVEL: 'low'
+          PRICE_DROP_MIN_EUR: '5'
+          PRICE_DROP_MIN_PERCENT: '20'
+          CEX_MAX_QUERIES: '40'
+          CEX_MAX_QUEUE_ITEMS: '80'
+          CEX_CACHE_TTL_HOURS: '24'
+          PC_MARKETPLACE_REQUEST_BUDGET: '0'
+        run: |
+          echo "OLX direct Heavy: GitHub-hosted Ubuntu 24.04 + Xvfb with reused headful Edge with query-selection limit ${OLX_SEARCH_QUERY_LIMIT}, HTTP search-request ceiling ${OLX_SEARCH_REQUEST_BUDGET}, and detail limit ${OLX_DETAIL_LIMIT}."
+          export OLX_VISUAL_PROVIDER_MODULE='./scripts/olx-visual-provider-gemini-resilient.mjs'
+          echo "OLX resilient Gemini visual provider enabled: primary=${OLX_VISUAL_PRIMARY_MODEL}, fallback=${OLX_VISUAL_FALLBACK_MODEL}, 429 fallback=${OLX_VISUAL_FALLBACK_ON_429}, shared max ${OLX_VISUAL_MAX_LISTINGS} API requests, max ${OLX_VISUAL_MAX_IMAGES_PER_LISTING} images/listing, phase budget ${OLX_VISUAL_PHASE_BUDGET_MS}ms, ${OLX_VISUAL_MAX_TRANSIENT_RETRIES} retries for transient HTTP/network failures."
+          node scripts/prune-operational-state.mjs olx
+          cp data/olx-seen.json /tmp/olx-seen-before.json 2>/dev/null || printf '{"ids":{}}\n' > /tmp/olx-seen-before.json
+
+          core_started_ms=$(date +%s%3N)
+          xvfb-run -a node scripts/search-olx.mjs
+          node scripts/olx-source-health.mjs data/olx-new-review.json
+          core_finished_ms=$(date +%s%3N)
+          node scripts/olx-phase-timing.mjs visual data/olx-candidates.json
+          echo "OLX phase timing: phase=core wallMs=$((core_finished_ms - core_started_ms))"
+
+          postprocess_started_ms=$(date +%s%3N)
+          node scripts/refine-olx-output.mjs
+          node scripts/resurface-price-drops.mjs olx /tmp/olx-seen-before.json
+          postprocess_finished_ms=$(date +%s%3N)
+          echo "OLX phase timing: phase=postprocess wallMs=$((postprocess_finished_ms - postprocess_started_ms))"
+
+          cex_started_ms=$(date +%s%3N)
+          OLX_REVIEW_MANIFEST_PATH=data/resurface-olx-generation.json node scripts/enrich-cex-semantic.mjs
+          cex_finished_ms=$(date +%s%3N)
+          echo "OLX phase timing: phase=cex wallMs=$((cex_finished_ms - cex_started_ms))"
+
+          if [ "$OLX_TRIGGER_SOURCE" = external_scheduler ] || [ "$OLX_TRIGGER_SOURCE" = manual ]; then
+            node scripts/olx-schedule-policy.mjs record-success
+          fi
+
+      - name: Report scan outcome
+        if: always()
+        run: |
+          echo "Trigger source: ${OLX_TRIGGER_SOURCE}"
+          echo "Scan outcome: executed"
+          echo "Gate decision: ${OLX_GATE_REASON}"
+          echo "Last successful production scan: ${OLX_GATE_LAST_SUCCESS_AT}"
+          echo "Last-success age (minutes): ${OLX_GATE_LAST_SUCCESS_AGE_MINUTES}"
+
+      - name: Commit updated results
+        run: |
+          publish_started_ms=$(date +%s%3N)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/notification-state.json data/marketplace-valuation-queue.json data/olx-review-queue.json data/olx-*.json data/olx-*.md data/cex-*.json data/cex-*.md data/deal-shortlist.json data/deal-shortlist.md data/deal-recall-audit.json data/deal-recall-audit.md data/*-generation.json 2>/dev/null || true
+
+          if git diff --cached --quiet; then
+            echo "No OLX/CeX data changes to commit."
+          else
+            git commit -m "Update OLX search results"
+            PUBLISH_BASIS_SHA="$OLX_PUBLISH_BASIS_SHA" bash scripts/pull-rebase-notification-state.sh
+            git push origin HEAD:main
+          fi
+
+          publish_finished_ms=$(date +%s%3N)
+          echo "OLX phase timing: phase=publish wallMs=$((publish_finished_ms - publish_started_ms))"

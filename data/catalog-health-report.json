@@ -1,0 +1,451 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-02T00:29:37.612Z",
+  "catalogs": {
+    "cexPortugal": {
+      "source": "cex-pt-live-catalog",
+      "generatedAt": "2026-12-02T00:28:00.984Z",
+      "lastSuccessfulRefresh": "2026-12-02T00:28:00.984Z",
+      "ageHours": 0.026841,
+      "freshnessState": "fresh",
+      "freshnessLimitHours": 4,
+      "productCount": 16531,
+      "perPlatformCount": {
+        "3DS": 446,
+        "DS": 1477,
+        "Game Boy": 1590,
+        "GameCube": 441,
+        "GBA": 452,
+        "GBC": 1524,
+        "N64": 936,
+        "NES": 940,
+        "PS1": 1596,
+        "PS2": 2362,
+        "SNES": 1690,
+        "Switch": 1656,
+        "Wii": 1251,
+        "Wii U": 170
+      },
+      "changeCounts": {
+        "addedOnline": 35,
+        "removedOnline": 27,
+        "sellPriceChanged": 0,
+        "cashPriceChanged": 0,
+        "voucherPriceChanged": 0,
+        "availabilityChanged": 643,
+        "changedProducts": 644
+      },
+      "latestEventScan": {
+        "generatedAt": "2026-12-02T00:29:36.900Z",
+        "freshnessState": "live-confirmed",
+        "bootstrap": false,
+        "eventCount": 62,
+        "dealAlertCount": 0,
+        "countsByType": {
+          "NEW_ONLINE": 0,
+          "RESTOCK": 35,
+          "OUT_OF_STOCK": 27,
+          "SELL_PRICE_DROP": 0,
+          "CASH_PRICE_INCREASE": 0,
+          "VOUCHER_PRICE_INCREASE": 0
+        }
+      },
+      "latestMarketplaceWorkload": {
+        "generatedAt": "2026-12-01T23:36:36.405Z",
+        "queryCount": 29,
+        "liveApiRequests": 5,
+        "liveApiRequestRate": 0.1724,
+        "cacheHits": 24,
+        "cacheHitRate": 0.8276,
+        "localReplay": {
+          "scope": "current-catalog-vs-latest-review-queries",
+          "targetCount": 129,
+          "localHits": 85,
+          "localMisses": 44,
+          "staleTargets": 0,
+          "unavailableTargets": 0,
+          "localHitRate": 0.6589
+        }
+      }
+    },
+    "pricechartingPal": {
+      "source": "pricecharting-pal-local-snapshot",
+      "generatedAt": "2026-12-01T22:43:11.000Z",
+      "lastSuccessfulRefresh": "2026-12-01T22:43:11.000Z",
+      "ageHours": 1.774059,
+      "freshnessState": "age-observed-no-expiry-policy",
+      "productCount": 17034,
+      "perPlatformCount": {
+        "3DS": 633,
+        "DS": 1824,
+        "Game Boy": 547,
+        "GameCube": 583,
+        "GBA": 994,
+        "GBC": 512,
+        "N64": 313,
+        "NES": 443,
+        "PS1": 1976,
+        "PS2": 3301,
+        "SNES": 637,
+        "Switch": 3504,
+        "Wii": 1480,
+        "Wii U": 287
+      },
+      "platformRefreshes": {
+        "PS1": "2026-12-01T22:43:11Z",
+        "PS2": "2026-12-01T22:43:11Z",
+        "NES": "2026-12-01T22:43:11Z",
+        "SNES": "2026-12-01T22:43:11Z",
+        "N64": "2026-12-01T22:43:11Z",
+        "GameCube": "2026-12-01T22:43:11Z",
+        "Wii": "2026-12-01T22:43:11Z",
+        "Wii U": "2026-12-01T22:43:11Z",
+        "Switch": "2026-12-01T22:43:11Z",
+        "Game Boy": "2026-12-01T22:43:11Z",
+        "GBC": "2026-12-01T22:43:11Z",
+        "GBA": "2026-12-01T22:43:11Z",
+        "DS": "2026-12-01T22:43:11Z",
+        "3DS": "2026-12-01T22:43:11Z"
+      },
+      "supplement": {
+        "generatedAt": "2026-09-07T10:06:00.000Z",
+        "productCount": 0
+      },
+      "localCoverageAgainstCexCatalog": {
+        "reportGeneratedAt": "2026-12-02T00:29:36.560Z",
+        "totalGameCount": 16531,
+        "matchedCount": 10625,
+        "missCount": 5906,
+        "localHitRate": 0.6427,
+        "missRate": 0.3573,
+        "missReasonDistribution": {
+          "LOCAL_MATCH_FAILED": 5235,
+          "NOT_IN_LOCAL_CATALOG": 622,
+          "PRICE_DATA_MISSING": 47,
+          "AMBIGUOUS_LOCAL_MATCH": 2
+        },
+        "perPlatform": {
+          "3DS": {
+            "missCount": 146,
+            "reasons": {
+              "LOCAL_MATCH_FAILED": 105,
+              "NOT_IN_LOCAL_CATALOG": 38,
+              "PRICE_DATA_MISSING": 3
+            },
+            "patterns": {
+              "NUMBER_OR_VERSION_MISMATCH": 31,
+              "SINGLE_TOKEN_TYPO_LIKE": 11,
+              "NO_NEARBY_CANDIDATE": 38,
+              "OTHER_NEAR_MATCH": 22,
+              "QUERY_IS_SUBSET_OF_CANDIDATE": 26,
+              "EDITION_SIGNAL_MISMATCH": 2,
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 11,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 2
+            }
+          },
+          "DS": {
+            "missCount": 532,
+            "reasons": {
+              "NOT_IN_LOCAL_CATALOG": 140,
+              "LOCAL_MATCH_FAILED": 380,
+              "PRICE_DATA_MISSING": 12
+            },
+            "patterns": {
+              "NO_NEARBY_CANDIDATE": 140,
+              "OTHER_NEAR_MATCH": 111,
+              "QUERY_IS_SUBSET_OF_CANDIDATE": 91,
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 65,
+              "NUMBER_OR_VERSION_MISMATCH": 79,
+              "SINGLE_TOKEN_TYPO_LIKE": 34
+            }
+          },
+          "Game Boy": {
+            "missCount": 552,
+            "reasons": {
+              "LOCAL_MATCH_FAILED": 518,
+              "NOT_IN_LOCAL_CATALOG": 34
+            },
+            "patterns": {
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 369,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 87,
+              "NUMBER_OR_VERSION_MISMATCH": 32,
+              "NO_NEARBY_CANDIDATE": 34,
+              "OTHER_NEAR_MATCH": 28,
+              "EDITION_SIGNAL_MISMATCH": 2
+            }
+          },
+          "GameCube": {
+            "missCount": 142,
+            "reasons": {
+              "LOCAL_MATCH_FAILED": 126,
+              "NOT_IN_LOCAL_CATALOG": 16
+            },
+            "patterns": {
+              "SINGLE_TOKEN_TYPO_LIKE": 2,
+              "NO_NEARBY_CANDIDATE": 16,
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 55,
+              "QUERY_IS_SUBSET_OF_CANDIDATE": 14,
+              "NUMBER_OR_VERSION_MISMATCH": 26,
+              "OTHER_NEAR_MATCH": 16,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 11,
+              "EDITION_SIGNAL_MISMATCH": 2
+            }
+          },
+          "GBA": {
+            "missCount": 194,
+            "reasons": {
+              "LOCAL_MATCH_FAILED": 185,
+              "NOT_IN_LOCAL_CATALOG": 9
+            },
+            "patterns": {
+              "NUMBER_OR_VERSION_MISMATCH": 24,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 50,
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 65,
+              "OTHER_NEAR_MATCH": 38,
+              "NO_NEARBY_CANDIDATE": 9,
+              "EDITION_SIGNAL_MISMATCH": 4,
+              "QUERY_IS_SUBSET_OF_CANDIDATE": 4
+            }
+          },
+          "GBC": {
+            "missCount": 672,
+            "reasons": {
+              "LOCAL_MATCH_FAILED": 583,
+              "NOT_IN_LOCAL_CATALOG": 89
+            },
+            "patterns": {
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 281,
+              "NO_NEARBY_CANDIDATE": 89,
+              "NUMBER_OR_VERSION_MISMATCH": 29,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 145,
+              "OTHER_NEAR_MATCH": 114,
+              "QUERY_IS_SUBSET_OF_CANDIDATE": 12,
+              "EDITION_SIGNAL_MISMATCH": 2
+            }
+          },
+          "N64": {
+            "missCount": 396,
+            "reasons": {
+              "LOCAL_MATCH_FAILED": 374,
+              "NOT_IN_LOCAL_CATALOG": 22
+            },
+            "patterns": {
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 202,
+              "NO_NEARBY_CANDIDATE": 22,
+              "QUERY_IS_SUBSET_OF_CANDIDATE": 2,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 97,
+              "NUMBER_OR_VERSION_MISMATCH": 51,
+              "OTHER_NEAR_MATCH": 22
+            }
+          },
+          "NES": {
+            "missCount": 316,
+            "reasons": {
+              "LOCAL_MATCH_FAILED": 301,
+              "NOT_IN_LOCAL_CATALOG": 15
+            },
+            "patterns": {
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 207,
+              "NUMBER_OR_VERSION_MISMATCH": 19,
+              "OTHER_NEAR_MATCH": 25,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 50,
+              "NO_NEARBY_CANDIDATE": 15
+            }
+          },
+          "PS1": {
+            "missCount": 789,
+            "reasons": {
+              "LOCAL_MATCH_FAILED": 741,
+              "NOT_IN_LOCAL_CATALOG": 44,
+              "PRICE_DATA_MISSING": 4
+            },
+            "patterns": {
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 480,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 106,
+              "NUMBER_OR_VERSION_MISMATCH": 131,
+              "NO_NEARBY_CANDIDATE": 44,
+              "OTHER_NEAR_MATCH": 22,
+              "EDITION_SIGNAL_MISMATCH": 2
+            }
+          },
+          "PS2": {
+            "missCount": 625,
+            "reasons": {
+              "NOT_IN_LOCAL_CATALOG": 58,
+              "LOCAL_MATCH_FAILED": 555,
+              "PRICE_DATA_MISSING": 11,
+              "AMBIGUOUS_LOCAL_MATCH": 1
+            },
+            "patterns": {
+              "NO_NEARBY_CANDIDATE": 58,
+              "OTHER_NEAR_MATCH": 99,
+              "QUERY_IS_SUBSET_OF_CANDIDATE": 93,
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 186,
+              "SINGLE_TOKEN_TYPO_LIKE": 29,
+              "NUMBER_OR_VERSION_MISMATCH": 126,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 14,
+              "EDITION_SIGNAL_MISMATCH": 8
+            }
+          },
+          "SNES": {
+            "missCount": 660,
+            "reasons": {
+              "LOCAL_MATCH_FAILED": 598,
+              "NOT_IN_LOCAL_CATALOG": 62
+            },
+            "patterns": {
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 336,
+              "NUMBER_OR_VERSION_MISMATCH": 33,
+              "NO_NEARBY_CANDIDATE": 62,
+              "OTHER_NEAR_MATCH": 82,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 128,
+              "SINGLE_TOKEN_TYPO_LIKE": 4,
+              "QUERY_IS_SUBSET_OF_CANDIDATE": 12,
+              "EDITION_SIGNAL_MISMATCH": 3
+            }
+          },
+          "Switch": {
+            "missCount": 412,
+            "reasons": {
+              "PRICE_DATA_MISSING": 12,
+              "NOT_IN_LOCAL_CATALOG": 37,
+              "LOCAL_MATCH_FAILED": 363
+            },
+            "patterns": {
+              "NO_NEARBY_CANDIDATE": 37,
+              "OTHER_NEAR_MATCH": 59,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 32,
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 72,
+              "QUERY_IS_SUBSET_OF_CANDIDATE": 96,
+              "EDITION_SIGNAL_MISMATCH": 49,
+              "NUMBER_OR_VERSION_MISMATCH": 42,
+              "SINGLE_TOKEN_TYPO_LIKE": 13
+            }
+          },
+          "Wii": {
+            "missCount": 423,
+            "reasons": {
+              "LOCAL_MATCH_FAILED": 365,
+              "NOT_IN_LOCAL_CATALOG": 52,
+              "AMBIGUOUS_LOCAL_MATCH": 1,
+              "PRICE_DATA_MISSING": 5
+            },
+            "patterns": {
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 139,
+              "OTHER_NEAR_MATCH": 69,
+              "QUERY_IS_SUBSET_OF_CANDIDATE": 60,
+              "SINGLE_TOKEN_TYPO_LIKE": 26,
+              "NO_NEARBY_CANDIDATE": 52,
+              "NUMBER_OR_VERSION_MISMATCH": 64,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 6,
+              "EDITION_SIGNAL_MISMATCH": 1
+            }
+          },
+          "Wii U": {
+            "missCount": 47,
+            "reasons": {
+              "LOCAL_MATCH_FAILED": 41,
+              "NOT_IN_LOCAL_CATALOG": 6
+            },
+            "patterns": {
+              "QUERY_IS_SUPERSET_OF_CANDIDATE": 14,
+              "NUMBER_OR_VERSION_MISMATCH": 11,
+              "EDITION_SIGNAL_MISMATCH": 2,
+              "QUERY_IS_SUBSET_OF_CANDIDATE": 6,
+              "NO_NEARBY_CANDIDATE": 6,
+              "OTHER_NEAR_MATCH": 6,
+              "SINGLE_TOKEN_TYPO_LIKE": 1,
+              "CONDITION_OR_COMPLETENESS_QUALIFIER": 1
+            }
+          }
+        }
+      },
+      "latestMarketplaceWorkload": {
+        "generatedAt": "2026-12-01T23:36:36.405Z",
+        "candidateCount": 11,
+        "httpAttempts": 0,
+        "httpAttemptsSaved": 11,
+        "cacheHits": 0,
+        "successfulFills": 0,
+        "completedNegatives": 0,
+        "completedErrors": 0,
+        "deferredByBudget": 0,
+        "stopReason": "network-refresh-retired"
+      }
+    }
+  },
+  "timeToDeal": {
+    "latestMarketplaceRunGeneratedAt": "2026-12-01T23:36:36.405Z",
+    "freshListingToFirstValuationAttemptHours": {
+      "count": 6,
+      "p50": 0.041389,
+      "p75": 0.04961,
+      "p90": 0.068011,
+      "max": 0.068011
+    },
+    "valuationQueueWaitHours": {
+      "count": 8,
+      "p50": 0.000809,
+      "p75": 0.001063,
+      "p90": 0.003494,
+      "max": 0.003494
+    },
+    "discoveryToQueueHours": {
+      "count": 6,
+      "p50": 0.04058,
+      "p75": 0.048548,
+      "p90": 0.067202,
+      "max": 0.067202
+    },
+    "historicalTimeline": {
+      "trackedListings": 30000,
+      "firstObservationToReferenceHours": {
+        "count": 72,
+        "p50": 1.779114,
+        "p75": 3.278897,
+        "p90": 44.016753,
+        "max": 904.16852
+      },
+      "firstObservationToWatchOrBetterHours": {
+        "count": 27,
+        "p50": 0.062609,
+        "p75": 5.997017,
+        "p90": 142.285644,
+        "max": 149.69133
+      },
+      "firstObservationToNotificationHours": {
+        "count": 29837,
+        "p50": 0,
+        "p75": 0,
+        "p90": 0,
+        "max": 0.150816
+      },
+      "methodology": {
+        "firstObservedAt": "notification ledger firstObservedAt",
+        "firstReferenceAt": "first CeX enrichment report observed with a safe conservative reference after this telemetry state began",
+        "firstAlertableAt": "first CeX enrichment report observed at Watch-or-better after this telemetry state began",
+        "firstNotificationAt": "exact only when notificationCount was 1 when first captured; older multi-notification history is left unknown"
+      }
+    },
+    "cexStock": {
+      "detectedEventToAlertHours": {
+        "count": 0,
+        "p50": null,
+        "p75": null,
+        "p90": null,
+        "max": null
+      },
+      "externalStockAppearanceToDetection": {
+        "status": "unknown",
+        "reason": "CeX exposes the state observed by the scan, not the external timestamp when stock actually appeared."
+      },
+      "methodology": "Deal alerts are produced in the same live-confirmed scan as their qualifying CeX event."
+    }
+  },
+  "safety": {
+    "reportOnly": true,
+    "dealScoreChanged": false,
+    "networkBudgetChanged": false,
+    "unknownTimestampsRemainNull": true
+  }
+}

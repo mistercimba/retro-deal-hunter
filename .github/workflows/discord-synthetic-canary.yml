@@ -1,0 +1,83 @@
+name: Discord Synthetic Canary
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_one_synthetic_message:
+        description: Set true only after PR review and a separate final confirmation immediately before dispatch.
+        required: true
+        type: choice
+        default: NO_SEND
+        options:
+          - NO_SEND
+          - CONFIRM_ONE_SYNTHETIC_TEST_MESSAGE
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  verify-environment:
+    if: ${{ github.ref == 'refs/heads/main' && inputs.confirm_one_synthetic_message == 'CONFIRM_ONE_SYNTHETIC_TEST_MESSAGE' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      environment_verified: ${{ steps.preflight.outputs.environment_verified }}
+    steps:
+      - name: Check out the reviewed repository code
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            scripts/discord-natural-alerts.mjs
+            scripts/discord-synthetic-canary.mjs
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Require main and verify the pre-existing Environment
+        id: preflight
+        run: node scripts/discord-synthetic-canary.mjs preflight
+        env:
+          GITHUB_REF: ${{ github.ref }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_API_URL: ${{ github.api_url }}
+
+  send-one-message:
+    needs: verify-environment
+    if: ${{ needs.verify-environment.outputs.environment_verified == 'true' && inputs.confirm_one_synthetic_message == 'CONFIRM_ONE_SYNTHETIC_TEST_MESSAGE' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    environment:
+      name: discord-shadow-canary
+    permissions:
+      contents: read
+    steps:
+      - name: Check out the reviewed repository code
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Send one TEST/SYNTHETIC message
+        run: node scripts/discord-synthetic-canary.mjs send
+        env:
+          GITHUB_REF: ${{ github.ref }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_WORKFLOW: ${{ github.workflow }}
+          GITHUB_WORKSPACE: ${{ github.workspace }}
+          RUNNER_TEMP: ${{ runner.temp }}
+          DISCORD_SHADOW_CANARY_ENVIRONMENT: discord-shadow-canary
+          CONFIRM_ONE_SYNTHETIC_MESSAGE: ${{ inputs.confirm_one_synthetic_message }}
+          DISCORD_SHADOW_WEBHOOK_URL: ${{ secrets.DISCORD_SHADOW_WEBHOOK_URL }}

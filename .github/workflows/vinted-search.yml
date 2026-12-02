@@ -1,0 +1,401 @@
+name: Vinted Retro Search
+
+on:
+  workflow_dispatch:
+    inputs:
+      trigger_source:
+        description: 'Who requested this run? External schedulers must select external_scheduler.'
+        required: true
+        default: manual
+        type: choice
+        options: [manual, external_scheduler]
+      force:
+        description: 'Force this dispatch to execute without external-retry deduplication (manual UI default).'
+        required: true
+        default: true
+        type: boolean
+  schedule:
+    - cron: '50 7,19 * * *'
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  discover:
+    concurrency:
+      group: vinted-fresh-discovery
+      cancel-in-progress: false
+    runs-on: windows-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        shell: bash
+    outputs:
+      execute: ${{ steps.fallback.outputs.execute }}
+      trigger_source: ${{ steps.trigger.outputs.source }}
+      last_success_at: ${{ steps.fallback.outputs.last_success_at }}
+      reason: ${{ steps.fallback.outputs.reason }}
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Report trigger and scheduled cadence
+        id: trigger
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule || 'not scheduled' }}
+        run: |
+          if [ "${EVENT_NAME}" = schedule ]; then SOURCE=native_schedule_fallback
+          elif [ "${{ inputs.trigger_source }}" = external_scheduler ]; then SOURCE=external_scheduler
+          else SOURCE=manual; fi
+          echo "source=${SOURCE}" >> "$GITHUB_OUTPUT"
+          echo "VINTED_TRIGGER_SOURCE=${SOURCE}" >> "$GITHUB_ENV"
+          echo "Normalized trigger source: ${SOURCE}"
+          echo "Event schedule: ${EVENT_SCHEDULE}"
+          echo "Production cadence: external scheduler at 07:20 and 19:20 UTC; native fallback at 07:50 and 19:50 UTC"
+
+      - name: Sync to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          echo "Running Vinted discovery from $(git rev-parse --short HEAD)"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Install Vinted browser controller
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
+
+      - name: Decide whether production work is redundant
+        id: fallback
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo 'execute=true' >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = workflow_dispatch ] && [ "${{ inputs.force }}" = true ]; then
+            echo "Scan decision: execute (forced manual dispatch)"
+            echo 'reason=forced manual dispatch' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if ! curl --fail --silent --show-error \
+            -H "Authorization: Bearer ${GH_TOKEN}" -H 'Accept: application/vnd.github+json' \
+            "${GITHUB_API_URL}/repos/${GITHUB_REPOSITORY}/actions/workflows/vinted-search.yml/runs?per_page=30" > /tmp/vinted-workflow-runs.json; then
+            echo 'Actions API unavailable; conservatively executing.'
+            echo 'reason=Actions API unavailable; conservative execution' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          VINTED_WORKFLOW_RUNS_PATH=/tmp/vinted-workflow-runs.json \
+            VINTED_DECISION_MODE="${{ github.event_name == 'schedule' && 'native_fallback' || 'external_retry' }}" \
+            node scripts/vinted-schedule-policy.mjs decide
+
+      - name: Validate fast discovery scripts
+        if: steps.fallback.outputs.execute != 'false'
+        run: |
+          node --check scripts/search-vinted.mjs
+          node --check scripts/search-with-retry.mjs
+          node --check scripts/vinted-direct-browser.mjs
+          node --check scripts/vinted-discovery-provider.mjs
+          node --check scripts/triage.mjs
+          node --check scripts/publish-fresh-listings.mjs
+          node --check scripts/publish-basis-guard.mjs
+          bash -n scripts/push-fresh-listings.sh
+          node scripts/test-vinted-search-policy.mjs
+
+      - name: Search and triage Vinted
+        id: vinted_discovery
+        if: steps.fallback.outputs.execute != 'false'
+        continue-on-error: true
+        env:
+          VINTED_DISCOVERY_PROVIDER: direct-browser
+          VINTED_SEARCH_REQUEST_BUDGET: '6'
+          PRICE_DROP_MIN_EUR: '5'
+          PRICE_DROP_MIN_PERCENT: '20'
+        run: |
+          set -o pipefail
+          set +e
+          (node scripts/search-with-retry.mjs && node scripts/triage.mjs) 2>&1 | tee /tmp/vinted-search.log
+          exit_code=${PIPESTATUS[0]}
+          set -e
+          echo "exit_code=$exit_code" >> "$GITHUB_OUTPUT"
+          exit "$exit_code"
+
+      - name: Prepare Vinted fresh feed and handoff snapshot
+        id: fresh_prepare
+        if: steps.fallback.outputs.execute != 'false' && steps.vinted_discovery.outcome == 'success'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          set +e
+          (
+            cp data/new-candidates.json /tmp/vinted-fresh-candidates.json
+            node scripts/publish-fresh-listings.mjs vinted
+            handoff_dir="$RUNNER_TEMP/vinted-discovery-state"
+            handoff_archive="$RUNNER_TEMP/vinted-discovery-state.tgz"
+            rm -rf "$handoff_dir"
+            rm -f "$handoff_archive"
+            mkdir -p "$handoff_dir/data"
+            for file in \
+              data/latest.json data/latest.md data/new.json data/seen.json \
+              data/candidates.json data/candidates.md data/new-candidates.json data/new-candidates.md \
+              data/vinted-price-drops.json data/vinted-price-drops.md data/vinted-price-drop-cache.json \
+              data/resurface-vinted-generation.json; do
+              if [ -f "$file" ]; then cp "$file" "$handoff_dir/$file"; fi
+            done
+            test -f "$handoff_dir/data/new-candidates.json"
+            tar --force-local -C "$handoff_dir" -czf "$handoff_archive" data
+            test -f "$handoff_archive"
+          ) 2>&1 | tee /tmp/vinted-fresh.log
+          exit_code=${PIPESTATUS[0]}
+          set -e
+          echo "exit_code=$exit_code" >> "$GITHUB_OUTPUT"
+          exit "$exit_code"
+
+      - name: Publish Vinted fresh feed immediately
+        id: fresh_push
+        if: steps.fallback.outputs.execute != 'false' && steps.vinted_discovery.outcome == 'success' && steps.fresh_prepare.outcome == 'success'
+        continue-on-error: true
+        env:
+          VINTED_FRESH_CANDIDATES_SNAPSHOT: /tmp/vinted-fresh-candidates.json
+        run: |
+          set -o pipefail
+          set +e
+          bash scripts/push-fresh-listings.sh vinted 2>&1 | tee /tmp/vinted-push.log
+          exit_code=${PIPESTATUS[0]}
+          set -e
+          echo "exit_code=$exit_code" >> "$GITHUB_OUTPUT"
+          exit "$exit_code"
+
+      - name: Upload Vinted discovery handoff
+        id: handoff
+        if: steps.fallback.outputs.execute != 'false' && steps.vinted_discovery.outcome == 'success' && steps.fresh_prepare.outcome == 'success' && steps.fresh_push.outcome == 'success'
+        continue-on-error: true
+        uses: actions/upload-artifact@v6
+        with:
+          name: vinted-discovery-${{ github.run_id }}
+          # Do not use /tmp/vinted-discovery-state.tgz here: Git Bash and Node actions resolve /tmp differently on Windows.
+          path: ${{ runner.temp }}/vinted-discovery-state.tgz
+          if-no-files-found: error
+          retention-days: 1
+
+      - name: Record Vinted discovery failure
+        if: >-
+          always() && steps.fallback.outputs.execute != 'false' &&
+          (steps.vinted_discovery.outcome != 'success' ||
+           steps.fresh_prepare.outcome != 'success' ||
+           steps.fresh_push.outcome != 'success' ||
+           steps.handoff.outcome != 'success')
+        env:
+          VINTED_SEARCH_OUTCOME: failure
+          VINTED_SEARCH_EXIT_CODE: '1'
+        run: |
+          cat /tmp/vinted-search.log /tmp/vinted-fresh.log /tmp/vinted-push.log 2>/dev/null > /tmp/vinted-discovery.log || true
+          node scripts/vinted-run-status.mjs /tmp/vinted-discovery.log
+
+      - name: Persist Vinted discovery failure status
+        if: >-
+          always() && steps.fallback.outputs.execute != 'false' &&
+          (steps.vinted_discovery.outcome != 'success' ||
+           steps.fresh_prepare.outcome != 'success' ||
+           steps.fresh_push.outcome != 'success' ||
+           steps.handoff.outcome != 'success')
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp data/vinted-run-status.json /tmp/vinted-run-status.json
+          git restore --worktree --staged data/ || true
+          cp /tmp/vinted-run-status.json data/vinted-run-status.json
+          git add data/vinted-run-status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Record failed Vinted live run"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Report discovery outcome
+        if: always()
+        run: |
+          if [ "${{ steps.fallback.outputs.execute }}" = false ]; then
+            OUTCOME=deduplicated
+          elif [ "${{ steps.vinted_discovery.outcome }}" = success ] && [ "${{ steps.fresh_push.outcome }}" = success ] && [ "${{ steps.handoff.outcome }}" = success ]; then
+            OUTCOME=fresh-published
+          else
+            OUTCOME=failed
+          fi
+          echo "Trigger source: ${VINTED_TRIGGER_SOURCE}"
+          echo "Discovery outcome: ${OUTCOME}"
+          echo "Last successful production run: ${{ steps.fallback.outputs.last_success_at || 'not consulted' }}"
+          echo "Decision reason: ${{ steps.fallback.outputs.reason || 'conservative execution' }}"
+
+      - name: Fail unsuccessful Vinted discovery
+        if: >-
+          always() && steps.fallback.outputs.execute != 'false' &&
+          (steps.vinted_discovery.outcome != 'success' ||
+           steps.fresh_prepare.outcome != 'success' ||
+           steps.fresh_push.outcome != 'success' ||
+           steps.handoff.outcome != 'success')
+        run: exit 1
+
+  enrich:
+    needs: discover
+    if: needs.discover.result == 'success' && needs.discover.outputs.execute != 'false'
+    concurrency:
+      group: cex-shared-state
+      cancel-in-progress: false
+      queue: max
+    runs-on: windows-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Sync to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          echo "Running Vinted enrichment from $(git rev-parse --short HEAD)"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Install Vinted browser controller
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
+
+      - name: Download Vinted discovery handoff
+        uses: actions/download-artifact@v7
+        with:
+          name: vinted-discovery-${{ github.run_id }}
+          path: ${{ runner.temp }}/vinted-discovery-artifact
+
+      - name: Restore Vinted discovery state
+        run: |
+          # Legacy broken Windows form was: tar -xzf /tmp/vinted-discovery-artifact/vinted-discovery-state.tgz -C .
+          tar --force-local -xzf "$RUNNER_TEMP/vinted-discovery-artifact/vinted-discovery-state.tgz" -C .
+          test -f data/new-candidates.json
+          echo "Restored Vinted discovery handoff."
+
+      - name: Preflight heavy enrichment entrypoints
+        run: |
+          node --check scripts/prune-operational-state.mjs
+          node --check scripts/vinted-direct-browser.mjs
+          node --check scripts/vinted-detail-provider.mjs
+          node --check scripts/enrich-new-versioned.mjs
+          node --check scripts/vinted-visual-evidence.mjs
+          node --check scripts/vinted-visual-provider-gemini.mjs
+          node --check scripts/vinted-visual-enrich.mjs
+          node --check scripts/enrich-cex-semantic.mjs
+          node --check scripts/vinted-run-status.mjs
+          node --check scripts/vinted-schedule-policy.mjs
+          node --check scripts/publish-basis-guard.mjs
+
+      - name: Enrich Vinted details and valuation
+        id: vinted_enrich
+        continue-on-error: true
+        env:
+          VINTED_DETAIL_PROVIDER: direct-browser
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          VINTED_DETAIL_REQUEST_BUDGET: '1'
+          VINTED_VISUAL_PROVIDER_MODULE: './scripts/vinted-visual-provider-gemini.mjs'
+          VINTED_VISUAL_PRIMARY_MODEL: 'gemini-3.7-flash'
+          VINTED_VISUAL_FALLBACK_MODEL: 'gemini-3.5-flash-lite'
+          VINTED_VISUAL_MAX_LISTINGS: '6'
+          VINTED_VISUAL_MAX_API_REQUESTS: '10'
+          VINTED_VISUAL_MAX_IMAGES_PER_LISTING: '6'
+          VINTED_VISUAL_PHASE_BUDGET_MS: '180000'
+          VINTED_VISUAL_CACHE_PATH: 'data/vinted-visual-cache.json'
+          VINTED_VISUAL_TIMEOUT_MS: '60000'
+          VINTED_VISUAL_IMAGE_TIMEOUT_MS: '12000'
+          VINTED_VISUAL_MAX_INLINE_BYTES: '14680064'
+          VINTED_VISUAL_MIN_REQUEST_INTERVAL_MS: '7000'
+          VINTED_VISUAL_MAX_TRANSIENT_RETRIES: '2'
+          VINTED_VISUAL_RETRY_BASE_MS: '1500'
+          VINTED_VISUAL_THINKING_LEVEL: 'low'
+          CEX_MAX_QUERIES: '40'
+          CEX_CACHE_TTL_HOURS: '24'
+          PC_MARKETPLACE_REQUEST_BUDGET: '0'
+        run: |
+          set -o pipefail
+          set +e
+          (
+            node scripts/prune-operational-state.mjs cex &&
+            node scripts/enrich-new-versioned.mjs &&
+            node scripts/vinted-visual-enrich.mjs &&
+            OLX_REVIEW_MANIFEST_PATH=data/olx-review-generation.json node scripts/enrich-cex-semantic.mjs
+          ) 2>&1 | tee /tmp/vinted-enrich.log
+          exit_code=${PIPESTATUS[0]}
+          set -e
+          echo "exit_code=$exit_code" >> "$GITHUB_OUTPUT"
+          exit "$exit_code"
+
+      - name: Update Vinted observed-market shadow ledger
+        if: steps.vinted_enrich.outcome == 'success'
+        continue-on-error: true
+        run: node scripts/vinted-observed-market-ledger.mjs
+
+      - name: Record Vinted run status
+        if: always()
+        env:
+          VINTED_SEARCH_OUTCOME: ${{ steps.vinted_enrich.outcome }}
+          VINTED_SEARCH_EXIT_CODE: ${{ steps.vinted_enrich.outputs.exit_code }}
+        run: node scripts/vinted-run-status.mjs /tmp/vinted-enrich.log
+
+      - name: Report final scan outcome
+        if: always()
+        run: |
+          if [ "${{ steps.vinted_enrich.outcome }}" = success ]; then OUTCOME=completed; else OUTCOME=failed; fi
+          echo "Trigger source: ${{ needs.discover.outputs.trigger_source }}"
+          echo "Final scan outcome: ${OUTCOME}"
+          echo "Fresh feed was already published before this job entered cex-shared-state."
+          echo "Last successful production run: ${{ needs.discover.outputs.last_success_at || 'not consulted' }}"
+          echo "Decision reason: ${{ needs.discover.outputs.reason || 'conservative execution' }}"
+
+      - name: Commit updated results or failure status
+        if: always()
+        env:
+          VINTED_SEARCH_OUTCOME: ${{ steps.vinted_enrich.outcome }}
+          VINTED_TRIGGER_SOURCE: ${{ needs.discover.outputs.trigger_source }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          VINTED_ENRICH_PUBLISH_BASIS_SHA="$(git rev-parse HEAD)"
+
+          if [ "$VINTED_SEARCH_OUTCOME" = "success" ]; then
+            if [ "$VINTED_TRIGGER_SOURCE" = external_scheduler ] || [ "$VINTED_TRIGGER_SOURCE" = manual ]; then
+              node scripts/vinted-schedule-policy.mjs record-success
+            fi
+            git add data/
+          else
+            cp data/vinted-run-status.json /tmp/vinted-run-status.json
+            git restore --worktree --staged data/ || true
+            cp /tmp/vinted-run-status.json data/vinted-run-status.json
+            git add data/vinted-run-status.json
+          fi
+
+          if ! git diff --cached --quiet; then
+            if [ "$VINTED_SEARCH_OUTCOME" = "success" ]; then
+              git commit -m "Update Vinted search results"
+              git fetch origin main
+              PUBLISH_BASIS_PROFILE=vinted-enrich node scripts/publish-basis-guard.mjs "$VINTED_ENRICH_PUBLISH_BASIS_SHA" origin/main
+              git rebase origin/main
+            else
+              git commit -m "Record failed Vinted live run"
+              git pull --rebase origin main
+            fi
+            git push origin HEAD:main
+          else
+            echo "No data changes to commit."
+          fi
+
+          if [ "$VINTED_SEARCH_OUTCOME" != "success" ]; then
+            echo "Vinted heavy enrichment failed; fresh discovery remains published."
+            exit 1
+          fi

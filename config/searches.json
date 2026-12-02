@@ -1,0 +1,44 @@
+{
+  "country": "PT",
+  "order": "newest_first",
+  "perPage": 100,
+  "requestBudget": 6,
+  "defaultMaxPages": 1,
+  "stopAfterSeen": 5,
+  "queries": [
+    {"name": "Zelda NES", "query": "zelda nes", "catalogIds": [3002], "maxPages": 3, "paginationPriority": 100},
+    {"name": "Zelda GameCube", "query": "zelda gamecube", "catalogIds": [3002], "maxPages": 3, "paginationPriority": 95},
+    {"name": "Zelda Game Boy", "query": "zelda game boy", "catalogIds": [3002], "paginationPriority": 90},
+    {"name": "Zelda GBC", "query": "zelda gbc", "catalogIds": [3002], "paginationPriority": 90},
+    {"name": "Zelda GBA", "query": "zelda gba", "catalogIds": [3002], "paginationPriority": 90},
+
+    {"name": "GameCube", "query": "gamecube", "catalogIds": [3002], "maxPages": 3, "paginationPriority": 85},
+    {"name": "Console GameCube", "query": "console gamecube", "catalogIds": [3025], "maxPages": 2, "paginationPriority": 82},
+    {"name": "PS1", "query": "ps1", "catalogIds": [3002], "maxPages": 2, "paginationPriority": 78},
+    {"name": "PS2", "query": "ps2", "catalogIds": [3002], "maxPages": 2, "paginationPriority": 76},
+    {"name": "Console PS2", "query": "console ps2", "catalogIds": [3025], "maxPages": 2, "paginationPriority": 74},
+
+    {"name": "Bundle PT", "query": "lote gamecube", "catalogIds": [3002], "maxPages": 2, "paginationPriority": 72},
+    {"name": "Bundle Retro", "query": "lot gamecube", "catalogIds": [3002], "maxPages": 2, "paginationPriority": 71},
+    {"name": "Bundle PT", "query": "lote ps1", "catalogIds": [3002], "maxPages": 2, "paginationPriority": 68},
+    {"name": "Bundle Retro", "query": "lot ps1", "catalogIds": [3002], "maxPages": 2, "paginationPriority": 67},
+    {"name": "Bundle PT", "query": "lote ps2", "catalogIds": [3002], "maxPages": 2, "paginationPriority": 66},
+    {"name": "Bundle Retro", "query": "lot ps2", "catalogIds": [3002], "maxPages": 2, "paginationPriority": 65},
+
+    {"name": "GBA SP", "query": "game boy advance sp", "catalogIds": [3002]},
+    {"name": "Sega Mega Drive", "query": "sega mega drive", "catalogIds": [3002]},
+    {"name": "Sega Master System", "query": "sega master system", "catalogIds": [3002]},
+    {"name": "NES", "query": "nintendo nes", "catalogIds": [3002]},
+    {"name": "SNES", "query": "super nintendo", "catalogIds": [3002]},
+    {"name": "N64", "query": "nintendo 64", "catalogIds": [3002]},
+    {"name": "Game Boy", "query": "game boy", "catalogIds": [3002]},
+    {"name": "GBA", "query": "game boy advance", "catalogIds": [3002]},
+    {"name": "DS", "query": "nintendo ds", "catalogIds": [3002]},
+    {"name": "3DS", "query": "nintendo 3ds", "catalogIds": [3002]},
+    {"name": "Wii", "query": "nintendo wii", "catalogIds": [3002]},
+    {"name": "Wii U", "query": "wii u", "catalogIds": [3002]},
+    {"name": "Switch", "query": "nintendo switch", "catalogIds": [3002]},
+
+    {"name": "Magic Collection", "query": "magic the gathering collection"}
+  ]
+}

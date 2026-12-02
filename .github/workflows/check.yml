@@ -1,0 +1,165 @@
+name: PR Checks
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Validate Retro Hub derived valuation policy
+        run: node scripts/build-hunter-ui-policy.mjs --check
+
+      - name: Validate PAL catalog scraper parser
+        run: python3 tools/pricecharting-pal-scraper/test_scrape.py
+
+      - name: Validate PAL snapshot builder
+        run: |
+          node --check scripts/build-pricecharting-pal-catalog.mjs
+          node --check scripts/test-build-pricecharting-pal-catalog.mjs
+          node scripts/test-build-pricecharting-pal-catalog.mjs
+          node --check scripts/test-pricecharting-platform-refresh.mjs
+          node scripts/test-pricecharting-platform-refresh.mjs
+          node --check scripts/test-pricecharting-pal-refresh-workflow.mjs
+          node scripts/test-pricecharting-pal-refresh-workflow.mjs
+          node --check scripts/pricecharting-pal-reconcile.mjs
+          node --check scripts/test-pricecharting-pal-reconcile.mjs
+          node scripts/test-pricecharting-pal-reconcile.mjs
+          node --check scripts/test-pricecharting-pal-reconcile-workflow.mjs
+          node scripts/test-pricecharting-pal-reconcile-workflow.mjs
+
+      - name: Validate local PriceCharting shadow matching
+        run: |
+          node --check scripts/test-marketplace-local-shadow.mjs
+          node scripts/test-marketplace-local-shadow.mjs
+
+      - name: Validate PriceCharting local first
+        run: |
+          node --check scripts/marketplace-pricecharting-local.mjs
+          node --check scripts/test-marketplace-local-first.mjs
+          node scripts/test-marketplace-local-first.mjs
+          node --check scripts/pricecharting-local-miss.mjs
+          node --check scripts/test-pricecharting-local-miss.mjs
+          node scripts/test-pricecharting-local-miss.mjs
+          node --check scripts/pricecharting-local-miss-patterns.mjs
+          node --check scripts/test-pricecharting-local-miss-patterns.mjs
+          node scripts/test-pricecharting-local-miss-patterns.mjs
+          node --check scripts/pricecharting-local-miss-report-cache.mjs
+          node --check scripts/test-pricecharting-local-miss-report-cache.mjs
+          node scripts/test-pricecharting-local-miss-report-cache.mjs
+          node --check scripts/report-pricecharting-local-misses.mjs
+          node --check scripts/pricecharting-pal-supplement.mjs
+          node --check scripts/test-pricecharting-pal-supplement.mjs
+          node scripts/test-pricecharting-pal-supplement.mjs
+          node --check scripts/pricecharting-targeted-refresh.mjs
+          node --check scripts/refresh-pricecharting-product.mjs
+          node --check scripts/test-pricecharting-targeted-refresh.mjs
+          node scripts/test-pricecharting-targeted-refresh.mjs
+          node --check scripts/test-pricecharting-targeted-workflow.mjs
+          node scripts/test-pricecharting-targeted-workflow.mjs
+          node --check scripts/test-pricecharting-safe-token-equivalence.mjs
+          node scripts/test-pricecharting-safe-token-equivalence.mjs
+          node --check scripts/test-pricecharting-safe-token-boundaries.mjs
+          node scripts/test-pricecharting-safe-token-boundaries.mjs
+
+      - name: Validate CeX live catalog events
+        run: |
+          node --check scripts/cex-search-client.mjs
+          node scripts/test-cex-search-client.mjs
+          node --check scripts/cex-catalog-events.mjs
+          node --check scripts/test-cex-catalog-events.mjs
+          node scripts/test-cex-catalog-events.mjs
+          node --check scripts/report-cex-catalog-events.mjs
+          node --check scripts/cex-variant-signals.mjs
+          node --check scripts/test-cex-structured-variants.mjs
+          node scripts/test-cex-structured-variants.mjs
+          node --check scripts/catalog-observability.mjs
+          node --check scripts/test-catalog-observability.mjs
+          node scripts/test-catalog-observability.mjs
+          node --check scripts/test-catalog-observability-workflow.mjs
+          node scripts/test-catalog-observability-workflow.mjs
+          node --check scripts/test-cex-value-scout-local.mjs
+          node scripts/test-cex-value-scout-local.mjs
+          node --check scripts/test-cex-workflow-concurrency.mjs
+          node scripts/test-cex-workflow-concurrency.mjs
+
+      - name: Validate realtime alerts proposal contract
+        run: |
+          node --check scripts/test-realtime-alerts-proposal.mjs
+          node scripts/test-realtime-alerts-proposal.mjs
+
+      - name: Validate staged Retro Hub target reader
+        run: node --test scripts/read-retro-hub-targets.test.mjs scripts/observe-retro-hub-targets.test.mjs
+
+      - name: Validate scripts and regressions
+        run: |
+          node --check scripts/hunt-priorities.mjs
+          node --check scripts/import-hunt-priorities.mjs
+          node --check scripts/hunt-priorities-import.mjs
+          node --check scripts/build-hunt-priorities-snapshot.mjs
+          node --check scripts/hunt-priority-matcher.mjs
+          node --check scripts/test-hunt-priorities.mjs
+          node scripts/test-hunt-priorities.mjs
+          node --check scripts/test-hunt-priority-import.mjs
+          node scripts/test-hunt-priority-import.mjs
+          node --check scripts/test-hunt-priority-matcher.mjs
+          node scripts/test-hunt-priority-matcher.mjs
+          node --check scripts/vinted-direct-browser.mjs
+          node --check scripts/vinted-discovery-provider.mjs
+          node --check scripts/vinted-detail-provider.mjs
+          node --check scripts/test-vinted-direct-browser.mjs
+          node scripts/test-vinted-direct-browser.mjs
+          node --check scripts/test-vinted-discovery-provider.mjs
+          node scripts/test-vinted-discovery-provider.mjs
+          node --check scripts/test-vinted-detail-provider.mjs
+          node scripts/test-vinted-detail-provider.mjs
+          npm run check
+          node --check scripts/olx-playwright-fetch.mjs
+          node --check scripts/test-olx-playwright-validation.mjs
+          node scripts/test-olx-playwright-validation.mjs
+          node --check scripts/test-olx-browser-production-workflow.mjs
+          node scripts/test-olx-browser-production-workflow.mjs
+          node --check scripts/vinted-visual-input.mjs
+          node --check scripts/vinted-visual-budget.mjs
+          node --check scripts/vinted-visual-enrich.mjs
+          node --check scripts/test-vinted-visual-fast-lane.mjs
+          node scripts/test-vinted-visual-fast-lane.mjs
+          node --check scripts/test-vinted-visual-listing-budget.mjs
+          node scripts/test-vinted-visual-listing-budget.mjs
+          node --check scripts/test-vinted-gemini-request-headroom.mjs
+          node scripts/test-vinted-gemini-request-headroom.mjs
+          node --check scripts/test-olx-fresh-accessory-filter.mjs
+          node scripts/test-olx-fresh-accessory-filter.mjs
+          node --check scripts/test-olx-fresh-multicart-filter.mjs
+          node scripts/test-olx-fresh-multicart-filter.mjs
+          node --check scripts/olx-serp-aggregate-shadow.mjs
+          node --check scripts/test-olx-serp-aggregate-shadow.mjs
+          node scripts/test-olx-serp-aggregate-shadow.mjs
+          node --check scripts/test-olx-serp-aggregate-integration.mjs
+          node scripts/test-olx-serp-aggregate-integration.mjs
+          node --check scripts/test-olx-fresh-category-fallback.mjs
+          node scripts/test-olx-fresh-category-fallback.mjs
+          node --check scripts/test-vinted-production-preflight.mjs
+          node scripts/test-vinted-production-preflight.mjs
+
+

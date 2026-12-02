@@ -1,0 +1,179 @@
+name: OLX Fresh Listings
+
+on:
+  workflow_run:
+    workflows: ["OLX Retro Search"]
+    types: [requested]
+  workflow_dispatch:
+  schedule:
+    - cron: '8,38 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/olx-fresh-listings.yml'
+      - 'config/olx-fresh-serp.json'
+      - 'config/olx-serp-recall-baseline.json'
+      - 'scripts/olx-serp-fresh.mjs'
+      - 'scripts/olx-serp-aggregate-shadow.mjs'
+      - 'scripts/olx-serp-recall-audit.mjs'
+      - 'scripts/olx-serp-review.mjs'
+      - 'scripts/run-olx-serp-valuation.mjs'
+      - 'scripts/enrich-cex-semantic.mjs'
+      - 'scripts/publish-fresh-listings.mjs'
+      - 'scripts/run-olx-fresh.mjs'
+      - 'scripts/push-fresh-listings.sh'
+
+permissions:
+  contents: write
+
+run-name: "OLX fresh (${{ github.event_name == 'workflow_run' && github.event.workflow_run.display_title || github.event_name == 'schedule' && '30m SERP coverage' || github.event_name == 'push' && 'post-merge SERP coverage' || 'manual' }})"
+
+jobs:
+  publish:
+    # Only an execution that actually enters the publish job may supersede an
+    # older Fresh publication. Inert automatic workflow triggers must not
+    # cancel a live manual recovery run before their job-level `if` is applied.
+    concurrency:
+      group: olx-fresh-listings
+      cancel-in-progress: true
+    # Direct OLX Heavy is healthy and authoritative again. Keep this recovery
+    # workflow available manually, but automatic workflow_run/schedule/push
+    # triggers are intentionally inert so OLX consumes zero Scrappa credits
+    # during normal operation. Re-enable automatic execution only from new
+    # evidence that Direct OLX has materially degraded.
+    if: github.event_name == 'workflow_dispatch' && (github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' || github.event_name == 'push' || (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'schedule'))
+    runs-on: windows-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Sync to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          echo "Running OLX fresh lane from $(git rev-parse --short HEAD)"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Install hosted browser controller
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
+
+      - name: Validate fresh lane
+        run: |
+          node --check scripts/fresh-listings.mjs
+          node --check scripts/publish-fresh-listings.mjs
+          node --check scripts/probe-olx-source.mjs
+          node --check scripts/olx-playwright-fetch.mjs
+          node --check scripts/olx-fetch-client.mjs
+          node --check scripts/olx-serp-fresh.mjs
+          node --check scripts/olx-serp-aggregate-shadow.mjs
+          node --check scripts/olx-serp-recall-audit.mjs
+          node --check scripts/olx-serp-review.mjs
+          node --check scripts/run-olx-serp-valuation.mjs
+          node --check scripts/run-olx-fresh.mjs
+          node --check scripts/search-olx.mjs
+
+      - name: Publish fresh OLX listings
+        env:
+          SCRAPPA_API_KEY: ${{ secrets.SCRAPPA_API_KEY }}
+          OLX_FETCH_TRANSPORT: 'edge-playwright-headful'
+          OLX_BROWSER_TIMEOUT_MS: '30000'
+          OLX_BROWSER_SETTLE_MS: '1500'
+          OLX_BROWSER_IDLE_CLOSE_MS: '5000'
+          OLX_FETCH_TIMEOUT_MS: '30000'
+          OLX_FETCH_MAX_ATTEMPTS: '3'
+          OLX_FETCH_BACKOFF_MS: '500'
+          OLX_SOURCE_PROBE_REQUESTS: '3'
+          OLX_FRESH_REQUEST_BUDGET: '37'
+          OLX_FRESH_SERP_REQUEST_BUDGET: '3'
+          OLX_FRESH_SEARCH_DELAY_MS: '700'
+          OLX_FRESH_SERP_ONLY: ${{ (github.event_name == 'schedule' || github.event_name == 'push') && '1' || '0' }}
+        run: |
+          if [ "${OLX_FRESH_SERP_ONLY}" = 1 ]; then
+            echo "OLX Fresh emergency cadence: 3 bounded Scrappa Google Search queries; Nintendo/PlayStation stay canonical-detail only and handheld/Sega/Wii may additionally persist strict aggregate evidence as non-notifying shadow state."
+          else
+            echo "OLX Fresh recovery: GitHub-hosted Windows + reused headful Microsoft Edge; probe direct OLX search with 3 requests, then use the same healthy transport for bounded Fresh discovery; on total search outage use the bounded 3-query Scrappa SERP fallback."
+          fi
+          node scripts/run-olx-fresh.mjs
+          bash scripts/push-fresh-listings.sh olx
+
+  valuation:
+    needs: publish
+    if: needs.publish.result == 'success'
+    concurrency:
+      group: cex-shared-state
+      cancel-in-progress: false
+      queue: max
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Sync to published Fresh state
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          echo "OLX_SERP_VALUATION_BASIS_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          echo "Valuing OLX SERP recovery candidates from $(git rev-parse --short HEAD)"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Validate SERP review and valuation lane
+        run: |
+          bash -n scripts/pull-rebase-notification-state.sh
+          node --check scripts/publish-basis-guard.mjs
+          node --check scripts/olx-serp-review.mjs
+          node --check scripts/run-olx-serp-valuation.mjs
+          node --check scripts/enrich-cex-semantic.mjs
+
+      - name: Build bounded SERP review surface
+        env:
+          OLX_SERP_REVIEW_MAX_ITEMS: '12'
+          OLX_SERP_REVIEW_MAX_AGE_MINUTES: '90'
+        run: node scripts/olx-serp-review.mjs
+
+      - name: Value safe SERP recovery candidates
+        env:
+          OLX_REVIEW_PATH: data/olx-serp-review.json
+          OLX_REVIEW_MANIFEST_PATH: data/olx-serp-review-generation.json
+          CEX_MAX_QUERIES: '8'
+          CEX_MAX_QUEUE_ITEMS: '24'
+          CEX_CACHE_TTL_HOURS: '24'
+          PC_MARKETPLACE_REQUEST_BUDGET: '0'
+        run: |
+          echo "OLX SERP valuation: isolated OLX-only snapshot, max 12 recent review rows, max 8 live CeX queries, PriceCharting HTTP budget 0, no direct OLX detail requests."
+          echo "Isolation wrapper delegates to node scripts/enrich-cex-semantic.mjs only after replacing unrelated Vinted input and canonical queue/output state with isolated snapshots."
+          node scripts/run-olx-serp-valuation.mjs
+
+      - name: Commit SERP review and valuation results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add \
+            data/notification-state.json \
+            data/cex-cache.json \
+            data/cex-value-cache.json \
+            data/olx-serp-*.json \
+            data/olx-serp-*.md 2>/dev/null || true
+
+          if git diff --cached --quiet; then
+            echo "No OLX SERP review/valuation changes to commit."
+            exit 0
+          fi
+
+          git commit -m "Value OLX SERP recovery candidates"
+          PUBLISH_BASIS_SHA="$OLX_SERP_VALUATION_BASIS_SHA" bash scripts/pull-rebase-notification-state.sh
+          git push origin HEAD:main

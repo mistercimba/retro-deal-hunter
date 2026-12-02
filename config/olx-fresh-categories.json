@@ -1,0 +1,17 @@
+{
+  "baseUrl": "https://www.olx.pt/ads/",
+  "searches": [
+    {
+      "label": "Videojogos newest",
+      "query": "jogos",
+      "priority": 90,
+      "categoryUrl": "https://www.olx.pt/tecnologia-e-informatica/videojogos-consolas/videojogos/?search%5Border%5D=created_at%3Adesc"
+    },
+    {
+      "label": "Videojogos-Consolas newest",
+      "query": "consola jogos",
+      "priority": 80,
+      "categoryUrl": "https://www.olx.pt/tecnologia-e-informatica/videojogos-consolas/?search%5Border%5D=created_at%3Adesc"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+name: Vinted Direct Browser Probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vinted-direct-browser-probe-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  probe:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Install browser controller
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
+
+      - name: Validate probe code
+        run: |
+          node --check scripts/vinted-direct-browser.mjs
+          node --check scripts/vinted-direct-live-probe.mjs
+          node --check scripts/vinted-discovery-provider.mjs
+          node --check scripts/vinted-detail-provider.mjs
+          node scripts/test-vinted-direct-browser.mjs
+          node scripts/test-vinted-discovery-provider.mjs
+          node scripts/test-vinted-detail-provider.mjs
+
+      - name: Probe public Vinted catalogue and one item
+        env:
+          VINTED_DIRECT_PROBE_QUERY: 'zelda gamecube'
+          VINTED_DIRECT_PROBE_CATALOG_IDS: '3002'
+          VINTED_DIRECT_PROBE_SETTLE_MS: '2000'
+        run: |
+          echo 'Bounded technical canary: one production-like public catalog navigation + one public item navigation; no login, no private API, no proxy/stealth, no production writes.'
+          node scripts/vinted-direct-live-probe.mjs

@@ -1,0 +1,25 @@
+{
+  "baseUrl": "https://www.olx.pt/ads/",
+  "maxAgeDays": 7,
+  "searches": [
+    {
+      "label": "SERP Nintendo retro",
+      "query": "jogos nintendo",
+      "priority": 130,
+      "serpQuery": "site:olx.pt/d/anuncio (zelda OR gamecube OR \"nintendo 64\" OR snes OR nes)"
+    },
+    {
+      "label": "SERP PlayStation retro",
+      "query": "jogos playstation",
+      "priority": 120,
+      "serpQuery": "site:olx.pt/d/anuncio (\"playstation 2\" OR ps2 OR \"playstation 1\" OR ps1)"
+    },
+    {
+      "label": "SERP handheld Sega Wii",
+      "query": "jogos sega",
+      "priority": 110,
+      "serpQuery": "site:olx.pt (\"game boy\" OR gba OR \"nintendo ds\" OR 3ds OR wii OR sega) (\"Hoje\" OR inurl:d/anuncio)",
+      "aggregateShadow": true
+    }
+  ]
+}

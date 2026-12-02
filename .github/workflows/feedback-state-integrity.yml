@@ -1,0 +1,39 @@
+name: Feedback State Integrity
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'config/feedback.json'
+      - 'scripts/feedback-state.mjs'
+      - 'scripts/feedback-write.mjs'
+      - 'scripts/test-feedback-state.mjs'
+      - '.github/workflows/feedback-state-integrity.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'config/feedback.json'
+      - 'scripts/feedback-state.mjs'
+      - 'scripts/feedback-write.mjs'
+      - 'scripts/test-feedback-state.mjs'
+      - '.github/workflows/feedback-state-integrity.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-feedback-state:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Validate persisted feedback and review invariants
+        run: |
+          node --check scripts/feedback-state.mjs
+          node scripts/test-feedback-state.mjs

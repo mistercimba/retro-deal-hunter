@@ -1,0 +1,332 @@
+# New Vinted candidates — detailed review
+
+Generated: 2026-12-02T07:24:03.598Z
+Detail provider: direct-browser
+New candidates received: 262
+Carried from previous queue: 299
+Review queue considered: 561
+Uncached candidates before retention: 559
+Retained for detail queue: 300/300 max
+Evicted by queue retention: 259 (0 stale + 259 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
+Reused cached details: 0
+Pending after run: 299
+Deferred for detail budget: 299
+Detail attempts: 1/1
+Skipped before detail request: 2
+Non-terminal detail failures retained: 0
+Terminal detail failures evicted: 0
+
+> Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
+
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes rassemblées ici. Une cartouche unique. Cette compilation Zelda est la plus complète jamais sortie sur GBA — de la NES origi… | — | [Open on Vinted](https://www.vinted.pt/items/10966758283-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
+
+## Deferred
+
+- Lot jeux Zelda sur GBA — remains in bounded persistent queue; detail budget exhausted for this run
+- Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
+- Cartouche R4 Nintendo DS - 450 Jeux Préinstallés – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Reproduction Fourreau Pack Game Boy Zelda Tetris — remains in bounded persistent queue; detail budget exhausted for this run
+- R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 5 jeux GBA (reproductions) : Pokémon Émeraude, Zelda, Mario & Luigi — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 Jeux Zelda Gamecube Jap — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda 🧲 aimant 🧲 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote Zelda Oracle of Ages + Oracle of Seasons - GBC — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 5 jeux GameCube : Zelda Ocarina of Time, Mario Kart Double Dash, Tales of Symphonia — remains in bounded persistent queue; detail budget exhausted for this run
+- Libretto - manuale Zelda 2 The adventure of Link nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux collection Zelda game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux gamecube - StarFox, Super Smash Bros Melee et Zelda Wind Waker Complets — remains in bounded persistent queue; detail budget exhausted for this run
+- Reproduction Fourreau Pack Game Boy Zelda Tetris - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot game Boy advance + zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Insert custom Nintendo NES control deck The legend of Zelda custom rétro — remains in bounded persistent queue; detail budget exhausted for this run
+- Insert custom NES control deck The legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Insert Custom NES control deck Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux Game Boy Nintendo Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu vidéo Zelda II: The Adventure of Link - Nintendo disk famicom - nes Japon - IDOC14 — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo NES Classics The Legend of Zelda Europe — remains in bounded persistent queue; detail budget exhausted for this run
+- Déco murale réplique XL jeu"Zelda" NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES instruction booklet — remains in bounded persistent queue; detail budget exhausted for this run
+- Carte zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES Classics — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Game Boy Advance Sp + Jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 Jeux Zelda Game Boy Color - Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda (nes-ZL-FRA) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Nes - Notice originale et boite repro - FAH — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux GameCube : Zelda the Windwaker édition limitée+ Pokémon Colosseum — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Nes Classic — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia — remains in bounded persistent queue; detail budget exhausted for this run
+- Classic NES Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 the adventure of Link Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu NES / Nintendo - The legend of the zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇫🇷 Zelda fr super nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Game boy advancesp console caricatore zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot zelda skywardsword wii — remains in bounded persistent queue; detail budget exhausted for this run
+- Vend jeu Zelda II The Adventure of Link, cartouche loose NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Vend notice Zelda NES FAH — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link - NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link NES - Version originale NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link – Nintendo NES (Edizione Mattel / PAL) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II The Aventure Of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda super nes + street fighter super nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Gold NES Mattel — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 the adventure of link NES en FRA — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot zelda skywardsword switch 1 et 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- jeu nintendo nes Zelda 2"the adventure of link" — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu NES Zelda II The adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
+- NES - The legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Zelda II: The Adventure of Link • Nes Pal • 1985 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu vidéo The legend of zelda – Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu NES Zelda - Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Nintendo NES PAL cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
+- Legend of Zelda Nintendo nes fr Classic séries — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Vend carte Zelda NES FAH — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Juego The Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda - Nes - FRA - Nintendo / Loose — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo nes / fc The legend of zelda the hyrule fantasy Jap — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 Link Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 the adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo ) — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 the adventure of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Libretto Zelda 2 nes ita — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube noire + 5 jeux dont Zelda Twilight Princess et Wind Waker — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube violette + 16 jeux donc Zelda Collector — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Nintendo gamecube et jeux zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube Platinum Zelda Limited Edition Pak CIB + Memory Card + 4 Games — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 Zelda + Gamecube complète — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack GameCube+ Zelda windwaker et Twilight princess — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de Jeu Zelda édition collector Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux Game Cube - Paper Mario, Zelda, Soulcalibur, Worms — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack Game Cube violette - 2 manettes - 6 jeux dont Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Nintendo Wii complète en boîte + 23 jeux Pokémon, Zelda, Mario Galaxy 1 & 2 Resident Evil — remains in bounded persistent queue; detail budget exhausted for this run
+- Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Wii U pack premium the legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack Console Game Boy Advance SP Édition Zelda + Jeu The Minish Cap + Chargeur – 100% Officiel — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
+- lot game boy advance coque et vitre neuve jeux Pokémon émeraude, vert feuille et Zelda. — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack collector wii noire en boite • 7 Jeux cultes (zelda/mario 64) • hdmi & yuv • 2 manettes — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve — remains in bounded persistent queue; detail budget exhausted for this run
+- Gameboy advance + 14 games legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Wii U spéciale The legend of Zelda 11 jeux, 13 jeux Mario — remains in bounded persistent queue; detail budget exhausted for this run
+- Game boy color zelda Pokémon lot de jeux Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Nintendo Game Boy Metroid 2 & The legend of Zelda Link’s Awakening — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 Jeux Game Boy Advance - Metroid Fusion + Zelda four swords link to the past en boite version fr — remains in bounded persistent queue; detail budget exhausted for this run
+- Consola Game Boy Advance SP edición Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack 4 Juegos The Legend of Zelda (Nintendo ds y 3ds) — remains in bounded persistent queue; detail budget exhausted for this run
+- New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II The Adventure of Link – Nintendo NES – Version Française PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Nes Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda nes ita — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda - Nintendo NES - FR - mtr2 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Cartouche Nintendo nes dorée légend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- the legend of zelda – nintendo nes – cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda jeu NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 the adventure of link jeu NES — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇪🇸 Caja original The Legend of Zelda NES España — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR — remains in bounded persistent queue; detail budget exhausted for this run
+- zelda II the adventure of link nes – cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Gold Cartridge Nintendo Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES - Cartouche Dorée — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu NES - Zelda II: The Adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
+- The leyend of zelda,primera versión de esta saga para la Nintendo nes(precio a convenir) — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda (met handleiding) - Nintendo Entertainment System (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- the legend of zelda nes – magnifique cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Gold Cartridge NES pal B Boxed Tested & Working — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu The Legend of Zelda-NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda 2 nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda NES Pal ita — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda 2 Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo NES - Zelda II: The Adventure of Link (Cartouche Dorée + Fourreau) - PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo Nes -The Legend of Zelda PAL Fr — remains in bounded persistent queue; detail budget exhausted for this run
+- The leyend of zelda,primera versión de esta saga para la Nintendo nes(precio a convenir) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II The Adventure of Link NES en boîte — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 nes 🚫vintedGo 🇮🇹 — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda a link to the past super nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link – Nintendo NES (Original) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda en boite NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Carte The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 de la Nintendo NES versión europea — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link - Nintendo NES Mattel Version ITA + Manuale — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda NES console — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 nes 🚫vintedGo — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II the adventure of Link NES palmattel con scatola — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES Nintendo Funzionante ed originale — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend Of Zelda Nintendo Nes Fah — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇪🇸 The Legend of Zelda NES pal Spaco España — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux Zelda et link n'es et super nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend Of Zelda Nintendo Nes Fah — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 nes fah Nintendo the adventure of link — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend Of Zelda NES European Version Sealed — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend Of Zelda Nintendo Nes Fah — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda (NES) - Edición Italiana — remains in bounded persistent queue; detail budget exhausted for this run
+- The Lehend Of Zelda Nintendo Nes Fah — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend Of Zelda Nintendo Nes Fah Complet — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 1 NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Nintendo NES complet et testé — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend Of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- zelda 2 nintendo nes très bon état — remains in bounded persistent queue; detail budget exhausted for this run
+- Señales Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux NES - Zelda et Zelda II — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo NES The Legend Of Zelda: Zelda II — remains in bounded persistent queue; detail budget exhausted for this run
+- RARE Nintendo NES The Legend of Zelda Gold REV-A Full set CIB — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda classic series nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo (Zelda, Mario) NES Classic Mini NUOVO! — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu nes zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda – Nintendo NES – Complet en boîte (CIB) + Carte – PAL FAH — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo nes Control Deck + The Legend of Zelda Goud – Compleet in doos — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu NES : The legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu NES : Zelda 2 Adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda NES player choice — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda – Nintendo NES (Original) — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇪🇸 Zelda II: The Adventure of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 per Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda et zelda 2 Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda voor NES (USA, gouden cartridge) - compleet in doos met map — remains in bounded persistent queue; detail budget exhausted for this run
+- Vends deux jeux Zelda, Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda - NES - 8 bit - compleet — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda nes classic — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda castlevania megaman jeux Nintendo NES seul — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda nes classic — remains in bounded persistent queue; detail budget exhausted for this run
+- PLV Display Zelda 2 Nintendo NES US — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link - NES (Versión Española) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux Zelda 1 nes et carte — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Nintendo NES Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda nes classic — remains in bounded persistent queue; detail budget exhausted for this run
+- Cartouche Nes Zelda II complète d'origine FRA — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nes Zelda 2 Adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda I y Zelda II Nes USA — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II : the adventure of Link - NES - neuf scellé d'origine (PAL fah bandai) — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda jogo NES - Classic Series — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo nes / fc The legend of zelda the hyrule fantasy Jap — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux NES - Zelda et Zelda II — remains in bounded persistent queue; detail budget exhausted for this run
+- Lotto 2x Zelda NES - The Legend of Zelda + Zelda II Adventure of Link - Hong Kong Version Rarissima — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda gioco nes Nintendo oro — remains in bounded persistent queue; detail budget exhausted for this run
+- lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
+- lot de 3 plaques métalliques internes de dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 notices de sécurité Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- lot 3 clips de blindage nintendo gamecube dol-001 — remains in bounded persistent queue; detail budget exhausted for this run
+- lot Blindage bas - Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 5 notices jeu gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux Sims PC et GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 4 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮Lot de 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
+- lot de vis et pièces métalliques internes dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux Nintendo GameCube – FIFA 2003, FIFA 2004 et NBA 2004 🎮 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 23 notices de jeu DS, Gamecube, Xbox 360 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot gamecube game cube nintendo gc jeux les sims pochette boite mini cd fifa 2005 jaquette — remains in bounded persistent queue; detail budget exhausted for this run
+- vis et pièces internes en métal en lot dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux GameCube : FIFA Football 2003 & FIFA 06 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮Lot 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 jeux nintendo gc gamecube game cube les sims et indestructrible — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 jeux Nintendo Gc gamecube game cube les sims permis de sortir et in the city — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote retro videojuegos mando Genius juegos PSP y GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux vidéo : FIFA 2004 (GameCube), Dr Kawashima (DS), Kinect Adventures (Xbox 360) — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot 3 jeux PC - bon état — Explicit unsupported platform in title
+- Lot 2 jeux PS3 – inFAMOUS 2 + One Piece Pirate Warriors – PAL FR — Explicit unsupported platform in title

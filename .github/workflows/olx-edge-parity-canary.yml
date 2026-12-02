@@ -1,0 +1,121 @@
+name: OLX Edge Parity Canary
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: olx-retro-search
+  cancel-in-progress: false
+
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v5
+      - name: Resolve Linux Edge and display
+        id: edge
+        run: |
+          command -v xvfb-run
+          EDGE_PATH="$(command -v microsoft-edge || command -v microsoft-edge-stable || true)"
+          for candidate in /usr/bin/microsoft-edge /usr/bin/microsoft-edge-stable /opt/microsoft/msedge/msedge; do
+            if [ -z "$EDGE_PATH" ] && [ -x "$candidate" ]; then EDGE_PATH="$candidate"; fi
+          done
+          test -n "$EDGE_PATH"
+          echo "path=$EDGE_PATH" >> "$GITHUB_OUTPUT"
+          EDGE_VERSION="$("$EDGE_PATH" --version)"
+          echo "version=$EDGE_VERSION" >> "$GITHUB_OUTPUT"
+          echo "$EDGE_VERSION"
+          uname -a
+          cat /etc/os-release
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Install pinned controller
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
+      - name: Run Linux parity workload
+        env:
+          EDGE_PATH: ${{ steps.edge.outputs.path }}
+          EDGE_VERSION: ${{ steps.edge.outputs.version }}
+          PARITY_OS: ubuntu-24.04
+          PARITY_PLATFORM: linux
+          PARITY_XVFB: '1'
+        run: xvfb-run -a node scripts/probe-olx-edge-parity-canary.mjs config/olx-searches.json parity-linux.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parity-linux
+          path: parity-linux.json
+
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v5
+      - name: Resolve Windows Edge
+        id: edge
+        shell: powershell
+        run: |
+          $candidates = @(
+            (Join-Path $env:ProgramFiles 'Microsoft\\Edge\\Application\\msedge.exe'),
+            (Join-Path ${env:ProgramFiles(x86)} 'Microsoft\\Edge\\Application\\msedge.exe'),
+            (Join-Path $env:LOCALAPPDATA 'Microsoft\\Edge\\Application\\msedge.exe')
+          )
+          $edgePath = $candidates | Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
+          if (-not $edgePath) { throw 'Microsoft Edge executable was not found' }
+          $edgeFile = Get-Item -LiteralPath $edgePath
+          $productVersion = $edgeFile.VersionInfo.ProductVersion
+          if (-not $productVersion) { throw "Microsoft Edge version could not be read from file metadata" }
+          $edgeVersion = "Microsoft Edge $productVersion"
+          "path=$edgePath" | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding utf8 -Append
+          "version=$edgeVersion" | Out-File -FilePath $env:GITHUB_OUTPUT -Encoding utf8 -Append
+          Write-Host "Edge path: $edgePath"
+          Write-Host "Edge version: $edgeVersion"
+          Get-CimInstance Win32_OperatingSystem | Select-Object Caption, Version
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Install pinned controller
+        run: npm install --no-save --ignore-scripts --package-lock=false playwright-core@1.55.0
+      - name: Run Windows parity workload
+        env:
+          EDGE_PATH: ${{ steps.edge.outputs.path }}
+          EDGE_VERSION: ${{ steps.edge.outputs.version }}
+          PARITY_OS: windows-latest
+          PARITY_PLATFORM: windows
+          PARITY_XVFB: '0'
+        run: node scripts/probe-olx-edge-parity-canary.mjs config/olx-searches.json parity-windows.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parity-windows
+          path: parity-windows.json
+
+  compare:
+    needs: [linux, windows]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: parity-linux
+          path: linux
+      - uses: actions/download-artifact@v4
+        with:
+          name: parity-windows
+          path: windows
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Compare structural parity
+        run: node scripts/probe-olx-edge-parity-canary.mjs --compare linux/parity-linux.json windows/parity-windows.json
