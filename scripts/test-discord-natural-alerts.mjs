@@ -30,14 +30,14 @@ const baseItem = (overrides = {}) => ({
 });
 
 const olxRun = (overrides = {}) => ({
-  id: 36673158729, workflow_id: 336785638, name: 'OLX (external_scheduler)',
+  id: 36673158729, workflow_id: 438107273, name: 'OLX (external_scheduler)',
   event: 'workflow_dispatch', conclusion: 'success', head_branch: 'main', run_attempt: 1,
   created_at: '2026-09-30T05:23:10Z', run_started_at: '2026-09-30T05:23:10Z',
   updated_at: '2026-09-30T05:36:35Z', ...overrides,
 });
 
 const publisher = (overrides = {}) => ({
-  workflow: 'OLX Retro Search', workflowId: '336785638', runId: '36673158729',
+  workflow: 'OLX Retro Search', workflowId: '438107273', runId: '36673158729',
   runAttempt: 1, event: 'workflow_dispatch', triggerSource: 'external_scheduler', forced: false,
   ...overrides,
 });
@@ -178,7 +178,7 @@ assert.equal(selectOneNewIntent(
 
 // Native schedules are accepted only with the same-run publication marker.
 const nativeRun = {
-  id: 1234, workflow_id: 333396246, name: 'Vinted Retro Search', event: 'schedule',
+  id: 1234, workflow_id: 438107285, name: 'Vinted Retro Search', event: 'schedule',
   conclusion: 'success', head_branch: 'main', run_attempt: 1,
   created_at: '2026-09-30T07:50:00Z', run_started_at: '2026-09-30T07:50:00Z', updated_at: '2026-09-30T07:54:00Z',
 };
@@ -188,7 +188,7 @@ const nativeItem = baseItem({
 });
 const nativeShortlist = {
   meta: { status: 'current', generatedAt: '2026-09-30T07:53:30Z', publisherRun: {
-    workflow: 'Vinted Retro Search', workflowId: '333396246', runId: '1234', runAttempt: 1,
+    workflow: 'Vinted Retro Search', workflowId: '438107285', runId: '1234', runAttempt: 1,
     event: 'schedule', triggerSource: 'native_schedule_fallback', forced: false,
   } }, items: [nativeItem],
 };
@@ -330,7 +330,7 @@ try {
     GITHUB_EVENT_NAME: 'workflow_dispatch', GITHUB_EVENT_PATH: eventPath,
   });
   assert.deepEqual(metadata, {
-    workflow: 'OLX Retro Search', workflowId: '336785638', runId: '36673158729', runAttempt: 1,
+    workflow: 'OLX Retro Search', workflowId: '438107273', runId: '36673158729', runAttempt: 1,
     event: 'workflow_dispatch', triggerSource: 'external_scheduler', forced: false,
   });
   const payloadPath = path.join(temp, 'qualification.json');
