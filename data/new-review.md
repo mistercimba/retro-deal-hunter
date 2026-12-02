@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-02T14:23:18.329Z
+Generated: 2026-12-02T15:22:38.064Z
 Detail provider: direct-browser
-New candidates received: 150
+New candidates received: 118
 Carried from previous queue: 299
-Review queue considered: 449
-Uncached candidates before retention: 449
+Review queue considered: 417
+Uncached candidates before retention: 417
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 149 (0 stale + 149 over capacity)
+Evicted by queue retention: 117 (0 stale + 117 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda DS | R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda | 34.50 EUR | — | DS explicit/inferred in search listing | R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda - 🎮 Retrouvez les incontournables de Nintendo sur une seule carte multijeux ! 🔥 Plus de 340 jeux annoncés, dont : * Pokémon *… | — | [Open on Vinted](https://www.vinted.pt/items/11018544898-r4-cartouche-nintendo-ds-dsi-3ds-340-jeux-pokemon-mario-zelda) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées dans cette compilation. Une seule cartouche. Cette compilation Zelda rassemble le plus grand nombre de titres jamais publiés su… | — | [Open on Vinted](https://www.vinted.pt/items/11016571328-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
 - Cartouche R4 Nintendo DS - 450 Jeux Préinstallés – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Fourreau Pack Game Boy Zelda Tetris — remains in bounded persistent queue; detail budget exhausted for this run
 - R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GBA (reproductions) : Pokémon Émeraude, Zelda, Mario & Luigi — remains in bounded persistent queue; detail budget exhausted for this run
@@ -211,13 +210,13 @@ Terminal detail failures evicted: 0
 - Zelda II The Adventure of Link NES en boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes 🚫vintedGo 🇮🇹 — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link - Nintendo NES Mattel Version ITA + Manuale — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda a link to the past super nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link – Nintendo NES (Original) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda en boite NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 de la Nintendo NES versión europea — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II: The Adventure of Link - Nintendo NES Mattel Version ITA + Manuale — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES console — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +323,5 @@ Terminal detail failures evicted: 0
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮 Nintendo Gamecube avec manette et carte mémoire + Jeu enter the matrix – Lot complet — remains in bounded persistent queue; detail budget exhausted for this run
 - 11 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
