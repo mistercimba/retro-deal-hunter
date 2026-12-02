@@ -71,3 +71,32 @@ assert.match(workflow, /contents: read/);
 assert.doesNotMatch(workflow, /git push|contents: write/);
 
 console.log('Discord digest tests passed.');
+
+// Wishlist: conservative title/platform match, marked and listed first, never mixed across platforms.
+const { compileWishlist, wishlistMatch, platformKey } = await import('./discord-digest.mjs');
+assert.equal(platformKey('NDS'), platformKey('Nintendo DS'));
+assert.equal(platformKey('Game Boy Advance'), 'gba');
+const wishlist = compileWishlist([
+  { title: 'The Legend of Zelda: Oracle of Seasons', platform: 'GBC', priority: 'Alta', ceilingEur: 40 },
+  { title: 'Shadow Warriors', platform: 'NES', priority: 'Média', ceilingEur: null },
+]);
+assert.ok(wishlistMatch(wishlist, 'Zelda Oracle of Seasons GBC PAL', 'GBC'));
+assert.equal(wishlistMatch(wishlist, 'Zelda Oracle of Ages', 'GBC'), null, 'every significant word must appear');
+assert.equal(wishlistMatch(wishlist, 'Shadow Warriors', 'PS2'), null, 'platforms must agree when both are known');
+assert.ok(wishlistMatch(wishlist, 'Shadow Warriors cartucho', null), 'unknown listing platform still matches by title');
+const wishDigest = buildVintedDigest({ delta: { meta: { generatedAt: after }, items: [
+  { changeType: 'new', title: 'Shadow Warriors NES', price: 25, platform: 'NES', priority: 1, url: 'https://www.vinted.pt/items/9' },
+  ...delta.items,
+] }, shortlist: null, priceDrops: null, runStartedAt: started, wishlist });
+assert.ok(wishDigest.indexOf('Da tua Wishlist') < wishDigest.indexOf('Mais relevantes'));
+assert.match(wishDigest, /⭐ \[NES\] Shadow Warriors NES — \*\*25 €\*\*/);
+assert.equal((wishDigest.match(/Shadow Warriors NES/g) ?? []).length, 1, 'a Wishlist hit is not repeated in the general list');
+const cexWish = buildCexDigest({ events: { ...events, events: [...events.events,
+  { type: 'RESTOCK', boxName: 'Shadow Warriors', platform: 'NES', currentPrice: 30, cexUrl: 'https://pt.webuy.com/9' }] }, runStartedAt: started, wishlist });
+assert.match(cexWish, /⭐ 🔁 Voltou ao stock: Shadow Warriors \[NES\] \*\*30 €\*\*/);
+console.log('Discord digest Wishlist tests passed.');
+assert.match(workflow, /sparse-checkout: \|[\s\S]*vendor/, 'the digest imports the vendored target reader');
+assert.match(workflow, /RETRO_HUB_TARGETS_READ_TOKEN: \$\{\{ secrets\.RETRO_HUB_TARGETS_READ_TOKEN \}\}/);
+const digestSource = await fs.readFile(new URL('./discord-digest.mjs', import.meta.url), 'utf8');
+assert.doesNotMatch(digestSource, /writeFile|appendFile/, 'the Wishlist is never written to disk');
+console.log('Discord digest workflow tests passed.');

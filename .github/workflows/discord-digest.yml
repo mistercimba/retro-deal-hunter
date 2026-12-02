@@ -29,6 +29,7 @@ jobs:
           sparse-checkout: |
             scripts
             data
+            vendor
 
       - name: Set up Node.js
         uses: actions/setup-node@v5
@@ -40,4 +41,6 @@ jobs:
           WORKFLOW_NAME: ${{ github.event.workflow_run.name }}
           RUN_STARTED_AT: ${{ github.event.workflow_run.run_started_at }}
           DISCORD_SHADOW_WEBHOOK_URL: ${{ secrets.DISCORD_SHADOW_WEBHOOK_URL }}
+          # Live Wishlist from the private Collection; held in memory only, never written or logged.
+          RETRO_HUB_TARGETS_READ_TOKEN: ${{ secrets.RETRO_HUB_TARGETS_READ_TOKEN }}
         run: node scripts/discord-digest.mjs run "$WORKFLOW_NAME" "$RUN_STARTED_AT"
