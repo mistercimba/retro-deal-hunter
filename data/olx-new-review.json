@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T17:24:22.750Z",
+    "generatedAt": "2026-12-02T20:24:45.494Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 16,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83158,
-      "rotationOffset": 8,
+      "rotationSlot": 83159,
+      "rotationOffset": 24,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 24,
-    "feedbackSuppressedCount": 170,
+    "feedbackSuppressedCount": 219,
     "feedbackSuppressedReasons": {
-      "terminal-card:per-item-catalogue": 12,
-      "terminal-card:standalone-accessory": 59,
-      "terminal-card:unsupported-platform": 95,
+      "terminal-card:unsupported-platform": 142,
+      "terminal-card:per-item-catalogue": 13,
+      "terminal-card:standalone-accessory": 60,
       "terminal-card:wanted-only": 4
     },
-    "directLinksFound": 1619,
-    "candidates": 3,
-    "eligible": 95,
-    "newCandidates": 3,
+    "directLinksFound": 1600,
+    "candidates": 2,
+    "eligible": 93,
+    "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18316,
-    "reviewQueueRemaining": 18316,
+    "detailDeferred": 18351,
+    "reviewQueueRemaining": 18351,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -75,7 +75,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -96,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -130,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 2,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -141,7 +141,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 85,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -173,7 +173,7 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 59,
+          "uniqueIds": 60,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -196,7 +196,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -273,7 +273,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -290,118 +290,52 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy color consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance sp",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo ds consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo 3ds consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
           "label": "Sega",
-          "query": "lote jogos sega",
+          "query": "jogos dreamcast",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 96,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 98,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 49,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "NES",
+          "query": "jogos nes",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -411,8 +345,8 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "consola sega",
+          "label": "SNES",
+          "query": "jogos snes",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -422,30 +356,96 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos mega drive",
+          "label": "N64",
+          "query": "jogos nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 43,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos master system",
+          "label": "Game Boy",
+          "query": "jogos game boy",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 38,
+          "uniqueIds": 44,
           "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBC",
+          "query": "jogos game boy color",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
         },
         {
-          "label": "Sega",
-          "query": "jogos mega cd",
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 45,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 44,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 4,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii U",
+          "query": "jogos wii u",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -455,11 +455,11 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos sega saturn",
+          "label": "Switch",
+          "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,48 +469,49 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 110,
-      "attemptedListings": 6,
-      "completedThisRun": 16,
-      "cacheHitsThisRun": 10,
+      "queuedForVisual": 167,
+      "attemptedListings": 7,
+      "completedThisRun": 78,
+      "cacheHitsThisRun": 71,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 94,
+      "deferredThisRun": 89,
       "noImagesThisRun": 0,
-      "imagesSelected": 31,
+      "imagesSelected": 27,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 45054,
+      "elapsedMs": 46306,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 2,
-        "fallbackApiRequests": 6,
-        "primaryTransientRetries": 1,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
+        "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
-        "transientRetries": 1,
+        "transientRetries": 0,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "deferred": 94,
-        "completed": 138
+        "completed": 147,
+        "deferred": 89,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
     "qualityRefresh": 2,
-    "qualityRejected": 0,
+    "qualityRejected": 1,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 3,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,49 +520,74 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDHRusw",
-      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-support-zelda-edition-IDHRusw.html",
-      "title": "Nintendo switch support Zelda edition",
-      "description": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores acresce os portes por ctt registado para que possa seguir a encomenda. Envie mensagem privada se estiver interessado ou mesmo até se quiser noutra versão e/ou cor",
-      "price": 22,
+      "id": "IDFL8xm",
+      "url": "https://www.olx.pt/d/anuncio/lote-ps2-sonic-riders-i-ii-IDFL8xm.html",
+      "title": "Lote ps2 - SONIC RIDERS I & II",
+      "description": "jogos da playstation 2 (ps2) . SONIC RIDERS . SONIC RIDERS 2 em bom estado. 10 € pelos 2 jogos",
+      "price": 10,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/uj9eh63ao4q02-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4fdvasy7m87j1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/udlk6wij7kui1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/v1xarqaaydx62-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uj9eh63ao4q02-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uj9eh63ao4q02-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T17:29:40.617Z",
+      "fetchedAt": "2026-12-02T20:33:29.922Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Nintendo switch support Zelda edition",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 22,
+        "advertisedTitle": "Lote ps2 - SONIC RIDERS I & II",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 10,
         "currency": "EUR",
-        "description": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores acresce os portes por ctt registado para que possa seguir a encomenda. Envie mensagem privada se estiver interessado ou mesmo até se quiser noutra versão e/ou cor",
+        "description": "jogos da playstation 2 (ps2) . SONIC RIDERS . SONIC RIDERS 2 em bom estado. 10 € pelos 2 jogos",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4fdvasy7m87j1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/udlk6wij7kui1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/v1xarqaaydx62-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uj9eh63ao4q02-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uj9eh63ao4q02-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 12,
+          "statedCount": 2,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Sonic Riders",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sonic Riders: Zero Gravity",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -571,8 +597,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo switch support Zelda edition",
-          "advertisedPlatform": "Switch",
+          "advertisedTitle": "Lote ps2 - SONIC RIDERS I & II",
+          "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -582,321 +608,51 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 100,
+      "discoveryPriority": 130,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
+          "label": "Bundle",
+          "query": "lote ps2",
           "overlapTerms": [
-            "zelda"
+            "lote",
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "overlapTerms": [
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 105,
-      "effectivePrice": 22,
+      "effectivePrice": 10,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 22,
-        "effectivePrice": 22,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 22,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 22,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 22,
-            "status": "unknown",
-            "evidence": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores ac"
-          },
-          {
-            "priceEur": 21,
-            "status": "unknown",
-            "evidence": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores ac"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-02T17:24:22.750Z",
-        "detailSelectedAt": "2026-12-02T17:29:35.915Z",
-        "detailFetchedAt": "2026-12-02T17:29:40.617Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKjtg",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-phantom-hourglass-nintendo-ds-completo-IDJKjtg.html",
-      "title": "The Legend of Zelda: Phantom Hourglass Nintendo DS completo",
-      "description": "Jogo para Nintendo DS, da minha coleção pessoal, muito estimado e em bom estado, completamente funcional. Caixa e manual em Francês, jogo em diversos idiomas para escolha. Envio rápido e cuidadoso, desconto para conjuntos Entrega em mão na zona da Areosa/Antas ou Cedofeita, mediante combina prévia. Portes a cargo do comprador.",
-      "price": 33,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/jpxhfi8zzdqp2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/jpxhfi8zzdqp2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/p3v6v1itg0gz2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ngm64r9fp3i43-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2t121x0sq20k-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gudwdt0wddch-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/jpxhfi8zzdqp2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-02T17:31:04.180Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda: Phantom Hourglass Nintendo DS completo",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": 33,
-        "currency": "EUR",
-        "description": "Jogo para Nintendo DS, da minha coleção pessoal, muito estimado e em bom estado, completamente funcional. Caixa e manual em Francês, jogo em diversos idiomas para escolha. Envio rápido e cuidadoso, desconto para conjuntos Entrega em mão na zona da Areosa/Antas ou Cedofeita, mediante combina prévia. Portes a cargo do comprador.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/jpxhfi8zzdqp2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/p3v6v1itg0gz2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ngm64r9fp3i43-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2t121x0sq20k-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gudwdt0wddch-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/jpxhfi8zzdqp2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda: Phantom Hourglass Nintendo DS completo",
-          "advertisedPlatform": "DS",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
-      },
-      "platform": "DS",
-      "identifiedTarget": "DS",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 100,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 125,
-      "dealScore": 40,
-      "effectivePrice": 33,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 33,
-        "effectivePrice": 33,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 33,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 33,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-02T17:24:22.750Z",
-        "detailSelectedAt": "2026-12-02T17:29:35.915Z",
-        "detailFetchedAt": "2026-12-02T17:31:04.180Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKjOm",
-      "url": "https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-switch-IDJKjOm.html",
-      "title": "Zelda Breath of the Wild (Switch)",
-      "description": "The Legend of Zelda: Breath of the Wild é um videojogo de aventura para a consola Nintendo Switch. No top dos melhores jogos da Switch de todos os tempos. Também vendo outros jogos, vejam o meu perfil. Preços podem ser negociado na compra de vários. Entrega em mãos na zona da Amadora, Sintra, Lisboa, etc",
-      "price": 35,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/kr7hs7u4serz1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/kr7hs7u4serz1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ky3rzu3b8bvd3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8174xh368qbh-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/kr7hs7u4serz1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-02T17:31:23.627Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Zelda Breath of the Wild (Switch)",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 35,
-        "currency": "EUR",
-        "description": "The Legend of Zelda: Breath of the Wild é um videojogo de aventura para a consola Nintendo Switch. No top dos melhores jogos da Switch de todos os tempos. Também vendo outros jogos, vejam o meu perfil. Preços podem ser negociado na compra de vários. Entrega em mãos na zona da Amadora, Sintra, Lisboa, etc",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/kr7hs7u4serz1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ky3rzu3b8bvd3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8174xh368qbh-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/kr7hs7u4serz1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda Breath of the Wild (Switch)",
-          "advertisedPlatform": "Switch",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
-      },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 35,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 35,
-        "effectivePrice": 35,
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
         "saleMode": "advertised",
         "note": null
       },
@@ -905,11 +661,15 @@
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "consola nintendo jogos"
+          "query": "lote ps2"
         },
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
+          "label": "Bundle",
+          "query": "ps2 consola jogos"
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2"
         }
       ],
       "verdict": "REVIEW",
@@ -922,9 +682,148 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 35,
+        "headlinePriceEur": 10,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 35,
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "jogos da playstation 2 (ps2) . SONIC RIDERS . SONIC RIDERS 2 em bom estado. 10 € pelos 2 jogos"
+          }
+        ],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-02T20:24:45.494Z",
+        "detailSelectedAt": "2026-12-02T20:31:05.486Z",
+        "detailFetchedAt": "2026-12-02T20:33:29.922Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJKjD3",
+      "url": "https://www.olx.pt/d/anuncio/metroid-prime-4-beyond-switch-selado-IDJKjD3.html",
+      "title": "Metroid Prime 4 Beyond (Switch / selado)",
+      "description": "Metroid Prime 4: Beyond é um videojogo para Nintendo Switch, vendo novo selado na caixa. Também vendo outros jogos, vejam o meu perfil. Preços podem ser negociado na compra de vários. Entrega em mãos na zona da Amadora, Sintra, Lisboa, etc",
+      "price": 34,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/6eetn54h30g41-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6eetn54h30g41-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ke4o6dp0x1um2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6eetn54h30g41-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T20:32:56.475Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Metroid Prime 4 Beyond (Switch / selado)",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 34,
+        "currency": "EUR",
+        "description": "Metroid Prime 4: Beyond é um videojogo para Nintendo Switch, vendo novo selado na caixa. Também vendo outros jogos, vejam o meu perfil. Preços podem ser negociado na compra de vários. Entrega em mãos na zona da Amadora, Sintra, Lisboa, etc",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6eetn54h30g41-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ke4o6dp0x1um2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6eetn54h30g41-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Metroid Prime 4 Beyond (Switch / selado)",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 45,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 45,
+      "dealScore": 40,
+      "effectivePrice": 34,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 34,
+        "effectivePrice": 34,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 34,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 34,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -934,9 +833,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-02T17:24:22.750Z",
-        "detailSelectedAt": "2026-12-02T17:29:35.915Z",
-        "detailFetchedAt": "2026-12-02T17:31:23.627Z",
+        "firstDirectObservedAt": "2026-12-02T20:24:45.494Z",
+        "detailSelectedAt": "2026-12-02T20:31:05.486Z",
+        "detailFetchedAt": "2026-12-02T20:32:56.475Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -946,5 +845,5 @@
       }
     }
   ],
-  "generationId": "fcf16025-b735-42f2-a24a-c95d64dda3b9"
+  "generationId": "f7a8cf08-a737-42f3-976b-c8a1a5e1f586"
 }
