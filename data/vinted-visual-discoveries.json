@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T20:23:31.723Z",
-    "sourceReviewGeneratedAt": "2026-12-02T20:22:53.328Z",
-    "sourceCandidatesGeneratedAt": "2026-12-02T20:21:35.719Z",
+    "generatedAt": "2026-12-02T21:23:30.713Z",
+    "sourceReviewGeneratedAt": "2026-12-02T21:22:51.559Z",
+    "sourceCandidatesGeneratedAt": "2026-12-02T21:21:33.614Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 132,
-    "visualInputCount": 133,
+    "freshCandidateInputCount": 81,
+    "visualInputCount": 82,
     "enabled": true,
-    "eligibleCount": 133,
+    "eligibleCount": 82,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 4,
-      "gamecube": 1,
-      "ps1-ps2": 119,
-      "bundle": 8,
-      "other": 0
+      "zelda-nes": 0,
+      "zelda-other": 12,
+      "gamecube": 3,
+      "ps1-ps2": 62,
+      "bundle": 4,
+      "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 2,
       "gamecube": 1,
-      "ps1-ps2": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 118,
-      "bundle": 7,
-      "other": 0
+      "zelda-other": 10,
+      "gamecube": 2,
+      "ps1-ps2": 60,
+      "bundle": 3,
+      "other": 1
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 127,
+    "deferredByBudget": 76,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,25 +75,73 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11033416603",
-      "title": "R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda",
-      "price": "34.50",
+      "listingId": "11054105057",
+      "title": "Zelda collection GameCube",
+      "price": "45.00",
       "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11033416603-r4-cartouche-nintendo-ds-dsi-3ds-340-jeux-pokemon-mario-zelda",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11054105057-zelda-collection-gamecube",
       "components": [
         {
-          "label": "R4 flashcard",
-          "type": "accessory",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
+          "label": "The Legend of Zelda",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Collector's Edition",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 2,
+          "sourceImageIndexes": [
+            2
+          ]
+        },
+        {
+          "label": "The Legend of Zelda: Collector's Edition",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Collector's Edition",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "The Legend of Zelda: Majora's Mask",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Collector's Edition",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 5,
+          "sourceImageIndexes": [
+            5
+          ]
+        },
+        {
+          "label": "The Legend of Zelda: Ocarina of Time",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Collector's Edition",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 4,
+          "sourceImageIndexes": [
+            4
+          ]
+        },
+        {
+          "label": "Zelda II: The Adventure of Link",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Collector's Edition",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 3,
           "sourceImageIndexes": [
@@ -103,12 +151,73 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "R4 flashcard",
-            "platform": "DS",
+            "title": "The Legend of Zelda",
+            "platform": "GameCube",
+            "edition": "Collector's Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 2,
+            "sourceImageIndexes": [
+              2
+            ]
+          },
+          {
+            "title": "The Legend of Zelda: Collector's Edition",
+            "platform": "GameCube",
+            "edition": "Collector's Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "The Legend of Zelda: Majora's Mask",
+            "platform": "GameCube",
+            "edition": "Collector's Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 5,
+            "sourceImageIndexes": [
+              5
+            ]
+          },
+          {
+            "title": "The Legend of Zelda: Ocarina of Time",
+            "platform": "GameCube",
+            "edition": "Collector's Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 4,
+            "sourceImageIndexes": [
+              4
+            ]
+          },
+          {
+            "title": "Zelda II: The Adventure of Link",
+            "platform": "GameCube",
+            "edition": "Collector's Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -121,22 +230,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 5,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
+        "saleMode": "whole-lot",
+        "confidence": "high",
         "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 34.5,
+        "effectiveListingPrice": 45,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 34.5,
+          "bundleUnitPrice": 9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.029
+          "identifiedValueDensity": 0.1111
         },
         "evidence": {
           "positive": {
@@ -145,31 +252,169 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 34.5,
+            "listingWideAskingPrice": 45,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "21582474a1f09de247ef8c5ddf471f7a4f3cbf20287f6f33cee92631fd0265c9"
+      "visualInputFingerprint": "d9dc48939573e3331106775d0918cee6d955f3cfe5c179310351a6bab074405d"
     },
     {
       "source": "vinted",
-      "listingId": "11063591222",
-      "title": "Zelda II : The Adventure of Link Nintendo NES – cartouche dorée + fourreau (PAL FRA)",
-      "price": "45.00",
+      "listingId": "11064672538",
+      "title": "Lot de 3 jeux Nintendo game cube",
+      "price": "15.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11063591222-zelda-ii-the-adventure-of-link-nintendo-nes-cartouche-doree-fourreau-pal-fra",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11064672538-lot-de-3-jeux-nintendo-game-cube",
       "components": [
         {
-          "label": "Zelda II: The Adventure of Link",
+          "label": "007: Agent Under Fire",
           "type": "game",
-          "platform": "NES",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA Football 2005",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Medal of Honor: European Assault",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "007: Agent Under Fire",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA Football 2005",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Medal of Honor: European Assault",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "e120f519c4345e54e291db38ec7a03bea2f2c2ac0cb7b422224acf518484ae38"
+    },
+    {
+      "source": "vinted",
+      "listingId": "8137903313",
+      "title": "Nintendo Switch lite : Lot Housse Zelda Breath of the wild + 11 Gamecase",
+      "price": "10.00",
+      "currency": "EUR",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/8137903313",
+      "components": [
+        {
+          "label": "Nintendo Switch Game Cases",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Switch Zelda Breath of the Wild Carrying Case",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -179,12 +424,26 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Zelda II: The Adventure of Link",
-            "platform": "NES",
+            "title": "Nintendo Switch Game Cases",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Switch Zelda Breath of the Wild Carrying Case",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -197,181 +456,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 45,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 45,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0222
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c75f4c697f0e89590158c8dee12a3b9e654a298bae6cf6c84e6e098766654e48"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11063421522",
-      "title": "Primal - Collection Edition – PlayStation 2",
-      "price": "24.99",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11063421522-primal-collection-edition-playstation-2",
-      "components": [
-        {
-          "label": "Primal",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Édition Collector",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Primal",
-            "platform": "PS2",
-            "edition": "Édition Collector",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 24.99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 24.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 24.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0b20ff3504fe71d2aa852445d09ce9a4ba5dfcce6b34079e931380111090f39f"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11063965466",
-      "title": "Need for speed poursuite infernal 2 gamecube",
-      "price": "10.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11063965466-need-for-speed-poursuite-infernal-2-gamecube",
-      "components": [
-        {
-          "label": "Need for Speed Poursuite Infernale 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Need for Speed Poursuite Infernale 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
         "effectiveListingPrice": 10,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -382,13 +480,275 @@
             "quantitySignalsConflict": false,
             "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "1f90b7ad8b9c6c9c7fee875fd0055728028449580a991a02f26acba5f6515ea1"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11064717828",
+      "title": "Conflict desert storm collection complète ps2",
+      "price": "20.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11064717828-conflict-desert-storm-collection-complete-ps2",
+      "components": [
+        {
+          "label": "Conflict: Desert Storm",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Conflict: Desert Storm II",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Conflict: Global Terror",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Conflict: Vietnam",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Conflict: Desert Storm",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Conflict: Desert Storm II",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Conflict: Global Terror",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Conflict: Vietnam",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2c4fff82c519c2064a6e6e764e66daa7134bf7b0acdec83e55115c4ffec4fff0"
+      "visualInputFingerprint": "0ecddd123538dcb54d850d5922e7e65294953b9e2e77f49367acec9ade068ce3"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11064762783",
+      "title": "Lot manette PlayStation 1 et 2 - Non testée",
+      "price": "25.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11064762783-lot-manette-playstation-1-et-2-non-testee",
+      "components": [
+        {
+          "label": "PlayStation 2 DualShock 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation Controller",
+          "type": "accessory",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 2 DualShock 2 Controller",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation Controller",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 25,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 12.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.08
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "c726d0c36a0a94fb6b3713015dcdd80aaaa268ce40d7e030cd93ca034c86b268"
     }
   ]
 }
