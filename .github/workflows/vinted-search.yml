@@ -15,7 +15,7 @@ on:
         default: true
         type: boolean
   schedule:
-    - cron: '50 7,19 * * *'
+    - cron: '20 7-23 * * *'
 
 permissions:
   contents: write
@@ -54,7 +54,7 @@ jobs:
           echo "VINTED_TRIGGER_SOURCE=${SOURCE}" >> "$GITHUB_ENV"
           echo "Normalized trigger source: ${SOURCE}"
           echo "Event schedule: ${EVENT_SCHEDULE}"
-          echo "Production cadence: external scheduler at 07:20 and 19:20 UTC; native fallback at 07:50 and 19:50 UTC"
+          echo "Production cadence: native schedule hourly at :20, 07-23 UTC"
 
       - name: Sync to latest main
         run: |

@@ -10,7 +10,7 @@ const workflowStatus = await fs.readFile(new URL('../docs/workflow-status.md', i
 
 const scheduleBlock = workflow.slice(workflow.indexOf('  schedule:'), workflow.indexOf('\npermissions:'));
 const crons = [...scheduleBlock.matchAll(/^\s*- cron:\s*['"]([^'"]+)['"]\s*$/gm)].map((match) => match[1]);
-assert.deepEqual(crons, ['50 7,19 * * *'], 'Vinted has exactly the 30-minute-late native fallback cron');
+assert.deepEqual(crons, ['20 7-23 * * *'], 'Vinted runs hourly at :20 from 07 to 23 UTC (public repository since 2026-12-02)');
 assert.match(workflow, /workflow_dispatch:[\s\S]*trigger_source:[\s\S]*options: \[manual, external_scheduler\]/, 'dispatch supports normalized production sources');
 assert.match(workflow, /default: true[\s\S]*type: boolean/, 'manual force defaults to true');
 assert.doesNotMatch(workflow, /^\s{2}push:\s*$/m, 'push must not trigger Vinted live work');
