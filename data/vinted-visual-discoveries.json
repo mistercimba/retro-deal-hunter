@@ -1,72 +1,72 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T07:24:58.819Z",
-    "sourceReviewGeneratedAt": "2026-12-02T07:24:03.598Z",
-    "sourceCandidatesGeneratedAt": "2026-12-02T07:21:51.538Z",
+    "generatedAt": "2026-12-02T09:40:06.252Z",
+    "sourceReviewGeneratedAt": "2026-12-02T09:38:46.702Z",
+    "sourceCandidatesGeneratedAt": "2026-12-02T09:31:16.913Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 140,
-    "visualInputCount": 141,
+    "freshCandidateInputCount": 87,
+    "visualInputCount": 88,
     "enabled": true,
-    "eligibleCount": 141,
+    "eligibleCount": 88,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 8,
-      "gamecube": 1,
-      "ps1-ps2": 115,
-      "bundle": 17,
-      "other": 0
+      "zelda-other": 3,
+      "gamecube": 0,
+      "ps1-ps2": 79,
+      "bundle": 5,
+      "other": 1
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 1,
-      "ps1-ps2": 2,
+      "zelda-other": 1,
+      "gamecube": 0,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 6,
+      "zelda-other": 2,
       "gamecube": 0,
-      "ps1-ps2": 113,
-      "bundle": 16,
-      "other": 0
+      "ps1-ps2": 75,
+      "bundle": 4,
+      "other": 1
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 135,
+    "deferredByBudget": 82,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 10,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
-      "cachePath": "D:\\a\\vinted-retro-search\\vinted-retro-search\\data\\vinted-visual-cache.json",
+      "cachePath": "D:\\a\\retro-deal-hunter\\retro-deal-hunter\\data\\vinted-visual-cache.json",
       "minRequestIntervalMs": 7000,
       "circuitBreakerOpen": false,
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
+      "primaryApiRequests": 5,
       "fallbackApiRequests": 5,
-      "primaryTransientRetries": 1,
+      "primaryTransientRetries": 3,
       "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
@@ -75,181 +75,61 @@
       "listingCalls": 6,
       "listingTimeouts": 1
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11041472177",
-      "title": "🎮 JEU: Fisherman's Challenge Konami PlayStation 2 ® PS2 lot PS Play Station 2 Two",
-      "price": "5.00",
+      "listingId": "11055459897",
+      "title": "Lot PS2 import japonais (GT3, Kessen etc.)",
+      "price": "15.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11041472177-jeu-fishermans-challenge-konami-playstation-2-r-ps2-lot-ps-play-station-2-two",
+      "url": "https://www.vinted.pt/items/11055459897-lot-ps2-import-japonais-gt3-kessen-etc",
       "components": [
         {
-          "label": "Fisherman's Challenge",
+          "label": "Gran Turismo 3: A-Spec",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": "NTSC-J",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Fisherman's Challenge",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 5,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a58bf0a181857d2feaf7cd77f45729a15a2f154fa6387511b93a396846a8dfc0"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11041390359",
-      "title": "🎮 JEU: Driving Émotion Type-S PlayStation 2 ® PS2 lot PS Play Station 2 Two",
-      "price": "7.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11041390359-jeu-driving-emotion-type-s-playstation-2-r-ps2-lot-ps-play-station-2-two",
-      "components": [
         {
-          "label": "Driving Emotion Type-S",
+          "label": "Kessen",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": "NTSC-J",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Driving Emotion Type-S",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 7,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 7,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1429
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 7,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6e88287c752144dcbd7f28964ba9392f86f4c8e5170a0e1dc1cae8270499e8bc"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11047627493",
-      "title": "Lot jeux vidéo",
-      "price": "8.00",
-      "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11047627493-lot-jeux-video",
-      "components": [
         {
-          "label": "Jonah Lomu Rugby",
+          "label": "Nodame Cantabile",
           "type": "game",
-          "platform": "PlayStation",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "TV DJ",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "NTSC-J",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -259,12 +139,54 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Jonah Lomu Rugby",
-            "platform": null,
+            "title": "Gran Turismo 3: A-Spec",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Kessen",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nodame Cantabile",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "TV DJ",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -277,24 +199,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 4,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 8,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8,
+          "bundleUnitPrice": 3.75,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.125
+          "identifiedValueDensity": 0.2667
         },
         "evidence": {
           "positive": {
@@ -303,31 +221,31 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8c712c641930b89b01efda75249d91db6ede0b18b6166d0015e91595d3ff1537"
+      "visualInputFingerprint": "c5dfc8b917acbae611b1663c4b80cf093cf09ec501f3969fbd55560c6a0ea062"
     },
     {
       "source": "vinted",
-      "listingId": "11037522950",
-      "title": "Lot 11 Nintendo GameCube games PAL waardevol (PAL)",
-      "price": "120.00",
+      "listingId": "11055967374",
+      "title": "Lot ps2",
+      "price": "20.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11037522950-lot-11-nintendo-gamecube-games-pal-waardevol-pal",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11055967374-lot-ps2",
       "components": [
         {
-          "label": "Harry Potter en de Geheime Kamer",
-          "type": "game",
-          "platform": "GameCube",
+          "label": "PlayStation 2 DualShock 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -335,21 +253,102 @@
           ]
         },
         {
-          "label": "Harry Potter en de Gekeerde Steen",
-          "type": "game",
-          "platform": "GameCube",
+          "label": "PlayStation 2 Memory Card",
+          "type": "accessory",
+          "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 2 DualShock 2 Controller",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Memory Card",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
         },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "3d23193a2dccd33cc4f38e1b693f765a3dbddb4f2ba981ab7854ae8a5a39d32f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11055695946",
+      "title": "Lot boîtes Sony PS2",
+      "price": "40.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11055695946-lot-boites-sony-ps2",
+      "components": [
         {
-          "label": "Mario Party 4",
+          "label": "Kenyu: Master of Bushido",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -359,9 +358,9 @@
           ]
         },
         {
-          "label": "Mario Party 5",
+          "label": "The Legend of Spyro: A New Beginning",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -371,9 +370,9 @@
           ]
         },
         {
-          "label": "Spyro: A Hero's Tail",
+          "label": "Manhunt 2",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -383,9 +382,9 @@
           ]
         },
         {
-          "label": "Spyro: Enter the Dragonfly",
+          "label": "ObsCure",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -395,9 +394,9 @@
           ]
         },
         {
-          "label": "Super Mario Strikers",
+          "label": "R: Racing Evolution",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -407,21 +406,9 @@
           ]
         },
         {
-          "label": "Super Monkey Ball",
+          "label": "Ring of Red",
           "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "WarioWare, Inc.: Mega Party Games!",
-          "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -437,8 +424,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Harry Potter en de Geheime Kamer",
-            "platform": "GameCube",
+            "title": "Kenyu: Master of Bushido",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -451,22 +438,8 @@
             ]
           },
           {
-            "title": "Harry Potter en de Gekeerde Steen",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Party 4",
-            "platform": "GameCube",
+            "title": "The Legend of Spyro: A New Beginning",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -479,8 +452,8 @@
             ]
           },
           {
-            "title": "Mario Party 5",
-            "platform": "GameCube",
+            "title": "Manhunt 2",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -493,8 +466,8 @@
             ]
           },
           {
-            "title": "Spyro: A Hero's Tail",
-            "platform": "GameCube",
+            "title": "ObsCure",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -507,8 +480,8 @@
             ]
           },
           {
-            "title": "Spyro: Enter the Dragonfly",
-            "platform": "GameCube",
+            "title": "R: Racing Evolution",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -521,36 +494,8 @@
             ]
           },
           {
-            "title": "Super Mario Strikers",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Monkey Ball",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "WarioWare, Inc.: Mega Party Games!",
-            "platform": "GameCube",
+            "title": "Ring of Red",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -563,20 +508,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 9,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 120,
+        "effectiveListingPrice": 40,
         "signals": {
-          "totalUnits": 9,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 13.33,
+          "bundleUnitPrice": 6.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.075
+          "identifiedValueDensity": 0.15
         },
         "evidence": {
           "positive": {
@@ -585,7 +530,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 120,
+            "listingWideAskingPrice": 40,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -593,7 +538,285 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3d4a7fa2114e54e3b32c359838dfa5d0da5cee32e5bf50803abcc167511262cc"
+      "visualInputFingerprint": "5a9946ed123f5b2f6d603be1437b3996fc7a8c93bf2d45f2cd124b1fe34ac184"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11055353854",
+      "title": "Lot jeux vidéo ps2 la 2eme photo sans notice",
+      "price": "80.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11055353854-lot-jeux-video-ps2-la-2eme-photo-sans-notice",
+      "components": [
+        {
+          "label": "Gran Turismo 4",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Star Wars Battlefront II",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Virtua Fighter 4",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Gran Turismo 4",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Star Wars Battlefront II",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Virtua Fighter 4",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 80,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 26.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0375
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 80,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "465887cbb7505991166ef4e5f11d263ff1ef7e555e8b41dd15e32aafc7a1d68c"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11055203901",
+      "title": "Lot jeux ps1 ps2 ps3 et console",
+      "price": "170.00",
+      "currency": "EUR",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11055203901-lot-jeux-ps1-ps2-ps3-et-console",
+      "components": [
+        {
+          "label": "DualShock 3 Controller",
+          "type": "accessory",
+          "platform": "PS3",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 3 console",
+          "type": "console",
+          "platform": "PS3",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Syphon Filter 2",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Syphon Filter 3",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "DualShock 3 Controller",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 3 console",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Syphon Filter 2",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Syphon Filter 3",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 170,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 42.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0235
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 170,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "4b08951e065fd225ba2970b905449802ed3e0f890282d23d837af16257d45115"
     }
   ]
 }

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-02T07:24:03.598Z
+Generated: 2026-12-02T09:38:46.702Z
 Detail provider: direct-browser
-New candidates received: 262
+New candidates received: 155
 Carried from previous queue: 299
-Review queue considered: 561
-Uncached candidates before retention: 559
+Review queue considered: 454
+Uncached candidates before retention: 453
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 259 (0 stale + 259 over capacity)
+Evicted by queue retention: 153 (0 stale + 153 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes rassemblées ici. Une cartouche unique. Cette compilation Zelda est la plus complète jamais sortie sur GBA — de la NES origi… | — | [Open on Vinted](https://www.vinted.pt/items/10966758283-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
+| Zelda GBA | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid | 29.99 EUR | — | GBA confirmed | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid - Cartouche de jeu grand format destinée à la Game Boy Advance (GBA) — 150 jeux NES classiques sur cartouche GBA. Type : carto… | — | [Open on Vinted](https://www.vinted.pt/items/10976324432-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid) |
 
 ## Deferred
 
 - Lot jeux Zelda sur GBA — remains in bounded persistent queue; detail budget exhausted for this run
-- Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche R4 Nintendo DS - 450 Jeux Préinstallés – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Fourreau Pack Game Boy Zelda Tetris — remains in bounded persistent queue; detail budget exhausted for this run
 - R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -151,6 +150,8 @@ Terminal detail failures evicted: 0
 - Lot jeux Game Cube - Paper Mario, Zelda, Soulcalibur, Worms — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Game Cube violette - 2 manettes - 6 jeux dont Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack 4 Juegos The Legend of Zelda (Nintendo ds y 3ds) — remains in bounded persistent queue; detail budget exhausted for this run
+- New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Wii complète en boîte + 23 jeux Pokémon, Zelda, Mario Galaxy 1 & 2 Resident Evil — remains in bounded persistent queue; detail budget exhausted for this run
 - Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -170,8 +171,6 @@ Terminal detail failures evicted: 0
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 Jeux Game Boy Advance - Metroid Fusion + Zelda four swords link to the past en boite version fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Consola Game Boy Advance SP edición Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack 4 Juegos The Legend of Zelda (Nintendo ds y 3ds) — remains in bounded persistent queue; detail budget exhausted for this run
-- New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link – Nintendo NES – Version Française PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -203,10 +202,10 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu The Legend of Zelda-NES — remains in bounded persistent queue; detail budget exhausted for this run
 - the legend of zelda nes – magnifique cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Gold Cartridge NES pal B Boxed Tested & Working — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu The Legend of Zelda-NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda 2 nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES Pal ita — remains in bounded persistent queue; detail budget exhausted for this run
@@ -317,16 +316,16 @@ Terminal detail failures evicted: 0
 - Lot 2 jeux GameCube : FIFA Football 2003 & FIFA 06 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux vidéo : FIFA 2004 (GameCube), Dr Kawashima (DS), Kinect Adventures (Xbox 360) — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Lot 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux nintendo gc gamecube game cube les sims et indestructrible — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo Gc gamecube game cube les sims permis de sortir et in the city — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote retro videojuegos mando Genius juegos PSP y GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 3 jeux vidéo : FIFA 2004 (GameCube), Dr Kawashima (DS), Kinect Adventures (Xbox 360) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda: Ocarina of Time Remake Nintendo Switch 2 Versione laminata dorata — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot 3 jeux PC - bon état — Explicit unsupported platform in title
-- Lot 2 jeux PS3 – inFAMOUS 2 + One Piece Pirate Warriors – PAL FR — Explicit unsupported platform in title
+- Chargeur switch — Obvious non-game/accessory/packaging listing
