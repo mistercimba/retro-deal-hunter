@@ -107,6 +107,9 @@ jobs:
       - name: Build searchable PriceCharting index
         run: node scripts/build-pricecharting-pal-search-index.mjs
 
+      - name: Split reference catalogs per console (Retro Collection cache)
+        run: node scripts/split-reference-catalogs.mjs
+
       - name: Validate repository after promotion
         run: |
           node scripts/test-build-pricecharting-pal-catalog.mjs
@@ -121,6 +124,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A -- data/reference/pricecharting-pal-catalog.json data/reference/pricecharting-pal-supplement.json 'data/reference/pricecharting-pal-search-*.txt'
+          git add -A -- data/reference/split
           git add -A -- data/pricecharting-pal-reconciliation.json data/pricecharting-pal-reconciliation.md 2>/dev/null || true
 
           if git diff --cached --quiet; then
