@@ -109,5 +109,23 @@ class PriceChartingPalScraperTests(unittest.TestCase):
                 None, "Wii U", scrape=broken, sleep=lambda s: None, log=lambda *a, **k: None
             )
 
+    def test_platform_retries_when_lazy_load_stalls(self):
+        results = [
+            (["a"], {"complete": False, "loadedRows": 1050, "expectedTotal": 1480}),
+            (["a", "b"], {"complete": True, "loadedRows": 1480, "expectedTotal": 1480}),
+        ]
+        games, meta = MODULE.scrape_platform_with_retries(
+            None, "Wii", scrape=lambda d, p, **k: results.pop(0), sleep=lambda s: None, log=lambda *a, **k: None
+        )
+        self.assertTrue(meta["complete"])
+        self.assertEqual(games, ["a", "b"])
+
+    def test_last_attempt_returns_partial_for_the_build_step_to_reject(self):
+        partial = (["a"], {"complete": False, "loadedRows": 1, "expectedTotal": 2})
+        games, meta = MODULE.scrape_platform_with_retries(
+            None, "Wii", scrape=lambda d, p, **k: partial, sleep=lambda s: None, log=lambda *a, **k: None
+        )
+        self.assertFalse(meta["complete"])
+
 if __name__ == "__main__":
     unittest.main()
