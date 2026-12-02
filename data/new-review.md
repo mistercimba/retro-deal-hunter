@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-02T13:22:31.756Z
+Generated: 2026-12-02T14:23:18.329Z
 Detail provider: direct-browser
-New candidates received: 104
+New candidates received: 150
 Carried from previous queue: 299
-Review queue considered: 403
-Uncached candidates before retention: 402
+Review queue considered: 449
+Uncached candidates before retention: 449
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 102 (0 stale + 102 over capacity)
+Evicted by queue retention: 149 (0 stale + 149 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | The legend of Zelda collection GameCube | 80.00 EUR | — | GameCube explicit/inferred in search listing | The legend of Zelda collection GameCube - Version aponaise intégral CD et notice en parfait état Boîte voir photo | — | [Open on Vinted](https://www.vinted.pt/items/10747295318-the-legend-of-zelda-collection-gamecube) |
+| Zelda DS | R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda | 34.50 EUR | — | DS explicit/inferred in search listing | R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda - 🎮 Retrouvez les incontournables de Nintendo sur une seule carte multijeux ! 🔥 Plus de 340 jeux annoncés, dont : * Pokémon *… | — | [Open on Vinted](https://www.vinted.pt/items/11018544898-r4-cartouche-nintendo-ds-dsi-3ds-340-jeux-pokemon-mario-zelda) |
 
 ## Deferred
 
 - Cartouche R4 Nintendo DS - 450 Jeux Préinstallés – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Fourreau Pack Game Boy Zelda Tetris — remains in bounded persistent queue; detail budget exhausted for this run
-- R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -45,8 +44,8 @@ Terminal detail failures evicted: 0
 - Libretto - manuale Zelda 2 The adventure of Link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux collection Zelda game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube - StarFox, Super Smash Bros Melee et Zelda Wind Waker Complets — remains in bounded persistent queue; detail budget exhausted for this run
-- Reproduction Fourreau Pack Game Boy Zelda Tetris - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot game Boy advance + zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Reproduction Fourreau Pack Game Boy Zelda Tetris - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
 - Insert custom Nintendo NES control deck The legend of Zelda custom rétro — remains in bounded persistent queue; detail budget exhausted for this run
 - Insert custom NES control deck The legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Insert Custom NES control deck Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -64,6 +63,7 @@ Terminal detail failures evicted: 0
 - Lot jeux GameCube : Zelda the Windwaker édition limitée+ Pokémon Colosseum — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes Classic — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu NES / Nintendo - The legend of the zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Classic NES Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -72,7 +72,6 @@ Terminal detail failures evicted: 0
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu NES / Nintendo - The legend of the zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Zelda fr super nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Game boy advancesp console caricatore zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot zelda skywardsword wii — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,4 @@ Terminal detail failures evicted: 0
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot PlayStation 5 — Explicit unsupported platform in title
+- 11 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
