@@ -238,6 +238,8 @@ export function mergeFreshListings(payload, additions = [], {
     byKey.set(normalized.key, {
       ...previous,
       ...normalized,
+      // A re-sighting without a photo must not erase the one captured earlier.
+      photoUrl: normalized.photoUrl ?? previous?.photoUrl ?? null,
       firstSeenAt: previous?.firstSeenAt ?? normalized.firstSeenAt,
       lastSeenAt: normalized.lastSeenAt
     });

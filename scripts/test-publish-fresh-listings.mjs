@@ -186,6 +186,7 @@ try {
     items: [{
       id: 'VFAST1', title: 'Zelda NES', price: '20.0', currency: 'EUR',
       url: 'https://www.vinted.pt/items/VFAST1-test',
+      photoUrl: 'https://images1.vinted.net/t/v/310x430/fast.webp?s=1',
       triage: { platform: 'NES', label: 'Zelda NES', score: 170, confidence: 'high', isBundle: false }
     }]
   }));
@@ -203,6 +204,7 @@ try {
   assert.ok(vintedItem);
   assert.equal(vintedItem.localCurrency, 'USD');
   assert.equal(vintedItem.localLooseEur, 22.5);
+  assert.equal(vintedItem.photoUrl, 'https://images1.vinted.net/t/v/310x430/fast.webp?s=1', 'Vinted fresh listings carry the search photo');
   assert.ok(vinted.feed.items.some((item) => item.key === 'olx:IDFAST1'));
 
   const migrationFeedPath = path.join(data, 'fresh-listings-migration.json');

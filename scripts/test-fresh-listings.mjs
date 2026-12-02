@@ -124,5 +124,8 @@ console.log('Fresh listings fast-lane tests passed.');
   assertPhoto.equal(freshListingPhoto({}), null);
   const normalized = normalizeFreshListing({ source: 'vinted', listingId: '1', title: 'Zelda', price: 10, photoUrl: 'https://images1.vinted.net/p.webp' }, { localCatalog: null });
   assertPhoto.equal(normalized.photoUrl, 'https://images1.vinted.net/p.webp');
+  const kept = mergeFreshListings({ version: 2, meta: {}, items: [{ ...normalized, lastSeenAt: '2026-12-01T00:00:00Z' }] },
+    [{ source: 'vinted', listingId: '1', title: 'Zelda', price: 10, url: normalized.url }], { now: '2026-12-02T00:00:00Z', localCatalog: null });
+  assertPhoto.equal(kept.items[0].photoUrl, 'https://images1.vinted.net/p.webp', 're-sighting without photo keeps the earlier photo');
   console.log('Fresh listing photo tests passed.');
 }
