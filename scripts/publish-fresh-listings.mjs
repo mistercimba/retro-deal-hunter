@@ -86,6 +86,7 @@ function vintedAdditions(payload) {
     currency: item.currency,
     platform: item.triage?.platform ?? null,
     url: item.url,
+    photoUrl: item.photoUrl ?? null,
     firstSeenAt,
     category: item.triage?.label ?? item.triage?.category ?? null,
     priority: item.triage?.score ?? null,
