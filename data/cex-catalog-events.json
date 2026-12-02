@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-02T11:28:06.180Z",
-    "catalogGeneratedAt": "2026-12-02T11:28:04.611Z",
+    "generatedAt": "2026-12-02T13:48:57.508Z",
+    "catalogGeneratedAt": "2026-12-02T13:48:55.702Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5287,
+    "currentOnlineCount": 5285,
     "trackedProductCount": 16535,
-    "eventCount": 5,
+    "eventCount": 10,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 4,
-      "OUT_OF_STOCK": 1,
+      "OUT_OF_STOCK": 6,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,53 +24,103 @@
   "events": [
     {
       "type": "RESTOCK",
-      "key": "PS1|SPS1G1197A",
-      "at": "2026-12-02T11:28:06.180Z",
+      "key": "3DS|5030930109868",
+      "at": "2026-12-02T13:48:57.508Z",
       "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1197A",
-      "boxName": "Crash Bandicoot 2: Cortex Strikes Back, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1197A"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS1|SPS1G1201A",
-      "at": "2026-12-02T11:28:06.180Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1201A",
-      "boxName": "Crash Bandicoot, Platinum Ed., Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1201A"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS1|SPS1G1480A",
-      "at": "2026-12-02T11:28:06.180Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1480A",
-      "boxName": "Hugo 2, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1480A"
+      "platform": "3DS",
+      "boxId": "5030930109868",
+      "boxName": "Fifa 13",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030930109868"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|4005209121439",
-      "at": "2026-12-02T11:28:06.180Z",
+      "key": "DS|4012927082461",
+      "at": "2026-12-02T13:48:57.508Z",
       "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "4005209121439",
-      "boxName": "Disney Pixar Up - Altamente",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209121439"
+      "platform": "DS",
+      "boxId": "4012927082461",
+      "boxName": "Lets Yoga",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927082461"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "GameCube|SLEGGCS147B",
+      "at": "2026-12-02T13:48:57.508Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "SLEGGCS147B",
+      "boxName": "Legend of Zelda: Collection, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS147B"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "GBA|SNINGBAG044C",
+      "at": "2026-12-02T13:48:57.508Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GBA",
+      "boxId": "SNINGBAG044C",
+      "boxName": "Golden Sun, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SNINGBAG044C"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "GBC|SGBCG156C",
+      "at": "2026-12-02T13:48:57.508Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GBC",
+      "boxId": "SGBCG156C",
+      "boxName": "Grand Theft Auto, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG156C"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "N64|3362930501444C",
+      "at": "2026-12-02T13:48:57.508Z",
+      "freshnessState": "live-confirmed",
+      "platform": "N64",
+      "boxId": "3362930501444C",
+      "boxName": "F1 Pole Position 64, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3362930501444C"
     },
     {
       "type": "RESTOCK",
-      "key": "Wii|4005209114189",
-      "at": "2026-12-02T11:28:06.180Z",
+      "key": "PS2|5603625252486",
+      "at": "2026-12-02T13:48:57.508Z",
       "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "4005209114189",
-      "boxName": "Spongebob Squarepants - Glob of Doom",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209114189"
+      "platform": "PS2",
+      "boxId": "5603625252486",
+      "boxName": "Transformers Revenge Of The Fallen",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625252486"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "SNES|045496830076C",
+      "at": "2026-12-02T13:48:57.508Z",
+      "freshnessState": "live-confirmed",
+      "platform": "SNES",
+      "boxId": "045496830076C",
+      "boxName": "Legend of Zelda, The: A Link to the Past, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496830076C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5060760889739",
+      "at": "2026-12-02T13:48:57.508Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5060760889739",
+      "boxName": "Atari 50: The Anniversary Celebration",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060760889739"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii U|3391891966252",
+      "at": "2026-12-02T13:48:57.508Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii U",
+      "boxId": "3391891966252",
+      "boxName": "Ben 10 Omniverse",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3391891966252"
     }
   ]
 }

@@ -1,17 +1,17 @@
 # CeX Portugal vs PriceCharting value scout
 
-Generated: 2026-12-02T11:28:04.611Z
+Generated: 2026-12-02T13:48:55.702Z
 CeX category source: live-facet
 CeX fetch completeness: 16612/16612 (complete)
-CeX online-stock games: 5287
+CeX online-stock games: 5285
 CeX local catalog: refreshed
-CeX local catalog changes: +4 / -1 / 29 changed products
+CeX local catalog changes: +4 / -6 / 85 changed products
 PriceCharting source: local PAL catalog
-PriceCharting local matches: 3948
-PriceCharting local misses: 1339
+PriceCharting local matches: 3947
+PriceCharting local misses: 1338
 PriceCharting HTTP requests: 0
 Marketplace reality policy: market-reality-v2
-Marketplace current observations: 687
+Marketplace current observations: 499
 Marketplace suppressed CeX opportunities: 100
 Marketplace suppressed for missing comparable coverage: 100
 Marketplace suppressed because a cheaper Vinted/OLX alternative exists: 0
