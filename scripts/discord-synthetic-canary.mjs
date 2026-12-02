@@ -8,7 +8,7 @@ import {
 } from './discord-natural-alerts.mjs';
 
 export const EXPECTED_REF = 'refs/heads/main';
-export const EXPECTED_REPOSITORY = 'mistercimba/vinted-retro-search';
+export const EXPECTED_REPOSITORY = 'mistercimba/retro-deal-hunter';
 export const ENVIRONMENT_NAME = SYNTHETIC_CANARY_ENVIRONMENT;
 export const SYNTHETIC_MESSAGE = SYNTHETIC_ALERT_CONTENT;
 export const CONFIRMATION_VALUE = SYNTHETIC_CANARY_CONFIRMATION;

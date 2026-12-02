@@ -33,7 +33,7 @@ const REVIEW_QUEUE_PATH = path.join(DATA_DIR, 'olx-review-queue.json');
 const GENERATION_MANIFEST_PATH = path.join(DATA_DIR, 'search-olx-generation.json');
 
 const TRIAGE_VERSION = 4;
-const USER_AGENT = process.env.OLX_USER_AGENT || 'Mozilla/5.0 (compatible; retro-price-watch/1.0; +https://github.com/mistercimba/vinted-retro-search)';
+const USER_AGENT = process.env.OLX_USER_AGENT || 'Mozilla/5.0 (compatible; retro-price-watch/1.0; +https://github.com/mistercimba/retro-deal-hunter)';
 const SEARCH_DELAY_MS = Number(process.env.OLX_SEARCH_DELAY_MS || 700);
 const DETAIL_DELAY_MS = Number(process.env.OLX_DETAIL_DELAY_MS || 900);
 const DETAIL_LIMIT = Number(process.env.OLX_DETAIL_LIMIT || 60);

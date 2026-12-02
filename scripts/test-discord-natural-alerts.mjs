@@ -121,7 +121,7 @@ const priorAttempt = (overrides = {}) => ({
 const attestedRun = { ...retryRun, head_sha: 'fixture-sha' };
 const attestationOptions = {
   token: 'test-token',
-  repository: 'mistercimba/vinted-retro-search',
+  repository: 'mistercimba/retro-deal-hunter',
   fetchImpl: async () => ({
     status: 200,
     json: async () => priorAttempt(),

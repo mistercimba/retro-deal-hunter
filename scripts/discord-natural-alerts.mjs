@@ -78,7 +78,7 @@ export async function attestFailedProducerAttempts(run, {
   const attempt = Number(run?.run_attempt);
   if (!Number.isSafeInteger(attempt) || attempt < 1 || attempt > 5) return false;
   if (attempt === 1) return true;
-  if (repository !== 'mistercimba/vinted-retro-search' ||
+  if (repository !== 'mistercimba/retro-deal-hunter' ||
       !/^\d+$/.test(String(run?.id ?? '')) || !token ||
       typeof fetchImpl !== 'function') return false;
 
@@ -316,7 +316,7 @@ export function renderNaturalAlert(intent) {
 
 export function validateSyntheticCanaryInvocation(env) {
   if (env.GITHUB_EVENT_NAME !== 'workflow_dispatch' || env.GITHUB_WORKFLOW !== SYNTHETIC_CANARY_WORKFLOW ||
-      env.GITHUB_REF !== 'refs/heads/main' || env.GITHUB_REPOSITORY !== 'mistercimba/vinted-retro-search' ||
+      env.GITHUB_REF !== 'refs/heads/main' || env.GITHUB_REPOSITORY !== 'mistercimba/retro-deal-hunter' ||
       env.GITHUB_RUN_ATTEMPT !== '1' || env.DISCORD_SHADOW_CANARY_ENVIRONMENT !== SYNTHETIC_CANARY_ENVIRONMENT ||
       env.CONFIRM_ONE_SYNTHETIC_MESSAGE !== SYNTHETIC_CANARY_CONFIRMATION) {
     throw new Error('Discord synthetic canary runtime gate rejected');
