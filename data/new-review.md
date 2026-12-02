@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-02T10:49:04.813Z
+Generated: 2026-12-02T11:29:26.896Z
 Detail provider: direct-browser
-New candidates received: 87
+New candidates received: 124
 Carried from previous queue: 299
-Review queue considered: 386
-Uncached candidates before retention: 385
+Review queue considered: 423
+Uncached candidates before retention: 422
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 85 (0 stale + 85 over capacity)
+Evicted by queue retention: 122 (0 stale + 122 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette compilation. Une cartouche unique. Cette compilation Zelda réunit le plus grand nombre de titres jamais publiés sur GBA … | — | [Open on Vinted](https://www.vinted.pt/items/10992867744-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda GameCube | Lot 2 Jeux Zelda Gamecube Jap | 80.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 Jeux Zelda Gamecube Jap - Je vends un lot de 2 Jeux Zelda pour la Gamecube en Japonais. The Legend of Zelda - Four Swords+ The Legend of Zelda - Takt of Wind Prix : 80e. Voir les photos pour l'… | — | [Open on Vinted](https://www.vinted.pt/items/10881406444-lot-2-jeux-zelda-gamecube-jap) |
 
 ## Deferred
 
@@ -33,11 +33,11 @@ Terminal detail failures evicted: 0
 - R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GBA (reproductions) : Pokémon Émeraude, Zelda, Mario & Luigi — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 2 Jeux Zelda Gamecube Jap — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda 🧲 aimant 🧲 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote Zelda Oracle of Ages + Oracle of Seasons - GBC — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,9 +323,9 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda link awakening - jeu switch — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend Of Zelda Breath Of the Wild Switch — remains in bounded persistent queue; detail budget exhausted for this run
+- Pochette Zelda Nintendo Switch 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda: Link's Awakening - Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Support joycon Switch 1 — Obvious non-game/accessory/packaging listing
+- Lot accessoires Nintendo switch 2 — Obvious non-game/accessory/packaging listing
