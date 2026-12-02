@@ -1,0 +1,46 @@
+name: Discord Digest
+
+# One short summary after each successful Vinted, OLX or CeX run.
+# Replaces the owner's external ChatGPT summary task (vinted-retro-search#485 follow-up).
+on:
+  workflow_run:
+    workflows:
+      - Vinted Retro Search
+      - OLX Retro Search
+      - CeX Value Scout
+    types:
+      - completed
+
+permissions:
+  contents: read
+
+jobs:
+  digest:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check out published data
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            data
+            vendor
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Build and send the digest
+        env:
+          WORKFLOW_NAME: ${{ github.event.workflow_run.name }}
+          RUN_STARTED_AT: ${{ github.event.workflow_run.run_started_at }}
+          DISCORD_SHADOW_WEBHOOK_URL: ${{ secrets.DISCORD_SHADOW_WEBHOOK_URL }}
+          # Live Wishlist from the private Collection; held in memory only, never written or logged.
+          RETRO_HUB_TARGETS_READ_TOKEN: ${{ secrets.RETRO_HUB_TARGETS_READ_TOKEN }}
+        run: node scripts/discord-digest.mjs run "$WORKFLOW_NAME" "$RUN_STARTED_AT"
