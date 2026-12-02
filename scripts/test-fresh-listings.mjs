@@ -111,3 +111,18 @@ try {
 }
 
 console.log('Fresh listings fast-lane tests passed.');
+
+// Listing photos for the Collection's Ofertas cards (2026-12-02): https marketplace CDNs only.
+{
+  const { freshListingPhoto, normalizeFreshListing } = await import('./fresh-listings.mjs');
+  const assertPhoto = (await import('node:assert/strict')).default;
+  assertPhoto.equal(freshListingPhoto({ photoUrl: 'https://images1.vinted.net/t/x/310x430/a.webp?s=1' }), 'https://images1.vinted.net/t/x/310x430/a.webp?s=1');
+  assertPhoto.equal(freshListingPhoto({ image: 'https://ireland.apollo.olxcdn.com/v1/files/abc-PT/image' }), 'https://ireland.apollo.olxcdn.com/v1/files/abc-PT/image');
+  assertPhoto.equal(freshListingPhoto({ photoUrl: 'http://images1.vinted.net/a.webp' }), null, 'https only');
+  assertPhoto.equal(freshListingPhoto({ photoUrl: 'https://evil.example/a.webp' }), null, 'marketplace CDNs only');
+  assertPhoto.equal(freshListingPhoto({ photoUrl: 'https://vinted.net.evil.example/a.webp' }), null, 'no suffix tricks');
+  assertPhoto.equal(freshListingPhoto({}), null);
+  const normalized = normalizeFreshListing({ source: 'vinted', listingId: '1', title: 'Zelda', price: 10, photoUrl: 'https://images1.vinted.net/p.webp' }, { localCatalog: null });
+  assertPhoto.equal(normalized.photoUrl, 'https://images1.vinted.net/p.webp');
+  console.log('Fresh listing photo tests passed.');
+}

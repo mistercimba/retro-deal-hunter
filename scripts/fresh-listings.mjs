@@ -140,6 +140,18 @@ function lookupFreshLocal(title, platform, localCatalog) {
   return null;
 }
 
+// Listing photo for the Collection's Ofertas cards: https only, marketplace CDNs only, bounded length.
+const PHOTO_HOSTS = /(^|\.)(vinted\.net|olxcdn\.com|apollo\.olxcdn\.com)$/i;
+export function freshListingPhoto(input) {
+  const candidate = [input?.photoUrl, input?.image, Array.isArray(input?.images) ? input.images[0] : null]
+    .find((value) => typeof value === 'string' && value.length <= 600);
+  if (!candidate) return null;
+  try {
+    const url = new URL(candidate);
+    return url.protocol === 'https:' && PHOTO_HOSTS.test(url.hostname) && !url.username && !url.password ? url.href : null;
+  } catch { return null; }
+}
+
 export function normalizeFreshListing(input, {
   now = new Date().toISOString(),
   localCatalog = getDefaultPricechartingLocalCatalogIndex(),
@@ -166,6 +178,7 @@ export function normalizeFreshListing(input, {
     currency: text(input?.currency) || 'EUR',
     platform,
     url: text(input?.url) || null,
+    photoUrl: freshListingPhoto(input),
     firstSeenAt: validIso(input?.firstSeenAt) ?? validIso(now) ?? new Date().toISOString(),
     lastSeenAt: validIso(input?.lastSeenAt) ?? validIso(now) ?? new Date().toISOString(),
     category: text(input?.category) || null,
