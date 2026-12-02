@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-02T16:22:56.244Z
+Generated: 2026-12-02T17:22:44.715Z
 Detail provider: direct-browser
-New candidates received: 115
+New candidates received: 75
 Carried from previous queue: 299
-Review queue considered: 414
-Uncached candidates before retention: 413
+Review queue considered: 374
+Uncached candidates before retention: 374
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 113 (0 stale + 113 over capacity)
+Evicted by queue retention: 74 (0 stale + 74 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées dans cette compilation. Une seule cartouche. Cette compilation Zelda rassemble le plus grand nombre de titres jamais publiés su… | — | [Open on Vinted](https://www.vinted.pt/items/11013124057-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda GBA | Lot 5 jeux GBA (reproductions) : Pokémon Émeraude, Zelda, Mario & Luigi | 35.00 EUR | — | GBA confirmed | Lot 5 jeux GBA (reproductions) : Pokémon Émeraude, Zelda, Mario & Luigi - Attention, ce sont des REPRODUCTIONS (pas des cartouches Nintendo d'origine). Elles marchent sur Game Boy Advance, GBA SP et … | — | [Open on Vinted](https://www.vinted.pt/items/11022791569-lot-5-jeux-gba-reproductions-pokemon-emeraude-zelda-mario-luigi) |
 
 ## Deferred
 
@@ -30,7 +30,6 @@ Terminal detail failures evicted: 0
 - Reproduction Fourreau Pack Game Boy Zelda Tetris — remains in bounded persistent queue; detail budget exhausted for this run
 - R4 cartouche Nintendo DS / DSi / 3DS – 340 jeux – Pokémon, Mario, Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 5 jeux GBA (reproductions) : Pokémon Émeraude, Zelda, Mario & Luigi — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,4 @@ Terminal detail failures evicted: 0
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Custodia gioco ps2 — Obvious non-game/accessory/packaging listing
+- Lot boîtes et notices Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
