@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-02T13:48:57.508Z
+Generated: 2026-12-02T17:49:06.582Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-02T13:48:55.702Z
+Catalog: 2026-12-02T17:49:05.381Z
 Bootstrap: no
-Current online: 5285
+Current online: 5286
 Tracked products: 16535
-Events: 10
+Events: 17
 Deal alerts: 0
 
 ## Event counts
@@ -15,8 +15,8 @@ Deal alerts: 0
 | Type | Count |
 |---|---:|
 | NEW_ONLINE | 0 |
-| RESTOCK | 4 |
-| OUT_OF_STOCK | 6 |
+| RESTOCK | 9 |
+| OUT_OF_STOCK | 8 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
 | VOUCHER_PRICE_INCREASE | 0 |
@@ -25,14 +25,21 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| RESTOCK | Fifa 13 | 3DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030930109868) |
-| OUT_OF_STOCK | Lets Yoga | DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4012927082461) |
-| OUT_OF_STOCK | Legend of Zelda: Collection, + Manual, Caixa | GameCube | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SLEGGCS147B) |
-| OUT_OF_STOCK | Golden Sun, Sem Caixa | GBA | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SNINGBAG044C) |
-| OUT_OF_STOCK | Grand Theft Auto, Sem Caixa | GBC | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG156C) |
-| OUT_OF_STOCK | F1 Pole Position 64, Sem Caixa | N64 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3362930501444C) |
-| RESTOCK | Transformers Revenge Of The Fallen | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5603625252486) |
-| OUT_OF_STOCK | Legend of Zelda, The: A Link to the Past, Sem Caixa | SNES | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496830076C) |
-| RESTOCK | Atari 50: The Anniversary Celebration | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060760889739) |
-| RESTOCK | Ben 10 Omniverse | Wii U | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3391891966252) |
+| OUT_OF_STOCK | Pokemon Mundo Megamisterioso | 3DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496529703) |
+| RESTOCK | Amazing Spider-man 2 | 3DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030917141669) |
+| RESTOCK | My Cooking Coach | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307211644281) |
+| RESTOCK | Lets Yoga | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4012927082461) |
+| RESTOCK | Hannah Montana | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=8717418135843) |
+| OUT_OF_STOCK | Star Wars, Sem Caixa | Game Boy | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBOS375C) |
+| OUT_OF_STOCK | Matt Hoffman's Pro Bmx, Sem Caixa | GBC | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG230C) |
+| OUT_OF_STOCK | Dark Angel | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3348542164628) |
+| OUT_OF_STOCK | Punisher, The | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4005209062558) |
+| RESTOCK | Silent Hill Collection, Perfeito | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SLEGPS2S1672A) |
+| OUT_OF_STOCK | Let's Sing 13 (Solo Jogo) | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4020628717186) |
+| RESTOCK | Farming Simulator 26 | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4064635420370) |
+| RESTOCK | Tunic | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5056635602596) |
+| OUT_OF_STOCK | Gabby's Dollhouse: Ready to Party | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5061005355682) |
+| RESTOCK | Cook-Off Party | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307211689695) |
+| RESTOCK | Cars Toon: Mater's Tall Tales | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=8717418280802) |
+| OUT_OF_STOCK | Wii Sports + Sports Resort (Normal DVD Case) | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SWIISPOE003) |
 

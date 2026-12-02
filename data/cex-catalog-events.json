@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-02T13:48:57.508Z",
-    "catalogGeneratedAt": "2026-12-02T13:48:55.702Z",
+    "generatedAt": "2026-12-02T17:49:06.582Z",
+    "catalogGeneratedAt": "2026-12-02T17:49:05.381Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5285,
+    "currentOnlineCount": 5286,
     "trackedProductCount": 16535,
-    "eventCount": 10,
+    "eventCount": 17,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 4,
-      "OUT_OF_STOCK": 6,
+      "RESTOCK": 9,
+      "OUT_OF_STOCK": 8,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,19 +23,39 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "RESTOCK",
-      "key": "3DS|5030930109868",
-      "at": "2026-12-02T13:48:57.508Z",
+      "type": "OUT_OF_STOCK",
+      "key": "3DS|045496529703",
+      "at": "2026-12-02T17:49:06.582Z",
       "freshnessState": "live-confirmed",
       "platform": "3DS",
-      "boxId": "5030930109868",
-      "boxName": "Fifa 13",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030930109868"
+      "boxId": "045496529703",
+      "boxName": "Pokemon Mundo Megamisterioso",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496529703"
     },
     {
-      "type": "OUT_OF_STOCK",
+      "type": "RESTOCK",
+      "key": "3DS|5030917141669",
+      "at": "2026-12-02T17:49:06.582Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "5030917141669",
+      "boxName": "Amazing Spider-man 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917141669"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|3307211644281",
+      "at": "2026-12-02T17:49:06.582Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "3307211644281",
+      "boxName": "My Cooking Coach",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307211644281"
+    },
+    {
+      "type": "RESTOCK",
       "key": "DS|4012927082461",
-      "at": "2026-12-02T13:48:57.508Z",
+      "at": "2026-12-02T17:49:06.582Z",
       "freshnessState": "live-confirmed",
       "platform": "DS",
       "boxId": "4012927082461",
@@ -43,84 +63,134 @@
       "cexUrl": "https://pt.webuy.com/product-detail?id=4012927082461"
     },
     {
-      "type": "OUT_OF_STOCK",
-      "key": "GameCube|SLEGGCS147B",
-      "at": "2026-12-02T13:48:57.508Z",
+      "type": "RESTOCK",
+      "key": "DS|8717418135843",
+      "at": "2026-12-02T17:49:06.582Z",
       "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "SLEGGCS147B",
-      "boxName": "Legend of Zelda: Collection, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS147B"
+      "platform": "DS",
+      "boxId": "8717418135843",
+      "boxName": "Hannah Montana",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8717418135843"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "GBA|SNINGBAG044C",
-      "at": "2026-12-02T13:48:57.508Z",
+      "key": "Game Boy|SGBOS375C",
+      "at": "2026-12-02T17:49:06.582Z",
       "freshnessState": "live-confirmed",
-      "platform": "GBA",
-      "boxId": "SNINGBAG044C",
-      "boxName": "Golden Sun, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SNINGBAG044C"
+      "platform": "Game Boy",
+      "boxId": "SGBOS375C",
+      "boxName": "Star Wars, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS375C"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "GBC|SGBCG156C",
-      "at": "2026-12-02T13:48:57.508Z",
+      "key": "GBC|SGBCG230C",
+      "at": "2026-12-02T17:49:06.582Z",
       "freshnessState": "live-confirmed",
       "platform": "GBC",
-      "boxId": "SGBCG156C",
-      "boxName": "Grand Theft Auto, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG156C"
+      "boxId": "SGBCG230C",
+      "boxName": "Matt Hoffman's Pro Bmx, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG230C"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "N64|3362930501444C",
-      "at": "2026-12-02T13:48:57.508Z",
-      "freshnessState": "live-confirmed",
-      "platform": "N64",
-      "boxId": "3362930501444C",
-      "boxName": "F1 Pole Position 64, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3362930501444C"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5603625252486",
-      "at": "2026-12-02T13:48:57.508Z",
+      "key": "PS2|3348542164628",
+      "at": "2026-12-02T17:49:06.582Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "5603625252486",
-      "boxName": "Transformers Revenge Of The Fallen",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625252486"
+      "boxId": "3348542164628",
+      "boxName": "Dark Angel",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3348542164628"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "SNES|045496830076C",
-      "at": "2026-12-02T13:48:57.508Z",
+      "key": "PS2|4005209062558",
+      "at": "2026-12-02T17:49:06.582Z",
       "freshnessState": "live-confirmed",
-      "platform": "SNES",
-      "boxId": "045496830076C",
-      "boxName": "Legend of Zelda, The: A Link to the Past, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496830076C"
+      "platform": "PS2",
+      "boxId": "4005209062558",
+      "boxName": "Punisher, The",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209062558"
     },
     {
       "type": "RESTOCK",
-      "key": "Switch|5060760889739",
-      "at": "2026-12-02T13:48:57.508Z",
+      "key": "PS2|SLEGPS2S1672A",
+      "at": "2026-12-02T17:49:06.582Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S1672A",
+      "boxName": "Silent Hill Collection, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1672A"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|4020628717186",
+      "at": "2026-12-02T17:49:06.582Z",
       "freshnessState": "live-confirmed",
       "platform": "Switch",
-      "boxId": "5060760889739",
-      "boxName": "Atari 50: The Anniversary Celebration",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060760889739"
+      "boxId": "4020628717186",
+      "boxName": "Let's Sing 13 (Solo Jogo)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4020628717186"
     },
     {
       "type": "RESTOCK",
-      "key": "Wii U|3391891966252",
-      "at": "2026-12-02T13:48:57.508Z",
+      "key": "Switch|4064635420370",
+      "at": "2026-12-02T17:49:06.582Z",
       "freshnessState": "live-confirmed",
-      "platform": "Wii U",
-      "boxId": "3391891966252",
-      "boxName": "Ben 10 Omniverse",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3391891966252"
+      "platform": "Switch",
+      "boxId": "4064635420370",
+      "boxName": "Farming Simulator 26",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4064635420370"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5056635602596",
+      "at": "2026-12-02T17:49:06.582Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5056635602596",
+      "boxName": "Tunic",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5056635602596"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5061005355682",
+      "at": "2026-12-02T17:49:06.582Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5061005355682",
+      "boxName": "Gabby's Dollhouse: Ready to Party",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5061005355682"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|3307211689695",
+      "at": "2026-12-02T17:49:06.582Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "3307211689695",
+      "boxName": "Cook-Off Party",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307211689695"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|8717418280802",
+      "at": "2026-12-02T17:49:06.582Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "8717418280802",
+      "boxName": "Cars Toon: Mater's Tall Tales",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8717418280802"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|SWIISPOE003",
+      "at": "2026-12-02T17:49:06.582Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "SWIISPOE003",
+      "boxName": "Wii Sports + Sports Resort (Normal DVD Case)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SWIISPOE003"
     }
   ]
 }
