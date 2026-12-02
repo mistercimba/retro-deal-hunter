@@ -7,12 +7,12 @@ const select = (slot) => selectOlxSearches(config.searches, { queryLimit: DEFAUL
 const first = select(0);
 const second = select(1);
 assert.equal(first.meta.alwaysOnPriority, OLX_ALWAYS_ON_PRIORITY);
-assert.equal(first.meta.alwaysOnCount, 22, 'current strategic config must remain always-on');
+assert.equal(first.meta.alwaysOnCount, 19, 'current strategic config must remain always-on (Magic searches removed 02/12)');
 assert.equal(first.meta.secondaryEligibleCount, 40, 'current lower-priority discovery must stay in the rotating pool');
 assert.equal(first.meta.querySelectionLimit, 38, 'query coverage must leave HTTP capacity for pagination');
 assert.equal(first.meta.selectedCount, 38, 'selection must respect the query-selection limit');
-assert.equal(first.meta.rotatingCount, 16, 'remaining query capacity must be rotating secondary discovery');
-for (const result of [first, second]) assert.equal(result.searches.filter((search) => search.priority >= OLX_ALWAYS_ON_PRIORITY).length, 22,
+assert.equal(first.meta.rotatingCount, 19, 'remaining query capacity must be rotating secondary discovery');
+for (const result of [first, second]) assert.equal(result.searches.filter((search) => search.priority >= OLX_ALWAYS_ON_PRIORITY).length, 19,
   'every strategic search must run every Heavy');
 assert.notDeepEqual(first.searches.map((search) => search.query), second.searches.map((search) => search.query),
   'secondary discovery must rotate rather than always selecting the same first N queries');
