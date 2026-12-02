@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T17:23:24.508Z",
-    "sourceReviewGeneratedAt": "2026-12-02T17:22:44.715Z",
-    "sourceCandidatesGeneratedAt": "2026-12-02T17:21:35.074Z",
+    "generatedAt": "2026-12-02T18:23:46.983Z",
+    "sourceReviewGeneratedAt": "2026-12-02T18:22:49.816Z",
+    "sourceCandidatesGeneratedAt": "2026-12-02T18:21:23.865Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 74,
-    "visualInputCount": 75,
+    "freshCandidateInputCount": 81,
+    "visualInputCount": 82,
     "enabled": true,
-    "eligibleCount": 75,
+    "eligibleCount": 82,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 2,
-      "gamecube": 4,
-      "ps1-ps2": 55,
-      "bundle": 14,
+      "gamecube": 1,
+      "ps1-ps2": 76,
+      "bundle": 3,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 2,
-      "gamecube": 2,
-      "ps1-ps2": 1,
+      "gamecube": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 54,
-      "bundle": 13,
+      "gamecube": 0,
+      "ps1-ps2": 74,
+      "bundle": 2,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 69,
+    "deferredByBudget": 76,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,8 +56,8 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 5,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -73,58 +73,389 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
-    "itemCount": 2,
+    "itemCount": 3,
     "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11061414706",
-      "title": "🎮 Lot 9 boîtes custom N64/SNES : Zelda, Dragon Ball, SF2, KI, GoldenEye, Starwing, Mario World",
-      "price": "135.00",
+      "listingId": "11035217020",
+      "title": "Cartouche R4 Nintendo DS - 450 Jeux Préinstallés – Pokémon, Mario, Zelda",
+      "price": "29.99",
       "currency": "EUR",
-      "platform": "Zelda platform unconfirmed",
-      "url": "https://www.vinted.pt/items/11061414706-lot-9-boites-custom-n64snes-zelda-dragon-ball-sf2-ki-goldeneye-starwing-mario-world",
-      "components": [],
-      "risks": [
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11035217020-cartouche-r4-nintendo-ds-450-jeux-preinstalles-pokemon-mario-zelda",
+      "components": [
         {
-          "type": "packaging-only",
-          "label": "Custom boxes lot (boxes only, no games)",
-          "platform": null,
-          "edition": "Custom",
+          "label": "Nintendo 3DS",
+          "type": "console",
+          "platform": "3DS",
+          "edition": null,
           "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 9,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": true
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Pokémon HeartGold",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 2,
+          "sourceImageIndexes": [
+            2
+          ]
+        },
+        {
+          "label": "Pokémon Version Argent SoulSilver",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Pokémon Version Blanche",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 3,
+          "sourceImageIndexes": [
+            3
+          ]
+        },
+        {
+          "label": "Pokémon Version Blanche 2",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 4,
+          "sourceImageIndexes": [
+            4
+          ]
+        },
+        {
+          "label": "Pokémon Version Noire",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 5,
+          "sourceImageIndexes": [
+            5
+          ]
         }
       ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3b41544eb309bf1a3b49ca816bcc645d3b6e5771d9c6e5b4f6fa024ad4eff413"
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo 3DS",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Pokémon HeartGold",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 2,
+            "sourceImageIndexes": [
+              2
+            ]
+          },
+          {
+            "title": "Pokémon Version Argent SoulSilver",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Pokémon Version Blanche",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 3,
+            "sourceImageIndexes": [
+              3
+            ]
+          },
+          {
+            "title": "Pokémon Version Blanche 2",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 4,
+            "sourceImageIndexes": [
+              4
+            ]
+          },
+          {
+            "title": "Pokémon Version Noire",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 5,
+            "sourceImageIndexes": [
+              5
+            ]
+          }
+        ],
+        "parsedComponentCount": 6,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [
+          "Component list was truncated to 20 entries."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 29.99,
+        "signals": {
+          "totalUnits": 6,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2001
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 29.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "df1e4a25bd4fc4e5672efba1c06e0ce77912168fb9e23be229b7027860609fa9"
     },
     {
       "source": "vinted",
-      "listingId": "11061237514",
-      "title": "Sonic Mega Collection Plus – PS2 Platinum completo PAL ESP",
-      "price": "14.95",
+      "listingId": "11062359928",
+      "title": "Lote 4 Jogos PS2/PS3 – Namco Museum, SingStar ABBA, Summer Party e Disney Infinity",
+      "price": "25.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11061237514-sonic-mega-collection-plus-ps2-platinum-completo-pal-esp",
+      "url": "https://www.vinted.pt/items/11062359928-lote-4-jogos-ps2ps3-namco-museum-singstar-abba-summer-party-e-disney-infinity",
       "components": [
         {
-          "label": "Sonic Mega Collection Plus",
+          "label": "Disney Infinity 2.0",
+          "type": "game",
+          "platform": "PS3",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Namco Museum 50th Anniversary",
           "type": "game",
           "platform": "PS2",
-          "edition": "Platinum",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "SingStar ABBA",
+          "type": "game",
+          "platform": "PS3",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "SingStar Summer Party",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Disney Infinity 2.0",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Namco Museum 50th Anniversary",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "SingStar ABBA",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "SingStar Summer Party",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 25,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 6.25,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.16
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": 4,
+            "titleQuantityInventory": 4,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "f403bdd5641f5722e8c34a47dcffea02d491ddd9b967082fd52d12492b15dbc3"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11062450006",
+      "title": "Tarzán freeride. Gamecube",
+      "price": "10.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11062450006-tarzan-freeride-gamecube",
+      "components": [
+        {
+          "label": "Tarzan Freeride",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -139,9 +470,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Sonic Mega Collection Plus",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "Tarzan Freeride",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -165,13 +495,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 14.95,
+        "effectiveListingPrice": 10,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 14.95,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0669
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
@@ -180,7 +510,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 14.95,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -188,7 +518,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b7c7f70fd6d1365772f2b010632f9c28aefc8ad3a1aa87203a7ba44d3872872d"
+      "visualInputFingerprint": "57fa97441d04ded26b6bd8a76432b878bfc2d2a393797cc4334e9d953ac6180f"
     }
   ]
 }
