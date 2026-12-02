@@ -100,3 +100,41 @@ assert.match(workflow, /RETRO_HUB_TARGETS_READ_TOKEN: \$\{\{ secrets\.RETRO_HUB_
 const digestSource = await fs.readFile(new URL('./discord-digest.mjs', import.meta.url), 'utf8');
 assert.doesNotMatch(digestSource, /writeFile|appendFile/, 'the Wishlist is never written to disk');
 console.log('Discord digest workflow tests passed.');
+
+// Owner decisions from the Collection's Ofertas page: ignored listings disappear, watched ones lead.
+const { compileFeedback, readFeedbackDecisions } = await import('./discord-digest.mjs');
+const feedback = compileFeedback({ 'vinted:2': 'watch', 'vinted:1': 'ignored', 'cex:9': 'watch', 'olx:b': 'notInterested', 'bad key': 'watch' });
+assert.equal(feedback.size, 4, 'malformed keys are dropped');
+const decided = buildVintedDigest({ delta: { meta: { generatedAt: after }, items: [
+  { changeType: 'new', listingId: '1', title: 'Ignored one', price: 5, platform: 'PS1', priority: 99, url: 'https://www.vinted.pt/items/1' },
+  { changeType: 'new', listingId: '2', title: 'Watched one', price: 7, platform: 'GBA', priority: 1, url: 'https://www.vinted.pt/items/2' },
+  { changeType: 'new', listingId: '3', title: 'Other', price: 9, platform: 'GBA', priority: 50, url: 'https://www.vinted.pt/items/3' },
+] }, shortlist: null, priceDrops: null, runStartedAt: started, feedback });
+assert.doesNotMatch(decided, /Ignored one/);
+assert.match(decided, /2 anúncios novos/);
+assert.ok(decided.indexOf('A acompanhar') < decided.indexOf('Mais relevantes'));
+assert.equal((decided.match(/Watched one/g) ?? []).length, 1, 'a watched listing is not repeated');
+const olxDecided = buildOlxDigest({ candidates: { meta: { generatedAt: after }, items: [
+  { id: 'a', title: 'Kept', price: 20, platform: 'NES', priority: 100, verdict: 'REVIEW', fetchedAt: after, url: 'https://www.olx.pt/a' },
+  { id: 'b', title: 'Not interested', price: 20, platform: 'NES', priority: 100, verdict: 'REVIEW', fetchedAt: after, url: 'https://www.olx.pt/b' },
+] }, shortlist: null, priceDrops: null, runStartedAt: started, feedback });
+assert.match(olxDecided, /Kept/); assert.doesNotMatch(olxDecided, /Not interested/);
+const cexDecided = buildCexDigest({ events: { ...events, events: [...events.events, { type: 'SELL_PRICE_DROP', boxId: '9', boxName: 'Watched box', platform: 'PS2', previousPrice: 30, currentPrice: 20, cexUrl: 'https://pt.webuy.com/9' }] }, runStartedAt: started, feedback });
+assert.match(cexDecided, /👀 📉 Desceu: Watched box \[PS2\] \*\*20 €\*\*/);
+assert.equal((cexDecided.match(/Watched box/g) ?? []).length, 1);
+
+const okResponse = (body) => ({ ok: true, headers: new Headers({ 'content-type': 'application/json' }), text: async () => JSON.stringify(body) });
+const token = 'x'.repeat(40);
+assert.equal((await readFeedbackDecisions({ token, fetchImpl: async () => okResponse({ status: 'ok', schemaVersion: 1, revision: 3, decisions: { 'vinted:1': 'watch' } }) })).feedback.get('vinted:1'), 'watch');
+assert.equal((await readFeedbackDecisions({ token: 'short', fetchImpl: async () => { throw new Error('no call'); } })).reason, 'not-configured');
+assert.equal((await readFeedbackDecisions({ token, fetchImpl: async () => ({ ok: false }) })).status, 'unavailable');
+assert.equal((await readFeedbackDecisions({ token, fetchImpl: async () => okResponse({ status: 'ok', schemaVersion: 2, decisions: {} }) })).status, 'invalid');
+console.log('Discord digest owner-decision tests passed.');
+// The CLI must run end to end without credentials (regression: undefined variable in main).
+const { spawnSync } = await import('node:child_process');
+const cli = spawnSync(process.execPath, [new URL('./discord-digest.mjs', import.meta.url).pathname, 'run', 'PR Checks', started], { env: { ...process.env, DIGEST_DRY_RUN: 'true', RETRO_HUB_TARGETS_READ_TOKEN: '' }, encoding: 'utf8' });
+assert.equal(cli.status, 0, cli.stderr);
+const cli2 = spawnSync(process.execPath, [new URL('./discord-digest.mjs', import.meta.url).pathname, 'run', 'CeX Value Scout', '2099-01-01T00:00:00Z'], { env: { ...process.env, DIGEST_DRY_RUN: 'true', RETRO_HUB_TARGETS_READ_TOKEN: '' }, encoding: 'utf8' });
+assert.equal(cli2.status, 0, cli2.stderr);
+assert.match(cli2.stdout, /nothing sent/);
+console.log('Discord digest CLI tests passed.');

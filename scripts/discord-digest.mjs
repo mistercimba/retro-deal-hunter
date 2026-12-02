@@ -68,21 +68,46 @@ export function wishlistMatch(wishlist, title, platform) {
 
 const star = (wishlist, title, platform) => (wishlistMatch(wishlist, title, platform) ? '⭐ ' : '');
 
-function dealLines(shortlist, source, wishlist) {
-  return (shortlist?.items ?? [])
-    .filter((item) => item?.source === source && Array.isArray(item?.notification?.deltas) && item.notification.deltas.length > 0)
-    .map((item) => `${star(wishlist, item.title, item.platform)}${item.class} — ${clip(item.title, 70)} — **${euro(item.askPrice)}** (ref. ${euro(item.conservativeReferenceEur)}) ${link(item.url)}`);
+// --- Owner decisions (Acompanhar / Ignorar in the Collection's Ofertas page) --------------
+// Read from the private Collection at run time, in memory only, like the Wishlist.
+const HIDDEN_STATUSES = new Set(['ignored', 'notInterested', 'rejected', 'sold', 'acquired']);
+export function compileFeedback(decisions = {}) {
+  return new Map(Object.entries(decisions).filter(([key, status]) => /^(vinted|olx|cex):[^\s]{1,512}$/.test(key) && typeof status === 'string'));
+}
+const isHidden = (feedback, key) => HIDDEN_STATUSES.has(feedback?.get(key));
+const isWatched = (feedback, key) => feedback?.get(key) === 'watch';
+const keyOf = (source, id) => `${source}:${id}`;
+
+export async function readFeedbackDecisions({ token, url = 'https://retro-collection-psi.vercel.app/api/hunter/feedback', fetchImpl = fetch } = {}) {
+  if (typeof token !== 'string' || token.length < 32 || /\s/.test(token)) return { status: 'unavailable', reason: 'not-configured' };
+  try {
+    const response = await fetchImpl(url, { headers: { Authorization: 'Bearer ' + token, Accept: 'application/json' }, redirect: 'error', cache: 'no-store', signal: AbortSignal.timeout(10_000) });
+    if (!response.ok) return { status: 'unavailable', reason: 'http-failure' };
+    if (!/^application\/json(?:\s*;|$)/i.test(response.headers.get('content-type') ?? '')) return { status: 'invalid', reason: 'response-shape' };
+    const text = await response.text();
+    if (text.length > 512 * 1024) return { status: 'invalid', reason: 'byte-limit' };
+    const value = JSON.parse(text);
+    if (value?.status !== 'ok' || value.schemaVersion !== 1 || !value.decisions || typeof value.decisions !== 'object' || Array.isArray(value.decisions)) return { status: 'invalid', reason: 'response-shape' };
+    return { status: 'ok', feedback: compileFeedback(value.decisions) };
+  } catch { return { status: 'unavailable', reason: 'read-failure' }; }
 }
 
-export function buildVintedDigest({ delta, shortlist, priceDrops, runStartedAt, wishlist = [] }) {
+function dealLines(shortlist, source, wishlist, feedback) {
+  return (shortlist?.items ?? [])
+    .filter((item) => item?.source === source && Array.isArray(item?.notification?.deltas) && item.notification.deltas.length > 0 && !isHidden(feedback, keyOf(source, item.id)))
+    .map((item) => `${isWatched(feedback, keyOf(source, item.id)) ? '👀 ' : ''}${star(wishlist, item.title, item.platform)}${item.class} — ${clip(item.title, 70)} — **${euro(item.askPrice)}** (ref. ${euro(item.conservativeReferenceEur)}) ${link(item.url)}`);
+}
+
+export function buildVintedDigest({ delta, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map() }) {
   if (!isFresh(delta?.meta?.generatedAt, runStartedAt)) return null;
-  const items = (delta.items ?? []).filter((item) => item?.changeType === 'new');
-  const lines = [`${SOURCES.vinted.label} · ${time(delta.meta.generatedAt)} — ${items.length} anúncios novos`];
-  const deals = isFresh(shortlist?.meta?.generatedAt, runStartedAt) ? dealLines(shortlist, 'vinted', wishlist) : [];
+  const all = (delta.items ?? []).filter((item) => item?.changeType === 'new' && !isHidden(feedback, keyOf('vinted', item.listingId)));
+  const watched = all.filter((item) => isWatched(feedback, keyOf('vinted', item.listingId)));
+  const items = all.filter((item) => !watched.includes(item));
+  const lines = [`${SOURCES.vinted.label} · ${time(delta.meta.generatedAt)} — ${all.length} anúncios novos`];
+  if (watched.length) lines.push('', '**👀 A acompanhar**', ...watched.map((item) => `👀 [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.price)}** ${link(item.url)}`));
+  const deals = isFresh(shortlist?.meta?.generatedAt, runStartedAt) ? dealLines(shortlist, 'vinted', wishlist, feedback) : [];
   if (deals.length) lines.push('', '**Negócios**', ...deals);
-  const drops = isFresh(priceDrops?.meta?.generatedAt, runStartedAt)
-    ? (priceDrops.items ?? []).slice(0, 5).map((d) => `📉 ${clip(d.title, 60)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(d.price ?? d.currentPrice)}** ${link(d.url)}`)
-    : [];
+  const drops = dropLines(priceDrops, 'vinted', runStartedAt, feedback);
   if (drops.length) lines.push('', '**Descidas de preço**', ...drops);
   const wished = items.filter((item) => wishlistMatch(wishlist, item.title, item.platform));
   if (wished.length) lines.push('', '**⭐ Da tua Wishlist**', ...wished.slice(0, TOP_LISTINGS).map((item) => `⭐ [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.price)}** ${link(item.url)}`));
@@ -92,18 +117,19 @@ export function buildVintedDigest({ delta, shortlist, priceDrops, runStartedAt, 
   return lines.join('\n');
 }
 
-export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt, wishlist = [] }) {
+export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map() }) {
   if (!isFresh(candidates?.meta?.generatedAt, runStartedAt)) return null;
   // OLX has no reliable publication date; a listing detailed during this run and not rejected is "new here".
   const started = Date.parse(runStartedAt);
-  const fresh = (candidates.items ?? []).filter((item) => Date.parse(item?.fetchedAt ?? '') >= started
-    && !String(item?.verdict ?? '').startsWith('REJECT') && (item.priority ?? 0) > 0);
-  const lines = [`${SOURCES.olx.label} · ${time(candidates.meta.generatedAt)} — ${fresh.length} anúncios analisados e não rejeitados nesta execução`];
-  const deals = isFresh(shortlist?.meta?.generatedAt, runStartedAt) ? dealLines(shortlist, 'olx', wishlist) : [];
+  const analysed = (candidates.items ?? []).filter((item) => Date.parse(item?.fetchedAt ?? '') >= started
+    && !String(item?.verdict ?? '').startsWith('REJECT') && (item.priority ?? 0) > 0 && !isHidden(feedback, keyOf('olx', item.id)));
+  const watched = analysed.filter((item) => isWatched(feedback, keyOf('olx', item.id)));
+  const fresh = analysed.filter((item) => !watched.includes(item));
+  const lines = [`${SOURCES.olx.label} · ${time(candidates.meta.generatedAt)} — ${analysed.length} anúncios analisados e não rejeitados nesta execução`];
+  if (watched.length) lines.push('', '**👀 A acompanhar**', ...watched.map((item) => `👀 [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.effectivePrice ?? item.price)}** ${link(item.url)}`));
+  const deals = isFresh(shortlist?.meta?.generatedAt, runStartedAt) ? dealLines(shortlist, 'olx', wishlist, feedback) : [];
   if (deals.length) lines.push('', '**Negócios**', ...deals);
-  const drops = isFresh(priceDrops?.meta?.generatedAt, runStartedAt)
-    ? (priceDrops.items ?? []).slice(0, 5).map((d) => `📉 ${clip(d.title, 60)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(d.price ?? d.currentPrice)}** ${link(d.url)}`)
-    : [];
+  const drops = dropLines(priceDrops, 'olx', runStartedAt, feedback);
   if (drops.length) lines.push('', '**Descidas de preço**', ...drops);
   const wished = fresh.filter((item) => wishlistMatch(wishlist, item.title, item.platform));
   if (wished.length) lines.push('', '**⭐ Da tua Wishlist**', ...wished.slice(0, TOP_LISTINGS).map((item) => `⭐ [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.effectivePrice ?? item.price)}** ${link(item.url)}`));
@@ -113,23 +139,31 @@ export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt
   return lines.join('\n');
 }
 
+function dropLines(priceDrops, source, runStartedAt, feedback) {
+  if (!isFresh(priceDrops?.meta?.generatedAt, runStartedAt)) return [];
+  return (priceDrops.items ?? []).filter((d) => !isHidden(feedback, keyOf(source, d.id ?? d.listingId))).slice(0, 5)
+    .map((d) => `${isWatched(feedback, keyOf(source, d.id ?? d.listingId)) ? '👀 ' : ''}📉 ${clip(d.title, 60)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(d.price ?? d.currentPrice)}** ${link(d.url)}`);
+}
+
 const CEX_LABELS = Object.freeze({
   NEW_ONLINE: '🆕 Entrou', RESTOCK: '🔁 Voltou ao stock', OUT_OF_STOCK: '✅ Vendido / esgotou',
   SELL_PRICE_DROP: '📉 Desceu', CASH_PRICE_INCREASE: '💶 Paga mais em dinheiro', VOUCHER_PRICE_INCREASE: '🎟️ Paga mais em vale',
 });
 const CEX_ORDER = ['NEW_ONLINE', 'RESTOCK', 'SELL_PRICE_DROP', 'OUT_OF_STOCK', 'CASH_PRICE_INCREASE', 'VOUCHER_PRICE_INCREASE'];
 
-export function buildCexDigest({ events, runStartedAt, wishlist = [] }) {
+export function buildCexDigest({ events, runStartedAt, wishlist = [], feedback = new Map() }) {
   if (!isFresh(events?.meta?.generatedAt, runStartedAt) || events.meta.status !== 'ok' || events.meta.bootstrap) return null;
-  const all = events.events ?? [];
+  const all = (events.events ?? []).filter((e) => !isHidden(feedback, keyOf('cex', e.boxId)));
+  const watchedCex = all.filter((e) => isWatched(feedback, keyOf('cex', e.boxId)));
   const counts = CEX_ORDER.map((type) => [type, all.filter((e) => e.type === type).length]).filter(([, n]) => n > 0);
   const lines = [`${SOURCES.cex.label} · ${time(events.meta.generatedAt)} — ${all.length} mudanças no catálogo`];
   if (counts.length) lines.push(counts.map(([type, n]) => `${CEX_LABELS[type]}: ${n}`).join(' · '));
   const alerts = (events.dealAlerts ?? []).slice(0, 5).map((a) => `🔥 ${clip(a.boxName ?? a.title, 60)} [${a.platform ?? '?'}] — **${euro(a.currentPrice ?? a.sellPrice)}** ${link(a.cexUrl ?? a.url)}`);
+  if (watchedCex.length) lines.push('', '**👀 A acompanhar**', ...watchedCex.map((e) => `👀 ${CEX_LABELS[e.type] ?? e.type}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}] **${euro(e.currentPrice ?? e.sellPrice)}** ${link(e.cexUrl)}`));
   if (alerts.length) lines.push('', '**Alertas de preço**', ...alerts);
-  const wished = all.filter((e) => ['NEW_ONLINE', 'RESTOCK', 'SELL_PRICE_DROP'].includes(e.type) && wishlistMatch(wishlist, e.boxName, e.platform));
+  const wished = all.filter((e) => !watchedCex.includes(e) && ['NEW_ONLINE', 'RESTOCK', 'SELL_PRICE_DROP'].includes(e.type) && wishlistMatch(wishlist, e.boxName, e.platform));
   if (wished.length) lines.push('', '**⭐ Da tua Wishlist**', ...wished.slice(0, TOP_CEX_LINES).map((e) => `⭐ ${CEX_LABELS[e.type]}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}] **${euro(e.currentPrice ?? e.sellPrice)}** ${link(e.cexUrl)}`));
-  const detail = all.filter((e) => !wished.includes(e)).sort((a, b) => CEX_ORDER.indexOf(a.type) - CEX_ORDER.indexOf(b.type)).slice(0, TOP_CEX_LINES).map((e) => {
+  const detail = all.filter((e) => !wished.includes(e) && !watchedCex.includes(e)).sort((a, b) => CEX_ORDER.indexOf(a.type) - CEX_ORDER.indexOf(b.type)).slice(0, TOP_CEX_LINES).map((e) => {
     const price = e.type === 'SELL_PRICE_DROP' ? ` ${euro(e.previousPrice)} → **${euro(e.currentPrice)}**`
       : e.currentPrice != null ? ` **${euro(e.currentPrice)}**` : '';
     return `${CEX_LABELS[e.type] ?? e.type}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}]${price} ${link(e.cexUrl)}`;
@@ -149,16 +183,16 @@ async function readJson(root, file) {
   try { return JSON.parse(await fs.readFile(path.join(root, file), 'utf8')); } catch { return null; }
 }
 
-export async function buildDigest({ source, root, runStartedAt, wishlist = [] }) {
+export async function buildDigest({ source, root, runStartedAt, wishlist = [], feedback = new Map() }) {
   if (source === 'vinted') {
     return buildVintedDigest({ delta: await readJson(root, 'data/fresh-delta-vinted.json'), shortlist: await readJson(root, 'data/deal-shortlist.json'),
-      priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt, wishlist });
+      priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt, wishlist, feedback });
   }
   if (source === 'olx') {
     return buildOlxDigest({ candidates: await readJson(root, 'data/olx-candidates.json'), shortlist: await readJson(root, 'data/deal-shortlist.json'),
-      priceDrops: await readJson(root, 'data/olx-price-drops.json'), runStartedAt, wishlist });
+      priceDrops: await readJson(root, 'data/olx-price-drops.json'), runStartedAt, wishlist, feedback });
   }
-  if (source === 'cex') return buildCexDigest({ events: await readJson(root, 'data/cex-catalog-events.json'), runStartedAt, wishlist });
+  if (source === 'cex') return buildCexDigest({ events: await readJson(root, 'data/cex-catalog-events.json'), runStartedAt, wishlist, feedback });
   return null;
 }
 
@@ -184,7 +218,13 @@ async function main([command, ...args]) {
     if (read.status === 'ok') wishlist = compileWishlist(read.projection?.targets ?? []);
     console.log(`Wishlist read: ${read.status}${read.reason ? ` (${read.reason})` : ''}, ${wishlist.length} targets.`); // counts only, never titles
   } else console.log('Wishlist read: not configured.');
-  const content = await buildDigest({ source, root: process.cwd(), runStartedAt, wishlist });
+  let feedback = new Map();
+  if (token) {
+    const decisions = await readFeedbackDecisions({ token });
+    if (decisions.status === 'ok') feedback = decisions.feedback;
+    console.log(`Owner decisions read: ${decisions.status}${decisions.reason ? ` (${decisions.reason})` : ''}, ${feedback.size} decisions.`); // counts only
+  }
+  const content = await buildDigest({ source, root: process.cwd(), runStartedAt, wishlist, feedback });
   if (!content) { console.log(`No fresh ${source} output for the run started at ${runStartedAt}; nothing sent.`); return; }
   if (process.env.DIGEST_DRY_RUN === 'true') { console.log(fitDiscord(content)); return; }
   const status = await sendDigest({ webhookUrl: process.env.DISCORD_SHADOW_WEBHOOK_URL, content });
