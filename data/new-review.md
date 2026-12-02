@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-02T21:22:51.559Z
+Generated: 2026-12-02T22:22:45.582Z
 Detail provider: direct-browser
-New candidates received: 89
+New candidates received: 96
 Carried from previous queue: 299
-Review queue considered: 388
-Uncached candidates before retention: 388
+Review queue considered: 395
+Uncached candidates before retention: 394
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 88 (0 stale + 88 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 94 (0 stale + 94 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Zelda collection GameCube | 45.00 EUR | — | GameCube explicit/inferred in search listing | Zelda collection GameCube - Jeu Nintendo GameCube compatible Wii The légende of Zelda collector GameCube comprends 4 jeux emblématique de la saga démo jouable et vidéos inédite Zelda 1 nes Zelda 2 SN… | — | [Open on Vinted](https://www.vinted.pt/items/11054105057-zelda-collection-gamecube) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -30,7 +28,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 6 livrets nintendo vintage – zelda, castlevania, mario, game boy — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda 🧲 aimant 🧲 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -229,8 +226,8 @@ Terminal detail failures evicted: 0
 - Jeux Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES avec le jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda gioco nes Nintendo oro — remains in bounded persistent queue; detail budget exhausted for this run
 - Lotto 2x Zelda NES - The Legend of Zelda + Zelda II Adventure of Link - Hong Kong Version Rarissima — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda jogo NES - Classic Series — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +322,12 @@ Terminal detail failures evicted: 0
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Zelda collection GameCube — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Soporte para juegos PS2 — Obvious non-game/accessory/packaging listing
