@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T05:24:31.563Z",
+    "generatedAt": "2026-12-02T11:10:56.349Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 16,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83156,
-      "rotationOffset": 16,
+      "rotationSlot": 83157,
+      "rotationOffset": 32,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 24,
-    "feedbackSuppressedCount": 235,
+    "feedbackSuppressedCount": 227,
     "feedbackSuppressedReasons": {
-      "terminal-card:per-item-catalogue": 13,
-      "terminal-card:standalone-accessory": 57,
-      "terminal-card:unsupported-platform": 159,
-      "terminal-card:wanted-only": 6
+      "terminal-card:per-item-catalogue": 11,
+      "terminal-card:standalone-accessory": 77,
+      "terminal-card:unsupported-platform": 135,
+      "terminal-card:wanted-only": 4
     },
-    "directLinksFound": 1569,
+    "directLinksFound": 1529,
     "candidates": 4,
-    "eligible": 100,
+    "eligible": 108,
     "newCandidates": 4,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18194,
-    "reviewQueueRemaining": 18194,
+    "detailDeferred": 18189,
+    "reviewQueueRemaining": 18189,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 9,
+          "seenStreak": 6,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -108,7 +108,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 75,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -130,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 0,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -141,7 +141,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 85,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 0,
+          "seenStreak": 5,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -251,7 +251,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -273,7 +273,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -290,41 +290,52 @@
           "truncated": true
         },
         {
-          "label": "GameCube",
-          "query": "jogos gamecube",
+          "label": "GBC",
+          "query": "jogos game boy color",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 3,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "GameCube",
-          "query": "gamecube jogo",
+          "label": "GBA",
+          "query": "jogos gameboy advance",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 1,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "lote jogos sega",
+          "label": "DS",
+          "query": "jogos nintendo ds",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 45,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "consola sega",
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 43,
@@ -334,8 +345,85 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos mega drive",
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii U",
+          "query": "jogos wii u",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 52,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 90,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 90,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola gamecube",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -345,107 +433,8 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos master system",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 38,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega cd",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos sega saturn",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos dreamcast",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos ps1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos playstation 1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "NES",
-          "query": "jogos nes",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "SNES",
-          "query": "jogos snes",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "N64",
-          "query": "jogos nintendo 64",
+          "label": "Console Lead",
+          "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
@@ -455,11 +444,22 @@
           "truncated": true
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 44,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,28 +469,28 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 101,
+      "queuedForVisual": 94,
       "attemptedListings": 5,
-      "completedThisRun": 86,
-      "cacheHitsThisRun": 81,
+      "completedThisRun": 83,
+      "cacheHitsThisRun": 79,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 14,
-      "noImagesThisRun": 1,
-      "imagesSelected": 14,
+      "deferredThisRun": 11,
+      "noImagesThisRun": 0,
+      "imagesSelected": 25,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 50545,
+      "elapsedMs": 92443,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 5,
+        "primaryApiRequests": 4,
+        "fallbackApiRequests": 4,
         "primaryTransientRetries": 2,
         "fallbackTransientRetries": 0,
         "transientRetries": 2,
@@ -500,14 +500,14 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 141,
-        "deferred": 14,
-        "no-images": 1
+        "no-images": 1,
+        "completed": 162,
+        "deferred": 11
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 2,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
@@ -520,50 +520,61 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJcF5w",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-nes-classics-game-boy-advance-original-IDJcF5w.html",
-      "title": "The Legend of Zelda – NES Classics (Game Boy Advance) – Original",
-      "description": "Vendo The Legend of Zelda – NES Classics para Game Boy Advance. Cartucho original Nintendo. Funciona perfeitamente. Este jogo é uma reedição oficial do clássico da NES para a Game Boy Advance e é bastante procurado por colecionadores. Estado conforme fotos, com marcas normais de uso. Entrega em mãos ou envio por correio. Preço negociável.",
-      "price": 50,
+      "id": "IDHZXe4",
+      "url": "https://www.olx.pt/d/anuncio/14-jogos-mega-drive-e-master-system-IDHZXe4.html",
+      "title": "14 Jogos Mega Drive e Master System",
+      "description": "Conjunto de Jogos Sega Master System e Sega Mega Drive quase todos completos. Jogos Mega Drive: + Mega Games I -> 3 manuais ; Jogo completo e em muito bom estado (17,90€). + Rei Leão (genesis) -> 2 manuais ; Jogo completo em bom estado (19,90€). + NBA JAM T.E. -> 1 manual ; Jogo completo com a capa da caixa e manual com algumas marcas (19,90€). + Pete Sampras Tennis -> 2 manuais ; Jogo completo, em excelente estado (apenas com defeito no canto dir caixa) (15,90€). + Sonic -> 1 manual ; Jogo completo e em muito bom estado (17,90€). + FIFA 96 -> 1 manual ; Jogo completo e em muito bom estado (11,90€). Jogos Master System : + Ayrton Senna´s -> 2 manuais + flyer ; Jogo completo e em muito bom estado (24,90€-vendido). + Desert Strike -> 2 manuais ; Jogo completo e como novo (39,90€-vendido). + Land of Illusion -> 2 manuais + flyer ; Jogo completo e em muito bom estado (31,90€-vendido). + Cool Spot -> 2 manuais ; Jogo completo e como novo (21,90€-vendido). + World Grand Prix -> sem manuais ; Jogo incompleto e com capa impressa (6,90€-vendido). + California Games -> 2 manuais ; Jogo completo e em bom estado (19,90€-vendido). + Master Games 1 -> 3 manuais + outros; Jogo completo e em muito bom estado (cartucho apresenta marcas) (34,90€). + Arcade Smash Hits -> 1 manual ; Jogo completo e em bom estado (13,90€-VENDIDO). Tenho fotos da parte de trás dos jogos que não cabem no anuncio e posso enviar a pedido. Para mais que 1 jogo, posso fazer alguma atenção no preço, mas ofertas sem sentido, a pessoa será bloqueada. Está a ver o que vai comprar ! Entrega em mãos na minha zona de residência, ou caso não exista essa possibilidade, será enviado pelos ctt. Despesas de envio: 3€ em correio normal ; 6€ em correio registado ; Envio a cobrança apenas em artigos com valor superior a 30€ e mediante um pagamento de 15€ + 10% do valor do artigo ! Valores das despesas de envios a cobrança a verificar em cada caso ! Todos os envios são feitos, com embalamento adequado a garantir o mais possível que os artigos cheguem nas condições em que são enviados . Qualquer duvida relativa aos artigos, será esclarecida.",
+      "price": 19.9,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/7ygcfffl7k7p-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xj3ygwf1g9dt2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7ygcfffl7k7p-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7ygcfffl7k7p-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xj3ygwf1g9dt2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qmybc8kltfbi3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/a3tgpa9bs1bm2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2tg76papu4zi-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9mfkdas1d1cg-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xj3ygwf1g9dt2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T23:33:07.632Z",
+      "fetchedAt": "2026-12-02T11:16:28.821Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda – NES Classics (Game Boy Advance) – Original",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 50,
+        "advertisedTitle": "14 Jogos Mega Drive e Master System",
+        "advertisedPlatform": "Mega Drive",
+        "advertisedPrice": 19.9,
         "currency": "EUR",
-        "description": "Vendo The Legend of Zelda – NES Classics para Game Boy Advance. Cartucho original Nintendo. Funciona perfeitamente. Este jogo é uma reedição oficial do clássico da NES para a Game Boy Advance e é bastante procurado por colecionadores. Estado conforme fotos, com marcas normais de uso. Entrega em mãos ou envio por correio. Preço negociável.",
+        "description": "Conjunto de Jogos Sega Master System e Sega Mega Drive quase todos completos. Jogos Mega Drive: + Mega Games I -> 3 manuais ; Jogo completo e em muito bom estado (17,90€). + Rei Leão (genesis) -> 2 manuais ; Jogo completo em bom estado (19,90€). + NBA JAM T.E. -> 1 manual ; Jogo completo com a capa da caixa e manual com algumas marcas (19,90€). + Pete Sampras Tennis -> 2 manuais ; Jogo completo, em excelente estado (apenas com defeito no canto dir caixa) (15,90€). + Sonic -> 1 manual ; Jogo completo e em muito bom estado (17,90€). + FIFA 96 -> 1 manual ; Jogo completo e em muito bom estado (11,90€). Jogos Master System : + Ayrton Senna´s -> 2 manuais + flyer ; Jogo completo e em muito bom estado (24,90€-vendido). + Desert Strike -> 2 manuais ; Jogo completo e como novo (39,90€-vendido). + Land of Illusion -> 2 manuais + flyer ; Jogo completo e em muito bom estado (31,90€-vendido). + Cool Spot -> 2 manuais ; Jogo completo e como novo (21,90€-vendido). + World Grand Prix -> sem manuais ; Jogo incompleto e com capa impressa (6,90€-vendido). + California Games -> 2 manuais ; Jogo completo e em bom estado (19,90€-vendido). + Master Games 1 -> 3 manuais + outros; Jogo completo e em muito bom estado (cartucho apresenta marcas) (34,90€). + Arcade Smash Hits -> 1 manual ; Jogo completo e em bom estado (13,90€-VENDIDO). Tenho fotos da parte de trás dos jogos que não cabem no anuncio e posso enviar a pedido. Para mais que 1 jogo, posso fazer alguma atenção no preço, mas ofertas sem sentido, a pessoa será bloqueada. Está a ver o que vai comprar ! Entrega em mãos na minha zona de residência, ou caso não exista essa possibilidade, será enviado pelos ctt. Despesas de envio: 3€ em correio normal ; 6€ em correio registado ; Envio a cobrança apenas em artigos com valor superior a 30€ e mediante um pagamento de 15€ + 10% do valor do artigo ! Valores das despesas de envios a cobrança a verificar em cada caso ! Todos os envios são feitos, com embalamento adequado a garantir o mais possível que os artigos cheguem nas condições em que são enviados . Qualquer duvida relativa aos artigos, será esclarecida.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7ygcfffl7k7p-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7ygcfffl7k7p-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xj3ygwf1g9dt2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qmybc8kltfbi3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/a3tgpa9bs1bm2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2tg76papu4zi-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9mfkdas1d1cg-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xj3ygwf1g9dt2-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
+          "soldSignal": true,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "manuais",
+            "sentido a pessoa sera bloqueada"
+          ]
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "The Legend of Zelda",
-            "platform": "GBA",
-            "edition": "NES Classics",
-            "region": "PAL",
-            "confidence": 0.95,
+            "label": "Land of Illusion Starring Mickey Mouse",
+            "platform": "Master System",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -574,11 +585,26 @@
           },
           {
             "type": "game",
-            "label": "The Legend of Zelda",
-            "platform": "GBA",
-            "edition": "NES Classics",
-            "region": "PAL",
-            "confidence": 0.95,
+            "label": "Cool Spot",
+            "platform": "Master System",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Master Games 1",
+            "platform": "Master System",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
             "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
@@ -586,175 +612,105 @@
             "reproRisk": false,
             "fakeRisk": false,
             "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda",
-        "visualPlatform": "GBA",
-        "visualEdition": "NES Classics",
-        "visualRegion": "PAL",
-        "visualConfidence": 0.95,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda – NES Classics (Game Boy Advance) – Original",
-          "advertisedPlatform": "GBA",
-          "visualTitle": "The Legend of Zelda",
-          "visualPlatform": "GBA",
-          "visualEdition": "NES Classics",
-          "visualRegion": "PAL",
-          "visualConfidence": 0.95,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Zelda NES",
-      "identifiedTarget": "Zelda NES",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 155,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda NES",
-          "query": "zelda nes",
-          "overlapTerms": [
-            "zelda",
-            "nes"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "NES",
-          "query": "jogos nes",
-          "overlapTerms": [
-            "nes"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "overlapTerms": [
-            "boy"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 155,
-      "dealScore": 260,
-      "effectivePrice": 50,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 50,
-        "effectivePrice": 50,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Zelda NES",
-          "query": "zelda nes"
-        },
-        {
-          "label": "NES",
-          "query": "jogos nes"
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "functional",
-        "headlinePriceEur": 50,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 50,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-01T23:24:41.436Z",
-        "detailSelectedAt": "2026-12-01T23:31:23.831Z",
-        "detailFetchedAt": "2026-12-01T23:33:07.632Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKgyx",
-      "url": "https://www.olx.pt/d/anuncio/lote-676-cartas-magic-the-gathering-mtg-1-mtica-12-raras-em-destaque-IDJKgyx.html",
-      "title": "Lote 676 Cartas Magic The Gathering (MTG) — 1 Mítica + 12 Raras em Destaque",
-      "description": "Vendo lote de 676 cartas originais de Magic: The Gathering (MTG), ideal para Commander (EDH), construção de decks, draft/cube ou coleção. Cartas em destaque no lote (676 cartas no total): 1 Mítica 12 Raras Restantes 663 cartas: Uncommons, Commons e seleção variada para decks e coleção Detalhes: Total: 676 cartas Condição: cartas bem conservadas, prontas a jogar ou integrar em decks Possível entrega em mão em algumas zonas de Lisboa / Odivelas ou envio por correio (portes a cargo do comprador) Não tenho qualquer interesse em trocas e envios à cobrança, pelo que mensagens com esses pedidos não serão respondidas bem como o valor já se encontrar no mínimo de venda. Registado desde Jul 2013 no OLX, Veja também os meus outros anúncios. Obrigado.",
-      "price": 30,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/cso0pahacrpi2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/cso0pahacrpi2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/583juuwu755l2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/3v0rnddrf92i-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/cso0pahacrpi2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-02T05:32:55.815Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote 676 Cartas Magic The Gathering (MTG) — 1 Mítica + 12 Raras em Destaque",
-        "advertisedPlatform": null,
-        "advertisedPrice": 30,
-        "currency": "EUR",
-        "description": "Vendo lote de 676 cartas originais de Magic: The Gathering (MTG), ideal para Commander (EDH), construção de decks, draft/cube ou coleção. Cartas em destaque no lote (676 cartas no total): 1 Mítica 12 Raras Restantes 663 cartas: Uncommons, Commons e seleção variada para decks e coleção Detalhes: Total: 676 cartas Condição: cartas bem conservadas, prontas a jogar ou integrar em decks Possível entrega em mão em algumas zonas de Lisboa / Odivelas ou envio por correio (portes a cargo do comprador) Não tenho qualquer interesse em trocas e envios à cobrança, pelo que mensagens com esses pedidos não serão respondidas bem como o valor já se encontrar no mínimo de venda. Registado desde Jul 2013 no OLX, Veja também os meus outros anúncios. Obrigado.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/cso0pahacrpi2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/583juuwu755l2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/3v0rnddrf92i-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/cso0pahacrpi2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
+          },
           {
             "type": "game",
-            "label": "Chromanticore",
-            "platform": null,
+            "label": "Arcade Smash Hits",
+            "platform": "Master System",
             "edition": null,
             "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "NBA Jam Tournament Edition",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pete Sampras Tennis",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mega Games I",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Lion King",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sonic the Hedgehog",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 96 Soccer",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 4,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -772,214 +728,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote 676 Cartas Magic The Gathering (MTG) — 1 Mítica + 12 Raras em Destaque",
-          "advertisedPlatform": null,
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Magic Bulk",
-      "identifiedTarget": "Magic Bulk",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 130,
-      "matchedQueryEvidence": [
-        {
-          "label": "Magic Bulk",
-          "query": "coleção cartas magic",
-          "overlapTerms": [
-            "cartas",
-            "magic"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Magic Bulk",
-          "query": "lote cartas magic",
-          "overlapTerms": [
-            "lote",
-            "cartas",
-            "magic"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Magic bulk",
-      "priority": 130,
-      "dealScore": 165,
-      "effectivePrice": 30,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Magic Bulk",
-          "query": "coleção cartas magic"
-        },
-        {
-          "label": "Magic Bulk",
-          "query": "lote cartas magic"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-01T23:24:41.436Z",
-        "detailSelectedAt": "2026-12-02T05:30:20.162Z",
-        "detailFetchedAt": "2026-12-02T05:32:55.815Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKddK",
-      "url": "https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-switch-2-mario-3d-world-nsmb-u-deluxe-IDJKddK.html",
-      "title": "Zelda Breath of the Wild (Switch 2) + Mario 3D World + NSMB U Deluxe",
-      "description": "Zelda Breath of the Wild (Switch 2) + Mario 3D World + NSMB U Deluxe – NOVOS Descrição: Lote de 3 jogos novos, comprados na Worten, com fatura/nota e garantia. Saldo de Black Friday LEVE 3 PAGUE 2 da Worten. • The Legend of Zelda: Breath of the Wild (Switch 2 Edition) – 61,99 € • Super Mario 3D World + Bowser's Fury – 59,99 € • New Super Mario Bros. U Deluxe – 59,99 € Valor de loja: 181,97 €. Leve os 3 por 150 €, uma poupança significativa para o fim de ano. Ainda mais em jogos da Nintendo. Vendidos apenas em conjunto. Entrega em mão em Buarcos (Figueira da Foz) e faço envios para todo o País. Preço: 150 €",
-      "price": 150,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/l9qzk425zxom3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/l9qzk425zxom3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/l9qzk425zxom3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-01T23:32:40.619Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Zelda Breath of the Wild (Switch 2) + Mario 3D World + NSMB U Deluxe",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 150,
-        "currency": "EUR",
-        "description": "Zelda Breath of the Wild (Switch 2) + Mario 3D World + NSMB U Deluxe – NOVOS Descrição: Lote de 3 jogos novos, comprados na Worten, com fatura/nota e garantia. Saldo de Black Friday LEVE 3 PAGUE 2 da Worten. • The Legend of Zelda: Breath of the Wild (Switch 2 Edition) – 61,99 € • Super Mario 3D World + Bowser's Fury – 59,99 € • New Super Mario Bros. U Deluxe – 59,99 € Valor de loja: 181,97 €. Leve os 3 por 150 €, uma poupança significativa para o fim de ano. Ainda mais em jogos da Nintendo. Vendidos apenas em conjunto. Entrega em mão em Buarcos (Figueira da Foz) e faço envios para todo o País. Preço: 150 €",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/l9qzk425zxom3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/l9qzk425zxom3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 3,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Super Mario 3D World + Bowser's Fury",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Breath of the Wild",
-            "platform": "Switch",
-            "edition": "Nintendo Switch 2 Edition",
-            "region": null,
-            "confidence": 0.85,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": false,
-            "fakeRisk": true,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "New Super Mario Bros. U Deluxe",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "3 games",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda Breath of the Wild (Switch 2) + Mario 3D World + NSMB U Deluxe",
-          "advertisedPlatform": "Switch",
+          "advertisedTitle": "14 Jogos Mega Drive e Master System",
+          "advertisedPlatform": "Mega Drive",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -993,13 +743,288 @@
             "type": "excluded-item-visible",
             "severity": "high",
             "message": "An item visible in photos may be explicitly excluded by the listing text."
-          },
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
           }
         ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Mega Drive",
+      "identifiedTarget": "Mega Drive",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Sega",
+          "query": "jogos master system",
+          "overlapTerms": [
+            "master",
+            "system"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 140,
+      "effectivePrice": 19.9,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 19.9,
+        "effectivePrice": 19.9,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Sega",
+          "query": "jogos master system"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "broken",
+        "headlinePriceEur": 19.9,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 19.9,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 17.9,
+            "status": "unknown",
+            "evidence": "Jogo completo e em muito bom estado (17,90€). + Rei Leão (genesis) -> 2 manuais"
+          },
+          {
+            "priceEur": 19.9,
+            "status": "unknown",
+            "evidence": "Jogo completo em bom estado (19,90€). + NBA JAM T.E. -> 1 manual"
+          },
+          {
+            "priceEur": 19.9,
+            "status": "unknown",
+            "evidence": "Jogo completo com a capa da caixa e manual com algumas marcas (19,90€). + Pete Sampras Tennis -> 2 manuais"
+          },
+          {
+            "priceEur": 15.9,
+            "status": "broken",
+            "evidence": "Jogo completo, em excelente estado (apenas com defeito no canto dir caixa) (15,90€). + Sonic -> 1 manual"
+          },
+          {
+            "priceEur": 17.9,
+            "status": "unknown",
+            "evidence": "Jogo completo e em muito bom estado (17,90€). + FIFA 96 -> 1 manual"
+          },
+          {
+            "priceEur": 11.9,
+            "status": "unknown",
+            "evidence": "Jogo completo e em muito bom estado (11,90€). Jogos Master System : + Ayrton Senna´s -> 2 manuais + flyer"
+          },
+          {
+            "priceEur": 24.9,
+            "status": "unknown",
+            "evidence": "Jogo completo e em muito bom estado (24,90€-vendido). + Desert Strike -> 2 manuais"
+          },
+          {
+            "priceEur": 39.9,
+            "status": "unknown",
+            "evidence": "Jogo completo e como novo (39,90€-vendido). + Land of Illusion -> 2 manuais + flyer"
+          },
+          {
+            "priceEur": 31.9,
+            "status": "unknown",
+            "evidence": "Jogo completo e em muito bom estado (31,90€-vendido). + Cool Spot -> 2 manuais"
+          },
+          {
+            "priceEur": 21.9,
+            "status": "unknown",
+            "evidence": "Jogo completo e como novo (21,90€-vendido). + World Grand Prix -> sem manuais"
+          },
+          {
+            "priceEur": 6.9,
+            "status": "unknown",
+            "evidence": "Jogo incompleto e com capa impressa (6,90€-vendido). + California Games -> 2 manuais"
+          },
+          {
+            "priceEur": 19.9,
+            "status": "unknown",
+            "evidence": "Jogo completo e em bom estado (19,90€-vendido). + Master Games 1 -> 3 manuais + outros"
+          },
+          {
+            "priceEur": 34.9,
+            "status": "unknown",
+            "evidence": "Jogo completo e em muito bom estado (cartucho apresenta marcas) (34,90€). + Arcade Smash Hits -> 1 manual"
+          },
+          {
+            "priceEur": 13.9,
+            "status": "unknown",
+            "evidence": "Jogo completo e em bom estado (13,90€-VENDIDO). Tenho fotos da parte de trás dos jogos que não cabem no anuncio e posso enviar a pedido. Para mais que 1 jogo, posso fazer alguma atenção no preço, mas ofertas sem sentido,"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Jogo completo e em bom estado (13,90€-VENDIDO). Tenho fotos da parte de trás dos jogos que não cabem no anuncio e posso enviar a pedido. Para mais que 1 jogo, posso fazer alguma atenção no preço, mas ofertas sem sentido,"
+          },
+          {
+            "priceEur": 6,
+            "status": "unknown",
+            "evidence": "6€ em correio registado"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "Envio a cobrança apenas em artigos com valor superior a 30€ e mediante um pagamento de 15€ + 10% do valor do artigo ! Valores das despesas de envios a cobrança a verificar em cada caso ! Todos os envios são feitos, com e"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Envio a cobrança apenas em artigos com valor superior a 30€ e mediante um pagamento de 15€ + 10% do valor do artigo ! Valores das despesas de envios a cobrança a verificar em cada caso ! Todos os envios são feitos, com e"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants",
+          "broken-or-for-parts-wording"
+        ],
+        "recommendationBlocked": true,
+        "blockerReason": "broken-or-for-parts"
+      },
+      "automatedValuationBlocker": "description:broken-or-for-parts",
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-11-30T23:24:39.560Z",
+        "detailSelectedAt": "2026-12-01T11:30:34.668Z",
+        "detailFetchedAt": "2026-12-02T11:16:28.821Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 2
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJGhiQ",
+      "url": "https://www.olx.pt/d/anuncio/novo-bundle-completo-edio-nintendo-switch-oled-zelda-tears-of-the-kingdom-IDJGhiQ.html",
+      "title": "[NOVO] Bundle Completo Edição Nintendo Switch OLED – Zelda: Tears of the Kingdom",
+      "description": "Bundle Completo da Edição Limitada Zelda: Tears of the Kingdom da Nintendo Switch OLED! - Consola - Pro Controller - Bolsa - Collector's Edition do jogo Este bundle está totalmente novo, nunca foi usado. Entrego em mãos no Porto e arredores.",
+      "price": 600,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/e1ovxntiij3x-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/e1ovxntiij3x-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6adacpx2rnrv3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/kf35twnb9kv93-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/t8vmgkihev912-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/b6rz9i4uh00s-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/e1ovxntiij3x-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T11:16:25.369Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "[NOVO] Bundle Completo Edição Nintendo Switch OLED – Zelda: Tears of the Kingdom",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 600,
+        "currency": "EUR",
+        "description": "Bundle Completo da Edição Limitada Zelda: Tears of the Kingdom da Nintendo Switch OLED! - Consola - Pro Controller - Bolsa - Collector's Edition do jogo Este bundle está totalmente novo, nunca foi usado. Entrego em mãos no Porto e arredores.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/e1ovxntiij3x-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6adacpx2rnrv3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/kf35twnb9kv93-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/t8vmgkihev912-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/b6rz9i4uh00s-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/e1ovxntiij3x-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo Switch OLED Model The Legend of Zelda: Tears of the Kingdom Edition",
+            "platform": "Switch",
+            "edition": "The Legend of Zelda: Tears of the Kingdom Edition",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Tears of the Kingdom Collector's Edition",
+            "platform": "Switch",
+            "edition": "Collector's Edition",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo Switch Pro Controller The Legend of Zelda: Tears of the Kingdom Edition",
+            "platform": "Switch",
+            "edition": "The Legend of Zelda: Tears of the Kingdom Edition",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "[NOVO] Bundle Completo Edição Nintendo Switch OLED – Zelda: Tears of the Kingdom",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
@@ -1008,22 +1033,215 @@
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 125,
-      "identifiedTargetPriority": 120,
-      "matchedQueryEvidence": [],
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
       "dealType": "Bundle",
-      "priority": 120,
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
       "dealScore": 90,
-      "effectivePrice": 150,
+      "effectivePrice": 600,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 150,
-        "effectivePrice": 150,
+        "advertisedPrice": 600,
+        "effectivePrice": 600,
         "saleMode": "advertised",
         "note": null
       },
       "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 600,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 600,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-11-27T17:24:31.539Z",
+        "detailSelectedAt": "2026-11-28T05:30:29.151Z",
+        "detailFetchedAt": "2026-12-02T11:16:25.369Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 2
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJJ4iM",
+      "url": "https://www.olx.pt/d/anuncio/pack-acessrios-nintendo-wii-base-4-comandos-volantes-conversor-hdmi-capas-suporte-jogo-IDJJ4iM.html",
+      "title": "Pack acessórios nintendo Wii (base 4 comandos + volantes + conversor HDMI + capas + suporte + jogo)",
+      "description": "Este é o melhor pack para quem já tem uma Wii e quer fazer um upgrade completo (também posso remover algum item caso não precise de tudo): ​Vendo lote completo de acessórios para Nintendo Wii, tudo testado e pronto a usar: • Estação de Carregamento Quádrupla (4 slots): Base de carregamento para até 4 comandos Wii Remote em simultâneo (liga diretamente na porta USB traseira da consola e mantém passagem USB livre para não perder essa entrada). • Tampas de Bateria Próprias + Baterias Recarregáveis: Inclui 3 baterias recarregáveis (colocam-se no compartimento do comando exatamente como pilhas normais) e 2 tampas traseiras próprias com contactos metálicos para encaixar e carregar diretamente na estação sem precisar de tirar as pilhas. • Conversor AV (RCA) para HDMI com Seletor: Permite ligar a Wii a televisores e monitores modernos por cabo HDMI, com botão físico seletor de resolução (720p / 1080p HD), acompanhado dos respetivos cabos (HDMI + Mini-USB). • Suporte Vertical Original Nintendo Wii (cinzento): Base oficial para colocar a consola na vertical com total estabilidade (como mostrado na 2.ª foto). • 3 Volantes para Wii Remote (estilo Mario Kart): 2 volantes brancos completos + 1 volante de encaixe para jogos de corridas. • 3 Capas de Silicone Protetoras: Capas transparentes de proteção contra quedas e riscos para os comandos Wii Remote. • Jogo Físico Original: Disco de jogo para Nintendo Wii (Wii Sports). ​OPÇÕES EXTRA (NÃO INCLUÍDAS NO PACK BASE, DISPONÍVEIS À PARTE): • Consola Nintendo Wii Completa: 40,00 € (inclui consola, todos os cabos de ligação e alimentação, 1 comando Wii Remote, 1 Nunchuk e 1 capa de silicone protetora). • Comandos Wii Remote extra: 17 € cada. • Nunchuks extra: 5,00 € cada. • Capas de silicone protetoras extra: 0,25 € cada. • Capas de silicone protetoras (versão longa para usar com Wii MotionPlus): 0,35 € cada (4.ª foto) Não enviem propostaa mais baixas que a cex (5° imagem)",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/583iu8tvljc02-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/583iu8tvljc02-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ptl0el5s3lt61-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3dajadubmfxa1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2il8xh8ayvqn1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/55vvaxwxvfn71-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/583iu8tvljc02-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-02T11:17:58.504Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Pack acessórios nintendo Wii (base 4 comandos + volantes + conversor HDMI + capas + suporte + jogo)",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Este é o melhor pack para quem já tem uma Wii e quer fazer um upgrade completo (também posso remover algum item caso não precise de tudo): ​Vendo lote completo de acessórios para Nintendo Wii, tudo testado e pronto a usar: • Estação de Carregamento Quádrupla (4 slots): Base de carregamento para até 4 comandos Wii Remote em simultâneo (liga diretamente na porta USB traseira da consola e mantém passagem USB livre para não perder essa entrada). • Tampas de Bateria Próprias + Baterias Recarregáveis: Inclui 3 baterias recarregáveis (colocam-se no compartimento do comando exatamente como pilhas normais) e 2 tampas traseiras próprias com contactos metálicos para encaixar e carregar diretamente na estação sem precisar de tirar as pilhas. • Conversor AV (RCA) para HDMI com Seletor: Permite ligar a Wii a televisores e monitores modernos por cabo HDMI, com botão físico seletor de resolução (720p / 1080p HD), acompanhado dos respetivos cabos (HDMI + Mini-USB). • Suporte Vertical Original Nintendo Wii (cinzento): Base oficial para colocar a consola na vertical com total estabilidade (como mostrado na 2.ª foto). • 3 Volantes para Wii Remote (estilo Mario Kart): 2 volantes brancos completos + 1 volante de encaixe para jogos de corridas. • 3 Capas de Silicone Protetoras: Capas transparentes de proteção contra quedas e riscos para os comandos Wii Remote. • Jogo Físico Original: Disco de jogo para Nintendo Wii (Wii Sports). ​OPÇÕES EXTRA (NÃO INCLUÍDAS NO PACK BASE, DISPONÍVEIS À PARTE): • Consola Nintendo Wii Completa: 40,00 € (inclui consola, todos os cabos de ligação e alimentação, 1 comando Wii Remote, 1 Nunchuk e 1 capa de silicone protetora). • Comandos Wii Remote extra: 17 € cada. • Nunchuks extra: 5,00 € cada. • Capas de silicone protetoras extra: 0,25 € cada. • Capas de silicone protetoras (versão longa para usar com Wii MotionPlus): 0,35 € cada (4.ª foto) Não enviem propostaa mais baixas que a cex (5° imagem)",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/583iu8tvljc02-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ptl0el5s3lt61-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3dajadubmfxa1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2il8xh8ayvqn1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/55vvaxwxvfn71-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/583iu8tvljc02-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": 17,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "precisar de tirar as pilhas"
+          ]
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Pack acessórios nintendo Wii (base 4 comandos + volantes + conversor HDMI + capas + suporte + jogo)",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 17 EUR per item; advertised price is not a whole-lot price."
+          }
+        ],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+      },
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 125,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 70,
+      "effectivePrice": 25,
+      "priceNote": "Descrição indica 17 EUR cada",
+      "priceInterpretation": {
+        "advertisedPrice": 25,
+        "effectivePrice": null,
+        "saleMode": "per-item",
+        "note": "Descrição indica 17 EUR cada"
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii"
+        },
         {
           "label": "Bundle",
           "query": "lote jogos nintendo"
@@ -1039,41 +1257,36 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 150,
+        "headlinePriceEur": 25,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 150,
+        "effectivePriceEur": 25,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [
           {
-            "priceEur": 61.99,
+            "priceEur": 40,
             "status": "unknown",
-            "evidence": "The Legend of Zelda: Breath of the Wild (Switch 2 Edition) – 61,99 €"
+            "evidence": "Consola Nintendo Wii Completa: 40,00 € (inclui consola, todos os cabos de ligação e alimentação, 1 comando Wii Remote, 1 Nunchuk e 1 capa de silicone protetora)."
           },
           {
-            "priceEur": 59.99,
+            "priceEur": 17,
             "status": "unknown",
-            "evidence": "Super Mario 3D World + Bowser's Fury – 59,99 €"
+            "evidence": "Comandos Wii Remote extra: 17 € cada."
           },
           {
-            "priceEur": 59.99,
+            "priceEur": 5,
             "status": "unknown",
-            "evidence": "New Super Mario Bros. U Deluxe – 59,99 € Valor de loja: 181,97 €. Leve os 3 por 150 €, uma poupança significativa para o fim de ano. Ainda mais em jogos da Nintendo. Vendidos apenas em conjunto. Entrega em mão em Buarcos"
+            "evidence": "Nunchuks extra: 5,00 € cada."
           },
           {
-            "priceEur": 181.97,
+            "priceEur": 0.25,
             "status": "unknown",
-            "evidence": "New Super Mario Bros. U Deluxe – 59,99 € Valor de loja: 181,97 €. Leve os 3 por 150 €, uma poupança significativa para o fim de ano. Ainda mais em jogos da Nintendo. Vendidos apenas em conjunto. Entrega em mão em Buarcos"
+            "evidence": "Capas de silicone protetoras extra: 0,25 € cada."
           },
           {
-            "priceEur": 150,
+            "priceEur": 0.35,
             "status": "unknown",
-            "evidence": "New Super Mario Bros. U Deluxe – 59,99 € Valor de loja: 181,97 €. Leve os 3 por 150 €, uma poupança significativa para o fim de ano. Ainda mais em jogos da Nintendo. Vendidos apenas em conjunto. Entrega em mão em Buarcos"
-          },
-          {
-            "priceEur": 150,
-            "status": "unknown",
-            "evidence": "New Super Mario Bros. U Deluxe – 59,99 € Valor de loja: 181,97 €. Leve os 3 por 150 €, uma poupança significativa para o fim de ano. Ainda mais em jogos da Nintendo. Vendidos apenas em conjunto. Entrega em mão em Buarcos"
+            "evidence": "Capas de silicone protetoras (versão longa para usar com Wii MotionPlus): 0,35 € cada (4.ª foto) Não enviem propostaa mais baixas que a cex (5° imagem)"
           }
         ],
         "conditionNotes": [
@@ -1084,52 +1297,52 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-01T11:24:32.637Z",
-        "detailSelectedAt": "2026-12-01T23:31:23.831Z",
-        "detailFetchedAt": "2026-12-01T23:32:40.619Z",
+        "firstDirectObservedAt": "2026-11-22T23:24:33.592Z",
+        "detailSelectedAt": "2026-12-02T11:16:00.055Z",
+        "detailFetchedAt": "2026-12-02T11:17:58.504Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 2
+        "detailDeferredRunsBeforeSelection": 38
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJKdsO",
-      "url": "https://www.olx.pt/d/anuncio/conjunto-de-4-jogos-para-gameboy-advance-IDJKdsO.html",
-      "title": "Conjunto de 4 jogos para Gameboy Advance",
-      "description": "O preço é para o conjunto dos 4 jogos (todos para Gameboy Advance). Não vendo jogos em separado. Tenho apenas os cartuchos - as caixas e os manuais estão em falta. - Pokémon Pinball: Ruby & Sapphire - Looney Tunes: Back in Action - Disney's The Lion King - Madagascar Posso entregar em mão em Portimão ou enviar para todo o país com os portes a cargo do comprador.",
-      "price": 50,
+      "id": "IDJEwWM",
+      "url": "https://www.olx.pt/d/anuncio/zelda-the-legend-of-breath-of-the-wild-IDJEwWM.html",
+      "title": "Zelda \" The legend of breath of the wild\"",
+      "description": "Este jogo Zelda Breath é uma experiência única e envolvente. Com gráficos deslumbrantes e uma história envolvente, vai-te levar numa jornada emocionante pelo reino de Hyrule.",
+      "price": 40,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/urfgtozpgqdi-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/nj41jspkq71a1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/urfgtozpgqdi-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/e4sdwcthdkw13-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/urfgtozpgqdi-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nj41jspkq71a1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d82nupvonxfn-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nj41jspkq71a1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T05:30:28.204Z",
+      "fetchedAt": "2026-12-02T11:17:31.235Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Conjunto de 4 jogos para Gameboy Advance",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 50,
+        "advertisedTitle": "Zelda \" The legend of breath of the wild\"",
+        "advertisedPlatform": null,
+        "advertisedPrice": 40,
         "currency": "EUR",
-        "description": "O preço é para o conjunto dos 4 jogos (todos para Gameboy Advance). Não vendo jogos em separado. Tenho apenas os cartuchos - as caixas e os manuais estão em falta. - Pokémon Pinball: Ruby & Sapphire - Looney Tunes: Back in Action - Disney's The Lion King - Madagascar Posso entregar em mão em Portimão ou enviar para todo o país com os portes a cargo do comprador.",
+        "description": "Este jogo Zelda Breath é uma experiência única e envolvente. Com gráficos deslumbrantes e uma história envolvente, vai-te levar numa jornada emocionante pelo reino de Hyrule.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/urfgtozpgqdi-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/e4sdwcthdkw13-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/urfgtozpgqdi-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nj41jspkq71a1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d82nupvonxfn-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nj41jspkq71a1-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 4,
+          "statedCount": null,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -1138,73 +1351,13 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Pokémon Pinball: Ruby & Sapphire",
-            "platform": "GBA",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Looney Tunes: Back in Action",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Disney's The Lion King",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Madagascar",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "4 Game Boy Advance cartridges",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 4,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -1212,55 +1365,53 @@
             "packagingOnly": false
           }
         ],
-        "visualTitle": null,
-        "visualPlatform": null,
+        "visualTitle": "The Legend of Zelda: Breath of the Wild",
+        "visualPlatform": "Switch",
         "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Conjunto de 4 jogos para Gameboy Advance",
-          "advertisedPlatform": "GBA",
-          "visualTitle": null,
-          "visualPlatform": null,
+          "advertisedTitle": "Zelda \" The legend of breath of the wild\"",
+          "advertisedPlatform": null,
+          "visualTitle": "The Legend of Zelda: Breath of the Wild",
+          "visualPlatform": "Switch",
           "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
           "reasons": []
         },
         "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 55,
-      "identifiedTargetPriority": 125,
+      "discoveryPriority": 150,
+      "identifiedTargetPriority": 105,
       "matchedQueryEvidence": [
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
+          "label": "Zelda NES",
+          "query": "zelda nes",
           "overlapTerms": [
-            "gameboy",
-            "advance"
+            "zelda"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 70,
-      "effectivePrice": 50,
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 10,
+      "effectivePrice": 40,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 50,
-        "effectivePrice": 50,
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
         "saleMode": "advertised",
         "note": null
       },
@@ -1268,8 +1419,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance"
+          "label": "Zelda NES",
+          "query": "zelda nes"
         }
       ],
       "verdict": "REVIEW",
@@ -1282,9 +1433,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 50,
+        "headlinePriceEur": 40,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 50,
+        "effectivePriceEur": 40,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1294,17 +1445,17 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-01T17:24:32.055Z",
-        "detailSelectedAt": "2026-12-02T05:30:20.162Z",
-        "detailFetchedAt": "2026-12-02T05:30:28.204Z",
+        "firstDirectObservedAt": "2026-11-22T17:31:33.154Z",
+        "detailSelectedAt": "2026-11-22T23:30:28.654Z",
+        "detailFetchedAt": "2026-12-02T11:17:31.235Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 2
+        "detailDeferredRunsBeforeSelection": 1
       }
     }
   ],
-  "generationId": "50a35723-cfc4-4c1c-ac2f-8c884c59f080"
+  "generationId": "4f420cf3-fb22-401c-85a7-7fdfedbc0eaf"
 }
