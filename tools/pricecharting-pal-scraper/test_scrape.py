@@ -84,5 +84,30 @@ class PriceChartingPalScraperTests(unittest.TestCase):
         self.assertEqual(games[0]["title"], "Resident Evil 4")
 
 
+    def test_platform_retries_after_a_timeout(self):
+        calls, waits = [], []
+
+        def flaky(driver, platform, **kwargs):
+            calls.append(platform)
+            if len(calls) < 3:
+                raise TimeoutError("games_table did not load")
+            return ["ok"], {"platform": platform}
+
+        games, meta = MODULE.scrape_platform_with_retries(
+            None, "Wii U", scrape=flaky, sleep=waits.append, log=lambda *a, **k: None
+        )
+        self.assertEqual(games, ["ok"])
+        self.assertEqual(len(calls), 3)
+        self.assertEqual(waits, [15, 45])
+
+    def test_platform_gives_up_after_the_last_attempt(self):
+        def broken(driver, platform, **kwargs):
+            raise TimeoutError("still down")
+
+        with self.assertRaises(TimeoutError):
+            MODULE.scrape_platform_with_retries(
+                None, "Wii U", scrape=broken, sleep=lambda s: None, log=lambda *a, **k: None
+            )
+
 if __name__ == "__main__":
     unittest.main()

@@ -201,7 +201,7 @@ def make_browser(headed: bool = False):
     return webdriver.Chrome(options=options)
 
 
-def wait_for_catalog_table(driver, timeout_seconds: int = 30) -> None:
+def wait_for_catalog_table(driver, timeout_seconds: int = 60) -> None:
     from selenium.webdriver.common.by import By
     from selenium.webdriver.support import expected_conditions as EC
     from selenium.webdriver.support.ui import WebDriverWait
@@ -279,6 +279,34 @@ def scrape_platform(
     return games, meta
 
 
+PLATFORM_ATTEMPTS = 3
+RETRY_WAIT_SECONDS = (15, 45)
+
+
+def scrape_platform_with_retries(
+    driver,
+    platform: str,
+    *,
+    attempts: int = PLATFORM_ATTEMPTS,
+    scrape=None,
+    sleep=time.sleep,
+    log=print,
+    **kwargs,
+) -> tuple[list[dict], dict]:
+    """One slow page load (e.g. Wii U timing out once) must not discard the whole run."""
+    scrape = scrape or scrape_platform
+    for attempt in range(1, attempts + 1):
+        try:
+            return scrape(driver, platform, **kwargs)
+        except Exception as error:  # Selenium timeouts and page-load errors
+            if attempt == attempts:
+                raise
+            wait = RETRY_WAIT_SECONDS[min(attempt - 1, len(RETRY_WAIT_SECONDS) - 1)]
+            log(f"[{platform}] attempt {attempt}/{attempts} failed ({type(error).__name__}); retrying in {wait}s", flush=True)
+            sleep(wait)
+    raise RuntimeError("unreachable")
+
+
 def build_payload(platforms: list[str], games: list[dict], platform_meta: list[dict]) -> dict:
     return {
         "version": 1,
@@ -329,7 +357,7 @@ def main() -> int:
     try:
         for platform in platforms:
             print(f"[{platform}] scraping {PLATFORMS[platform]} ...", flush=True)
-            games, meta = scrape_platform(
+            games, meta = scrape_platform_with_retries(
                 browser,
                 platform,
                 pause_seconds=max(args.pause, 0.1),
