@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {
-  buildCexDigest, buildOlxDigest, buildVintedDigest, DISCORD_LIMIT, fitDiscord, sendDigest, sourceForWorkflow,
+  buildCexDigest, buildOlxDigest, buildVintedDigest, DISCORD_LIMIT, fitDiscord, isMagicCards, sendDigest, sourceForWorkflow,
 } from './discord-digest.mjs';
 
 const started = '2026-12-02T09:30:00.000Z';
@@ -138,3 +138,22 @@ const cli2 = spawnSync(process.execPath, [new URL('./discord-digest.mjs', import
 assert.equal(cli2.status, 0, cli2.stderr);
 assert.match(cli2.stdout, /nothing sent/);
 console.log('Discord digest CLI tests passed.');
+// Magic: The Gathering lots never reach the digest (owner request 02/12).
+assert.equal(isMagicCards({ title: 'Lote 200 cartas Magic' }), true);
+assert.equal(isMagicCards({ title: 'MTG bulk commons' }), true);
+assert.equal(isMagicCards({ title: 'Magic: The Gathering - Coleção' }), true);
+assert.equal(isMagicCards({ title: 'qualquer', platform: 'Magic Bulk' }), true);
+assert.equal(isMagicCards({ title: 'Disney Magical Quest SNES' }), false);
+assert.equal(isMagicCards({ title: 'Magic Pengel PS2' }), false);
+{
+  const digest = buildVintedDigest({
+    delta: { meta: { generatedAt: after }, items: [
+      { changeType: 'new', listingId: 'm1', title: 'Lote cartas Magic', price: 10, url: 'https://www.vinted.pt/items/m1' },
+      { changeType: 'new', listingId: 'g1', title: 'Super Mario 64', platform: 'N64', price: 20, url: 'https://www.vinted.pt/items/g1' },
+    ] },
+    shortlist: { items: [] }, priceDrops: { items: [] }, runStartedAt: started,
+  });
+  assert.ok(!digest || !/cartas Magic/.test(digest), 'Magic lot must not appear in the Vinted digest');
+}
+console.log('Discord digest Magic filter tests passed.');
+

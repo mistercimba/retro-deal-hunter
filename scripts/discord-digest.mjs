@@ -53,6 +53,13 @@ const normalize = (text) => String(text ?? '').normalize('NFD').replace(/[\u0300
 export const platformKey = (value) => PLATFORM_ALIASES[normalize(value)] ?? null;
 const titleTokens = (title) => normalize(title).split(' ').filter((t) => t && !STOPWORDS.has(t) && (t.length >= 2 || /\d/.test(t)));
 
+// The owner asked for no Magic: The Gathering alerts (02/12). General searches can still
+// catch a card lot, so the digest drops them too.
+const MAGIC_CARDS = /magic\s*:?\s*the\s+gathering|\bmtg\b|\bcartas?\s+(de\s+)?magic\b|\bmagic\s+cards?\b/i;
+export function isMagicCards(item) {
+  return item?.platform === 'Magic Bulk' || MAGIC_CARDS.test(String(item?.title ?? item?.boxName ?? ''));
+}
+
 export function compileWishlist(targets = []) {
   return targets.map((t) => ({ title: t.title, platform: platformKey(t.platform), tokens: titleTokens(t.title), priority: t.priority, ceilingEur: t.ceilingEur }))
     .filter((t) => t.tokens.length > 0);
@@ -94,13 +101,13 @@ export async function readFeedbackDecisions({ token, url = 'https://retro-collec
 
 function dealLines(shortlist, source, wishlist, feedback) {
   return (shortlist?.items ?? [])
-    .filter((item) => item?.source === source && Array.isArray(item?.notification?.deltas) && item.notification.deltas.length > 0 && !isHidden(feedback, keyOf(source, item.id)))
+    .filter((item) => item?.source === source && Array.isArray(item?.notification?.deltas) && item.notification.deltas.length > 0 && !isHidden(feedback, keyOf(source, item.id)) && !isMagicCards(item))
     .map((item) => `${isWatched(feedback, keyOf(source, item.id)) ? '👀 ' : ''}${star(wishlist, item.title, item.platform)}${item.class} — ${clip(item.title, 70)} — **${euro(item.askPrice)}** (ref. ${euro(item.conservativeReferenceEur)}) ${link(item.url)}`);
 }
 
 export function buildVintedDigest({ delta, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map() }) {
   if (!isFresh(delta?.meta?.generatedAt, runStartedAt)) return null;
-  const all = (delta.items ?? []).filter((item) => item?.changeType === 'new' && !isHidden(feedback, keyOf('vinted', item.listingId)));
+  const all = (delta.items ?? []).filter((item) => item?.changeType === 'new' && !isHidden(feedback, keyOf('vinted', item.listingId)) && !isMagicCards(item));
   const watched = all.filter((item) => isWatched(feedback, keyOf('vinted', item.listingId)));
   const items = all.filter((item) => !watched.includes(item));
   const lines = [`${SOURCES.vinted.label} · ${time(delta.meta.generatedAt)} — ${all.length} anúncios novos`];
@@ -122,7 +129,7 @@ export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt
   // OLX has no reliable publication date; a listing detailed during this run and not rejected is "new here".
   const started = Date.parse(runStartedAt);
   const analysed = (candidates.items ?? []).filter((item) => Date.parse(item?.fetchedAt ?? '') >= started
-    && !String(item?.verdict ?? '').startsWith('REJECT') && (item.priority ?? 0) > 0 && !isHidden(feedback, keyOf('olx', item.id)));
+    && !String(item?.verdict ?? '').startsWith('REJECT') && (item.priority ?? 0) > 0 && !isHidden(feedback, keyOf('olx', item.id)) && !isMagicCards(item));
   const watched = analysed.filter((item) => isWatched(feedback, keyOf('olx', item.id)));
   const fresh = analysed.filter((item) => !watched.includes(item));
   const lines = [`${SOURCES.olx.label} · ${time(candidates.meta.generatedAt)} — ${analysed.length} anúncios analisados e não rejeitados nesta execução`];
@@ -141,7 +148,7 @@ export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt
 
 function dropLines(priceDrops, source, runStartedAt, feedback) {
   if (!isFresh(priceDrops?.meta?.generatedAt, runStartedAt)) return [];
-  return (priceDrops.items ?? []).filter((d) => !isHidden(feedback, keyOf(source, d.id ?? d.listingId))).slice(0, 5)
+  return (priceDrops.items ?? []).filter((d) => !isHidden(feedback, keyOf(source, d.id ?? d.listingId)) && !isMagicCards(d)).slice(0, 5)
     .map((d) => `${isWatched(feedback, keyOf(source, d.id ?? d.listingId)) ? '👀 ' : ''}📉 ${clip(d.title, 60)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(d.price ?? d.currentPrice)}** ${link(d.url)}`);
 }
 
