@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-03T16:23:08.762Z
+Generated: 2026-12-03T17:22:39.366Z
 Detail provider: direct-browser
-New candidates received: 106
+New candidates received: 102
 Carried from previous queue: 299
-Review queue considered: 405
-Uncached candidates before retention: 403
+Review queue considered: 401
+Uncached candidates before retention: 401
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 103 (0 stale + 103 over capacity)
+Evicted by queue retention: 101 (0 stale + 101 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda Switch | Nintendo Switch lite : Lot Housse Zelda Breath of the wild + 11 Gamecase | 10.00 EUR | — | Switch explicit/inferred in search listing | Nintendo Switch lite : Lot Housse Zelda Breath of the wild + 11 Gamecase - 🛍️ Vous achetez exactement ce que vous voyez sur les photos. 📀 État : L'ensemble est en bon état +. 💸 Envie de faire plus… | — | [Open on Vinted](https://www.vinted.pt/items/8137903313-nintendo-switch-lite-lot-housse-zelda-breath-of-the-wild-11-gamecase) |
+| Zelda NES | Libretto - manuale Zelda 2 The adventure of Link nes | 12.00 EUR | — | NES confirmed | Libretto - manuale Zelda 2 The adventure of Link nes - Manuale / libretto di Zelda 2 The adventure of Link NES Condizioni come da foto, manca la copertina e l’ultima pagine. Lingua: inglese Stato acc… | — | [Open on Vinted](https://www.vinted.pt/items/10791635800-libretto-manuale-zelda-2-the-adventure-of-link-nes) |
 
 ## Deferred
 
 - The legend of Zelda collection 7 jeux en 1 Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 3 juegos Zelda Oracle Ages Seasons Link's Awakening DX Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - Fourreau Pack Game Boy Zelda Tetris (non officiel) — remains in bounded persistent queue; detail budget exhausted for this run
-- Libretto - manuale Zelda 2 The adventure of Link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux collection Zelda game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube - StarFox, Super Smash Bros Melee et Zelda Wind Waker Complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot game Boy advance + zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +324,4 @@ Terminal detail failures evicted: 0
 - Nintendo GBA Zelda The Minish Cap — remains in bounded persistent queue; detail budget exhausted for this run
 - zelda game boy advance cartouche seule version pal the minishcap — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Zelda Edition — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lote acessórios PlayStation 2 — Obvious non-game/accessory/packaging listing
-- Stand Vertical PS2 Fat — Obvious non-game/accessory/packaging listing
+- Lot 2 jeux ps2 Jak and daxter + jak 2 renegade — remains in bounded persistent queue; detail budget exhausted for this run
