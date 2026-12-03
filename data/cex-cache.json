@@ -88657,9 +88657,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|fifa 08": {
-      "fetchedAt": "2026-12-03T02:31:41.434Z",
+      "fetchedAt": "2026-12-03T13:24:50.091Z",
       "query": "FIFA 08",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-03T12:08:03.635Z",
+      "catalogAgeMinutesAtSeed": 76.77,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "5030944059159",
@@ -88673,30 +88678,30 @@
           "Disponível online"
         ],
         "stores": [
-          "Leiria Shopping",
-          "Barra Shopping",
-          "Centro Vasco Da Gama",
-          "Forum Algarve",
-          "Telheiras",
-          "Glicínias Plaza",
-          "Torres Vedras Arena Shopping",
-          "Maia Shopping",
-          "Madeira Shopping",
-          "Loures Shopping",
-          "Avenida Sao Joao Da Madeira",
-          "Rio Sul Shopping",
-          "Lisboa Chiado",
-          "La Vie Funchal",
-          "Ubbo",
-          "Forum Viseu",
-          "Forum Montijo",
           "Alegro Sintra",
-          "Estacao Viana",
-          "Porto Alameda",
-          "Vila Real Nosso",
-          "Coimbra",
           "Aveiro",
-          "Braga Avenida Central"
+          "Avenida Sao Joao Da Madeira",
+          "Barra Shopping",
+          "Braga Avenida Central",
+          "Centro Vasco Da Gama",
+          "Coimbra",
+          "Estacao Viana",
+          "Forum Algarve",
+          "Forum Montijo",
+          "Forum Viseu",
+          "Glicínias Plaza",
+          "La Vie Funchal",
+          "Leiria Shopping",
+          "Lisboa Chiado",
+          "Loures Shopping",
+          "Madeira Shopping",
+          "Maia Shopping",
+          "Porto Alameda",
+          "Rio Sul Shopping",
+          "Telheiras",
+          "Torres Vedras Arena Shopping",
+          "Ubbo",
+          "Vila Real Nosso"
         ],
         "score": 145,
         "titleScore": 1,
@@ -88749,43 +88754,22 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5030944068410",
-          "boxName": "FIFA 08",
-          "categoryName": "Playstation3 Jogos",
+          "boxId": "5030930056230",
+          "boxName": "Nascar 08",
+          "categoryName": "Playstation2 Jogos",
           "sellPrice": 6,
-          "cashPrice": 2,
+          "cashPrice": 1.4,
           "exchangePrice": 2,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Parque Nascente",
-            "Oeiras Parque",
-            "Leiria Shopping",
-            "Centro Vasco Da Gama",
-            "Forum Algarve",
-            "Telheiras",
-            "Aqua Portimao Shopping Centre",
-            "Torres Vedras Arena Shopping",
-            "Forum Castelo Branco",
-            "Loures Shopping",
-            "Rio Sul Shopping",
-            "Barreiro B Planet",
-            "Lisboa Chiado",
-            "Ubbo",
-            "Alegro Sintra",
-            "LA Vie Guarda",
-            "Olhao Algarve Outlet",
-            "Estacao Viana",
-            "Porto Alameda",
-            "Aveiro",
-            "Vila Nova de Gaia Republica",
-            "Porto Santa Catarina"
+            "Madeira Shopping"
           ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -88829,45 +88813,29 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5030944068410"
+          "url": "https://pt.webuy.com/product-detail?id=5030930056230"
         },
         {
-          "boxId": "5030944064047",
-          "boxName": "Fifa 08",
-          "categoryName": "PSP Jogos",
-          "sellPrice": 5,
-          "cashPrice": 1.2,
-          "exchangePrice": 1.9,
+          "boxId": "711719447559",
+          "boxName": "NBA 08",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 4,
+          "cashPrice": 0.6,
+          "exchangePrice": 1.2,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Oeiras Parque",
-            "Centro Vasco Da Gama",
-            "Glicínias Plaza",
-            "Serra Shopping",
-            "Aqua Portimao Shopping Centre",
-            "Braga Parque",
-            "Madeira Shopping",
-            "Loures Shopping",
-            "Forum Madeira",
-            "Avenida Sao Joao Da Madeira",
-            "Rio Sul Shopping",
-            "Barreiro B Planet",
-            "La Vie Funchal",
-            "Ubbo",
             "Alegro Sintra",
-            "LA Vie Guarda",
-            "Coimbra",
-            "Aveiro",
+            "Forum Coimbra",
             "Lisboa Almirante",
-            "Braga Avenida Central",
-            "Porto Santa Catarina"
+            "Madeira Shopping",
+            "Porto Alameda"
           ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -88911,28 +88879,25 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5030944064047"
+          "url": "https://pt.webuy.com/product-detail?id=711719447559"
         },
         {
-          "boxId": "5030944059180",
-          "boxName": "Fifa 08",
-          "categoryName": "Wii Jogos",
-          "sellPrice": 5,
-          "cashPrice": 1.7,
-          "exchangePrice": 2,
+          "boxId": "5030930056254",
+          "boxName": "NHL 08",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 2,
+          "cashPrice": 0.3,
+          "exchangePrice": 0.6,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Forum Viseu",
-            "Forum Montijo",
-            "Coimbra",
-            "Aveiro"
+            "Glicínias Plaza"
           ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -88976,13 +88941,13 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5030944059180"
+          "url": "https://pt.webuy.com/product-detail?id=5030930056254"
         },
         {
-          "boxId": "8414185036259",
-          "boxName": "FIFA 08",
-          "categoryName": "PC Jogos",
-          "sellPrice": 1.5,
+          "boxId": "5030930057619",
+          "boxName": "Rugby 08",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 1,
           "cashPrice": 0.01,
           "exchangePrice": 0.1,
           "availability": [
@@ -88991,11 +88956,23 @@
           ],
           "stores": [
             "Alegro Sintra",
-            "Olhao Algarve Outlet"
+            "Barreiro B Planet",
+            "Forum Madeira",
+            "Forum Montijo",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Maia Shopping",
+            "Olhao Algarve Outlet",
+            "Porto Alameda",
+            "Telheiras",
+            "Torres Vedras Arena Shopping",
+            "Ubbo",
+            "Vila Real Nosso"
           ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -89039,7 +89016,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=8414185036259"
+          "url": "https://pt.webuy.com/product-detail?id=5030930057619"
         }
       ],
       "error": null,
@@ -104169,7 +104146,694 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|fifa 06": {
+      "fetchedAt": "2026-12-03T13:24:50.091Z",
+      "query": "FIFA 06",
+      "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-03T12:08:03.635Z",
+      "catalogAgeMinutesAtSeed": 76.77,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "5030944051955",
+        "boxName": "FIFA 06",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 2,
+        "cashPrice": 0.1,
+        "exchangePrice": 0.2,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Almada Forum",
+          "Barra Shopping",
+          "Barreiro B Planet",
+          "Centro Vasco Da Gama",
+          "Coimbra",
+          "Estacao Viana",
+          "Forum Algarve",
+          "Forum Castelo Branco",
+          "Forum Montijo",
+          "Guimaraes Shopping",
+          "Leiria Shopping",
+          "Loures Shopping",
+          "Madeira Shopping",
+          "Serra Shopping",
+          "Telheiras",
+          "Ubbo",
+          "Vila Real Nosso"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "06"
+        ],
+        "resultNumbering": [
+          "06"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5030944051955"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5036675003980",
+          "boxName": "A Train 6",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Madeira",
+            "La Vie Funchal",
+            "Rio Sul Shopping"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "06"
+          ],
+          "resultNumbering": [
+            "6"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5036675003980"
+        },
+        {
+          "boxId": "5030931049149",
+          "boxName": "Rugby 06",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 1.5,
+          "cashPrice": 0.2,
+          "exchangePrice": 0.4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Estacao Viana"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "06"
+          ],
+          "resultNumbering": [
+            "06"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030931049149"
+        },
+        {
+          "boxId": "5030944045893",
+          "boxName": "NBA Live 06",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 2,
+          "cashPrice": 0.3,
+          "exchangePrice": 0.6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Braga Parque",
+            "Estacao Viana",
+            "Oeiras Parque",
+            "Ubbo"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "06"
+          ],
+          "resultNumbering": [
+            "06"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030944045893"
+        },
+        {
+          "boxId": "4012927120088",
+          "boxName": "Pro Evolution Soccer 6",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Almada Forum",
+            "Aveiro",
+            "Avenida Sao Joao Da Madeira",
+            "Braga Avenida Central",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Estacao Viana",
+            "Forum Algarve",
+            "Forum Castelo Branco",
+            "Forum Coimbra",
+            "Forum Viseu",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "LA Vie Guarda",
+            "Leiria Shopping",
+            "Lisboa Almirante",
+            "Lisboa Chiado",
+            "Madeira Shopping",
+            "Oeiras Parque",
+            "Olhao Algarve Outlet",
+            "Parque Nascente",
+            "Porto Alameda",
+            "Porto Santa Catarina",
+            "Rio Sul Shopping",
+            "Serra Shopping",
+            "Telheiras",
+            "Torres Vedras Arena Shopping",
+            "Ubbo",
+            "Vila Real Nosso"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "06"
+          ],
+          "resultNumbering": [
+            "6"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4012927120088"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|jeu nintendo gamecube resident evil code veronica x pal fra": {
+      "fetchedAt": "2026-12-03T13:24:51.694Z",
+      "query": "Jeu Nintendo Gamecube - Resident Evil Code Veronica X - PAL Fra",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SLEGGCS321C",
+          "boxName": "Resident Evil Code Veronica X, Sem Manual, Caixa",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 70,
+          "cashPrice": 38,
+          "exchangePrice": 47,
+          "availability": [],
+          "stores": [],
+          "score": 102.7,
+          "titleScore": 0.727,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS321C"
+        },
+        {
+          "boxId": "SLEGGCS321B",
+          "boxName": "Resident Evil Code Veronica X, + Manual, Caixa",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 100,
+          "cashPrice": 55,
+          "exchangePrice": 68,
+          "availability": [],
+          "stores": [],
+          "score": 102.7,
+          "titleScore": 0.727,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS321B"
+        },
+        {
+          "boxId": "SLEGGCS321A",
+          "boxName": "Resident Evil Code Veronica X, Perfeito",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 120,
+          "cashPrice": 66,
+          "exchangePrice": 81,
+          "availability": [],
+          "stores": [],
+          "score": 102.7,
+          "titleScore": 0.727,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS321A"
+        },
+        {
+          "boxId": "5055060980040",
+          "boxName": "Resident Evil - Code Veronica X",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 42,
+          "cashPrice": 10,
+          "exchangePrice": 15,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Santa Catarina",
+            "Barreiro B Planet",
+            "Glicínias Plaza",
+            "Avenida Sao Joao Da Madeira",
+            "Maia Shopping",
+            "Forum Algarve",
+            "Oeiras Parque",
+            "Forum Castelo Branco"
+          ],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "x"
+          ],
+          "resultNumbering": [
+            "x"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060980040"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|lfp manager 2004": {
+      "fetchedAt": "2026-12-03T13:24:52.133Z",
+      "query": "LFP Manager 2004",
+      "platform": "PS2",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030931039881",
+          "boxName": "LFP Manager 2005",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 2,
+          "cashPrice": 0.3,
+          "exchangePrice": 0.6,
+          "availability": [],
+          "stores": [],
+          "score": 26.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2004"
+          ],
+          "resultNumbering": [
+            "2005"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030931039881"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "bc68c499-160c-4e24-b019-142647b67796"
+  "generationId": "ed24d13a-94e4-40d8-9f87-ea9128ca6258"
 }

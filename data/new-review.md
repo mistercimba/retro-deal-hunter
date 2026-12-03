@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-03T12:23:13.144Z
+Generated: 2026-12-03T13:23:44.533Z
 Detail provider: direct-browser
-New candidates received: 149
+New candidates received: 132
 Carried from previous queue: 299
-Review queue considered: 448
-Uncached candidates before retention: 447
+Review queue considered: 431
+Uncached candidates before retention: 431
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 147 (0 stale + 147 over capacity)
+Evicted by queue retention: 131 (0 stale + 131 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda NES Game Case (Read Description!) | 7.50 EUR | — | NES confirmed | The Legend of Zelda NES Game Case (Read Description!) - Universal game case with high quality printed cover of The Legend of Zelda on photopaper. Message me for case with cover request or for combine… | — | [Open on Vinted](https://www.vinted.pt/items/10963381613-the-legend-of-zelda-nes-game-case-read-description) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes réunies ici. Une cartouche unique. Cette compilation Zelda est la plus complète jamais sortie sur GBA — de la NES originale… | — | [Open on Vinted](https://www.vinted.pt/items/11062394101-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
 
 ## Deferred
 
@@ -30,7 +30,6 @@ Terminal detail failures evicted: 0
 - The legend of Zelda collection 7 jeux en 1 Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 3 juegos Zelda Oracle Ages Seasons Link's Awakening DX Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - Fourreau Pack Game Boy Zelda Tetris (non officiel) — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GameCube : Zelda Ocarina of Time, Mario Kart Double Dash, Tales of Symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto - manuale Zelda 2 The adventure of Link nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,4 @@ Terminal detail failures evicted: 0
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- moto racer: world tour - ps1 - platinum - boîte seule — Obvious non-game/accessory/packaging listing
+- Game boy advance sp Zelda pak — remains in bounded persistent queue; detail budget exhausted for this run
