@@ -1,99 +1,251 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T13:24:49.887Z",
-    "sourceReviewGeneratedAt": "2026-12-03T13:23:44.533Z",
-    "sourceCandidatesGeneratedAt": "2026-12-03T13:21:55.789Z",
+    "generatedAt": "2026-12-03T14:23:44.412Z",
+    "sourceReviewGeneratedAt": "2026-12-03T14:23:00.704Z",
+    "sourceCandidatesGeneratedAt": "2026-12-03T14:21:46.972Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 73,
-    "visualInputCount": 74,
+    "freshCandidateInputCount": 60,
+    "visualInputCount": 61,
     "enabled": true,
-    "eligibleCount": 74,
+    "eligibleCount": 61,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 3,
-      "gamecube": 1,
-      "ps1-ps2": 68,
-      "bundle": 1,
-      "other": 1
+      "zelda-other": 2,
+      "gamecube": 0,
+      "ps1-ps2": 44,
+      "bundle": 13,
+      "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 2,
-      "gamecube": 1,
-      "ps1-ps2": 2,
+      "gamecube": 0,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 66,
-      "bundle": 0,
-      "other": 1
+      "ps1-ps2": 41,
+      "bundle": 12,
+      "other": 2
     },
-    "completedCount": 4,
-    "failedCount": 0,
-    "deferredCount": 2,
+    "completedCount": 2,
+    "failedCount": 4,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 68,
+    "deferredByBudget": 55,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
       "cachePath": "D:\\a\\retro-deal-hunter\\retro-deal-hunter\\data\\vinted-visual-cache.json",
       "minRequestIntervalMs": 7000,
-      "circuitBreakerOpen": false,
+      "circuitBreakerOpen": true,
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 1,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 3,
       "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": false,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
-      "circuitBreakerReason": null,
-      "resilienceCircuitBreakerOpen": false,
-      "resilienceCircuitBreakerReason": null,
+      "circuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "resilienceCircuitBreakerOpen": true,
+      "resilienceCircuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
     "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "promotedVisualOnlyReviewCount": 1
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11070793947",
-      "title": "Lote 3 juegos FIFA para Ps2",
-      "price": "7.95",
+      "listingId": "10934022558",
+      "title": "Lot 5 jeux GameCube : Zelda Ocarina of Time, Mario Kart Double Dash, Tales of Symphonia",
+      "price": "89.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11070793947-lote-3-juegos-fifa-para-ps2",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/10934022558-lot-5-jeux-gamecube-zelda-ocarina-of-time-mario-kart-double-dash-tales-of-symphonia",
       "components": [
         {
-          "label": "FIFA 06",
+          "label": "Le Seigneur des Anneaux : Le Retour du Roi",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Les Désastreuses Aventures des Orphelins Baudelaire",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Mario Kart Double Dash!!",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Tales of Symphonia",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Le Seigneur des Anneaux : Le Retour du Roi",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Les Désastreuses Aventures des Orphelins Baudelaire",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Mario Kart Double Dash!!",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Tales of Symphonia",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 89,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 22.25,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0449
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 89,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "5aaa1c4ed89ab44622e81cbea7ac729d2b3889bbc9eac31ad72666af80bb7f6d"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11071612366",
+      "title": "Lot 4 jeux PS2 course moto quad MX vs ATV + Riding Spirits + F1",
+      "price": "16.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11071612366-lot-4-jeux-ps2-course-moto-quad-mx-vs-atv-riding-spirits-f1",
+      "components": [
+        {
+          "label": "F1 2001",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,11 +253,11 @@
           ]
         },
         {
-          "label": "FIFA 08",
+          "label": "MX vs ATV Unleashed",
           "type": "game",
           "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -113,11 +265,23 @@
           ]
         },
         {
-          "label": "LFP Manager 2004",
+          "label": "Paris Marseille Racing: Police Madness",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Riding Spirits II",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -131,7 +295,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "FIFA 06",
+            "title": "F1 2001",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -145,9 +309,8 @@
             ]
           },
           {
-            "title": "FIFA 08",
+            "title": "MX vs ATV Unleashed",
             "platform": "PS2",
-            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -160,7 +323,21 @@
             ]
           },
           {
-            "title": "LFP Manager 2004",
+            "title": "Paris Marseille Racing: Police Madness",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Riding Spirits II",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -174,98 +351,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 7.95,
+        "effectiveListingPrice": 16,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.65,
+          "bundleUnitPrice": 4,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3774
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 7.95,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ca802e40653a3e2fe7d20a585f13e2a03f787ba840f25a905cb7b27caf43259a"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11071126344",
-      "title": "Jeu Nintendo Gamecube - Resident Evil Code Veronica X - PAL Fra",
-      "price": "59.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11071126344-jeu-nintendo-gamecube-resident-evil-code-veronica-x-pal-fra",
-      "components": [
-        {
-          "label": "Resident Evil Code: Veronica X",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Resident Evil Code: Veronica X",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 59,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 59,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0169
+          "identifiedValueDensity": 0.25
         },
         "evidence": {
           "positive": {
@@ -274,15 +373,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 59,
+            "listingWideAskingPrice": 16,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cf0d3756baab6b48e8c85630e03da601cfccb1a296254839c1a7c8a91f1f2998"
+      "visualInputFingerprint": "237937a42b42d22866591696ee2fff1acf56c17202e46d0ec37648f0d3926522"
     }
   ]
 }

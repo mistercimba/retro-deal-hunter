@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-03T13:23:44.533Z
+Generated: 2026-12-03T14:23:00.704Z
 Detail provider: direct-browser
-New candidates received: 132
+New candidates received: 76
 Carried from previous queue: 299
-Review queue considered: 431
-Uncached candidates before retention: 431
+Review queue considered: 375
+Uncached candidates before retention: 375
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 131 (0 stale + 131 over capacity)
+Evicted by queue retention: 75 (0 stale + 75 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes réunies ici. Une cartouche unique. Cette compilation Zelda est la plus complète jamais sortie sur GBA — de la NES originale… | — | [Open on Vinted](https://www.vinted.pt/items/11062394101-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
+| Zelda GameCube | Lot 5 jeux GameCube : Zelda Ocarina of Time, Mario Kart Double Dash, Tales of Symphonia | 89.00 EUR | — | GameCube explicit/inferred in search listing | Lot 5 jeux GameCube : Zelda Ocarina of Time, Mario Kart Double Dash, Tales of Symphonia - Lot de 5 jeux GameCube PAL, tous retestés et fonctionnels. • Zelda Ocarina of Time (PAL, dans un boîtier Game… | — | [Open on Vinted](https://www.vinted.pt/items/10934022558-lot-5-jeux-gamecube-zelda-ocarina-of-time-mario-kart-double-dash-tales-of-symphonia) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - Pack 3 juegos Zelda Oracle Ages Seasons Link's Awakening DX Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - Fourreau Pack Game Boy Zelda Tetris (non officiel) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 5 jeux GameCube : Zelda Ocarina of Time, Mario Kart Double Dash, Tales of Symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto - manuale Zelda 2 The adventure of Link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux collection Zelda game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube - StarFox, Super Smash Bros Melee et Zelda Wind Waker Complets — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +323,5 @@ Terminal detail failures evicted: 0
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
+- zelda game boy advance cartouche seule version pal the minishcap — remains in bounded persistent queue; detail budget exhausted for this run
 - Game boy advance sp Zelda pak — remains in bounded persistent queue; detail budget exhausted for this run
