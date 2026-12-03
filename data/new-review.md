@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-03T19:23:14.930Z
+Generated: 2026-12-03T20:22:39.281Z
 Detail provider: direct-browser
-New candidates received: 118
+New candidates received: 86
 Carried from previous queue: 299
-Review queue considered: 417
-Uncached candidates before retention: 417
+Review queue considered: 385
+Uncached candidates before retention: 385
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 117 (0 stale + 117 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 85 (0 stale + 85 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBA | Lot game Boy advance + zelda | 95.00 EUR | — | GBA confirmed | Lot game Boy advance + zelda - 🎮 LOT NINTENDO GAME BOY ADVANCE + ZELDA ORACLE OF SEASONS Une console Nintendo Game Boy Advance noire. Une coque bleue de remplacement. Un jeu original The Legend of Z… | — | [Open on Vinted](https://www.vinted.pt/items/11014960866-lot-game-boy-advance-zelda) |
 
 ## Deferred
 
@@ -29,7 +31,6 @@ No queued candidates have item details available yet.
 - Pack 3 juegos Zelda Oracle Ages Seasons Link's Awakening DX Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - Fourreau Pack Game Boy Zelda Tetris (non officiel) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot game Boy advance + zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Fourreau Pack Game Boy Zelda Tetris - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
 - Insert custom Nintendo NES control deck The legend of Zelda custom rétro — remains in bounded persistent queue; detail budget exhausted for this run
 - Insert custom NES control deck The legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +324,4 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Link’s Awakening DX – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GBA Zelda The Minish Cap — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube + 48 games — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot de 3 jeux gamecube - StarFox, Super Smash Bros Melee et Zelda Wind Waker Complets — Vinted public item returned HTTP 404; removed from persistent queue
+- The Legend of Zelda : The Minish Cap - Nintendo Game Boy Advance - GBA — remains in bounded persistent queue; detail budget exhausted for this run
