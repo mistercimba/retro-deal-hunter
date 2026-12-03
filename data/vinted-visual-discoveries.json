@@ -1,66 +1,66 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T14:23:44.412Z",
-    "sourceReviewGeneratedAt": "2026-12-03T14:23:00.704Z",
-    "sourceCandidatesGeneratedAt": "2026-12-03T14:21:46.972Z",
+    "generatedAt": "2026-12-03T15:24:18.228Z",
+    "sourceReviewGeneratedAt": "2026-12-03T15:23:19.485Z",
+    "sourceCandidatesGeneratedAt": "2026-12-03T15:21:43.176Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 60,
-    "visualInputCount": 61,
+    "freshCandidateInputCount": 70,
+    "visualInputCount": 71,
     "enabled": true,
-    "eligibleCount": 61,
+    "eligibleCount": 71,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 44,
-      "bundle": 13,
-      "other": 2
+      "zelda-other": 3,
+      "gamecube": 4,
+      "ps1-ps2": 61,
+      "bundle": 3,
+      "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 3,
+      "gamecube": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 41,
-      "bundle": 12,
-      "other": 2
+      "zelda-other": 1,
+      "gamecube": 3,
+      "ps1-ps2": 59,
+      "bundle": 2,
+      "other": 0
     },
-    "completedCount": 2,
-    "failedCount": 4,
+    "completedCount": 6,
+    "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 55,
+    "deferredByBudget": 65,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
       "cachePath": "D:\\a\\retro-deal-hunter\\retro-deal-hunter\\data\\vinted-visual-cache.json",
       "minRequestIntervalMs": 7000,
-      "circuitBreakerOpen": true,
+      "circuitBreakerOpen": false,
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 3,
-      "transientRetries": 3,
+      "primaryTransientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -68,69 +68,45 @@
       "fallbackActivations": 1,
       "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
-      "circuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "resilienceCircuitBreakerOpen": true,
-      "resilienceCircuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "circuitBreakerReason": null,
+      "resilienceCircuitBreakerOpen": false,
+      "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 1
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10934022558",
-      "title": "Lot 5 jeux GameCube : Zelda Ocarina of Time, Mario Kart Double Dash, Tales of Symphonia",
-      "price": "89.00",
+      "listingId": "11063563929",
+      "title": "Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda",
+      "price": "40.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/10934022558-lot-5-jeux-gamecube-zelda-ocarina-of-time-mario-kart-double-dash-tales-of-symphonia",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11063563929-lot-3-manettes-filaires-wired-controller-nintendo-switch-1-et-2-power-a-zelda",
       "components": [
         {
-          "label": "Le Seigneur des Anneaux : Le Retour du Roi",
-          "type": "game",
-          "platform": "GameCube",
+          "label": "PowerA Enhanced Wired Controller - The Legend of Zelda (Green)",
+          "type": "accessory",
+          "platform": "Switch",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
           ]
         },
         {
-          "label": "Les Désastreuses Aventures des Orphelins Baudelaire",
-          "type": "game",
-          "platform": "GameCube",
+          "label": "PowerA Wired Controller - The Legend of Zelda (White/Black)",
+          "type": "accessory",
+          "platform": "Switch",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Mario Kart Double Dash!!",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Tales of Symphonia",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
@@ -143,76 +119,48 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Le Seigneur des Anneaux : Le Retour du Roi",
-            "platform": "GameCube",
+            "title": "PowerA Enhanced Wired Controller - The Legend of Zelda (Green)",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
             ]
           },
           {
-            "title": "Les Désastreuses Aventures des Orphelins Baudelaire",
-            "platform": "GameCube",
+            "title": "PowerA Wired Controller - The Legend of Zelda (White/Black)",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Mario Kart Double Dash!!",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Tales of Symphonia",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "bullet",
+        "format": "newline",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 89,
+        "effectiveListingPrice": 40,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 22.25,
+          "bundleUnitPrice": 20,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0449
+          "identifiedValueDensity": 0.05
         },
         "evidence": {
           "positive": {
@@ -221,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 89,
+            "listingWideAskingPrice": 40,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -229,19 +177,180 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5aaa1c4ed89ab44622e81cbea7ac729d2b3889bbc9eac31ad72666af80bb7f6d"
+      "visualInputFingerprint": "cc4e9f2724341ed826108d09303926720a6772e930811315e9bfa2207ea0f029"
     },
     {
       "source": "vinted",
-      "listingId": "11071612366",
-      "title": "Lot 4 jeux PS2 course moto quad MX vs ATV + Riding Spirits + F1",
-      "price": "16.00",
+      "listingId": "11072532404",
+      "title": "Nintendo GBA Zelda The Minish Cap",
+      "price": "15.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11071612366-lot-4-jeux-ps2-course-moto-quad-mx-vs-atv-riding-spirits-f1",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11072532404-nintendo-gba-zelda-the-minish-cap",
       "components": [
         {
-          "label": "F1 2001",
+          "label": "The Legend of Zelda: The Minish Cap",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "EUR",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda: The Minish Cap",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b75d0587e3fd4e17561bcb72742163684270194cd4d6e1cbd8403e9ea5f129e3"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11071933158",
+      "title": "Gamecube révisé loose",
+      "price": "55.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11071933158-gamecube-revise-loose",
+      "components": [
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 55,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 55,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0182
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 55,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "fd15c4252e77e82316cba27147d1c46717671d3769441d405ce8806c556bcfbd"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11072592711",
+      "title": "Lot de 3 jeux PS2 : Ratchet & Clank 2, Pimp My Ride, Les Rebelles de la Forêt",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11072592711-lot-de-3-jeux-ps2-ratchet-clank-2-pimp-my-ride-les-rebelles-de-la-foret",
+      "components": [
+        {
+          "label": "Les Rebelles de la Forêt",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -253,7 +362,7 @@
           ]
         },
         {
-          "label": "MX vs ATV Unleashed",
+          "label": "Pimp My Ride",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -265,22 +374,10 @@
           ]
         },
         {
-          "label": "Paris Marseille Racing: Police Madness",
+          "label": "Ratchet & Clank 2",
           "type": "game",
           "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Riding Spirits II",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
+          "edition": "Platinum",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -295,7 +392,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "F1 2001",
+            "title": "Les Rebelles de la Forêt",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -309,7 +406,7 @@
             ]
           },
           {
-            "title": "MX vs ATV Unleashed",
+            "title": "Pimp My Ride",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -323,22 +420,9 @@
             ]
           },
           {
-            "title": "Paris Marseille Racing: Police Madness",
+            "title": "Ratchet & Clank 2",
             "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Riding Spirits II",
-            "platform": "PS2",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -351,20 +435,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 16,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.25
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -373,7 +457,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 16,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -381,7 +465,85 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "237937a42b42d22866591696ee2fff1acf56c17202e46d0ec37648f0d3926522"
+      "visualInputFingerprint": "ca2cae8ab5de9084f7f9ebebdfad9372fe5e9d4c2c6777eb99be0fa3198e02bd"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11071981493",
+      "title": "Lot jeux Nintendo : F-Zero Maximum Velocity (GBA) + Tecktonik World Tour (DS)",
+      "price": "18.00",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11071981493-lot-jeux-nintendo-f-zero-maximum-velocity-gba-tecktonik-world-tour-ds",
+      "components": [
+        {
+          "label": "Tecktonik World Tour",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Tecktonik World Tour",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 18,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 18,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0556
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 18,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "24ae0998d0a8d445501c26a0099c9ddb0d40128de82aa762b602c0fe74d2cd49"
     }
   ]
 }

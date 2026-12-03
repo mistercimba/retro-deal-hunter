@@ -1,7 +1,821 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T14:23:44.408Z",
+  "updatedAt": "2026-12-03T15:24:18.225Z",
   "items": {
+    "11072532404": {
+      "fingerprint": "b75d0587e3fd4e17561bcb72742163684270194cd4d6e1cbd8403e9ea5f129e3",
+      "analyzedAt": "2026-12-03T15:24:18.224Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo GBA Zelda The Minish Cap",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": "15.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/04_02186_HPRWrL9RzBxUWudEgxoSTMTe/310x430/9689b460.webp?s=634e049d9b02acc14754aaeb71a12b468d0c3ae7"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: The Minish Cap",
+            "platform": "GBA",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda: The Minish Cap",
+        "visualPlatform": "GBA",
+        "visualEdition": null,
+        "visualRegion": "EUR",
+        "visualConfidence": 0.95,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo GBA Zelda The Minish Cap",
+          "advertisedPlatform": "GBA",
+          "visualTitle": "The Legend of Zelda: The Minish Cap",
+          "visualPlatform": "GBA",
+          "visualEdition": null,
+          "visualRegion": "EUR",
+          "visualConfidence": 0.95,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda: The Minish Cap",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11072592711": {
+      "fingerprint": "ca2cae8ab5de9084f7f9ebebdfad9372fe5e9d4c2c6777eb99be0fa3198e02bd",
+      "analyzedAt": "2026-12-03T15:24:07.951Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot de 3 jeux PS2 : Ratchet & Clank 2, Pimp My Ride, Les Rebelles de la Forêt",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": "15.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/03_01748_nZVepvsi9S5P3R4pbPgvunHR/310x430/43e0169c.webp?s=b711fbfe657264da38b694caa737334319ce7b51"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Pimp My Ride",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ratchet & Clank 2",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Les Rebelles de la Forêt",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot de 3 jeux PS2 : Ratchet & Clank 2, Pimp My Ride, Les Rebelles de la Forêt",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Les Rebelles de la Forêt",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pimp My Ride",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Ratchet & Clank 2",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11071981493": {
+      "fingerprint": "24ae0998d0a8d445501c26a0099c9ddb0d40128de82aa762b602c0fe74d2cd49",
+      "analyzedAt": "2026-12-03T15:24:00.416Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot jeux Nintendo : F-Zero Maximum Velocity (GBA) + Tecktonik World Tour (DS)",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": "18.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/06_005c2_YXzTpJQtYXZaVBYtZz17SARZ/310x430/55a2c307.webp?s=77c63fcdc91ae85e12788670dc818dae25488ecd"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Tecktonik World Tour",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot jeux Nintendo : F-Zero Maximum Velocity (GBA) + Tecktonik World Tour (DS)",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Tecktonik World Tour",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 18,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 18,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0556
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 18,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11072280220": {
+      "fingerprint": "35a1e100a20b93a26556aa39b04b280ade77769650fc17cd60eeca3cf07fe356",
+      "analyzedAt": "2026-12-03T15:23:51.000Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot de 5 jeux PS2 + boîte Need for Speed Underground 2 avec notice – PlayStation 2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": "45.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/02_01fda_EVUXHuD8SNuRg746qGWXmpaz/310x430/991c83f2.webp?s=78ccb2000189342118678ae931c5de9a68238cd0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "FIFA 11",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Need for Speed Underground 2",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Conflict Desert Storm II",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Guilty Gear X2",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA Football 2005",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 12",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot de 5 jeux PS2 + boîte Need for Speed Underground 2 avec notice – PlayStation 2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": true
+    },
+    "11071933158": {
+      "fingerprint": "fd15c4252e77e82316cba27147d1c46717671d3769441d405ce8806c556bcfbd",
+      "analyzedAt": "2026-12-03T15:23:44.477Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Gamecube révisé loose",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "55.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/03_023ee_2R5wGGoTDaisgfUfjuVTLf5g/310x430/173e7b97.webp?s=8d8ceb74cad1953c22615472ae255e9096ca7dd8"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Nintendo GameCube Console",
+        "visualPlatform": "GameCube",
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Gamecube révisé loose",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": "Nintendo GameCube Console",
+          "visualPlatform": "GameCube",
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 55,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 55,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0182
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 55,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11063563929": {
+      "fingerprint": "cc4e9f2724341ed826108d09303926720a6772e930811315e9bfa2207ea0f029",
+      "analyzedAt": "2026-12-03T15:23:34.441Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": "40.00",
+        "currency": "EUR",
+        "description": "Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda - ATTENTION 1 seul câble pour les 3 manettes !! (câble avec encoche voir photos)\n\nMerci de choisir mondial relay\n\nwired controller\n\nLot de 3 manettes pour Nintendo Switch 1, 2, oled, filaires d'occasion de la marque Power A, pour 2 manettes il y a 2 palettes programmables à l'arrière et prise jack pour brancher un casque ou écouteur\n\nManette switch filaire Zelda verte en boite, manque les câles de la manette, en bon état, quelques défauts visibles 1 griffure à l'avant et l'étiquette un peu abimée à l'arrière, voir photos\n\nManette switch filaire Zelda verte en bon état, sans boite voir photos\n\nManette switch filaire Zelda blanche / noire en boite avec sa cale, en bon état voir photos\n\ntout à été testée et fonctionne parfaitement, voir les photos\n\nAttention, les manettes fonctionnent aussi sur switch 2 cependant il manquera la touche C pour le tchat et les manettes n'allumeront pas la console à distance (sortie de veille), pensez bien à activer la connexion par câble des manettes pro dans les paramètres de votre switch\n\nPRIX NON NEGOCIABLE\n\nretrouvez toutes mes manettes pour Nintendo Switch en cliquant sur le # suivant :\n#bluedragonstore_manette_switch\n\nVous avez un droit de rétractation de 14 jours à compté de la réception de l'article, conformément à l’article 2 du décret n° 2022-424 du 25 mars 2022, ces dispositions entrent en vigueur le 28 mai 2022.\n\nATTENTION : si vous exercez votre droit de rétractation :\n- les frais de port de retour sont à votre charge.\n- Le ou les articles doivent être dans le même état que vous les avez acheté et suffisamment protégés dans le colis de retour.\n- aucun retour accepté si le blister est enlevé\n\nd'autres articles disponibles dans ma boutique console, manette, jeux, xbox 360, ps1, ps2, game cube, NES, final fantasy, xbox one, SNES, controller, wii, switch, joycon, nintendo, zelda breath of the wild, link, tears of the kingdom, pokémon, switch, mario, harry potter, hogwarts legacy, yu gi oh, casque, assassin's creed, hunter x hunter",
+        "images": [
+          "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
+          "https://images1.vinted.net/t/05_01584_AwG38VcEYzgRzyKwGkYHDSHx/f800/e8d1fb9e.webp?s=6750a4a02289c31148b916017cd523452751f173",
+          "https://images1.vinted.net/t/02_0112d_GSFN8rFjJ5GmmhoM5qHnUDaa/f800/7b5e67b7.webp?s=a9371c137b546e58d1a0169cd9155a57e83f64a8",
+          "https://images1.vinted.net/t/05_0145b_FNBpwycGn4aYGr3vmgJn57ev/f800/1f7df916.webp?s=e4bd90e00ad3cec479fbce3de40957118f5611b6",
+          "https://images1.vinted.net/t/05_02434_A7YdY6Z784LuwL77VeLHKaqe/f800/00e89494.webp?s=0cd1c22e92cdf48c2fd5302e2652164232088d00",
+          "https://images1.vinted.net/t/05_0180f_RsNDPpDmVzeeTZ2AQDyG2oJC/f800/d441ddac.webp?s=8c2560e47d176a01031033d6219942a7e7ef5af0",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
+          "https://images1.vinted.net/t/02_0182f_i7qeU833jdi14ry72vrtqDAa/f800/b1b857dd.webp?s=fbefb45a2341d0bfe1b82b04ae2322a2447b9497",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg",
+          "https://images1.vinted.net/t/05_01584_AwG38VcEYzgRzyKwGkYHDSHx/310x430/e8d1fb9e.webp?s=2da59f5338a1ca352b074fa59e8fa4c494be6b98"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "PowerA Wired Controller - The Legend of Zelda (White/Black)",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "PowerA Enhanced Wired Controller - The Legend of Zelda (Green)",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PowerA Enhanced Wired Controller - The Legend of Zelda (Green)",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "PowerA Wired Controller - The Legend of Zelda (White/Black)",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 40,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 20,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.05
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 40,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
     "11071612366": {
       "fingerprint": "237937a42b42d22866591696ee2fff1acf56c17202e46d0ec37648f0d3926522",
       "analyzedAt": "2026-12-03T14:23:19.982Z",
@@ -7884,87 +8698,6 @@
           "negative": []
         }
       },
-      "blockingAutomatedValuation": false
-    },
-    "11063563929": {
-      "fingerprint": "95664cef75e9189aaa0b154d80d552af8210afa5ebbcb8218f0575a0086da54c",
-      "analyzedAt": "2026-12-02T20:23:04.253Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": "40.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/05_01584_AwG38VcEYzgRzyKwGkYHDSHx/310x430/e8d1fb9e.webp?s=2da59f5338a1ca352b074fa59e8fa4c494be6b98"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "accessory",
-            "label": "PowerA Enhanced Wired Controller - Zelda",
-            "platform": "Switch",
-            "edition": "Zelda",
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Lot of 3 items",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda",
-          "advertisedPlatform": "Switch",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": null,
       "blockingAutomatedValuation": false
     },
     "11063591222": {

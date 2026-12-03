@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T14:23:49.807Z",
-    "sourceGeneratedAt": "2026-12-03T14:23:49.133Z",
+    "generatedAt": "2026-12-03T15:24:24.211Z",
+    "sourceGeneratedAt": "2026-12-03T15:24:23.600Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 83,
+    "evaluatedCount": 87,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "47125553059",
+      "runId": "47137378465",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -226,6 +226,54 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-03T11:23:58.411Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11072532404",
+      "url": "https://www.vinted.pt/items/11072532404-nintendo-gba-zelda-the-minish-cap",
+      "title": "Nintendo GBA Zelda The Minish Cap",
+      "platform": "GBA",
+      "askPrice": 15,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 58,
+        "cashEur": 31,
+        "voucherEur": 39
+      },
+      "conservativeReferenceEur": 58,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.2586,
+      "absoluteSpreadEur": 43,
+      "score": 87,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 25.9% of the conservative reference (43.00 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11072532404",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-03T15:21:45.050Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -471,54 +519,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-09-14T19:42:17.594Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "olx",
-      "id": "IDJBsS7",
-      "url": "https://www.olx.pt/d/anuncio/lego-super-heris-lote-1-2-switch-IDJBsS7.html",
-      "title": "Lego super heróis lote 1 +2 - switch",
-      "platform": "Switch",
-      "askPrice": 30,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 60,
-        "cashEur": 28,
-        "voucherEur": 35
-      },
-      "conservativeReferenceEur": 60,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.5,
-      "absoluteSpreadEur": 30,
-      "score": 52,
-      "class": "👀 Watch",
-      "reasons": [
-        "Ask is 50% of the conservative reference (30.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: medium.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "olx:IDJBsS7",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-09-27T11:37:20.841Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

@@ -1,8 +1,8 @@
 # Retro deal shortlist
 
-Generated: 2026-12-03T14:23:49.807Z
-Source valuation: 2026-12-03T14:23:49.133Z
-Opportunities: 10/83 evaluated
+Generated: 2026-12-03T15:24:24.211Z
+Source valuation: 2026-12-03T15:24:23.600Z
+Opportunities: 10/87 evaluated
 Globally notifiable this run: 0
 
 > Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
@@ -13,9 +13,9 @@ Globally notifiable this run: 0
 | 🔥 GRANDA BLAST | 88 | no material delta | vinted | Pack 2 juegos zelda the minish cap + zelda a link tho the past & four swords gba game voy advance | 19,98 € | Unknown | Loose — | 110,00 € | 59,00 € | 110,00 € (CeX sell) | 18.2% / 90,02 € | [Open listing](https://www.vinted.pt/items/10436131776-pack-2-juegos-zelda-the-minish-cap-zelda-a-link-tho-the-past-four-swords-gba-game-voy-advance) |
 | 🔥 GRANDA BLAST | 88 | no material delta | vinted | Pack 2 juegos gba zelda the minish cap + zelda a link tho the past and four swords game boy advance | 19,98 € | Unknown | Loose — | 110,00 € | 59,00 € | 110,00 € (CeX sell) | 18.2% / 90,02 € | [Open listing](https://www.vinted.pt/items/10487535181-pack-2-juegos-gba-zelda-the-minish-cap-zelda-a-link-tho-the-past-and-four-swords-game-boy-advance) |
 | 🔥 GRANDA BLAST | 87 | no material delta | vinted | Pack Castlevania Legends y Belmont's Revenge Game Boy | 20,00 € | Unknown | Loose — | 210,00 € | 115,00 € | 210,00 € (CeX sell) | 9.5% / 190,00 € | [Open listing](https://www.vinted.pt/items/11069634803-pack-castlevania-legends-y-belmonts-revenge-game-boy) |
+| 🔥 Strong Deal | 87 | no material delta | vinted | Nintendo GBA Zelda The Minish Cap | 15,00 € | Unknown | Loose — | 58,00 € | 31,00 € | 58,00 € (CeX sell) | 25.9% / 43,00 € | [Open listing](https://www.vinted.pt/items/11072532404-nintendo-gba-zelda-the-minish-cap) |
 | 🔥 GRANDA BLAST | 82 | no material delta | vinted | JP pack 2 zelda ocarina majora - Nintendo 64 | 22,00 € | Unknown | Loose — | 105,00 € | 53,00 € | 105,00 € (CeX sell) | 20.9% / 83,00 € | [Open listing](https://www.vinted.pt/items/10372960870-jp-pack-2-zelda-ocarina-majora-nintendo-64) |
 | 🔥 Strong Deal | 77 | no material delta | vinted | Lot Jeux DS 3ds | 10,00 € | Unknown | Loose — | 37,00 € | 12,00 € | 37,00 € (CeX sell) | 27.0% / 27,00 € | [Open listing](https://www.vinted.pt/items/10556364592-lot-jeux-ds-3ds) |
 | 🔥 Strong Deal | 66 | no material delta | olx | 4 jogos Nintendo Ds | 20,00 € | Unknown | Loose — | 62,00 € | 21,00 € | 62,00 € (CeX sell) | 32.3% / 42,00 € | [Open listing](https://www.olx.pt/d/anuncio/4-jogos-nintendo-ds-IDBOmJy.html) |
 | 🔥 Strong Deal | 66 | no material delta | olx | 4 jogos nintendo switch | 25,00 € | Unknown | Loose — | 72,00 € | 28,00 € | 72,00 € (CeX sell) | 34.7% / 47,00 € | [Open listing](https://www.olx.pt/d/anuncio/4-jogos-nintendo-switch-IDJHRzg.html) |
 | 👀 Watch | 52 | no material delta | olx | Nintendo DS/3DS - 2 jogos | 13,00 € | Unknown | Loose — | 30,00 € | 10,00 € | 30,00 € (CeX sell) | 43.3% / 17,00 € | [Open listing](https://www.olx.pt/d/anuncio/nintendo-ds-3ds-2-jogos-IDFLbdF.html) |
-| 👀 Watch | 52 | no material delta | olx | Lego super heróis lote 1 +2 - switch | 30,00 € | Unknown | Loose — | 60,00 € | 28,00 € | 60,00 € (CeX sell) | 50.0% / 30,00 € | [Open listing](https://www.olx.pt/d/anuncio/lego-super-heris-lote-1-2-switch-IDJBsS7.html) |

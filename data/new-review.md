@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-03T14:23:00.704Z
+Generated: 2026-12-03T15:23:19.485Z
 Detail provider: direct-browser
-New candidates received: 76
+New candidates received: 121
 Carried from previous queue: 299
-Review queue considered: 375
-Uncached candidates before retention: 375
+Review queue considered: 420
+Uncached candidates before retention: 420
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 75 (0 stale + 75 over capacity)
+Evicted by queue retention: 120 (0 stale + 120 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Lot 5 jeux GameCube : Zelda Ocarina of Time, Mario Kart Double Dash, Tales of Symphonia | 89.00 EUR | — | GameCube explicit/inferred in search listing | Lot 5 jeux GameCube : Zelda Ocarina of Time, Mario Kart Double Dash, Tales of Symphonia - Lot de 5 jeux GameCube PAL, tous retestés et fonctionnels. • Zelda Ocarina of Time (PAL, dans un boîtier Game… | — | [Open on Vinted](https://www.vinted.pt/items/10934022558-lot-5-jeux-gamecube-zelda-ocarina-of-time-mario-kart-double-dash-tales-of-symphonia) |
+| Zelda Switch | Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda | 40.00 EUR | — | Switch explicit/inferred in search listing | Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda - ATTENTION 1 seul câble pour les 3 manettes !! (câble avec encoche voir photos) Merci de choisir mondial relay wired con… | — | [Open on Vinted](https://www.vinted.pt/items/11063563929-lot-3-manettes-filaires-wired-controller-nintendo-switch-1-et-2-power-a-zelda) |
 
 ## Deferred
 
@@ -30,7 +30,6 @@ Terminal detail failures evicted: 0
 - The legend of Zelda collection 7 jeux en 1 Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 3 juegos Zelda Oracle Ages Seasons Link's Awakening DX Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - Fourreau Pack Game Boy Zelda Tetris (non officiel) — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto - manuale Zelda 2 The adventure of Link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux collection Zelda game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube - StarFox, Super Smash Bros Melee et Zelda Wind Waker Complets — remains in bounded persistent queue; detail budget exhausted for this run
@@ -65,10 +64,10 @@ Terminal detail failures evicted: 0
 - 🇫🇷 Zelda fr super nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Game boy advancesp console caricatore zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot zelda skywardsword wii — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II : The Adventure of Link Nintendo NES – cartouche dorée + fourreau (PAL FRA) — remains in bounded persistent queue; detail budget exhausted for this run
 - Vend jeu Zelda II The Adventure of Link, cartouche loose NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Vend notice Zelda NES FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link - NES — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II : The Adventure of Link Nintendo NES – cartouche dorée + fourreau (PAL FRA) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link NES - Version originale NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +322,6 @@ Terminal detail failures evicted: 0
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GBA Zelda The Minish Cap — remains in bounded persistent queue; detail budget exhausted for this run
 - zelda game boy advance cartouche seule version pal the minishcap — remains in bounded persistent queue; detail budget exhausted for this run
-- Game boy advance sp Zelda pak — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Game Boy Advance SP Zelda Edition — remains in bounded persistent queue; detail budget exhausted for this run
