@@ -1,36 +1,34 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-03T18:22:38.934Z
+Generated: 2026-12-03T19:23:14.930Z
 Detail provider: direct-browser
-New candidates received: 131
+New candidates received: 118
 Carried from previous queue: 299
-Review queue considered: 430
-Uncached candidates before retention: 430
+Review queue considered: 417
+Uncached candidates before retention: 417
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 130 (0 stale + 130 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 117 (0 stale + 117 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Jeux collection  Zelda game cube | 90.00 EUR | — | GameCube explicit/inferred in search listing | Jeux collection Zelda game cube - Je vends des jeux The Legend of Zelda sur GameCube, parfait pour les fans de la saga et les collectionneurs Ils sont en très bon état, complets, fournis avec leurs n… | — | [Open on Vinted](https://www.vinted.pt/items/10952228068-jeux-collection-zelda-game-cube) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - The legend of Zelda collection 7 jeux en 1 Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
+- Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 3 juegos Zelda Oracle Ages Seasons Link's Awakening DX Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - Fourreau Pack Game Boy Zelda Tetris (non officiel) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 jeux gamecube - StarFox, Super Smash Bros Melee et Zelda Wind Waker Complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot game Boy advance + zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Fourreau Pack Game Boy Zelda Tetris - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
 - Insert custom Nintendo NES control deck The legend of Zelda custom rétro — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,6 +320,10 @@ Terminal detail failures evicted: 0
 - Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - House de protection - Nintendo Switch - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Link’s Awakening DX – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GBA Zelda The Minish Cap — remains in bounded persistent queue; detail budget exhausted for this run
-- zelda game boy advance cartouche seule version pal the minishcap — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda the windwaker gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube + 48 games — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot de 3 jeux gamecube - StarFox, Super Smash Bros Melee et Zelda Wind Waker Complets — Vinted public item returned HTTP 404; removed from persistent queue

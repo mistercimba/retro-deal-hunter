@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T18:23:20.682Z",
-    "sourceReviewGeneratedAt": "2026-12-03T18:22:38.934Z",
-    "sourceCandidatesGeneratedAt": "2026-12-03T18:21:23.284Z",
+    "generatedAt": "2026-12-03T19:24:05.206Z",
+    "sourceReviewGeneratedAt": "2026-12-03T19:23:14.930Z",
+    "sourceCandidatesGeneratedAt": "2026-12-03T19:21:39.693Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 83,
-    "visualInputCount": 84,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 75,
+    "visualInputCount": 75,
     "enabled": true,
-    "eligibleCount": 84,
+    "eligibleCount": 75,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 4,
-      "gamecube": 1,
-      "ps1-ps2": 66,
-      "bundle": 10,
-      "other": 2
+      "zelda-nes": 0,
+      "zelda-other": 5,
+      "gamecube": 2,
+      "ps1-ps2": 67,
+      "bundle": 0,
+      "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 2,
       "gamecube": 1,
-      "ps1-ps2": 1,
-      "bundle": 1,
+      "ps1-ps2": 3,
+      "bundle": 0,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 65,
-      "bundle": 9,
-      "other": 2
+      "zelda-other": 3,
+      "gamecube": 1,
+      "ps1-ps2": 64,
+      "bundle": 0,
+      "other": 1
     },
     "completedCount": 3,
     "failedCount": 0,
     "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 78,
+    "deferredByBudget": 69,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 3,
-      "transientRetries": 3,
+      "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,128 +75,83 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 3,
+    "itemCount": 2,
     "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10952228068",
-      "title": "Jeux collection  Zelda game cube",
-      "price": "90.00",
+      "listingId": "11075609862",
+      "title": "Lote juegos ps1.",
+      "price": "33.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/10952228068-jeux-collection-zelda-game-cube",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11075609862-lote-juegos-ps1",
       "components": [
         {
-          "label": "The Legend of Zelda: The Wind Waker",
+          "label": "Croc: Legend of the Gobbos",
           "type": "game",
-          "platform": "GameCube",
-          "edition": "Limited Edition",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "The Legend of Zelda: Twilight Princess",
-          "type": "game",
-          "platform": "GameCube",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1
+            0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: The Wind Waker",
-            "platform": "GameCube",
-            "edition": "Limited Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "The Legend of Zelda: Twilight Princess",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "per-item",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [
-          "Seller catalogue, unavailable components, or per-item list must not be valued as one lot."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 90,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 45,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0222
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 90,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": [
-            "component-specific-price"
-          ]
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e6fedcacda56a92c48e07b019f0defa0a08e68b92554b12049666d6967fccaff"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11074193581",
-      "title": "The Legend of Zelda - NES avec boîte",
-      "price": "125.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11074193581-the-legend-of-zelda-nes-avec-boite",
-      "components": [
         {
-          "label": "The Legend of Zelda",
+          "label": "Jinx",
           "type": "game",
-          "platform": "NES",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Monopoly",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Moto Racer 2",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Qui Veut Gagner Des Millions?",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Scrabble",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -208,12 +163,82 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
+            "title": "Croc: Legend of the Gobbos",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Jinx",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Monopoly",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Moto Racer 2",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Qui Veut Gagner Des Millions?",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Scrabble",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -226,51 +251,71 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 6,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 125,
+        "effectiveListingPrice": 33,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 125,
+          "bundleUnitPrice": 5.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.008
+          "identifiedValueDensity": 0.1818
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 125,
+            "listingWideAskingPrice": 33,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1dcae5a8451643248798e11dea347fb8d6123c349129859ae7bcbb2f8e3a453b"
+      "visualInputFingerprint": "b971f82b179f309095c2cd18e0186e65656f50bed2a7a5262f9610d7759c0389"
     },
     {
       "source": "vinted",
-      "listingId": "11074431054",
-      "title": "Nintendo GameCube",
-      "price": "50.00",
+      "listingId": "11074950310",
+      "title": "Nintendo GameCube + 48 games",
+      "price": "110.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11074431054-nintendo-gamecube",
+      "url": "https://www.vinted.pt/items/11074950310-nintendo-gamecube-48-games",
       "components": [
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Power Supply and AV Cables",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
         {
           "label": "Nintendo GameCube Console",
           "type": "console",
@@ -286,9 +331,37 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Power Supply and AV Cables",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
           {
             "title": "Nintendo GameCube Console",
             "platform": "GameCube",
@@ -304,24 +377,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 110,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 50,
+          "bundleUnitPrice": 36.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
+          "identifiedValueDensity": 0.0273
         },
         "evidence": {
           "positive": {
@@ -330,9 +399,9 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 110,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
@@ -343,7 +412,7 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "97d546bae14e71b5fc66907692ee8eb9d220ab4b529474c8c55d7d496a368e38"
+      "visualInputFingerprint": "14e6c829a7856199a64c71117654a3cb42ccc60e5496d376116dbde0431afc32"
     }
   ]
 }
