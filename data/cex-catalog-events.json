@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-03T17:48:59.319Z",
-    "catalogGeneratedAt": "2026-12-03T17:48:57.597Z",
+    "generatedAt": "2026-12-03T21:48:02.295Z",
+    "catalogGeneratedAt": "2026-12-03T21:48:00.510Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5280,
+    "currentOnlineCount": 5279,
     "trackedProductCount": 16535,
-    "eventCount": 15,
+    "eventCount": 9,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 9,
-      "OUT_OF_STOCK": 6,
+      "RESTOCK": 4,
+      "OUT_OF_STOCK": 5,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,138 +24,68 @@
   "events": [
     {
       "type": "OUT_OF_STOCK",
-      "key": "3DS|8154030102578",
-      "at": "2026-12-03T17:48:59.319Z",
-      "freshnessState": "live-confirmed",
-      "platform": "3DS",
-      "boxId": "8154030102578",
-      "boxName": "Winx Salvar Alfea",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=8154030102578"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|4012927081938",
-      "at": "2026-12-03T17:48:59.319Z",
+      "key": "DS|45496738532",
+      "at": "2026-12-03T21:48:02.295Z",
       "freshnessState": "live-confirmed",
       "platform": "DS",
-      "boxId": "4012927081938",
-      "boxName": "Steel Horizon",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927081938"
+      "boxId": "45496738532",
+      "boxName": "Diddy Kong Racing",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=45496738532"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|5024866338485",
+      "at": "2026-12-03T21:48:02.295Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5024866338485",
+      "boxName": "Bella Sara",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5024866338485"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "GBA|SNINGBAG050C",
-      "at": "2026-12-03T17:48:59.319Z",
+      "key": "GameCube|SLEGGCS105B",
+      "at": "2026-12-03T21:48:02.295Z",
       "freshnessState": "live-confirmed",
-      "platform": "GBA",
-      "boxId": "SNINGBAG050C",
-      "boxName": "Kirby and the Amazing Mirror, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SNINGBAG050C"
+      "platform": "GameCube",
+      "boxId": "SLEGGCS105B",
+      "boxName": "Fire Emblem: Path of Radiance, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS105B"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "GBC|SGBCG202C",
-      "at": "2026-12-03T17:48:59.319Z",
+      "key": "N64|045496870355C",
+      "at": "2026-12-03T21:48:02.295Z",
       "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG202C",
-      "boxName": "Legend Of Zelda, The: Oracle Of Seasons, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG202C"
+      "platform": "N64",
+      "boxId": "045496870355C",
+      "boxName": "Jet Force Gemini, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496870355C"
     },
     {
-      "type": "RESTOCK",
-      "key": "NES|013388110162C",
-      "at": "2026-12-03T17:48:59.319Z",
-      "freshnessState": "live-confirmed",
-      "platform": "NES",
-      "boxId": "013388110162C",
-      "boxName": "Duck Tales, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=013388110162C"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "NES|023582051888B",
-      "at": "2026-12-03T17:48:59.319Z",
-      "freshnessState": "live-confirmed",
-      "platform": "NES",
-      "boxId": "023582051888B",
-      "boxName": "Spider-Man Return of the Sinister Six, Sem Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=023582051888B"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "NES|0454966300895C",
-      "at": "2026-12-03T17:48:59.319Z",
-      "freshnessState": "live-confirmed",
-      "platform": "NES",
-      "boxId": "0454966300895C",
-      "boxName": "Terminator 2 Judgment Day, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=0454966300895C"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS1|SPS1G119B",
-      "at": "2026-12-03T17:48:59.319Z",
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G1202AB",
+      "at": "2026-12-03T21:48:02.295Z",
       "freshnessState": "live-confirmed",
       "platform": "PS1",
-      "boxId": "SPS1G119B",
-      "boxName": "Crash Bandicoot 3: Warped, Platinum Ed., Sem Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G119B"
+      "boxId": "SPS1G1202AB",
+      "boxName": "Crash Bash, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1202AB"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|3546430101698",
+      "at": "2026-12-03T21:48:02.295Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "3546430101698",
+      "boxName": "Terminator - Dawn Of Fate",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430101698"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1275A",
-      "at": "2026-12-03T17:48:59.319Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1275A",
-      "boxName": "Dino Crisis, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1275A"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS1|SPS1G1468AB",
-      "at": "2026-12-03T17:48:59.319Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1468AB",
-      "boxName": "Heart of Darkness (2 Discos), Platinum Ed., + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1468AB"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|4005209121439",
-      "at": "2026-12-03T17:48:59.319Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "4005209121439",
-      "boxName": "Disney Pixar Up - Altamente",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209121439"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5026555301497",
-      "at": "2026-12-03T17:48:59.319Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5026555301497",
-      "boxName": "Celebrity Deathmatch (16)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555301497"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5030942049190",
-      "at": "2026-12-03T17:48:59.319Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5030942049190",
-      "boxName": "Need For Speed Most Wanted Black Edition",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
-    },
-    {
-      "type": "RESTOCK",
       "key": "PS2|SLEGPS2S1669B",
-      "at": "2026-12-03T17:48:59.319Z",
+      "at": "2026-12-03T21:48:02.295Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
       "boxId": "SLEGPS2S1669B",
@@ -164,13 +94,23 @@
     },
     {
       "type": "RESTOCK",
-      "key": "Switch|9120080074621",
-      "at": "2026-12-03T17:48:59.319Z",
+      "key": "Switch|3665962014952",
+      "at": "2026-12-03T21:48:02.295Z",
       "freshnessState": "live-confirmed",
       "platform": "Switch",
-      "boxId": "9120080074621",
-      "boxName": "Darksiders Genesis",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=9120080074621"
+      "boxId": "3665962014952",
+      "boxName": "Chef Life: A Restaurant Simulator",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3665962014952"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|SWIISPOE003",
+      "at": "2026-12-03T21:48:02.295Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "SWIISPOE003",
+      "boxName": "Wii Sports + Sports Resort (Normal DVD Case)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SWIISPOE003"
     }
   ]
 }
