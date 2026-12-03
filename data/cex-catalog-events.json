@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-03T12:08:05.361Z",
-    "catalogGeneratedAt": "2026-12-03T12:08:03.635Z",
+    "generatedAt": "2026-12-03T13:48:56.148Z",
+    "catalogGeneratedAt": "2026-12-03T13:48:54.342Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5279,
+    "currentOnlineCount": 5277,
     "trackedProductCount": 16535,
-    "eventCount": 3,
+    "eventCount": 10,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 2,
-      "OUT_OF_STOCK": 1,
+      "RESTOCK": 4,
+      "OUT_OF_STOCK": 6,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,34 +23,104 @@
   "dealAlerts": [],
   "events": [
     {
+      "type": "RESTOCK",
+      "key": "3DS|045496474058",
+      "at": "2026-12-03T13:48:56.148Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "045496474058",
+      "boxName": "Disney Magical World 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496474058"
+    },
+    {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|3296580806201",
-      "at": "2026-12-03T12:08:05.361Z",
+      "key": "3DS|045496521127",
+      "at": "2026-12-03T13:48:56.148Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "045496521127",
+      "boxName": "Tetris",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496521127"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|008888163558",
+      "at": "2026-12-03T13:48:56.148Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "008888163558",
+      "boxName": "Surf's Up",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=008888163558"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|5030917060649",
+      "at": "2026-12-03T13:48:56.148Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5030917060649",
+      "boxName": "Monster Jam Urban Assault",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917060649"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS1|SPS1G1275A",
+      "at": "2026-12-03T13:48:56.148Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1275A",
+      "boxName": "Dino Crisis, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1275A"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030942049190",
+      "at": "2026-12-03T13:48:56.148Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "3296580806201",
-      "boxName": "Dragonball Z - Infinite World",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3296580806201"
+      "boxId": "5030942049190",
+      "boxName": "Need For Speed Most Wanted Black Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5060031064827",
+      "at": "2026-12-03T13:48:56.148Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5060031064827",
+      "boxName": "Runabout 3 - Neo Age",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060031064827"
     },
     {
       "type": "RESTOCK",
-      "key": "Wii U|045496332419",
-      "at": "2026-12-03T12:08:05.361Z",
+      "key": "PS2|711719416357",
+      "at": "2026-12-03T13:48:56.148Z",
       "freshnessState": "live-confirmed",
-      "platform": "Wii U",
-      "boxId": "045496332419",
-      "boxName": "Skylanders Trap Team Starter Pack",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496332419"
+      "platform": "PS2",
+      "boxId": "711719416357",
+      "boxName": "Singstar: R&B (Sem Microfones)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=711719416357"
     },
     {
-      "type": "RESTOCK",
-      "key": "Wii U|5003625310872",
-      "at": "2026-12-03T12:08:05.361Z",
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5016488142489",
+      "at": "2026-12-03T13:48:56.148Z",
       "freshnessState": "live-confirmed",
-      "platform": "Wii U",
-      "boxId": "5003625310872",
-      "boxName": "Skylanders Giants - Starter Pack",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5003625310872"
+      "platform": "Switch",
+      "boxId": "5016488142489",
+      "boxName": "Poppy Playtime Triple Pack",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5016488142489"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|4005209153768",
+      "at": "2026-12-03T13:48:56.148Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "4005209153768",
+      "boxName": "Puss In Boots",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209153768"
     }
   ]
 }
