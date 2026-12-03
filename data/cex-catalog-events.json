@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-03T05:48:53.317Z",
-    "catalogGeneratedAt": "2026-12-03T05:48:51.523Z",
+    "generatedAt": "2026-12-03T09:48:54.196Z",
+    "catalogGeneratedAt": "2026-12-03T09:48:52.535Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5280,
+    "currentOnlineCount": 5278,
     "trackedProductCount": 16535,
-    "eventCount": 0,
+    "eventCount": 2,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "OUT_OF_STOCK": 2,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,26 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G1201A",
+      "at": "2026-12-03T09:48:54.196Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1201A",
+      "boxName": "Crash Bandicoot, Platinum Ed., Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1201A"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3391891994941",
+      "at": "2026-12-03T09:48:54.196Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3391891994941",
+      "boxName": "One Piece Unlimited World",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3391891994941"
+    }
+  ]
 }

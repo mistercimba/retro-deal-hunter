@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T05:48:51.523Z",
+    "generatedAt": "2026-12-03T09:48:52.535Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 100,
     "cexConfiguredDelayMs": 100,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5280,
+    "cexInStockCount": 5278,
     "cexReferenceCatalogCount": 16531,
     "cexCategoryStats": [
       {
@@ -346,35 +346,36 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-03T05:48:51.523Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-03T09:48:52.535Z",
     "cexLocalCatalogGameCount": 16531,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-03T01:48:54.836Z",
+      "previousGeneratedAt": "2026-12-03T05:48:51.523Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "removedOnlineCount": 2,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 5,
-      "changedProductCount": 5,
+      "availabilityChangedCount": 3,
+      "changedProductCount": 3,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "removedOnlineKeys": [
+        "PS1|SPS1G1201A",
+        "Switch|3391891994941"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
-        "DS|045496735517",
-        "GameCube|SLEGGCS162B",
-        "PS2|3760007412578",
-        "PS2|4005209082754",
-        "PS2|4005209110907"
+        "PS1|SPS1G1201A",
+        "Switch|3391891994941",
+        "Wii|5030917060946"
       ]
     },
-    "pricechartingLookups": 5280,
+    "pricechartingLookups": 5278,
     "pricechartingHttpRequests": 0,
     "pricechartingUsableCount": 3926,
     "pricechartingLocalMatchCount": 3948,
-    "pricechartingLocalMissCount": 1332,
+    "pricechartingLocalMissCount": 1330,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -382,7 +383,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.92115,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-03T05:41:02.943Z",
+    "fxFetchedAt": "2026-12-03T09:41:01.976Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -390,7 +391,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 607,
+      "observationCount": 561,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -399,11 +400,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-02T23:21:24.789Z",
-        "2026-12-02T23:21:26.426Z"
+        "2026-12-03T09:21:22.939Z",
+        "2026-12-03T09:21:24.157Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-03T02:23:53.858Z"
+        "2026-12-03T08:25:05.093Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -9324,11 +9325,6 @@
       "platform": "Switch"
     },
     {
-      "boxId": "3391891994941",
-      "boxName": "One Piece Unlimited World",
-      "platform": "Switch"
-    },
-    {
       "boxId": "5056635622891",
       "boxName": "Rayman: 30th Anniversary",
       "platform": "Switch"
@@ -9391,6 +9387,11 @@
     {
       "boxId": "810100863968",
       "boxName": "Ys X: Nordics (Sem DLC)",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "810100862312",
+      "boxName": "Disgaea 7: Vows of the Virtueless (Sem DLC)",
       "platform": "Switch"
     }
   ],

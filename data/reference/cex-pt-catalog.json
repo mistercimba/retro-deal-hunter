@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T05:48:51.523Z",
+  "generatedAt": "2026-12-03T09:48:52.535Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -348313,11 +348313,10 @@
       "sellPrice": 65,
       "cashPrice": 35,
       "exchangePrice": 44,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Coimbra"
@@ -641463,15 +641462,10 @@
       "sellPrice": 42,
       "cashPrice": 20,
       "exchangePrice": 25,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "La Vie Funchal"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3391891994941"
     },
     {
@@ -702037,6 +702031,7 @@
         "Estacao Viana",
         "Forum Montijo",
         "Glicínias Plaza",
+        "La Vie Funchal",
         "LA Vie Guarda",
         "Porto Alameda"
       ],
@@ -738920,25 +738915,26 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-03T01:48:54.836Z",
+    "previousGeneratedAt": "2026-12-03T05:48:51.523Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 2,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 5,
-    "changedProductCount": 5,
+    "availabilityChangedCount": 3,
+    "changedProductCount": 3,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "PS1|SPS1G1201A",
+      "Switch|3391891994941"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "DS|045496735517",
-      "GameCube|SLEGGCS162B",
-      "PS2|3760007412578",
-      "PS2|4005209082754",
-      "PS2|4005209110907"
+      "PS1|SPS1G1201A",
+      "Switch|3391891994941",
+      "Wii|5030917060946"
     ]
   }
 }
