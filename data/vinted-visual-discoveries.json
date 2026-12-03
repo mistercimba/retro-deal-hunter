@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T15:24:18.228Z",
-    "sourceReviewGeneratedAt": "2026-12-03T15:23:19.485Z",
-    "sourceCandidatesGeneratedAt": "2026-12-03T15:21:43.176Z",
+    "generatedAt": "2026-12-03T16:24:08.612Z",
+    "sourceReviewGeneratedAt": "2026-12-03T16:23:08.762Z",
+    "sourceCandidatesGeneratedAt": "2026-12-03T16:21:41.899Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 70,
-    "visualInputCount": 71,
+    "freshCandidateInputCount": 75,
+    "visualInputCount": 76,
     "enabled": true,
-    "eligibleCount": 71,
+    "eligibleCount": 76,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 3,
-      "gamecube": 4,
-      "ps1-ps2": 61,
-      "bundle": 3,
+      "gamecube": 0,
+      "ps1-ps2": 72,
+      "bundle": 1,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 1,
-      "ps1-ps2": 2,
+      "zelda-other": 1,
+      "gamecube": 0,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 3,
-      "ps1-ps2": 59,
-      "bundle": 2,
+      "zelda-other": 2,
+      "gamecube": 0,
+      "ps1-ps2": 68,
+      "bundle": 0,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 65,
+    "deferredByBudget": 70,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,24 +75,24 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11063563929",
-      "title": "Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda",
-      "price": "40.00",
+      "listingId": "8137903313",
+      "title": "Nintendo Switch lite : Lot Housse Zelda Breath of the wild + 11 Gamecase",
+      "price": "10.00",
       "currency": "EUR",
       "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11063563929-lot-3-manettes-filaires-wired-controller-nintendo-switch-1-et-2-power-a-zelda",
+      "url": "https://www.vinted.pt/items/8137903313-nintendo-switch-lite-lot-housse-zelda-breath-of-the-wild-11-gamecase",
       "components": [
         {
-          "label": "PowerA Enhanced Wired Controller - The Legend of Zelda (Green)",
+          "label": "Nintendo Switch carrying case Zelda Breath of the Wild",
           "type": "accessory",
           "platform": "Switch",
-          "edition": null,
+          "edition": "Zelda Breath of the Wild",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 1,
@@ -101,12 +101,12 @@
           ]
         },
         {
-          "label": "PowerA Wired Controller - The Legend of Zelda (White/Black)",
+          "label": "Nintendo Switch game card cases",
           "type": "accessory",
           "platform": "Switch",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.9,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
@@ -119,8 +119,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PowerA Enhanced Wired Controller - The Legend of Zelda (Green)",
+            "title": "Nintendo Switch carrying case Zelda Breath of the Wild",
             "platform": "Switch",
+            "edition": "Zelda Breath of the Wild",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -133,14 +134,14 @@
             ]
           },
           {
-            "title": "PowerA Wired Controller - The Legend of Zelda (White/Black)",
+            "title": "Nintendo Switch game card cases",
             "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
@@ -151,16 +152,16 @@
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "newline",
+        "format": "bullet",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 10,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 20,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -169,109 +170,60 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cc4e9f2724341ed826108d09303926720a6772e930811315e9bfa2207ea0f029"
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "93fa879f786502b18b0d40a24fdfac66e0fd60d7218b62ef3994de90c3bd9a27"
     },
     {
       "source": "vinted",
-      "listingId": "11072532404",
-      "title": "Nintendo GBA Zelda The Minish Cap",
-      "price": "15.00",
+      "listingId": "11072958625",
+      "title": "Pack Trillogía Final Fantasy Ps2",
+      "price": "19.99",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11072532404-nintendo-gba-zelda-the-minish-cap",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11072958625-pack-trillogia-final-fantasy-ps2",
       "components": [
         {
-          "label": "The Legend of Zelda: The Minish Cap",
+          "label": "Final Fantasy X",
           "type": "game",
-          "platform": "GBA",
+          "platform": "PS2",
           "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: The Minish Cap",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 15,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b75d0587e3fd4e17561bcb72742163684270194cd4d6e1cbd8403e9ea5f129e3"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11071933158",
-      "title": "Gamecube révisé loose",
-      "price": "55.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11071933158-gamecube-revise-loose",
-      "components": [
         {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
+          "label": "Final Fantasy X-2",
+          "type": "game",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Final Fantasy XII",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -281,12 +233,40 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
+            "title": "Final Fantasy X",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Final Fantasy X-2",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Final Fantasy XII",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -299,62 +279,53 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 55,
+        "effectiveListingPrice": 19.99,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 55,
+          "bundleUnitPrice": 6.66,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0182
+          "identifiedValueDensity": 0.1501
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 55,
+            "listingWideAskingPrice": 19.99,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "fd15c4252e77e82316cba27147d1c46717671d3769441d405ce8806c556bcfbd"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "db7b8c5e759164a45762d517ff8c35db1baa14e96ed6e594a933bd3d84f17a72"
     },
     {
       "source": "vinted",
-      "listingId": "11072592711",
-      "title": "Lot de 3 jeux PS2 : Ratchet & Clank 2, Pimp My Ride, Les Rebelles de la Forêt",
-      "price": "15.00",
+      "listingId": "11073079005",
+      "title": "Lot de 8 jeux vintage PS2",
+      "price": "60.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11072592711-lot-de-3-jeux-ps2-ratchet-clank-2-pimp-my-ride-les-rebelles-de-la-foret",
+      "url": "https://www.vinted.pt/items/11073079005-lot-de-8-jeux-vintage-ps2",
       "components": [
         {
-          "label": "Les Rebelles de la Forêt",
+          "label": "Jackie Chan Adventures",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -362,11 +333,11 @@
           ]
         },
         {
-          "label": "Pimp My Ride",
+          "label": "Mortal Kombat: Deadly Alliance",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -374,11 +345,23 @@
           ]
         },
         {
-          "label": "Ratchet & Clank 2",
+          "label": "Wallace & Gromit in Project Zoo",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "XIII",
           "type": "game",
           "platform": "PS2",
           "edition": "Platinum",
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -392,7 +375,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Les Rebelles de la Forêt",
+            "title": "Jackie Chan Adventures",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -406,7 +389,7 @@
             ]
           },
           {
-            "title": "Pimp My Ride",
+            "title": "Mortal Kombat: Deadly Alliance",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -420,7 +403,21 @@
             ]
           },
           {
-            "title": "Ratchet & Clank 2",
+            "title": "Wallace & Gromit in Project Zoo",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "XIII",
             "platform": "PS2",
             "edition": "Platinum",
             "completeness": "Unknown",
@@ -435,20 +432,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 60,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
@@ -457,7 +454,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 60,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -465,24 +462,36 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ca2cae8ab5de9084f7f9ebebdfad9372fe5e9d4c2c6777eb99be0fa3198e02bd"
+      "visualInputFingerprint": "0c6055ca1ecab161b6ae15fd426d30f3bfa193b83db0f17b347aa28498848537"
     },
     {
       "source": "vinted",
-      "listingId": "11071981493",
-      "title": "Lot jeux Nintendo : F-Zero Maximum Velocity (GBA) + Tecktonik World Tour (DS)",
-      "price": "18.00",
+      "listingId": "11072642695",
+      "title": "Console Nintendo Game Boy Advance SP Rosso AGS-001 + Mario & Luigi",
+      "price": "90.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11071981493-lot-jeux-nintendo-f-zero-maximum-velocity-gba-tecktonik-world-tour-ds",
+      "platform": "GBA SP",
+      "url": "https://www.vinted.pt/items/11072642695-console-nintendo-game-boy-advance-sp-rosso-ags-001-mario-luigi",
       "components": [
         {
-          "label": "Tecktonik World Tour",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
+          "label": "Game Boy Advance SP",
+          "type": "console",
+          "platform": "GBA",
+          "edition": "AGS-001",
           "region": null,
           "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario & Luigi: Superstar Saga",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -491,12 +500,13 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Tecktonik World Tour",
-            "platform": "DS",
+            "title": "Game Boy Advance SP",
+            "platform": "GBA",
+            "edition": "AGS-001",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -507,26 +517,36 @@
             "sourceImageIndexes": [
               0
             ]
+          },
+          {
+            "title": "Mario & Luigi: Superstar Saga",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 18,
+        "effectiveListingPrice": 90,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 18,
+          "bundleUnitPrice": 45,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0556
+          "identifiedValueDensity": 0.0222
         },
         "evidence": {
           "positive": {
@@ -535,15 +555,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 18,
+            "listingWideAskingPrice": 90,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "24ae0998d0a8d445501c26a0099c9ddb0d40128de82aa762b602c0fe74d2cd49"
+      "visualPlatformCorrection": {
+        "platform": "GBA SP",
+        "category": "gba-sp",
+        "label": "GBA SP",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "3041d68e496515f00dcb272cdd49b4f4a89663e0c26ea0567c82b72ac1302f52"
     }
   ]
 }
