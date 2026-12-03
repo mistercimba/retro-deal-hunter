@@ -1,12 +1,13 @@
 # New OLX retro candidates
 
-Generated: 2026-12-02T23:24:41.901Z
-Candidates: 3
+Generated: 2026-12-03T02:23:53.858Z
+Candidates: 4
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed; Magic means a real bulk/collection, not tiny lots or accessories.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | DS | 2 Jogos Nintendo Ds | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-IDHddAL.html) |
-| Bundle | 3DS | Lote Jogos Nintendo 3DS e DS Originais (Sem Caixa) | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-jogos-nintendo-3ds-e-ds-originais-sem-caixa-IDIQM1A.html) |
-| Bundle | SNES | Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos | 89,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/consola-super-nintendo-classic-mini-2-comandos-21-jogos-IDJKk9A.html) |
+| Bundle | Wii | Lote 9 Jogos Wii - Diversão, Dança e Desporto em Família | 39,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-9-jogos-wii-diverso-dana-e-desporto-em-famlia-IDJ1IfI.html) |
+| Bundle | Dreamcast | Lote Jogos Sega Dreamcast Originais - Classicos | 60,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-jogos-sega-dreamcast-originais-classicos-IDJmYR9.html) |
+| Single | Switch | Zelda Breath of the Wild - Nintendo Switch, completo com caixa | 40,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-nintendo-switch-completo-com-caixa-IDJKhl4.html) |
+| Single | Switch | Zelda Tears of the Kingdom - Nintendo Switch, completo com caixa | 42,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-nintendo-switch-completo-com-caixa-IDJKhjl.html) |

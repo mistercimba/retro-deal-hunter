@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02T23:24:41.901Z",
+    "generatedAt": "2026-12-03T02:23:53.858Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 16,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83159,
-      "rotationOffset": 24,
+      "rotationSlot": 83160,
+      "rotationOffset": 0,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 24,
-    "feedbackSuppressedCount": 215,
+    "feedbackSuppressedCount": 206,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 142,
-      "terminal-card:per-item-catalogue": 12,
-      "terminal-card:standalone-accessory": 58,
+      "terminal-card:unsupported-platform": 118,
+      "terminal-card:per-item-catalogue": 9,
+      "terminal-card:standalone-accessory": 76,
       "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1606,
-    "candidates": 3,
-    "eligible": 96,
-    "newCandidates": 3,
+    "directLinksFound": 1512,
+    "candidates": 4,
+    "eligible": 111,
+    "newCandidates": 4,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18379,
-    "reviewQueueRemaining": 18379,
+    "detailDeferred": 18357,
+    "reviewQueueRemaining": 18357,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -64,7 +64,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -107,7 +107,7 @@
           "query": "lote gamecube",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 76,
+          "uniqueIds": 75,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -162,8 +162,8 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 89,
-          "seenStreak": 1,
+          "uniqueIds": 88,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -229,7 +229,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -290,52 +290,41 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos dreamcast",
+          "label": "Bundle",
+          "query": "lote nintendo wii",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos ps1",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 97,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos playstation 1",
+          "label": "Console Lead",
+          "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 97,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 49,
+          "pagesFetched": 2,
+          "uniqueIds": 88,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "NES",
-          "query": "jogos nes",
+          "label": "Console Lead",
+          "query": "consola gamecube",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -345,8 +334,8 @@
           "truncated": true
         },
         {
-          "label": "SNES",
-          "query": "jogos snes",
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -356,8 +345,8 @@
           "truncated": true
         },
         {
-          "label": "N64",
-          "query": "jogos nintendo 64",
+          "label": "Console Lead",
+          "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
@@ -367,100 +356,111 @@
           "truncated": true
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBC",
-          "query": "jogos game boy color",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
+          "label": "Console Lead",
+          "query": "game boy consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 45,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
+          "label": "Console Lead",
+          "query": "game boy color consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 43,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii U",
-          "query": "jogos wii u",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,48 +469,49 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 140,
-      "attemptedListings": 6,
-      "completedThisRun": 86,
-      "cacheHitsThisRun": 80,
+      "queuedForVisual": 107,
+      "attemptedListings": 7,
+      "completedThisRun": 51,
+      "cacheHitsThisRun": 44,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 54,
-      "noImagesThisRun": 0,
-      "imagesSelected": 26,
+      "deferredThisRun": 55,
+      "noImagesThisRun": 1,
+      "imagesSelected": 38,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 44427,
+      "elapsedMs": 45190,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 2,
-        "fallbackApiRequests": 6,
-        "primaryTransientRetries": 1,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
+        "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
-        "transientRetries": 1,
+        "transientRetries": 0,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "deferred": 54,
-        "completed": 158
+        "completed": 189,
+        "deferred": 55,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
-    "qualityRejected": 2,
+    "qualityRefresh": 0,
+    "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 3,
+    "reviewCount": 4,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,219 +520,31 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDHddAL",
-      "url": "https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-IDHddAL.html",
-      "title": "2 Jogos Nintendo Ds",
-      "description": "Lote de 2 Jogos Nintendo Ds Testados, funcionam sem problema. Portes a cargo do comprador",
-      "price": 5,
+      "id": "IDJ1IfI",
+      "url": "https://www.olx.pt/d/anuncio/lote-9-jogos-wii-diverso-dana-e-desporto-em-famlia-IDJ1IfI.html",
+      "title": "Lote 9 Jogos Wii - Diversão, Dança e Desporto em Família",
+      "description": "Lote de 9 jogos originais Nintendo Wii, perfeitos para jogar com amigos ou em família. Diversão, Dança e Desporto: - Big Beach Sports - Fun Park Party - Family Ski - Offroad Extreme - Zumba Fitness Party - Kylie Sing & Dance - FIFA 12 - Copa Mundial FIFA 2010 - Academy of Champions Football Todos testados e a funcionar. Ideal para quem está a começar a sua biblioteca de jogos Wii sem querer gastar muito. Em excelente estado, posso enviar mais fotos por mensagem (o Olx não permite a colocação de todas as imagens) Preferência para entrega em mãos na zona do Estoril. Para mais acessórios e jogos Wii, veja os meus outros anúncios.",
+      "price": 39,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/i4y4shbjnvmc1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i4y4shbjnvmc1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i4y4shbjnvmc1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T23:30:56.294Z",
+      "fetchedAt": "2026-12-03T02:30:26.164Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "2 Jogos Nintendo Ds",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": 5,
+        "advertisedTitle": "Lote 9 Jogos Wii - Diversão, Dança e Desporto em Família",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 39,
         "currency": "EUR",
-        "description": "Lote de 2 Jogos Nintendo Ds Testados, funcionam sem problema. Portes a cargo do comprador",
+        "description": "Lote de 9 jogos originais Nintendo Wii, perfeitos para jogar com amigos ou em família. Diversão, Dança e Desporto: - Big Beach Sports - Fun Park Party - Family Ski - Offroad Extreme - Zumba Fitness Party - Kylie Sing & Dance - FIFA 12 - Copa Mundial FIFA 2010 - Academy of Champions Football Todos testados e a funcionar. Ideal para quem está a começar a sua biblioteca de jogos Wii sem querer gastar muito. Em excelente estado, posso enviar mais fotos por mensagem (o Olx não permite a colocação de todas as imagens) Preferência para entrega em mãos na zona do Estoril. Para mais acessórios e jogos Wii, veja os meus outros anúncios.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 2,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "problema"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "2 Nintendo DS game cartridges",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Imagine: Fashion Model",
-            "platform": "DS",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Style Boutique",
-            "platform": "DS",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "2 Jogos Nintendo Ds",
-          "advertisedPlatform": "DS",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "DS",
-      "identifiedTarget": "DS",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds",
-          "overlapTerms": [
-            "ds"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 5,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 5,
-        "effectivePrice": 5,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 5,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 5,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-02T11:10:56.349Z",
-        "detailSelectedAt": "2026-12-02T11:37:21.141Z",
-        "detailFetchedAt": "2026-12-02T23:30:56.294Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDIQM1A",
-      "url": "https://www.olx.pt/d/anuncio/lote-jogos-nintendo-3ds-e-ds-originais-sem-caixa-IDIQM1A.html",
-      "title": "Lote Jogos Nintendo 3DS e DS Originais (Sem Caixa)",
-      "description": "Vendo lote de 9 jogos originais da Nintendo 3DS e DS. Todos os cartuchos foram testados e estão em bom estado. Sem caixa nem manuais, apenas os jogos. Inclui os seguintes títulos. Nintendo 3DS: The Amazing Spider-Man 2 Rabbids 3D SpongeBob SquigglePants Mario & Sonic at the London 2012 Olympic Games Mario Kart 7 Nintendo DS: Super Mario DS Transformers: Dark of the Moon Naruto: Ninja Destiny Mario vs. Donkey Kong: Mini-Land Mayhem!",
-      "price": 30,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ysoku10mkiqz-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ysoku10mkiqz-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ysoku10mkiqz-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-02T23:30:36.896Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote Jogos Nintendo 3DS e DS Originais (Sem Caixa)",
-        "advertisedPlatform": "3DS",
-        "advertisedPrice": 30,
-        "currency": "EUR",
-        "description": "Vendo lote de 9 jogos originais da Nintendo 3DS e DS. Todos os cartuchos foram testados e estão em bom estado. Sem caixa nem manuais, apenas os jogos. Inclui os seguintes títulos. Nintendo 3DS: The Amazing Spider-Man 2 Rabbids 3D SpongeBob SquigglePants Mario & Sonic at the London 2012 Olympic Games Mario Kart 7 Nintendo DS: Super Mario DS Transformers: Dark of the Moon Naruto: Ninja Destiny Mario vs. Donkey Kong: Mini-Land Mayhem!",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ysoku10mkiqz-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ysoku10mkiqz-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i4y4shbjnvmc1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i4y4shbjnvmc1-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
@@ -742,17 +555,16 @@
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
           "exclusions": [
-            "caixa",
-            "caixa nem manuais apenas os jogos"
+            "querer gastar muito"
           ]
         },
         "visualEvidence": [
           {
             "type": "item-count",
-            "label": "9 Nintendo 3DS and DS cartridges",
-            "platform": "3DS",
+            "label": "9 Wii games lot",
+            "platform": "Wii",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.98,
             "sourceImageIndex": 0,
             "count": 9,
@@ -764,10 +576,10 @@
           },
           {
             "type": "game",
-            "label": "Mario vs. Donkey Kong: Mini-Land Mayhem!",
-            "platform": "DS",
+            "label": "Big Beach Sports",
+            "platform": "Wii",
             "edition": null,
-            "region": "EUR",
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -779,10 +591,10 @@
           },
           {
             "type": "game",
-            "label": "Transformers: Dark of the Moon - Autobots",
-            "platform": "DS",
+            "label": "Fun Park Party",
+            "platform": "Wii",
             "edition": null,
-            "region": "USA",
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -794,10 +606,10 @@
           },
           {
             "type": "game",
-            "label": "Super Mario 64 DS",
-            "platform": "DS",
+            "label": "Family Ski",
+            "platform": "Wii",
             "edition": null,
-            "region": "EUR",
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -809,10 +621,10 @@
           },
           {
             "type": "game",
-            "label": "Naruto: Ninja Destiny",
-            "platform": "DS",
+            "label": "Offroad Extreme!",
+            "platform": "Wii",
             "edition": null,
-            "region": "USA",
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -824,10 +636,10 @@
           },
           {
             "type": "game",
-            "label": "Rabbids 3D",
-            "platform": "3DS",
+            "label": "Zumba Fitness: Join the Party",
+            "platform": "Wii",
             "edition": null,
-            "region": "EUR",
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -839,10 +651,10 @@
           },
           {
             "type": "game",
-            "label": "Mario & Sonic at the London 2012 Olympic Games",
-            "platform": "3DS",
+            "label": "Kylie: Sing & Dance",
+            "platform": "Wii",
             "edition": null,
-            "region": "EUR",
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -854,10 +666,10 @@
           },
           {
             "type": "game",
-            "label": "Mario Kart 7",
-            "platform": "3DS",
+            "label": "FIFA 12",
+            "platform": "Wii",
             "edition": null,
-            "region": "EUR",
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -869,10 +681,10 @@
           },
           {
             "type": "game",
-            "label": "SpongeBob SquigglePants 3D",
-            "platform": "3DS",
+            "label": "Copa Mundial de la FIFA Sudáfrica 2010",
+            "platform": "Wii",
             "edition": null,
-            "region": "EUR",
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -884,10 +696,10 @@
           },
           {
             "type": "game",
-            "label": "The Amazing Spider-Man 2",
-            "platform": "3DS",
+            "label": "Academy of Champions: Football",
+            "platform": "Wii",
             "edition": null,
-            "region": "EUR",
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -907,8 +719,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote Jogos Nintendo 3DS e DS Originais (Sem Caixa)",
-          "advertisedPlatform": "3DS",
+          "advertisedTitle": "Lote 9 Jogos Wii - Diversão, Dança e Desporto em Família",
+          "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -927,8 +739,8 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "3DS",
-      "identifiedTarget": "3DS",
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 125,
@@ -936,39 +748,30 @@
       "matchedQueryEvidence": [
         {
           "label": "Bundle",
-          "query": "lote nintendo ds",
-          "overlapTerms": [
-            "lote",
-            "ds"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo 3ds",
-          "overlapTerms": [
-            "lote",
-            "3ds"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
           "query": "lote jogos nintendo",
           "overlapTerms": [
             "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "overlapTerms": [
+            "lote",
+            "wii"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
       "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 30,
+      "dealScore": 100,
+      "effectivePrice": 39,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
+        "advertisedPrice": 39,
+        "effectivePrice": 39,
         "saleMode": "advertised",
         "note": null
       },
@@ -977,15 +780,11 @@
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote nintendo ds"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo 3ds"
-        },
-        {
-          "label": "Bundle",
           "query": "lote jogos nintendo"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii"
         }
       ],
       "verdict": "REVIEW",
@@ -998,9 +797,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
+        "headlinePriceEur": 39,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
+        "effectivePriceEur": 39,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1010,61 +809,80 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-11-28T05:24:25.321Z",
-        "detailSelectedAt": "2026-11-28T11:30:35.550Z",
-        "detailFetchedAt": "2026-12-02T23:30:36.896Z",
+        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
+        "detailSelectedAt": "2026-11-29T17:30:27.877Z",
+        "detailFetchedAt": "2026-12-03T02:30:26.164Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
+        "detailDeferredRunsBeforeSelection": 2
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJKk9A",
-      "url": "https://www.olx.pt/d/anuncio/consola-super-nintendo-classic-mini-2-comandos-21-jogos-IDJKk9A.html",
-      "title": "Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos",
-      "description": "Consola Nintendo Super NES Classic Mini (versão europeia) com 2 comandos originais. 21 jogos incluídos (Super Mario World, Zelda: A Link to the Past, Donkey Kong Country, Street Fighter II, Super Metroid…). Muito pouco usada (jogada uma única vez), funciona perfeitamente. Ligeiros sinais de uso na caixa (ver fotos). Entrega em mão em Lisboa (Santa Apolónia / São Vicente) ou envio. --- SNES Classic Mini (EU) with 2 original controllers, 21 built-in games. Played once, works perfectly. Light signs of wear. Pick-up in Lisbon or shipping.",
-      "price": 89,
+      "id": "IDJmYR9",
+      "url": "https://www.olx.pt/d/anuncio/lote-jogos-sega-dreamcast-originais-classicos-IDJmYR9.html",
+      "title": "Lote Jogos Sega Dreamcast Originais - Classicos",
+      "description": "Lote de jogos originais para Sega Dreamcast em bom estado. Todos a funcionar sem problemas. Vários títulos clássicos da consola retro (ver fotos). Ideal para colecionadores. Todos incluem capa e manual.",
+      "price": 60,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/q4m6636bvptj2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q4m6636bvptj2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q4m6636bvptj2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/37a1grozsda61-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T23:31:43.586Z",
+      "fetchedAt": "2026-12-03T02:30:15.252Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos",
-        "advertisedPlatform": "SNES",
-        "advertisedPrice": 89,
+        "advertisedTitle": "Lote Jogos Sega Dreamcast Originais - Classicos",
+        "advertisedPlatform": "Dreamcast",
+        "advertisedPrice": 60,
         "currency": "EUR",
-        "description": "Consola Nintendo Super NES Classic Mini (versão europeia) com 2 comandos originais. 21 jogos incluídos (Super Mario World, Zelda: A Link to the Past, Donkey Kong Country, Street Fighter II, Super Metroid…). Muito pouco usada (jogada uma única vez), funciona perfeitamente. Ligeiros sinais de uso na caixa (ver fotos). Entrega em mão em Lisboa (Santa Apolónia / São Vicente) ou envio. --- SNES Classic Mini (EU) with 2 original controllers, 21 built-in games. Played once, works perfectly. Light signs of wear. Pick-up in Lisbon or shipping.",
+        "description": "Lote de jogos originais para Sega Dreamcast em bom estado. Todos a funcionar sem problemas. Vários títulos clássicos da consola retro (ver fotos). Ideal para colecionadores. Todos incluem capa e manual.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q4m6636bvptj2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q4m6636bvptj2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/37a1grozsda61-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 21,
+          "statedCount": null,
           "soldSignal": false,
-          "exclusionSignal": false,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "problemas"
+          ]
         },
         "visualEvidence": [
           {
-            "type": "console",
-            "label": "Super Nintendo Entertainment System Classic Mini",
-            "platform": "SNES",
-            "edition": "Classic Mini",
+            "type": "item-count",
+            "label": "3 Sega Dreamcast games",
+            "platform": "Dreamcast",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sega GT",
+            "platform": "Dreamcast",
+            "edition": null,
             "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
@@ -1076,10 +894,10 @@
             "packagingOnly": false
           },
           {
-            "type": "accessory",
-            "label": "Super Nintendo Classic Mini Controller",
-            "platform": "SNES",
-            "edition": "Classic Mini",
+            "type": "game",
+            "label": "UEFA Dream Soccer",
+            "platform": "Dreamcast",
+            "edition": null,
             "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
@@ -1091,58 +909,13 @@
             "packagingOnly": false
           },
           {
-            "type": "accessory",
-            "label": "Super Nintendo Classic Mini Controller",
-            "platform": "SNES",
-            "edition": "Classic Mini",
+            "type": "game",
+            "label": "Snow Surfers",
+            "platform": "Dreamcast",
+            "edition": null,
             "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "console",
-            "label": "Super Nintendo Entertainment System Classic Mini",
-            "platform": "SNES",
-            "edition": "Classic Mini",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Super Nintendo Classic Mini Controller",
-            "platform": "SNES",
-            "edition": "Classic Mini",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Super Nintendo Classic Mini Controller",
-            "platform": "SNES",
-            "edition": "Classic Mini",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -1160,8 +933,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos",
-          "advertisedPlatform": "SNES",
+          "advertisedTitle": "Lote Jogos Sega Dreamcast Originais - Classicos",
+          "advertisedPlatform": "Dreamcast",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1170,26 +943,48 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "SNES",
-      "identifiedTarget": "SNES",
+      "platform": "Dreamcast",
+      "identifiedTarget": "Dreamcast",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 120,
-      "matchedQueryEvidence": [],
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos retro",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Sega",
+          "query": "jogos dreamcast",
+          "overlapTerms": [
+            "dreamcast"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
       "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 120,
-      "dealScore": 90,
-      "effectivePrice": 89,
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 60,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 89,
-        "effectivePrice": 89,
+        "advertisedPrice": 60,
+        "effectivePrice": 60,
         "saleMode": "advertised",
         "note": null
       },
@@ -1197,20 +992,12 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes"
-        },
-        {
           "label": "Bundle",
-          "query": "consola nintendo jogos"
+          "query": "lote jogos retro"
         },
         {
-          "label": "NES",
-          "query": "jogos nes"
-        },
-        {
-          "label": "SNES",
-          "query": "jogos snes"
+          "label": "Sega",
+          "query": "jogos dreamcast"
         }
       ],
       "verdict": "REVIEW",
@@ -1222,10 +1009,10 @@
       "descriptionEvidence": {
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
-        "functionalStatus": "functional",
-        "headlinePriceEur": 89,
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 60,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 89,
+        "effectivePriceEur": 60,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1235,17 +1022,283 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-02T20:24:45.494Z",
-        "detailSelectedAt": "2026-12-02T23:30:27.321Z",
-        "detailFetchedAt": "2026-12-02T23:31:43.586Z",
+        "firstDirectObservedAt": "2026-11-30T17:24:22.460Z",
+        "detailSelectedAt": "2026-12-01T05:32:09.161Z",
+        "detailFetchedAt": "2026-12-03T02:30:15.252Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
+        "detailDeferredRunsBeforeSelection": 2
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJKhl4",
+      "url": "https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-nintendo-switch-completo-com-caixa-IDJKhl4.html",
+      "title": "Zelda Breath of the Wild - Nintendo Switch, completo com caixa",
+      "description": "Jogo The Legend of Zelda: Breath of the Wild para Nintendo Switch, em muito bom estado e a funcionar. - Completo: caixa original, cartucho e folheto - Versão física (cartucho) Recolha em mão na zona de Oeiras. Preço negociável.",
+      "price": 40,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/4j4kxumkgaek1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4j4kxumkgaek1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nq9p334w30m31-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4j4kxumkgaek1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T02:30:00.080Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Zelda Breath of the Wild - Nintendo Switch, completo com caixa",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 40,
+        "currency": "EUR",
+        "description": "Jogo The Legend of Zelda: Breath of the Wild para Nintendo Switch, em muito bom estado e a funcionar. - Completo: caixa original, cartucho e folheto - Versão física (cartucho) Recolha em mão na zona de Oeiras. Preço negociável.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4j4kxumkgaek1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nq9p334w30m31-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4j4kxumkgaek1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Zelda Breath of the Wild - Nintendo Switch, completo com caixa",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 40,
+      "effectivePrice": 40,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 40,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 40,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-01T23:24:41.436Z",
+        "detailSelectedAt": "2026-12-01T23:31:23.831Z",
+        "detailFetchedAt": "2026-12-03T02:30:00.080Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJKhjl",
+      "url": "https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-nintendo-switch-completo-com-caixa-IDJKhjl.html",
+      "title": "Zelda Tears of the Kingdom - Nintendo Switch, completo com caixa",
+      "description": "Jogo The Legend of Zelda: Tears of the Kingdom para Nintendo Switch, em muito bom estado e a funcionar. - Completo: caixa original e cartucho - Versão física (cartucho) Recolha em mão na zona de Oeiras. Preço negociável.",
+      "price": 42,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/o1k3p3ldrxrs3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/o1k3p3ldrxrs3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n37tvxd2nhp2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/o1k3p3ldrxrs3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T02:29:58.915Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Zelda Tears of the Kingdom - Nintendo Switch, completo com caixa",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 42,
+        "currency": "EUR",
+        "description": "Jogo The Legend of Zelda: Tears of the Kingdom para Nintendo Switch, em muito bom estado e a funcionar. - Completo: caixa original e cartucho - Versão física (cartucho) Recolha em mão na zona de Oeiras. Preço negociável.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/o1k3p3ldrxrs3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n37tvxd2nhp2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/o1k3p3ldrxrs3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Zelda Tears of the Kingdom - Nintendo Switch, completo com caixa",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 40,
+      "effectivePrice": 42,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 42,
+        "effectivePrice": 42,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 42,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 42,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-01T23:24:41.436Z",
+        "detailSelectedAt": "2026-12-01T23:31:23.831Z",
+        "detailFetchedAt": "2026-12-03T02:29:58.915Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
       }
     }
   ],
-  "generationId": "0892883a-00fb-4f19-a84f-e8b948c1539e"
+  "generationId": "63285e22-bdb0-4632-9db8-9895138d7a11"
 }
