@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T11:23:50.133Z",
-    "sourceReviewGeneratedAt": "2026-12-03T11:23:02.508Z",
-    "sourceCandidatesGeneratedAt": "2026-12-03T11:21:31.723Z",
+    "generatedAt": "2026-12-03T12:24:06.898Z",
+    "sourceReviewGeneratedAt": "2026-12-03T12:23:13.144Z",
+    "sourceCandidatesGeneratedAt": "2026-12-03T12:21:41.159Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 74,
-    "visualInputCount": 75,
+    "freshCandidateInputCount": 113,
+    "visualInputCount": 114,
     "enabled": true,
-    "eligibleCount": 75,
+    "eligibleCount": 114,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 5,
-      "gamecube": 7,
-      "ps1-ps2": 61,
-      "bundle": 2,
-      "other": 0
+      "zelda-nes": 1,
+      "zelda-other": 21,
+      "gamecube": 0,
+      "ps1-ps2": 83,
+      "bundle": 5,
+      "other": 4
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 3,
+      "zelda-nes": 1,
+      "zelda-other": 3,
+      "gamecube": 0,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 4,
-      "gamecube": 6,
-      "ps1-ps2": 58,
-      "bundle": 1,
-      "other": 0
+      "zelda-other": 18,
+      "gamecube": 0,
+      "ps1-ps2": 82,
+      "bundle": 4,
+      "other": 4
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 69,
+    "deferredByBudget": 108,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 3,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "primaryTransientRetries": 2,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,25 +75,25 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11069634803",
-      "title": "Pack Castlevania Legends y Belmont's Revenge Game Boy",
+      "listingId": "11038261928",
+      "title": "Lote mandos PS1 y Sega para piezas",
       "price": "20.00",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11069634803-pack-castlevania-legends-y-belmonts-revenge-game-boy",
+      "platform": "Mega Drive",
+      "url": "https://www.vinted.pt/items/11038261928-lote-mandos-ps1-y-sega-para-piezas",
       "components": [
         {
-          "label": "Castlevania II: Belmont's Revenge",
-          "type": "game",
-          "platform": "Game Boy",
+          "label": "Sega Mega Drive Control Pad",
+          "type": "accessory",
+          "platform": "Mega Drive",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,11 +101,23 @@
           ]
         },
         {
-          "label": "Castlevania Legends",
-          "type": "game",
-          "platform": "Game Boy",
+          "label": "Sony PlayStation Controller",
+          "type": "accessory",
+          "platform": "PS1",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sony PlayStation DualShock Controller",
+          "type": "accessory",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -119,8 +131,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Castlevania II: Belmont's Revenge",
-            "platform": "Game Boy",
+            "title": "Sega Mega Drive Control Pad",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -133,8 +145,22 @@
             ]
           },
           {
-            "title": "Castlevania Legends",
-            "platform": "Game Boy",
+            "title": "Sony PlayStation Controller",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sony PlayStation DualShock Controller",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -147,7 +173,7 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -156,11 +182,11 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 20,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10,
+          "bundleUnitPrice": 6.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
+          "identifiedValueDensity": 0.15
         },
         "evidence": {
           "positive": {
@@ -176,230 +202,29 @@
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e7aff7dbe95a3c5d7ef9e4e08e36043df783bf590b45ce7a098f7e6fed970253"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11069443969",
-      "title": "Lot Rayman ps1",
-      "price": "30.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11069443969-lot-rayman-ps1",
-      "components": [
-        {
-          "label": "Rayman",
-          "type": "game",
-          "platform": "PS1",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Rayman Rush",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Rayman",
-            "platform": "PS1",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Rayman Rush",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b1b9212da5109836f2a3f3edf4eb61f424435ba170c022b3e153d07589d7e40c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11069468143",
-      "title": "Lot ps2 fat et ps2 slim",
-      "price": "50.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11069468143-lot-ps2-fat-et-ps2-slim",
-      "components": [
-        {
-          "label": "PlayStation 2 Fat",
-          "type": "console",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PlayStation 2 Slim",
-          "type": "console",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "PlayStation 2 Fat",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PlayStation 2 Slim",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 50,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
       "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
+        "platform": "Mega Drive",
+        "category": "mega-drive",
+        "label": "Mega Drive",
         "source": "visual"
       },
-      "visualInputFingerprint": "29e3c9311a5ef2752ea33c3f18727d3c43423aeb74cc592863853b256a6d3e38"
+      "visualInputFingerprint": "e3ff64fdd3a4a3e88f420f574c6efc096497826ef2c8e4a04a62245027d78cd3"
     },
     {
       "source": "vinted",
-      "listingId": "11069472486",
-      "title": "Lote de juegos de Playstation (PS1)",
-      "price": "315.00",
+      "listingId": "11062175644",
+      "title": "Lote 3 Consolas Sony PS One + 1 cable alimentación",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11069472486-lote-de-juegos-de-playstation-ps1",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11062175644-lote-3-consolas-sony-ps-one-1-cable-alimentacion",
       "components": [
         {
-          "label": "Battle Arena Toshinden 2",
-          "type": "game",
-          "platform": "PS1",
+          "label": "PSone Power Supply",
+          "type": "accessory",
+          "platform": "PlayStation",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -407,12 +232,12 @@
           ]
         },
         {
-          "label": "Star Gladiator Episode 1: Final Crusade",
-          "type": "game",
-          "platform": "PS1",
+          "label": "Sony PSone Console",
+          "type": "console",
+          "platform": "PlayStation",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -425,8 +250,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Battle Arena Toshinden 2",
-            "platform": "PS1",
+            "title": "PSone Power Supply",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -439,14 +264,14 @@
             ]
           },
           {
-            "title": "Star Gladiator Episode 1: Final Crusade",
-            "platform": "PS1",
+            "title": "Sony PSone Console",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -460,13 +285,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 315,
+        "effectiveListingPrice": 70,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 157.5,
+          "bundleUnitPrice": 35,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0063
+          "identifiedValueDensity": 0.0286
         },
         "evidence": {
           "positive": {
@@ -475,7 +300,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 315,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -483,85 +308,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f65a99af02e6b994e269643063b6f64356c39b38c0b054286c0d1a424a78a90b"
-    },
-    {
-      "source": "vinted",
-      "listingId": "10520145688",
-      "title": "Jeu Mario Party 5 (Complet avec Fourreau Cartonné) - Nintendo GameCube",
-      "price": "11.99",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/10520145688",
-      "components": [
-        {
-          "label": "Mario Party 5",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Mario Party 5",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 11.99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 11.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0834
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 11.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8940ba46b2e01aebc23c265053cdfe15d5770397a00316bf6efb6fe0791fb9d6"
+      "visualInputFingerprint": "6e1f41ba22fffbde4189571ab2ce37e7875a77eedc1404292f4725397a5eff8a"
     }
   ]
 }
