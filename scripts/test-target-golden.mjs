@@ -1,0 +1,150 @@
+// Golden target test (#19): every frozen public listing goes through the target-aware
+// stages (Vinted triage and review queue, OLX target identification, deal type, quality
+// filter) and the result must stay exactly the same while target rules are refactored.
+//
+// When a change is MEANT to alter results (e.g. retiring the Magic target), refresh with:
+//   UPDATE_TARGET_GOLDEN=1 node scripts/test-target-golden.mjs
+// and review the diff of test/fixtures/target-golden-expected.json in the PR.
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { classify } from './triage.mjs';
+import { preDetailRejectReason, reviewPriority } from './vinted-review-queue.mjs';
+import { correctVintedCandidatePlatformFromTitle, resolveVintedPlatformEvidence } from './vinted-platform-evidence.mjs';
+import { inferFreshPlatform } from './fresh-listings.mjs';
+import { dealType, inferPlatform, productTargetPriority, queryIdentityEvidence, shouldReject } from './search-olx.mjs';
+import { identifyOlxTarget, qualityRejectReason, refineOlxItem } from './olx-quality-filter.mjs';
+import { inferOlxTargetFromText } from './olx-discovery-evidence.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const LISTINGS = path.join(ROOT, 'test/fixtures/target-golden-listings.json');
+const EXPECTED = path.join(ROOT, 'test/fixtures/target-golden-expected.json');
+
+function attempt(fn) {
+  try {
+    const value = fn();
+    return value === undefined ? null : value;
+  } catch (error) {
+    return { error: String(error?.message ?? error) };
+  }
+}
+
+function triageView(candidate) {
+  if (!candidate) return null;
+  const { triage } = candidate;
+  return {
+    category: triage.category ?? null,
+    label: triage.label ?? null,
+    platform: triage.platform ?? null,
+    score: triage.score ?? null,
+    isBundle: triage.isBundle ?? null,
+    isConsoleLead: triage.isConsoleLead ?? null,
+    confidence: triage.confidence ?? null,
+    reasons: triage.reasons ?? [],
+    warnings: triage.warnings ?? []
+  };
+}
+
+function vintedResult(item, index) {
+  const candidate = attempt(() => classify(item, index));
+  const valid = candidate && !candidate.error ? candidate : null;
+  const corrected = valid ? attempt(() => correctVintedCandidatePlatformFromTitle(structuredClone(valid))) : null;
+  return {
+    triage: candidate?.error ? candidate : triageView(valid),
+    preDetailReject: valid ? attempt(() => preDetailRejectReason(valid)) : null,
+    reviewPriority: valid ? attempt(() => reviewPriority(valid)) : null,
+    correctedPlatform: corrected && !corrected.error ? corrected?.triage?.platform ?? null : corrected,
+    platformEvidence: (() => {
+      const evidence = attempt(() => resolveVintedPlatformEvidence(item.title));
+      if (!evidence || evidence.error) return evidence;
+      return {
+        platform: evidence.def?.platform ?? null,
+        ambiguous: evidence.ambiguous ?? null,
+        matches: (evidence.matches ?? []).map((match) => [match.def?.platform ?? null, match.strength ?? null, match.text ?? null])
+      };
+    })(),
+    freshPlatform: attempt(() => inferFreshPlatform(item.title, valid?.triage?.platform ?? null))
+  };
+}
+
+function olxResult(item, index) {
+  const platform = attempt(() => inferPlatform(item));
+  const safePlatform = platform && typeof platform === 'object' ? null : platform;
+  const type = attempt(() => dealType(item, safePlatform));
+  const safeType = type && typeof type === 'object' ? null : type;
+  const identity = attempt(() => identifyOlxTarget(item, inferOlxTargetFromText));
+  const evidence = attempt(() => queryIdentityEvidence(item.searchMatches, item.title, identity?.identifiedTarget));
+  const refined = attempt(() => refineOlxItem({ ...item, platform: safePlatform, dealType: safeType, dealScore: 100 }));
+  const vintedStyle = { ...item, searchMatches: item.searchMatches.map((match) => match.label).filter(Boolean) };
+  return {
+    platform,
+    dealType: type,
+    reject: attempt(() => shouldReject(item, safePlatform)),
+    identity,
+    textTarget: attempt(() => inferOlxTargetFromText(`${item.title} ${item.description}`)),
+    targetPriority: attempt(() => productTargetPriority({
+      ...(identity && !identity.error ? identity : {}),
+      dealType: safeType,
+      title: item.title
+    }, Array.isArray(evidence) ? evidence : [])),
+    qualityReject: attempt(() => qualityRejectReason({ ...item, platform: safePlatform, dealType: safeType })),
+    refined: refined && !refined.error
+      ? { verdict: refined.verdict ?? null, dealType: refined.dealType ?? null, dealScore: refined.dealScore ?? null, rejectReasons: refined.rejectReasons ?? [] }
+      : refined,
+    vintedTriage: triageView((() => { const c = attempt(() => classify(vintedStyle, index)); return c && !c.error ? c : null; })())
+  };
+}
+
+const listings = JSON.parse(await fs.readFile(LISTINGS, 'utf8'));
+const actual = {
+  vinted: Object.fromEntries(listings.vinted.map((item, index) => [item.id, vintedResult(item, index)])),
+  olx: Object.fromEntries(listings.olx.map((item, index) => [item.id, olxResult(item, index)]))
+};
+
+// Coverage: every target the refactor touches must be exercised by the fixture.
+const vintedCategories = new Set(Object.values(actual.vinted).map((r) => r.triage?.category).filter(Boolean));
+const olxCategories = new Set(Object.values(actual.olx).map((r) => r.vintedTriage?.category).filter(Boolean));
+const olxTargets = new Set(Object.values(actual.olx).map((r) => r.platform).filter((p) => typeof p === 'string'));
+const olxDealTypes = new Set(Object.values(actual.olx).map((r) => r.dealType).filter((p) => typeof p === 'string'));
+const allCategories = new Set([...vintedCategories, ...olxCategories]);
+for (const category of ['bundle', 'console-lead', 'magic-bulk', 'zelda-nes']) {
+  assert.ok(allCategories.has(category), `golden fixture must cover triage category ${category}`);
+}
+for (const target of ['Magic Bulk', 'Zelda NES', 'GameCube', 'Mega Drive']) {
+  assert.ok(olxTargets.has(target), `golden fixture must cover OLX target ${target}`);
+}
+for (const type of ['Single', 'Bundle', 'Console lead', 'Magic bulk']) {
+  assert.ok(olxDealTypes.has(type), `golden fixture must cover OLX deal type ${type}`);
+}
+
+// One listing per line keeps the file small and makes PR diffs show exactly which listing changed.
+const serialized = '{\n' + ['vinted', 'olx'].map((source) => `${JSON.stringify(source)}: {\n`
+  + Object.entries(actual[source]).map(([id, result]) => `${JSON.stringify(id)}: ${JSON.stringify(result)}`).join(',\n')
+  + '\n}').join(',\n') + '\n}\n';
+if (process.env.UPDATE_TARGET_GOLDEN === '1') {
+  await fs.writeFile(EXPECTED, serialized);
+  console.log(`Golden target results written: ${listings.vinted.length} Vinted + ${listings.olx.length} OLX listings.`);
+  console.log('Triage categories:', [...allCategories].sort().join(', '));
+  console.log('OLX targets:', [...olxTargets].sort().join(', '));
+  process.exit(0);
+}
+
+const expected = JSON.parse(await fs.readFile(EXPECTED, 'utf8'));
+const comparable = JSON.parse(serialized);
+const diffs = [];
+for (const source of ['vinted', 'olx']) {
+  const ids = new Set([...Object.keys(expected[source] ?? {}), ...Object.keys(actual[source])]);
+  for (const id of ids) {
+    try {
+      assert.deepStrictEqual(comparable[source][id], expected[source]?.[id]);
+    } catch {
+      diffs.push({ source, id, expected: expected[source]?.[id] ?? null, actual: comparable[source][id] ?? null });
+    }
+  }
+}
+if (diffs.length) {
+  for (const diff of diffs.slice(0, 10)) console.error(JSON.stringify(diff, null, 1));
+  assert.fail(`${diffs.length} listing(s) changed target results. If intended, refresh with UPDATE_TARGET_GOLDEN=1 and explain the diff in the PR.`);
+}
+console.log(`Golden target test: ${listings.vinted.length} Vinted + ${listings.olx.length} OLX listings unchanged.`);

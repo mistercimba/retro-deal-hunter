@@ -453,18 +453,20 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Catálogo físico PS1/PS2 PAL (#448)
+### Refactor de alvos de pesquisa (#19) — PR 1: registo de alvos e triage
 
-**Priority:** P2 — desbloquear adição e identificação de versões pedidas pelo owner  
-**State:** IMPLEMENTADO — candidato em QA/PR
+**Priority:** P2 — reduzir o acoplamento antes de retirar o Magic  
+**State:** PR 0 (teste dourado) em revisão; PR 1 a seguir
 
-#447/#449 foram integrados em c3a89bb5e619e3f058da0b18318bf17c17426ca4. #448 acrescenta um índice factual local PSX DataCenter: 6 054 entradas PAL (2 583 PS1, 3 471 PS2), pesquisa por nome/código e escolha explícita de catálogo/versão/idiomas. Não é catálogo exaustivo nem todos os títulos únicos. Campos ausentes, seriais contraditórios e fichas com outro código ficam sinalizados; sem inferir Standard/English ou importar descrições/imagens.
+Facto medido a 03/12/2026: cada alvo está escrito à mão em várias fases (Zelda em 21 ficheiros de código, Console lead em 13, Magic e Bundle em 11, Sega em 8). Plano aprovado pelo owner na Issue #19: PR 0 teste dourado; PRs 1–4 mover as regras para `scripts/targets/` sem mudar resultados; PR 5 retirar o Magic.
 
-A referência opcional physicalRelease é revalidada pelo servidor e preservada em Wishlist, snapshot de compra e cópia recebida. Grupos multidisco criam uma cópia; outra localização não satisfaz o alvo por título apenas. Registos existentes não são migrados. Pesquisa PAL não depende do IGDB nem faz pedidos ao site; IGDB e adição manual continuam disponíveis. Fonte/contrato/manutenção e limites em [PSX_PAL_CATALOG.md](retro-hub/PSX_PAL_CATALOG.md).
+**PR 0 (rede de segurança):** `scripts/test-target-golden.mjs` passa 863 anúncios Vinted e 1 405 OLX públicos e congelados (`test/fixtures/target-golden-listings.json`, só texto, sem dados do vendedor ou do owner) pelo triage, fila de revisão Vinted, plataforma Fresh, identificação de alvo OLX, tipo de negócio, rejeição, prioridade e filtro de qualidade, e compara com `test/fixtures/target-golden-expected.json`. Também falha se deixar de cobrir as categorias `bundle`, `console-lead`, `magic-bulk`, `zelda-nes` ou os alvos OLX Magic Bulk, Zelda NES, GameCube e Mega Drive. `triage.mjs` passou a exportar `classify`/`triageItems` e só corre como script quando é o ponto de entrada; o resultado como script ficou idêntico (`candidates.json`/`.md` comparados sobre os mesmos dados).
 
-Concluir os checks aplicáveis e a Preview do head exato, rever QA desktop/mobile e integrar pela autorização permanente. Depois retomar R5 #443 pelo inventário já registado, preparando transporte, writer único e migração/reverse-export com paridade offline; ativação de produção e credencial/importação real conservam aprovação específica. O catálogo não ativa feedback em produção. R4 #427 mantém os seus limites de observação. Enriquecimento PSX de fichas/scans/capas em massa está fora desta entrega.
+**Hipótese ainda por provar:** a amostra cobre todos os ramos específicos de cada alvo. Se um PR do refactor mexer num ramo sem caso no fixture, acrescentar anúncios ao fixture nesse PR antes de mover a regra.
 
-Pré-voo em 2026-11-04: main c3a89bb5e619e3f058da0b18318bf17c17426ca4, sem PRs abertos nem workflows em curso/fila; Issues #448/#443/#427/#417/#324. O owner respondeu «avança então» à integração PSX proposta.
+**Seguinte:** PR 1 cria `scripts/targets/` e move as regras do `triage.mjs`, com teste dourado sem diferenças. Mudar resultados só é permitido no PR 5, com `UPDATE_TARGET_GOLDEN=1` e o diff explicado.
+
+A ação anterior (catálogo PSX #448 e R5 #443) foi concluída no repositório privado da Collection; as Issues estão fechadas.
 
 # ACTION QUEUE
 

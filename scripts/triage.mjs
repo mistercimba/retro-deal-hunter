@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { atomicWriteJson, atomicWriteText } from './atomic-write.mjs';
 import { normalizeFeedbackState } from './feedback-state.mjs';
 import { partitionByFeedback } from './feedback-integration.mjs';
@@ -167,7 +168,7 @@ function cheapConsoleLead(item, title, explicit) {
   return threshold != null && numericPrice(item) <= threshold;
 }
 
-function classify(item, index) {
+export function classify(item, index) {
   const title = normalize(item.title);
   const reasons = [];
   const warnings = [];
@@ -329,7 +330,7 @@ function classify(item, index) {
   };
 }
 
-function triageItems(items) {
+export function triageItems(items) {
   return items
     .map((item, index) => classify(item, index))
     .filter(Boolean)
@@ -415,27 +416,30 @@ function buildNewReport(meta, newCandidates) {
   return lines.join('\n');
 }
 
-const latest = JSON.parse(await fs.readFile(LATEST_PATH, 'utf8'));
-const newest = JSON.parse(await fs.readFile(NEW_PATH, 'utf8'));
-const feedback = normalizeFeedbackState(JSON.parse(await fs.readFile(FEEDBACK_PATH, 'utf8')));
-const latestFeedback = partitionByFeedback(Array.isArray(latest.items) ? latest.items : [], feedback, 'vinted');
-const newestFeedback = partitionByFeedback(Array.isArray(newest.items) ? newest.items : [], feedback, 'vinted');
-const candidates = triageItems(latestFeedback.allowed);
-const newCandidates = triageItems(newestFeedback.allowed);
+// Run only as a script, so the golden target test (#19) can import classify().
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
+  const latest = JSON.parse(await fs.readFile(LATEST_PATH, 'utf8'));
+  const newest = JSON.parse(await fs.readFile(NEW_PATH, 'utf8'));
+  const feedback = normalizeFeedbackState(JSON.parse(await fs.readFile(FEEDBACK_PATH, 'utf8')));
+  const latestFeedback = partitionByFeedback(Array.isArray(latest.items) ? latest.items : [], feedback, 'vinted');
+  const newestFeedback = partitionByFeedback(Array.isArray(newest.items) ? newest.items : [], feedback, 'vinted');
+  const candidates = triageItems(latestFeedback.allowed);
+  const newCandidates = triageItems(newestFeedback.allowed);
 
-const meta = {
-  ...latest.meta,
-  triagedAt: new Date().toISOString(),
-  candidateCount: candidates.length,
-  newCandidateCount: newCandidates.length,
-  feedbackSuppressedCount: latestFeedback.suppressed.length
-};
+  const meta = {
+    ...latest.meta,
+    triagedAt: new Date().toISOString(),
+    candidateCount: candidates.length,
+    newCandidateCount: newCandidates.length,
+    feedbackSuppressedCount: latestFeedback.suppressed.length
+  };
 
-await Promise.all([
-  atomicWriteJson(CANDIDATES_PATH, { meta, items: candidates }),
-  atomicWriteJson(NEW_CANDIDATES_PATH, { meta, items: newCandidates }),
-  atomicWriteText(REPORT_PATH, buildReport(meta, candidates)),
-  atomicWriteText(NEW_REPORT_PATH, buildNewReport(meta, newCandidates))
-]);
+  await Promise.all([
+    atomicWriteJson(CANDIDATES_PATH, { meta, items: candidates }),
+    atomicWriteJson(NEW_CANDIDATES_PATH, { meta, items: newCandidates }),
+    atomicWriteText(REPORT_PATH, buildReport(meta, candidates)),
+    atomicWriteText(NEW_REPORT_PATH, buildNewReport(meta, newCandidates))
+  ]);
 
-console.log(`Triage: ${candidates.length} plausible candidates across all supported platforms; ${newCandidates.length} new.`);
+  console.log(`Triage: ${candidates.length} plausible candidates across all supported platforms; ${newCandidates.length} new.`);
+}
