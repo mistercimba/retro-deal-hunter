@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-03T22:23:48.368Z
+Generated: 2026-12-03T23:23:42.710Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 5; selected 5; deferred 0
+Queue selection: eligible 7; selected 7; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -462,8 +462,8 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 5
-- **selected_total:** 5
+- **eligible_total:** 7
+- **selected_total:** 7
 - **deferred_total:** 0
 - **fresh_unattempted_total:** 3
 - **fresh_unattempted_selected:** 3
@@ -480,20 +480,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 2
+- **bundle_deferred:** 3
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 1
+- **eligible_retry_state_partial_bundle:** 4
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 2
-- **retry_selected_share:** 0.4
+- **retry_selected_total:** 4
+- **retry_selected_share:** 0.5714
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 4 | 0 | 0 | 0 | 0 |
-| queue_to_first_valuation_attempt | 5 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 7 | 0 | 0 | 0 | 0 |
+| queue_to_first_valuation_attempt | 7 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 80 | 5.01 | 12.17 | 42.22 | 144.23 |
 | discovery_to_shortlist_watch_or_better | 14 | 6.19 | 24.2 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 639 | 6.12 | 24.53 | 75.04 | 1439.92 |
