@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-03T17:22:39.366Z
+Generated: 2026-12-03T18:22:38.934Z
 Detail provider: direct-browser
-New candidates received: 102
+New candidates received: 131
 Carried from previous queue: 299
-Review queue considered: 401
-Uncached candidates before retention: 401
+Review queue considered: 430
+Uncached candidates before retention: 430
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 101 (0 stale + 101 over capacity)
+Evicted by queue retention: 130 (0 stale + 130 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,14 +22,14 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Libretto - manuale Zelda 2 The adventure of Link nes | 12.00 EUR | — | NES confirmed | Libretto - manuale Zelda 2 The adventure of Link nes - Manuale / libretto di Zelda 2 The adventure of Link NES Condizioni come da foto, manca la copertina e l’ultima pagine. Lingua: inglese Stato acc… | — | [Open on Vinted](https://www.vinted.pt/items/10791635800-libretto-manuale-zelda-2-the-adventure-of-link-nes) |
+| Zelda GameCube | Jeux collection  Zelda game cube | 90.00 EUR | — | GameCube explicit/inferred in search listing | Jeux collection Zelda game cube - Je vends des jeux The Legend of Zelda sur GameCube, parfait pour les fans de la saga et les collectionneurs Ils sont en très bon état, complets, fournis avec leurs n… | — | [Open on Vinted](https://www.vinted.pt/items/10952228068-jeux-collection-zelda-game-cube) |
 
 ## Deferred
 
 - The legend of Zelda collection 7 jeux en 1 Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 3 juegos Zelda Oracle Ages Seasons Link's Awakening DX Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - Fourreau Pack Game Boy Zelda Tetris (non officiel) — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeux collection Zelda game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube - StarFox, Super Smash Bros Melee et Zelda Wind Waker Complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot game Boy advance + zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Fourreau Pack Game Boy Zelda Tetris - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
@@ -210,6 +210,7 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES console — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes 🚫vintedGo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II the adventure of Link NES palmattel con scatola — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +324,4 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GBA Zelda The Minish Cap — remains in bounded persistent queue; detail budget exhausted for this run
 - zelda game boy advance cartouche seule version pal the minishcap — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Game Boy Advance SP Zelda Edition — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 2 jeux ps2 Jak and daxter + jak 2 renegade — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda the windwaker gamecube — remains in bounded persistent queue; detail budget exhausted for this run
