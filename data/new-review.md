@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-03T09:22:34.040Z
+Generated: 2026-12-03T10:23:03.571Z
 Detail provider: direct-browser
-New candidates received: 99
+New candidates received: 152
 Carried from previous queue: 299
-Review queue considered: 398
-Uncached candidates before retention: 398
+Review queue considered: 451
+Uncached candidates before retention: 450
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 98 (0 stale + 98 over capacity)
+Evicted by queue retention: 150 (0 stale + 150 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBC | Lote Zelda Oracle of Ages + Oracle of Seasons - GBC | 82.00 EUR | — | GBC confirmed | Lote Zelda Oracle of Ages + Oracle of Seasons - GBC - Lote de The Legend of Zelda Oracle of Ages y The Legend of Zelda Oracle of Seasons para Game Boy Color (compatibles con Game Boy Advance / GBA). … | — | [Open on Vinted](https://www.vinted.pt/items/10648622732-lote-zelda-oracle-of-ages-oracle-of-seasons-gbc) |
+| Zelda NES | Zelda II: The Adventure of Link NES Game Case (Read Description!) | 7.50 EUR | — | NES confirmed | Zelda II: The Adventure of Link NES Game Case (Read Description!) - Universal game case with high quality printed cover of Zelda II: The Adventure of Link on photopaper. Message me for case with cove… | — | [Open on Vinted](https://www.vinted.pt/items/10963415631-zelda-ii-the-adventure-of-link-nes-game-case-read-description) |
 
 ## Deferred
 
@@ -30,7 +30,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 6 livrets nintendo vintage – zelda, castlevania, mario, game boy — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II: The Adventure of Link NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GameCube : Zelda Ocarina of Time, Mario Kart Double Dash, Tales of Symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto - manuale Zelda 2 The adventure of Link nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,8 @@ Terminal detail failures evicted: 0
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
 - Flashcard R4 Ds Dsi 2Ds 3Ds con tutti i giochi Pokémon dal Gb al Ds Super Mario e Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Flashcard R4 Ds Dsi 2Ds 3Ds con tutti i giochi Pokémon dal Gb al Ds Super Mario e Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda: The Minish Cap - Gioco originale Nintendo Game Boy Advance (Da testare) — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Trax Nintendo Game Boy GB FAH Boîte Seule avec Notice / Box Only — Obvious non-game/accessory/packaging listing
