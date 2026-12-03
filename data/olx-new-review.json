@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T11:25:05.073Z",
+    "generatedAt": "2026-12-03T17:25:03.341Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,31 +16,38 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83161,
-      "rotationOffset": 19,
+      "rotationSlot": 83162,
+      "rotationOffset": 38,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 223,
+    "feedbackSuppressedCount": 214,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 149,
-      "terminal-card:per-item-catalogue": 7,
-      "terminal-card:standalone-accessory": 65,
-      "terminal-card:wanted-only": 2
+      "terminal-card:unsupported-platform": 118,
+      "terminal-card:per-item-catalogue": 5,
+      "terminal-card:standalone-accessory": 87,
+      "terminal-card:wanted-only": 4
     },
-    "directLinksFound": 1550,
-    "candidates": 2,
-    "eligible": 55,
-    "newCandidates": 2,
+    "directLinksFound": 1453,
+    "candidates": 3,
+    "eligible": 58,
+    "newCandidates": 3,
     "detailAttempts": 90,
-    "detailSuccesses": 90,
-    "detailFailures": 0,
-    "detailDeferred": 18410,
-    "reviewQueueRemaining": 18410,
-    "detailFailureDetails": [],
+    "detailSuccesses": 89,
+    "detailFailures": 1,
+    "detailDeferred": 18476,
+    "reviewQueueRemaining": 18476,
+    "detailFailureDetails": [
+      {
+        "id": "IDJKddK",
+        "status": 410,
+        "retryable": false,
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-switch-2-mario-3d-world-nsmb-u-deluxe-IDJKddK.html"
+      }
+    ],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -75,7 +82,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -85,8 +92,8 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
-          "seenStreak": 0,
+          "uniqueIds": 83,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -96,8 +103,8 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
-          "seenStreak": 1,
+          "uniqueIds": 82,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -140,8 +147,8 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
-          "seenStreak": 0,
+          "uniqueIds": 80,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -152,7 +159,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -162,8 +169,8 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 89,
-          "seenStreak": 1,
+          "uniqueIds": 87,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -194,12 +201,12 @@
           "label": "Bundle",
           "query": "lote nintendo 64",
           "pageCap": 4,
-          "pagesFetched": 1,
-          "uniqueIds": 39,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -229,7 +236,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -257,107 +264,162 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "consola sega",
+          "label": "Wii U",
+          "query": "jogos wii u",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 49,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 81,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos mega drive",
+          "label": "Console Lead",
+          "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 2,
+          "uniqueIds": 85,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 88,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos master system",
+          "label": "Console Lead",
+          "query": "consola gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 37,
+          "uniqueIds": 39,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
         },
         {
-          "label": "Sega",
-          "query": "jogos mega cd",
+          "label": "Console Lead",
+          "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos sega saturn",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos dreamcast",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 81,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos ps1",
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 96,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos playstation 1",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 98,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Console Lead",
+          "query": "game boy consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "NES",
-          "query": "jogos nes",
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -367,41 +429,30 @@
           "truncated": true
         },
         {
-          "label": "SNES",
-          "query": "jogos snes",
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 2,
+          "uniqueIds": 40,
+          "seenStreak": 5,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "N64",
-          "query": "jogos nintendo 64",
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 43,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBC",
-          "query": "jogos game boy color",
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -411,56 +462,12 @@
           "truncated": true
         },
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
+          "label": "GameCube",
+          "query": "jogos gamecube",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
           "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 43,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 42,
-          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,48 +476,48 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 121,
-      "attemptedListings": 5,
+      "queuedForVisual": 111,
+      "attemptedListings": 7,
       "completedThisRun": 65,
-      "cacheHitsThisRun": 60,
+      "cacheHitsThisRun": 58,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 56,
+      "deferredThisRun": 46,
       "noImagesThisRun": 0,
-      "imagesSelected": 26,
+      "imagesSelected": 40,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 59353,
+      "elapsedMs": 60259,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 5,
-        "primaryTransientRetries": 2,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
+        "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
-        "transientRetries": 2,
+        "transientRetries": 0,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 109,
-        "deferred": 56
+        "completed": 106,
+        "deferred": 46
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
+    "qualityRefresh": 2,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,31 +526,39 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDz8KFX",
-      "url": "https://www.olx.pt/d/anuncio/pack-jogos-sega-megadrive-2-IDz8KFX.html",
-      "title": "Pack Jogos Sega MegaDrive 2",
-      "description": "Vendo pack de jogos para Sega MegaDrive 2 Jogos disponíveis ainda Ballz - sem caixa sem manual Tudo em excelente estado de conservação, entre em contacto para esclarecer qualquer duvida. Posso enviar à cobrança.",
-      "price": 5,
+      "id": "IDCRwlF",
+      "url": "https://www.olx.pt/d/anuncio/2-jogos-playstation-2-IDCRwlF.html",
+      "title": "2 Jogos PlayStation 2",
+      "description": "2Jogos PlayStation 2 Bom estado 2 jogos: 1°Pes 2009 6.00 euros 1°Fifa 12 6.00 euros Bom estado Ver outros anuncios",
+      "price": 10,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/6e1odwu90pex-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/htpqcaq0f5nv3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/6e1odwu90pex-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/6e1odwu90pex-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/htpqcaq0f5nv3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nb65ru7r1hp52-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f9ekr54smgfo3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pkwp2y2d4t022-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3rd5pfg0frwv-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/htpqcaq0f5nv3-PT/image;s=1200x0;r=270"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-03T11:30:25.401Z",
+      "fetchedAt": "2026-12-03T17:32:09.569Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Pack Jogos Sega MegaDrive 2",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 5,
+        "advertisedTitle": "2 Jogos PlayStation 2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 10,
         "currency": "EUR",
-        "description": "Vendo pack de jogos para Sega MegaDrive 2 Jogos disponíveis ainda Ballz - sem caixa sem manual Tudo em excelente estado de conservação, entre em contacto para esclarecer qualquer duvida. Posso enviar à cobrança.",
+        "description": "2Jogos PlayStation 2 Bom estado 2 jogos: 1°Pes 2009 6.00 euros 1°Fifa 12 6.00 euros Bom estado Ver outros anuncios",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/6e1odwu90pex-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/6e1odwu90pex-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/htpqcaq0f5nv3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nb65ru7r1hp52-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f9ekr54smgfo3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pkwp2y2d4t022-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3rd5pfg0frwv-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/htpqcaq0f5nv3-PT/image;s=1200x0;r=270"
         ],
         "textEvidence": {
           "bundle": true,
@@ -551,20 +566,18 @@
           "materialFromPhotos": false,
           "statedCount": 2,
           "soldSignal": false,
-          "exclusionSignal": true,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
-          "exclusions": [
-            "caixa sem manual tudo em excelente estado de conservacao entre em contacto para esclarecer qualquer duvida"
-          ]
+          "exclusions": []
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "The Lawnmower Man",
-            "platform": "Mega Drive",
+            "label": "Agent Hugo Hula Holiday",
+            "platform": "PS2",
             "edition": null,
-            "region": null,
-            "confidence": 0.99,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -575,13 +588,58 @@
           },
           {
             "type": "game",
-            "label": "The Lawnmower Man",
-            "platform": "Mega Drive",
+            "label": "Os Flintstones: Bedrock Racing",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 12",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pro Evolution Soccer 2009",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "4 Jogos PlayStation 2",
+            "platform": "PS2",
             "edition": null,
             "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 4,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -598,8 +656,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack Jogos Sega MegaDrive 2",
-          "advertisedPlatform": "Mega Drive",
+          "advertisedTitle": "2 Jogos PlayStation 2",
+          "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -610,179 +668,35 @@
         },
         "conflicts": [
           {
-            "type": "excluded-item-visible",
+            "type": "text-visual-count",
             "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
+            "textCount": 2,
+            "visibleCount": 4,
+            "message": "Photos and listing text disagree on the advertised item count."
           }
         ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 120,
-      "matchedQueryEvidence": [],
-      "dealType": "Bundle",
-      "priority": 120,
-      "dealScore": 105,
-      "effectivePrice": 5,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 5,
-        "effectivePrice": 5,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 5,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 5,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-03T08:25:05.093Z",
-        "detailSelectedAt": "2026-12-03T11:30:04.582Z",
-        "detailFetchedAt": "2026-12-03T11:30:25.401Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJJTqT",
-      "url": "https://www.olx.pt/d/anuncio/jogo-consola-sony-playstation-2-ps2-lara-croft-tomb-rider-the-angel-of-darkness-IDJJTqT.html",
-      "title": "Jogo consola Sony Playstation 2 PS2 Lara Croft Tomb Rider The Angel of Darkness",
-      "description": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogo para a consola Sony Playstation 2 PS2 Lara Croft Tomb RiderThe Angel of Darkness, completo. Conforme fotos. Possibilidade de fazer negócio em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes).",
-      "price": 10,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/aerhn9sz5cw21-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/aerhn9sz5cw21-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gwz7t0ir99h91-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/61r2uilmfv1o2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ty4dly0l7s6s-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8vsvk6l21wmu1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/aerhn9sz5cw21-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-03T11:32:06.553Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jogo consola Sony Playstation 2 PS2 Lara Croft Tomb Rider The Angel of Darkness",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 10,
-        "currency": "EUR",
-        "description": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogo para a consola Sony Playstation 2 PS2 Lara Croft Tomb RiderThe Angel of Darkness, completo. Conforme fotos. Possibilidade de fazer negócio em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes).",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/aerhn9sz5cw21-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gwz7t0ir99h91-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/61r2uilmfv1o2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ty4dly0l7s6s-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8vsvk6l21wmu1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/aerhn9sz5cw21-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo consola Sony Playstation 2 PS2 Lara Croft Tomb Rider The Angel of Darkness",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
-      },
       "platform": "PS2",
       "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 75,
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "ps2 consola jogos",
+          "label": "PS1",
+          "query": "jogos playstation 1",
           "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola ps2",
-          "overlapTerms": [
-            "ps2"
+            "playstation"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 75,
-      "dealScore": 45,
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
       "effectivePrice": 10,
       "priceNote": null,
       "priceInterpretation": {
@@ -795,16 +709,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "ps2 consola jogos"
-        },
-        {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos"
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola ps2"
+          "label": "PS1",
+          "query": "jogos playstation 1"
         }
       ],
       "verdict": "REVIEW",
@@ -829,17 +735,310 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-11-28T23:24:38.466Z",
-        "detailSelectedAt": "2026-12-03T11:30:04.582Z",
-        "detailFetchedAt": "2026-12-03T11:32:06.553Z",
+        "firstDirectObservedAt": "2026-12-03T11:25:05.073Z",
+        "detailSelectedAt": "2026-12-03T17:30:40.307Z",
+        "detailFetchedAt": "2026-12-03T17:32:09.569Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 22
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJKmTX",
+      "url": "https://www.olx.pt/d/anuncio/zelda-twilight-princess-wii-completo-pal-fra-carto-vip-por-raspar-IDJKmTX.html",
+      "title": "Zelda Twilight Princess Wii completo PAL FRA; cartão VIP por raspar.",
+      "description": "The Legend of Zelda: Twilight Princess – Nintendo Wii PAL França. Completo com caixa, disco, manual, cartão VIP Nintendo e encartes. Cartão VIP Nintendo incluído e por raspar. Um dos jogos mais emblemáticos da série Zelda, com a transformação de Link em lobo e uma das atmosferas mais marcantes da saga. Estado conforme fotos: versão PAL francesa original disco incluído manual original incluído cartão VIP Nintendo incluído e por raspar manual de segurança incluído capa bem preservada caixa com ligeiros sinais de armazenamento conjunto completo Jogo não testado. Vendido como apresentado.",
+      "price": 30,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/3gvxran3aqzl3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3gvxran3aqzl3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ed3d4nurgfpd-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ej9n4hf721s7-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/sxsx86706hrj1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ce6yl1hg2bjo3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3gvxran3aqzl3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T17:32:07.180Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Zelda Twilight Princess Wii completo PAL FRA; cartão VIP por raspar.",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 30,
+        "currency": "EUR",
+        "description": "The Legend of Zelda: Twilight Princess – Nintendo Wii PAL França. Completo com caixa, disco, manual, cartão VIP Nintendo e encartes. Cartão VIP Nintendo incluído e por raspar. Um dos jogos mais emblemáticos da série Zelda, com a transformação de Link em lobo e uma das atmosferas mais marcantes da saga. Estado conforme fotos: versão PAL francesa original disco incluído manual original incluído cartão VIP Nintendo incluído e por raspar manual de segurança incluído capa bem preservada caixa com ligeiros sinais de armazenamento conjunto completo Jogo não testado. Vendido como apresentado.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3gvxran3aqzl3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ed3d4nurgfpd-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ej9n4hf721s7-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/sxsx86706hrj1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ce6yl1hg2bjo3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3gvxran3aqzl3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Twilight Princess",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Zelda Twilight Princess Wii completo PAL FRA; cartão VIP por raspar.",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 30,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 30,
+        "effectivePrice": 30,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 30,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 30,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-03T17:25:03.341Z",
+        "detailSelectedAt": "2026-12-03T17:30:40.307Z",
+        "detailFetchedAt": "2026-12-03T17:32:07.180Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJBE2n",
+      "url": "https://www.olx.pt/d/anuncio/castlevania-advance-colletion-para-nintendo-switch-IDJBE2n.html",
+      "title": "Castlevania advance colletion para Nintendo switch",
+      "description": "Castlevania advance colletion para Nintendo switch, em ótimo estado. Preço fixo! Mais jogos no meu perfil.",
+      "price": 40,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ewez90fypwlc3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ewez90fypwlc3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7750ge9i2u393-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ewez90fypwlc3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T17:32:20.887Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Castlevania advance colletion para Nintendo switch",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 40,
+        "currency": "EUR",
+        "description": "Castlevania advance colletion para Nintendo switch, em ótimo estado. Preço fixo! Mais jogos no meu perfil.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ewez90fypwlc3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7750ge9i2u393-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ewez90fypwlc3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Castlevania advance colletion para Nintendo switch",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 45,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 45,
+      "dealScore": 40,
+      "effectivePrice": 40,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 40,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 40,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-03T17:25:03.341Z",
+        "detailSelectedAt": "2026-12-03T17:30:40.307Z",
+        "detailFetchedAt": "2026-12-03T17:32:20.887Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
       }
     }
   ],
-  "generationId": "fe2a0821-870e-4dd2-901a-b495135ce945"
+  "generationId": "519d5b0a-bfd0-4718-b52a-096a8e31434c"
 }

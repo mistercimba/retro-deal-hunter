@@ -1,11 +1,12 @@
 # New OLX retro candidates
 
-Generated: 2026-12-03T11:25:05.073Z
-Candidates: 2
+Generated: 2026-12-03T17:25:03.341Z
+Candidates: 3
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed; Magic means a real bulk/collection, not tiny lots or accessories.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | Mega Drive | Pack Jogos Sega MegaDrive 2 | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/pack-jogos-sega-megadrive-2-IDz8KFX.html) |
-| Single | PS2 | Jogo consola Sony Playstation 2 PS2 Lara Croft Tomb Rider The Angel of Darkness | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-consola-sony-playstation-2-ps2-lara-croft-tomb-rider-the-angel-of-darkness-IDJJTqT.html) |
+| Bundle | PS2 | 2 Jogos PlayStation 2 | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/2-jogos-playstation-2-IDCRwlF.html) |
+| Bundle | Wii | Zelda Twilight Princess Wii completo PAL FRA; cartão VIP por raspar. | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-twilight-princess-wii-completo-pal-fra-carto-vip-por-raspar-IDJKmTX.html) |
+| Single | Switch | Castlevania advance colletion para Nintendo switch | 40,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/castlevania-advance-colletion-para-nintendo-switch-IDJBE2n.html) |
