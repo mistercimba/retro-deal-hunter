@@ -1,18 +1,18 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-03T13:48:56.148Z",
-    "catalogGeneratedAt": "2026-12-03T13:48:54.342Z",
+    "generatedAt": "2026-12-03T17:48:59.319Z",
+    "catalogGeneratedAt": "2026-12-03T17:48:57.597Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5277,
+    "currentOnlineCount": 5280,
     "trackedProductCount": 16535,
-    "eventCount": 10,
+    "eventCount": 15,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 4,
+      "RESTOCK": 9,
       "OUT_OF_STOCK": 6,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
@@ -23,49 +23,89 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "RESTOCK",
-      "key": "3DS|045496474058",
-      "at": "2026-12-03T13:48:56.148Z",
+      "type": "OUT_OF_STOCK",
+      "key": "3DS|8154030102578",
+      "at": "2026-12-03T17:48:59.319Z",
       "freshnessState": "live-confirmed",
       "platform": "3DS",
-      "boxId": "045496474058",
-      "boxName": "Disney Magical World 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496474058"
+      "boxId": "8154030102578",
+      "boxName": "Winx Salvar Alfea",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8154030102578"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "3DS|045496521127",
-      "at": "2026-12-03T13:48:56.148Z",
-      "freshnessState": "live-confirmed",
-      "platform": "3DS",
-      "boxId": "045496521127",
-      "boxName": "Tetris",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496521127"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|008888163558",
-      "at": "2026-12-03T13:48:56.148Z",
+      "key": "DS|4012927081938",
+      "at": "2026-12-03T17:48:59.319Z",
       "freshnessState": "live-confirmed",
       "platform": "DS",
-      "boxId": "008888163558",
-      "boxName": "Surf's Up",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=008888163558"
+      "boxId": "4012927081938",
+      "boxName": "Steel Horizon",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927081938"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "DS|5030917060649",
-      "at": "2026-12-03T13:48:56.148Z",
+      "key": "GBA|SNINGBAG050C",
+      "at": "2026-12-03T17:48:59.319Z",
       "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5030917060649",
-      "boxName": "Monster Jam Urban Assault",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917060649"
+      "platform": "GBA",
+      "boxId": "SNINGBAG050C",
+      "boxName": "Kirby and the Amazing Mirror, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SNINGBAG050C"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "GBC|SGBCG202C",
+      "at": "2026-12-03T17:48:59.319Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GBC",
+      "boxId": "SGBCG202C",
+      "boxName": "Legend Of Zelda, The: Oracle Of Seasons, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG202C"
     },
     {
       "type": "RESTOCK",
+      "key": "NES|013388110162C",
+      "at": "2026-12-03T17:48:59.319Z",
+      "freshnessState": "live-confirmed",
+      "platform": "NES",
+      "boxId": "013388110162C",
+      "boxName": "Duck Tales, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=013388110162C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "NES|023582051888B",
+      "at": "2026-12-03T17:48:59.319Z",
+      "freshnessState": "live-confirmed",
+      "platform": "NES",
+      "boxId": "023582051888B",
+      "boxName": "Spider-Man Return of the Sinister Six, Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=023582051888B"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "NES|0454966300895C",
+      "at": "2026-12-03T17:48:59.319Z",
+      "freshnessState": "live-confirmed",
+      "platform": "NES",
+      "boxId": "0454966300895C",
+      "boxName": "Terminator 2 Judgment Day, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=0454966300895C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS1|SPS1G119B",
+      "at": "2026-12-03T17:48:59.319Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G119B",
+      "boxName": "Crash Bandicoot 3: Warped, Platinum Ed., Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G119B"
+    },
+    {
+      "type": "OUT_OF_STOCK",
       "key": "PS1|SPS1G1275A",
-      "at": "2026-12-03T13:48:56.148Z",
+      "at": "2026-12-03T17:48:59.319Z",
       "freshnessState": "live-confirmed",
       "platform": "PS1",
       "boxId": "SPS1G1275A",
@@ -74,8 +114,38 @@
     },
     {
       "type": "RESTOCK",
+      "key": "PS1|SPS1G1468AB",
+      "at": "2026-12-03T17:48:59.319Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1468AB",
+      "boxName": "Heart of Darkness (2 Discos), Platinum Ed., + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1468AB"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|4005209121439",
+      "at": "2026-12-03T17:48:59.319Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "4005209121439",
+      "boxName": "Disney Pixar Up - Altamente",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209121439"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5026555301497",
+      "at": "2026-12-03T17:48:59.319Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5026555301497",
+      "boxName": "Celebrity Deathmatch (16)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555301497"
+    },
+    {
+      "type": "OUT_OF_STOCK",
       "key": "PS2|5030942049190",
-      "at": "2026-12-03T13:48:56.148Z",
+      "at": "2026-12-03T17:48:59.319Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
       "boxId": "5030942049190",
@@ -83,44 +153,24 @@
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
     },
     {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5060031064827",
-      "at": "2026-12-03T13:48:56.148Z",
+      "type": "RESTOCK",
+      "key": "PS2|SLEGPS2S1669B",
+      "at": "2026-12-03T17:48:59.319Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "5060031064827",
-      "boxName": "Runabout 3 - Neo Age",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060031064827"
+      "boxId": "SLEGPS2S1669B",
+      "boxName": "Silent Hill 2 Directors Cut Platinum Edition (Sem DLC), + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1669B"
     },
     {
       "type": "RESTOCK",
-      "key": "PS2|711719416357",
-      "at": "2026-12-03T13:48:56.148Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "711719416357",
-      "boxName": "Singstar: R&B (Sem Microfones)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=711719416357"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|5016488142489",
-      "at": "2026-12-03T13:48:56.148Z",
+      "key": "Switch|9120080074621",
+      "at": "2026-12-03T17:48:59.319Z",
       "freshnessState": "live-confirmed",
       "platform": "Switch",
-      "boxId": "5016488142489",
-      "boxName": "Poppy Playtime Triple Pack",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5016488142489"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|4005209153768",
-      "at": "2026-12-03T13:48:56.148Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "4005209153768",
-      "boxName": "Puss In Boots",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209153768"
+      "boxId": "9120080074621",
+      "boxName": "Darksiders Genesis",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=9120080074621"
     }
   ]
 }
