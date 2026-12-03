@@ -63,6 +63,7 @@ assert.equal(isCexScoutPublishInvalidatingPath('docs/ROADMAP.md'), false);
 assert.equal(isVintedFreshPublishInvalidatingPath('.github/workflows/vinted-search.yml'), true);
 assert.equal(isVintedFreshPublishInvalidatingPath('scripts/search-vinted.mjs'), true);
 assert.equal(isVintedFreshPublishInvalidatingPath('scripts/triage.mjs'), true);
+assert.equal(isVintedFreshPublishInvalidatingPath('scripts/targets/zelda.mjs'), true);
 assert.equal(isVintedFreshPublishInvalidatingPath('scripts/publish-fresh-listings.mjs'), true);
 assert.equal(isVintedFreshPublishInvalidatingPath('scripts/push-fresh-listings.sh'), true);
 assert.equal(isVintedFreshPublishInvalidatingPath('config/searches.json'), true);
