@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T10:24:30.959Z",
-    "sourceGeneratedAt": "2026-12-03T10:24:30.343Z",
+    "generatedAt": "2026-12-03T11:23:59.241Z",
+    "sourceGeneratedAt": "2026-12-03T11:23:58.411Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -19,14 +19,14 @@
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "47085066251",
+      "runId": "47094982912",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -177,6 +177,57 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-10-22T19:25:24.775Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11069634803",
+      "url": "https://www.vinted.pt/items/11069634803-pack-castlevania-legends-y-belmonts-revenge-game-boy",
+      "title": "Pack Castlevania Legends y Belmont's Revenge Game Boy",
+      "platform": "Game Boy",
+      "askPrice": 20,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 210,
+        "cashEur": 115,
+        "voucherEur": 142
+      },
+      "conservativeReferenceEur": 210,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.0952,
+      "absoluteSpreadEur": 190,
+      "score": 87,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 9.5% of the conservative reference (190.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11069634803",
+        "deltas": [
+          "bundle-components-changed"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-03T11:23:58.411Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -470,53 +521,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-09-27T11:37:20.841Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "olx",
-      "id": "IDJFqgu",
-      "url": "https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-switch-2-IDJFqgu.html",
-      "title": "Zelda tears of the kingdom - Switch 2",
-      "platform": "Switch",
-      "askPrice": 40,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 68,
-        "cashEur": 32,
-        "voucherEur": 40
-      },
-      "conservativeReferenceEur": 68,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.5882,
-      "absoluteSpreadEur": 28,
-      "score": 50,
-      "class": "👀 Watch",
-      "reasons": [
-        "Ask is 58.8% of the conservative reference (28.00 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: medium.",
-        "Identity confirmation: confirmed via triage+high-cex."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "olx:IDJFqgu",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-10-25T23:35:38.701Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

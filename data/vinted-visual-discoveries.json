@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T10:24:18.993Z",
-    "sourceReviewGeneratedAt": "2026-12-03T10:23:03.571Z",
-    "sourceCandidatesGeneratedAt": "2026-12-03T10:21:35.032Z",
+    "generatedAt": "2026-12-03T11:23:50.133Z",
+    "sourceReviewGeneratedAt": "2026-12-03T11:23:02.508Z",
+    "sourceCandidatesGeneratedAt": "2026-12-03T11:21:31.723Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 70,
-    "visualInputCount": 71,
+    "freshCandidateInputCount": 74,
+    "visualInputCount": 75,
     "enabled": true,
-    "eligibleCount": 71,
+    "eligibleCount": 75,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 16,
-      "ps1-ps2": 43,
-      "bundle": 10,
+      "zelda-nes": 0,
+      "zelda-other": 5,
+      "gamecube": 7,
+      "ps1-ps2": 61,
+      "bundle": 2,
       "other": 0
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 1,
       "gamecube": 1,
-      "ps1-ps2": 2,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 15,
-      "ps1-ps2": 41,
-      "bundle": 9,
+      "zelda-other": 4,
+      "gamecube": 6,
+      "ps1-ps2": 58,
+      "bundle": 1,
       "other": 0
     },
-    "completedCount": 4,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 65,
+    "deferredByBudget": 69,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 10,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 4,
-      "primaryTransientRetries": 3,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 0,
-      "transientRetries": 3,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,108 +73,25 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 2
+      "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11068989090",
-      "title": "Console Nintendo GameCube Silver DOL-101 très bon état",
-      "price": "50.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11068989090-console-nintendo-gamecube-silver-dol-101-tres-bon-etat",
-      "components": [
-        {
-          "label": "Nintendo GameCube Console Silver",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Console Silver",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 50,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 50,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "ab3ee75c95ba7a12be3f49e084a148b72fdcd99919e186681a3c5dbf9fae9a20"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11068976488",
-      "title": "Lote harry Potter gameboy Boy advance",
-      "price": "13.00",
+      "listingId": "11069634803",
+      "title": "Pack Castlevania Legends y Belmont's Revenge Game Boy",
+      "price": "20.00",
       "currency": "EUR",
       "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11068976488-lote-harry-potter-gameboy-boy-advance",
+      "url": "https://www.vinted.pt/items/11069634803-pack-castlevania-legends-y-belmonts-revenge-game-boy",
       "components": [
         {
-          "label": "Harry Potter and the Chamber of Secrets",
+          "label": "Castlevania II: Belmont's Revenge",
           "type": "game",
-          "platform": "GBA",
+          "platform": "Game Boy",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -184,9 +101,9 @@
           ]
         },
         {
-          "label": "Harry Potter and the Philosopher's Stone",
+          "label": "Castlevania Legends",
           "type": "game",
-          "platform": "GBA",
+          "platform": "Game Boy",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -202,8 +119,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Harry Potter and the Chamber of Secrets",
-            "platform": "GBA",
+            "title": "Castlevania II: Belmont's Revenge",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -216,8 +133,8 @@
             ]
           },
           {
-            "title": "Harry Potter and the Philosopher's Stone",
-            "platform": "GBA",
+            "title": "Castlevania Legends",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -237,13 +154,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 13,
+        "effectiveListingPrice": 20,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.5,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1538
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
@@ -252,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 13,
+            "listingWideAskingPrice": 20,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -260,23 +177,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "fab10af1fdbfd1664a88309ae6e2d494e69fa4d4f3f8529a831386f20fdb7fc8"
+      "visualInputFingerprint": "e7aff7dbe95a3c5d7ef9e4e08e36043df783bf590b45ce7a098f7e6fed970253"
     },
     {
       "source": "vinted",
-      "listingId": "11068748813",
-      "title": "Lot de 2 consoles PlayStation 1",
-      "price": "65.00",
+      "listingId": "11069443969",
+      "title": "Lot Rayman ps1",
+      "price": "30.00",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11068748813-lot-de-2-consoles-playstation-1",
+      "url": "https://www.vinted.pt/items/11069443969-lot-rayman-ps1",
       "components": [
         {
-          "label": "PlayStation controller",
-          "type": "accessory",
+          "label": "Rayman",
+          "type": "game",
           "platform": "PS1",
-          "edition": null,
-          "region": null,
+          "edition": "Platinum",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -284,35 +201,11 @@
           ]
         },
         {
-          "label": "PlayStation console",
-          "type": "console",
-          "platform": "PS1",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PlayStation console with skin",
-          "type": "console",
-          "platform": "PS1",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 2000",
+          "label": "Rayman Rush",
           "type": "game",
           "platform": "PS1",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -326,8 +219,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation controller",
+            "title": "Rayman",
             "platform": "PS1",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -340,8 +234,94 @@
             ]
           },
           {
-            "title": "PlayStation console",
+            "title": "Rayman Rush",
             "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b1b9212da5109836f2a3f3edf4eb61f424435ba170c022b3e153d07589d7e40c"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11069468143",
+      "title": "Lot ps2 fat et ps2 slim",
+      "price": "50.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11069468143-lot-ps2-fat-et-ps2-slim",
+      "components": [
+        {
+          "label": "PlayStation 2 Fat",
+          "type": "console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Slim",
+          "type": "console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 2 Fat",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -354,48 +334,34 @@
             ]
           },
           {
-            "title": "PlayStation console with skin",
-            "platform": "PS1",
+            "title": "PlayStation 2 Slim",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 2000",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 65,
+        "effectiveListingPrice": 50,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 16.25,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0615
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -404,31 +370,36 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
+            "listingWideAskingPrice": 50,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6e4f332f838724e349caa81acee7458321b854e56f8b78c5ff6611eee2c23e82"
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "29e3c9311a5ef2752ea33c3f18727d3c43423aeb74cc592863853b256a6d3e38"
     },
     {
       "source": "vinted",
-      "listingId": "11069018766",
-      "title": "PlayStation 2 lot",
-      "price": "70.00",
+      "listingId": "11069472486",
+      "title": "Lote de juegos de Playstation (PS1)",
+      "price": "315.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11069018766-playstation-2-lot",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11069472486-lote-de-juegos-de-playstation-ps1",
       "components": [
         {
-          "label": "DualShock 2 Controller",
-          "type": "accessory",
-          "platform": "PS2",
+          "label": "Battle Arena Toshinden 2",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -436,23 +407,11 @@
           ]
         },
         {
-          "label": "PlayStation 2 Memory Card",
-          "type": "accessory",
-          "platform": "PS2",
+          "label": "Star Gladiator Episode 1: Final Crusade",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PlayStation 2 Slim Console",
-          "type": "console",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -466,8 +425,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "DualShock 2 Controller",
-            "platform": "PS2",
+            "title": "Battle Arena Toshinden 2",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -480,22 +439,8 @@
             ]
           },
           {
-            "title": "PlayStation 2 Memory Card",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PlayStation 2 Slim Console",
-            "platform": "PS2",
+            "title": "Star Gladiator Episode 1: Final Crusade",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -508,20 +453,98 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 70,
+        "effectiveListingPrice": 315,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 23.33,
+          "bundleUnitPrice": 157.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0429
+          "identifiedValueDensity": 0.0063
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 315,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "f65a99af02e6b994e269643063b6f64356c39b38c0b054286c0d1a424a78a90b"
+    },
+    {
+      "source": "vinted",
+      "listingId": "10520145688",
+      "title": "Jeu Mario Party 5 (Complet avec Fourreau Cartonné) - Nintendo GameCube",
+      "price": "11.99",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/10520145688",
+      "components": [
+        {
+          "label": "Mario Party 5",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Mario Party 5",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 11.99,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 11.99,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0834
         },
         "evidence": {
           "positive": {
@@ -530,20 +553,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
+            "listingWideAskingPrice": 11.99,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "31e454e741b0ebc52ab5629b9b554cc5db2a3c419b40a28b1318a23c82a78f68"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "8940ba46b2e01aebc23c265053cdfe15d5770397a00316bf6efb6fe0791fb9d6"
     }
   ]
 }
