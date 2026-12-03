@@ -114,6 +114,8 @@ const VINTED_FRESH_RUNTIME_PATHS = new Set([
 
 export function isVintedFreshPublishInvalidatingPath(pathname) {
   if (VINTED_FRESH_RUNTIME_PATHS.has(pathname)) return true;
+  // Target rules read by triage.mjs (#19).
+  if (pathname.startsWith('scripts/targets/')) return true;
   if (pathname === 'config/searches.json' || pathname === 'config/feedback.json') return true;
   if (pathname === 'data/reference/pricecharting-pal-catalog.json') return true;
   if (pathname === 'data/reference/pricecharting-pal-supplement.json') return true;

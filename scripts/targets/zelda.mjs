@@ -1,0 +1,91 @@
+// Zelda target (#19): every Zelda-specific rule lives here.
+// Vinted triage rules are moved verbatim from triage.mjs; `order` keeps the original cascade.
+
+const isZelda = (ctx) => ctx.title.includes('zelda');
+const PLATFORM_SPECIFIC_ZELDA_SEARCHES = ['Zelda NES', 'Zelda GameCube', 'Zelda Game Boy', 'Zelda GBC', 'Zelda GBA'];
+
+export const zeldaTarget = {
+  id: 'zelda',
+  vintedTriageRules: [
+    {
+      id: 'zelda-explicit-platform',
+      order: 10,
+      apply(ctx) {
+        const { explicit, explicitSource } = ctx;
+        if (!(isZelda(ctx) && explicit && ctx.isNintendo(explicit.platform))) return null;
+        const platform = explicit.platform;
+        ctx.reasons.push(`${platform} is explicit in ${explicitSource}`);
+        if (ctx.matched('Zelda NES') && platform !== 'NES') ctx.reasons.push(`Explicit ${platform} ${explicitSource} evidence overrides Zelda NES search inference`);
+        if (ctx.matched('Zelda GameCube') && platform !== 'GameCube') ctx.reasons.push(`Explicit ${platform} ${explicitSource} evidence overrides Zelda GameCube search inference`);
+        return {
+          category: `zelda-${explicit.category}`,
+          label: `Zelda ${explicit.label}`,
+          platform,
+          score: platform === 'NES' ? 170 : platform === 'GameCube' ? 125 : 122,
+          confidence: 'high'
+        };
+      }
+    },
+    {
+      id: 'zelda-unconfirmed',
+      order: 20,
+      apply(ctx) {
+        const hasPlatformSpecificZeldaSearch = PLATFORM_SPECIFIC_ZELDA_SEARCHES.some((name) => ctx.matched(name));
+        if (!(isZelda(ctx) && !ctx.explicit && hasPlatformSpecificZeldaSearch)) return null;
+        ctx.reasons.push('Platform-specific Zelda search is discovery provenance only');
+        ctx.warnings.push('Platform not explicit in marketplace metadata/title; confirm in item details');
+        return { category: 'zelda-unconfirmed', label: 'Zelda platform unconfirmed', platform: null, score: 122, confidence: 'medium' };
+      }
+    },
+    {
+      id: 'zelda-nes-search',
+      order: 30,
+      apply(ctx) {
+        if (!(isZelda(ctx) && ctx.matched('Zelda NES'))) return null;
+        const wrong = /\b(switch|wii|3ds|gba|gbc|game\s*boy|gameboy|game\s*cube|gamecube)\b/.test(ctx.title);
+        if (!(ctx.platform === 'NES' || !wrong)) return null;
+        ctx.reasons.push('Matched Zelda NES search');
+        if (ctx.explicit?.platform === 'NES') ctx.reasons.push('NES is explicit in title');
+        else ctx.warnings.push('NES inferred from Zelda NES search; confirm in details');
+        return { category: 'zelda-nes', label: 'Zelda NES', platform: 'NES', score: 170 };
+      }
+    },
+    {
+      id: 'zelda-gamecube-search',
+      order: 50,
+      apply(ctx) {
+        if (!(isZelda(ctx) && ctx.matched('Zelda GameCube'))) return null;
+        const wrong = /\b(wii|3ds|gba|gbc|game\s*boy|gameboy|\bnes\b|\bsnes\b|\bn64\b|playstation|\bps[1-5]\b|xbox)\b/.test(ctx.title) && ctx.explicit?.platform !== 'GameCube';
+        if (!(ctx.platform === 'GameCube' || !wrong)) return null;
+        ctx.reasons.push('Matched Zelda GameCube search');
+        if (ctx.explicit?.platform === 'GameCube') ctx.reasons.push('GameCube is explicit in title');
+        else ctx.warnings.push('GameCube inferred from search; confirm in details');
+        return { category: 'zelda-gamecube', label: 'Zelda GameCube', platform: 'GameCube', score: 125 };
+      }
+    },
+    {
+      id: 'zelda-game-boy-search',
+      order: 60,
+      apply(ctx) {
+        if (!(isZelda(ctx) && (ctx.matched('Zelda Game Boy') || ctx.matched('Zelda GBA') || ctx.matched('Zelda GBC')))) return null;
+        const handheld = ['GBA', 'GBC', 'Game Boy'].includes(ctx.explicit?.platform) ? ctx.explicit : ctx.matchedPlatform();
+        if (!(handheld && ['GBA', 'GBC', 'Game Boy'].includes(handheld.platform))) return null;
+        const platform = handheld.platform;
+        ctx.reasons.push('Matched Zelda Game Boy search family');
+        if (ctx.explicit) ctx.reasons.push(`${platform} is explicit in ${ctx.explicitSource}`);
+        else ctx.warnings.push('Game Boy family platform inferred from search; confirm exact system');
+        return { category: `zelda-${handheld.category}`, label: `Zelda ${handheld.label}`, platform, score: 122 };
+      }
+    }
+  ],
+  vintedReportSections: [
+    {
+      order: 10,
+      title: 'Priority Zelda targets',
+      empty: 'No priority Zelda candidates found.',
+      matches: (item) => item.triage.category?.startsWith('zelda-'),
+      excludeFromBundles: true,
+      excludeFromGeneral: true
+    }
+  ]
+};
