@@ -1,29 +1,29 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T08:23:50.633Z",
-    "sourceReviewGeneratedAt": "2026-12-03T08:22:44.093Z",
-    "sourceCandidatesGeneratedAt": "2026-12-03T08:21:37.766Z",
+    "generatedAt": "2026-12-03T09:23:50.789Z",
+    "sourceReviewGeneratedAt": "2026-12-03T09:22:34.040Z",
+    "sourceCandidatesGeneratedAt": "2026-12-03T09:21:22.939Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 37,
-    "visualInputCount": 37,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 56,
+    "visualInputCount": 57,
     "enabled": true,
-    "eligibleCount": 37,
+    "eligibleCount": 57,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 8,
-      "ps1-ps2": 17,
+      "zelda-other": 3,
+      "gamecube": 7,
+      "ps1-ps2": 41,
       "bundle": 4,
-      "other": 6
+      "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 2,
+      "zelda-other": 3,
+      "gamecube": 1,
       "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
@@ -32,20 +32,20 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 6,
-      "ps1-ps2": 16,
+      "ps1-ps2": 40,
       "bundle": 3,
-      "other": 6
+      "other": 2
     },
-    "completedCount": 0,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 6,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 31,
+    "deferredByBudget": 51,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 10,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,17 +55,17 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.7-flash",
+      "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 6,
-      "fallbackApiRequests": 0,
-      "primaryTransientRetries": 6,
+      "fallbackApiRequests": 4,
+      "primaryTransientRetries": 4,
       "fallbackTransientRetries": 0,
-      "transientRetries": 6,
+      "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": false,
-      "fallbackActivations": 0,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
       "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
@@ -73,10 +73,499 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 2
+      "listingTimeouts": 1
     },
-    "itemCount": 0,
-    "promotedVisualOnlyReviewCount": 0
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
-  "items": []
+  "items": [
+    {
+      "source": "vinted",
+      "listingId": "11068622153",
+      "title": "Flashcard R4 Ds Dsi 2Ds 3Ds con tutti i giochi Pokémon dal Gb al Ds Super Mario e Zelda",
+      "price": "20.00",
+      "currency": "EUR",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11068622153-flashcard-r4-ds-dsi-2ds-3ds-con-tutti-i-giochi-pokemon-dal-gb-al-ds-super-mario-e-zelda",
+      "components": [
+        {
+          "label": "Nintendo DS Lite",
+          "type": "console",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pokémon Versione Verde Foglia",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "IT",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo DS Lite",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pokémon Versione Verde Foglia",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "DS",
+        "category": "ds",
+        "label": "DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "272e6e118edeefcd0ba75a005162a4018362395ccc8659919487e5958fdaf0da"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11068731480",
+      "title": "Nintendo GameCube - Dead to Rights - PAL - Occasion",
+      "price": "32.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11068731480-nintendo-gamecube-dead-to-rights-pal-occasion",
+      "components": [
+        {
+          "label": "Dead to Rights",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Dead to Rights",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 32,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 32,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0313
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 32,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "27940b8b32603fecc2681ac2559b963ff9019659132cfe62a28b3ef7fbadca94"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11068711900",
+      "title": "Lot jeux ps1",
+      "price": "30.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11068711900-lot-jeux-ps1",
+      "components": [
+        {
+          "label": "Oddworld: L'Exode d'Abe",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Risk",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tom Clancy's Rainbow Six",
+          "type": "game",
+          "platform": "PS1",
+          "edition": "Ubi Soft Exclusive",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Oddworld: L'Exode d'Abe",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Risk",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tom Clancy's Rainbow Six",
+            "platform": "PS1",
+            "edition": "Ubi Soft Exclusive",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "8ea050d0030455507eecbc7be367eec740aaa5559cc6cb798702cffe95aeff6f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11068621621",
+      "title": "5 cartouche en lot de game boy",
+      "price": "40.00",
+      "currency": "EUR",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11068621621-5-cartouche-en-lot-de-game-boy",
+      "components": [
+        {
+          "label": "Bugs Bunny Crazy Castle II",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Game & Watch Gallery 2",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Lion King",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario Land 2: 6 Golden Coins",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wave Race",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Bugs Bunny Crazy Castle II",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Game & Watch Gallery 2",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Lion King",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Mario Land 2: 6 Golden Coins",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wave Race",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 40,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 8,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.125
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 40,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "fb07bd9c40f3806082595bf2b858526840d98cf1bbb845dab0c8dae829fec1ec"
+    }
+  ]
 }

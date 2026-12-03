@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-03T08:22:44.093Z
+Generated: 2026-12-03T09:22:34.040Z
 Detail provider: direct-browser
-New candidates received: 53
+New candidates received: 99
 Carried from previous queue: 299
-Review queue considered: 352
-Uncached candidates before retention: 352
+Review queue considered: 398
+Uncached candidates before retention: 398
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 52 (0 stale + 52 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 98 (0 stale + 98 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBC | Lote Zelda Oracle of Ages + Oracle of Seasons - GBC | 82.00 EUR | — | GBC confirmed | Lote Zelda Oracle of Ages + Oracle of Seasons - GBC - Lote de The Legend of Zelda Oracle of Ages y The Legend of Zelda Oracle of Seasons para Game Boy Color (compatibles con Game Boy Advance / GBA). … | — | [Open on Vinted](https://www.vinted.pt/items/10648622732-lote-zelda-oracle-of-ages-oracle-of-seasons-gbc) |
 
 ## Deferred
 
@@ -28,7 +30,6 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 6 livrets nintendo vintage – zelda, castlevania, mario, game boy — remains in bounded persistent queue; detail budget exhausted for this run
-- Lote Zelda Oracle of Ages + Oracle of Seasons - GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GameCube : Zelda Ocarina of Time, Mario Kart Double Dash, Tales of Symphonia — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +324,4 @@ No queued candidates have item details available yet.
 - Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
 - Flashcard R4 Ds Dsi 2Ds 3Ds con tutti i giochi Pokémon dal Gb al Ds Super Mario e Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- The legend of Zelda 🧲 aimant 🧲 Nintendo NES — Vinted public item returned HTTP 404; removed from persistent queue
+- Flashcard R4 Ds Dsi 2Ds 3Ds con tutti i giochi Pokémon dal Gb al Ds Super Mario e Zelda — remains in bounded persistent queue; detail budget exhausted for this run
