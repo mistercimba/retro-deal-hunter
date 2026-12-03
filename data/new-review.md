@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-03T07:23:52.738Z
+Generated: 2026-12-03T08:22:44.093Z
 Detail provider: direct-browser
-New candidates received: 285
+New candidates received: 53
 Carried from previous queue: 299
-Review queue considered: 584
-Uncached candidates before retention: 581
+Review queue considered: 352
+Uncached candidates before retention: 352
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 281 (0 stale + 281 over capacity)
+Evicted by queue retention: 52 (0 stale + 52 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -28,7 +28,6 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 6 livrets nintendo vintage – zelda, castlevania, mario, game boy — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda 🧲 aimant 🧲 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote Zelda Oracle of Ages + Oracle of Seasons - GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,13 +322,8 @@ No queued candidates have item details available yet.
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
+- Flashcard R4 Ds Dsi 2Ds 3Ds con tutti i giochi Pokémon dal Gb al Ds Super Mario e Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Zelda collection GameCube — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Lot 2 manettes orange neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes neuf ! Pour gamecube — Obvious non-game/accessory/packaging listing
-- Custodia switch lite pokemon — Obvious non-game/accessory/packaging listing
+- The legend of Zelda 🧲 aimant 🧲 Nintendo NES — Vinted public item returned HTTP 404; removed from persistent queue
