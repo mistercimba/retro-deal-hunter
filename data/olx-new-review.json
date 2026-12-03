@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T08:25:05.093Z",
+    "generatedAt": "2026-12-03T11:25:05.073Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -26,20 +26,20 @@
     "disabledByAcquiredTargetCount": 21,
     "feedbackSuppressedCount": 223,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 151,
-      "terminal-card:per-item-catalogue": 6,
-      "terminal-card:standalone-accessory": 64,
+      "terminal-card:unsupported-platform": 149,
+      "terminal-card:per-item-catalogue": 7,
+      "terminal-card:standalone-accessory": 65,
       "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1569,
-    "candidates": 0,
-    "eligible": 53,
-    "newCandidates": 0,
+    "directLinksFound": 1550,
+    "candidates": 2,
+    "eligible": 55,
+    "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18452,
-    "reviewQueueRemaining": 18452,
+    "detailDeferred": 18410,
+    "reviewQueueRemaining": 18410,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -75,7 +75,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,8 +96,8 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
-          "seenStreak": 0,
+          "uniqueIds": 84,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -140,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -162,8 +162,8 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 88,
-          "seenStreak": 0,
+          "uniqueIds": 89,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -194,12 +194,12 @@
           "label": "Bundle",
           "query": "lote nintendo 64",
           "pageCap": 4,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
@@ -218,7 +218,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -273,7 +273,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -295,7 +295,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -306,7 +306,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -317,7 +317,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -327,7 +327,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 95,
+          "uniqueIds": 96,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -337,11 +337,11 @@
           "label": "PS1",
           "query": "jogos playstation 1",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
+          "pagesFetched": 2,
+          "uniqueIds": 98,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
@@ -350,7 +350,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 51,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -372,7 +372,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -393,7 +393,7 @@
           "query": "jogos game boy",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 44,
+          "uniqueIds": 43,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -405,7 +405,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -427,7 +427,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -437,7 +437,7 @@
           "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 45,
+          "uniqueIds": 44,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -449,7 +449,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 43,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -460,7 +460,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,20 +469,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 93,
+      "queuedForVisual": 121,
       "attemptedListings": 5,
-      "completedThisRun": 57,
-      "cacheHitsThisRun": 52,
+      "completedThisRun": 65,
+      "cacheHitsThisRun": 60,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 36,
+      "deferredThisRun": 56,
       "noImagesThisRun": 0,
-      "imagesSelected": 24,
+      "imagesSelected": 26,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 50027,
+      "elapsedMs": 59353,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -500,23 +500,346 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 79,
-        "deferred": 36,
-        "no-images": 1
+        "completed": 109,
+        "deferred": 56
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 0,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
-  "items": [],
-  "generationId": "a5abacfc-c4a9-48b0-af6e-e9c5207c06c9"
+  "items": [
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDz8KFX",
+      "url": "https://www.olx.pt/d/anuncio/pack-jogos-sega-megadrive-2-IDz8KFX.html",
+      "title": "Pack Jogos Sega MegaDrive 2",
+      "description": "Vendo pack de jogos para Sega MegaDrive 2 Jogos disponíveis ainda Ballz - sem caixa sem manual Tudo em excelente estado de conservação, entre em contacto para esclarecer qualquer duvida. Posso enviar à cobrança.",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/6e1odwu90pex-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6e1odwu90pex-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6e1odwu90pex-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T11:30:25.401Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Pack Jogos Sega MegaDrive 2",
+        "advertisedPlatform": "Mega Drive",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Vendo pack de jogos para Sega MegaDrive 2 Jogos disponíveis ainda Ballz - sem caixa sem manual Tudo em excelente estado de conservação, entre em contacto para esclarecer qualquer duvida. Posso enviar à cobrança.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6e1odwu90pex-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6e1odwu90pex-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 2,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "caixa sem manual tudo em excelente estado de conservacao entre em contacto para esclarecer qualquer duvida"
+          ]
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Lawnmower Man",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Lawnmower Man",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Pack Jogos Sega MegaDrive 2",
+          "advertisedPlatform": "Mega Drive",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Mega Drive",
+      "identifiedTarget": "Mega Drive",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 120,
+      "matchedQueryEvidence": [],
+      "dealType": "Bundle",
+      "priority": 120,
+      "dealScore": 105,
+      "effectivePrice": 5,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 5,
+        "effectivePrice": 5,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Sega",
+          "query": "jogos mega drive"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 5,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 5,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-03T08:25:05.093Z",
+        "detailSelectedAt": "2026-12-03T11:30:04.582Z",
+        "detailFetchedAt": "2026-12-03T11:30:25.401Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJJTqT",
+      "url": "https://www.olx.pt/d/anuncio/jogo-consola-sony-playstation-2-ps2-lara-croft-tomb-rider-the-angel-of-darkness-IDJJTqT.html",
+      "title": "Jogo consola Sony Playstation 2 PS2 Lara Croft Tomb Rider The Angel of Darkness",
+      "description": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogo para a consola Sony Playstation 2 PS2 Lara Croft Tomb RiderThe Angel of Darkness, completo. Conforme fotos. Possibilidade de fazer negócio em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes).",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/aerhn9sz5cw21-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/aerhn9sz5cw21-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gwz7t0ir99h91-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/61r2uilmfv1o2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ty4dly0l7s6s-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8vsvk6l21wmu1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/aerhn9sz5cw21-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-03T11:32:06.553Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogo consola Sony Playstation 2 PS2 Lara Croft Tomb Rider The Angel of Darkness",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Nota: Se está a ver este anúncio é porque o mesmo se encontra disponível para venda imediata. Para venda jogo para a consola Sony Playstation 2 PS2 Lara Croft Tomb RiderThe Angel of Darkness, completo. Conforme fotos. Possibilidade de fazer negócio em mãos no Porto ou arredores conforme disponibilidade ou envio via CTT normal ou registado (acresce portes).",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/aerhn9sz5cw21-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gwz7t0ir99h91-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/61r2uilmfv1o2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ty4dly0l7s6s-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8vsvk6l21wmu1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/aerhn9sz5cw21-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogo consola Sony Playstation 2 PS2 Lara Croft Tomb Rider The Angel of Darkness",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 75,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 75,
+      "dealScore": 45,
+      "effectivePrice": 10,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos"
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 10,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-11-28T23:24:38.466Z",
+        "detailSelectedAt": "2026-12-03T11:30:04.582Z",
+        "detailFetchedAt": "2026-12-03T11:32:06.553Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 22
+      }
+    }
+  ],
+  "generationId": "fe2a0821-870e-4dd2-901a-b495135ce945"
 }

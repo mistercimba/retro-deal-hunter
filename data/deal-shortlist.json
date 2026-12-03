@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T11:23:59.241Z",
-    "sourceGeneratedAt": "2026-12-03T11:23:58.411Z",
+    "generatedAt": "2026-12-03T11:33:11.836Z",
+    "sourceGeneratedAt": "2026-12-03T11:33:11.166Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 84,
+    "evaluatedCount": 83,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "Vinted Retro Search",
-      "workflowId": "438107285",
-      "runId": "47094982912",
+      "workflow": "OLX Retro Search",
+      "workflowId": "438107273",
+      "runId": "47095412011",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 1,
+    "notificationCount": 0,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -220,11 +220,9 @@
         "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
       ],
       "notification": {
-        "shouldNotify": true,
+        "shouldNotify": false,
         "key": "vinted:11069634803",
-        "deltas": [
-          "bundle-components-changed"
-        ],
+        "deltas": [],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-03T11:23:58.411Z",

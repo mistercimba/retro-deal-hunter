@@ -1,6 +1,94 @@
 {
   "version": 1,
   "entries": {
+    "d1e69b51152d9c7814fe525aa9b6d44264a7ac3023e17cbffbe04f70e6035b18": {
+      "createdAt": "2026-12-03T11:33:07.251Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "184343a6df7016ed9290b6208847e38e10a1bc83a50cd5585a2dc949408bab0b": {
+      "createdAt": "2026-12-03T11:32:55.814Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "Seleccões Mundo de Aventuras",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 13,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "401b816e3d900c5b151e92009af92920c1a47f630fe585b7be339ed21b1c1ee0": {
+      "createdAt": "2026-12-03T11:32:52.157Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "6e1d98b7b52789687a2a6bbb677e1f8633c72054c5722a790d11f86db2441cf4": {
+      "createdAt": "2026-12-03T11:32:41.615Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "Lote de postais",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 18,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "ebd8bcc85d14d8d0242ef6aae3aa9ea3e030ce5e47b6379f5f366679a702d768": {
+      "createdAt": "2026-12-03T11:32:35.316Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Lawnmower Man",
+          "platform": "Mega Drive",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Lawnmower Man",
+          "platform": "Mega Drive",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "d5117ea3d36767be24d0b0e1e9eb576e0aefe101fd17aec9b99ad730b8a1dff4": {
       "createdAt": "2026-12-03T08:32:53.696Z",
       "model": "gemini-3.5-flash-lite",
@@ -122580,5 +122668,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-03T08:32:53.696Z"
+  "updatedAt": "2026-12-03T11:33:07.251Z"
 }

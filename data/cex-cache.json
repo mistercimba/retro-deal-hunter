@@ -16022,13 +16022,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps1|game|rayman": {
-      "fetchedAt": "2026-12-03T11:23:50.351Z",
+      "fetchedAt": "2026-12-03T11:33:08.970Z",
       "query": "Rayman",
       "platform": "PS1",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-03T09:48:52.535Z",
-      "catalogAgeMinutesAtSeed": 94.96,
+      "catalogAgeMinutesAtSeed": 104.27,
       "catalogMaxAgeMinutes": 240,
       "confidence": "medium",
       "match": {
@@ -47176,13 +47176,82 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps1|accessory|playstation controller": {
-      "fetchedAt": "2026-12-02T10:37:26.301Z",
+      "fetchedAt": "2026-12-03T11:33:10.591Z",
       "query": "PlayStation controller",
       "platform": "PS1",
       "confidence": "none",
       "match": null,
       "baseline": null,
       "alternatives": [
+        {
+          "boxId": "7117198VRAC01C",
+          "boxName": "Official Sony Playstation VR Aim Controller, C",
+          "categoryName": "Playstation4 Comandos",
+          "sellPrice": 15,
+          "cashPrice": 6,
+          "exchangePrice": 8,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Porto Santa Catarina",
+            "Vila Nova de Gaia Republica",
+            "Porto Alameda",
+            "Olhao Algarve Outlet",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "Lisboa Chiado",
+            "Avenida Sao Joao Da Madeira",
+            "Centro Vasco Da Gama",
+            "Barra Shopping",
+            "Almada Forum"
+          ],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=7117198VRAC01C"
+        },
         {
           "boxId": "7117198VRAC01",
           "boxName": "Official Sony Playstation VR Aim Controller, B",
@@ -47243,75 +47312,6 @@
             "hardwareModel": null
           },
           "url": "https://pt.webuy.com/product-detail?id=7117198VRAC01"
-        },
-        {
-          "boxId": "7117198VRAC01C",
-          "boxName": "Official Sony Playstation VR Aim Controller, C",
-          "categoryName": "Playstation4 Comandos",
-          "sellPrice": 15,
-          "cashPrice": 6,
-          "exchangePrice": 8,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Oeiras Parque",
-            "Barra Shopping",
-            "Centro Vasco Da Gama",
-            "Avenida Sao Joao Da Madeira",
-            "Lisboa Chiado",
-            "La Vie Funchal",
-            "Almada Forum",
-            "Guimaraes Shopping",
-            "Olhao Algarve Outlet",
-            "Porto Alameda",
-            "Vila Nova de Gaia Republica",
-            "Porto Santa Catarina"
-          ],
-          "score": 50,
-          "titleScore": 0.5,
-          "platformMatch": false,
-          "productKind": "accessory",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=7117198VRAC01C"
         },
         {
           "boxId": "7117198VRAC01A",
@@ -47378,10 +47378,6 @@
             "Disponível online"
           ],
           "stores": [
-            "Parque Nascente",
-            "Oeiras Parque",
-            "Leiria Shopping",
-            "Centro Vasco Da Gama",
             "Serra Shopping",
             "Torres Vedras Arena Shopping",
             "Madeira Shopping",
@@ -47390,7 +47386,11 @@
             "Ubbo",
             "Estacao Viana",
             "Vila Real Nosso",
-            "Coimbra"
+            "Coimbra",
+            "Parque Nascente",
+            "Centro Vasco Da Gama",
+            "Leiria Shopping",
+            "Oeiras Parque"
           ],
           "score": 40,
           "titleScore": 0.4,
@@ -100670,13 +100670,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|game boy|game|castlevania legends": {
-      "fetchedAt": "2026-12-03T11:23:50.351Z",
+      "fetchedAt": "2026-12-03T11:33:08.970Z",
       "query": "Castlevania Legends",
       "platform": "Game Boy",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-03T09:48:52.535Z",
-      "catalogAgeMinutesAtSeed": 94.96,
+      "catalogAgeMinutesAtSeed": 104.27,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -100980,13 +100980,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|jeu mario party 5 complet avec fourreau cartonne nintendo gamecube": {
-      "fetchedAt": "2026-12-03T11:23:50.351Z",
+      "fetchedAt": "2026-12-03T11:33:08.970Z",
       "query": "Jeu Mario Party 5 (Complet avec Fourreau Cartonné) - Nintendo GameCube",
       "platform": "GameCube",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-03T09:48:52.535Z",
-      "catalogAgeMinutesAtSeed": 94.96,
+      "catalogAgeMinutesAtSeed": 104.27,
       "catalogMaxAgeMinutes": 240,
       "confidence": "medium",
       "match": {
@@ -103267,7 +103267,370 @@
       "alternatives": [],
       "error": "HTTP 429: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1015/\",\"title\":\"Error 1015: You are being rate limited\",\"status\":429,\"detail\":\"You are being rate-limited by the website owner's configuration.\",\"instance\":\"a64233c48a8c6796\",\"error_code",
       "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|jogo consola sony playstation 2 ps2 lara croft tomb rider the angel of darkness": {
+      "fetchedAt": "2026-12-03T11:33:10.225Z",
+      "query": "Jogo consola Sony Playstation 2 PS2 Lara Croft Tomb Rider The Angel of Darkness",
+      "platform": "PS2",
+      "confidence": "low",
+      "match": {
+        "boxId": "5032921020527",
+        "boxName": "Tomb Raider Angel Of Darkness",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 6,
+        "cashPrice": 1.4,
+        "exchangePrice": 2,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Porto Santa Catarina",
+          "Lisboa Almirante",
+          "Porto Alameda",
+          "Forum Coimbra",
+          "Estacao Viana",
+          "Almada Forum",
+          "Forum Montijo",
+          "La Vie Funchal",
+          "Forum Castelo Branco",
+          "Avenida Sao Joao Da Madeira",
+          "Oeiras Parque",
+          "Leiria Shopping",
+          "Glicínias Plaza",
+          "Aqua Portimao Shopping Centre",
+          "Forum Algarve"
+        ],
+        "score": 80,
+        "titleScore": 0.5,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5032921020527"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5603625228597",
+          "boxName": "Lara Croft Tomb Raider Anniversary",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Glicínias Plaza",
+            "Torres Vedras Arena Shopping",
+            "Braga Parque",
+            "Loures Shopping",
+            "Forum Madeira",
+            "Barreiro B Planet",
+            "Lisboa Chiado",
+            "Almada Forum",
+            "Estacao Viana",
+            "Porto Alameda",
+            "Vila Real Nosso",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 76.2,
+          "titleScore": 0.462,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5603625228597"
+        },
+        {
+          "boxId": "5601023543687",
+          "boxName": "Tomb Raider: The Angel of Darkness",
+          "categoryName": "PC Jogos",
+          "sellPrice": 0.75,
+          "cashPrice": 0.01,
+          "exchangePrice": 0.01,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Maia Shopping",
+            "Madeira Shopping",
+            "Loures Shopping",
+            "Aveiro"
+          ],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5601023543687"
+        },
+        {
+          "boxId": "5021290026070",
+          "boxName": "Tomb Raider - Legend",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira",
+            "Rio Sul Shopping",
+            "Lisboa Chiado",
+            "Ubbo",
+            "Guimaraes Shopping",
+            "Estacao Viana",
+            "Porto Alameda",
+            "Vila Real Nosso",
+            "Coimbra",
+            "Vila Nova de Gaia Republica",
+            "Braga Avenida Central",
+            "Porto Santa Catarina",
+            "Barra Shopping",
+            "Forum Castelo Branco",
+            "Forum Madeira",
+            "Leiria Shopping",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Forum Coimbra",
+            "Telheiras",
+            "Serra Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Torres Vedras Arena Shopping",
+            "Braga Parque",
+            "Madeira Shopping",
+            "Glicínias Plaza"
+          ],
+          "score": 48.2,
+          "titleScore": 0.182,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5021290026070"
+        },
+        {
+          "boxId": "5603625272262",
+          "boxName": "Tomb Raider Underworld",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira",
+            "Coimbra",
+            "Vila Real Nosso",
+            "Alegro Sintra",
+            "Ubbo",
+            "La Vie Funchal",
+            "Braga Parque",
+            "Aqua Portimao Shopping Centre",
+            "Forum Coimbra",
+            "Leiria Shopping"
+          ],
+          "score": 48.2,
+          "titleScore": 0.182,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5603625272262"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "8eaa389b-c44b-4239-b685-ba4ce0cf45e0"
+  "generationId": "45ec0dbe-b0aa-46eb-8ec3-f544ba5223b1"
 }
