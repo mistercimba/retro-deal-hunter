@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-02T21:50:12.022Z",
-    "catalogGeneratedAt": "2026-12-02T21:49:17.312Z",
+    "generatedAt": "2026-12-03T01:48:56.431Z",
+    "catalogGeneratedAt": "2026-12-03T01:48:54.836Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5284,
+    "currentOnlineCount": 5280,
     "trackedProductCount": 16535,
-    "eventCount": 8,
+    "eventCount": 4,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 3,
-      "OUT_OF_STOCK": 5,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 4,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,84 +23,44 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "RESTOCK",
-      "key": "DS|5030944059135",
-      "at": "2026-12-02T21:50:12.022Z",
+      "type": "OUT_OF_STOCK",
+      "key": "GameCube|SLEGGCS162B",
+      "at": "2026-12-03T01:48:56.431Z",
       "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5030944059135",
-      "boxName": "Fifa 08",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944059135"
+      "platform": "GameCube",
+      "boxId": "SLEGGCS162B",
+      "boxName": "Legend of Zelda: The Wind Waker - Players' Choice, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS162B"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1383B",
-      "at": "2026-12-02T21:50:12.022Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1383B",
-      "boxName": "Final Fantasy VIII (4 Discos), Platinum Ed., Sem Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1383B"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5017783017021",
-      "at": "2026-12-02T21:50:12.022Z",
+      "key": "PS2|4005209067188",
+      "at": "2026-12-03T01:48:56.431Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "5017783017021",
-      "boxName": "Space Invaders Anniversary",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5017783017021"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5017783022742",
-      "at": "2026-12-02T21:50:12.022Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5017783022742",
-      "boxName": "Flatout 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5017783022742"
+      "boxId": "4005209067188",
+      "boxName": "Bratz: Rock Angelz",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209067188"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|5060031060126",
-      "at": "2026-12-02T21:50:12.022Z",
+      "key": "PS2|5603625229051",
+      "at": "2026-12-03T01:48:56.431Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "5060031060126",
-      "boxName": "Driven",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060031060126"
+      "boxId": "5603625229051",
+      "boxName": "Mx Vs Atv Untamed",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625229051"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "Switch|5060188670728",
-      "at": "2026-12-02T21:50:12.022Z",
+      "key": "Switch|5060264376636",
+      "at": "2026-12-03T01:48:56.431Z",
       "freshnessState": "live-confirmed",
       "platform": "Switch",
-      "boxId": "5060188670728",
-      "boxName": "Grip: Combat Racing",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060188670728"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|5026555041706",
-      "at": "2026-12-02T21:50:12.022Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5026555041706",
-      "boxName": "Fantastic 4 - Rise Of The Silver Surfer",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555041706"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|8033102495636",
-      "at": "2026-12-02T21:50:12.022Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "8033102495636",
-      "boxName": "Original Diabolik Sin, The",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=8033102495636"
+      "boxId": "5060264376636",
+      "boxName": "Ultimate Chicken Horse",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060264376636"
     }
   ]
 }
