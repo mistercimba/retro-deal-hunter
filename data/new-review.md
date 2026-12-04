@@ -1,34 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T21:23:13.799Z
+Generated: 2026-12-04T22:22:50.394Z
 Detail provider: direct-browser
-New candidates received: 148
+New candidates received: 118
 Carried from previous queue: 299
-Review queue considered: 447
-Uncached candidates before retention: 447
+Review queue considered: 417
+Uncached candidates before retention: 415
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 147 (0 stale + 147 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 115 (0 stale + 115 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GBC | Lot 2 Jeux Zelda Game Boy Color - Oracle of Ages & Oracle of Seasons | 110.00 EUR | — | GBC confirmed | Lot 2 Jeux Zelda Game Boy Color - Oracle of Ages & Oracle of Seasons - Bonjour, Je vends ce lot indissociable des deux jeux mythiques de la Game Boy Color : • The Legend of Zelda: Oracle of Ages (Ver… | — | [Open on Vinted](https://www.vinted.pt/items/10512880321-lot-2-jeux-zelda-game-boy-color-oracle-of-ages-oracle-of-seasons) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Nes - Notice originale et boite repro - FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (nes-ZL-FRA) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube : Zelda the Windwaker édition limitée+ Pokémon Colosseum — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes Classic — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +322,13 @@ Terminal detail failures evicted: 0
 - Lot Console Nintendo Gamecube + 2 Manettes + 1 Carte Mémoire & 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda a Link between Worlds ,3ds Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Tarjeta +545 juegos Pokemon Animal Crossing Zelda válido para todas las NDS/3DS — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack de 10 + 2 demos Juegos para PlayStation 2 (PS2) — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Zelda Nes - Notice originale et boite repro - FAH — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Pack accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing
+- Pack accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing
