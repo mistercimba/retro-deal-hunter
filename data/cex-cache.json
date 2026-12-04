@@ -140948,25 +140948,397 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|les p tits monstres": {
-      "fetchedAt": "2026-12-04T22:23:38.056Z",
+      "fetchedAt": "2026-12-04T23:23:14.071Z",
       "query": "Les P'tits Monstres",
       "platform": "PS2",
       "confidence": "none",
       "match": null,
       "baseline": null,
-      "alternatives": [],
-      "error": "HTTP 429: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1015/\",\"title\":\"Error 1015: You are being rate limited\",\"status\":429,\"detail\":\"You are being rate-limited by the website owner's configuration.\",\"instance\":\"a64e3776bc5bd133\",\"error_code",
+      "alternatives": [
+        {
+          "boxId": "SSEGMASG228C",
+          "boxName": "Les Schtroumpfs, Sem Caixa",
+          "categoryName": "Master System Jogos",
+          "sellPrice": 18,
+          "cashPrice": 4,
+          "exchangePrice": 6,
+          "availability": [],
+          "stores": [],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGMASG228C"
+        },
+        {
+          "boxId": "SSEGGAMG082C",
+          "boxName": "Les Schtrompfs, Sem Caixa",
+          "categoryName": "Game Gear Jogos",
+          "sellPrice": 15,
+          "cashPrice": 3,
+          "exchangePrice": 5,
+          "availability": [],
+          "stores": [],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGGAMG082C"
+        },
+        {
+          "boxId": "SSEGMASG228B",
+          "boxName": "Les Schtroumpfs, Sem Manual, Caixa",
+          "categoryName": "Master System Jogos",
+          "sellPrice": 65,
+          "cashPrice": 35,
+          "exchangePrice": 44,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Parque Nascente"
+          ],
+          "score": 33.3,
+          "titleScore": 0.333,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGMASG228B"
+        },
+        {
+          "boxId": "SSEGMASG228AB",
+          "boxName": "Les Schtroumpfs, + Manual, Caixa",
+          "categoryName": "Master System Jogos",
+          "sellPrice": 72,
+          "cashPrice": 39,
+          "exchangePrice": 48,
+          "availability": [],
+          "stores": [],
+          "score": 33.3,
+          "titleScore": 0.333,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGMASG228AB"
+        }
+      ],
+      "error": null,
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|grand theft auto liberty city stories": {
-      "fetchedAt": "2026-12-04T22:23:39.893Z",
+      "fetchedAt": "2026-12-04T23:23:12.463Z",
       "query": "Grand Theft Auto: Liberty City Stories",
       "platform": "PS2",
-      "confidence": "none",
-      "match": null,
+      "confidence": "high",
+      "match": {
+        "boxId": "5026555305402",
+        "boxName": "Grand Theft Auto: Liberty City Stories",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 12,
+        "cashPrice": 2,
+        "exchangePrice": 4,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Forum Montijo",
+          "Barreiro B Planet",
+          "Avenida Sao Joao Da Madeira",
+          "Loures Shopping",
+          "Madeira Shopping",
+          "Maia Shopping",
+          "Telheiras",
+          "Centro Vasco Da Gama",
+          "Alegro Sintra",
+          "Coimbra",
+          "Aveiro",
+          "Lisboa Almirante",
+          "Vila Nova de Gaia Republica",
+          "Guimaraes Shopping"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5026555305402"
+      },
       "baseline": null,
-      "alternatives": [],
-      "error": "HTTP 429: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1015/\",\"title\":\"Error 1015: You are being rate limited\",\"status\":429,\"detail\":\"You are being rate-limited by the website owner's configuration.\",\"instance\":\"a64e37823ee3d133\",\"error_code",
+      "alternatives": [
+        {
+          "boxId": "5026555280105",
+          "boxName": "Grand Theft Auto - Liberty City Stories",
+          "categoryName": "PSP Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Ubbo",
+            "Parque Nascente",
+            "Leiria Shopping",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Telheiras",
+            "Glicínias Plaza",
+            "Aqua Portimao Shopping Centre",
+            "Torres Vedras Arena Shopping",
+            "Braga Parque",
+            "Madeira Shopping",
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Forum Madeira",
+            "Avenida Sao Joao Da Madeira",
+            "Barreiro B Planet",
+            "Guimaraes Shopping",
+            "Alegro Sintra",
+            "Olhao Algarve Outlet",
+            "Estacao Viana",
+            "Vila Real Nosso",
+            "Coimbra",
+            "Aveiro",
+            "Lisboa Almirante",
+            "Vila Nova de Gaia Republica",
+            "Porto Santa Catarina"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555280105"
+        }
+      ],
+      "error": null,
       "deferred": false
     },
     "m23|prod_cex_pt|3ds|game|disney magical world": {
@@ -141878,7 +142250,5749 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|nes|game|the legend of zelda nes zl fra": {
+      "fetchedAt": "2026-12-04T23:23:10.609Z",
+      "query": "The Legend of Zelda (nes-ZL-FRA)",
+      "platform": "NES",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T21:48:50.280Z",
+      "catalogAgeMinutesAtSeed": 94.34,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "medium",
+      "match": {
+        "boxId": "045496630324C",
+        "boxName": "Legend Of Zelda, The, Sem Caixa",
+        "categoryName": "NES Jogos",
+        "sellPrice": 70,
+        "cashPrice": 38,
+        "exchangePrice": 47,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Aveiro",
+          "Forum Algarve"
+        ],
+        "score": 96.7,
+        "titleScore": 0.667,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "loose",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496630324C"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5013156610264C",
+          "boxName": "Legend Of Prince Valiant, The, Sem Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 35,
+          "cashPrice": 15,
+          "exchangePrice": 20,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Leiria Shopping"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5013156610264C"
+        },
+        {
+          "boxId": "045496630324AB",
+          "boxName": "Legend Of Zelda, The, + Manual, Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 195,
+          "cashPrice": 122,
+          "exchangePrice": 142,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Ubbo"
+          ],
+          "score": 57.1,
+          "titleScore": 0.571,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496630324AB"
+        },
+        {
+          "boxId": "0132520021596C",
+          "boxName": "Barbie, Sem Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 30,
+          "cashPrice": 13,
+          "exchangePrice": 17,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=0132520021596C"
+        },
+        {
+          "boxId": "083717110156C",
+          "boxName": "Blades of Steel, Sem Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Leiria Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": false,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [
+            "steel"
+          ],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": true,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [
+                "steel"
+              ],
+              "isStandard": false
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=083717110156C"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|3ds|game|the legend of zelda ocarina of time 3d nintendo 3ds": {
+      "fetchedAt": "2026-12-04T23:23:10.609Z",
+      "query": "The Legend of Zelda Ocarina of Time 3D Nintendo 3Ds",
+      "platform": "3DS",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T21:48:50.280Z",
+      "catalogAgeMinutesAtSeed": 94.34,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "045496520793",
+        "boxName": "Legend Of Zelda Ocarina Of Time 3D",
+        "categoryName": "3DS Jogos",
+        "sellPrice": 50,
+        "cashPrice": 17,
+        "exchangePrice": 24,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Alegro Sintra",
+          "Braga Avenida Central",
+          "Braga Parque",
+          "Forum Algarve",
+          "Forum Madeira",
+          "Guimaraes Shopping",
+          "La Vie Funchal",
+          "Leiria Shopping",
+          "Lisboa Almirante",
+          "Madeira Shopping",
+          "Oeiras Parque",
+          "Parque Nascente",
+          "Porto Santa Catarina",
+          "Vila Nova de Gaia Republica"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496520793"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "045496528997",
+          "boxName": "Legend of Zelda: A Link Between Worlds",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 32,
+          "cashPrice": 11,
+          "exchangePrice": 15,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Lisboa Almirante",
+            "Loures Shopping"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496528997"
+        },
+        {
+          "boxId": "045496528485",
+          "boxName": "Legend of Zelda: Tri Force Heroes",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 32,
+          "cashPrice": 11,
+          "exchangePrice": 15,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama",
+            "Maia Shopping",
+            "Oeiras Parque",
+            "Rio Sul Shopping"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496528485"
+        },
+        {
+          "boxId": "3307219934681",
+          "boxName": "Asphalt 3D",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 10,
+          "cashPrice": 3,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira",
+            "Forum Montijo",
+            "La Vie Funchal",
+            "Loures Shopping",
+            "Maia Shopping",
+            "Oeiras Parque",
+            "Parque Nascente",
+            "Rio Sul Shopping"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307219934681"
+        },
+        {
+          "boxId": "3307219944321",
+          "boxName": "Rabbids 3D",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 8,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Leiria Shopping",
+            "Serra Shopping"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307219944321"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|dynasty warriors 4": {
+      "fetchedAt": "2026-12-04T23:23:10.609Z",
+      "query": "Dynasty Warriors 4",
+      "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T21:48:50.280Z",
+      "catalogAgeMinutesAtSeed": 94.34,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "4005209046978",
+        "boxName": "Dynasty Warriors 4",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 12,
+        "cashPrice": 2,
+        "exchangePrice": 4,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Telheiras"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "4"
+        ],
+        "resultNumbering": [
+          "4"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=4005209046978"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030917028397",
+          "boxName": "Fantastic 4",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 2,
+          "cashPrice": 0.3,
+          "exchangePrice": 0.6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Barreiro B Planet",
+            "Leiria Shopping",
+            "Rio Sul Shopping"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "4"
+          ],
+          "resultNumbering": [
+            "4"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917028397"
+        },
+        {
+          "boxId": "711719657453",
+          "boxName": "MotoGP 4",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aqua Portimao Shopping Centre",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Estacao Viana",
+            "Forum Algarve",
+            "Forum Castelo Branco",
+            "Forum Viseu",
+            "Guimaraes Shopping",
+            "Loures Shopping",
+            "Oeiras Parque",
+            "Olhao Algarve Outlet",
+            "Porto Alameda",
+            "Rio Sul Shopping",
+            "Serra Shopping",
+            "Torres Vedras Arena Shopping",
+            "Ubbo",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "4"
+          ],
+          "resultNumbering": [
+            "4"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719657453"
+        },
+        {
+          "boxId": "711719620013",
+          "boxName": "Tekken 4",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Aqua Portimao Shopping Centre",
+            "Avenida Sao Joao Da Madeira",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Estacao Viana",
+            "Forum Algarve",
+            "Forum Madeira",
+            "Forum Montijo",
+            "Leiria Shopping",
+            "Lisboa Almirante",
+            "Madeira Shopping",
+            "Rio Sul Shopping",
+            "Serra Shopping",
+            "Torres Vedras Arena Shopping",
+            "Ubbo"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "4"
+          ],
+          "resultNumbering": [
+            "4"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719620013"
+        },
+        {
+          "boxId": "3296580802173",
+          "boxName": "Digimon World 4",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 15,
+          "cashPrice": 3,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Montijo",
+            "Maia Shopping",
+            "Parque Nascente",
+            "Porto Alameda",
+            "Porto Santa Catarina"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "4"
+          ],
+          "resultNumbering": [
+            "4"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3296580802173"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|enter the matrix": {
+      "fetchedAt": "2026-12-04T23:23:10.609Z",
+      "query": "Enter the Matrix",
+      "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T21:48:50.280Z",
+      "catalogAgeMinutesAtSeed": 94.34,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "3546430105696",
+        "boxName": "Enter The Matrix",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 8,
+        "cashPrice": 1.9,
+        "exchangePrice": 3,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Alegro Sintra",
+          "Aqua Portimao Shopping Centre",
+          "Avenida Sao Joao Da Madeira",
+          "Braga Parque",
+          "Forum Algarve",
+          "LA Vie Guarda",
+          "Lisboa Almirante",
+          "Loures Shopping",
+          "Oeiras Parque",
+          "Porto Santa Catarina",
+          "Rio Sul Shopping",
+          "Serra Shopping",
+          "Telheiras",
+          "Vila Real Nosso"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=3546430105696"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "3546430118429",
+          "boxName": "Matrix, The: Path of Neo",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aqua Portimao Shopping Centre",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Algarve",
+            "Forum Coimbra",
+            "Forum Montijo",
+            "Loures Shopping"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3546430118429"
+        },
+        {
+          "boxId": "3348542155046",
+          "boxName": "Spyro - Enter The Dragonfly",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira",
+            "Forum Madeira",
+            "Glicínias Plaza",
+            "Porto Santa Catarina",
+            "Rio Sul Shopping"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3348542155046"
+        },
+        {
+          "boxId": "5026555300254",
+          "boxName": "4x4 Evolution",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Aqua Portimao Shopping Centre",
+            "Barra Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555300254"
+        },
+        {
+          "boxId": "711719654353",
+          "boxName": "Ace Combat - Squadron Leader",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Forum Castelo Branco",
+            "Forum Madeira",
+            "Glicínias Plaza",
+            "La Vie Funchal",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Porto Santa Catarina",
+            "Serra Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719654353"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|final fantasy x": {
+      "fetchedAt": "2026-12-04T23:23:10.609Z",
+      "query": "Final Fantasy X",
+      "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T21:48:50.280Z",
+      "catalogAgeMinutesAtSeed": 94.34,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "711719359029",
+        "boxName": "Final Fantasy X",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 10,
+        "cashPrice": 2,
+        "exchangePrice": 3,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Alegro Sintra",
+          "Aqua Portimao Shopping Centre",
+          "Aveiro",
+          "Avenida Sao Joao Da Madeira",
+          "Barra Shopping",
+          "Braga Parque",
+          "Forum Algarve",
+          "Forum Coimbra",
+          "Forum Montijo",
+          "Glicínias Plaza",
+          "Leiria Shopping",
+          "Lisboa Chiado",
+          "Loures Shopping",
+          "Madeira Shopping",
+          "Oeiras Parque",
+          "Rio Sul Shopping"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "x"
+        ],
+        "resultNumbering": [
+          "x"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=711719359029"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030930037017",
+          "boxName": "Final Fantasy X-2",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Forum Algarve",
+            "Forum Viseu",
+            "LA Vie Guarda",
+            "Lisboa Almirante",
+            "Lisboa Chiado",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Maia Shopping",
+            "Oeiras Parque"
+          ],
+          "score": 85,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "x"
+          ],
+          "resultNumbering": [
+            "x",
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030930037017"
+        },
+        {
+          "boxId": "5060121824959",
+          "boxName": "Final Fantasy XII",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 18,
+          "cashPrice": 4,
+          "exchangePrice": 6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Almada Forum",
+            "Aqua Portimao Shopping Centre",
+            "Avenida Sao Joao Da Madeira",
+            "Barreiro B Planet",
+            "Braga Avenida Central",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Estacao Viana",
+            "Forum Castelo Branco",
+            "Forum Madeira",
+            "La Vie Funchal",
+            "Loures Shopping",
+            "Oeiras Parque",
+            "Parque Nascente",
+            "Porto Santa Catarina",
+            "Rio Sul Shopping",
+            "Telheiras"
+          ],
+          "score": 85,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "x"
+          ],
+          "resultNumbering": [
+            "xii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5060121824959"
+        },
+        {
+          "boxId": "5603625187825",
+          "boxName": "Final Fantasy VII (7): Dirge Of Cerberus",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 35,
+          "cashPrice": 8,
+          "exchangePrice": 13,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Algarve",
+            "Forum Viseu",
+            "Porto Santa Catarina"
+          ],
+          "score": 47.1,
+          "titleScore": 0.571,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "x"
+          ],
+          "resultNumbering": [
+            "vii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5603625187825"
+        },
+        {
+          "boxId": "8430613000890",
+          "boxName": "Final Armada",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama",
+            "Forum Montijo",
+            "Guimaraes Shopping",
+            "Leiria Shopping"
+          ],
+          "score": 40,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "x"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=8430613000890"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|max payne": {
+      "fetchedAt": "2026-12-04T23:23:10.609Z",
+      "query": "Max Payne",
+      "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T21:48:50.280Z",
+      "catalogAgeMinutesAtSeed": 94.34,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "5026555301022",
+        "boxName": "Max Payne",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 18,
+        "cashPrice": 4,
+        "exchangePrice": 6,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Alegro Sintra",
+          "Avenida Sao Joao Da Madeira",
+          "Forum Algarve",
+          "Glicínias Plaza",
+          "Guimaraes Shopping",
+          "Torres Vedras Arena Shopping",
+          "Vila Nova de Gaia Republica"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5026555301022"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5026555301855",
+          "boxName": "Max Payne 2 - The Fall Of Max Payne",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 18,
+          "cashPrice": 4,
+          "exchangePrice": 6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira",
+            "Forum Castelo Branco",
+            "Glicínias Plaza",
+            "Oeiras Parque",
+            "Parque Nascente",
+            "Rio Sul Shopping",
+            "Serra Shopping",
+            "Telheiras",
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 71.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555301855"
+        },
+        {
+          "boxId": "5026555300254",
+          "boxName": "4x4 Evolution",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Aqua Portimao Shopping Centre",
+            "Barra Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555300254"
+        },
+        {
+          "boxId": "711719654353",
+          "boxName": "Ace Combat - Squadron Leader",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Forum Castelo Branco",
+            "Forum Madeira",
+            "Glicínias Plaza",
+            "La Vie Funchal",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Porto Santa Catarina",
+            "Serra Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719654353"
+        },
+        {
+          "boxId": "5603625165762",
+          "boxName": "Aces of War",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 18,
+          "cashPrice": 4,
+          "exchangePrice": 6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5603625165762"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|rayman revolution": {
+      "fetchedAt": "2026-12-04T23:23:10.609Z",
+      "query": "Rayman Revolution",
+      "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T21:48:50.280Z",
+      "catalogAgeMinutesAtSeed": 94.34,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "3307210401045",
+        "boxName": "Rayman Revolution",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 5,
+        "cashPrice": 1.2,
+        "exchangePrice": 1.9,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Centro Vasco Da Gama",
+          "Coimbra",
+          "Estacao Viana",
+          "Forum Algarve",
+          "Guimaraes Shopping",
+          "Loures Shopping",
+          "Madeira Shopping",
+          "Maia Shopping",
+          "Oeiras Parque",
+          "Vila Nova de Gaia Republica"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=3307210401045"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "3307210402974",
+          "boxName": "Rayman M",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aveiro",
+            "Coimbra",
+            "Forum Castelo Branco",
+            "Forum Montijo",
+            "Lisboa Chiado"
+          ],
+          "score": 96.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210402974"
+        },
+        {
+          "boxId": "3307210230553",
+          "boxName": "Rayman - Raving Rabbids",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Coimbra",
+            "Madeira Shopping"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210230553"
+        },
+        {
+          "boxId": "5026555300254",
+          "boxName": "4x4 Evolution",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Aqua Portimao Shopping Centre",
+            "Barra Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555300254"
+        },
+        {
+          "boxId": "711719654353",
+          "boxName": "Ace Combat - Squadron Leader",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Forum Castelo Branco",
+            "Forum Madeira",
+            "Glicínias Plaza",
+            "La Vie Funchal",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Porto Santa Catarina",
+            "Serra Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719654353"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|3ds|game|animal crossing happy home designer": {
+      "fetchedAt": "2026-12-04T23:23:10.609Z",
+      "query": "Animal Crossing: Happy Home Designer",
+      "platform": "3DS",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T21:48:50.280Z",
+      "catalogAgeMinutesAtSeed": 94.34,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "045496528164",
+        "boxName": "Animal Crossing: Happy Home Designer (No Card)",
+        "categoryName": "3DS Jogos",
+        "sellPrice": 22,
+        "cashPrice": 7,
+        "exchangePrice": 10,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Braga Avenida Central",
+          "Braga Parque",
+          "Coimbra",
+          "Forum Coimbra",
+          "Forum Montijo",
+          "LA Vie Guarda",
+          "Parque Nascente",
+          "Ubbo",
+          "Vila Nova de Gaia Republica"
+        ],
+        "score": 128.3,
+        "titleScore": 0.833,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496528164"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "45496523831",
+          "boxName": "Animal Crossing - New Leaf",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 40,
+          "cashPrice": 14,
+          "exchangePrice": 19,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Avenida Sao Joao Da Madeira",
+            "Barreiro B Planet",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Forum Coimbra",
+            "Forum Madeira",
+            "Forum Montijo",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Oeiras Parque",
+            "Rio Sul Shopping",
+            "Vila Nova de Gaia Republica",
+            "Vila Real Nosso"
+          ],
+          "score": 74.4,
+          "titleScore": 0.444,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=45496523831"
+        },
+        {
+          "boxId": "3499550316094",
+          "boxName": "Animal Hospital",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 8,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3499550316094"
+        },
+        {
+          "boxId": "3307215593769",
+          "boxName": "Adventures Of Tintin: Secret Of Unicorn",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 10,
+          "cashPrice": 3,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama",
+            "Lisboa Almirante",
+            "Maia Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307215593769"
+        },
+        {
+          "boxId": "5030917132179",
+          "boxName": "Angry Birds Star Wars",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.7,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Barra Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917132179"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|3ds|game|animal crossing new leaf": {
+      "fetchedAt": "2026-12-04T23:23:10.609Z",
+      "query": "Animal Crossing: New Leaf",
+      "platform": "3DS",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T21:48:50.280Z",
+      "catalogAgeMinutesAtSeed": 94.34,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "45496523831",
+        "boxName": "Animal Crossing - New Leaf",
+        "categoryName": "3DS Jogos",
+        "sellPrice": 40,
+        "cashPrice": 14,
+        "exchangePrice": 19,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Almada Forum",
+          "Avenida Sao Joao Da Madeira",
+          "Barreiro B Planet",
+          "Braga Parque",
+          "Centro Vasco Da Gama",
+          "Forum Coimbra",
+          "Forum Madeira",
+          "Forum Montijo",
+          "Lisboa Almirante",
+          "Loures Shopping",
+          "Oeiras Parque",
+          "Rio Sul Shopping",
+          "Vila Nova de Gaia Republica",
+          "Vila Real Nosso"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=45496523831"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "045496528164",
+          "boxName": "Animal Crossing: Happy Home Designer (No Card)",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 22,
+          "cashPrice": 7,
+          "exchangePrice": 10,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Braga Avenida Central",
+            "Braga Parque",
+            "Coimbra",
+            "Forum Coimbra",
+            "Forum Montijo",
+            "LA Vie Guarda",
+            "Parque Nascente",
+            "Ubbo",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 66.4,
+          "titleScore": 0.364,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496528164"
+        },
+        {
+          "boxId": "3499550316094",
+          "boxName": "Animal Hospital",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 8,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3499550316094"
+        },
+        {
+          "boxId": "045496522308",
+          "boxName": "New Art Academy",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 4,
+          "cashPrice": 0.6,
+          "exchangePrice": 1.2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Vila Real Nosso"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496522308"
+        },
+        {
+          "boxId": "045496522780",
+          "boxName": "New Style Boutique",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 15,
+          "cashPrice": 5,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Guimaraes Shopping",
+            "Ubbo"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496522780"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|3ds|game|new style boutique 3 styling star": {
+      "fetchedAt": "2026-12-04T23:23:10.609Z",
+      "query": "New Style Boutique 3 - Styling Star",
+      "platform": "3DS",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T21:48:50.280Z",
+      "catalogAgeMinutesAtSeed": 94.34,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "0045496476656",
+        "boxName": "New Style Boutique 3 Styling Star",
+        "categoryName": "3DS Jogos",
+        "sellPrice": 28,
+        "cashPrice": 9,
+        "exchangePrice": 13,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Guimaraes Shopping",
+          "Parque Nascente"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "3"
+        ],
+        "resultNumbering": [
+          "3"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=0045496476656"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "045496522780",
+          "boxName": "New Style Boutique",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 15,
+          "cashPrice": 5,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Guimaraes Shopping",
+            "Ubbo"
+          ],
+          "score": 71.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496522780"
+        },
+        {
+          "boxId": "23272011000",
+          "boxName": "Lego Star Wars 3: The Clone Wars",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 12,
+          "cashPrice": 4,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Loures Shopping"
+          ],
+          "score": 66.4,
+          "titleScore": 0.364,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=23272011000"
+        },
+        {
+          "boxId": "3391891963497",
+          "boxName": "Madagascar 3",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 8,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aqua Portimao Shopping Centre",
+            "Forum Castelo Branco"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3391891963497"
+        },
+        {
+          "boxId": "5030930100605",
+          "boxName": "Sims 3",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 22,
+          "cashPrice": 7,
+          "exchangePrice": 10,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Viseu",
+            "Porto Alameda",
+            "Ubbo"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030930100605"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|gamecube ne lit pas les jeux": {
+      "fetchedAt": "2026-12-04T23:23:12.053Z",
+      "query": "Gamecube ne lit pas les jeux",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "04549637003C",
+          "boxName": "Gamecube, Indigo (Sem Jogo), Descontada",
+          "categoryName": "GameCube Consolas",
+          "sellPrice": 150,
+          "cashPrice": 82,
+          "exchangePrice": 102,
+          "availability": [],
+          "stores": [],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": true
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=04549637003C"
+        },
+        {
+          "boxId": "5055060950012",
+          "boxName": "Resident Evil",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 35,
+          "cashPrice": 15,
+          "exchangePrice": 20,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Parque Nascente",
+            "Madeira Shopping",
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060950012"
+        },
+        {
+          "boxId": "045496960421",
+          "boxName": "Metroid Prime",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 38,
+          "cashPrice": 17,
+          "exchangePrice": 22,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Loures Shopping",
+            "Forum Viseu"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496960421"
+        },
+        {
+          "boxId": "045496950026",
+          "boxName": "Gamecube Memory Card 59",
+          "categoryName": "GameCube Acessórios",
+          "sellPrice": 20,
+          "cashPrice": 4,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aqua Portimao Shopping Centre",
+            "La Vie Funchal",
+            "Oeiras Parque",
+            "Centro Vasco Da Gama",
+            "Forum Algarve"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496950026"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|luigi s mansion": {
+      "fetchedAt": "2026-12-04T23:23:12.863Z",
+      "query": "Luigi's Mansion",
+      "platform": "GameCube",
+      "confidence": "high",
+      "match": {
+        "boxId": "045496960018",
+        "boxName": "Luigi's Mansion",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 42,
+        "cashPrice": 23,
+        "exchangePrice": 28,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Aveiro",
+          "Avenida Sao Joao Da Madeira",
+          "Forum Montijo",
+          "Olhao Algarve Outlet"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496960018"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "045496478070",
+          "boxName": "Luigi's Mansion",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 38,
+          "cashPrice": 13,
+          "exchangePrice": 18,
+          "availability": [],
+          "stores": [],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496478070"
+        },
+        {
+          "boxId": "0045496425289",
+          "boxName": "Luigi's Mansion 3",
+          "categoryName": "Switch Jogos",
+          "sellPrice": 42,
+          "cashPrice": 20,
+          "exchangePrice": 25,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Castelo Branco",
+            "Forum Montijo",
+            "Forum Viseu",
+            "La Vie Funchal",
+            "Lisboa Chiado",
+            "Barreiro B Planet",
+            "Rio Sul Shopping",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Madeira",
+            "Loures Shopping",
+            "Almada Forum",
+            "Madeira Shopping",
+            "Maia Shopping",
+            "Braga Parque",
+            "Torres Vedras Arena Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Serra Shopping",
+            "Glicínias Plaza",
+            "Telheiras",
+            "Guimaraes Shopping",
+            "Oeiras Parque",
+            "Leiria Shopping",
+            "Barra Shopping",
+            "Forum Algarve",
+            "Forum Coimbra",
+            "Porto Santa Catarina",
+            "Braga Avenida Central",
+            "Vila Nova de Gaia Republica",
+            "Lisboa Almirante",
+            "Aveiro",
+            "Vila Real Nosso",
+            "Porto Alameda",
+            "Estacao Viana",
+            "Olhao Algarve Outlet",
+            "LA Vie Guarda",
+            "Alegro Sintra"
+          ],
+          "score": 55,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=0045496425289"
+        },
+        {
+          "boxId": "045496512187",
+          "boxName": "Luigi's Mansion 2 HD",
+          "categoryName": "Switch Jogos",
+          "sellPrice": 40,
+          "cashPrice": 19,
+          "exchangePrice": 24,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Parque Nascente",
+            "Leiria Shopping",
+            "Barra Shopping",
+            "Telheiras",
+            "Glicínias Plaza",
+            "Maia Shopping",
+            "Torres Vedras Arena Shopping",
+            "Porto Santa Catarina",
+            "Vila Nova de Gaia Republica",
+            "Lisboa Almirante",
+            "Porto Alameda",
+            "Forum Viseu",
+            "Rio Sul Shopping",
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 41.7,
+          "titleScore": 0.667,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496512187"
+        },
+        {
+          "boxId": "045496523336",
+          "boxName": "Luigi's Mansion 2: Dark Moon",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 20,
+          "cashPrice": 7,
+          "exchangePrice": 9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Maia Shopping",
+            "Oeiras Parque",
+            "Vila Nova de Gaia Republica",
+            "Lisboa Almirante",
+            "Coimbra",
+            "Vila Real Nosso",
+            "Porto Alameda",
+            "Estacao Viana",
+            "LA Vie Guarda",
+            "Alegro Sintra",
+            "Lisboa Chiado",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Algarve",
+            "Centro Vasco Da Gama",
+            "Barra Shopping",
+            "Parque Nascente"
+          ],
+          "score": 32.1,
+          "titleScore": 0.571,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496523336"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|devil may cry": {
+      "fetchedAt": "2026-12-04T23:23:13.273Z",
+      "query": "Devil May Cry",
+      "platform": "PS2",
+      "confidence": "high",
+      "match": {
+        "boxId": "5055060920107",
+        "boxName": "Devil May Cry",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 20,
+        "cashPrice": 4,
+        "exchangePrice": 7,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Forum Algarve",
+          "Leiria Shopping",
+          "Oeiras Parque",
+          "Vila Nova de Gaia Republica",
+          "Estacao Viana",
+          "Porto Santa Catarina",
+          "LA Vie Guarda",
+          "Forum Montijo",
+          "Ubbo",
+          "Forum Madeira",
+          "Maia Shopping"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5055060920107"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5055060928257",
+          "boxName": "DmC (Devil May Cry)",
+          "categoryName": "Playstation3 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 4,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Vila Nova de Gaia Republica",
+            "Ubbo",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Algarve",
+            "Forum Coimbra",
+            "Barreiro B Planet"
+          ],
+          "score": 100.7,
+          "titleScore": 0.857,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060928257"
+        },
+        {
+          "boxId": "5055060964057",
+          "boxName": "DmC (Devil May Cry)",
+          "categoryName": "Xbox 360 Jogos",
+          "sellPrice": 6,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Madeira Shopping"
+          ],
+          "score": 100.7,
+          "titleScore": 0.857,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060964057"
+        },
+        {
+          "boxId": "5055060940563",
+          "boxName": "Devil May Cry: Definitive Edition",
+          "categoryName": "Xbox One Jogos",
+          "sellPrice": 12,
+          "cashPrice": 5,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 100.7,
+          "titleScore": 0.857,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060940563"
+        },
+        {
+          "boxId": "5055060922774",
+          "boxName": "Devil May Cry 3",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 20,
+          "cashPrice": 4,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Coimbra",
+            "Porto Santa Catarina",
+            "Estacao Viana",
+            "Avenida Sao Joao Da Madeira",
+            "Glicínias Plaza"
+          ],
+          "score": 90.7,
+          "titleScore": 0.857,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060922774"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|call of duty black ops iii": {
+      "fetchedAt": "2026-12-04T23:23:13.671Z",
+      "query": "Call of Duty: Black Ops III",
+      "platform": "PS2",
+      "confidence": "medium",
+      "match": {
+        "boxId": "5030917038488",
+        "boxName": "Call Of Duty 3",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 10,
+        "cashPrice": 2,
+        "exchangePrice": 3,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Oeiras Parque",
+          "Porto Santa Catarina",
+          "Braga Avenida Central",
+          "Vila Nova de Gaia Republica",
+          "Coimbra",
+          "Olhao Algarve Outlet",
+          "Guimaraes Shopping",
+          "Almada Forum",
+          "Forum Viseu",
+          "Rio Sul Shopping",
+          "Forum Madeira",
+          "Maia Shopping"
+        ],
+        "score": 105,
+        "titleScore": 0.75,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "iii"
+        ],
+        "resultNumbering": [
+          "3"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5030917038488"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030917181740",
+          "boxName": "Call of Duty: Black Ops III",
+          "categoryName": "Playstation4 Jogos",
+          "sellPrice": 12,
+          "cashPrice": 5,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Barreiro B Planet",
+            "Porto Alameda",
+            "Rio Sul Shopping",
+            "Lisboa Chiado",
+            "La Vie Funchal",
+            "Ubbo",
+            "Braga Avenida Central",
+            "Vila Nova de Gaia Republica",
+            "Coimbra",
+            "Vila Real Nosso",
+            "Parque Nascente",
+            "Estacao Viana",
+            "Olhao Algarve Outlet",
+            "LA Vie Guarda",
+            "Alegro Sintra",
+            "Guimaraes Shopping",
+            "Almada Forum",
+            "Forum Viseu",
+            "Forum Madeira",
+            "Avenida Sao Joao Da Madeira",
+            "Maia Shopping",
+            "Braga Parque",
+            "Torres Vedras Arena Shopping",
+            "Serra Shopping",
+            "Telheiras",
+            "Forum Coimbra",
+            "Forum Algarve",
+            "Barra Shopping",
+            "Leiria Shopping",
+            "Madeira Shopping",
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Oeiras Parque",
+            "Centro Vasco Da Gama"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "iii"
+          ],
+          "resultNumbering": [
+            "iii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917181740"
+        },
+        {
+          "boxId": "5603625341333",
+          "boxName": "Call Of Duty: Black Ops III/3",
+          "categoryName": "Playstation3 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.7,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira",
+            "Parque Nascente",
+            "Barra Shopping",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Telheiras",
+            "Serra Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Torres Vedras Arena Shopping",
+            "Maia Shopping",
+            "Madeira Shopping",
+            "Loures Shopping",
+            "Porto Santa Catarina",
+            "La Vie Funchal",
+            "Forum Viseu",
+            "Forum Montijo",
+            "Almada Forum",
+            "Guimaraes Shopping",
+            "Alegro Sintra",
+            "Olhao Algarve Outlet",
+            "Estacao Viana",
+            "Porto Alameda",
+            "Vila Real Nosso",
+            "Aveiro",
+            "Lisboa Almirante",
+            "Vila Nova de Gaia Republica",
+            "Braga Avenida Central"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "iii"
+          ],
+          "resultNumbering": [
+            "iii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5603625341333"
+        },
+        {
+          "boxId": "5030917162282",
+          "boxName": "Call of Duty: Black Ops III",
+          "categoryName": "Xbox One Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Santa Catarina",
+            "Vila Nova de Gaia Republica",
+            "Guimaraes Shopping",
+            "Forum Montijo",
+            "Maia Shopping",
+            "Braga Parque",
+            "Torres Vedras Arena Shopping",
+            "Forum Viseu",
+            "Parque Nascente",
+            "Oeiras Parque",
+            "Glicínias Plaza"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "iii"
+          ],
+          "resultNumbering": [
+            "iii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917162282"
+        },
+        {
+          "boxId": "5030917162206",
+          "boxName": "Call Of Duty: Black Ops III/3",
+          "categoryName": "Xbox 360 Jogos",
+          "sellPrice": 6,
+          "cashPrice": 2,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Alameda",
+            "LA Vie Guarda",
+            "Rio Sul Shopping",
+            "Forum Coimbra",
+            "Parque Nascente"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "iii"
+          ],
+          "resultNumbering": [
+            "iii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917162206"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|nba courtside 2002": {
+      "fetchedAt": "2026-12-04T23:23:14.473Z",
+      "query": "NBA Courtside 2002",
+      "platform": "GameCube",
+      "confidence": "high",
+      "match": {
+        "boxId": "045496960049",
+        "boxName": "NBA Courtside 2002",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 8,
+        "cashPrice": 1.9,
+        "exchangePrice": 3,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "LA Vie Guarda",
+          "Porto Alameda"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "2002"
+        ],
+        "resultNumbering": [
+          "2002"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496960049"
+      },
+      "baseline": null,
+      "alternatives": [],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|devil may cry 3": {
+      "fetchedAt": "2026-12-04T23:23:14.880Z",
+      "query": "Devil May Cry 3",
+      "platform": "PS2",
+      "confidence": "high",
+      "match": {
+        "boxId": "5055060922774",
+        "boxName": "Devil May Cry 3",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 20,
+        "cashPrice": 4,
+        "exchangePrice": 7,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Coimbra",
+          "Porto Santa Catarina",
+          "Estacao Viana",
+          "Avenida Sao Joao Da Madeira",
+          "Glicínias Plaza"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "3"
+        ],
+        "resultNumbering": [
+          "3"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5055060922774"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5055060923665",
+          "boxName": "Devil May Cry 3: Special Edition",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 25,
+          "cashPrice": 6,
+          "exchangePrice": 9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Estacao Viana",
+            "Alegro Sintra",
+            "Guimaraes Shopping",
+            "Ubbo",
+            "Barreiro B Planet",
+            "Rio Sul Shopping",
+            "Telheiras",
+            "Forum Coimbra",
+            "Forum Algarve"
+          ],
+          "score": 133.9,
+          "titleScore": 0.889,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060923665"
+        },
+        {
+          "boxId": "5603625184022",
+          "boxName": "Devil May Cry 3 Special Edition",
+          "categoryName": "PC Jogos",
+          "sellPrice": 4,
+          "cashPrice": 0.6,
+          "exchangePrice": 1.2,
+          "availability": [],
+          "stores": [],
+          "score": 103.9,
+          "titleScore": 0.889,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5603625184022"
+        },
+        {
+          "boxId": "5055060964057",
+          "boxName": "DmC (Devil May Cry)",
+          "categoryName": "Xbox 360 Jogos",
+          "sellPrice": 6,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Madeira Shopping"
+          ],
+          "score": 35,
+          "titleScore": 0.75,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060964057"
+        },
+        {
+          "boxId": "5055060960981",
+          "boxName": "Devil May Cry 4",
+          "categoryName": "Xbox 360 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Viseu",
+            "Estacao Viana",
+            "Vila Nova de Gaia Republica",
+            "Forum Algarve"
+          ],
+          "score": 35,
+          "titleScore": 0.75,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "4"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060960981"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|tony hawk s pro skater 3": {
+      "fetchedAt": "2026-12-04T23:23:15.277Z",
+      "query": "Tony Hawk's Pro Skater 3",
+      "platform": "GameCube",
+      "confidence": "high",
+      "match": {
+        "boxId": "5030917016059",
+        "boxName": "Tony Hawks Pro Skater 3",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 12,
+        "cashPrice": 2,
+        "exchangePrice": 4,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Braga Parque",
+          "Almada Forum"
+        ],
+        "score": 110,
+        "titleScore": 0.8,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "3"
+        ],
+        "resultNumbering": [
+          "3"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5030917016059"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SPS1G636B",
+          "boxName": "Tony Hawk's Pro Skater 3, Sem Manual, Caixa",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 25,
+          "cashPrice": 11,
+          "exchangePrice": 14,
+          "availability": [],
+          "stores": [],
+          "score": 105.9,
+          "titleScore": 0.909,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G636B"
+        },
+        {
+          "boxId": "SPS1G636AB",
+          "boxName": "Tony Hawk's Pro Skater 3, + Manual, Caixa",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 32,
+          "cashPrice": 14,
+          "exchangePrice": 18,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra"
+          ],
+          "score": 105.9,
+          "titleScore": 0.909,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G636AB"
+        },
+        {
+          "boxId": "SPS1G636A",
+          "boxName": "Tony Hawk's Pro Skater 3, Perfeito",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 35,
+          "cashPrice": 15,
+          "exchangePrice": 20,
+          "availability": [],
+          "stores": [],
+          "score": 105.9,
+          "titleScore": 0.909,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G636A"
+        },
+        {
+          "boxId": "SPS1G637B",
+          "boxName": "Tony Hawk's Pro Skater 3, Platinum Ed., Sem Manual, Caixa",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 22,
+          "cashPrice": 9,
+          "exchangePrice": 12,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aqua Portimao Shopping Centre"
+          ],
+          "score": 91.9,
+          "titleScore": 0.769,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": false,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [
+            "platinum"
+          ],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": true,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [
+                "platinum"
+              ],
+              "premium": [],
+              "isStandard": false
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G637B"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|wii|game|wii sports resort": {
+      "fetchedAt": "2026-12-04T23:23:15.670Z",
+      "query": "Wii Sports Resort",
+      "platform": "Wii",
+      "confidence": "medium",
+      "match": {
+        "boxId": "045496367CAR",
+        "boxName": "Wii Sports Resort (Cardboard Sleeve)",
+        "categoryName": "Wii Jogos",
+        "sellPrice": 15,
+        "cashPrice": 5,
+        "exchangePrice": 7,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Ubbo",
+          "Vila Nova de Gaia Republica",
+          "Lisboa Almirante",
+          "Aveiro",
+          "Vila Real Nosso",
+          "Porto Alameda",
+          "Alegro Sintra",
+          "Guimaraes Shopping",
+          "Almada Forum",
+          "Forum Montijo",
+          "Forum Viseu",
+          "Rio Sul Shopping",
+          "Avenida Sao Joao Da Madeira",
+          "Torres Vedras Arena Shopping",
+          "Aqua Portimao Shopping Centre",
+          "Centro Vasco Da Gama",
+          "Oeiras Parque",
+          "Parque Nascente"
+        ],
+        "score": 111.7,
+        "titleScore": 0.667,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496367CAR"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "045496367596",
+          "boxName": "Wii Sports Resort (Normal DVD Case)",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 18,
+          "cashPrice": 6,
+          "exchangePrice": 8,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Castelo Branco",
+            "Aveiro",
+            "Coimbra",
+            "Vila Real Nosso",
+            "Porto Alameda",
+            "Estacao Viana",
+            "Olhao Algarve Outlet",
+            "LA Vie Guarda",
+            "Alegro Sintra",
+            "Guimaraes Shopping",
+            "Almada Forum",
+            "Forum Viseu",
+            "Ubbo",
+            "La Vie Funchal",
+            "Barreiro B Planet",
+            "Rio Sul Shopping",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Madeira",
+            "Vila Nova de Gaia Republica",
+            "Lisboa Almirante",
+            "Barra Shopping",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Telheiras",
+            "Glicínias Plaza",
+            "Serra Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Torres Vedras Arena Shopping",
+            "Braga Parque",
+            "Maia Shopping",
+            "Loures Shopping"
+          ],
+          "score": 102.1,
+          "titleScore": 0.571,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496367596"
+        },
+        {
+          "boxId": "04549636WSSR",
+          "boxName": "Wii Sports/Sports Resort (Cardboard Sleeve)",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 20,
+          "cashPrice": 7,
+          "exchangePrice": 9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "La Vie Funchal",
+            "LA Vie Guarda",
+            "Rio Sul Shopping",
+            "Forum Madeira",
+            "Loures Shopping",
+            "Forum Castelo Branco",
+            "Braga Parque",
+            "Aqua Portimao Shopping Centre",
+            "Forum Algarve",
+            "Parque Nascente",
+            "Vila Real Nosso",
+            "Forum Montijo",
+            "Forum Viseu",
+            "Coimbra"
+          ],
+          "score": 96.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=04549636WSSR"
+        },
+        {
+          "boxId": "SWIISPOE003",
+          "boxName": "Wii Sports + Sports Resort (Normal DVD Case)",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 20,
+          "cashPrice": 7,
+          "exchangePrice": 9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Vila Real Nosso",
+            "Maia Shopping"
+          ],
+          "score": 87.1,
+          "titleScore": 0.571,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SWIISPOE003"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "0c1e1dc9-cced-4048-be04-32e12988155c"
+  "generationId": "edc24d7c-9a7a-4337-a4ad-9ed064f25cd0"
 }
