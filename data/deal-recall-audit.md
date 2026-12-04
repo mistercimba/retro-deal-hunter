@@ -1,6 +1,6 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-03T23:33:56.443Z
+Generated: 2026-12-04T02:31:54.233Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 80
 Queue selection: eligible 6; selected 6; deferred 0
@@ -227,6 +227,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Lote de 5 Jogos Super Mario para a Nintendo 3DS](https://www.olx.pt/d/anuncio/lote-de-5-jogos-super-mario-para-a-nintendo-3ds-IDJGMIy.html) | Bundles, High Priority | 2026-11-06T03:43:23.346Z | 2026-11-06T11:32:01.164Z | 7.811 | 2 | — | detail-queue-capacity |
 | [Lote de 8 Jogos para PlayStation 2 (PS2)](https://www.olx.pt/d/anuncio/lote-de-8-jogos-para-playstation-2-ps2-IDJGMZ0.html) | PS1/PS2, Bundles, High Priority | 2026-11-06T03:43:23.346Z | 2026-11-06T11:32:01.164Z | 7.811 | 2 | — | detail-queue-capacity |
 | [Coleção Nintendo Switch Colecionador \| Zelda, Metroid, Amiibos, Edições Especiais](https://www.olx.pt/d/anuncio/coleo-nintendo-switch-colecionador-zelda-metroid-amiibos-edies-especiais-IDJpcXp.html) | Zelda, High Priority | 2026-09-15T14:41:29.859Z | 2026-09-15T21:36:13.681Z | 6.912 | 2 | Pass | detail-queue-capacity |
+| [Lote Super Mario Galaxy 1 e 2 Nintendo Wii completos; cartões VIP por raspar.](https://www.olx.pt/d/anuncio/lote-super-mario-galaxy-1-e-2-nintendo-wii-completos-cartes-vip-por-raspar-IDJKmYk.html) | Bundles, High Priority | 2026-12-03T17:25:03.341Z | 2026-12-03T23:30:04.125Z | 6.084 | 2 | — | detail-queue-capacity |
 | [Retro gamers NES 620 jogos mini game Anniversary edition c 2 comandos](https://www.olx.pt/d/anuncio/retro-gamers-nes-620-jogos-mini-game-anniversary-edition-c-2-comandos-IDJAt47.html) | Bundles, High Priority | 2026-09-16T05:35:27.409Z | 2026-09-16T11:36:20.148Z | 6.015 | 2 | — | detail-queue-capacity |
 | [Conjunto de 4 jogos para Wii U](https://www.olx.pt/d/anuncio/conjunto-de-4-jogos-para-wii-u-IDJxv0w.html) | Bundles, High Priority | 2026-09-17T17:33:52.568Z | 2026-09-17T21:33:46.843Z | 3.998 | 2 | — | detail-queue-capacity |
 | [DS/DSi Ben 10 - triple pack](https://www.olx.pt/d/anuncio/ds-dsi-ben-10-triple-pack-IDI9Ttw.html) | Bundles, High Priority | 2026-09-15T05:36:10.675Z | 2026-09-15T09:35:24.484Z | 3.987 | 2 | — | detail-queue-capacity |
@@ -440,33 +441,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
-- **Persisted snapshot/history rows considered:** 1033
-- **Known timing timelines (historical + rigorous):** 702
+- **Current known timing rows:** 1
+- **Current post-deploy instrumented rows:** 1
+- **Persisted snapshot/history rows considered:** 1034
+- **Known timing timelines (historical + rigorous):** 704
 - **Excluded pre-deploy timing timelines:** 63
-- **Unique post-deploy instrumented timelines:** 639
-- **Complete T0 → T4 timelines:** 80 / 30 minimum
+- **Unique post-deploy instrumented timelines:** 641
+- **Complete T0 → T4 timelines:** 81 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 639 | 80 | 23.5% | 75.043 | 77.04 |
-| High Priority | 563 | 60 | 24.7% | 63.972 | 50.142 |
+| All eligible | 641 | 81 | 23.4% | 74.011 | 77.04 |
+| High Priority | 564 | 60 | 24.6% | 63.972 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 170 | 52 | 52.3% | 7.765 | 12.229 |
 | GameCube | 4 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 195 | 0 | 15.9% | 78.009 | 108.142 |
-| Bundles | 389 | 11 | 15.4% | 72.122 | 51.194 |
+| Bundles | 390 | 11 | 15.4% | 71.959 | 51.194 |
 
 ## Run metrics
 
 - **eligible_total:** 6
 - **selected_total:** 6
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 0
-- **fresh_unattempted_selected:** 0
+- **fresh_unattempted_total:** 1
+- **fresh_unattempted_selected:** 1
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -480,27 +481,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 2
+- **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 6
+- **eligible_retry_state_partial_bundle:** 5
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 6
-- **retry_selected_share:** 1
+- **retry_selected_total:** 5
+- **retry_selected_share:** 0.8333
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 3 | 0 | 0.01 | 0.01 | 0.01 |
+| discovery_to_queue | 5 | 0 | 0 | 0.01 | 0.01 |
 | queue_to_first_valuation_attempt | 6 | 0 | 0 | 0 | 0 |
-| discovery_to_first_reference_found | 80 | 5.01 | 12.17 | 42.22 | 144.23 |
+| discovery_to_first_reference_found | 81 | 6.12 | 12.17 | 42.22 | 144.23 |
 | discovery_to_shortlist_watch_or_better | 14 | 6.19 | 24.2 | 42.22 | 77.04 |
-| t0_to_t1_detail_selection | 639 | 6.12 | 24.53 | 75.04 | 1439.92 |
-| t1_to_t2_detail_fetch | 639 | 0.03 | 0.05 | 0.07 | 329.99 |
-| t2_to_t3_first_reference | 80 | 0.06 | 0.09 | 0.11 | 39.07 |
-| t3_to_t4_final_decision | 80 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 264 | 6.2 | 42.18 | 77.04 | 288.83 |
+| t0_to_t1_detail_selection | 641 | 6.12 | 24.53 | 74.01 | 1439.92 |
+| t1_to_t2_detail_fetch | 641 | 0.03 | 0.05 | 0.07 | 329.99 |
+| t2_to_t3_first_reference | 81 | 0.06 | 0.09 | 0.11 | 39.07 |
+| t3_to_t4_final_decision | 81 | 0 | 0 | 0 | 0 |
+| t0_to_t4_time_to_deal | 265 | 6.2 | 42.18 | 77.04 | 288.83 |
 
 ## PriceCharting backlog / debt
 
