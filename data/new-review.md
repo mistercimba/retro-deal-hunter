@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-03T23:22:46.998Z
+Generated: 2026-12-04T07:23:09.679Z
 Detail provider: direct-browser
-New candidates received: 93
+New candidates received: 136
 Carried from previous queue: 299
-Review queue considered: 392
-Uncached candidates before retention: 392
+Review queue considered: 435
+Uncached candidates before retention: 435
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 92 (0 stale + 92 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 135 (0 stale + 135 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBA | The legend of Zelda collection 7 jeux en 1 Nintendo Game Boy advance (cartmod) | 19.00 EUR | — | GBA confirmed | The legend of Zelda collection 7 jeux en 1 Nintendo Game Boy advance (cartmod) - ⚠️ carte mode⚠️ vous savez ce que vous achetez🫵 Description voir deuxième photo😉 | — | [Open on Vinted](https://www.vinted.pt/items/11062778740-the-legend-of-zelda-collection-7-jeux-en-1-nintendo-game-boy-advance-cartmod) |
 
 ## Deferred
 
-- The legend of Zelda collection 7 jeux en 1 Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 3 juegos Zelda Oracle Ages Seasons Link's Awakening DX Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - Fourreau Pack Game Boy Zelda Tetris (non officiel) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +324,4 @@ No queued candidates have item details available yet.
 - The Legend of Zelda : The Minish Cap - Nintendo Game Boy Advance - GBA — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda links awakening jeu Nintendo game boy — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda dx — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Insert custom NES control deck The legend of Zelda — Vinted public item returned HTTP 404; removed from persistent queue
+- Zelda collector GameCube — remains in bounded persistent queue; detail budget exhausted for this run
