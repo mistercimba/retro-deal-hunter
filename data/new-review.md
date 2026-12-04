@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T11:23:00.261Z
+Generated: 2026-12-04T12:23:30.238Z
 Detail provider: direct-browser
-New candidates received: 112
+New candidates received: 212
 Carried from previous queue: 299
-Review queue considered: 411
-Uncached candidates before retention: 411
+Review queue considered: 511
+Uncached candidates before retention: 506
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 111 (0 stale + 111 over capacity)
+Evicted by queue retention: 206 (0 stale + 206 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 5
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda Game Boy | Lot jeux Game Boy Nintendo Zelda | 100.00 EUR | — | Game Boy confirmed | Lot jeux Game Boy Nintendo Zelda - Lot de 6 jeux Game Boy Nintendo : Zelda oracle of seasons, Zelda oracle of ages, Jurassic Park, Mortal Kombat 2, Battle unit Zeoth, Super Rc pro am Bon état général… | — | [Open on Vinted](https://www.vinted.pt/items/10824587965-lot-jeux-game-boy-nintendo-zelda) |
+| Zelda NES | Jeu vidéo Zelda II: The Adventure of Link - Nintendo disk famicom - nes Japon - IDOC14 | 24.90 EUR | — | NES confirmed | Jeu vidéo Zelda II: The Adventure of Link - Nintendo disk famicom - nes Japon - IDOC14 - Jeu vidéo Zelda II: The Adventure of Link - Nintendo disk famicom - nes Japon Pain au levant. Le jeu rétro à p… | — | [Open on Vinted](https://www.vinted.pt/items/10596223300-jeu-video-zelda-ii-the-adventure-of-link-nintendo-disk-famicom-nes-japon-idoc14) |
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu vidéo Zelda II: The Adventure of Link - Nintendo disk famicom - nes Japon - IDOC14 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Classics The Legend of Zelda Europe — remains in bounded persistent queue; detail budget exhausted for this run
 - Déco murale réplique XL jeu"Zelda" NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Classics — remains in bounded persistent queue; detail budget exhausted for this run
@@ -311,6 +310,7 @@ Terminal detail failures evicted: 0
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
+- Piedras Espirituales Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - House de protection - Nintendo Switch - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
@@ -318,10 +318,18 @@ Terminal detail failures evicted: 0
 - Nintendo GBA Zelda The Minish Cap — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube + 48 games — remains in bounded persistent queue; detail budget exhausted for this run
 - Flashcard R4 Ds Dsi 2Ds 3Ds con tutti i giochi Pokémon dal Gb al Ds Super Mario e Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Nintendo GameCube + 2 manettes + 3 jeux PAL très peu servie — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda : The Minish Cap - Nintendo Game Boy Advance - GBA — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda links awakening jeu Nintendo game boy — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 boîte custom N64 Donkey Kong 64 avec cale Nintendo Switch et Notice Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda ocarina of Time 3d Nintendo 3ds PAL Ita - Completo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda dx — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda collector GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- 3DS XL Animal Crossing Edition 64 GB Games Hello Kitty Pokemon Mario Zelda + more! — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 Demo - Playstation 1 - PS1 Demo — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮 Nintendo GameCube violette + 3 jeux complets + accessoires — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot 2 jeux vidéo pc bigbox chine paris 1313 — Explicit unsupported platform in title
+- Coque Nintendo Wii noire d'origine – Lot pièces détachées — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes rose pour gamecube — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes orange pour gamecube — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes vert - verte pour gamecube — Obvious non-game/accessory/packaging listing
