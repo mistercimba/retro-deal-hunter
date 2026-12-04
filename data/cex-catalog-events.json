@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-03T21:48:02.295Z",
-    "catalogGeneratedAt": "2026-12-03T21:48:00.510Z",
+    "generatedAt": "2026-12-04T01:48:56.930Z",
+    "catalogGeneratedAt": "2026-12-04T01:48:55.697Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5279,
+    "currentOnlineCount": 5280,
     "trackedProductCount": 16535,
-    "eventCount": 9,
+    "eventCount": 3,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 4,
-      "OUT_OF_STOCK": 5,
+      "RESTOCK": 2,
+      "OUT_OF_STOCK": 1,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,9 +23,9 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "OUT_OF_STOCK",
+      "type": "RESTOCK",
       "key": "DS|45496738532",
-      "at": "2026-12-03T21:48:02.295Z",
+      "at": "2026-12-04T01:48:56.930Z",
       "freshnessState": "live-confirmed",
       "platform": "DS",
       "boxId": "45496738532",
@@ -33,84 +33,24 @@
       "cexUrl": "https://pt.webuy.com/product-detail?id=45496738532"
     },
     {
-      "type": "RESTOCK",
-      "key": "DS|5024866338485",
-      "at": "2026-12-03T21:48:02.295Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5024866338485",
-      "boxName": "Bella Sara",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5024866338485"
-    },
-    {
       "type": "OUT_OF_STOCK",
-      "key": "GameCube|SLEGGCS105B",
-      "at": "2026-12-03T21:48:02.295Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "SLEGGCS105B",
-      "boxName": "Fire Emblem: Path of Radiance, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS105B"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "N64|045496870355C",
-      "at": "2026-12-03T21:48:02.295Z",
-      "freshnessState": "live-confirmed",
-      "platform": "N64",
-      "boxId": "045496870355C",
-      "boxName": "Jet Force Gemini, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496870355C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1202AB",
-      "at": "2026-12-03T21:48:02.295Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1202AB",
-      "boxName": "Crash Bash, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1202AB"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|3546430101698",
-      "at": "2026-12-03T21:48:02.295Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3546430101698",
-      "boxName": "Terminator - Dawn Of Fate",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430101698"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|SLEGPS2S1669B",
-      "at": "2026-12-03T21:48:02.295Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "SLEGPS2S1669B",
-      "boxName": "Silent Hill 2 Directors Cut Platinum Edition (Sem DLC), + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1669B"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Switch|3665962014952",
-      "at": "2026-12-03T21:48:02.295Z",
+      "key": "Switch|3307216092162",
+      "at": "2026-12-04T01:48:56.930Z",
       "freshnessState": "live-confirmed",
       "platform": "Switch",
-      "boxId": "3665962014952",
-      "boxName": "Chef Life: A Restaurant Simulator",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3665962014952"
+      "boxId": "3307216092162",
+      "boxName": "Legendary Fishing",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307216092162"
     },
     {
       "type": "RESTOCK",
-      "key": "Wii|SWIISPOE003",
-      "at": "2026-12-03T21:48:02.295Z",
+      "key": "Switch|4015918161183",
+      "at": "2026-12-04T01:48:56.930Z",
       "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "SWIISPOE003",
-      "boxName": "Wii Sports + Sports Resort (Normal DVD Case)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SWIISPOE003"
+      "platform": "Switch",
+      "boxId": "4015918161183",
+      "boxName": "Emergency Call - The Attack Squad",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4015918161183"
     }
   ]
 }
