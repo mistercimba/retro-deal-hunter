@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T05:48:56.812Z",
+    "generatedAt": "2026-12-04T08:32:45.332Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -346,33 +346,23 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-04T05:48:56.812Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-04T08:32:45.332Z",
     "cexLocalCatalogGameCount": 16531,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-04T01:48:55.697Z",
+      "previousGeneratedAt": "2026-12-04T05:48:56.812Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 1,
+      "removedOnlineCount": 0,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 7,
-      "changedProductCount": 7,
+      "availabilityChangedCount": 0,
+      "changedProductCount": 0,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [
-        "PS2|5026555301381"
-      ],
+      "removedOnlineKeys": [],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
-      "availabilityChangedKeys": [
-        "3DS|23272011000",
-        "PS2|5026555301381",
-        "PS2|8717418064495",
-        "Switch|3307216092162",
-        "Switch|3700664525600",
-        "Wii|045496369477",
-        "Wii|4005209120326"
-      ]
+      "availabilityChangedKeys": []
     },
     "pricechartingLookups": 5279,
     "pricechartingHttpRequests": 0,
@@ -386,7 +376,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.92362,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-04T05:40:58.938Z",
+    "fxFetchedAt": "2026-12-04T08:24:50.854Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -394,17 +384,17 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 751,
+      "observationCount": 770,
       "suppressionCount": 100,
       "suppressedCount": 100,
-      "suppressedNoComparableCount": 99,
-      "suppressedCheaperMarketplaceCount": 1,
+      "suppressedNoComparableCount": 100,
+      "suppressedCheaperMarketplaceCount": 0,
       "downgradeCount": 0,
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-03T23:21:34.188Z",
-        "2026-12-03T23:21:35.793Z"
+        "2026-12-04T08:21:28.141Z",
+        "2026-12-04T08:21:29.531Z"
       ],
       "olxSnapshotGeneratedAt": [
         "2026-12-04T05:23:57.881Z"
@@ -1041,32 +1031,21 @@
       "verdict": "WATCH",
       "risk": [
         "gap depende de CIB; CeX não garante manual/completude total",
-        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 9.99,
-      "marketplaceMedian": 9.99,
-      "marketplaceP25": 9.99,
-      "priceChartingVsMarketRatio": 8.41,
-      "marketReferenceConfidence": "undercut",
-      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
-      "marketplaceCoverageStatus": "undercut",
-      "cheaperComparableCount": 1,
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [
-        "10920964114"
-      ],
-      "cheaperComparableListings": [
-        {
-          "source": "vinted",
-          "id": "10920964114",
-          "title": "New Style Boutique 3 Styling Star Nintendo 3DS",
-          "price": 9.99,
-          "currency": "EUR",
-          "url": "https://www.vinted.pt/items/10920964114"
-        }
-      ]
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
     },
     {
       "boxId": "SLEGPS2S1445B",
@@ -12831,32 +12810,21 @@
       "verdict": "WATCH",
       "risk": [
         "gap depende de CIB; CeX não garante manual/completude total",
-        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
-      "activeComparableCount": 1,
-      "marketplaceFloor": 9.99,
-      "marketplaceMedian": 9.99,
-      "marketplaceP25": 9.99,
-      "priceChartingVsMarketRatio": 8.41,
-      "marketReferenceConfidence": "undercut",
-      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
-      "marketplaceCoverageStatus": "undercut",
-      "cheaperComparableCount": 1,
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [
-        "10920964114"
-      ],
-      "cheaperComparableListings": [
-        {
-          "source": "vinted",
-          "id": "10920964114",
-          "title": "New Style Boutique 3 Styling Star Nintendo 3DS",
-          "price": 9.99,
-          "currency": "EUR",
-          "url": "https://www.vinted.pt/items/10920964114"
-        }
-      ]
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
     },
     {
       "boxId": "SLEGPS2S1445B",
@@ -15919,18 +15887,5 @@
       "cheaperComparableListings": []
     }
   ],
-  "marketplaceAlternatives": [
-    {
-      "cexBoxId": "0045496476656",
-      "cexTarget": "New Style Boutique 3 Styling Star",
-      "platform": "3DS",
-      "cexPrice": 28,
-      "source": "vinted",
-      "id": "10920964114",
-      "title": "New Style Boutique 3 Styling Star Nintendo 3DS",
-      "price": 9.99,
-      "currency": "EUR",
-      "url": "https://www.vinted.pt/items/10920964114"
-    }
-  ]
+  "marketplaceAlternatives": []
 }
