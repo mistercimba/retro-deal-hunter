@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-04T01:48:56.930Z
+Generated: 2026-12-04T05:48:58.375Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-04T01:48:55.697Z
+Catalog: 2026-12-04T05:48:56.812Z
 Bootstrap: no
-Current online: 5280
+Current online: 5279
 Tracked products: 16535
-Events: 3
+Events: 1
 Deal alerts: 0
 
 ## Event counts
@@ -15,7 +15,7 @@ Deal alerts: 0
 | Type | Count |
 |---|---:|
 | NEW_ONLINE | 0 |
-| RESTOCK | 2 |
+| RESTOCK | 0 |
 | OUT_OF_STOCK | 1 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
@@ -25,7 +25,5 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| RESTOCK | Diddy Kong Racing | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=45496738532) |
-| OUT_OF_STOCK | Legendary Fishing | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307216092162) |
-| RESTOCK | Emergency Call - The Attack Squad | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4015918161183) |
+| OUT_OF_STOCK | Piglet's Big Game | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5026555301381) |
 
