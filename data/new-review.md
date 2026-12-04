@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T18:27:22.486Z
+Generated: 2026-12-04T19:23:53.081Z
 Detail provider: direct-browser
-New candidates received: 223
+New candidates received: 201
 Carried from previous queue: 299
-Review queue considered: 522
-Uncached candidates before retention: 522
+Review queue considered: 500
+Uncached candidates before retention: 499
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 222 (0 stale + 222 over capacity)
+Evicted by queue retention: 199 (0 stale + 199 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda NES instruction booklet | 30.00 EUR | — | NES confirmed | The Legend of Zelda NES instruction booklet - Voor de retro-verzamelaar: Originele handleiding van The Legend of Zelda (NES). Perfect om jouw losse 'loose' game of doosje weer compleet te maken. Dit … | — | [Open on Vinted](https://www.vinted.pt/items/10659970695-the-legend-of-zelda-nes-instruction-booklet) |
+| Zelda NES | Carte zelda nes | 30.00 EUR | — | NES confirmed | Carte zelda nes - Carte originale… pas de repro! Elle n’est pas en bon etat et on a ecrit dessus… d’ou le prix…. | — | [Open on Vinted](https://www.vinted.pt/items/10574382585-carte-zelda-nes) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Carte zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Boy Advance Sp + Jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 Jeux Zelda Game Boy Color - Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nes - Notice originale et boite repro - FAH — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,8 @@ Terminal detail failures evicted: 0
 - Zelda a Link between Worlds ,3ds Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Tarjeta +545 juegos Pokemon Animal Crossing Zelda válido para todas las NDS/3DS — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Tri Force Heroes Nintendo 3DS pal ita — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Pack accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing

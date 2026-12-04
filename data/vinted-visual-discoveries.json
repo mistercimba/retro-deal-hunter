@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T18:28:44.789Z",
-    "sourceReviewGeneratedAt": "2026-12-04T18:27:22.486Z",
-    "sourceCandidatesGeneratedAt": "2026-12-04T18:21:30.553Z",
+    "generatedAt": "2026-12-04T19:24:39.394Z",
+    "sourceReviewGeneratedAt": "2026-12-04T19:23:53.081Z",
+    "sourceCandidatesGeneratedAt": "2026-12-04T19:21:50.679Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 155,
-    "visualInputCount": 156,
+    "freshCandidateInputCount": 141,
+    "visualInputCount": 142,
     "enabled": true,
-    "eligibleCount": 156,
+    "eligibleCount": 142,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 3,
-      "gamecube": 2,
-      "ps1-ps2": 146,
-      "bundle": 4,
-      "other": 0
+      "zelda-other": 2,
+      "gamecube": 0,
+      "ps1-ps2": 131,
+      "bundle": 5,
+      "other": 3
     },
     "selectedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 2,
-      "ps1-ps2": 1,
+      "gamecube": 0,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-other": 1,
       "gamecube": 0,
-      "ps1-ps2": 145,
-      "bundle": 3,
-      "other": 0
+      "ps1-ps2": 128,
+      "bundle": 4,
+      "other": 3
     },
-    "completedCount": 5,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 150,
+    "deferredByBudget": 136,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "primaryTransientRetries": 1,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,27 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10659970695",
-      "title": "The Legend of Zelda NES instruction booklet",
+      "listingId": "10574382585",
+      "title": "Carte zelda nes",
       "price": "30.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/10659970695-the-legend-of-zelda-nes-instruction-booklet",
+      "url": "https://www.vinted.pt/items/10574382585-carte-zelda-nes",
       "components": [
         {
-          "label": "The Legend of Zelda Instruction Booklet",
+          "label": "The Legend of Zelda Map and Strategy Guide",
           "type": "accessory",
           "platform": "NES",
           "edition": null,
-          "region": "PAL",
+          "region": "FAH",
           "confidence": 0.95,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
@@ -107,7 +107,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda Instruction Booklet",
+            "title": "The Legend of Zelda Map and Strategy Guide",
             "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -153,60 +153,48 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e41532ae7888eedc29a7f3c12f199409441d3f8238f204ba8df0da1e8ecda7b3"
+      "visualInputFingerprint": "6c88304e69cf9af515ee952fd8e9e7f19092c2872b6a9d0e07dd5b8e87638560"
     },
     {
       "source": "vinted",
-      "listingId": "11048968412",
-      "title": "Lot de 4 jeux Gamecube version US",
-      "price": "30.00",
+      "listingId": "11087034944",
+      "title": "Golden sun + Zelda+ Lady Sia GBA",
+      "price": "80.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11048968412-lot-de-4-jeux-gamecube-version-us",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11087034944-golden-sun-zelda-lady-sia-gba",
       "components": [
         {
-          "label": "Luigi's Mansion",
+          "label": "Golden Sun: The Lost Age",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "GBA",
           "edition": null,
-          "region": "NTSC-U",
-          "confidence": 0.99,
+          "region": "FR",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "NBA Courtside 2002",
+          "label": "Lady Sia",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "GBA",
           "edition": null,
-          "region": "NTSC-U",
-          "confidence": 0.99,
+          "region": "EUR",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Tony Hawk's Pro Skater 3",
+          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "GBA",
           "edition": null,
-          "region": "NTSC-U",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wave Race: Blue Storm",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-U",
-          "confidence": 0.99,
+          "region": "EUR",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -219,76 +207,62 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Luigi's Mansion",
-            "platform": "GameCube",
+            "title": "Golden Sun: The Lost Age",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "NBA Courtside 2002",
-            "platform": "GameCube",
+            "title": "Lady Sia",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Tony Hawk's Pro Skater 3",
-            "platform": "GameCube",
+            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wave Race: Blue Storm",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 80,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 7.5,
+          "bundleUnitPrice": 26.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1333
+          "identifiedValueDensity": 0.0375
         },
         "evidence": {
           "positive": {
@@ -297,7 +271,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -305,52 +279,32 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2a81ce94d385a1ec8d4aca89c9e534becdc46201046e3f91afecbd1ca96f4029"
+      "visualInputFingerprint": "2d6753da69a6a04332cb5da04667db7e595ffe35cc132f43d4151b3d0d8d59ce"
     },
     {
       "source": "vinted",
-      "listingId": "11086227561",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
-      "price": "34.99",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11086227561-the-legend-of-zelda-collection-gba-7-jeux-en-1",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "Unofficial multi-game cartridge and custom case",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6723d80aedaf4924a4db64e7e7d106916ac59114c4e0c5210e9b3f615c069791"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11086283759",
-      "title": "Pack Accessoires Hello Kitty Nintendo 3DS + écouteurs",
-      "price": "14.90",
+      "listingId": "11083892747",
+      "title": "Lot 3 jeux Nintendo 3DS : La Nouvelle Maison du Style, Disney Magical World, Nintendogs + Cats",
+      "price": "15.00",
       "currency": "EUR",
       "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11086283759-pack-accessoires-hello-kitty-nintendo-3ds-ecouteurs",
+      "url": "https://www.vinted.pt/items/11083892747-lot-3-jeux-nintendo-3ds-la-nouvelle-maison-du-style-disney-magical-world-nintendogs-cats",
       "components": [
         {
-          "label": "Nintendo 3DS Game Traveller Earbuds",
-          "type": "accessory",
+          "label": "Disney Magical World",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo présente La Nouvelle Maison du Style",
+          "type": "game",
           "platform": "3DS",
           "edition": null,
           "region": null,
@@ -361,12 +315,12 @@
           ]
         },
         {
-          "label": "Hello Kitty Nintendo 3DS Game Traveller Essentials Pack",
-          "type": "accessory",
+          "label": "Nintendogs + Cats",
+          "type": "game",
           "platform": "3DS",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -379,7 +333,21 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo 3DS Game Traveller Earbuds",
+            "title": "Disney Magical World",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo présente La Nouvelle Maison du Style",
             "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -393,34 +361,112 @@
             ]
           },
           {
-            "title": "Hello Kitty Nintendo 3DS Game Traveller Essentials Pack",
+            "title": "Nintendogs + Cats",
             "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 14.9,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 7.45,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1342
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "47be13229176802b237177243ea0b127951fac347d8112ffdae97edbfa77c51e"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11087248642",
+      "title": "Pack de 2 Juegos Tekken para PlayStation 2",
+      "price": "21.90",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11087248642-pack-de-2-juegos-tekken-para-playstation-2",
+      "components": [
+        {
+          "label": "Tekken 4",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Tekken 4",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 21.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 21.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0457
         },
         "evidence": {
           "positive": {
@@ -429,172 +475,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 14.9,
+            "listingWideAskingPrice": 21.9,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "3DS",
-        "category": "3ds",
-        "label": "3DS",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "fec5c1ae6965e5396b9972c2f2ab8a39bd180078ee4f1db49f33f457a450124b"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11086407384",
-      "title": "Giochi ps2 Bundle",
-      "price": "34.99",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11086407384-giochi-ps2-bundle",
-      "components": [
-        {
-          "label": "Devil May Cry",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Devil May Cry 3",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dynasty Warriors 5",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Final Fantasy X",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Devil May Cry",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Devil May Cry 3",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dynasty Warriors 5",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Final Fantasy X",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 34.99,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 8.75,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1143
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 34.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ab40ec758accb156e2ff4a7942f716b090e2142a88bcb2ee9de1f7cf2eb1036f"
+      "visualInputFingerprint": "4b3440524db475365fef25a7fbab6723f074848fb1d52a684b24126baf984859"
     }
   ]
 }
