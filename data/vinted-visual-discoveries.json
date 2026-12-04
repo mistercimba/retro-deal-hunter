@@ -1,30 +1,30 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T08:23:48.245Z",
-    "sourceReviewGeneratedAt": "2026-12-04T08:22:26.040Z",
-    "sourceCandidatesGeneratedAt": "2026-12-04T08:21:28.141Z",
+    "generatedAt": "2026-12-04T09:24:06.809Z",
+    "sourceReviewGeneratedAt": "2026-12-04T09:23:04.457Z",
+    "sourceCandidatesGeneratedAt": "2026-12-04T09:21:46.934Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 34,
-    "visualInputCount": 34,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 53,
+    "visualInputCount": 54,
     "enabled": true,
-    "eligibleCount": 34,
+    "eligibleCount": 54,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
+      "zelda-other": 2,
       "gamecube": 0,
-      "ps1-ps2": 29,
-      "bundle": 2,
-      "other": 3
+      "ps1-ps2": 39,
+      "bundle": 6,
+      "other": 7
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
+      "zelda-other": 2,
       "gamecube": 0,
-      "ps1-ps2": 5,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
@@ -32,20 +32,20 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 24,
-      "bundle": 1,
-      "other": 3
+      "ps1-ps2": 36,
+      "bundle": 5,
+      "other": 7
     },
-    "completedCount": 5,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 28,
+    "deferredByBudget": 48,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 10,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 4,
+      "primaryApiRequests": 3,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 3,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,517 +75,24 @@
       "listingCalls": 6,
       "listingTimeouts": 1
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11080388120",
-      "title": "Lot de 2 Demo - Playstation 1 - PS1",
-      "price": "3.99",
+      "listingId": "11080548124",
+      "title": "Lot de 4 Clés Collector Resident Evil 2 PS1 PS5 – Commissariat RPD (Neuf)",
+      "price": "25.00",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11080388120-lot-de-2-demo-playstation-1-ps1",
+      "url": "https://www.vinted.pt/items/11080548124-lot-de-4-cles-collector-resident-evil-2-ps1-ps5-commissariat-rpd-neuf",
       "components": [
         {
-          "label": "Bloody Roar (Demo)",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Demo One",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Bloody Roar (Demo)",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Demo One",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3.99,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5013
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c746f66b5ee0b5d3ad0b8def3d578540ece3b0b1352f3907b34d33e95e584618"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11080382849",
-      "title": "Lot de 3 Demo - Playstation 1 - PS1",
-      "price": "3.99",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11080382849-lot-de-3-demo-playstation-1-ps1",
-      "components": [
-        {
-          "label": "Demo One",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Fighting Force (Demo)",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "radicalgames@psygnosis v.2",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Demo One",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Fighting Force (Demo)",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "radicalgames@psygnosis v.2",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3.99,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.7519
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ff17fe0f5bd23e5967010e3f8bb721e7322c476846424dfb4851b3dd217badaa"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11080375594",
-      "title": "Lot de 3 Demo - Playstation 1 - PS1",
-      "price": "3.99",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11080375594-lot-de-3-demo-playstation-1-ps1",
-      "components": [
-        {
-          "label": "Demo One",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": "Demo",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Moto Racer 2 (Demo)",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": "Demo",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomb Raider III (Demo)",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": "Demo",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Demo One",
-            "platform": null,
-            "edition": "Demo",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Moto Racer 2 (Demo)",
-            "platform": null,
-            "edition": "Demo",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider III (Demo)",
-            "platform": null,
-            "edition": "Demo",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3.99,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.7519
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a79a958a5eebe0a97dad85f84bf9c74497eddd38f6f581baadd419a310b0ad79"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11080368432",
-      "title": "Lot de 3 Demon - playstation 1 - PS1",
-      "price": "3.99",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11080368432-lot-de-3-demon-playstation-1-ps1",
-      "components": [
-        {
-          "label": "Fighting Force (Demo)",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "MDK Playmag Demo",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomb Raider III (Demo)",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Fighting Force (Demo)",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "MDK Playmag Demo",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider III (Demo)",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3.99,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.7519
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e9ec617df66b58e4ece8f0a6ec0f55a5ff83b8cc8fa89a814568212739c91aa6"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11080237228",
-      "title": "Nintendo ds presenta Sonic Classic Collection Sega",
-      "price": "6.89",
-      "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11080237228-nintendo-ds-presenta-sonic-classic-collection-sega",
-      "components": [
-        {
-          "label": "Nintendo DSi",
-          "type": "console",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Sonic Classic Collection",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
+          "label": "Resident Evil R.P.D. Key Box with Keys",
+          "type": "accessory",
+          "platform": null,
+          "edition": "Collector's Edition",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -596,26 +103,13 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo DSi",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sonic Classic Collection",
-            "platform": "DS",
+            "title": "Resident Evil R.P.D. Key Box with Keys",
+            "platform": null,
+            "edition": "Collector's Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -628,20 +122,24 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 6.89,
+        "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.44,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2903
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -650,7 +148,133 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 6.89,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b527302214d21a0d8ff259073e7fd9a2a665c9f347a64d0c02ed4d99c37e243c"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11080647289",
+      "title": "Lot jeux ps1",
+      "price": "30.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11080647289-lot-jeux-ps1",
+      "components": [
+        {
+          "label": "Rayman Rush",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Star Wars Episode I: La Menace Fantôme",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "TOCA Touring Car Championship",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Rayman Rush",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Star Wars Episode I: La Menace Fantôme",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "TOCA Touring Car Championship",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -658,7 +282,39 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "bb8fcec9d738928188c5a5ec491564a068dd69d396c91920e478015be53fea49"
+      "visualInputFingerprint": "890e0c2990ae97d0fbdd91269e1dcdb730b976d5a54d65f20a73dc5793286cf0"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11080597483",
+      "title": "Lot de boîtes de jeux vidéos vides",
+      "price": "70.00",
+      "currency": "EUR",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11080597483-lot-de-boites-de-jeux-videos-vides",
+      "components": [],
+      "risks": [
+        {
+          "type": "packaging-only",
+          "label": "Lot de boîtes de jeux vidéos vides",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "153af919cf27b51d36151e494fd71be16a39209f2530701cca9e542cb2f4c4c5"
     }
   ]
 }

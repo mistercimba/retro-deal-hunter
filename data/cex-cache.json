@@ -88253,7 +88253,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|wii|game|wii play": {
-      "fetchedAt": "2026-12-03T07:24:53.716Z",
+      "fetchedAt": "2026-12-04T09:24:08.795Z",
       "query": "Wii Play",
       "platform": "Wii",
       "confidence": "medium",
@@ -88269,10 +88269,10 @@
           "Disponível online"
         ],
         "stores": [
+          "Forum Madeira",
           "Rio Sul Shopping",
           "Barreiro B Planet",
           "Ubbo",
-          "Forum Viseu",
           "Forum Montijo",
           "Almada Forum",
           "Olhao Algarve Outlet",
@@ -88282,8 +88282,8 @@
           "Aveiro",
           "Vila Nova de Gaia Republica",
           "Braga Avenida Central",
+          "Forum Viseu",
           "Forum Castelo Branco",
-          "Loures Shopping",
           "Madeira Shopping",
           "Maia Shopping",
           "Braga Parque",
@@ -88295,7 +88295,7 @@
           "Barra Shopping",
           "Leiria Shopping",
           "Oeiras Parque",
-          "Forum Madeira"
+          "Loures Shopping"
         ],
         "score": 111.7,
         "titleScore": 0.667,
@@ -88356,16 +88356,16 @@
           ],
           "stores": [
             "Madeira Shopping",
-            "Vila Real Nosso",
-            "Olhao Algarve Outlet",
-            "Forum Viseu",
-            "Barreiro B Planet",
-            "Rio Sul Shopping",
-            "Avenida Sao Joao Da Madeira",
-            "Loures Shopping",
             "Aqua Portimao Shopping Centre",
             "Centro Vasco Da Gama",
-            "Parque Nascente"
+            "Parque Nascente",
+            "Loures Shopping",
+            "Avenida Sao Joao Da Madeira",
+            "Rio Sul Shopping",
+            "Barreiro B Planet",
+            "Forum Viseu",
+            "Olhao Algarve Outlet",
+            "Vila Real Nosso"
           ],
           "score": 111.7,
           "titleScore": 0.667,
@@ -126870,7 +126870,483 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|ps1|game|star wars episode i la menace fantome": {
+      "fetchedAt": "2026-12-04T09:24:08.061Z",
+      "query": "Star Wars Episode I: La Menace Fantôme",
+      "platform": "PS1",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5601887628988",
+          "boxName": "Star Wars: Episode VIII - The Last Jedi (2017)",
+          "categoryName": "Blu-Ray Filmes",
+          "sellPrice": 10,
+          "cashPrice": 4,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Santa Catarina",
+            "Aqua Portimao Shopping Centre",
+            "Ubbo",
+            "Oeiras Parque",
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 46.2,
+          "titleScore": 0.462,
+          "platformMatch": false,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5601887628988"
+        },
+        {
+          "boxId": "8717418480882",
+          "boxName": "Star Wars, Episode VII - The Force Awakens 2015 (Sem Sub PT)",
+          "categoryName": "Blu-Ray Filmes",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Lisboa Chiado",
+            "Porto Santa Catarina",
+            "Glicínias Plaza"
+          ],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=8717418480882"
+        },
+        {
+          "boxId": "5602193511582",
+          "boxName": "Star Wars: Episode III - Revenge of the Sith (2005) Steelbook Ed",
+          "categoryName": "Blu-Ray Filmes",
+          "sellPrice": 35,
+          "cashPrice": 15,
+          "exchangePrice": 20,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Lisboa Chiado"
+          ],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": true,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [
+                "steel"
+              ],
+              "isStandard": false
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5602193511582"
+        },
+        {
+          "boxId": "5602193511544",
+          "boxName": "Star Wars: Episode II - Attack of the Clones (2002) (Com Sub PT)",
+          "categoryName": "Blu-Ray Filmes",
+          "sellPrice": 18,
+          "cashPrice": 8,
+          "exchangePrice": 10,
+          "availability": [],
+          "stores": [],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5602193511544"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps1|game|toca touring car championship": {
+      "fetchedAt": "2026-12-04T09:24:08.426Z",
+      "query": "TOCA Touring Car Championship",
+      "platform": "PS1",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SGBCG398C",
+          "boxName": "Toca Touring Car Championship, Sem Caixa",
+          "categoryName": "Game Boy Color Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBCG398C"
+        },
+        {
+          "boxId": "5037999002888",
+          "boxName": "TOCA Touring Car Championship",
+          "categoryName": "PC Jogos",
+          "sellPrice": 1.5,
+          "cashPrice": 0.01,
+          "exchangePrice": 0.1,
+          "availability": [],
+          "stores": [],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5037999002888"
+        },
+        {
+          "boxId": "SGBCG398B",
+          "boxName": "Toca Touring Car Championship, Sem Manual, Caixa",
+          "categoryName": "Game Boy Color Jogos",
+          "sellPrice": 18,
+          "cashPrice": 4,
+          "exchangePrice": 6,
+          "availability": [],
+          "stores": [],
+          "score": 103.9,
+          "titleScore": 0.889,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBCG398B"
+        },
+        {
+          "boxId": "SGBCG398AB",
+          "boxName": "Toca Touring Car Championship, + Manual, Caixa",
+          "categoryName": "Game Boy Color Jogos",
+          "sellPrice": 20,
+          "cashPrice": 4,
+          "exchangePrice": 7,
+          "availability": [],
+          "stores": [],
+          "score": 103.9,
+          "titleScore": 0.889,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBCG398AB"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "6232099c-3edf-46e7-962e-b80d959e64bd"
+  "generationId": "abfb9ce7-a625-4071-bcfd-40e4191a3462"
 }

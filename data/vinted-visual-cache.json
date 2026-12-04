@@ -1,6 +1,180 @@
 {
   "version": 1,
   "entries": {
+    "f7d6bd9b68e85c2e60f17b441d7927a1c0e51ddfbc39a97eb5894888a9154be5": {
+      "createdAt": "2026-12-04T09:24:00.528Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "TOCA Touring Car Championship",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Rayman Rush",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Star Wars Episode I: La Menace Fantôme",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "3 games",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 3,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "ed846a719aabdfa79225076263f12ee36a4ee3122e676cdf2da3605d34530615": {
+      "createdAt": "2026-12-04T09:23:54.225Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "7 PS1 games",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 7,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Digimon World",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "game",
+          "label": "Crash Bandicoot Racing",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "game",
+          "label": "Momotaro Dentetsu V",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        }
+      ]
+    },
+    "f3bff5b5fba6cc233953526266679d387773ebb104fc51d8e33c8c7503ee031a": {
+      "createdAt": "2026-12-04T09:23:49.799Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "packaging-only",
+          "label": "Lot de boîtes de jeux vidéos vides",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        }
+      ]
+    },
+    "ca7f2e4f1e1dde702b8f8a3c353235fc4563e0c747b2f6afaddeacadaffd4390": {
+      "createdAt": "2026-12-04T09:23:40.414Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Resident Evil R.P.D. Key Box with Keys",
+          "platform": null,
+          "edition": "Collector's Edition",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "2755f76c45f95e4e3fa712e9a6e9e638594d2a1efc25ae57109157c502aec44d": {
       "createdAt": "2026-12-04T08:23:48.227Z",
       "model": "gemini-3.5-flash-lite",
@@ -40875,5 +41049,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-04T08:23:48.227Z"
+  "updatedAt": "2026-12-04T09:24:00.528Z"
 }

@@ -1,57 +1,57 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T08:22:26.040Z",
+    "generatedAt": "2026-12-04T09:23:04.457Z",
     "country": "PT",
     "detailProvider": "direct-browser",
-    "inputCount": 63,
+    "inputCount": 94,
     "carriedInputCount": 299,
-    "queueInputCount": 362,
+    "queueInputCount": 393,
     "feedbackSuppressedCount": 0,
-    "eligibleCount": 358,
-    "queueBeforeRetentionCount": 358,
+    "eligibleCount": 391,
+    "queueBeforeRetentionCount": 391,
     "retainedForDetailCount": 300,
     "queueRetentionMaxItems": 300,
-    "queueEvictedCount": 58,
+    "queueEvictedCount": 91,
     "queueStaleEvictedCount": 0,
-    "queueCapEvictedCount": 58,
+    "queueCapEvictedCount": 91,
     "selectedCount": 1,
-    "reviewedCount": 0,
-    "enrichedNowCount": 0,
+    "reviewedCount": 1,
+    "enrichedNowCount": 1,
     "cachedReuseCount": 0,
     "pendingQueueCount": 299,
     "deferredCount": 299,
-    "skippedCount": 4,
-    "failedCount": 1,
+    "skippedCount": 2,
+    "failedCount": 0,
     "retainedFailureCount": 0,
-    "terminalFailureCount": 1,
+    "terminalFailureCount": 0,
     "detailRequestBudget": 1,
     "detailAttemptsUsed": 1,
     "reviewVersion": 1,
     "visualAnalysis": {
-      "generatedAt": "2026-12-04T08:23:48.245Z",
+      "generatedAt": "2026-12-04T09:24:06.809Z",
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 25000,
-      "sourceCandidatesGeneratedAt": "2026-12-04T08:21:28.141Z",
-      "detailBackedInputCount": 0,
-      "freshCandidateInputCount": 34,
-      "visualInputCount": 34,
+      "sourceCandidatesGeneratedAt": "2026-12-04T09:21:46.934Z",
+      "detailBackedInputCount": 1,
+      "freshCandidateInputCount": 53,
+      "visualInputCount": 54,
       "enabled": true,
-      "eligibleCount": 34,
+      "eligibleCount": 54,
       "selectedCount": 6,
       "cachedReuseCount": 0,
       "rankedByBucket": {
         "zelda-nes": 0,
-        "zelda-other": 0,
+        "zelda-other": 2,
         "gamecube": 0,
-        "ps1-ps2": 29,
-        "bundle": 2,
-        "other": 3
+        "ps1-ps2": 39,
+        "bundle": 6,
+        "other": 7
       },
       "selectedByBucket": {
         "zelda-nes": 0,
-        "zelda-other": 0,
+        "zelda-other": 2,
         "gamecube": 0,
-        "ps1-ps2": 5,
+        "ps1-ps2": 3,
         "bundle": 1,
         "other": 0
       },
@@ -59,20 +59,20 @@
         "zelda-nes": 0,
         "zelda-other": 0,
         "gamecube": 0,
-        "ps1-ps2": 24,
-        "bundle": 1,
-        "other": 3
+        "ps1-ps2": 36,
+        "bundle": 5,
+        "other": 7
       },
-      "completedCount": 5,
+      "completedCount": 4,
       "failedCount": 0,
-      "deferredCount": 1,
+      "deferredCount": 2,
       "notConfiguredCount": 0,
-      "deferredByBudget": 28,
+      "deferredByBudget": 48,
       "maxListings": 6,
       "maxImages": 6,
       "provider": "gemini-vinted-visual-resilient",
       "providerStats": {
-        "apiRequests": 10,
+        "apiRequests": 9,
         "maxListings": 6,
         "model": "gemini-3.7-flash",
         "thinkingLevel": "low",
@@ -83,11 +83,11 @@
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 4,
+        "primaryApiRequests": 3,
         "fallbackApiRequests": 6,
         "primaryTransientRetries": 2,
-        "fallbackTransientRetries": 1,
-        "transientRetries": 3,
+        "fallbackTransientRetries": 2,
+        "transientRetries": 4,
         "maxTransientRetries": 2,
         "retryBaseMs": 1500,
         "fallbackOn429": true,
@@ -102,891 +102,113 @@
         "listingCalls": 6,
         "listingTimeouts": 1
       },
-      "discoveryCount": 5,
-      "promotedVisualOnlyReviewCount": 5
+      "discoveryCount": 3,
+      "promotedVisualOnlyReviewCount": 3
     }
   },
   "items": [
     {
       "candidate": {
-        "id": "11080388120",
-        "title": "Lot de 2 Demo - Playstation 1 - PS1",
-        "price": "3.99",
+        "id": "11064090031",
+        "title": "Fourreau Pack Game Boy Zelda Tetris (non officiel)",
+        "price": "30.00",
         "currency": "EUR",
-        "brand": null,
-        "size": null,
-        "condition": "Bom",
-        "sourcePlatform": null,
-        "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/02_0218b_ckTL3N8US1nEPi76rq7g8D9U/310x430/64113e93.webp?s=cf21a0a664cdb401971058349233db4358f7faf1",
-        "url": "https://www.vinted.pt/items/11080388120-lot-de-2-demo-playstation-1-ps1",
-        "seller": {
-          "username": null,
-          "rating": null,
-          "feedbackCount": null
-        },
-        "searchMatches": [
-          "PS1",
-          "Bundle Retro"
-        ],
-        "triage": {
-          "category": "bundle",
-          "label": "PS1 bundle",
-          "platform": "PS1",
-          "isBundle": true,
-          "isConsoleLead": false,
-          "score": 140,
-          "confidence": "high",
-          "reasons": [
-            "Matched bundle/lot search",
-            "PS1 is explicit in title"
-          ],
-          "warnings": [
-            "Very low price: verify that this is the full game/lot"
-          ],
-          "sourceIndex": 16
-        }
-      },
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot de 2 Demo - Playstation 1 - PS1",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": "3.99",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/02_0218b_ckTL3N8US1nEPi76rq7g8D9U/310x430/64113e93.webp?s=cf21a0a664cdb401971058349233db4358f7faf1"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Demo One",
-            "platform": "PlayStation",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Bloody Roar (Demo)",
-            "platform": "PlayStation",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot de 2 Demo - Playstation 1 - PS1",
-          "advertisedPlatform": "PS1",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Bloody Roar (Demo)",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Demo One",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3.99,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5013
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "skipAutomatedValuation": false,
-      "visualPlatformCorrection": null
-    },
-    {
-      "candidate": {
-        "id": "11080382849",
-        "title": "Lot de 3 Demo - Playstation 1 - PS1",
-        "price": "3.99",
-        "currency": "EUR",
-        "brand": null,
-        "size": null,
-        "condition": "Bom",
-        "sourcePlatform": null,
-        "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/01_0034a_vs5r8rVu65nhWdEyaJbBFiMZ/310x430/03570409.webp?s=935694bb96e4e065d83cb00ade23f3c71a829e6f",
-        "url": "https://www.vinted.pt/items/11080382849-lot-de-3-demo-playstation-1-ps1",
-        "seller": {
-          "username": null,
-          "rating": null,
-          "feedbackCount": null
-        },
-        "searchMatches": [
-          "PS1",
-          "Bundle Retro"
-        ],
-        "triage": {
-          "category": "bundle",
-          "label": "PS1 bundle",
-          "platform": "PS1",
-          "isBundle": true,
-          "isConsoleLead": false,
-          "score": 140,
-          "confidence": "high",
-          "reasons": [
-            "Matched bundle/lot search",
-            "PS1 is explicit in title"
-          ],
-          "warnings": [
-            "Very low price: verify that this is the full game/lot"
-          ],
-          "sourceIndex": 17
-        }
-      },
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot de 3 Demo - Playstation 1 - PS1",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": "3.99",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/01_0034a_vs5r8rVu65nhWdEyaJbBFiMZ/310x430/03570409.webp?s=935694bb96e4e065d83cb00ade23f3c71a829e6f"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Demo One",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Fighting Force (Demo)",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "radicalgames@psygnosis v.2",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Lot de 3 Demo",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot de 3 Demo - Playstation 1 - PS1",
-          "advertisedPlatform": "PS1",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Demo One",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Fighting Force (Demo)",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "radicalgames@psygnosis v.2",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3.99,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.7519
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "skipAutomatedValuation": false,
-      "visualPlatformCorrection": null
-    },
-    {
-      "candidate": {
-        "id": "11080375594",
-        "title": "Lot de 3 Demo - Playstation 1 - PS1",
-        "price": "3.99",
-        "currency": "EUR",
-        "brand": null,
-        "size": null,
-        "condition": "Bom",
-        "sourcePlatform": null,
-        "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/05_0115d_V63QMsFApmvjcyWzstSnaZN7/310x430/956fa1e3.webp?s=b602bc8fdce6c76e4dd8c77b2341eb8fe3b07581",
-        "url": "https://www.vinted.pt/items/11080375594-lot-de-3-demo-playstation-1-ps1",
-        "seller": {
-          "username": null,
-          "rating": null,
-          "feedbackCount": null
-        },
-        "searchMatches": [
-          "PS1",
-          "Bundle Retro"
-        ],
-        "triage": {
-          "category": "bundle",
-          "label": "PS1 bundle",
-          "platform": "PS1",
-          "isBundle": true,
-          "isConsoleLead": false,
-          "score": 140,
-          "confidence": "high",
-          "reasons": [
-            "Matched bundle/lot search",
-            "PS1 is explicit in title"
-          ],
-          "warnings": [
-            "Very low price: verify that this is the full game/lot"
-          ],
-          "sourceIndex": 18
-        }
-      },
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot de 3 Demo - Playstation 1 - PS1",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": "3.99",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/05_0115d_V63QMsFApmvjcyWzstSnaZN7/310x430/956fa1e3.webp?s=b602bc8fdce6c76e4dd8c77b2341eb8fe3b07581"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Moto Racer 2 (Demo)",
-            "platform": "PlayStation",
-            "edition": "Demo",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tomb Raider III (Demo)",
-            "platform": "PlayStation",
-            "edition": "Demo",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Demo One",
-            "platform": "PlayStation",
-            "edition": "Demo",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "3 Demo Discs Lot",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot de 3 Demo - Playstation 1 - PS1",
-          "advertisedPlatform": "PS1",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Demo One",
-            "platform": null,
-            "edition": "Demo",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Moto Racer 2 (Demo)",
-            "platform": null,
-            "edition": "Demo",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider III (Demo)",
-            "platform": null,
-            "edition": "Demo",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3.99,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.7519
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "skipAutomatedValuation": false,
-      "visualPlatformCorrection": null
-    },
-    {
-      "candidate": {
-        "id": "11080368432",
-        "title": "Lot de 3 Demon - playstation 1 - PS1",
-        "price": "3.99",
-        "currency": "EUR",
-        "brand": null,
-        "size": null,
-        "condition": "Bom",
-        "sourcePlatform": null,
-        "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/05_01ff0_jePgwvecGdp8fk9NA4xmxw2n/310x430/5324a235.webp?s=a307c999543379f42a5892bb776016cb38f6a1b9",
-        "url": "https://www.vinted.pt/items/11080368432-lot-de-3-demon-playstation-1-ps1",
-        "seller": {
-          "username": null,
-          "rating": null,
-          "feedbackCount": null
-        },
-        "searchMatches": [
-          "PS1",
-          "Bundle Retro"
-        ],
-        "triage": {
-          "category": "bundle",
-          "label": "PS1 bundle",
-          "platform": "PS1",
-          "isBundle": true,
-          "isConsoleLead": false,
-          "score": 140,
-          "confidence": "high",
-          "reasons": [
-            "Matched bundle/lot search",
-            "PS1 is explicit in title"
-          ],
-          "warnings": [
-            "Very low price: verify that this is the full game/lot"
-          ],
-          "sourceIndex": 22
-        }
-      },
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot de 3 Demon - playstation 1 - PS1",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": "3.99",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/05_01ff0_jePgwvecGdp8fk9NA4xmxw2n/310x430/5324a235.webp?s=a307c999543379f42a5892bb776016cb38f6a1b9"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Fighting Force (Demo)",
-            "platform": "PlayStation",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tomb Raider III (Demo)",
-            "platform": "PlayStation",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "MDK Playmag Demo",
-            "platform": "PlayStation",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot de 3 Demon - playstation 1 - PS1",
-          "advertisedPlatform": "PS1",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Fighting Force (Demo)",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "MDK Playmag Demo",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider III (Demo)",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3.99,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 1.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.7519
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "skipAutomatedValuation": false,
-      "visualPlatformCorrection": null
-    },
-    {
-      "candidate": {
-        "id": "11080237228",
-        "title": "Nintendo ds presenta Sonic Classic Collection Sega",
-        "price": "6.89",
-        "currency": "EUR",
-        "brand": null,
+        "brand": "Nintendo",
         "size": null,
         "condition": "Muito bom",
         "sourcePlatform": null,
         "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/05_00643_85o2RD72Psy8dJAUvL4TGcp9/310x430/745c0f80.webp?s=c072c9f58660b7a11e5b71112a72800b566e6d29",
-        "url": "https://www.vinted.pt/items/11080237228-nintendo-ds-presenta-sonic-classic-collection-sega",
+        "photoUrl": "https://images1.vinted.net/t/05_005bc_2daaLF18nLqGKWYgGYpjj8br/310x430/b9236d80.webp?s=e18e9ac2310efcf4dd27aeeb5505e0cb2197dbaa",
+        "url": "https://www.vinted.pt/items/11064090031-fourreau-pack-game-boy-zelda-tetris-non-officiel",
         "seller": {
           "username": null,
           "rating": null,
           "feedbackCount": null
         },
         "searchMatches": [
-          "DS"
+          "Zelda Game Boy"
         ],
         "triage": {
-          "category": "console-lead",
-          "label": "DS cheap console lead",
-          "platform": "DS",
+          "category": "zelda-gameboy",
+          "label": "Zelda Game Boy",
+          "platform": "Game Boy",
           "isBundle": true,
-          "isConsoleLead": true,
-          "score": 118,
+          "isConsoleLead": false,
+          "score": 122,
           "confidence": "high",
           "reasons": [
-            "Standalone DS is below the lead threshold"
+            "Game Boy is explicit in title",
+            "Game Boy is explicit in title evidence"
           ],
-          "warnings": [
-            "Console lead: ask whether the seller has games, accessories or old card collections",
-            "Very low price: verify that this is the full game/lot"
-          ],
-          "sourceIndex": 93
+          "warnings": [],
+          "sourceIndex": 23
+        },
+        "_reviewQueue": {
+          "deferredRuns": 14
         }
       },
+      "detail": {
+        "id": "11064090031",
+        "enrichedAt": "2026-12-04T09:23:04.455Z",
+        "title": "Fourreau Pack Game Boy Zelda Tetris (non officiel)",
+        "description": "Fourreau Pack Game Boy Zelda Tetris (non officiel) - Fourreau Pack Game Boy Zelda Tetris (non officiel)",
+        "price": "30.00",
+        "currency": "EUR",
+        "totalItemPrice": null,
+        "shippingPrice": null,
+        "serviceFee": null,
+        "brand": "Nintendo",
+        "category": null,
+        "size": null,
+        "condition": "Muito bom",
+        "availability": null,
+        "url": "https://www.vinted.pt/items/11064090031-fourreau-pack-game-boy-zelda-tetris-non-officiel",
+        "imageUrl": "https://images1.vinted.net/t/05_005bc_2daaLF18nLqGKWYgGYpjj8br/f800/b9236d80.webp?s=41895299dfdff11f39b93aebdd0f5b40118d3ed1",
+        "photoUrls": [
+          "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
+          "https://images1.vinted.net/t/05_005bc_2daaLF18nLqGKWYgGYpjj8br/f800/b9236d80.webp?s=41895299dfdff11f39b93aebdd0f5b40118d3ed1",
+          "https://images1.vinted.net/t/01_019a7_XE1xVzzpsQb3SiYQDmBWTjqj/f800/1ea98d41.webp?s=95863b9ad2cb7d162dbc7fd94fdc6ba70884f276",
+          "https://images1.vinted.net/t/05_0042a_B5XrJe6jmqTqgG3BymUuqkdj/f800/b545592a.webp?s=b4111aa6251bb54f1b6071a3cafc689cdb665b9b",
+          "https://images1.vinted.net/t/05_025b8_RasmFRc2NzmwG5T61Mo6QJwH/f800/1184eb8f.webp?s=ba4980803abb6ef4c286b905326ce83b84e7fcef",
+          "https://images1.vinted.net/t/05_00b65_mXAuNJ7SMSM2LGrg7m7h9cZ8/f800/a50f0197.webp?s=29a8ef54a2e3f09471d7f01d36b3ea1727483997",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
+          "https://images1.vinted.net/t/01_00827_Cc7NXL2LipyNzugX7bK2Xeum/f800/a9afa64e.webp?s=133b4b1171638c448123445f13c3ca0e1d3da375",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg"
+        ],
+        "seller": {
+          "id": null,
+          "username": null,
+          "feedbackCount": null,
+          "reputation": null
+        },
+        "favouriteCount": null,
+        "viewCount": null
+      },
+      "platformCheck": "Game Boy confirmed",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Nintendo ds presenta Sonic Classic Collection Sega",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": "6.89",
+        "advertisedTitle": "Fourreau Pack Game Boy Zelda Tetris (non officiel)",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": "30.00",
         "currency": "EUR",
-        "description": "",
+        "description": "Fourreau Pack Game Boy Zelda Tetris (non officiel) - Fourreau Pack Game Boy Zelda Tetris (non officiel)",
         "images": [
-          "https://images1.vinted.net/t/05_00643_85o2RD72Psy8dJAUvL4TGcp9/310x430/745c0f80.webp?s=c072c9f58660b7a11e5b71112a72800b566e6d29"
+          "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
+          "https://images1.vinted.net/t/05_005bc_2daaLF18nLqGKWYgGYpjj8br/f800/b9236d80.webp?s=41895299dfdff11f39b93aebdd0f5b40118d3ed1",
+          "https://images1.vinted.net/t/01_019a7_XE1xVzzpsQb3SiYQDmBWTjqj/f800/1ea98d41.webp?s=95863b9ad2cb7d162dbc7fd94fdc6ba70884f276",
+          "https://images1.vinted.net/t/05_0042a_B5XrJe6jmqTqgG3BymUuqkdj/f800/b545592a.webp?s=b4111aa6251bb54f1b6071a3cafc689cdb665b9b",
+          "https://images1.vinted.net/t/05_025b8_RasmFRc2NzmwG5T61Mo6QJwH/f800/1184eb8f.webp?s=ba4980803abb6ef4c286b905326ce83b84e7fcef",
+          "https://images1.vinted.net/t/05_00b65_mXAuNJ7SMSM2LGrg7m7h9cZ8/f800/a50f0197.webp?s=29a8ef54a2e3f09471d7f01d36b3ea1727483997",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
+          "https://images1.vinted.net/t/01_00827_Cc7NXL2LipyNzugX7bK2Xeum/f800/a9afa64e.webp?s=133b4b1171638c448123445f13c3ca0e1d3da375",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg",
+          "https://images1.vinted.net/t/05_005bc_2daaLF18nLqGKWYgGYpjj8br/310x430/b9236d80.webp?s=e18e9ac2310efcf4dd27aeeb5505e0cb2197dbaa"
         ],
         "textEvidence": {
           "bundle": false,
@@ -998,27 +220,99 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Fourreau Pack Game Boy Zelda Tetris (non officiel)",
+          "advertisedPlatform": "Game Boy",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "Vinted visual listing deadline exceeded after 25000ms"
+      },
+      "visualBundleParse": null,
+      "skipAutomatedValuation": false,
+      "visualPlatformCorrection": null
+    },
+    {
+      "candidate": {
+        "id": "11080548124",
+        "title": "Lot de 4 Clés Collector Resident Evil 2 PS1 PS5 – Commissariat RPD (Neuf)",
+        "price": "25.00",
+        "currency": "EUR",
+        "brand": null,
+        "size": null,
+        "condition": "Novo sem etiquetas",
+        "sourcePlatform": null,
+        "sourceCategory": null,
+        "photoUrl": "https://images1.vinted.net/t/06_017df_Mxmn3JgnPuoMamuqU6Q18B3i/310x430/99109810.webp?s=95131294d699500abaf66a4ada108d6309fe6e81",
+        "url": "https://www.vinted.pt/items/11080548124-lot-de-4-cles-collector-resident-evil-2-ps1-ps5-commissariat-rpd-neuf",
+        "seller": {
+          "username": null,
+          "rating": null,
+          "feedbackCount": null
+        },
+        "searchMatches": [
+          "PS1",
+          "Bundle Retro"
+        ],
+        "triage": {
+          "category": "bundle",
+          "label": "PS1 bundle",
+          "platform": "PS1",
+          "isBundle": true,
+          "isConsoleLead": false,
+          "score": 140,
+          "confidence": "high",
+          "reasons": [
+            "Matched bundle/lot search",
+            "PS1 is explicit in title"
+          ],
+          "warnings": [],
+          "sourceIndex": 61
+        }
+      },
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot de 4 Clés Collector Resident Evil 2 PS1 PS5 – Commissariat RPD (Neuf)",
+        "advertisedPlatform": "PS5",
+        "advertisedPrice": "25.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/06_017df_Mxmn3JgnPuoMamuqU6Q18B3i/310x430/99109810.webp?s=95131294d699500abaf66a4ada108d6309fe6e81"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
         "visualEvidence": [
           {
-            "type": "console",
-            "label": "Nintendo DSi",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sonic Classic Collection",
-            "platform": "DS",
-            "edition": null,
+            "type": "accessory",
+            "label": "Resident Evil R.P.D. Key Box with Keys",
+            "platform": null,
+            "edition": "Collector's Edition",
             "region": null,
             "confidence": 0.95,
             "sourceImageIndex": 0,
@@ -1039,8 +333,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo ds presenta Sonic Classic Collection Sega",
-          "advertisedPlatform": "DS",
+          "advertisedTitle": "Lot de 4 Clés Collector Resident Evil 2 PS1 PS5 – Commissariat RPD (Neuf)",
+          "advertisedPlatform": "PS5",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1056,22 +350,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo DSi",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sonic Classic Collection",
-            "platform": "DS",
+            "title": "Resident Evil R.P.D. Key Box with Keys",
+            "platform": null,
+            "edition": "Collector's Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -1084,20 +365,24 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 6.89,
+        "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.44,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2903
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -1106,7 +391,227 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 6.89,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "skipAutomatedValuation": false,
+      "visualPlatformCorrection": null
+    },
+    {
+      "candidate": {
+        "id": "11080647289",
+        "title": "Lot jeux ps1",
+        "price": "30.00",
+        "currency": "EUR",
+        "brand": null,
+        "size": null,
+        "condition": "Satisfatório",
+        "sourcePlatform": null,
+        "sourceCategory": null,
+        "photoUrl": "https://images1.vinted.net/t/03_00945_s5mXvBHDmoKAaXygnSqnsijp/310x430/c6a197bb.webp?s=5eed472e491e5a4b14303b531c556bc7185be256",
+        "url": "https://www.vinted.pt/items/11080647289-lot-jeux-ps1",
+        "seller": {
+          "username": null,
+          "rating": null,
+          "feedbackCount": null
+        },
+        "searchMatches": [
+          "PS1",
+          "Bundle Retro"
+        ],
+        "triage": {
+          "category": "bundle",
+          "label": "PS1 bundle",
+          "platform": "PS1",
+          "isBundle": true,
+          "isConsoleLead": false,
+          "score": 140,
+          "confidence": "high",
+          "reasons": [
+            "Matched bundle/lot search",
+            "PS1 is explicit in title"
+          ],
+          "warnings": [],
+          "sourceIndex": 46
+        }
+      },
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot jeux ps1",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": "30.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/03_00945_s5mXvBHDmoKAaXygnSqnsijp/310x430/c6a197bb.webp?s=5eed472e491e5a4b14303b531c556bc7185be256"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "TOCA Touring Car Championship",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Rayman Rush",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Star Wars Episode I: La Menace Fantôme",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "3 games",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot jeux ps1",
+          "advertisedPlatform": "PS1",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Rayman Rush",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Star Wars Episode I: La Menace Fantôme",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "TOCA Touring Car Championship",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -1115,21 +620,131 @@
       },
       "skipAutomatedValuation": false,
       "visualPlatformCorrection": null
+    },
+    {
+      "candidate": {
+        "id": "11080597483",
+        "title": "Lot de boîtes de jeux vidéos vides",
+        "price": "70.00",
+        "currency": "EUR",
+        "brand": null,
+        "size": null,
+        "condition": "Bom",
+        "sourcePlatform": null,
+        "sourceCategory": null,
+        "photoUrl": "https://images1.vinted.net/t/04_00f4c_fhe6LxHwx7ndeFoNicCFECsq/310x430/badbffa3.webp?s=e1cb6247c693441b6265507c2acec4d55f81731c",
+        "url": "https://www.vinted.pt/items/11080597483-lot-de-boites-de-jeux-videos-vides",
+        "seller": {
+          "username": null,
+          "rating": null,
+          "feedbackCount": null
+        },
+        "searchMatches": [
+          "PS1",
+          "DS",
+          "Bundle Retro"
+        ],
+        "triage": {
+          "category": "bundle",
+          "label": "Retro bundle",
+          "platform": null,
+          "isBundle": true,
+          "isConsoleLead": false,
+          "score": 140,
+          "confidence": "medium",
+          "reasons": [
+            "Matched bundle/lot search"
+          ],
+          "warnings": [
+            "Platform not explicit in title; inspect item details/photos"
+          ],
+          "sourceIndex": 53
+        }
+      },
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lot de boîtes de jeux vidéos vides",
+        "advertisedPlatform": null,
+        "advertisedPrice": "70.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/04_00f4c_fhe6LxHwx7ndeFoNicCFECsq/310x430/badbffa3.webp?s=e1cb6247c693441b6265507c2acec4d55f81731c"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "packaging-only",
+            "label": "Lot de boîtes de jeux vidéos vides",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lot de boîtes de jeux vidéos vides",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "skipAutomatedValuation": true,
+      "visualPlatformCorrection": null
     }
   ],
   "skipped": [
     {
-      "id": "11080474711",
-      "title": "[Loose] Lot de 2 Jeux PC",
-      "price": "3.99",
+      "id": "11080711543",
+      "title": "Lot de 2 jeux PC cd rom– Astérix et Airline Tycoon Evolution",
+      "price": "10.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Bom",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_00d21_YLPfNiQe6vgvbTHCmZ44F6Fr/310x430/33f75afd.webp?s=0ee6421cd6d5fdaa549194ee24e334f85d481cd9",
-      "url": "https://www.vinted.pt/items/11080474711-loose-lot-de-2-jeux-pc",
+      "photoUrl": "https://images1.vinted.net/t/05_00859_wQ32XGwyCsAi8YhWjWzBH567/310x430/e0b26a68.webp?s=c67bd3371fda46d4ad3f6d6c629e065129624fe0",
+      "url": "https://www.vinted.pt/items/11080711543-lot-de-2-jeux-pc-cd-rom-asterix-et-airline-tycoon-evolution",
       "seller": {
         "username": null,
         "rating": null,
@@ -1152,25 +767,24 @@
         ],
         "warnings": [
           "Platform not explicit in title; inspect item details/photos",
-          "Very low price: verify that this is the full game/lot",
-          "May be loose/incomplete"
+          "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 4
+        "sourceIndex": 35
       },
       "skipReason": "Explicit unsupported platform in title"
     },
     {
-      "id": "11080460404",
-      "title": "Chargeur secteur pour Nintendo ds lite",
-      "price": "5.50",
+      "id": "11080658220",
+      "title": "Chargeur secteur pour Nintendo dsi, 2ds, 2dsxl, 3ds, 3 ds xl, New 3ds",
+      "price": "5.00",
       "currency": "EUR",
       "brand": "Inconnu",
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_00fa1_8AXWfp9JvH4m4Vx4Uv7hJWxB/310x430/732689a4.webp?s=3f241f3023f202e1331e60c6dd91f91bda4ba2da",
-      "url": "https://www.vinted.pt/items/11080460404-chargeur-secteur-pour-nintendo-ds-lite",
+      "photoUrl": "https://images1.vinted.net/t/06_00c95_nytnckeqcRnYxrarZ6AidrRG/310x430/dd3db22c.webp?s=2c8780f10bc1b2fd890617fa0f81df71917d7ea8",
+      "url": "https://www.vinted.pt/items/11080658220-chargeur-secteur-pour-nintendo-dsi-2ds-2dsxl-3ds-3-ds-xl-new-3ds",
       "seller": {
         "username": null,
         "rating": null,
@@ -1180,96 +794,20 @@
         "DS"
       ],
       "triage": {
-        "category": "ds",
-        "label": "DS",
-        "platform": "DS",
+        "category": "3ds",
+        "label": "3DS",
+        "platform": "3DS",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "DS is explicit in title"
+          "3DS is explicit in title"
         ],
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 46
-      },
-      "skipReason": "Obvious non-game/accessory/packaging listing"
-    },
-    {
-      "id": "11080209583",
-      "title": "Soporte juegos PAL PlayStation 1",
-      "price": "7.95",
-      "currency": "EUR",
-      "brand": "PxPlayers",
-      "size": null,
-      "condition": "Novo com etiquetas",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_0126f_iu3DdutemiqMiyGjTvMu3Sh6/310x430/04ce4d30.webp?s=9d970056452687c94d25182143d8642ea75585ac",
-      "url": "https://www.vinted.pt/items/11080209583-soporte-juegos-pal-playstation-1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 37
-      },
-      "skipReason": "Obvious non-game/accessory/packaging listing"
-    },
-    {
-      "id": "11080414642",
-      "title": "Suporte para Nintendo DS",
-      "price": "8.00",
-      "currency": "EUR",
-      "brand": "Nintendo",
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_02306_W2Ffy7uBTC2No8N118AB6RsE/310x430/d212a0c3.webp?s=3ce055b6b346bf1861267fea6c063bb84fef38c2",
-      "url": "https://www.vinted.pt/items/11080414642-suporte-para-nintendo-ds",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "DS"
-      ],
-      "triage": {
-        "category": "ds",
-        "label": "DS",
-        "platform": "DS",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "DS is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 72
+        "sourceIndex": 116
       },
       "skipReason": "Obvious non-game/accessory/packaging listing"
     }
@@ -1314,46 +852,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 6
-      }
-    },
-    {
-      "id": "11064090031",
-      "title": "Fourreau Pack Game Boy Zelda Tetris (non officiel)",
-      "price": "30.00",
-      "currency": "EUR",
-      "brand": "Nintendo",
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_005bc_2daaLF18nLqGKWYgGYpjj8br/310x430/b9236d80.webp?s=e18e9ac2310efcf4dd27aeeb5505e0cb2197dbaa",
-      "url": "https://www.vinted.pt/items/11064090031-fourreau-pack-game-boy-zelda-tetris-non-officiel",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda Game Boy"
-      ],
-      "triage": {
-        "category": "zelda-gameboy",
-        "label": "Zelda Game Boy",
-        "platform": "Game Boy",
-        "isBundle": true,
-        "isConsoleLead": false,
-        "score": 122,
-        "confidence": "high",
-        "reasons": [
-          "Game Boy is explicit in title",
-          "Game Boy is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 23
-      },
-      "_reviewQueue": {
-        "deferredRuns": 13
+        "deferredRuns": 7
       }
     },
     {
@@ -1396,7 +895,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 7
+        "deferredRuns": 8
       }
     },
     {
@@ -1435,7 +934,7 @@
         "sourceIndex": 69
       },
       "_reviewQueue": {
-        "deferredRuns": 121
+        "deferredRuns": 122
       }
     },
     {
@@ -1474,7 +973,7 @@
         "sourceIndex": 85
       },
       "_reviewQueue": {
-        "deferredRuns": 68
+        "deferredRuns": 69
       }
     },
     {
@@ -1515,7 +1014,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 100
+        "deferredRuns": 101
       }
     },
     {
@@ -1554,7 +1053,7 @@
         "sourceIndex": 42
       },
       "_reviewQueue": {
-        "deferredRuns": 36
+        "deferredRuns": 37
       }
     },
     {
@@ -1593,7 +1092,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 98
+        "deferredRuns": 99
       }
     },
     {
@@ -1632,7 +1131,7 @@
         "sourceIndex": 11
       },
       "_reviewQueue": {
-        "deferredRuns": 42
+        "deferredRuns": 43
       }
     },
     {
@@ -1671,7 +1170,7 @@
         "sourceIndex": 37
       },
       "_reviewQueue": {
-        "deferredRuns": 90
+        "deferredRuns": 91
       }
     },
     {
@@ -1710,7 +1209,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 104
+        "deferredRuns": 105
       }
     },
     {
@@ -1749,7 +1248,7 @@
         "sourceIndex": 71
       },
       "_reviewQueue": {
-        "deferredRuns": 68
+        "deferredRuns": 69
       }
     },
     {
@@ -1788,7 +1287,7 @@
         "sourceIndex": 87
       },
       "_reviewQueue": {
-        "deferredRuns": 112
+        "deferredRuns": 113
       }
     },
     {
@@ -1829,7 +1328,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 36
+        "deferredRuns": 37
       }
     },
     {
@@ -1868,7 +1367,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 40
+        "deferredRuns": 41
       }
     },
     {
@@ -1907,7 +1406,7 @@
         "sourceIndex": 177
       },
       "_reviewQueue": {
-        "deferredRuns": 120
+        "deferredRuns": 121
       }
     },
     {
@@ -1946,7 +1445,7 @@
         "sourceIndex": 26
       },
       "_reviewQueue": {
-        "deferredRuns": 104
+        "deferredRuns": 105
       }
     },
     {
@@ -1985,7 +1484,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 43
+        "deferredRuns": 44
       }
     },
     {
@@ -2024,7 +1523,7 @@
         "sourceIndex": 32
       },
       "_reviewQueue": {
-        "deferredRuns": 40
+        "deferredRuns": 41
       }
     },
     {
@@ -2063,7 +1562,7 @@
         "sourceIndex": 44
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -2102,7 +1601,7 @@
         "sourceIndex": 65
       },
       "_reviewQueue": {
-        "deferredRuns": 66
+        "deferredRuns": 67
       }
     },
     {
@@ -2141,7 +1640,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 82
+        "deferredRuns": 83
       }
     },
     {
@@ -2180,7 +1679,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 87
+        "deferredRuns": 88
       }
     },
     {
@@ -2219,7 +1718,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 105
+        "deferredRuns": 106
       }
     },
     {
@@ -2259,7 +1758,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -2299,7 +1798,7 @@
         "sourceIndex": 16
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -2339,7 +1838,7 @@
         "sourceIndex": 17
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -2378,7 +1877,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 38
+        "deferredRuns": 39
       }
     },
     {
@@ -2417,7 +1916,7 @@
         "sourceIndex": 362
       },
       "_reviewQueue": {
-        "deferredRuns": 97
+        "deferredRuns": 98
       }
     },
     {
@@ -2457,7 +1956,7 @@
         "sourceIndex": 55
       },
       "_reviewQueue": {
-        "deferredRuns": 64
+        "deferredRuns": 65
       }
     },
     {
@@ -2496,7 +1995,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 22
+        "deferredRuns": 23
       }
     },
     {
@@ -2537,7 +2036,7 @@
         "sourceIndex": 42
       },
       "_reviewQueue": {
-        "deferredRuns": 68
+        "deferredRuns": 69
       }
     },
     {
@@ -2576,7 +2075,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -2615,7 +2114,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 102
+        "deferredRuns": 103
       }
     },
     {
@@ -2654,7 +2153,7 @@
         "sourceIndex": 43
       },
       "_reviewQueue": {
-        "deferredRuns": 104
+        "deferredRuns": 105
       }
     },
     {
@@ -2697,7 +2196,7 @@
         "sourceIndex": 13
       },
       "_reviewQueue": {
-        "deferredRuns": 65
+        "deferredRuns": 66
       }
     },
     {
@@ -2736,7 +2235,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 101
+        "deferredRuns": 102
       }
     },
     {
@@ -2775,7 +2274,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 41
+        "deferredRuns": 42
       }
     },
     {
@@ -2814,7 +2313,7 @@
         "sourceIndex": 24
       },
       "_reviewQueue": {
-        "deferredRuns": 60
+        "deferredRuns": 61
       }
     },
     {
@@ -2853,7 +2352,7 @@
         "sourceIndex": 24
       },
       "_reviewQueue": {
-        "deferredRuns": 62
+        "deferredRuns": 63
       }
     },
     {
@@ -2892,7 +2391,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 64
+        "deferredRuns": 65
       }
     },
     {
@@ -2931,7 +2430,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 69
+        "deferredRuns": 70
       }
     },
     {
@@ -2970,7 +2469,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 73
+        "deferredRuns": 74
       }
     },
     {
@@ -3009,7 +2508,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 89
+        "deferredRuns": 90
       }
     },
     {
@@ -3049,7 +2548,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 100
+        "deferredRuns": 101
       }
     },
     {
@@ -3088,7 +2587,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 104
+        "deferredRuns": 105
       }
     },
     {
@@ -3127,7 +2626,7 @@
         "sourceIndex": 32
       },
       "_reviewQueue": {
-        "deferredRuns": 121
+        "deferredRuns": 122
       }
     },
     {
@@ -3166,7 +2665,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 66
+        "deferredRuns": 67
       }
     },
     {
@@ -3206,7 +2705,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 64
+        "deferredRuns": 65
       }
     },
     {
@@ -3245,7 +2744,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 65
+        "deferredRuns": 66
       }
     },
     {
@@ -3284,7 +2783,7 @@
         "sourceIndex": 41
       },
       "_reviewQueue": {
-        "deferredRuns": 50
+        "deferredRuns": 51
       }
     },
     {
@@ -3323,7 +2822,7 @@
         "sourceIndex": 32
       },
       "_reviewQueue": {
-        "deferredRuns": 66
+        "deferredRuns": 67
       }
     },
     {
@@ -3362,7 +2861,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 67
+        "deferredRuns": 68
       }
     },
     {
@@ -3402,7 +2901,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 72
+        "deferredRuns": 73
       }
     },
     {
@@ -3441,7 +2940,7 @@
         "sourceIndex": 23
       },
       "_reviewQueue": {
-        "deferredRuns": 56
+        "deferredRuns": 57
       }
     },
     {
@@ -3480,7 +2979,7 @@
         "sourceIndex": 38
       },
       "_reviewQueue": {
-        "deferredRuns": 120
+        "deferredRuns": 121
       }
     },
     {
@@ -3519,7 +3018,7 @@
         "sourceIndex": 71
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -3558,7 +3057,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 68
+        "deferredRuns": 69
       }
     },
     {
@@ -3598,7 +3097,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 72
+        "deferredRuns": 73
       }
     },
     {
@@ -3638,7 +3137,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -3678,7 +3177,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -3717,7 +3216,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 102
+        "deferredRuns": 103
       }
     },
     {
@@ -3756,7 +3255,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 109
+        "deferredRuns": 110
       }
     },
     {
@@ -3795,7 +3294,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 116
+        "deferredRuns": 117
       }
     },
     {
@@ -3835,7 +3334,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -3874,7 +3373,7 @@
         "sourceIndex": 83
       },
       "_reviewQueue": {
-        "deferredRuns": 124
+        "deferredRuns": 125
       }
     },
     {
@@ -3913,7 +3412,7 @@
         "sourceIndex": 23
       },
       "_reviewQueue": {
-        "deferredRuns": 38
+        "deferredRuns": 39
       }
     },
     {
@@ -3952,7 +3451,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -3991,7 +3490,7 @@
         "sourceIndex": 34
       },
       "_reviewQueue": {
-        "deferredRuns": 66
+        "deferredRuns": 67
       }
     },
     {
@@ -4030,7 +3529,7 @@
         "sourceIndex": 17
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -4069,7 +3568,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -4108,7 +3607,7 @@
         "sourceIndex": 59
       },
       "_reviewQueue": {
-        "deferredRuns": 82
+        "deferredRuns": 83
       }
     },
     {
@@ -4147,7 +3646,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 84
+        "deferredRuns": 85
       }
     },
     {
@@ -4188,7 +3687,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 90
+        "deferredRuns": 91
       }
     },
     {
@@ -4229,7 +3728,7 @@
         "sourceIndex": 20
       },
       "_reviewQueue": {
-        "deferredRuns": 94
+        "deferredRuns": 95
       }
     },
     {
@@ -4268,7 +3767,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 101
+        "deferredRuns": 102
       }
     },
     {
@@ -4307,7 +3806,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 103
+        "deferredRuns": 104
       }
     },
     {
@@ -4346,7 +3845,7 @@
         "sourceIndex": 36
       },
       "_reviewQueue": {
-        "deferredRuns": 116
+        "deferredRuns": 117
       }
     },
     {
@@ -4385,7 +3884,7 @@
         "sourceIndex": 251
       },
       "_reviewQueue": {
-        "deferredRuns": 75
+        "deferredRuns": 76
       }
     },
     {
@@ -4424,7 +3923,7 @@
         "sourceIndex": 93
       },
       "_reviewQueue": {
-        "deferredRuns": 110
+        "deferredRuns": 111
       }
     },
     {
@@ -4463,7 +3962,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 41
+        "deferredRuns": 42
       }
     },
     {
@@ -4502,7 +4001,7 @@
         "sourceIndex": 23
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -4541,7 +4040,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -4580,7 +4079,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -4619,7 +4118,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -4658,7 +4157,7 @@
         "sourceIndex": 39
       },
       "_reviewQueue": {
-        "deferredRuns": 92
+        "deferredRuns": 93
       }
     },
     {
@@ -4697,7 +4196,7 @@
         "sourceIndex": 40
       },
       "_reviewQueue": {
-        "deferredRuns": 92
+        "deferredRuns": 93
       }
     },
     {
@@ -4736,7 +4235,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 120
+        "deferredRuns": 121
       }
     },
     {
@@ -4775,7 +4274,7 @@
         "sourceIndex": 59
       },
       "_reviewQueue": {
-        "deferredRuns": 120
+        "deferredRuns": 121
       }
     },
     {
@@ -4814,7 +4313,7 @@
         "sourceIndex": 140
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -4853,7 +4352,7 @@
         "sourceIndex": 136
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -4892,7 +4391,7 @@
         "sourceIndex": 130
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -4932,7 +4431,7 @@
         "sourceIndex": 61
       },
       "_reviewQueue": {
-        "deferredRuns": 85
+        "deferredRuns": 86
       }
     },
     {
@@ -4971,7 +4470,7 @@
         "sourceIndex": 109
       },
       "_reviewQueue": {
-        "deferredRuns": 88
+        "deferredRuns": 89
       }
     },
     {
@@ -5010,7 +4509,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 91
+        "deferredRuns": 92
       }
     },
     {
@@ -5051,7 +4550,7 @@
         "sourceIndex": 26
       },
       "_reviewQueue": {
-        "deferredRuns": 94
+        "deferredRuns": 95
       }
     },
     {
@@ -5090,7 +4589,7 @@
         "sourceIndex": 108
       },
       "_reviewQueue": {
-        "deferredRuns": 104
+        "deferredRuns": 105
       }
     },
     {
@@ -5131,7 +4630,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 112
+        "deferredRuns": 113
       }
     },
     {
@@ -5171,7 +4670,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 117
+        "deferredRuns": 118
       }
     },
     {
@@ -5210,7 +4709,7 @@
         "sourceIndex": 171
       },
       "_reviewQueue": {
-        "deferredRuns": 118
+        "deferredRuns": 119
       }
     },
     {
@@ -5249,7 +4748,7 @@
         "sourceIndex": 147
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -5289,7 +4788,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -5328,7 +4827,7 @@
         "sourceIndex": 51
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -5367,7 +4866,7 @@
         "sourceIndex": 80
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -5406,7 +4905,7 @@
         "sourceIndex": 104
       },
       "_reviewQueue": {
-        "deferredRuns": 56
+        "deferredRuns": 57
       }
     },
     {
@@ -5446,7 +4945,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 69
+        "deferredRuns": 70
       }
     },
     {
@@ -5485,7 +4984,7 @@
         "sourceIndex": 72
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -5524,7 +5023,7 @@
         "sourceIndex": 192
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -5563,7 +5062,7 @@
         "sourceIndex": 75
       },
       "_reviewQueue": {
-        "deferredRuns": 80
+        "deferredRuns": 81
       }
     },
     {
@@ -5602,7 +5101,7 @@
         "sourceIndex": 115
       },
       "_reviewQueue": {
-        "deferredRuns": 84
+        "deferredRuns": 85
       }
     },
     {
@@ -5641,7 +5140,7 @@
         "sourceIndex": 118
       },
       "_reviewQueue": {
-        "deferredRuns": 84
+        "deferredRuns": 85
       }
     },
     {
@@ -5680,7 +5179,7 @@
         "sourceIndex": 113
       },
       "_reviewQueue": {
-        "deferredRuns": 84
+        "deferredRuns": 85
       }
     },
     {
@@ -5721,7 +5220,7 @@
         "sourceIndex": 54
       },
       "_reviewQueue": {
-        "deferredRuns": 89
+        "deferredRuns": 90
       }
     },
     {
@@ -5760,7 +5259,7 @@
         "sourceIndex": 75
       },
       "_reviewQueue": {
-        "deferredRuns": 100
+        "deferredRuns": 101
       }
     },
     {
@@ -5800,7 +5299,7 @@
         "sourceIndex": 59
       },
       "_reviewQueue": {
-        "deferredRuns": 108
+        "deferredRuns": 109
       }
     },
     {
@@ -5840,7 +5339,7 @@
         "sourceIndex": 55
       },
       "_reviewQueue": {
-        "deferredRuns": 110
+        "deferredRuns": 111
       }
     },
     {
@@ -5879,7 +5378,7 @@
         "sourceIndex": 104
       },
       "_reviewQueue": {
-        "deferredRuns": 112
+        "deferredRuns": 113
       }
     },
     {
@@ -5918,7 +5417,7 @@
         "sourceIndex": 95
       },
       "_reviewQueue": {
-        "deferredRuns": 112
+        "deferredRuns": 113
       }
     },
     {
@@ -5957,7 +5456,7 @@
         "sourceIndex": 94
       },
       "_reviewQueue": {
-        "deferredRuns": 112
+        "deferredRuns": 113
       }
     },
     {
@@ -5996,7 +5495,7 @@
         "sourceIndex": 150
       },
       "_reviewQueue": {
-        "deferredRuns": 120
+        "deferredRuns": 121
       }
     },
     {
@@ -6035,7 +5534,7 @@
         "sourceIndex": 143
       },
       "_reviewQueue": {
-        "deferredRuns": 120
+        "deferredRuns": 121
       }
     },
     {
@@ -6074,7 +5573,7 @@
         "sourceIndex": 88
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -6113,7 +5612,7 @@
         "sourceIndex": 121
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -6152,7 +5651,7 @@
         "sourceIndex": 39
       },
       "_reviewQueue": {
-        "deferredRuns": 50
+        "deferredRuns": 51
       }
     },
     {
@@ -6191,7 +5690,7 @@
         "sourceIndex": 45
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -6230,7 +5729,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 75
+        "deferredRuns": 76
       }
     },
     {
@@ -6269,7 +5768,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 91
+        "deferredRuns": 92
       }
     },
     {
@@ -6308,7 +5807,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 116
+        "deferredRuns": 117
       }
     },
     {
@@ -6347,7 +5846,7 @@
         "sourceIndex": 38
       },
       "_reviewQueue": {
-        "deferredRuns": 116
+        "deferredRuns": 117
       }
     },
     {
@@ -6386,7 +5885,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 92
+        "deferredRuns": 93
       }
     },
     {
@@ -6425,7 +5924,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 72
+        "deferredRuns": 73
       }
     },
     {
@@ -6464,7 +5963,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 59
+        "deferredRuns": 60
       }
     },
     {
@@ -6503,7 +6002,7 @@
         "sourceIndex": 46
       },
       "_reviewQueue": {
-        "deferredRuns": 70
+        "deferredRuns": 71
       }
     },
     {
@@ -6542,7 +6041,7 @@
         "sourceIndex": 38
       },
       "_reviewQueue": {
-        "deferredRuns": 82
+        "deferredRuns": 83
       }
     },
     {
@@ -6581,7 +6080,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 106
+        "deferredRuns": 107
       }
     },
     {
@@ -6621,7 +6120,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -6660,7 +6159,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 116
+        "deferredRuns": 117
       }
     },
     {
@@ -6699,7 +6198,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 120
+        "deferredRuns": 121
       }
     },
     {
@@ -6738,7 +6237,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 125
+        "deferredRuns": 126
       }
     },
     {
@@ -6777,7 +6276,7 @@
         "sourceIndex": 39
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -6817,7 +6316,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -6857,7 +6356,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -6896,7 +6395,7 @@
         "sourceIndex": 138
       },
       "_reviewQueue": {
-        "deferredRuns": 119
+        "deferredRuns": 120
       }
     },
     {
@@ -6935,7 +6434,7 @@
         "sourceIndex": 23
       },
       "_reviewQueue": {
-        "deferredRuns": 88
+        "deferredRuns": 89
       }
     },
     {
@@ -6974,7 +6473,7 @@
         "sourceIndex": 51
       },
       "_reviewQueue": {
-        "deferredRuns": 50
+        "deferredRuns": 51
       }
     },
     {
@@ -7013,7 +6512,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 47
+        "deferredRuns": 48
       }
     },
     {
@@ -7052,7 +6551,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 36
+        "deferredRuns": 37
       }
     },
     {
@@ -7091,7 +6590,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 94
+        "deferredRuns": 95
       }
     },
     {
@@ -7130,7 +6629,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 99
+        "deferredRuns": 100
       }
     },
     {
@@ -7169,7 +6668,7 @@
         "sourceIndex": 238
       },
       "_reviewQueue": {
-        "deferredRuns": 100
+        "deferredRuns": 101
       }
     },
     {
@@ -7208,7 +6707,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 104
+        "deferredRuns": 105
       }
     },
     {
@@ -7247,7 +6746,7 @@
         "sourceIndex": 19
       },
       "_reviewQueue": {
-        "deferredRuns": 108
+        "deferredRuns": 109
       }
     },
     {
@@ -7286,7 +6785,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 104
+        "deferredRuns": 105
       }
     },
     {
@@ -7325,7 +6824,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -7364,7 +6863,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -7403,7 +6902,7 @@
         "sourceIndex": 49
       },
       "_reviewQueue": {
-        "deferredRuns": 50
+        "deferredRuns": 51
       }
     },
     {
@@ -7442,7 +6941,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 87
+        "deferredRuns": 88
       }
     },
     {
@@ -7481,7 +6980,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 113
+        "deferredRuns": 114
       }
     },
     {
@@ -7520,7 +7019,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 40
+        "deferredRuns": 41
       }
     },
     {
@@ -7559,7 +7058,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 2
+        "deferredRuns": 3
       }
     },
     {
@@ -7598,7 +7097,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -7637,7 +7136,7 @@
         "sourceIndex": 24
       },
       "_reviewQueue": {
-        "deferredRuns": 96
+        "deferredRuns": 97
       }
     },
     {
@@ -7676,7 +7175,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 120
+        "deferredRuns": 121
       }
     },
     {
@@ -7715,7 +7214,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 75
+        "deferredRuns": 76
       }
     },
     {
@@ -7754,7 +7253,7 @@
         "sourceIndex": 45
       },
       "_reviewQueue": {
-        "deferredRuns": 82
+        "deferredRuns": 83
       }
     },
     {
@@ -7793,7 +7292,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 102
+        "deferredRuns": 103
       }
     },
     {
@@ -7832,7 +7331,7 @@
         "sourceIndex": 81
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -7873,7 +7372,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 60
+        "deferredRuns": 61
       }
     },
     {
@@ -7912,7 +7411,7 @@
         "sourceIndex": 34
       },
       "_reviewQueue": {
-        "deferredRuns": 40
+        "deferredRuns": 41
       }
     },
     {
@@ -7951,7 +7450,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 39
+        "deferredRuns": 40
       }
     },
     {
@@ -7990,7 +7489,7 @@
         "sourceIndex": 37
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -8029,7 +7528,7 @@
         "sourceIndex": 54
       },
       "_reviewQueue": {
-        "deferredRuns": 66
+        "deferredRuns": 67
       }
     },
     {
@@ -8068,7 +7567,7 @@
         "sourceIndex": 40
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -8107,7 +7606,7 @@
         "sourceIndex": 174
       },
       "_reviewQueue": {
-        "deferredRuns": 119
+        "deferredRuns": 120
       }
     },
     {
@@ -8147,7 +7646,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 121
+        "deferredRuns": 122
       }
     },
     {
@@ -8186,7 +7685,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -8225,7 +7724,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -8264,7 +7763,7 @@
         "sourceIndex": 17
       },
       "_reviewQueue": {
-        "deferredRuns": 65
+        "deferredRuns": 66
       }
     },
     {
@@ -8303,7 +7802,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 7
+        "deferredRuns": 8
       }
     },
     {
@@ -8342,7 +7841,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -8382,7 +7881,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 87
+        "deferredRuns": 88
       }
     },
     {
@@ -8421,7 +7920,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -8460,7 +7959,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 80
+        "deferredRuns": 81
       }
     },
     {
@@ -8499,7 +7998,7 @@
         "sourceIndex": 48
       },
       "_reviewQueue": {
-        "deferredRuns": 110
+        "deferredRuns": 111
       }
     },
     {
@@ -8538,7 +8037,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 50
+        "deferredRuns": 51
       }
     },
     {
@@ -8577,7 +8076,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 64
+        "deferredRuns": 65
       }
     },
     {
@@ -8616,7 +8115,7 @@
         "sourceIndex": 23
       },
       "_reviewQueue": {
-        "deferredRuns": 110
+        "deferredRuns": 111
       }
     },
     {
@@ -8655,7 +8154,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 92
+        "deferredRuns": 93
       }
     },
     {
@@ -8694,7 +8193,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 112
+        "deferredRuns": 113
       }
     },
     {
@@ -8733,7 +8232,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 32
+        "deferredRuns": 33
       }
     },
     {
@@ -8772,7 +8271,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 83
+        "deferredRuns": 84
       }
     },
     {
@@ -8811,7 +8310,7 @@
         "sourceIndex": 37
       },
       "_reviewQueue": {
-        "deferredRuns": 36
+        "deferredRuns": 37
       }
     },
     {
@@ -8850,7 +8349,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 41
+        "deferredRuns": 42
       }
     },
     {
@@ -8889,7 +8388,7 @@
         "sourceIndex": 37
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -8930,7 +8429,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -8969,7 +8468,7 @@
         "sourceIndex": 13
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -9008,7 +8507,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -9047,7 +8546,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -9087,7 +8586,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -9126,7 +8625,7 @@
         "sourceIndex": 22
       },
       "_reviewQueue": {
-        "deferredRuns": 48
+        "deferredRuns": 49
       }
     },
     {
@@ -9165,7 +8664,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 51
+        "deferredRuns": 52
       }
     },
     {
@@ -9204,7 +8703,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -9243,7 +8742,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -9282,7 +8781,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 53
+        "deferredRuns": 54
       }
     },
     {
@@ -9321,7 +8820,7 @@
         "sourceIndex": 48
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -9360,7 +8859,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -9399,7 +8898,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 56
+        "deferredRuns": 57
       }
     },
     {
@@ -9438,7 +8937,7 @@
         "sourceIndex": 37
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -9477,7 +8976,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -9516,7 +9015,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 63
+        "deferredRuns": 64
       }
     },
     {
@@ -9555,7 +9054,7 @@
         "sourceIndex": 24
       },
       "_reviewQueue": {
-        "deferredRuns": 64
+        "deferredRuns": 65
       }
     },
     {
@@ -9594,7 +9093,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 64
+        "deferredRuns": 65
       }
     },
     {
@@ -9633,7 +9132,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 64
+        "deferredRuns": 65
       }
     },
     {
@@ -9672,7 +9171,7 @@
         "sourceIndex": 16
       },
       "_reviewQueue": {
-        "deferredRuns": 66
+        "deferredRuns": 67
       }
     },
     {
@@ -9711,7 +9210,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 66
+        "deferredRuns": 67
       }
     },
     {
@@ -9750,7 +9249,7 @@
         "sourceIndex": 74
       },
       "_reviewQueue": {
-        "deferredRuns": 66
+        "deferredRuns": 67
       }
     },
     {
@@ -9789,7 +9288,7 @@
         "sourceIndex": 44
       },
       "_reviewQueue": {
-        "deferredRuns": 68
+        "deferredRuns": 69
       }
     },
     {
@@ -9828,7 +9327,7 @@
         "sourceIndex": 58
       },
       "_reviewQueue": {
-        "deferredRuns": 68
+        "deferredRuns": 69
       }
     },
     {
@@ -9867,7 +9366,7 @@
         "sourceIndex": 19
       },
       "_reviewQueue": {
-        "deferredRuns": 68
+        "deferredRuns": 69
       }
     },
     {
@@ -9906,7 +9405,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 71
+        "deferredRuns": 72
       }
     },
     {
@@ -9945,7 +9444,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 71
+        "deferredRuns": 72
       }
     },
     {
@@ -9984,7 +9483,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -10023,7 +9522,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -10062,7 +9561,7 @@
         "sourceIndex": 20
       },
       "_reviewQueue": {
-        "deferredRuns": 74
+        "deferredRuns": 75
       }
     },
     {
@@ -10101,7 +9600,7 @@
         "sourceIndex": 41
       },
       "_reviewQueue": {
-        "deferredRuns": 76
+        "deferredRuns": 77
       }
     },
     {
@@ -10140,7 +9639,7 @@
         "sourceIndex": 11
       },
       "_reviewQueue": {
-        "deferredRuns": 77
+        "deferredRuns": 78
       }
     },
     {
@@ -10179,7 +9678,7 @@
         "sourceIndex": 32
       },
       "_reviewQueue": {
-        "deferredRuns": 82
+        "deferredRuns": 83
       }
     },
     {
@@ -10218,7 +9717,7 @@
         "sourceIndex": 11
       },
       "_reviewQueue": {
-        "deferredRuns": 83
+        "deferredRuns": 84
       }
     },
     {
@@ -10257,7 +9756,7 @@
         "sourceIndex": 46
       },
       "_reviewQueue": {
-        "deferredRuns": 84
+        "deferredRuns": 85
       }
     },
     {
@@ -10296,7 +9795,7 @@
         "sourceIndex": 61
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -10335,7 +9834,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -10374,7 +9873,7 @@
         "sourceIndex": 39
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -10413,7 +9912,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 90
+        "deferredRuns": 91
       }
     },
     {
@@ -10452,7 +9951,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 90
+        "deferredRuns": 91
       }
     },
     {
@@ -10491,7 +9990,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 96
+        "deferredRuns": 97
       }
     },
     {
@@ -10530,7 +10029,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 96
+        "deferredRuns": 97
       }
     },
     {
@@ -10569,7 +10068,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 96
+        "deferredRuns": 97
       }
     },
     {
@@ -10608,7 +10107,7 @@
         "sourceIndex": 43
       },
       "_reviewQueue": {
-        "deferredRuns": 98
+        "deferredRuns": 99
       }
     },
     {
@@ -10647,7 +10146,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 104
+        "deferredRuns": 105
       }
     },
     {
@@ -10686,7 +10185,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 104
+        "deferredRuns": 105
       }
     },
     {
@@ -10726,7 +10225,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 108
+        "deferredRuns": 109
       }
     },
     {
@@ -10765,7 +10264,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 111
+        "deferredRuns": 112
       }
     },
     {
@@ -10804,7 +10303,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 115
+        "deferredRuns": 116
       }
     },
     {
@@ -10843,7 +10342,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 116
+        "deferredRuns": 117
       }
     },
     {
@@ -10882,7 +10381,7 @@
         "sourceIndex": 62
       },
       "_reviewQueue": {
-        "deferredRuns": 118
+        "deferredRuns": 119
       }
     },
     {
@@ -10921,7 +10420,7 @@
         "sourceIndex": 43
       },
       "_reviewQueue": {
-        "deferredRuns": 118
+        "deferredRuns": 119
       }
     },
     {
@@ -10960,7 +10459,7 @@
         "sourceIndex": 64
       },
       "_reviewQueue": {
-        "deferredRuns": 118
+        "deferredRuns": 119
       }
     },
     {
@@ -10999,7 +10498,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 120
+        "deferredRuns": 121
       }
     },
     {
@@ -11038,7 +10537,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -11077,7 +10576,7 @@
         "sourceIndex": 42
       },
       "_reviewQueue": {
-        "deferredRuns": 124
+        "deferredRuns": 125
       }
     },
     {
@@ -11119,7 +10618,7 @@
         "sourceIndex": 188
       },
       "_reviewQueue": {
-        "deferredRuns": 50
+        "deferredRuns": 51
       }
     },
     {
@@ -11161,7 +10660,7 @@
         "sourceIndex": 191
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -11203,7 +10702,7 @@
         "sourceIndex": 143
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -11245,7 +10744,7 @@
         "sourceIndex": 104
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -11287,7 +10786,7 @@
         "sourceIndex": 186
       },
       "_reviewQueue": {
-        "deferredRuns": 82
+        "deferredRuns": 83
       }
     },
     {
@@ -11329,7 +10828,7 @@
         "sourceIndex": 86
       },
       "_reviewQueue": {
-        "deferredRuns": 102
+        "deferredRuns": 103
       }
     },
     {
@@ -11371,7 +10870,7 @@
         "sourceIndex": 88
       },
       "_reviewQueue": {
-        "deferredRuns": 102
+        "deferredRuns": 103
       }
     },
     {
@@ -11413,7 +10912,7 @@
         "sourceIndex": 195
       },
       "_reviewQueue": {
-        "deferredRuns": 120
+        "deferredRuns": 121
       }
     },
     {
@@ -11453,7 +10952,7 @@
         "sourceIndex": 154
       },
       "_reviewQueue": {
-        "deferredRuns": 214
+        "deferredRuns": 215
       }
     },
     {
@@ -11495,7 +10994,7 @@
         "sourceIndex": 176
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -11537,7 +11036,7 @@
         "sourceIndex": 224
       },
       "_reviewQueue": {
-        "deferredRuns": 42
+        "deferredRuns": 43
       }
     },
     {
@@ -11579,7 +11078,7 @@
         "sourceIndex": 209
       },
       "_reviewQueue": {
-        "deferredRuns": 50
+        "deferredRuns": 51
       }
     },
     {
@@ -11621,7 +11120,7 @@
         "sourceIndex": 190
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -11663,7 +11162,7 @@
         "sourceIndex": 66
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -11705,7 +11204,7 @@
         "sourceIndex": 182
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -11747,7 +11246,7 @@
         "sourceIndex": 163
       },
       "_reviewQueue": {
-        "deferredRuns": 98
+        "deferredRuns": 99
       }
     },
     {
@@ -11789,7 +11288,7 @@
         "sourceIndex": 84
       },
       "_reviewQueue": {
-        "deferredRuns": 102
+        "deferredRuns": 103
       }
     },
     {
@@ -11831,7 +11330,7 @@
         "sourceIndex": 181
       },
       "_reviewQueue": {
-        "deferredRuns": 114
+        "deferredRuns": 115
       }
     },
     {
@@ -11873,7 +11372,7 @@
         "sourceIndex": 157
       },
       "_reviewQueue": {
-        "deferredRuns": 70
+        "deferredRuns": 71
       }
     },
     {
@@ -11915,7 +11414,7 @@
         "sourceIndex": 139
       },
       "_reviewQueue": {
-        "deferredRuns": 106
+        "deferredRuns": 107
       }
     },
     {
@@ -11957,7 +11456,7 @@
         "sourceIndex": 292
       },
       "_reviewQueue": {
-        "deferredRuns": 110
+        "deferredRuns": 111
       }
     },
     {
@@ -11999,7 +11498,7 @@
         "sourceIndex": 112
       },
       "_reviewQueue": {
-        "deferredRuns": 46
+        "deferredRuns": 47
       }
     },
     {
@@ -12041,7 +11540,7 @@
         "sourceIndex": 200
       },
       "_reviewQueue": {
-        "deferredRuns": 50
+        "deferredRuns": 51
       }
     },
     {
@@ -12083,7 +11582,7 @@
         "sourceIndex": 193
       },
       "_reviewQueue": {
-        "deferredRuns": 54
+        "deferredRuns": 55
       }
     },
     {
@@ -12125,7 +11624,7 @@
         "sourceIndex": 95
       },
       "_reviewQueue": {
-        "deferredRuns": 78
+        "deferredRuns": 79
       }
     },
     {
@@ -12167,7 +11666,7 @@
         "sourceIndex": 67
       },
       "_reviewQueue": {
-        "deferredRuns": 79
+        "deferredRuns": 80
       }
     },
     {
@@ -12209,7 +11708,7 @@
         "sourceIndex": 88
       },
       "_reviewQueue": {
-        "deferredRuns": 106
+        "deferredRuns": 107
       }
     },
     {
@@ -12251,7 +11750,7 @@
         "sourceIndex": 90
       },
       "_reviewQueue": {
-        "deferredRuns": 106
+        "deferredRuns": 107
       }
     },
     {
@@ -12293,7 +11792,7 @@
         "sourceIndex": 149
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -12335,7 +11834,7 @@
         "sourceIndex": 45
       },
       "_reviewQueue": {
-        "deferredRuns": 30
+        "deferredRuns": 31
       }
     },
     {
@@ -12377,7 +11876,7 @@
         "sourceIndex": 22
       },
       "_reviewQueue": {
-        "deferredRuns": 21
+        "deferredRuns": 22
       }
     },
     {
@@ -12419,7 +11918,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -12461,7 +11960,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 26
+        "deferredRuns": 27
       }
     },
     {
@@ -12501,7 +12000,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 30
+        "deferredRuns": 31
       }
     },
     {
@@ -12541,7 +12040,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 29
+        "deferredRuns": 30
       }
     },
     {
@@ -12583,7 +12082,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 20
+        "deferredRuns": 21
       }
     },
     {
@@ -12625,7 +12124,7 @@
         "sourceIndex": 51
       },
       "_reviewQueue": {
-        "deferredRuns": 18
+        "deferredRuns": 19
       }
     },
     {
@@ -12667,7 +12166,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 18
+        "deferredRuns": 19
       }
     },
     {
@@ -12708,7 +12207,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 13
+        "deferredRuns": 14
       }
     },
     {
@@ -12750,7 +12249,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 9
+        "deferredRuns": 10
       }
     },
     {
@@ -12791,7 +12290,7 @@
         "sourceIndex": 182
       },
       "_reviewQueue": {
-        "deferredRuns": 14
+        "deferredRuns": 15
       }
     },
     {
@@ -12833,7 +12332,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 6
+        "deferredRuns": 7
       }
     },
     {
@@ -12874,7 +12373,7 @@
         "sourceIndex": 117
       },
       "_reviewQueue": {
-        "deferredRuns": 10
+        "deferredRuns": 11
       }
     },
     {
@@ -12914,7 +12413,7 @@
         "sourceIndex": 36
       },
       "_reviewQueue": {
-        "deferredRuns": 6
+        "deferredRuns": 7
       }
     },
     {
@@ -12954,7 +12453,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 5
+        "deferredRuns": 6
       }
     },
     {
@@ -12993,7 +12492,45 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 2
+        "deferredRuns": 3
+      }
+    },
+    {
+      "id": "11080901780",
+      "title": "🎮 boîte custom N64 Donkey Kong 64 avec cale Nintendo Switch et Notice Zelda Ocarina of Time",
+      "price": "35.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_00bca_DEcCMSSdV9hg6L3ojncoVazw/310x430/b9060398.webp?s=076bd86ef03a6b0271c2067f2434ede7138919ab",
+      "url": "https://www.vinted.pt/items/11080901780-boite-custom-n64-donkey-kong-64-avec-cale-nintendo-switch-et-notice-zelda-ocarina-of-time",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES",
+        "Zelda GBC"
+      ],
+      "triage": {
+        "category": "zelda-unconfirmed",
+        "label": "Zelda platform unconfirmed",
+        "platform": null,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 122,
+        "confidence": "medium",
+        "reasons": [
+          "Platform-specific Zelda search is discovery provenance only"
+        ],
+        "warnings": [
+          "Platform not explicit in marketplace metadata/title; confirm in item details"
+        ],
+        "sourceIndex": 0
       }
     },
     {
@@ -13034,7 +12571,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -13074,7 +12611,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -13115,18 +12652,12 @@
           "Very low price: verify that this is the full game/lot"
         ],
         "sourceIndex": 6
+      },
+      "_reviewQueue": {
+        "deferredRuns": 1
       }
     }
   ],
-  "errors": [
-    {
-      "id": "11069629238",
-      "title": "Pack 3 juegos Zelda Oracle Ages Seasons Link's Awakening DX Game Boy Color",
-      "error": "Vinted public item returned HTTP 404",
-      "status": 404,
-      "retryable": false,
-      "terminal": true
-    }
-  ],
-  "generationId": "659bf00d-8b0e-4d47-81af-61d6a5bd4ffb"
+  "errors": [],
+  "generationId": "d78a39cd-f00b-4a33-92f0-8c766d2695f3"
 }
