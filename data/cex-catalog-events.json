@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-04T09:48:45.125Z",
-    "catalogGeneratedAt": "2026-12-04T09:48:43.548Z",
+    "generatedAt": "2026-12-04T13:48:42.510Z",
+    "catalogGeneratedAt": "2026-12-04T13:48:40.734Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5279,
+    "currentOnlineCount": 5289,
     "trackedProductCount": 16535,
-    "eventCount": 0,
+    "eventCount": 14,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "RESTOCK": 12,
+      "OUT_OF_STOCK": 2,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,146 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "RESTOCK",
+      "key": "GameCube|045496963255",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "045496963255",
+      "boxName": "Mario Smash Football",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496963255"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "GameCube|SLEGGCS217B",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "SLEGGCS217B",
+      "boxName": "Pikmin 2, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS217B"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GameCube|SLEGGCS255A",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "SLEGGCS255A",
+      "boxName": "Resident Evil 2, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS255A"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "N64|045496870041C",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "N64",
+      "boxId": "045496870041C",
+      "boxName": "Legend of Zelda: Ocarina of Time, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496870041C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "N64|045496870362C",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "N64",
+      "boxId": "045496870362C",
+      "boxName": "Mario Golf, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496870362C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "N64|045496870720C",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "N64",
+      "boxId": "045496870720C",
+      "boxName": "Banjo Tooie, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496870720C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "N64|045496870775C",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "N64",
+      "boxId": "045496870775C",
+      "boxName": "Legend of Zelda: Majora's Mask, Sem Caixa (Exp. Pak Game)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496870775C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS1|SPS1G1087AB",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1087AB",
+      "boxName": "Blade, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1087AB"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS1|SPS1G350AB",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G350AB",
+      "boxName": "Resident Evil: Survivor, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G350AB"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030930031374",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030930031374",
+      "boxName": "NBA Live 2003",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030930031374"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030944029435",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030944029435",
+      "boxName": "Need For Speed: Hot Pursuit 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944029435"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5060031060126",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5060031060126",
+      "boxName": "Driven",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060031060126"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|4005209153768",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "4005209153768",
+      "boxName": "Puss In Boots",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209153768"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|8023171019468",
+      "at": "2026-12-04T13:48:42.510Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "8023171019468",
+      "boxName": "Bailarinas de Ballet",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8023171019468"
+    }
+  ]
 }
