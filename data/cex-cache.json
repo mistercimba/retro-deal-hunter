@@ -51086,13 +51086,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps1|game|tomb raider": {
-      "fetchedAt": "2026-12-04T11:23:45.171Z",
+      "fetchedAt": "2026-12-04T11:35:08.829Z",
       "query": "Tomb Raider",
       "platform": "PS1",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-04T09:48:43.548Z",
-      "catalogAgeMinutesAtSeed": 95.03,
+      "catalogAgeMinutesAtSeed": 106.42,
       "catalogMaxAgeMinutes": 240,
       "confidence": "medium",
       "match": {
@@ -127018,13 +127018,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|game boy|game|jurassic park": {
-      "fetchedAt": "2026-12-04T11:23:45.171Z",
+      "fetchedAt": "2026-12-04T11:35:08.829Z",
       "query": "Jurassic Park",
       "platform": "Game Boy",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-04T09:48:43.548Z",
-      "catalogAgeMinutesAtSeed": 95.03,
+      "catalogAgeMinutesAtSeed": 106.42,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -127326,13 +127326,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|game boy|game|super rc pro am": {
-      "fetchedAt": "2026-12-04T11:23:45.171Z",
+      "fetchedAt": "2026-12-04T11:35:08.829Z",
       "query": "Super RC Pro-Am",
       "platform": "Game Boy",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-04T09:48:43.548Z",
-      "catalogAgeMinutesAtSeed": 95.03,
+      "catalogAgeMinutesAtSeed": 106.42,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -131783,7 +131783,265 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|zelda|game|zelda a link between worlds ost banda sonora novo": {
+      "fetchedAt": "2026-12-04T11:35:10.468Z",
+      "query": "Zelda - A Link Between Worlds OST (Banda Sonora) - NOVO",
+      "platform": "Zelda",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "045496424473",
+          "boxName": "Legend of Zelda: Link's Awakening",
+          "categoryName": "Switch Jogos",
+          "sellPrice": 50,
+          "cashPrice": 24,
+          "exchangePrice": 30,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Leiria Shopping",
+            "Barra Shopping",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Forum Coimbra",
+            "Torres Vedras Arena Shopping",
+            "Avenida Sao Joao Da Madeira",
+            "Rio Sul Shopping",
+            "Lisboa Chiado",
+            "Almada Forum",
+            "Alegro Sintra",
+            "Estacao Viana",
+            "Porto Alameda",
+            "Lisboa Almirante",
+            "Vila Nova de Gaia Republica",
+            "Porto Santa Catarina"
+          ],
+          "score": 33.3,
+          "titleScore": 0.333,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496424473"
+        },
+        {
+          "boxId": "SGBOS204C",
+          "boxName": "Legend of Zelda: Link's Awakening, The, Sem Caixa",
+          "categoryName": "Game Boy Jogos",
+          "sellPrice": 38,
+          "cashPrice": 17,
+          "exchangePrice": 22,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Lisboa Chiado",
+            "Olhao Algarve Outlet",
+            "Aveiro"
+          ],
+          "score": 33.3,
+          "titleScore": 0.333,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBOS204C"
+        },
+        {
+          "boxId": "045496528997",
+          "boxName": "Legend of Zelda: A Link Between Worlds",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 32,
+          "cashPrice": 11,
+          "exchangePrice": 15,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Loures Shopping",
+            "Lisboa Almirante"
+          ],
+          "score": 31.5,
+          "titleScore": 0.615,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496528997"
+        },
+        {
+          "boxId": "SGBOS204B",
+          "boxName": "Legend of Zelda: Link's Awakening, The, Sem Manual, Caixa",
+          "categoryName": "Game Boy Jogos",
+          "sellPrice": 80,
+          "cashPrice": 44,
+          "exchangePrice": 54,
+          "availability": [],
+          "stores": [],
+          "score": 30.8,
+          "titleScore": 0.308,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBOS204B"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "337437b6-4360-4043-9173-149782770bcd"
+  "generationId": "79a60efa-144f-4937-bf5b-83b803cbeabb"
 }

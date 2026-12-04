@@ -1,6 +1,79 @@
 {
   "version": 1,
   "entries": {
+    "7dab91c68f41b608b87aa6be5e8ec980695bfe24ea5645b09d9891753fe2893c": {
+      "createdAt": "2026-12-04T11:35:07.237Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "067ce0905268f5137ecfecefe00d25c810fb12e1acff8f000c613a543d68c92f": {
+      "createdAt": "2026-12-04T11:34:59.690Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "135 DVDs",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 135,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "2cc47447c9e401cf421436fed6570e80ac65717fd59359e2ab8f8d8984d88f80": {
+      "createdAt": "2026-12-04T11:34:56.340Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Lote de carregadores variados",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "34d7f5f6df6b582e6ab5780a3316b76fba0c1c3d7a0c11a3ab61b4c8eef6dcdc": {
+      "createdAt": "2026-12-04T11:34:46.620Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "f4d2ecac8ec0283bba6b74dd574273d02e501fd39d7d402545fd87d3b16d4a08": {
+      "createdAt": "2026-12-04T11:34:38.486Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo Switch game storage stand Zelda edition",
+          "platform": "Nintendo Switch",
+          "edition": "Zelda Edition",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "e7f08aa87f67f845526e5489e940106120c0a5e371f87af6c4e453558bff2049": {
       "createdAt": "2026-12-04T05:32:02.044Z",
       "model": "gemini-3.5-flash-lite",
@@ -123849,5 +123922,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-04T05:32:02.044Z"
+  "updatedAt": "2026-12-04T11:35:07.237Z"
 }

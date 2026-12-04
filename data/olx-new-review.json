@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T08:33:30.412Z",
+    "generatedAt": "2026-12-04T11:25:09.962Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,90 +24,23 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 235,
+    "feedbackSuppressedCount": 215,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 155,
-      "terminal-card:per-item-catalogue": 11,
-      "terminal-card:standalone-accessory": 66,
-      "terminal-card:wanted-only": 3
+      "terminal-card:unsupported-platform": 134,
+      "terminal-card:standalone-accessory": 68,
+      "terminal-card:wanted-only": 3,
+      "terminal-card:per-item-catalogue": 10
     },
-    "directLinksFound": 1542,
-    "candidates": 0,
-    "eligible": 74,
-    "newCandidates": 0,
+    "directLinksFound": 1538,
+    "candidates": 2,
+    "eligible": 75,
+    "newCandidates": 2,
     "detailAttempts": 90,
-    "detailSuccesses": 79,
-    "detailFailures": 11,
-    "detailDeferred": 18484,
-    "reviewQueueRemaining": 18495,
-    "detailFailureDetails": [
-      {
-        "id": "IDIFSQz",
-        "status": 403,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/capinhas-de-telemvel-lote-IDIFSQz.html"
-      },
-      {
-        "id": "IDIfvlm",
-        "status": 403,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-de-5-jogos-pc-IDIfvlm.html"
-      },
-      {
-        "id": "IDIGG1r",
-        "status": 403,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-peas-vidro-IDIGG1r.html"
-      },
-      {
-        "id": "IDIHjDD",
-        "status": 403,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-de-moedas-sortido-IDIHjDD.html"
-      },
-      {
-        "id": "IDIIHeP",
-        "status": 403,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-de-4kgs-de-brinquedos-para-crianas-de-3-a-6-anos-IDIIHeP.html"
-      },
-      {
-        "id": "IDIIqhl",
-        "status": 403,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-de-jogos-e-demos-para-pc-IDIIqhl.html"
-      },
-      {
-        "id": "IDIizN1",
-        "status": 403,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-de-cassetes-IDIizN1.html"
-      },
-      {
-        "id": "IDILtlL",
-        "status": 403,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-dvds-infantis-vrios-IDILtlL.html"
-      },
-      {
-        "id": "IDILtm0",
-        "status": 403,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-dvds-natureza-selvagem-originais-IDILtm0.html"
-      },
-      {
-        "id": "IDILtnh",
-        "status": 403,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-5-dvds-saw-originaus-valor-lote-IDILtnh.html"
-      },
-      {
-        "id": "IDInVzR",
-        "status": 403,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-de-gravatas-18-IDInVzR.html"
-      }
-    ],
+    "detailSuccesses": 90,
+    "detailFailures": 0,
+    "detailDeferred": 18507,
+    "reviewQueueRemaining": 18507,
+    "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -152,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -163,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -186,7 +119,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -207,8 +140,8 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
+          "uniqueIds": 82,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -240,7 +173,7 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 60,
+          "uniqueIds": 67,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -307,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -384,7 +317,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -394,7 +327,7 @@
           "query": "jogos master system",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 38,
+          "uniqueIds": 36,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -417,7 +350,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -438,8 +371,8 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 49,
-          "seenStreak": 0,
+          "uniqueIds": 50,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -449,7 +382,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 50,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -505,7 +438,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 43,
-          "seenStreak": 0,
+          "seenStreak": 7,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -536,53 +469,353 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 98,
-      "attemptedListings": 4,
-      "completedThisRun": 52,
-      "cacheHitsThisRun": 52,
+      "queuedForVisual": 116,
+      "attemptedListings": 5,
+      "completedThisRun": 72,
+      "cacheHitsThisRun": 67,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 46,
-      "noImagesThisRun": 0,
-      "imagesSelected": 20,
+      "deferredThisRun": 43,
+      "noImagesThisRun": 1,
+      "imagesSelected": 27,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
-      "phaseBudgetExhausted": true,
-      "elapsedMs": 180005,
+      "phaseBudgetExhausted": false,
+      "elapsedMs": 63950,
       "provider": {
-        "apiRequests": 6,
+        "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.7-flash",
-        "primaryApiRequests": 6,
-        "fallbackApiRequests": 0,
+        "activeModel": "gemini-3.5-flash-lite",
+        "primaryApiRequests": 3,
+        "fallbackApiRequests": 5,
         "primaryTransientRetries": 2,
         "fallbackTransientRetries": 0,
         "transientRetries": 2,
-        "fallbackActive": false,
-        "fallbackActivations": 0,
+        "fallbackActive": true,
+        "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 120,
-        "deferred": 46
+        "completed": 124,
+        "deferred": 43,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 0,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
-  "items": [],
-  "generationId": "5e92387c-776b-418d-8cfd-d88080411eb7"
+  "items": [
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDHRusw",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-support-zelda-edition-IDHRusw.html",
+      "title": "Nintendo switch support Zelda edition",
+      "description": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores acresce os portes por ctt registado para que possa seguir a encomenda. Envie mensagem privada se estiver interessado ou mesmo até se quiser noutra versão e/ou cor",
+      "price": 22,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4fdvasy7m87j1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/udlk6wij7kui1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v1xarqaaydx62-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-04T08:38:36.297Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo switch support Zelda edition",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 22,
+        "currency": "EUR",
+        "description": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores acresce os portes por ctt registado para que possa seguir a encomenda. Envie mensagem privada se estiver interessado ou mesmo até se quiser noutra versão e/ou cor",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4fdvasy7m87j1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/udlk6wij7kui1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v1xarqaaydx62-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/noleo76bmbml3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 12,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "Nintendo Switch game storage stand Zelda edition",
+            "platform": "Switch",
+            "edition": "Zelda Edition",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo switch support Zelda edition",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 22,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 22,
+        "effectivePrice": 22,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 22,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 22,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 22,
+            "status": "unknown",
+            "evidence": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores ac"
+          },
+          {
+            "priceEur": 21,
+            "status": "unknown",
+            "evidence": "Suporte impresso em 3D para colocar até 12 jogos nintendo switch com logo Zelda - 22€ Tem também opção de adicionar suporte para o comando dos joy cons na parte de trás como se ve na última foto - 21€ *A estes valores ac"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-02T17:24:22.750Z",
+        "detailSelectedAt": "2026-12-02T17:29:35.915Z",
+        "detailFetchedAt": "2026-12-04T08:38:36.297Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDItERF",
+      "url": "https://www.olx.pt/d/anuncio/zelda-a-link-between-worlds-ost-banda-sonora-novo-IDItERF.html",
+      "title": "Zelda - A Link Between Worlds OST (Banda Sonora) - NOVO",
+      "description": "The Legend of Zelda - A Link Between Worlds CD de música original, novo e ainda por abrir. Envio por correio registado ou entrego em mãos na zona de Corroios.",
+      "price": 40,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/u9qwodl04sot2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u9qwodl04sot2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h44b0rzzl4a41-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u9qwodl04sot2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-04T11:32:08.267Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Zelda - A Link Between Worlds OST (Banda Sonora) - NOVO",
+        "advertisedPlatform": null,
+        "advertisedPrice": 40,
+        "currency": "EUR",
+        "description": "The Legend of Zelda - A Link Between Worlds CD de música original, novo e ainda por abrir. Envio por correio registado ou entrego em mãos na zona de Corroios.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u9qwodl04sot2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h44b0rzzl4a41-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u9qwodl04sot2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Zelda - A Link Between Worlds OST (Banda Sonora) - NOVO",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 150,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda NES",
+          "query": "zelda nes",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 10,
+      "effectivePrice": 40,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda NES",
+          "query": "zelda nes"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 40,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 40,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-04T11:25:09.962Z",
+        "detailSelectedAt": "2026-12-04T11:31:36.286Z",
+        "detailFetchedAt": "2026-12-04T11:32:08.267Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    }
+  ],
+  "generationId": "bde2890d-4b74-4491-bb5b-cc626d4e811a"
 }
