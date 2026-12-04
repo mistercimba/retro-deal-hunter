@@ -1,6 +1,129 @@
 {
   "version": 1,
   "entries": {
+    "7984848d6945a29e99bd1fa1bc0f3ef2594fdd4c4ebfe9f6eb60ed2465b64f42": {
+      "createdAt": "2026-12-04T16:23:38.628Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Harry Potter e la Camera dei Segreti",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Star Wars Bounty Hunter",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Star Wars: Il Potere della Forza",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Star Wars Battlefront",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "4 PS2 games",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 4,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "e9614d6934c328b1b702d7e72537241e7bb3851ca1aab4253a016f7ce5c9f75f": {
+      "createdAt": "2026-12-04T16:23:13.975Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: The Wind Waker",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "62726e6ed9ef3e1448b08c35550c9e280e4c0ddb524cc6323b9a7c991187ac3f": {
+      "createdAt": "2026-12-04T16:23:08.859Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: A Link to the Past",
+          "platform": "Super Nintendo",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "7fd25aaed2760a88318866f1312260c63964261d9c1a4b7c36f817de37f6ea02": {
       "createdAt": "2026-12-04T15:24:15.475Z",
       "model": "gemini-3.5-flash-lite",
@@ -42264,5 +42387,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-04T15:24:15.475Z"
+  "updatedAt": "2026-12-04T16:23:38.628Z"
 }

@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T15:23:05.218Z
+Generated: 2026-12-04T16:23:03.740Z
 Detail provider: direct-browser
-New candidates received: 145
+New candidates received: 186
 Carried from previous queue: 299
-Review queue considered: 444
-Uncached candidates before retention: 444
+Review queue considered: 485
+Uncached candidates before retention: 482
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 144 (0 stale + 144 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 182 (0 stale + 182 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Nintendo NES Classics The Legend of Zelda Europe | 25.00 EUR | — | NES confirmed | Nintendo NES Classics The Legend of Zelda Europe - Aucun défaut physique Fonctionnel, voir photos Version Europe, Port Slot-2 « GBA » Compatible Nintendo DS Lite sur laquelle j’ai testé le bon foncti… | — | [Open on Vinted](https://www.vinted.pt/items/11042417095-nintendo-nes-classics-the-legend-of-zelda-europe) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- Déco murale réplique XL jeu"Zelda" NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Classics — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES instruction booklet — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -148,6 +145,7 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Nes Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes ita — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +323,13 @@ Terminal detail failures evicted: 0
 - 🎮 boîte custom N64 Donkey Kong 64 avec cale Nintendo Switch et Notice Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda ocarina of Time 3d Nintendo 3ds PAL Ita - Completo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda dx — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Déco murale réplique XL jeu"Zelda" NES — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Chargeur pour console Nintendo DS lite — Obvious non-game/accessory/packaging listing
+- Chargeur pour console Nintendo 3DS 2DS — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo DS/2ds/3ds super Mario — Obvious non-game/accessory/packaging listing
