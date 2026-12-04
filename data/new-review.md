@@ -1,32 +1,33 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T10:23:17.469Z
+Generated: 2026-12-04T11:23:00.261Z
 Detail provider: direct-browser
-New candidates received: 124
+New candidates received: 112
 Carried from previous queue: 299
-Review queue considered: 423
-Uncached candidates before retention: 422
+Review queue considered: 411
+Uncached candidates before retention: 411
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 122 (0 stale + 122 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 111 (0 stale + 111 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda Game Boy | Lot jeux Game Boy Nintendo Zelda | 100.00 EUR | — | Game Boy confirmed | Lot jeux Game Boy Nintendo Zelda - Lot de 6 jeux Game Boy Nintendo : Zelda oracle of seasons, Zelda oracle of ages, Jurassic Park, Mortal Kombat 2, Battle unit Zeoth, Super Rc pro am Bon état général… | — | [Open on Vinted](https://www.vinted.pt/items/10824587965-lot-jeux-game-boy-nintendo-zelda) |
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux Game Boy Nintendo Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Zelda II: The Adventure of Link - Nintendo disk famicom - nes Japon - IDOC14 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Classics The Legend of Zelda Europe — remains in bounded persistent queue; detail budget exhausted for this run
 - Déco murale réplique XL jeu"Zelda" NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,12 +323,5 @@ No queued candidates have item details available yet.
 - 🎮 boîte custom N64 Donkey Kong 64 avec cale Nintendo Switch et Notice Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda dx — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collector GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- 3DS XL Animal Crossing Edition 64 GB Games Hello Kitty Pokemon Mario Zelda + more! — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Demo - Playstation 1 - PS1 Demo — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Insert Custom NES control deck Zelda — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Accessoires PlayStation 2 ps2 — Obvious non-game/accessory/packaging listing
