@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T19:24:39.394Z",
-    "sourceReviewGeneratedAt": "2026-12-04T19:23:53.081Z",
-    "sourceCandidatesGeneratedAt": "2026-12-04T19:21:50.679Z",
+    "generatedAt": "2026-12-04T20:24:11.878Z",
+    "sourceReviewGeneratedAt": "2026-12-04T20:23:05.792Z",
+    "sourceCandidatesGeneratedAt": "2026-12-04T20:21:33.447Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 141,
-    "visualInputCount": 142,
+    "freshCandidateInputCount": 61,
+    "visualInputCount": 62,
     "enabled": true,
-    "eligibleCount": 142,
+    "eligibleCount": 62,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 131,
-      "bundle": 5,
-      "other": 3
+      "zelda-nes": 0,
+      "zelda-other": 3,
+      "gamecube": 3,
+      "ps1-ps2": 52,
+      "bundle": 3,
+      "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 3,
+      "zelda-nes": 0,
+      "zelda-other": 2,
+      "gamecube": 2,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 128,
-      "bundle": 4,
-      "other": 3
+      "gamecube": 1,
+      "ps1-ps2": 51,
+      "bundle": 2,
+      "other": 1
     },
-    "completedCount": 4,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 136,
+    "deferredByBudget": 56,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -58,8 +58,8 @@
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 2,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 3,
       "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
@@ -73,103 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
-    "itemCount": 4,
+    "itemCount": 3,
     "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10574382585",
-      "title": "Carte zelda nes",
-      "price": "30.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/10574382585-carte-zelda-nes",
-      "components": [
-        {
-          "label": "The Legend of Zelda Map and Strategy Guide",
-          "type": "accessory",
-          "platform": "NES",
-          "edition": null,
-          "region": "FAH",
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda Map and Strategy Guide",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 30,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6c88304e69cf9af515ee952fd8e9e7f19092c2872b6a9d0e07dd5b8e87638560"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11087034944",
-      "title": "Golden sun + Zelda+ Lady Sia GBA",
+      "listingId": "11087558119",
+      "title": "Lot jeux Nintendo Gamecube",
       "price": "80.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11087034944-golden-sun-zelda-lady-sia-gba",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11087558119-lot-jeux-nintendo-gamecube",
       "components": [
         {
-          "label": "Golden Sun: The Lost Age",
+          "label": "Catwoman",
           "type": "game",
-          "platform": "GBA",
+          "platform": "GameCube",
           "edition": null,
-          "region": "FR",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -177,11 +101,11 @@
           ]
         },
         {
-          "label": "Lady Sia",
+          "label": "Fight Night Round 2",
           "type": "game",
-          "platform": "GBA",
+          "platform": "GameCube",
           "edition": null,
-          "region": "EUR",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -189,11 +113,95 @@
           ]
         },
         {
-          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
+          "label": "Le Monde de Nemo",
           "type": "game",
-          "platform": "GBA",
+          "platform": "GameCube",
           "edition": null,
-          "region": "EUR",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Sims",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Men in Black II: Alien Escape",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "NFL Street",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Prince of Persia: The Sands of Time",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "SpyHunter",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Superman: Shadow of Apokolips",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "WWE WrestleMania XIX",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -207,8 +215,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Golden Sun: The Lost Age",
-            "platform": "GBA",
+            "title": "Catwoman",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -221,8 +229,8 @@
             ]
           },
           {
-            "title": "Lady Sia",
-            "platform": "GBA",
+            "title": "Fight Night Round 2",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -235,8 +243,106 @@
             ]
           },
           {
-            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
-            "platform": "GBA",
+            "title": "Le Monde de Nemo",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Sims",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Men in Black II: Alien Escape",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "NFL Street",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Prince of Persia: The Sands of Time",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "SpyHunter",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Superman: Shadow of Apokolips",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "WWE WrestleMania XIX",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -249,7 +355,7 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 10,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -258,11 +364,11 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 80,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 10,
           "boxedUnits": 0,
-          "bundleUnitPrice": 26.67,
+          "bundleUnitPrice": 8,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0375
+          "identifiedValueDensity": 0.125
         },
         "evidence": {
           "positive": {
@@ -279,35 +385,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2d6753da69a6a04332cb5da04667db7e595ffe35cc132f43d4151b3d0d8d59ce"
+      "visualInputFingerprint": "5b8d2db037daaceb210b2617b60ad499a9b26d405ecbd99a77cb32a7dff5a606"
     },
     {
       "source": "vinted",
-      "listingId": "11083892747",
-      "title": "Lot 3 jeux Nintendo 3DS : La Nouvelle Maison du Style, Disney Magical World, Nintendogs + Cats",
-      "price": "15.00",
+      "listingId": "11087588108",
+      "title": "Lot GTA Liberty City Stories + Vice City Stories PS2",
+      "price": "59.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11083892747-lot-3-jeux-nintendo-3ds-la-nouvelle-maison-du-style-disney-magical-world-nintendogs-cats",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11087588108-lot-gta-liberty-city-stories-vice-city-stories-ps2",
       "components": [
         {
-          "label": "Disney Magical World",
+          "label": "Grand Theft Auto: Liberty City Stories",
           "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo présente La Nouvelle Maison du Style",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": null,
+          "platform": "PSP",
+          "edition": "Platinum",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -315,12 +409,12 @@
           ]
         },
         {
-          "label": "Nintendogs + Cats",
+          "label": "Grand Theft Auto: Vice City Stories",
           "type": "game",
-          "platform": "3DS",
+          "platform": "PSP",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -333,22 +427,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Disney Magical World",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo présente La Nouvelle Maison du Style",
-            "platform": "3DS",
+            "title": "Grand Theft Auto: Liberty City Stories",
+            "platform": null,
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -361,34 +442,34 @@
             ]
           },
           {
-            "title": "Nintendogs + Cats",
-            "platform": "3DS",
+            "title": "Grand Theft Auto: Vice City Stories",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 59,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 29.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.0339
         },
         "evidence": {
           "positive": {
@@ -397,7 +478,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 59,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -405,24 +486,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "47be13229176802b237177243ea0b127951fac347d8112ffdae97edbfa77c51e"
+      "visualInputFingerprint": "3c2dfa5d1e0a9d6a92d14d1750489b9529d414eb215640ebdba1ed0129d90ff1"
     },
     {
       "source": "vinted",
-      "listingId": "11087248642",
-      "title": "Pack de 2 Juegos Tekken para PlayStation 2",
-      "price": "21.90",
+      "listingId": "11087442650",
+      "title": "Bob chapeau blanc flocage Pokémon Pikachu de 1996 Nintendo console Game Boy Color",
+      "price": "80.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11087248642-pack-de-2-juegos-tekken-para-playstation-2",
+      "platform": "GBC",
+      "url": "https://www.vinted.pt/items/11087442650-bob-chapeau-blanc-flocage-pokemon-pikachu-de-1996-nintendo-console-game-boy-color",
       "components": [
         {
-          "label": "Tekken 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
+          "label": "Game Boy Color Pikachu Bucket Hat",
+          "type": "accessory",
+          "platform": "GBC",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -435,15 +516,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Tekken 4",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "Game Boy Color Pikachu Bucket Hat",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -452,38 +532,44 @@
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
+        "saleMode": "unknown",
         "confidence": "low",
         "format": null,
         "warnings": [
           "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 21.9,
+        "effectiveListingPrice": 80,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 21.9,
+          "bundleUnitPrice": 80,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0457
+          "identifiedValueDensity": 0.0125
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 21.9,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4b3440524db475365fef25a7fbab6723f074848fb1d52a684b24126baf984859"
+      "visualPlatformCorrection": {
+        "platform": "GBC",
+        "category": "gbc",
+        "label": "GBC",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "3c3d168e0791b10694bf8864e22dd07d1bf6708ca646025b0323769ce941e093"
     }
   ]
 }

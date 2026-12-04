@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T19:23:53.081Z
+Generated: 2026-12-04T20:23:05.792Z
 Detail provider: direct-browser
-New candidates received: 201
+New candidates received: 104
 Carried from previous queue: 299
-Review queue considered: 500
-Uncached candidates before retention: 499
+Review queue considered: 403
+Uncached candidates before retention: 403
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 199 (0 stale + 199 over capacity)
+Evicted by queue retention: 103 (0 stale + 103 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Carte zelda nes | 30.00 EUR | — | NES confirmed | Carte zelda nes - Carte originale… pas de repro! Elle n’est pas en bon etat et on a ecrit dessus… d’ou le prix…. | — | [Open on Vinted](https://www.vinted.pt/items/10574382585-carte-zelda-nes) |
+| Zelda GBA SP | Console Game Boy Advance Sp | 110.00 EUR | — | GBA SP explicit/inferred in search listing | Console Game Boy Advance Sp - Console GBA SP Vendue chargeur + câble connexion Gamecube Traces d’usures mais elle fonctionne et reste en bon état | — | [Open on Vinted](https://www.vinted.pt/items/10827740111-console-game-boy-advance-sp) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Game Boy Advance Sp + Jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 Jeux Zelda Game Boy Color - Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nes - Notice originale et boite repro - FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (nes-ZL-FRA) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -298,6 +297,7 @@ Terminal detail failures evicted: 0
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -309,6 +309,7 @@ Terminal detail failures evicted: 0
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
 - 11 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Piedras Espirituales Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +325,3 @@ Terminal detail failures evicted: 0
 - Zelda a Link between Worlds ,3ds Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Tarjeta +545 juegos Pokemon Animal Crossing Zelda válido para todas las NDS/3DS — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Tri Force Heroes Nintendo 3DS pal ita — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Pack accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing
