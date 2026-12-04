@@ -1,6 +1,6 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-04T12:24:42.934Z
+Generated: 2026-12-04T13:24:33.204Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
 Queue selection: eligible 3; selected 3; deferred 0
@@ -481,7 +481,7 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 3
+- **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
 - **eligible_retry_state_partial_bundle:** 3
@@ -493,7 +493,7 @@ Reconciled: eligible true; selected true; deferred true
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 0 | — | — | — | — |
+| discovery_to_queue | 2 | 0 | 0.01 | 0.01 | 0.01 |
 | queue_to_first_valuation_attempt | 3 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 81 | 6.12 | 12.17 | 42.22 | 144.23 |
 | discovery_to_shortlist_watch_or_better | 14 | 6.19 | 24.2 | 42.22 | 77.04 |

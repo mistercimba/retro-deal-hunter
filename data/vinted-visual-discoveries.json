@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T12:24:41.493Z",
-    "sourceReviewGeneratedAt": "2026-12-04T12:23:30.238Z",
-    "sourceCandidatesGeneratedAt": "2026-12-04T12:21:28.717Z",
+    "generatedAt": "2026-12-04T13:24:31.213Z",
+    "sourceReviewGeneratedAt": "2026-12-04T13:23:06.539Z",
+    "sourceCandidatesGeneratedAt": "2026-12-04T13:21:35.411Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 112,
-    "visualInputCount": 113,
+    "freshCandidateInputCount": 56,
+    "visualInputCount": 57,
     "enabled": true,
-    "eligibleCount": 113,
+    "eligibleCount": 57,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 3,
-      "gamecube": 11,
-      "ps1-ps2": 78,
-      "bundle": 9,
-      "other": 11
-    },
-    "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 1,
       "gamecube": 2,
-      "ps1-ps2": 1,
+      "ps1-ps2": 50,
+      "bundle": 3,
+      "other": 1
+    },
+    "selectedByBucket": {
+      "zelda-nes": 0,
+      "zelda-other": 1,
+      "gamecube": 2,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 9,
-      "ps1-ps2": 77,
-      "bundle": 8,
-      "other": 11
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 48,
+      "bundle": 2,
+      "other": 1
     },
-    "completedCount": 5,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 107,
+    "deferredByBudget": 51,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,107 +55,28 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 2,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
+      "primaryTransientRetries": 3,
       "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 3
     },
-    "itemCount": 1,
-    "promotedVisualOnlyReviewCount": 1
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11080703149",
-      "title": "Lot indissociable de charm promotionel zelda Nintendo",
-      "price": "160.00",
-      "currency": "EUR",
-      "platform": "Zelda platform unconfirmed",
-      "url": "https://www.vinted.pt/items/11080703149-lot-indissociable-de-charm-promotionel-zelda-nintendo",
-      "components": [
-        {
-          "label": "The Legend of Zelda Promotional Strap / Charm",
-          "type": "accessory",
-          "platform": null,
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda Promotional Strap / Charm",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 160,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 160,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0063
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 160,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3a8f5ac71dc8d897af8dd08815ec1383286edf99d6a14219285d960386ec2fa5"
-    }
-  ]
+  "items": []
 }

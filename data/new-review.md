@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T12:23:30.238Z
+Generated: 2026-12-04T13:23:06.539Z
 Detail provider: direct-browser
-New candidates received: 212
+New candidates received: 108
 Carried from previous queue: 299
-Review queue considered: 511
-Uncached candidates before retention: 506
+Review queue considered: 407
+Uncached candidates before retention: 407
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 206 (0 stale + 206 over capacity)
+Evicted by queue retention: 107 (0 stale + 107 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 5
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Jeu vidéo Zelda II: The Adventure of Link - Nintendo disk famicom - nes Japon - IDOC14 | 24.90 EUR | — | NES confirmed | Jeu vidéo Zelda II: The Adventure of Link - Nintendo disk famicom - nes Japon - IDOC14 - Jeu vidéo Zelda II: The Adventure of Link - Nintendo disk famicom - nes Japon Pain au levant. Le jeu rétro à p… | — | [Open on Vinted](https://www.vinted.pt/items/10596223300-jeu-video-zelda-ii-the-adventure-of-link-nintendo-disk-famicom-nes-japon-idoc14) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies ici. Une cartouche mise de côté. Cette compilation Zelda est la plus complète jamais sortie sur GBA — de la NES originale aux exclu… | — | [Open on Vinted](https://www.vinted.pt/items/11074662728-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Classics The Legend of Zelda Europe — remains in bounded persistent queue; detail budget exhausted for this run
 - Déco murale réplique XL jeu"Zelda" NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Classics — remains in bounded persistent queue; detail budget exhausted for this run
@@ -199,8 +198,8 @@ Terminal detail failures evicted: 0
 - Carte The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 de la Nintendo NES versión europea — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda NES console — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda NES console — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes 🚫vintedGo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II the adventure of Link NES palmattel con scatola — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,11 +324,4 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda ocarina of Time 3d Nintendo 3ds PAL Ita - Completo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda dx — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 Nintendo GameCube violette + 3 jeux complets + accessoires — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot 2 jeux vidéo pc bigbox chine paris 1313 — Explicit unsupported platform in title
-- Coque Nintendo Wii noire d'origine – Lot pièces détachées — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes rose pour gamecube — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes orange pour gamecube — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes vert - verte pour gamecube — Obvious non-game/accessory/packaging listing
+- Lot de jeux ps2 ps3 — remains in bounded persistent queue; detail budget exhausted for this run
