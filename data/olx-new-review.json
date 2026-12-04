@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T17:25:27.190Z",
+    "generatedAt": "2026-12-04T20:25:36.338Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,50 +16,31 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83166,
-      "rotationOffset": 34,
+      "rotationSlot": 83167,
+      "rotationOffset": 13,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 231,
+    "feedbackSuppressedCount": 224,
     "feedbackSuppressedReasons": {
+      "terminal-card:standalone-accessory": 79,
       "terminal-card:unsupported-platform": 130,
-      "terminal-card:standalone-accessory": 93,
-      "terminal-card:wanted-only": 4,
-      "terminal-card:per-item-catalogue": 4
+      "terminal-card:wanted-only": 3,
+      "terminal-card:per-item-catalogue": 12
     },
-    "directLinksFound": 1463,
-    "candidates": 1,
-    "eligible": 100,
-    "newCandidates": 1,
+    "directLinksFound": 1535,
+    "candidates": 2,
+    "eligible": 106,
+    "newCandidates": 2,
     "detailAttempts": 90,
-    "detailSuccesses": 87,
-    "detailFailures": 3,
-    "detailDeferred": 18440,
-    "reviewQueueRemaining": 18440,
-    "detailFailureDetails": [
-      {
-        "id": "IDHtveb",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/consola-jogos-porttil-clssicos-sega-nintendo-megadrive-gameboy-azul-IDHtveb.html"
-      },
-      {
-        "id": "IDIHCCz",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/jogos-para-consola-wii-e-wii-u-IDIHCCz.html"
-      },
-      {
-        "id": "IDJHeS3",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/consola-retro-porttil-x6-millhares-de-jogos-retro-gba-snes-sega-nes-nova-na-caixa-IDJHeS3.html"
-      }
-    ],
+    "detailSuccesses": 90,
+    "detailFailures": 0,
+    "detailDeferred": 18480,
+    "reviewQueueRemaining": 18480,
+    "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -72,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -83,7 +64,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -104,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -115,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -127,7 +108,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 75,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -138,7 +119,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -160,7 +141,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 82,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -171,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -181,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -192,7 +173,7 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 67,
+          "uniqueIds": 65,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -259,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -276,8 +257,85 @@
           "truncated": true
         },
         {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 79,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "lote jogos sega",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "consola sega",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 42,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega drive",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -287,30 +345,96 @@
           "truncated": true
         },
         {
-          "label": "DS",
-          "query": "jogos nintendo ds",
+          "label": "Sega",
+          "query": "jogos master system",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 45,
+          "uniqueIds": 27,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega cd",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
+          "label": "Sega",
+          "query": "jogos dreamcast",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 43,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
+          "label": "PS1",
+          "query": "jogos ps1",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 51,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 51,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 50,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "NES",
+          "query": "jogos nes",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "SNES",
+          "query": "jogos snes",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -320,165 +444,22 @@
           "truncated": true
         },
         {
-          "label": "Wii U",
-          "query": "jogos wii u",
+          "label": "N64",
+          "query": "jogos nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 42,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola ps2",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 87,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "playstation 1 consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 86,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola nintendo 64",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "super nintendo consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo nes consola",
+          "label": "Game Boy",
+          "query": "jogos game boy",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy color consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance sp",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo ds consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo 3ds consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 42,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -488,28 +469,28 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 121,
-      "attemptedListings": 6,
+      "queuedForVisual": 118,
+      "attemptedListings": 7,
       "completedThisRun": 74,
-      "cacheHitsThisRun": 69,
+      "cacheHitsThisRun": 68,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 47,
+      "deferredThisRun": 44,
       "noImagesThisRun": 0,
-      "imagesSelected": 29,
+      "imagesSelected": 22,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 128842,
+      "elapsedMs": 51477,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 2,
-        "fallbackApiRequests": 6,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 1,
         "transientRetries": 1,
@@ -519,9 +500,8 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 195,
-        "deferred": 47,
-        "missing": 3
+        "completed": 193,
+        "deferred": 44
       }
     },
     "qualityFilterVersion": 5,
@@ -530,7 +510,7 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -539,82 +519,43 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJEFOz",
-      "url": "https://www.olx.pt/d/anuncio/consola-trimui-smart-projogos-de-vrias-consolas-como-psp-nintendo-sega-ps1-etc-com-garantia-IDJEFOz.html",
-      "title": "Consola Trimui Smart Pro Jogos de várias consolas como PSP, NINTENDO, SEGA, PS1, etc.. Com garantia",
-      "description": "Consola Trimui Smart Pro + cartão MicroSD c/ vários jogos Jogos de várias consolas como PSP, NINTENDO, SEGA, PS1, etc.. Com garantia",
-      "price": 50,
+      "id": "IDHSWo2",
+      "url": "https://www.olx.pt/d/anuncio/pack-3-de-jogos-ps2-IDHSWo2.html",
+      "title": "Pack 3 de jogos ps2",
+      "description": "Jogos da ps2 Zapper -vendido Castleween -vendido Godzilla unleashed - vendido Buzz - vendido Hasbro - 3.5 eu Moto gp 2 - vendido Total do pack 6.50",
+      "price": 3.5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/5y16xs3qnskt3-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/4azmtbx64fsf-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/5y16xs3qnskt3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ivfqhb1kfotv1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qxxh69nnww5o1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/akopq78pkve8-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s15awc10f3421-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/5y16xs3qnskt3-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4azmtbx64fsf-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4azmtbx64fsf-PT/image;s=1200x0;r=90"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-04T17:32:34.762Z",
+      "fetchedAt": "2026-12-04T20:31:37.754Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Consola Trimui Smart Pro Jogos de várias consolas como PSP, NINTENDO, SEGA, PS1, etc.. Com garantia",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": 50,
+        "advertisedTitle": "Pack 3 de jogos ps2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 3.5,
         "currency": "EUR",
-        "description": "Consola Trimui Smart Pro + cartão MicroSD c/ vários jogos Jogos de várias consolas como PSP, NINTENDO, SEGA, PS1, etc.. Com garantia",
+        "description": "Jogos da ps2 Zapper -vendido Castleween -vendido Godzilla unleashed - vendido Buzz - vendido Hasbro - 3.5 eu Moto gp 2 - vendido Total do pack 6.50",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/5y16xs3qnskt3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ivfqhb1kfotv1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qxxh69nnww5o1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/akopq78pkve8-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s15awc10f3421-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/5y16xs3qnskt3-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4azmtbx64fsf-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4azmtbx64fsf-PT/image;s=1200x0;r=90"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
+          "soldSignal": true,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Trimui Smart Pro",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "console",
-            "label": "Trimui Smart Pro",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
+        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -624,8 +565,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Consola Trimui Smart Pro Jogos de várias consolas como PSP, NINTENDO, SEGA, PS1, etc.. Com garantia",
-          "advertisedPlatform": "PS1",
+          "advertisedTitle": "Pack 3 de jogos ps2",
+          "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -635,41 +576,34 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       },
-      "platform": "PS1",
-      "identifiedTarget": "PS1",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
+      "discoveryPriority": 70,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Sega",
-          "query": "consola sega",
+          "label": "PS2",
+          "query": "jogos ps2",
           "overlapTerms": [
-            "sega"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "PS1",
-          "query": "jogos ps1",
-          "overlapTerms": [
-            "ps1"
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
       "priority": 125,
-      "dealScore": 100,
-      "effectivePrice": 50,
+      "dealScore": 105,
+      "effectivePrice": 3.5,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 50,
-        "effectivePrice": 50,
+        "advertisedPrice": 3.5,
+        "effectivePrice": 3.5,
         "saleMode": "advertised",
         "note": null
       },
@@ -677,16 +611,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "consola nintendo jogos"
-        },
-        {
-          "label": "Sega",
-          "query": "consola sega"
-        },
-        {
-          "label": "PS1",
-          "query": "jogos ps1"
+          "label": "PS2",
+          "query": "jogos ps2"
         }
       ],
       "verdict": "REVIEW",
@@ -699,9 +625,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 50,
+        "headlinePriceEur": 3.5,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 50,
+        "effectivePriceEur": 3.5,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -711,17 +637,179 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-11-18T23:24:28.791Z",
-        "detailSelectedAt": "2026-12-04T17:30:29.719Z",
-        "detailFetchedAt": "2026-12-04T17:32:34.762Z",
+        "firstDirectObservedAt": "2026-12-04T20:25:36.338Z",
+        "detailSelectedAt": "2026-12-04T20:31:06.273Z",
+        "detailFetchedAt": "2026-12-04T20:31:37.754Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 71
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIJBcn",
+      "url": "https://www.olx.pt/d/anuncio/super-nintendo-100-jogos-em-1-IDIJBcn.html",
+      "title": "Super Nintendo - 100 jogos em 1",
+      "description": "Cartucho 100 jogos em 1 version PAL para a Super Nintendo SNES . Novo a estrear. Lista de Jogos: ActRaiser 2 Adams Family Values Adventures of kid Kleets Adventures of Batman and Robin Aero the Acrobat Alien 3 Iron Commando Arkanoid do it again Axelay B.O.B Batman Forever Batman Returns Battle Cars Captain Commando Captain Novolin Caravan Shooting Colection Castelvania - Drácula X Castelvania IV Choplifter III Clay fighter Clay fighter 2 Clay fighter tournament edition Congo's Caper Contra 3 The Alien Wars Cotton Maden Adventures Cool Spot Cybernator Death and return of Superman, The Demolition Man Demon's Crest Doom Troopers Mutant Chronicles Doomsday Warrior Earthworm JIM Earthworm JIM 2 Family Feud Final Fight Final Fight 2 Final Fight 3 Final Fight GUY First Samurai Goof Troop Gradius 3 Hagane HoMe Alone Hook Hunt for the Red OCtober, the Hyperzone Incantation indiana Jones Greatest Adventure International Superstar Soccer Deluxe Jeopardy! deluxe edition Jeopardy! Sports edition Kind Artur's World King of dragons, the King of Monters 2 Knights of the Round Krusty's super fun house Last action Hero Lawnmower Man, the Legend of the mystical Ninja, The Super Mario world Mega Man Soccer Mega Man 7 MegaMan X Micro Machines Micro Machines 2 Turbo Tournament Ninja Turtles IV Turtles in Time Ninja Turtles Tournament Fighters Paperboy Prince of Persia Prince of Persia 2 raiden Road Runner's death Valley Rally Robocp vs the Terminator Rock N'roll racing Rock Roden Smash TV Sonic Blastman Space invaders Space Megaforce Super Ninja Boy Super Nova Super OFF Road Super R-TYPE Super Turrican Super Turrican 2 Tetris & Dr. Mário Tetris 2 Tetris Attack Top Gear Top Gear 2 U.N. Squadron Undercover Cops Wild Guns Wild Guns 2 Wing Commander : The secret Missions Wings2 Acess High Zero the Kamikaze Squirrel Zombies ate my neighbours Ultimate Mortal Kombat 3 Posso entregar em mãos na cidade de Lisboa ou no Seixal Posso enviar por ctt em correio registado. Portes a cargo do comprador",
+      "price": 38,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/0aa7wohp6kwt1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0aa7wohp6kwt1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f4fm9a3nleft1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/b8zsek94ot0c2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0aa7wohp6kwt1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-04T20:33:13.882Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Super Nintendo - 100 jogos em 1",
+        "advertisedPlatform": "SNES",
+        "advertisedPrice": 38,
+        "currency": "EUR",
+        "description": "Cartucho 100 jogos em 1 version PAL para a Super Nintendo SNES . Novo a estrear. Lista de Jogos: ActRaiser 2 Adams Family Values Adventures of kid Kleets Adventures of Batman and Robin Aero the Acrobat Alien 3 Iron Commando Arkanoid do it again Axelay B.O.B Batman Forever Batman Returns Battle Cars Captain Commando Captain Novolin Caravan Shooting Colection Castelvania - Drácula X Castelvania IV Choplifter III Clay fighter Clay fighter 2 Clay fighter tournament edition Congo's Caper Contra 3 The Alien Wars Cotton Maden Adventures Cool Spot Cybernator Death and return of Superman, The Demolition Man Demon's Crest Doom Troopers Mutant Chronicles Doomsday Warrior Earthworm JIM Earthworm JIM 2 Family Feud Final Fight Final Fight 2 Final Fight 3 Final Fight GUY First Samurai Goof Troop Gradius 3 Hagane HoMe Alone Hook Hunt for the Red OCtober, the Hyperzone Incantation indiana Jones Greatest Adventure International Superstar Soccer Deluxe Jeopardy! deluxe edition Jeopardy! Sports edition Kind Artur's World King of dragons, the King of Monters 2 Knights of the Round Krusty's super fun house Last action Hero Lawnmower Man, the Legend of the mystical Ninja, The Super Mario world Mega Man Soccer Mega Man 7 MegaMan X Micro Machines Micro Machines 2 Turbo Tournament Ninja Turtles IV Turtles in Time Ninja Turtles Tournament Fighters Paperboy Prince of Persia Prince of Persia 2 raiden Road Runner's death Valley Rally Robocp vs the Terminator Rock N'roll racing Rock Roden Smash TV Sonic Blastman Space invaders Space Megaforce Super Ninja Boy Super Nova Super OFF Road Super R-TYPE Super Turrican Super Turrican 2 Tetris & Dr. Mário Tetris 2 Tetris Attack Top Gear Top Gear 2 U.N. Squadron Undercover Cops Wild Guns Wild Guns 2 Wing Commander : The secret Missions Wings2 Acess High Zero the Kamikaze Squirrel Zombies ate my neighbours Ultimate Mortal Kombat 3 Posso entregar em mãos na cidade de Lisboa ou no Seixal Posso enviar por ctt em correio registado. Portes a cargo do comprador",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0aa7wohp6kwt1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f4fm9a3nleft1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/b8zsek94ot0c2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0aa7wohp6kwt1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 100,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Super 100 in 1",
+            "platform": "SNES",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": true,
+            "packagingOnly": false
+          },
+          {
+            "type": "fake-risk",
+            "label": "Unofficial repro multi-cart cartridge",
+            "platform": "SNES",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": true,
+            "fakeRisk": true,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Super Nintendo - 100 jogos em 1",
+          "advertisedPlatform": "SNES",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "SNES",
+      "identifiedTarget": "SNES",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 60,
+      "identifiedTargetPriority": 120,
+      "matchedQueryEvidence": [],
+      "dealType": "Bundle",
+      "priority": 120,
+      "dealScore": 100,
+      "effectivePrice": 38,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 38,
+        "effectivePrice": 38,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "SNES",
+          "query": "jogos snes"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 38,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 38,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-04T20:25:36.338Z",
+        "detailSelectedAt": "2026-12-04T20:31:06.273Z",
+        "detailFetchedAt": "2026-12-04T20:33:13.882Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
       }
     }
   ],
-  "generationId": "60660363-c0c2-44b4-91e1-ff416027ae24"
+  "generationId": "410b85a6-de05-4c4d-95a0-80616d92dae8"
 }

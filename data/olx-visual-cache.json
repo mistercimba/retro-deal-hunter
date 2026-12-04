@@ -1,6 +1,189 @@
 {
   "version": 1,
   "entries": {
+    "56685079604ab3f44dbe88e617635fcbd78989b5e932dbda4e27de2f881378dc": {
+      "createdAt": "2026-12-04T20:34:01.470Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "2c5cbeb537db174ff2f1c0439136c22c8dbab5f0c887f49b9930f7a926fcc86b": {
+      "createdAt": "2026-12-04T20:33:54.471Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "Disney figurines lot of 4",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 4,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "5c946090a2776b80f598e2437288c2f7167602af41dbf485ed06663184bd5d93": {
+      "createdAt": "2026-12-04T20:33:43.938Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "032258df4dd36ecbc88a78181ddeb5e38f7ba79271ba6fe9dc067f0ff72a1325": {
+      "createdAt": "2026-12-04T20:33:36.231Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "72153652edfea0b14500f4a03cfe730939cf839995d55acd886e2c1f9b942067": {
+      "createdAt": "2026-12-04T20:33:33.589Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "África Minha",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.5,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Sexo e a Cidade",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.5,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Jantar de Idiotas",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.5,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "A Família Bélier",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.5,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Samba",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.5,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Amigos Improváveis",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.5,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "DVDs Lote",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 9,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "fcdbeff678329f35136e8b175039b498ff227d649a78d2a25b9fe330eb90492a": {
+      "createdAt": "2026-12-04T20:33:25.096Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Super 100 in 1",
+          "platform": "SNES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        },
+        {
+          "type": "fake-risk",
+          "label": "Unofficial repro multi-cart cartridge",
+          "platform": "SNES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 2,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
     "41e4aa414ef97ebcca34160199b0b70914f077dbfe6c2ea61cf43192a97918e8": {
       "createdAt": "2026-12-04T17:34:44.940Z",
       "model": "gemini-3.5-flash-lite",
@@ -124085,5 +124268,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-04T17:34:44.940Z"
+  "updatedAt": "2026-12-04T20:34:01.470Z"
 }
