@@ -1,34 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T09:23:04.457Z
+Generated: 2026-12-04T10:23:17.469Z
 Detail provider: direct-browser
-New candidates received: 94
+New candidates received: 124
 Carried from previous queue: 299
-Review queue considered: 393
-Uncached candidates before retention: 391
+Review queue considered: 423
+Uncached candidates before retention: 422
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 91 (0 stale + 91 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 122 (0 stale + 122 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda Game Boy | Fourreau Pack Game Boy Zelda Tetris (non officiel) | 30.00 EUR | — | Game Boy confirmed | Fourreau Pack Game Boy Zelda Tetris (non officiel) - Fourreau Pack Game Boy Zelda Tetris (non officiel) | — | [Open on Vinted](https://www.vinted.pt/items/11064090031-fourreau-pack-game-boy-zelda-tetris-non-officiel) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Insert Custom NES control deck Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Boy Nintendo Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo Zelda II: The Adventure of Link - Nintendo disk famicom - nes Japon - IDOC14 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Classics The Legend of Zelda Europe — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,6 +316,7 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Link’s Awakening DX – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GBA Zelda The Minish Cap — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube + 48 games — remains in bounded persistent queue; detail budget exhausted for this run
+- Flashcard R4 Ds Dsi 2Ds 3Ds con tutti i giochi Pokémon dal Gb al Ds Super Mario e Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda : The Minish Cap - Nintendo Game Boy Advance - GBA — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda links awakening jeu Nintendo game boy — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 boîte custom N64 Donkey Kong 64 avec cale Nintendo Switch et Notice Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,7 +324,10 @@ Terminal detail failures evicted: 0
 - Zelda collector GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Demo - Playstation 1 - PS1 Demo — remains in bounded persistent queue; detail budget exhausted for this run
 
+## Detail errors
+
+- Insert Custom NES control deck Zelda — Vinted public item returned HTTP 404; removed from persistent queue
+
 ## Skipped before details
 
-- Lot de 2 jeux PC cd rom– Astérix et Airline Tycoon Evolution — Explicit unsupported platform in title
-- Chargeur secteur pour Nintendo dsi, 2ds, 2dsxl, 3ds, 3 ds xl, New 3ds — Obvious non-game/accessory/packaging listing
+- Accessoires PlayStation 2 ps2 — Obvious non-game/accessory/packaging listing

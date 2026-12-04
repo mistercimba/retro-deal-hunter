@@ -1,30 +1,30 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T09:24:06.809Z",
-    "sourceReviewGeneratedAt": "2026-12-04T09:23:04.457Z",
-    "sourceCandidatesGeneratedAt": "2026-12-04T09:21:46.934Z",
+    "generatedAt": "2026-12-04T10:25:03.002Z",
+    "sourceReviewGeneratedAt": "2026-12-04T10:23:17.469Z",
+    "sourceCandidatesGeneratedAt": "2026-12-04T10:21:46.577Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 53,
-    "visualInputCount": 54,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 50,
+    "visualInputCount": 50,
     "enabled": true,
-    "eligibleCount": 54,
+    "eligibleCount": 50,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-other": 1,
       "gamecube": 0,
-      "ps1-ps2": 39,
-      "bundle": 6,
-      "other": 7
+      "ps1-ps2": 42,
+      "bundle": 3,
+      "other": 4
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-other": 1,
       "gamecube": 0,
-      "ps1-ps2": 3,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
@@ -32,20 +32,20 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 36,
-      "bundle": 5,
-      "other": 7
+      "ps1-ps2": 38,
+      "bundle": 2,
+      "other": 4
     },
-    "completedCount": 4,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 48,
+    "deferredByBudget": 44,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,17 +55,17 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 6,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
       "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 4,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
       "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
@@ -73,248 +73,10 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 4
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11080548124",
-      "title": "Lot de 4 Clés Collector Resident Evil 2 PS1 PS5 – Commissariat RPD (Neuf)",
-      "price": "25.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11080548124-lot-de-4-cles-collector-resident-evil-2-ps1-ps5-commissariat-rpd-neuf",
-      "components": [
-        {
-          "label": "Resident Evil R.P.D. Key Box with Keys",
-          "type": "accessory",
-          "platform": null,
-          "edition": "Collector's Edition",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Resident Evil R.P.D. Key Box with Keys",
-            "platform": null,
-            "edition": "Collector's Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 25,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b527302214d21a0d8ff259073e7fd9a2a665c9f347a64d0c02ed4d99c37e243c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11080647289",
-      "title": "Lot jeux ps1",
-      "price": "30.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11080647289-lot-jeux-ps1",
-      "components": [
-        {
-          "label": "Rayman Rush",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Star Wars Episode I: La Menace Fantôme",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "TOCA Touring Car Championship",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Rayman Rush",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Star Wars Episode I: La Menace Fantôme",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "TOCA Touring Car Championship",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 10,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "890e0c2990ae97d0fbdd91269e1dcdb730b976d5a54d65f20a73dc5793286cf0"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11080597483",
-      "title": "Lot de boîtes de jeux vidéos vides",
-      "price": "70.00",
-      "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11080597483-lot-de-boites-de-jeux-videos-vides",
-      "components": [],
-      "risks": [
-        {
-          "type": "packaging-only",
-          "label": "Lot de boîtes de jeux vidéos vides",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "153af919cf27b51d36151e494fd71be16a39209f2530701cca9e542cb2f4c4c5"
-    }
-  ]
+  "items": []
 }
