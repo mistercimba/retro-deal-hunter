@@ -1,6 +1,62 @@
 {
   "version": 1,
   "entries": {
+    "41e4aa414ef97ebcca34160199b0b70914f077dbfe6c2ea61cf43192a97918e8": {
+      "createdAt": "2026-12-04T17:34:44.940Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "4a612b286044fafde87db75ae7540d3ca29d3033cb03612dbb0715db75dd3af1": {
+      "createdAt": "2026-12-04T17:34:38.208Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "42c23c2300cecbcdadd5ab7afd4481f4d072032db725ede77efe8699e37258a8": {
+      "createdAt": "2026-12-04T17:34:32.102Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "068a8aefbb4eff1c1ac5e386de1556da51279a1d8cdec0782ec798c56f375209": {
+      "createdAt": "2026-12-04T17:33:52.728Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "a32f1be6af372eb1606dadbc6f265096ff304b8eb6b13cd06587146ca756b170": {
+      "createdAt": "2026-12-04T17:33:43.574Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Trimui Smart Pro",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "console",
+          "label": "Trimui Smart Pro",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 2,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "d23b18452916a9de6b1eece19e615d3d739497c30b8a897bf481406953d550c6": {
       "createdAt": "2026-12-04T14:36:06.862Z",
       "model": "gemini-3.5-flash-lite",
@@ -124029,5 +124085,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-04T14:36:06.862Z"
+  "updatedAt": "2026-12-04T17:34:44.940Z"
 }
