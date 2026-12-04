@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T14:23:03.136Z
+Generated: 2026-12-04T15:23:05.218Z
 Detail provider: direct-browser
-New candidates received: 139
+New candidates received: 145
 Carried from previous queue: 299
-Review queue considered: 438
-Uncached candidates before retention: 428
+Review queue considered: 444
+Uncached candidates before retention: 444
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 128 (0 stale + 128 over capacity)
+Evicted by queue retention: 144 (0 stale + 144 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 10
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid | 29.99 EUR | — | GBA confirmed | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid - Cartouche de jeu grand format conçue pour la Game Boy Advance (GBA) — 150 jeux NES classiques sur cartouche GBA. Type : cart… | — | [Open on Vinted](https://www.vinted.pt/items/11075082948-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid) |
+| Zelda NES | Nintendo NES Classics The Legend of Zelda Europe | 25.00 EUR | — | NES confirmed | Nintendo NES Classics The Legend of Zelda Europe - Aucun défaut physique Fonctionnel, voir photos Version Europe, Port Slot-2 « GBA » Compatible Nintendo DS Lite sur laquelle j’ai testé le bon foncti… | — | [Open on Vinted](https://www.vinted.pt/items/11042417095-nintendo-nes-classics-the-legend-of-zelda-europe) |
 
 ## Deferred
 
-- Nintendo NES Classics The Legend of Zelda Europe — remains in bounded persistent queue; detail budget exhausted for this run
 - Déco murale réplique XL jeu"Zelda" NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Classics — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES instruction booklet — remains in bounded persistent queue; detail budget exhausted for this run
@@ -303,6 +302,7 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,16 +325,3 @@ Terminal detail failures evicted: 0
 - 🎮 boîte custom N64 Donkey Kong 64 avec cale Nintendo Switch et Notice Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda ocarina of Time 3d Nintendo 3ds PAL Ita - Completo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda dx — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Pack accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Pack accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Pack accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Pack accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Pack accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Support 3ds — Obvious non-game/accessory/packaging listing
-- Accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Accessoires pour Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Accessoire optique officiel Namco G-Con 2 (GunCon 2) Bleu - Sony PlayStation 2 (PS2) — Obvious non-game/accessory/packaging listing

@@ -69293,17 +69293,170 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|tom clancy s splinter cell": {
-      "fetchedAt": "2026-12-02T20:23:35.864Z",
+      "fetchedAt": "2026-12-04T15:24:15.731Z",
       "query": "Tom Clancy's Splinter Cell",
       "platform": "PS2",
-      "confidence": "none",
-      "match": null,
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T13:48:40.734Z",
+      "catalogAgeMinutesAtSeed": 95.58,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "medium",
+      "match": {
+        "boxId": "3307210126306",
+        "boxName": "Splinter Cell",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 4,
+        "cashPrice": 0.6,
+        "exchangePrice": 1.2,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Alegro Sintra",
+          "Aveiro",
+          "Avenida Sao Joao Da Madeira",
+          "Braga Avenida Central",
+          "Braga Parque",
+          "Centro Vasco Da Gama",
+          "Forum Algarve",
+          "Forum Castelo Branco",
+          "Forum Coimbra",
+          "Guimaraes Shopping",
+          "Maia Shopping",
+          "Oeiras Parque",
+          "Olhao Algarve Outlet",
+          "Rio Sul Shopping",
+          "Serra Shopping",
+          "Ubbo",
+          "Vila Nova de Gaia Republica"
+        ],
+        "score": 111.7,
+        "titleScore": 0.667,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=3307210126306"
+      },
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "3307210126290",
-          "boxName": "Tom Clancy's Splinter Cell",
-          "categoryName": "Xbox Jogos",
+          "boxId": "3307210175243",
+          "boxName": "Splinter Cell - Chaos Theory",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 6,
+          "cashPrice": 1.4,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aqua Portimao Shopping Centre",
+            "Aveiro",
+            "Avenida Sao Joao Da Madeira",
+            "Centro Vasco Da Gama",
+            "Estacao Viana",
+            "Forum Algarve",
+            "Forum Castelo Branco",
+            "Forum Madeira",
+            "La Vie Funchal",
+            "Leiria Shopping",
+            "Lisboa Almirante",
+            "Madeira Shopping",
+            "Oeiras Parque",
+            "Rio Sul Shopping",
+            "Telheiras",
+            "Ubbo",
+            "Vila Real Nosso"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210175243"
+        },
+        {
+          "boxId": "3307210220240",
+          "boxName": "Splinter Cell Double Agent",
+          "categoryName": "Playstation2 Jogos",
           "sellPrice": 5,
           "cashPrice": 1.2,
           "exchangePrice": 1.9,
@@ -69312,92 +69465,23 @@
             "Disponível online"
           ],
           "stores": [
-            "Forum Castelo Branco",
-            "Loures Shopping",
-            "Forum Madeira"
-          ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=3307210126290"
-        },
-        {
-          "boxId": "3307215621790",
-          "boxName": "Tom Clancy's Splinter Cell Essentials",
-          "categoryName": "PSP Jogos",
-          "sellPrice": 2,
-          "cashPrice": 0.3,
-          "exchangePrice": 0.6,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Oeiras Parque",
-            "Leiria Shopping",
-            "Forum Algarve",
-            "Forum Coimbra",
-            "Telheiras",
-            "Glicínias Plaza",
-            "Maia Shopping",
             "Avenida Sao Joao Da Madeira",
-            "Barreiro B Planet",
-            "Forum Viseu",
+            "Glicínias Plaza",
             "Guimaraes Shopping",
-            "Porto Santa Catarina"
+            "Oeiras Parque",
+            "Ubbo"
           ],
-          "score": 103.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
           "mediumIdentityCoherent": true,
-          "editionExact": false,
+          "editionExact": true,
           "baselineOnly": false,
           "missingEditionTerms": [],
-          "unexpectedEditionTerms": [
-            "essentials"
-          ],
+          "unexpectedEditionTerms": [],
           "cameraVariantExact": true,
           "cameraVariantReason": null,
           "numberingExact": true,
@@ -69413,16 +69497,14 @@
                 "platinum": false,
                 "playersChoice": false,
                 "nintendoSelects": false,
-                "essentials": true,
+                "essentials": false,
                 "greatestHits": false,
                 "nesClassics": false,
                 "dayOne": false
               },
-              "branded": [
-                "essentials"
-              ],
+              "branded": [],
               "premium": [],
-              "isStandard": false
+              "isStandard": true
             },
             "packaging": "standard",
             "accessory": {
@@ -69431,28 +69513,36 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=3307215621790"
+          "url": "https://pt.webuy.com/product-detail?id=3307210220240"
         },
         {
-          "boxId": "3307219904943",
-          "boxName": "Tom Clancy's Splinter Cell - Trilogy",
-          "categoryName": "Playstation3 Jogos",
-          "sellPrice": 28,
-          "cashPrice": 9,
-          "exchangePrice": 13,
+          "boxId": "3307210163097",
+          "boxName": "Splinter Cell - Pandora Tomorrow",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
+            "Almada Forum",
+            "Aqua Portimao Shopping Centre",
+            "Barra Shopping",
+            "Braga Parque",
+            "Coimbra",
+            "Forum Algarve",
+            "Leiria Shopping",
+            "Loures Shopping",
             "Oeiras Parque",
-            "Maia Shopping",
-            "Ubbo",
-            "Vila Nova de Gaia Republica"
+            "Olhao Algarve Outlet",
+            "Rio Sul Shopping",
+            "Ubbo"
           ],
-          "score": 103.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -69492,20 +69582,33 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=3307219904943"
+          "url": "https://pt.webuy.com/product-detail?id=3307210163097"
         },
         {
-          "boxId": "3307215690130",
-          "boxName": "Tom Clancy's Splinter Cell: Blacklist (The 5th Freedom Edition) (P)",
-          "categoryName": "PC Jogos",
-          "sellPrice": 20,
-          "cashPrice": 4,
-          "exchangePrice": 7,
-          "availability": [],
-          "stores": [],
-          "score": 87.7,
-          "titleScore": 0.727,
-          "platformMatch": false,
+          "boxId": "3307210124470",
+          "boxName": "Tom Clancy's Ghost Recon",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 4,
+          "cashPrice": 0.6,
+          "exchangePrice": 1.2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Braga Avenida Central",
+            "Estacao Viana",
+            "Forum Castelo Branco",
+            "Lisboa Chiado",
+            "Loures Shopping",
+            "Oeiras Parque",
+            "Rio Sul Shopping",
+            "Telheiras",
+            "Vila Real Nosso"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -69545,7 +69648,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=3307215690130"
+          "url": "https://pt.webuy.com/product-detail?id=3307210124470"
         }
       ],
       "error": null,
@@ -75367,9 +75470,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|conflict desert storm ii": {
-      "fetchedAt": "2026-12-02T23:23:23.985Z",
-      "query": "Conflict: Desert Storm II",
+      "fetchedAt": "2026-12-04T15:24:15.731Z",
+      "query": "Conflict Desert Storm II",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T13:48:40.734Z",
+      "catalogAgeMinutesAtSeed": 95.58,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "medium",
       "match": {
         "boxId": "5021290023246",
@@ -75383,11 +75491,11 @@
           "Disponível online"
         ],
         "stores": [
-          "Forum Algarve",
-          "Barreiro B Planet",
-          "Forum Viseu",
-          "Forum Montijo",
           "Alegro Sintra",
+          "Barreiro B Planet",
+          "Forum Algarve",
+          "Forum Montijo",
+          "Forum Viseu",
           "Olhao Algarve Outlet"
         ],
         "score": 130,
@@ -75441,22 +75549,32 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5050740020986",
-          "boxName": "Conflict Desert Storm II",
-          "categoryName": "PC Jogos",
-          "sellPrice": 0.5,
-          "cashPrice": 0.01,
-          "exchangePrice": 0.01,
+          "boxId": "5021290022492",
+          "boxName": "Conflict Desert Storm",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3.5,
+          "cashPrice": 0.5,
+          "exchangePrice": 1,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Alegro Sintra"
+            "Aqua Portimao Shopping Centre",
+            "Braga Avenida Central",
+            "Braga Parque",
+            "Forum Algarve",
+            "Forum Viseu",
+            "Lisboa Almirante",
+            "Lisboa Chiado",
+            "Madeira Shopping",
+            "Olhao Algarve Outlet",
+            "Porto Alameda",
+            "Ubbo"
           ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 90.7,
+          "titleScore": 0.857,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -75467,13 +75585,11 @@
           "unexpectedEditionTerms": [],
           "cameraVariantExact": true,
           "cameraVariantReason": null,
-          "numberingExact": true,
+          "numberingExact": false,
           "wantedNumbering": [
             "ii"
           ],
-          "resultNumbering": [
-            "ii"
-          ],
+          "resultNumbering": [],
           "variantSignals": {
             "version": 1,
             "edition": {
@@ -75500,25 +75616,27 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5050740020986"
+          "url": "https://pt.webuy.com/product-detail?id=5021290022492"
         },
         {
-          "boxId": "5021290023338",
-          "boxName": "Conflict: Desert Storm 2",
-          "categoryName": "Xbox Jogos",
-          "sellPrice": 3,
-          "cashPrice": 0.4,
-          "exchangePrice": 0.9,
+          "boxId": "5021290020733",
+          "boxName": "Aqua Aqua 2",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Vila Nova de Gaia Republica"
+            "Centro Vasco Da Gama",
+            "Glicínias Plaza",
+            "Guimaraes Shopping"
           ],
-          "score": 100,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -75562,20 +75680,25 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5021290023338"
+          "url": "https://pt.webuy.com/product-detail?id=5021290020733"
         },
         {
-          "boxId": "5021290022027",
-          "boxName": "Conflict Desert Storm 2",
-          "categoryName": "GameCube Jogos",
-          "sellPrice": 5,
-          "cashPrice": 1.2,
-          "exchangePrice": 1.9,
-          "availability": [],
-          "stores": [],
-          "score": 100,
-          "titleScore": 1,
-          "platformMatch": false,
+          "boxId": "5030917017711",
+          "boxName": "Blade II",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 32,
+          "cashPrice": 7,
+          "exchangePrice": 12,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Montijo"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -75591,7 +75714,7 @@
             "ii"
           ],
           "resultNumbering": [
-            "2"
+            "ii"
           ],
           "variantSignals": {
             "version": 1,
@@ -75619,20 +75742,25 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5021290022027"
+          "url": "https://pt.webuy.com/product-detail?id=5030917017711"
         },
         {
-          "boxId": "5021290021952",
-          "boxName": "Conflict Desert Storm 2",
-          "categoryName": "Xbox Jogos",
-          "sellPrice": 2,
-          "cashPrice": 0.3,
-          "exchangePrice": 0.6,
-          "availability": [],
-          "stores": [],
-          "score": 100,
-          "titleScore": 1,
-          "platformMatch": false,
+          "boxId": "5017783022742",
+          "boxName": "Flatout 2",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -75676,7 +75804,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5021290021952"
+          "url": "https://pt.webuy.com/product-detail?id=5017783022742"
         }
       ],
       "error": null,
@@ -132818,7 +132946,2511 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|wii|game|wii balance board": {
+      "fetchedAt": "2026-12-04T15:24:15.731Z",
+      "query": "Wii Balance Board",
+      "platform": "Wii",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T13:48:40.734Z",
+      "catalogAgeMinutesAtSeed": 95.58,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "medium",
+      "match": {
+        "boxId": "45496901691",
+        "boxName": "Wii Fit Plus & Balance Board",
+        "categoryName": "Wii Jogos",
+        "sellPrice": 18,
+        "cashPrice": 6,
+        "exchangePrice": 8,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Aveiro",
+          "Barra Shopping",
+          "Braga Parque",
+          "Centro Vasco Da Gama",
+          "Estacao Viana",
+          "Forum Algarve",
+          "Forum Madeira",
+          "Glicínias Plaza",
+          "Guimaraes Shopping",
+          "Leiria Shopping",
+          "Lisboa Almirante",
+          "Maia Shopping",
+          "Olhao Algarve Outlet",
+          "Porto Santa Catarina",
+          "Rio Sul Shopping",
+          "Telheiras",
+          "Torres Vedras Arena Shopping",
+          "Vila Nova de Gaia Republica"
+        ],
+        "score": 96.7,
+        "titleScore": 0.667,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=45496901691"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "4012927091807",
+          "boxName": "Marbles! Balance Challenge",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 12,
+          "cashPrice": 4,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Estacao Viana"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4012927091807"
+        },
+        {
+          "boxId": "3307215600481",
+          "boxName": "Abba: You Can Dance",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 15,
+          "cashPrice": 5,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Braga Avenida Central",
+            "Braga Parque",
+            "Guimaraes Shopping",
+            "LA Vie Guarda",
+            "Madeira Shopping",
+            "Telheiras",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307215600481"
+        },
+        {
+          "boxId": "3307211663329",
+          "boxName": "Academy of Champions Football",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 1.5,
+          "cashPrice": 0.2,
+          "exchangePrice": 0.4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Braga Parque",
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Torres Vedras Arena Shopping",
+            "Ubbo"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307211663329"
+        },
+        {
+          "boxId": "3760143550684",
+          "boxName": "Acheter All Round Hunter + Gun",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 30,
+          "cashPrice": 13,
+          "exchangePrice": 17,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Loures Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3760143550684"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|wii|game|just dance 2": {
+      "fetchedAt": "2026-12-04T15:24:15.731Z",
+      "query": "Just Dance 2",
+      "platform": "Wii",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T13:48:40.734Z",
+      "catalogAgeMinutesAtSeed": 95.58,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "3307217926572",
+        "boxName": "Just Dance 2",
+        "categoryName": "Wii Jogos",
+        "sellPrice": 10,
+        "cashPrice": 3,
+        "exchangePrice": 4,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Aqua Portimao Shopping Centre",
+          "Aveiro",
+          "Avenida Sao Joao Da Madeira",
+          "Barreiro B Planet",
+          "Braga Avenida Central",
+          "Braga Parque",
+          "Centro Vasco Da Gama",
+          "Coimbra",
+          "Estacao Viana",
+          "Forum Algarve",
+          "Forum Castelo Branco",
+          "Forum Coimbra",
+          "Forum Madeira",
+          "Forum Viseu",
+          "Glicínias Plaza",
+          "La Vie Funchal",
+          "LA Vie Guarda",
+          "Lisboa Almirante",
+          "Loures Shopping",
+          "Oeiras Parque",
+          "Olhao Algarve Outlet",
+          "Parque Nascente",
+          "Rio Sul Shopping",
+          "Serra Shopping",
+          "Telheiras",
+          "Torres Vedras Arena Shopping",
+          "Ubbo",
+          "Vila Nova de Gaia Republica",
+          "Vila Real Nosso"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "2"
+        ],
+        "resultNumbering": [
+          "2"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=3307217926572"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "3307215588505",
+          "boxName": "Just Dance 2: Extra Songs",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 20,
+          "cashPrice": 7,
+          "exchangePrice": 9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Coimbra",
+            "Forum Castelo Branco",
+            "Maia Shopping",
+            "Torres Vedras Arena Shopping",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 120,
+          "titleScore": 0.75,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "2"
+          ],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307215588505"
+        },
+        {
+          "boxId": "3307215902417",
+          "boxName": "Just Dance: Disney Party 2",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 18,
+          "cashPrice": 6,
+          "exchangePrice": 8,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Coimbra"
+          ],
+          "score": 105,
+          "titleScore": 0.75,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "2"
+          ],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307215902417"
+        },
+        {
+          "boxId": "3307211686182",
+          "boxName": "Just Dance",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 10,
+          "cashPrice": 3,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aqua Portimao Shopping Centre",
+            "Aveiro",
+            "Barra Shopping",
+            "Barreiro B Planet",
+            "Braga Avenida Central",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Estacao Viana",
+            "Forum Castelo Branco",
+            "Forum Madeira",
+            "Forum Viseu",
+            "Glicínias Plaza",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "LA Vie Guarda",
+            "Leiria Shopping",
+            "Lisboa Chiado",
+            "Madeira Shopping",
+            "Maia Shopping",
+            "Oeiras Parque",
+            "Porto Alameda",
+            "Porto Santa Catarina",
+            "Rio Sul Shopping",
+            "Serra Shopping",
+            "Telheiras",
+            "Vila Nova de Gaia Republica",
+            "Vila Real Nosso"
+          ],
+          "score": 85,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307211686182"
+        },
+        {
+          "boxId": "4012927091678",
+          "boxName": "Dance Dance Revolution Hottest Party 2",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Madeira",
+            "Forum Viseu",
+            "Guimaraes Shopping",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Maia Shopping",
+            "Porto Alameda"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "2"
+          ],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4012927091678"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|wii|game|wii fit": {
+      "fetchedAt": "2026-12-04T15:24:15.731Z",
+      "query": "Wii Fit",
+      "platform": "Wii",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T13:48:40.734Z",
+      "catalogAgeMinutesAtSeed": 95.58,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "medium",
+      "match": {
+        "boxId": "45496365448",
+        "boxName": "Wii Fit (So Jogo)",
+        "categoryName": "Wii Jogos",
+        "sellPrice": 1,
+        "cashPrice": 0.1,
+        "exchangePrice": 0.3,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Alegro Sintra",
+          "Almada Forum",
+          "Aqua Portimao Shopping Centre",
+          "Avenida Sao Joao Da Madeira",
+          "Barreiro B Planet",
+          "Braga Avenida Central",
+          "Braga Parque",
+          "Centro Vasco Da Gama",
+          "Coimbra",
+          "Estacao Viana",
+          "Forum Castelo Branco",
+          "Forum Coimbra",
+          "Forum Madeira",
+          "Forum Montijo",
+          "Guimaraes Shopping",
+          "La Vie Funchal",
+          "Lisboa Almirante",
+          "Loures Shopping",
+          "Madeira Shopping",
+          "Maia Shopping",
+          "Porto Alameda",
+          "Rio Sul Shopping",
+          "Telheiras",
+          "Torres Vedras Arena Shopping",
+          "Ubbo",
+          "Vila Nova de Gaia Republica",
+          "Vila Real Nosso"
+        ],
+        "score": 111.7,
+        "titleScore": 0.667,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=45496365448"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5055377601218A",
+          "boxName": "Fit And Fun",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 12,
+          "cashPrice": 4,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Braga Parque",
+            "Maia Shopping",
+            "Ubbo"
+          ],
+          "score": 96.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055377601218A"
+        },
+        {
+          "boxId": "45496901707",
+          "boxName": "Wii Fit Plus - So Jogo",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 1,
+          "cashPrice": 0.1,
+          "exchangePrice": 0.3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Almada Forum",
+            "Aqua Portimao Shopping Centre",
+            "Avenida Sao Joao Da Madeira",
+            "Barreiro B Planet",
+            "Braga Avenida Central",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Estacao Viana",
+            "Forum Algarve",
+            "Forum Castelo Branco",
+            "Forum Coimbra",
+            "Forum Madeira",
+            "Forum Montijo",
+            "Forum Viseu",
+            "Glicínias Plaza",
+            "La Vie Funchal",
+            "Leiria Shopping",
+            "Lisboa Almirante",
+            "Lisboa Chiado",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Maia Shopping",
+            "Oeiras Parque",
+            "Olhao Algarve Outlet",
+            "Porto Alameda",
+            "Porto Santa Catarina",
+            "Rio Sul Shopping",
+            "Serra Shopping",
+            "Telheiras",
+            "Torres Vedras Arena Shopping",
+            "Ubbo",
+            "Vila Nova de Gaia Republica",
+            "Vila Real Nosso"
+          ],
+          "score": 95,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=45496901707"
+        },
+        {
+          "boxId": "45496901691",
+          "boxName": "Wii Fit Plus & Balance Board",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 18,
+          "cashPrice": 6,
+          "exchangePrice": 8,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aveiro",
+            "Barra Shopping",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Estacao Viana",
+            "Forum Algarve",
+            "Forum Madeira",
+            "Glicínias Plaza",
+            "Guimaraes Shopping",
+            "Leiria Shopping",
+            "Lisboa Almirante",
+            "Maia Shopping",
+            "Olhao Algarve Outlet",
+            "Porto Santa Catarina",
+            "Rio Sul Shopping",
+            "Telheiras",
+            "Torres Vedras Arena Shopping",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 85,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=45496901691"
+        },
+        {
+          "boxId": "5603625277496",
+          "boxName": "Get Fit With Mel B",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.7,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Forum Algarve",
+            "Rio Sul Shopping"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5603625277496"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|wrc world rally championship": {
+      "fetchedAt": "2026-12-04T15:24:15.731Z",
+      "query": "WRC World Rally Championship",
+      "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-04T13:48:40.734Z",
+      "catalogAgeMinutesAtSeed": 95.58,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "711719280927",
+        "boxName": "WRC World Rally Championship",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 2,
+        "cashPrice": 0.3,
+        "exchangePrice": 0.6,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Almada Forum",
+          "Aqua Portimao Shopping Centre",
+          "Barreiro B Planet",
+          "Coimbra",
+          "Forum Algarve",
+          "Forum Castelo Branco",
+          "Forum Coimbra",
+          "LA Vie Guarda",
+          "Leiria Shopping",
+          "Oeiras Parque",
+          "Porto Santa Catarina"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=711719280927"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5021290020924",
+          "boxName": "Rally Championship",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Forum Montijo",
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 111.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5021290020924"
+        },
+        {
+          "boxId": "5060015535237",
+          "boxName": "PDC World Championship Darts",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 1,
+          "cashPrice": 0.01,
+          "exchangePrice": 0.1,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Aqua Portimao Shopping Centre",
+            "Barreiro B Planet",
+            "LA Vie Guarda",
+            "Madeira Shopping",
+            "Maia Shopping"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5060015535237"
+        },
+        {
+          "boxId": "3455192335817",
+          "boxName": "WCR: World Championship Rugby",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 4,
+          "cashPrice": 0.6,
+          "exchangePrice": 1.2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Ubbo"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3455192335817"
+        },
+        {
+          "boxId": "5030917059513",
+          "boxName": "World Championship Off Road Racing",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Vila Real Nosso"
+          ],
+          "score": 74.4,
+          "titleScore": 0.444,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917059513"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|nes|game|nintendo nes classics the legend of zelda europe": {
+      "fetchedAt": "2026-12-04T15:24:18.416Z",
+      "query": "Nintendo NES Classics The Legend of Zelda Europe",
+      "platform": "NES",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "0045496381028",
+          "boxName": "Nintendo Amiibo Legend of Zelda Collection Zelda & Loftwing Figure",
+          "categoryName": "Figuras NFC",
+          "sellPrice": 22,
+          "cashPrice": 9,
+          "exchangePrice": 12,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Telheiras",
+            "Lisboa Chiado",
+            "Barreiro B Planet",
+            "Maia Shopping",
+            "Barra Shopping"
+          ],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=0045496381028"
+        },
+        {
+          "boxId": "045496381219",
+          "boxName": "Nintendo Amiibo The Legend of Zelda: Tears of the Kingdom - Riju",
+          "categoryName": "Figuras NFC",
+          "sellPrice": 18,
+          "cashPrice": 8,
+          "exchangePrice": 10,
+          "availability": [],
+          "stores": [],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496381219"
+        },
+        {
+          "boxId": "810050912013C",
+          "boxName": "Hori Nintendo Wireless Horipad - Legend of Zelda Link, C",
+          "categoryName": "Switch Comandos",
+          "sellPrice": 30,
+          "cashPrice": 13,
+          "exchangePrice": 17,
+          "availability": [],
+          "stores": [],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=810050912013C"
+        },
+        {
+          "boxId": "810050912013A",
+          "boxName": "Hori Nintendo Wireless Horipad - Legend of Zelda Link, A",
+          "categoryName": "Switch Comandos",
+          "sellPrice": 40,
+          "cashPrice": 18,
+          "exchangePrice": 23,
+          "availability": [],
+          "stores": [],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=810050912013A"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|zelda platform unconfirmed|game|zelda ii the adventure of link complet boite notice": {
+      "fetchedAt": "2026-12-04T15:24:18.890Z",
+      "query": "Zelda II : The Adventure of Link - Complet (Boîte + Notice)",
+      "platform": "Zelda platform unconfirmed",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "045496630331B",
+          "boxName": "Zelda II: The Adventures of Link, Sem Manual, Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 95,
+          "cashPrice": 52,
+          "exchangePrice": 64,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496630331B"
+        },
+        {
+          "boxId": "045496630331AB",
+          "boxName": "Zelda II: The Adventures of Link, + Manual, Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 125,
+          "cashPrice": 78,
+          "exchangePrice": 91,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496630331AB"
+        },
+        {
+          "boxId": "045496630331A",
+          "boxName": "Zelda II: The Adventures of Link, Perfeito",
+          "categoryName": "NES Jogos",
+          "sellPrice": 180,
+          "cashPrice": 113,
+          "exchangePrice": 131,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496630331A"
+        },
+        {
+          "boxId": "SNINGBAG054C",
+          "boxName": "Legend Of Zelda II: The Adventure of Link, Sem Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 32,
+          "cashPrice": 14,
+          "exchangePrice": 18,
+          "availability": [],
+          "stores": [],
+          "score": 36.7,
+          "titleScore": 0.667,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG054C"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|la somme de toutes les peurs": {
+      "fetchedAt": "2026-12-04T15:24:19.337Z",
+      "query": "La Somme de Toutes les Peurs",
+      "platform": "PS2",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5060050945718",
+          "boxName": "George De La Jungla",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Madeira Shopping"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5060050945718"
+        },
+        {
+          "boxId": "8712823041710",
+          "boxName": "K2000 : La Revanche de Kitt",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [],
+          "stores": [],
+          "score": 52.2,
+          "titleScore": 0.222,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=8712823041710"
+        },
+        {
+          "boxId": "8436022329942",
+          "boxName": "Fuerza De La Venganza, La (1986)",
+          "categoryName": "Blu-Ray Filmes",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [],
+          "stores": [],
+          "score": 22.2,
+          "titleScore": 0.222,
+          "platformMatch": false,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=8436022329942"
+        },
+        {
+          "boxId": "5060528035705",
+          "boxName": "PJ Masks: Heroes De La Night",
+          "categoryName": "Switch Jogos",
+          "sellPrice": 25,
+          "cashPrice": 12,
+          "exchangePrice": 15,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Maia Shopping",
+            "Forum Montijo",
+            "Guimaraes Shopping",
+            "Estacao Viana",
+            "Lisboa Almirante"
+          ],
+          "score": 20,
+          "titleScore": 0.2,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5060528035705"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|wii|hardware|nintendo wii console": {
+      "fetchedAt": "2026-12-04T15:24:19.775Z",
+      "query": "Nintendo Wii Console",
+      "platform": "Wii",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SWIIWIIWHIRMP004",
+          "boxName": "Wii Branco & WiimotePlus (Sem Jogo), Descontada",
+          "categoryName": "Wii Consolas",
+          "sellPrice": 80,
+          "cashPrice": 36,
+          "exchangePrice": 46,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Loures Shopping",
+            "Parque Nascente",
+            "Centro Vasco Da Gama",
+            "Forum Coimbra",
+            "Glicínias Plaza",
+            "Serra Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Braga Parque",
+            "Barreiro B Planet",
+            "Forum Viseu",
+            "Alegro Sintra",
+            "Porto Alameda",
+            "Vila Real Nosso",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 80,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": true
+            },
+            "hardwareModel": "wii"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SWIIWIIWHIRMP004"
+        },
+        {
+          "boxId": "SWIIWII0044",
+          "boxName": "Wii Branco (Sem Jogo), Descontada",
+          "categoryName": "Wii Consolas",
+          "sellPrice": 60,
+          "cashPrice": 27,
+          "exchangePrice": 34,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "LA Vie Guarda",
+            "Alegro Sintra",
+            "Guimaraes Shopping",
+            "Almada Forum",
+            "Forum Montijo",
+            "Forum Viseu",
+            "Ubbo",
+            "La Vie Funchal",
+            "Lisboa Chiado",
+            "Barreiro B Planet",
+            "Olhao Algarve Outlet",
+            "Estacao Viana",
+            "Porto Alameda",
+            "Vila Real Nosso",
+            "Coimbra",
+            "Aveiro",
+            "Lisboa Almirante",
+            "Vila Nova de Gaia Republica",
+            "Braga Avenida Central",
+            "Porto Santa Catarina",
+            "Serra Shopping",
+            "Parque Nascente",
+            "Oeiras Parque",
+            "Leiria Shopping",
+            "Barra Shopping",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Forum Coimbra",
+            "Telheiras",
+            "Glicínias Plaza",
+            "Rio Sul Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Torres Vedras Arena Shopping",
+            "Braga Parque",
+            "Maia Shopping",
+            "Madeira Shopping",
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Forum Madeira",
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 80,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": true
+            },
+            "hardwareModel": "wii"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SWIIWII0044"
+        },
+        {
+          "boxId": "SWIIWIIBLK003",
+          "boxName": "Wii Preto (Sem Jogo), Descontada",
+          "categoryName": "Wii Consolas",
+          "sellPrice": 65,
+          "cashPrice": 29,
+          "exchangePrice": 37,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira",
+            "Lisboa Chiado",
+            "Forum Madeira",
+            "Loures Shopping",
+            "Forum Castelo Branco",
+            "Madeira Shopping",
+            "Maia Shopping",
+            "Braga Parque",
+            "Torres Vedras Arena Shopping",
+            "Serra Shopping",
+            "Glicínias Plaza",
+            "Telheiras",
+            "Forum Coimbra",
+            "Forum Algarve",
+            "Centro Vasco Da Gama",
+            "Barra Shopping",
+            "Oeiras Parque",
+            "Parque Nascente",
+            "Rio Sul Shopping",
+            "Braga Avenida Central",
+            "Vila Nova de Gaia Republica",
+            "Lisboa Almirante",
+            "Aveiro",
+            "Coimbra",
+            "Vila Real Nosso",
+            "Porto Alameda",
+            "Estacao Viana",
+            "LA Vie Guarda",
+            "Alegro Sintra",
+            "Almada Forum",
+            "Forum Montijo",
+            "Forum Viseu",
+            "Ubbo",
+            "La Vie Funchal",
+            "Olhao Algarve Outlet"
+          ],
+          "score": 80,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": true
+            },
+            "hardwareModel": "wii"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SWIIWIIBLK003"
+        },
+        {
+          "boxId": "SWIIWIIV2BLA003",
+          "boxName": "Wii V2 Branco (Sem Jogo), Descontada",
+          "categoryName": "Wii Consolas",
+          "sellPrice": 65,
+          "cashPrice": 29,
+          "exchangePrice": 37,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Torres Vedras Arena Shopping",
+            "Forum Castelo Branco",
+            "Madeira Shopping",
+            "Maia Shopping",
+            "Braga Parque",
+            "Avenida Sao Joao Da Madeira",
+            "Serra Shopping",
+            "Glicínias Plaza",
+            "Parque Nascente",
+            "Barra Shopping",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Forum Coimbra",
+            "Telheiras",
+            "Forum Madeira",
+            "Vila Nova de Gaia Republica",
+            "Lisboa Almirante",
+            "Vila Real Nosso",
+            "Porto Alameda",
+            "Estacao Viana",
+            "Alegro Sintra",
+            "Almada Forum",
+            "Forum Viseu",
+            "Ubbo",
+            "La Vie Funchal",
+            "Barreiro B Planet",
+            "Rio Sul Shopping"
+          ],
+          "score": 80,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": true
+            },
+            "hardwareModel": "wii"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SWIIWIIV2BLA003"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "e58aeb30-0172-4624-8278-5843cbb1c89b"
+  "generationId": "41db0d3b-efb4-49c8-958e-841a1e645d89"
 }
