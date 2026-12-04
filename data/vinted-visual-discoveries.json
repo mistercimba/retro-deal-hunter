@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T07:23:53.679Z",
-    "sourceReviewGeneratedAt": "2026-12-04T07:23:09.679Z",
-    "sourceCandidatesGeneratedAt": "2026-12-04T07:21:34.907Z",
+    "generatedAt": "2026-12-04T08:23:48.245Z",
+    "sourceReviewGeneratedAt": "2026-12-04T08:22:26.040Z",
+    "sourceCandidatesGeneratedAt": "2026-12-04T08:21:28.141Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 110,
-    "visualInputCount": 111,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 34,
+    "visualInputCount": 34,
     "enabled": true,
-    "eligibleCount": 111,
+    "eligibleCount": 34,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 6,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 82,
-      "bundle": 9,
-      "other": 14
+      "ps1-ps2": 29,
+      "bundle": 2,
+      "other": 3
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 4,
+      "ps1-ps2": 5,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 5,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 78,
-      "bundle": 8,
-      "other": 14
+      "ps1-ps2": 24,
+      "bundle": 1,
+      "other": 3
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 105,
+    "deferredByBudget": 28,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 10,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,227 +56,42 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 4,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
+      "primaryTransientRetries": 2,
       "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
     "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11062778740",
-      "title": "The legend of Zelda collection 7 jeux en 1 Nintendo Game Boy advance (cartmod)",
-      "price": "19.00",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11062778740-the-legend-of-zelda-collection-7-jeux-en-1-nintendo-game-boy-advance-cartmod",
-      "components": [],
-      "risks": [
-        {
-          "type": "repro-risk",
-          "label": "Cardmod / Reproduction Cartridge",
-          "platform": "GBA",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b6ae1161669dc1342d880e1bb35176a0fcd5146f90efa64905b0879eb23b908c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11069960167",
-      "title": "Lot de 4 jeu PlayStation 1",
-      "price": "10.00",
+      "listingId": "11080388120",
+      "title": "Lot de 2 Demo - Playstation 1 - PS1",
+      "price": "3.99",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11069960167-lot-de-4-jeu-playstation-1",
+      "url": "https://www.vinted.pt/items/11080388120-lot-de-2-demo-playstation-1-ps1",
       "components": [
         {
-          "label": "FIFA 2000",
+          "label": "Bloody Roar (Demo)",
           "type": "game",
           "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Quake II",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Qui Veut Gagner des Millions? Seconde Édition",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": "Seconde Édition",
-          "region": "FR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tekken",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "FIFA 2000",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Quake II",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Qui Veut Gagner des Millions? Seconde Édition",
-            "platform": null,
-            "edition": "Seconde Édition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tekken",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 10,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.4
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 10,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "aa7385a3c54e298a159aa94b1ca757bae0ec34ad4d66a191d0a9107434f37244"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11063109295",
-      "title": "Lot 007 ps1",
-      "price": "12.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11063109295-lot-007-ps1",
-      "components": [
-        {
-          "label": "007: Demain ne meurt jamais",
-          "type": "game",
-          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -286,10 +101,10 @@
           ]
         },
         {
-          "label": "007: Le Monde ne Suffit Pas",
+          "label": "Demo One",
           "type": "game",
-          "platform": "PS1",
-          "edition": "Platinum",
+          "platform": "PlayStation",
+          "edition": null,
           "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -304,8 +119,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "007: Demain ne meurt jamais",
-            "platform": "PS1",
+            "title": "Bloody Roar (Demo)",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -318,9 +133,8 @@
             ]
           },
           {
-            "title": "007: Le Monde ne Suffit Pas",
-            "platform": "PS1",
-            "edition": "Platinum",
+            "title": "Demo One",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -340,13 +154,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 12,
+        "effectiveListingPrice": 3.99,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6,
+          "bundleUnitPrice": 2,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1667
+          "identifiedValueDensity": 0.5013
         },
         "evidence": {
           "positive": {
@@ -355,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12,
+            "listingWideAskingPrice": 3.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -363,19 +177,274 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "64fa3efa283a83200f256253f9816c414ca8beefc9769d42c6e5e0cc515973b4"
+      "visualInputFingerprint": "c746f66b5ee0b5d3ad0b8def3d578540ece3b0b1352f3907b34d33e95e584618"
     },
     {
       "source": "vinted",
-      "listingId": "11069896682",
-      "title": "Lot de 3 jeu PlayStation 1",
-      "price": "15.00",
+      "listingId": "11080382849",
+      "title": "Lot de 3 Demo - Playstation 1 - PS1",
+      "price": "3.99",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11069896682-lot-de-3-jeu-playstation-1",
+      "url": "https://www.vinted.pt/items/11080382849-lot-de-3-demo-playstation-1-ps1",
       "components": [
         {
-          "label": "Largo Winch: Commando Sar",
+          "label": "Demo One",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Fighting Force (Demo)",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "radicalgames@psygnosis v.2",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Demo One",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Fighting Force (Demo)",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "radicalgames@psygnosis v.2",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 3.99,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 1.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.7519
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 3.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "ff17fe0f5bd23e5967010e3f8bb721e7322c476846424dfb4851b3dd217badaa"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11080375594",
+      "title": "Lot de 3 Demo - Playstation 1 - PS1",
+      "price": "3.99",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11080375594-lot-de-3-demo-playstation-1-ps1",
+      "components": [
+        {
+          "label": "Demo One",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": "Demo",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Moto Racer 2 (Demo)",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": "Demo",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tomb Raider III (Demo)",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": "Demo",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Demo One",
+            "platform": null,
+            "edition": "Demo",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Moto Racer 2 (Demo)",
+            "platform": null,
+            "edition": "Demo",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tomb Raider III (Demo)",
+            "platform": null,
+            "edition": "Demo",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 3.99,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 1.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.7519
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 3.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "a79a958a5eebe0a97dad85f84bf9c74497eddd38f6f581baadd419a310b0ad79"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11080368432",
+      "title": "Lot de 3 Demon - playstation 1 - PS1",
+      "price": "3.99",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11080368432-lot-de-3-demon-playstation-1-ps1",
+      "components": [
+        {
+          "label": "Fighting Force (Demo)",
           "type": "game",
           "platform": "PlayStation",
           "edition": null,
@@ -387,7 +456,7 @@
           ]
         },
         {
-          "label": "Star Wars: Rebel Assault II - The Hidden Empire",
+          "label": "MDK Playmag Demo",
           "type": "game",
           "platform": "PlayStation",
           "edition": null,
@@ -399,7 +468,7 @@
           ]
         },
         {
-          "label": "UEFA Euro 2000",
+          "label": "Tomb Raider III (Demo)",
           "type": "game",
           "platform": "PlayStation",
           "edition": null,
@@ -417,7 +486,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Largo Winch: Commando Sar",
+            "title": "Fighting Force (Demo)",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -431,7 +500,7 @@
             ]
           },
           {
-            "title": "Star Wars: Rebel Assault II - The Hidden Empire",
+            "title": "MDK Playmag Demo",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -445,7 +514,7 @@
             ]
           },
           {
-            "title": "UEFA Euro 2000",
+            "title": "Tomb Raider III (Demo)",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -466,13 +535,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 3.99,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 1.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.7519
         },
         "evidence": {
           "positive": {
@@ -481,7 +550,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 3.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -489,23 +558,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8f2aac9774c44d98006a010e2ccfb6b6d6703d4d9fbedc59c82dfc68790f75af"
+      "visualInputFingerprint": "e9ec617df66b58e4ece8f0a6ec0f55a5ff83b8cc8fa89a814568212739c91aa6"
     },
     {
       "source": "vinted",
-      "listingId": "11071948796",
-      "title": "Les razmokets lot",
-      "price": "25.00",
+      "listingId": "11080237228",
+      "title": "Nintendo ds presenta Sonic Classic Collection Sega",
+      "price": "6.89",
       "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11071948796-les-razmokets-lot",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11080237228-nintendo-ds-presenta-sonic-classic-collection-sega",
       "components": [
         {
-          "label": "Les Razmoket",
-          "type": "game",
-          "platform": "PlayStation",
+          "label": "Nintendo DSi",
+          "type": "console",
+          "platform": "DS",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -513,11 +582,11 @@
           ]
         },
         {
-          "label": "Les Razmoket: 100% Angelica",
+          "label": "Sonic Classic Collection",
           "type": "game",
-          "platform": "PlayStation",
+          "platform": "DS",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -531,8 +600,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Les Razmoket",
-            "platform": null,
+            "title": "Nintendo DSi",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -545,8 +614,8 @@
             ]
           },
           {
-            "title": "Les Razmoket: 100% Angelica",
-            "platform": null,
+            "title": "Sonic Classic Collection",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -566,13 +635,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 6.89,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 12.5,
+          "bundleUnitPrice": 3.44,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.08
+          "identifiedValueDensity": 0.2903
         },
         "evidence": {
           "positive": {
@@ -581,7 +650,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
+            "listingWideAskingPrice": 6.89,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -589,7 +658,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1abf51cb5e221d9bf1ef573e7b9ed335299cfaeac88ae4fed10f6e73aa05ad7a"
+      "visualInputFingerprint": "bb8fcec9d738928188c5a5ec491564a068dd69d396c91920e478015be53fea49"
     }
   ]
 }
