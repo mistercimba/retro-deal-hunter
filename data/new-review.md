@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T17:23:01.680Z
+Generated: 2026-12-04T18:27:22.486Z
 Detail provider: direct-browser
-New candidates received: 139
+New candidates received: 223
 Carried from previous queue: 299
-Review queue considered: 438
-Uncached candidates before retention: 435
+Review queue considered: 522
+Uncached candidates before retention: 522
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 135 (0 stale + 135 over capacity)
+Evicted by queue retention: 222 (0 stale + 222 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda NES Classics | 30.00 EUR | — | NES confirmed | The Legend of Zelda NES Classics - Jeu en très bon état Version européenne | — | [Open on Vinted](https://www.vinted.pt/items/11003946090-the-legend-of-zelda-nes-classics) |
+| Zelda NES | The Legend of Zelda NES instruction booklet | 30.00 EUR | — | NES confirmed | The Legend of Zelda NES instruction booklet - Voor de retro-verzamelaar: Originele handleiding van The Legend of Zelda (NES). Perfect om jouw losse 'loose' game of doosje weer compleet te maken. Dit … | — | [Open on Vinted](https://www.vinted.pt/items/10659970695-the-legend-of-zelda-nes-instruction-booklet) |
 
 ## Deferred
 
-- The Legend of Zelda NES instruction booklet — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Boy Advance Sp + Jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 Jeux Zelda Game Boy Color - Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
@@ -176,8 +176,8 @@ Terminal detail failures evicted: 0
 - the legend of zelda nes – magnifique cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Gold Cartridge NES pal B Boxed Tested & Working — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of zelda 2 nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Nintendo Nes Pal Fra avec boîte originale — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda 2 nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda 2 Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES Pal ita — remains in bounded persistent queue; detail budget exhausted for this run
@@ -303,6 +303,8 @@ Terminal detail failures evicted: 0
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,13 +323,5 @@ Terminal detail failures evicted: 0
 - Flashcard R4 Ds Dsi 2Ds 3Ds con tutti i giochi Pokémon dal Gb al Ds Super Mario e Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Console Nintendo Gamecube + 2 Manettes + 1 Carte Mémoire & 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda a Link between Worlds ,3ds Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Tarjeta +545 juegos Pokemon Animal Crossing Zelda válido para todas las NDS/3DS — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Tri Force Heroes Nintendo 3DS pal ita — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot Nintendo GameCube + 2 manettes + 3 jeux PAL très peu servie — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda : The Minish Cap - Nintendo Game Boy Advance - GBA — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda links awakening jeu Nintendo game boy — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot 2 manettes controller Wii motion plus wiimote Wii mote telecomande — Obvious non-game/accessory/packaging listing
-- Chargeur Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Chargeur secteur pour Nintendo dsi, 2ds, 2dsxl, 3ds, 3 ds xl, New 3ds — Obvious non-game/accessory/packaging listing
