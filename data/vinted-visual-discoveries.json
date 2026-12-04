@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T20:24:11.878Z",
-    "sourceReviewGeneratedAt": "2026-12-04T20:23:05.792Z",
-    "sourceCandidatesGeneratedAt": "2026-12-04T20:21:33.447Z",
+    "generatedAt": "2026-12-04T21:23:51.892Z",
+    "sourceReviewGeneratedAt": "2026-12-04T21:23:13.799Z",
+    "sourceCandidatesGeneratedAt": "2026-12-04T21:21:31.811Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 61,
-    "visualInputCount": 62,
+    "freshCandidateInputCount": 86,
+    "visualInputCount": 87,
     "enabled": true,
-    "eligibleCount": 62,
+    "eligibleCount": 87,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 3,
-      "gamecube": 3,
-      "ps1-ps2": 52,
-      "bundle": 3,
+      "zelda-nes": 2,
+      "zelda-other": 1,
+      "gamecube": 0,
+      "ps1-ps2": 81,
+      "bundle": 2,
       "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 2,
-      "ps1-ps2": 1,
+      "zelda-nes": 2,
+      "zelda-other": 1,
+      "gamecube": 0,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 51,
-      "bundle": 2,
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 79,
+      "bundle": 1,
       "other": 1
     },
-    "completedCount": 3,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 56,
+    "deferredByBudget": 81,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 3,
-      "transientRetries": 3,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,139 +73,43 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 3,
+    "itemCount": 4,
     "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11087558119",
-      "title": "Lot jeux Nintendo Gamecube",
-      "price": "80.00",
+      "listingId": "10512880321",
+      "title": "Lot 2 Jeux Zelda Game Boy Color - Oracle of Ages & Oracle of Seasons",
+      "price": "110.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11087558119-lot-jeux-nintendo-gamecube",
+      "platform": "GBC",
+      "url": "https://www.vinted.pt/items/10512880321-lot-2-jeux-zelda-game-boy-color-oracle-of-ages-oracle-of-seasons",
       "components": [
         {
-          "label": "Catwoman",
+          "label": "The Legend of Zelda: Oracle of Ages",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "GBC",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "Fight Night Round 2",
+          "label": "The Legend of Zelda: Oracle of Seasons",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "GBC",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Le Monde de Nemo",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Les Sims",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Men in Black II: Alien Escape",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NFL Street",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Prince of Persia: The Sands of Time",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SpyHunter",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Superman: Shadow of Apokolips",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "WWE WrestleMania XIX",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
+            1
           ]
         }
       ],
@@ -215,244 +119,31 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Catwoman",
-            "platform": "GameCube",
+            "title": "The Legend of Zelda: Oracle of Ages",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           },
           {
-            "title": "Fight Night Round 2",
-            "platform": "GameCube",
+            "title": "The Legend of Zelda: Oracle of Seasons",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Le Monde de Nemo",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Sims",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Men in Black II: Alien Escape",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NFL Street",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Prince of Persia: The Sands of Time",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SpyHunter",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Superman: Shadow of Apokolips",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "WWE WrestleMania XIX",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 10,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 80,
-        "signals": {
-          "totalUnits": 10,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 8,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.125
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 80,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5b8d2db037daaceb210b2617b60ad499a9b26d405ecbd99a77cb32a7dff5a606"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11087588108",
-      "title": "Lot GTA Liberty City Stories + Vice City Stories PS2",
-      "price": "59.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11087588108-lot-gta-liberty-city-stories-vice-city-stories-ps2",
-      "components": [
-        {
-          "label": "Grand Theft Auto: Liberty City Stories",
-          "type": "game",
-          "platform": "PSP",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Grand Theft Auto: Vice City Stories",
-          "type": "game",
-          "platform": "PSP",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Grand Theft Auto: Liberty City Stories",
-            "platform": null,
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Grand Theft Auto: Vice City Stories",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
+              1
             ]
           }
         ],
@@ -460,16 +151,16 @@
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "visual-evidence",
+        "format": "bullet",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 59,
+        "effectiveListingPrice": 110,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 29.5,
+          "bundleUnitPrice": 55,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0339
+          "identifiedValueDensity": 0.0182
         },
         "evidence": {
           "positive": {
@@ -478,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 59,
+            "listingWideAskingPrice": 110,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -486,21 +177,21 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3c2dfa5d1e0a9d6a92d14d1750489b9529d414eb215640ebdba1ed0129d90ff1"
+      "visualInputFingerprint": "b310404dec2ce5da18022585bf38b8a11f69e18d6ea50080c74a556b158c7275"
     },
     {
       "source": "vinted",
-      "listingId": "11087442650",
-      "title": "Bob chapeau blanc flocage Pokémon Pikachu de 1996 Nintendo console Game Boy Color",
-      "price": "80.00",
+      "listingId": "11088628699",
+      "title": "The Legend Of Zelda - Nintendo Nes Mattel",
+      "price": "159.90",
       "currency": "EUR",
-      "platform": "GBC",
-      "url": "https://www.vinted.pt/items/11087442650-bob-chapeau-blanc-flocage-pokemon-pikachu-de-1996-nintendo-console-game-boy-color",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11088628699-the-legend-of-zelda-nintendo-nes-mattel",
       "components": [
         {
-          "label": "Game Boy Color Pikachu Bucket Hat",
-          "type": "accessory",
-          "platform": "GBC",
+          "label": "The Legend of Zelda",
+          "type": "game",
+          "platform": "NES",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -516,8 +207,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Boy Color Pikachu Bucket Hat",
-            "platform": "GBC",
+            "title": "The Legend of Zelda",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -541,13 +232,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 80,
+        "effectiveListingPrice": 159.9,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 80,
+          "bundleUnitPrice": 159.9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0125
+          "identifiedValueDensity": 0.0063
         },
         "evidence": {
           "positive": {
@@ -556,20 +247,246 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 80,
+            "listingWideAskingPrice": 159.9,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "0a93ce17bd44061eebf57043d3fc4de7a9e9da693f5a288fac32b040e071e350"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11088735629",
+      "title": "Nintendo Wii noire pack Wii Sports Resort en boite",
+      "price": "54.99",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11088735629-nintendo-wii-noire-pack-wii-sports-resort-en-boite",
+      "components": [
+        {
+          "label": "Wii Remote Black",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Console Black",
+          "type": "console",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Sports Resort",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Wii Remote Black",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Console Black",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Sports Resort",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 54.99,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 18.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0546
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 54.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
       "visualPlatformCorrection": {
-        "platform": "GBC",
-        "category": "gbc",
-        "label": "GBC",
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
         "source": "visual"
       },
-      "visualInputFingerprint": "3c3d168e0791b10694bf8864e22dd07d1bf6708ca646025b0323769ce941e093"
+      "visualInputFingerprint": "aa49dd30eef47b136db9dcfb403df576ade3ac45a18431fdbd7a6cadec075df5"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11088305916",
+      "title": "Lot 2 jeux PlayStation – Call of Duty Black Ops III PS4 + Volt PS2",
+      "price": "5.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11088305916-lot-2-jeux-playstation-call-of-duty-black-ops-iii-ps4-volt-ps2",
+      "components": [
+        {
+          "label": "Call of Duty: Black Ops III",
+          "type": "game",
+          "platform": "PS4",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Volt",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Call of Duty: Black Ops III",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Volt",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 5,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 2.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.4
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "e00e2eb341806e859748314a2306c9641e8a56631d822dd032248d812d68e4b7"
     }
   ]
 }

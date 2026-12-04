@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T20:23:05.792Z
+Generated: 2026-12-04T21:23:13.799Z
 Detail provider: direct-browser
-New candidates received: 104
+New candidates received: 148
 Carried from previous queue: 299
-Review queue considered: 403
-Uncached candidates before retention: 403
+Review queue considered: 447
+Uncached candidates before retention: 447
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 103 (0 stale + 103 over capacity)
+Evicted by queue retention: 147 (0 stale + 147 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,12 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA SP | Console Game Boy Advance Sp | 110.00 EUR | — | GBA SP explicit/inferred in search listing | Console Game Boy Advance Sp - Console GBA SP Vendue chargeur + câble connexion Gamecube Traces d’usures mais elle fonctionne et reste en bon état | — | [Open on Vinted](https://www.vinted.pt/items/10827740111-console-game-boy-advance-sp) |
+| Zelda GBC | Lot 2 Jeux Zelda Game Boy Color - Oracle of Ages & Oracle of Seasons | 110.00 EUR | — | GBC confirmed | Lot 2 Jeux Zelda Game Boy Color - Oracle of Ages & Oracle of Seasons - Bonjour, Je vends ce lot indissociable des deux jeux mythiques de la Game Boy Color : • The Legend of Zelda: Oracle of Ages (Ver… | — | [Open on Vinted](https://www.vinted.pt/items/10512880321-lot-2-jeux-zelda-game-boy-color-oracle-of-ages-oracle-of-seasons) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 2 Jeux Zelda Game Boy Color - Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
+- Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nes - Notice originale et boite repro - FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (nes-ZL-FRA) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube : Zelda the Windwaker édition limitée+ Pokémon Colosseum — remains in bounded persistent queue; detail budget exhausted for this run
@@ -266,6 +266,7 @@ Terminal detail failures evicted: 0
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend Of Zelda - Nintendo Nes Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de 3 plaques métalliques internes de dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 notices de sécurité Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +325,3 @@ Terminal detail failures evicted: 0
 - Lot Console Nintendo Gamecube + 2 Manettes + 1 Carte Mémoire & 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda a Link between Worlds ,3ds Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Tarjeta +545 juegos Pokemon Animal Crossing Zelda válido para todas las NDS/3DS — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Tri Force Heroes Nintendo 3DS pal ita — remains in bounded persistent queue; detail budget exhausted for this run
