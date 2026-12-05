@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-05T03:09:38.366Z",
-    "catalogGeneratedAt": "2026-12-05T03:09:37.202Z",
+    "generatedAt": "2026-12-05T05:48:58.363Z",
+    "catalogGeneratedAt": "2026-12-05T05:48:56.521Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5291,
+    "currentOnlineCount": 5289,
     "trackedProductCount": 16535,
-    "eventCount": 0,
+    "eventCount": 2,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "OUT_OF_STOCK": 2,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,26 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "NES|045496430399C",
+      "at": "2026-12-05T05:48:58.363Z",
+      "freshnessState": "live-confirmed",
+      "platform": "NES",
+      "boxId": "045496430399C",
+      "boxName": "Boulder Dash, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496430399C"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "NES|045496630621C",
+      "at": "2026-12-05T05:48:58.363Z",
+      "freshnessState": "live-confirmed",
+      "platform": "NES",
+      "boxId": "045496630621C",
+      "boxName": "Dr. Mario, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496630621C"
+    }
+  ]
 }
