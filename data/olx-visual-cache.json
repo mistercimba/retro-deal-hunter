@@ -1,6 +1,179 @@
 {
   "version": 1,
   "entries": {
+    "e97607ee1c905c09326b0d46462da0ecb295aa4b9d13857b410e470a7a573016": {
+      "createdAt": "2026-12-05T20:34:16.004Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "6a9f0a784069df8851ff834e50cdc2911bcabf30115e0ee69e0b98842ff59b86": {
+      "createdAt": "2026-12-05T20:34:09.081Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "VHS Tapes Lot",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 27,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "c398a05086ddefb2a31318e61adeb36f53b3a14445198be9dae7280b713c0b7b": {
+      "createdAt": "2026-12-05T20:34:02.312Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "7934e62733ebdd4cde0e8ec0633e61dd4fa0a7750d8ae74f26ae7de42e101d1e": {
+      "createdAt": "2026-12-05T20:33:54.786Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "40443c832619c390ebf3f2f52bf25c1f1ed4f2322178f52163c1ef43d0eb486a": {
+      "createdAt": "2026-12-05T20:33:49.225Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Hitman: The Triple Hit Pack",
+          "platform": "PC",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Warlords Battlecry II",
+          "platform": "PC",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Battle of Europe",
+          "platform": "PC",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 2,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "2576e5169b0db1bcac4965691c632a838830d06a85b2c512043a5f2d91a236c2": {
+      "createdAt": "2026-12-05T20:33:41.540Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "e16c16f45c2a470d8558c6e547cb068ae94690e185f7c047262ace8a166d0fc0": {
+      "createdAt": "2026-12-05T20:33:38.088Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "GBA games",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 4,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Dragon Ball Z: Taiketsu",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Dragon Ball Z: The Legacy of Goku",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Dragon Ball Z: Supersonic Warriors",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Dragon Ball Z: The Legacy of Goku II",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "763d331a036b032e5aa5f7b43feb85bea7b8e60225b8ad2a6df7051e9634ebb0": {
       "createdAt": "2026-12-05T17:35:17.296Z",
       "model": "gemini-3.5-flash-lite",
@@ -124343,373 +124516,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "0c6066c0cdbecdfcd0052e4ca76dac46537bbf2375622308238a71d68b2bcfe6": {
-      "createdAt": "2026-09-01T20:16:19.635Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Generic Retro Emulation Console (PS5 Clone Style)",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Wireless Gamepad Controller",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Wireless Gamepad Controller",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "fake-risk",
-          "label": "PS5 knockoff aesthetic retro clone console",
-          "confidence": 0.98,
-          "sourceImageIndex": 4,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "ef2000adb6974283dda2919cc0849cbee3b9b986cd232b892ecb20688af67133": {
-      "createdAt": "2026-09-01T20:16:04.846Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Game Stick Lite 4K HDMI Retro Console",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Wireless Gamepad Controllers",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "29be6d201431d502f684356b5020b16c68f94aa68963e5e7d97e30701a3a9e5a": {
-      "createdAt": "2026-09-01T19:15:31.605Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Retro Game Console",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Wireless Game Controllers",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "f14a60661ce76901b46a570b35a30187631f9856eb4e66184042a6ae31fc2a2f": {
-      "createdAt": "2026-09-01T19:15:25.828Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Big Beach Sports",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Fun Park Party",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Family Ski",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Offroad Extreme!",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Zumba Fitness Party",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Kylie Sing & Dance",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "FIFA 12",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Copa Mundial FIFA 2010",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Academy of Champions Football",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "Lote 9 Jogos Wii",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 9,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "df541071b4b473e5837d6c2f131262d544fe837f82ce67fbe0b8d4c0893d0220": {
-      "createdAt": "2026-09-01T19:15:17.905Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Sega GT",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "UEFA Dream Soccer",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Snow Surfers",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "Sega Dreamcast games lot",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 3,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "7e6850d54009269affe20c999c5f53997cd7db8dd77fa9d900972c9e6a902c0c": {
-      "createdAt": "2026-09-01T19:15:11.299Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Nintendo Switch V2 Console",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Nintendo Switch Carrying Case",
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Nintendo Switch Protective Shell Case",
-          "confidence": 0.9,
-          "sourceImageIndex": 3,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "57b99613d4bad9f2637e93ed78e4a42f77298860d1e8e5c4943fed071ee766ff": {
-      "createdAt": "2026-09-01T19:15:03.069Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Game Stick Lite",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Wireless Controller Gamepad",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 2,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-05T17:35:17.296Z"
+  "updatedAt": "2026-12-05T20:34:16.004Z"
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T17:24:55.495Z",
+    "generatedAt": "2026-12-05T20:24:22.987Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,38 +16,31 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83170,
-      "rotationOffset": 30,
+      "rotationSlot": 83171,
+      "rotationOffset": 9,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 218,
+    "feedbackSuppressedCount": 214,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 90,
-      "terminal-card:unsupported-platform": 120,
-      "terminal-card:wanted-only": 4,
-      "terminal-card:per-item-catalogue": 4
+      "terminal-card:standalone-accessory": 79,
+      "terminal-card:unsupported-platform": 124,
+      "terminal-card:wanted-only": 3,
+      "terminal-card:per-item-catalogue": 8
     },
-    "directLinksFound": 1514,
-    "candidates": 3,
+    "directLinksFound": 1554,
+    "candidates": 2,
     "eligible": 105,
-    "newCandidates": 3,
+    "newCandidates": 2,
     "detailAttempts": 90,
-    "detailSuccesses": 89,
-    "detailFailures": 1,
-    "detailDeferred": 18535,
-    "reviewQueueRemaining": 18535,
-    "detailFailureDetails": [
-      {
-        "id": "IDJJ4iM",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/pack-acessrios-nintendo-wii-base-de-carregamento-para-4-comandos-volantes-conversor-hdmi-capas-suporte-jogo-IDJJ4iM.html"
-      }
-    ],
+    "detailSuccesses": 90,
+    "detailFailures": 0,
+    "detailDeferred": 18562,
+    "reviewQueueRemaining": 18562,
+    "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -60,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -81,8 +74,8 @@
           "query": "lote ps2",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 38,
-          "seenStreak": 0,
+          "uniqueIds": 39,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -104,7 +97,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 84,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -125,7 +118,7 @@
           "query": "gamecube consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 78,
           "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
@@ -159,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 4,
+          "seenStreak": 5,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -169,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 89,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -191,7 +184,7 @@
           "query": "lote snes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -264,107 +257,184 @@
           "truncated": true
         },
         {
-          "label": "N64",
-          "query": "jogos nintendo 64",
+          "label": "Console Lead",
+          "query": "game boy advance consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "Console Lead",
+          "query": "game boy advance sp",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 43,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBC",
-          "query": "jogos game boy color",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 45,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 42,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii U",
-          "query": "jogos wii u",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 4,
           "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 5,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
+          "label": "GameCube",
+          "query": "gamecube jogo",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 5,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "lote jogos sega",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "consola sega",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega drive",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos master system",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 24,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega cd",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos dreamcast",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 50,
@@ -374,99 +444,22 @@
           "truncated": true
         },
         {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola ps2",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 89,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "playstation 1 consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 88,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola nintendo 64",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "super nintendo consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo nes consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy consola",
+          "label": "PS1",
+          "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 50,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy color consola",
+          "label": "PS2",
+          "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -476,20 +469,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 109,
+      "queuedForVisual": 99,
       "attemptedListings": 7,
-      "completedThisRun": 80,
-      "cacheHitsThisRun": 74,
+      "completedThisRun": 75,
+      "cacheHitsThisRun": 68,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 29,
+      "deferredThisRun": 24,
       "noImagesThisRun": 0,
-      "imagesSelected": 20,
+      "imagesSelected": 22,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 83600,
+      "elapsedMs": 50020,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -507,212 +500,24 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 215,
-        "deferred": 29
+        "completed": 210,
+        "deferred": 24,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 3,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 3,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
   "items": [
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKwdD",
-      "url": "https://www.olx.pt/d/anuncio/conjunto-just-dance-3-e-4-para-nintendo-wii-completos-com-caixa-e-manuais-IDJKwdD.html",
-      "title": "Conjunto Just Dance 3 e 4 para Nintendo Wii completos com caixa e manuais",
-      "description": "Just Dance 3 e 4 para Nintendo Wii, completos com caixa e manuais, os 2 jogos por 10€ Os jogos podem ser jogado em várias línguas, incluindo inglês. Meios de pagamento aceites: MB Way Transferência bancária Envio à cobrança: apenas com pagamento antecipado dos portes de envio. Envios por CTT: Os portes são pagos pelo comprador e seguem a tabela oficial dos CTT. Entrego em mãos na zona de Santo André / Sines ou envio por correio. Qualquer dúvida, envie mensagem!",
-      "price": 10,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/6c5t9hq7wx7i3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/6c5t9hq7wx7i3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/neuyoe7kkh6a3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/orgawhhdc3pp3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/d8jr52mql4ub3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/6c5t9hq7wx7i3-PT/image;s=1200x0;r=180"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-05T17:33:46.165Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Conjunto Just Dance 3 e 4 para Nintendo Wii completos com caixa e manuais",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 10,
-        "currency": "EUR",
-        "description": "Just Dance 3 e 4 para Nintendo Wii, completos com caixa e manuais, os 2 jogos por 10€ Os jogos podem ser jogado em várias línguas, incluindo inglês. Meios de pagamento aceites: MB Way Transferência bancária Envio à cobrança: apenas com pagamento antecipado dos portes de envio. Envios por CTT: Os portes são pagos pelo comprador e seguem a tabela oficial dos CTT. Entrego em mãos na zona de Santo André / Sines ou envio por correio. Qualquer dúvida, envie mensagem!",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/6c5t9hq7wx7i3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/neuyoe7kkh6a3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/orgawhhdc3pp3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/d8jr52mql4ub3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/6c5t9hq7wx7i3-PT/image;s=1200x0;r=180"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 2,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Just Dance 3",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Just Dance 4",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "2 games bundle",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Conjunto Just Dance 3 e 4 para Nintendo Wii completos com caixa e manuais",
-          "advertisedPlatform": "Wii",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 45,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
-          "overlapTerms": [
-            "wii"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 10,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Just Dance 3 e 4 para Nintendo Wii, completos com caixa e manuais, os 2 jogos por 10€ Os jogos podem ser jogado em várias línguas, incluindo inglês. Meios de pagamento aceites: MB Way Transferência bancária Envio à cobra"
-          }
-        ],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-05T17:24:55.495Z",
-        "detailSelectedAt": "2026-12-05T17:31:17.336Z",
-        "detailFetchedAt": "2026-12-05T17:33:46.165Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
     {
       "detailSchemaVersion": 5,
       "id": "IDJKwsq",
@@ -751,7 +556,83 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "item-count",
+            "label": "GBA games",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 4,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Dragon Ball Z: Taiketsu",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Dragon Ball Z: The Legacy of Goku",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Dragon Ball Z: Supersonic Warriors",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Dragon Ball Z: The Legacy of Goku II",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -772,9 +653,8 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "GBA",
       "identifiedTarget": "GBA",
@@ -800,15 +680,17 @@
           "confidenceBonus": 5
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "Console Lead",
+          "query": "game boy advance sp",
           "overlapTerms": [
-            "boy"
+            "boy",
+            "advance"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 105,
       "effectivePrice": 15,
@@ -831,12 +713,8 @@
           "query": "lote nintendo ds"
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy"
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds"
+          "label": "Console Lead",
+          "query": "game boy advance sp"
         }
       ],
       "verdict": "REVIEW",
@@ -923,36 +801,36 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJKuMl",
-      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-v1-2017-unpatched-dock-zelda-just-dance-IDJKuMl.html",
-      "title": "Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance",
-      "description": "Vendo Nintendo Switch V1 de 2017, versão Unpatched, com dock e dois jogos incluídos: Zelda e Just Dance. A consola pode ser usada em modo portátil ou ligada à televisão através da dock. O conjunto inclui - Consola Nintendo Switch V1 (2017) - Dock para ligação à TV - Jogo The Legend of Zelda - Breath of the Wild - Jogo Just Dance 2017 Estado da consola · Muito bom Preço do conjunto · 240 EUR Entrega · Albufeira (mas possibilidade de entregar em Lisboa)",
-      "price": 240,
+      "id": "IDJKhl4",
+      "url": "https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-nintendo-switch-completo-com-caixa-IDJKhl4.html",
+      "title": "Zelda Breath of the Wild - Nintendo Switch, completo com caixa",
+      "description": "Jogo The Legend of Zelda: Breath of the Wild para Nintendo Switch, em muito bom estado e a funcionar. - Completo: caixa original, cartucho e folheto - Versão física (cartucho) Recolha em mão na zona de Oeiras. Preço negociável.",
+      "price": 37,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/4j4kxumkgaek1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/l6c5y2dx5xes1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4j4kxumkgaek1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nq9p334w30m31-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4j4kxumkgaek1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-05T17:32:03.440Z",
+      "fetchedAt": "2026-12-05T20:31:16.373Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance",
+        "advertisedTitle": "Zelda Breath of the Wild - Nintendo Switch, completo com caixa",
         "advertisedPlatform": "Switch",
-        "advertisedPrice": 240,
+        "advertisedPrice": 37,
         "currency": "EUR",
-        "description": "Vendo Nintendo Switch V1 de 2017, versão Unpatched, com dock e dois jogos incluídos: Zelda e Just Dance. A consola pode ser usada em modo portátil ou ligada à televisão através da dock. O conjunto inclui - Consola Nintendo Switch V1 (2017) - Dock para ligação à TV - Jogo The Legend of Zelda - Breath of the Wild - Jogo Just Dance 2017 Estado da consola · Muito bom Preço do conjunto · 240 EUR Entrega · Albufeira (mas possibilidade de entregar em Lisboa)",
+        "description": "Jogo The Legend of Zelda: Breath of the Wild para Nintendo Switch, em muito bom estado e a funcionar. - Completo: caixa original, cartucho e folheto - Versão física (cartucho) Recolha em mão na zona de Oeiras. Preço negociável.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/l6c5y2dx5xes1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4j4kxumkgaek1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nq9p334w30m31-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4j4kxumkgaek1-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -961,98 +839,7 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Nintendo Switch",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Breath of the Wild",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Just Dance 2017",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo Switch Dock",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Joy-Con Grip",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Joy-Con Straps",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
+        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -1062,7 +849,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance",
+          "advertisedTitle": "Zelda Breath of the Wild - Nintendo Switch, completo com caixa",
           "advertisedPlatform": "Switch",
           "visualTitle": null,
           "visualPlatform": null,
@@ -1073,34 +860,34 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       },
       "platform": "Switch",
       "identifiedTarget": "Switch",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 125,
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 105,
       "matchedQueryEvidence": [
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
           "overlapTerms": [
-            "switch"
+            "zelda"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 90,
-      "effectivePrice": 240,
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 40,
+      "effectivePrice": 37,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 240,
-        "effectivePrice": 240,
+        "advertisedPrice": 37,
+        "effectivePrice": 37,
         "saleMode": "advertised",
         "note": null
       },
@@ -1108,12 +895,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "consola nintendo jogos"
-        },
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch"
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
         }
       ],
       "verdict": "REVIEW",
@@ -1126,9 +909,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 240,
+        "headlinePriceEur": 37,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 240,
+        "effectivePriceEur": 37,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1138,17 +921,17 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-05T14:26:37.257Z",
-        "detailSelectedAt": "2026-12-05T17:31:17.336Z",
-        "detailFetchedAt": "2026-12-05T17:32:03.440Z",
+        "firstDirectObservedAt": "2026-12-01T23:24:41.436Z",
+        "detailSelectedAt": "2026-12-01T23:31:23.831Z",
+        "detailFetchedAt": "2026-12-05T20:31:16.373Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
+        "detailDeferredRunsBeforeSelection": 0
       }
     }
   ],
-  "generationId": "6fba8ed5-bde3-4501-b042-c82f7eb55ecf"
+  "generationId": "42b181c5-bfdc-43c7-b1ad-04968216bf51"
 }
