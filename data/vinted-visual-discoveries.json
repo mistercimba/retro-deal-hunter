@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T14:25:12.929Z",
-    "sourceReviewGeneratedAt": "2026-12-05T14:23:19.312Z",
-    "sourceCandidatesGeneratedAt": "2026-12-05T14:21:38.097Z",
+    "generatedAt": "2026-12-05T15:24:43.140Z",
+    "sourceReviewGeneratedAt": "2026-12-05T15:23:12.832Z",
+    "sourceCandidatesGeneratedAt": "2026-12-05T15:21:34.617Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 114,
-    "visualInputCount": 115,
+    "freshCandidateInputCount": 103,
+    "visualInputCount": 104,
     "enabled": true,
-    "eligibleCount": 115,
+    "eligibleCount": 104,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 6,
-      "gamecube": 1,
-      "ps1-ps2": 89,
-      "bundle": 7,
-      "other": 11
+      "zelda-other": 0,
+      "gamecube": 2,
+      "ps1-ps2": 95,
+      "bundle": 3,
+      "other": 3
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 2,
-      "gamecube": 1,
-      "ps1-ps2": 1,
+      "zelda-other": 0,
+      "gamecube": 2,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 4,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 88,
-      "bundle": 6,
-      "other": 11
+      "ps1-ps2": 93,
+      "bundle": 2,
+      "other": 3
     },
-    "completedCount": 2,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 4,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 109,
+    "deferredByBudget": 98,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 3,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,27 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 4
+      "listingTimeouts": 2
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11095689479",
-      "title": "Lot 2 jeux Les Sims + Les Sims : Permis de sortir – Xbox Originale (Complets / PAL FR)",
-      "price": "9.98",
+      "listingId": "11096783797",
+      "title": "Lot jeux",
+      "price": "30.00",
       "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11095689479-lot-2-jeux-les-sims-les-sims-permis-de-sortir-xbox-originale-complets-pal-fr",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11096783797-lot-jeux",
       "components": [
         {
-          "label": "Les Sims",
+          "label": "Buzz! Junior: Play 3",
           "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": "PAL",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,11 +101,35 @@
           ]
         },
         {
-          "label": "Les Sims : Permis de sortir",
+          "label": "Grand Theft Auto IV",
           "type": "game",
-          "platform": "Xbox",
+          "platform": "PS3",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Kim Possible: What's the Switch?",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Need for Speed: Undercover",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -119,7 +143,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Les Sims",
+            "title": "Buzz! Junior: Play 3",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Grand Theft Auto IV",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -133,8 +172,22 @@
             ]
           },
           {
-            "title": "Les Sims : Permis de sortir",
-            "platform": null,
+            "title": "Kim Possible: What's the Switch?",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Need for Speed: Undercover",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -147,20 +200,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 9.98,
+        "effectiveListingPrice": 30,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4.99,
+          "bundleUnitPrice": 7.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2004
+          "identifiedValueDensity": 0.1333
         },
         "evidence": {
           "positive": {
@@ -169,31 +222,36 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 9.98,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "43b33530bb1fc864d6230649d39aa66e2d5f74318f6b3c7c5daff4b20dd50fff"
+      "visualPlatformCorrection": {
+        "platform": "Switch",
+        "category": "switch",
+        "label": "Switch",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "7193fb0910d41824d506cb19c79a4984494f7d7ac610f7ffedac3102009f3969"
     },
     {
       "source": "vinted",
-      "listingId": "11095387823",
-      "title": "2 jeux Zelda sur Gameboy advance",
-      "price": "195.00",
+      "listingId": "11096330945",
+      "title": "Lot 3 jeux promo presse playstation 2 bob l'éponge, la boussole d'or, moto GP07",
+      "price": "60.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11095387823-2-jeux-zelda-sur-gameboy-advance",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11096330945-lot-3-jeux-promo-presse-playstation-2-bob-leponge-la-boussole-dor-moto-gp07",
       "components": [
         {
-          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
+          "label": "Bob l'Éponge : La Créature du Crusty Coquillage",
           "type": "game",
-          "platform": "GBA",
+          "platform": "PS2",
           "edition": null,
-          "region": "NTSC-J",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -201,11 +259,23 @@
           ]
         },
         {
-          "label": "The Legend of Zelda: The Minish Cap",
+          "label": "The Golden Compass",
           "type": "game",
-          "platform": "GBA",
+          "platform": "PS2",
           "edition": null,
-          "region": "NTSC-J",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "MotoGP 07",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -219,8 +289,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
-            "platform": "GBA",
+            "title": "Bob l'Éponge : La Créature du Crusty Coquillage",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -233,8 +303,22 @@
             ]
           },
           {
-            "title": "The Legend of Zelda: The Minish Cap",
-            "platform": "GBA",
+            "title": "The Golden Compass",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "MotoGP 07",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -247,20 +331,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 195,
+        "effectiveListingPrice": 60,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 97.5,
+          "bundleUnitPrice": 20,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0103
+          "identifiedValueDensity": 0.05
         },
         "evidence": {
           "positive": {
@@ -269,7 +353,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 195,
+            "listingWideAskingPrice": 60,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -277,7 +361,422 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "95c676365c82b1eb10bbdb5297e287eccc843d16e34a0ba559a61a247ec68423"
+      "visualInputFingerprint": "e41b778f76ea4aac178738471fbeb1b4f3faf8c0f5e61ec3d4be27fd938ae5a9"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11096418076",
+      "title": "Lot de 38 jeux PlayStation 2 (PS2)",
+      "price": "210.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11096418076-lot-de-38-jeux-playstation-2-ps2",
+      "components": [
+        {
+          "label": "Devil May Cry",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Devil May Cry 2",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Devil May Cry 3: Dante's Awakening",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Dragon Ball Z: Budokai 2",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Juiced",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Red Faction",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Red Faction II",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tom Clancy's Splinter Cell Chaos Theory",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "WWE SmackDown! Here Comes the Pain",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Devil May Cry",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Devil May Cry 2",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Devil May Cry 3: Dante's Awakening",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Dragon Ball Z: Budokai 2",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Juiced",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Red Faction",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Red Faction II",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tom Clancy's Splinter Cell Chaos Theory",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "WWE SmackDown! Here Comes the Pain",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 9,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 210,
+        "signals": {
+          "totalUnits": 9,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 23.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0429
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 210,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "a3c767bbeb480f02ec1842d0ab8a0c89700dda92f3af575476d861d94c8b4dd0"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11096471689",
+      "title": "Console Nintendo GameCube Grise + 2 Manettes + 2 Jeux Complets + Carte Mémoire & Câbles",
+      "price": "110.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11096471689-console-nintendo-gamecube-grise-2-manettes-2-jeux-complets-carte-memoire-cables",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Memory Card",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Memory Card",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 110,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 36.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0273
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 110,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "e90cc28fb391a6a3353459954525f7a0ac672c9d3b5970ca2fc1b46fbac9fca0"
     }
   ]
 }

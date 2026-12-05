@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T14:23:19.312Z
+Generated: 2026-12-05T15:23:12.832Z
 Detail provider: direct-browser
-New candidates received: 147
+New candidates received: 130
 Carried from previous queue: 299
-Review queue considered: 446
-Uncached candidates before retention: 444
+Review queue considered: 429
+Uncached candidates before retention: 429
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 144 (0 stale + 144 over capacity)
+Evicted by queue retention: 129 (0 stale + 129 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 the adventure of Link Nintendo nes | 40.00 EUR | — | NES confirmed | Zelda 2 the adventure of Link Nintendo nes - Jeu pour console Nintendo NES Zelda II The adventure of Link Quelques traces sur l'étiquette sinon bon état | — | [Open on Vinted](https://www.vinted.pt/items/10724028977-zelda-2-the-adventure-of-link-nintendo-nes) |
+| Zelda NES | Jeux Zelda nes fonctionnelle | 40.00 EUR | — | NES confirmed | Jeux Zelda nes fonctionnelle - Jeux Zelda nes fonctionnelle | — | [Open on Vinted](https://www.vinted.pt/items/10684038575-jeux-zelda-nes-fonctionnelle) |
 
 ## Deferred
 
 - Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeux Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,9 +323,5 @@ Terminal detail failures evicted: 0
 - Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda A Link to the Past Four Swords GBA Multiidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - House de protection - Nintendo Switch - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Nintendo GameCube Grise + 2 Manettes + 2 Jeux Complets + Carte Mémoire & Câbles — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda phantom hourglass nontendo ds version USA — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot 2 jeux Les Sims + Les Sims : Permis de sortir – Xbox Originale (Complets / PAL FR) — Explicit unsupported platform in title
-- Nunchuk Nintendo Wii noir & blanc — Obvious non-game/accessory/packaging listing
