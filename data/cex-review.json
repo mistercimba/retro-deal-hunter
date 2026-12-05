@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T09:23:34.936Z",
+    "generatedAt": "2026-12-05T10:24:12.693Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,28 +13,29 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 88,
-    "queryCount": 5,
-    "newRequestCount": 4,
-    "cacheHitCount": 1,
+    "listingCount": 90,
+    "queryCount": 10,
+    "newRequestCount": 5,
+    "cacheHitCount": 5,
     "errorCount": 0,
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 3,
-      "selectedCount": 3,
+      "eligibleCount": 5,
+      "selectedCount": 5,
       "currentRunPriorityEligible": 3,
       "currentRunPrioritySelected": 3,
       "currentRunPriorityDeferred": 0,
       "neverAttemptedSelected": 3,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 0,
-      "retrySelectedShare": 0,
+      "retrySelectedTotal": 2,
+      "retrySelectedShare": 0.4,
       "byRetryState": {
-        "pending": 3
+        "pending": 3,
+        "partial-bundle-coverage": 2
       },
       "bySource": {
-        "vinted": 3
+        "vinted": 5
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -45,7 +46,8 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 4
+        "pending": 4,
+        "partial-bundle-coverage": 1
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -58,7 +60,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 5,
+      "candidateCount": 10,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -67,8 +69,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 5,
-      "cacheSkips": 5,
+      "httpAttemptsSaved": 10,
+      "cacheSkips": 10,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -9190,6 +9192,549 @@
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": true,
           "cexCashSupportsAsk": true,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11013489541",
+      "url": "https://www.vinted.pt/items/11013489541-jeu-nes-nintendo-the-legend-of-the-zelda",
+      "title": "Jeu NES / Nintendo - The legend of the zelda",
+      "description": "Jeu NES / Nintendo - The legend of the zelda - Jeu NES / Nintendo - The legend of the zelda. 🚨la cartouche a un défaut à l’arrière voir photos 🚨 mais elle fonctionne parfaitement 😉",
+      "platform": "NES",
+      "price": 40,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "zelda-nes",
+        "confidence": "high",
+        "score": 170,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:11013489541",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Jeu NES / Nintendo - The legend of the zelda",
+          "platform": "NES",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T10:24:08.822Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "045496630324C",
+            "boxName": "Legend Of Zelda, The, Sem Caixa",
+            "categoryName": "NES Jogos",
+            "sellPrice": 70,
+            "cashPrice": 38,
+            "exchangePrice": 47,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Aveiro",
+              "Forum Algarve"
+            ],
+            "score": 110,
+            "titleScore": 0.8,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "loose",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=045496630324C"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "045496630324AB",
+              "boxName": "Legend Of Zelda, The, + Manual, Caixa",
+              "categoryName": "NES Jogos",
+              "sellPrice": 195,
+              "cashPrice": 122,
+              "exchangePrice": 142,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Ubbo"
+              ],
+              "score": 66.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496630324AB"
+            },
+            {
+              "boxId": "5013156610264C",
+              "boxName": "Legend Of Prince Valiant, The, Sem Caixa",
+              "categoryName": "NES Jogos",
+              "sellPrice": 35,
+              "cashPrice": 15,
+              "exchangePrice": 20,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Leiria Shopping"
+              ],
+              "score": 63.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5013156610264C"
+            },
+            {
+              "boxId": "0132520021596C",
+              "boxName": "Barbie, Sem Caixa",
+              "categoryName": "NES Jogos",
+              "sellPrice": 30,
+              "cashPrice": 13,
+              "exchangePrice": 17,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra"
+              ],
+              "score": 30,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0132520021596C"
+            },
+            {
+              "boxId": "083717110156C",
+              "boxName": "Blades of Steel, Sem Caixa",
+              "categoryName": "NES Jogos",
+              "sellPrice": 12,
+              "cashPrice": 2,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Leiria Shopping"
+              ],
+              "score": 30,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": false,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [
+                "steel"
+              ],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": true,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [
+                    "steel"
+                  ],
+                  "isStandard": false
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=083717110156C"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 70,
+      "cexCashTotal": 38,
+      "cexVoucherTotal": 47,
+      "cexBaselineSellTotal": 70,
+      "cexDiscountPct": 42.9,
+      "cexBaselineDiscountPct": 42.9,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 0,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 40,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.92584
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "NES",
+              "queryTitle": "Legend Of Zelda, The, Sem Caixa",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": 70,
+          "cashTotal": 38,
+          "voucherTotal": 47,
+          "identitySellTotal": 70,
+          "identityCashTotal": 38,
+          "identityVoucherTotal": 47
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 1,
+          "cexConditionCompatibleCount": 1,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": true,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Jeu NES / Nintendo - The legend of the zelda",
+              "platform": "NES",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": 70,
+        "conservativeReferenceSource": "CeX sell",
+        "marketValue": {
+          "referenceEur": 70,
+          "source": "CeX sell",
+          "askSpreadEur": 30,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "full-high-confidence",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 1,
+          "fullCompatibleCoverage": true,
+          "allHighConfidence": true,
+          "cashEur": 38,
+          "voucherEur": 47,
+          "cashSpreadEur": -2,
+          "voucherSpreadEur": 7,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": true,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": true
+        }
+      },
+      "dealScore": {
+        "score": 56,
+        "class": "👀 Watch",
+        "askReferenceRatio": 0.5714,
+        "absoluteSpreadEur": 30,
+        "components": {
+          "economics": 34,
+          "identification": 8,
+          "valuationCoverage": 7,
+          "cexMatchConfidence": 3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 8,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "Ask is 57.1% of the conservative reference (30.00 EUR spread).",
+          "Zelda NES priority contributes 8 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: confirmed via triage+high-cex."
+        ],
+        "warnings": [
+          "Condition is inferred as Unknown and receives less trust."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": true,
+          "realizableReference": true,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": true,
+          "identityConfirmationSource": "triage+high-cex",
+          "identityMismatch": false,
+          "targetPriority": "Zelda NES",
+          "inferredCondition": "Unknown",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": true,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "1/1",
+          "cexIdentityMatchCoverage": "1/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": true,
+          "cexCashSupportsAsk": false,
           "realBundle": false,
           "fullyValuedBundle": false,
           "explicitFakeRisk": false,
@@ -57602,6 +58147,1391 @@
     },
     {
       "source": "vinted",
+      "id": "11092821770",
+      "url": "https://www.vinted.pt/items/11092821770-spec-ops-lot-de-4-episodes-jeux-sony-playstation-1",
+      "title": "Spec Ops : lot de 4 épisodes - Jeux Sony PlayStation 1",
+      "description": "Lote completo confirmado por análise visual\n• Spec Ops: Airborne Commando\n• Spec Ops: Covert Assault\n• Spec Ops: Ranger Elite\n• Spec Ops: Stealth Patrol",
+      "platform": "PS1",
+      "price": 12,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "ps1",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "PS1 is explicit in title",
+          "Bundle/lot signal in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ]
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Spec Ops: Airborne Commando",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Spec Ops: Covert Assault",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Spec Ops: Ranger Elite",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Spec Ops: Stealth Patrol",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 12,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.3333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 12,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11092821770",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Spec Ops: Airborne Commando",
+          "platform": "PS1",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T10:24:10.418Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5037999003052",
+              "boxName": "Spec Ops - Ranger Assault",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Loures Shopping"
+              ],
+              "score": 50,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5037999003052"
+            },
+            {
+              "boxId": "5055060925386",
+              "boxName": "Bionic Commando",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "La Vie Funchal",
+                "Vila Real Nosso",
+                "Porto Santa Catarina"
+              ],
+              "score": 33.3,
+              "titleScore": 0.333,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5055060925386"
+            },
+            {
+              "boxId": "5026555055628",
+              "boxName": "Specs Ops The Line (S)",
+              "categoryName": "PC Jogos",
+              "sellPrice": 3.5,
+              "cashPrice": 0.5,
+              "exchangePrice": 1,
+              "availability": [],
+              "stores": [],
+              "score": 28.6,
+              "titleScore": 0.286,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5026555055628"
+            },
+            {
+              "boxId": "5030930059088",
+              "boxName": "Medal of Honor - Airborne",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 8,
+              "cashPrice": 3,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Parque Nascente",
+                "Oeiras Parque",
+                "Leiria Shopping",
+                "Barra Shopping",
+                "Forum Algarve",
+                "Telheiras",
+                "Serra Shopping",
+                "Torres Vedras Arena Shopping",
+                "Forum Castelo Branco",
+                "Loures Shopping",
+                "Lisboa Almirante",
+                "Vila Nova de Gaia Republica",
+                "Braga Avenida Central",
+                "Aveiro"
+              ],
+              "score": 28.6,
+              "titleScore": 0.286,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030930059088"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Spec Ops: Covert Assault",
+          "platform": "PS1",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T10:24:10.831Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5037999003052",
+              "boxName": "Spec Ops - Ranger Assault",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Loures Shopping"
+              ],
+              "score": 75,
+              "titleScore": 0.75,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5037999003052"
+            },
+            {
+              "boxId": "5603625127845",
+              "boxName": "Rainbow Six - Covert Ops",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [],
+              "stores": [],
+              "score": 50,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5603625127845"
+            },
+            {
+              "boxId": "3546430109090",
+              "boxName": "Tactical Ops - Assault On Terror",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Barra Shopping"
+              ],
+              "score": 44.4,
+              "titleScore": 0.444,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3546430109090"
+            },
+            {
+              "boxId": "3546430026236",
+              "boxName": "Tactical Ops (Assault On Terror)",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [],
+              "stores": [],
+              "score": 44.4,
+              "titleScore": 0.444,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3546430026236"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Spec Ops: Ranger Elite",
+          "platform": "PS1",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T10:24:11.253Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5037999003052",
+              "boxName": "Spec Ops - Ranger Assault",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Loures Shopping"
+              ],
+              "score": 75,
+              "titleScore": 0.75,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5037999003052"
+            },
+            {
+              "boxId": "5026555055628",
+              "boxName": "Specs Ops The Line (S)",
+              "categoryName": "PC Jogos",
+              "sellPrice": 3.5,
+              "cashPrice": 0.5,
+              "exchangePrice": 1,
+              "availability": [],
+              "stores": [],
+              "score": 28.6,
+              "titleScore": 0.286,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5026555055628"
+            },
+            {
+              "boxId": "8023171029320",
+              "boxName": "Sniper Elite V2",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 6,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Braga Avenida Central",
+                "Lisboa Almirante",
+                "Aveiro",
+                "Coimbra",
+                "Olhao Algarve Outlet",
+                "Alegro Sintra",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Braga Parque",
+                "Forum Algarve",
+                "Barra Shopping",
+                "Parque Nascente"
+              ],
+              "score": 28.6,
+              "titleScore": 0.286,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8023171029320"
+            },
+            {
+              "boxId": "5021290034747",
+              "boxName": "Conflict: Denied Ops",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Oeiras Parque",
+                "Vila Nova de Gaia Republica",
+                "Coimbra",
+                "Vila Real Nosso",
+                "Madeira Shopping",
+                "Telheiras",
+                "Avenida Sao Joao Da Madeira"
+              ],
+              "score": 28.6,
+              "titleScore": 0.286,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5021290034747"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Spec Ops: Stealth Patrol",
+          "platform": "PS1",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T10:24:11.679Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5037999003052",
+              "boxName": "Spec Ops - Ranger Assault",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Loures Shopping"
+              ],
+              "score": 50,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5037999003052"
+            },
+            {
+              "boxId": "5026555055628",
+              "boxName": "Specs Ops The Line (S)",
+              "categoryName": "PC Jogos",
+              "sellPrice": 3.5,
+              "cashPrice": 0.5,
+              "exchangePrice": 1,
+              "availability": [],
+              "stores": [],
+              "score": 28.6,
+              "titleScore": 0.286,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5026555055628"
+            },
+            {
+              "boxId": "5021290034747",
+              "boxName": "Conflict: Denied Ops",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Oeiras Parque",
+                "Vila Nova de Gaia Republica",
+                "Coimbra",
+                "Vila Real Nosso",
+                "Madeira Shopping",
+                "Telheiras",
+                "Avenida Sao Joao Da Madeira"
+              ],
+              "score": 28.6,
+              "titleScore": 0.286,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5021290034747"
+            },
+            {
+              "boxId": "5026555408455",
+              "boxName": "Spec Ops: The Line",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 25,
+              "cashPrice": 11,
+              "exchangePrice": 14,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Algarve",
+                "Loures Shopping",
+                "Alegro Sintra"
+              ],
+              "score": 27.1,
+              "titleScore": 0.571,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5026555408455"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 4,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 4,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 12,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.92584
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 4,
+          "matchedCount": 4,
+          "usableCount": 0,
+          "fullMatchCoverage": true,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "PS1",
+              "queryTitle": "Spec Ops: Airborne Commando",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Spec Ops Airborne Commando",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation/spec-ops-airborne-commando",
+              "looseUsd": 4.54,
+              "cibUsd": 5.92,
+              "newUsd": 15,
+              "looseEur": 4.2,
+              "cibEur": 5.48,
+              "newEur": 13.89,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS1",
+              "queryTitle": "Spec Ops: Covert Assault",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Spec Ops Covert Assault",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation/spec-ops-covert-assault",
+              "looseUsd": 3.8,
+              "cibUsd": 4.42,
+              "newUsd": 11,
+              "looseEur": 3.52,
+              "cibEur": 4.09,
+              "newEur": 10.18,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS1",
+              "queryTitle": "Spec Ops: Ranger Elite",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Spec Ops Ranger Elite",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation/spec-ops-ranger-elite",
+              "looseUsd": 4.04,
+              "cibUsd": 6.25,
+              "newUsd": 27.75,
+              "looseEur": 3.74,
+              "cibEur": 5.79,
+              "newEur": 25.69,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS1",
+              "queryTitle": "Spec Ops: Stealth Patrol",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Spec Ops Stealth Patrol",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation/spec-ops-stealth-patrol",
+              "looseUsd": 3.21,
+              "cibUsd": 4.82,
+              "newUsd": 28.15,
+              "looseEur": 2.97,
+              "cibEur": 4.46,
+              "newEur": 26.06,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 4,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
+          "componentConditions": [
+            {
+              "query": "Spec Ops: Airborne Commando",
+              "platform": "PS1",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Spec Ops: Covert Assault",
+              "platform": "PS1",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Spec Ops: Ranger Elite",
+              "platform": "PS1",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Spec Ops: Stealth Patrol",
+              "platform": "PS1",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 4,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 2,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "PS1/PS2 priority contributes 2 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "PS1/PS2",
+          "inferredCondition": "Unknown",
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/4",
+          "cexIdentityMatchCoverage": "0/4",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/4",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
       "id": "11091995870",
       "url": "https://www.vinted.pt/items/11091995870-pack-mario-kart-wii-wheel-nintendo-wii",
       "title": "Pack Mario Kart Wii Wheel - Nintendo Wii",
@@ -58008,37 +59938,42 @@
           "platform": "Wii",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-05T09:23:31.678Z",
-          "confidence": "medium",
+          "fetchedAt": "2026-12-05T10:24:12.081Z",
+          "confidence": "high",
           "match": {
-            "boxId": "04549636MKNC",
-            "boxName": "Mario Kart Wii (Cardboard Sleeve)",
+            "boxId": "045496365165",
+            "boxName": "Mario Kart Wii + Volante",
             "categoryName": "Wii Jogos",
-            "sellPrice": 18,
-            "cashPrice": 6,
-            "exchangePrice": 8,
+            "sellPrice": 30,
+            "cashPrice": 10,
+            "exchangePrice": 14,
             "availability": [
               "Disponível em loja",
               "Disponível online"
             ],
             "stores": [
+              "Centro Vasco Da Gama",
+              "Porto Santa Catarina",
+              "Braga Avenida Central",
+              "Coimbra",
+              "Porto Alameda",
               "Alegro Sintra",
               "Almada Forum",
-              "Braga Parque",
-              "Centro Vasco Da Gama",
-              "Forum Algarve",
-              "Forum Castelo Branco",
+              "Forum Montijo",
               "Forum Viseu",
-              "Lisboa Chiado",
-              "Oeiras Parque",
-              "Porto Alameda",
+              "La Vie Funchal",
               "Rio Sul Shopping",
-              "Serra Shopping",
+              "Forum Castelo Branco",
+              "Maia Shopping",
+              "Torres Vedras Arena Shopping",
+              "Aqua Portimao Shopping Centre",
+              "Glicínias Plaza",
+              "Telheiras",
               "Ubbo",
-              "Vila Real Nosso"
+              "Parque Nascente"
             ],
-            "score": 111.7,
-            "titleScore": 0.667,
+            "score": 125,
+            "titleScore": 0.8,
             "platformMatch": true,
             "productKind": "game",
             "productKindMatch": true,
@@ -58079,10 +60014,81 @@
               },
               "hardwareModel": null
             },
-            "url": "https://pt.webuy.com/product-detail?id=04549636MKNC"
+            "url": "https://pt.webuy.com/product-detail?id=045496365165"
           },
           "baseline": null,
           "alternatives": [
+            {
+              "boxId": "04549636MKNC",
+              "boxName": "Mario Kart Wii (Cardboard Sleeve)",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 18,
+              "cashPrice": 6,
+              "exchangePrice": 8,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Castelo Branco",
+                "Oeiras Parque",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Serra Shopping",
+                "Vila Real Nosso",
+                "Porto Alameda",
+                "Alegro Sintra",
+                "Almada Forum",
+                "Forum Viseu",
+                "Ubbo",
+                "Lisboa Chiado",
+                "Rio Sul Shopping",
+                "Braga Parque"
+              ],
+              "score": 111.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=04549636MKNC"
+            },
             {
               "boxId": "045496367701",
               "boxName": "Mario Kart Wii (Solo Jogo, Normal DVD Case)",
@@ -58095,41 +60101,41 @@
                 "Disponível online"
               ],
               "stores": [
-                "Alegro Sintra",
-                "Almada Forum",
-                "Aqua Portimao Shopping Centre",
                 "Aveiro",
-                "Avenida Sao Joao Da Madeira",
-                "Barra Shopping",
-                "Barreiro B Planet",
+                "Porto Santa Catarina",
                 "Braga Avenida Central",
-                "Braga Parque",
-                "Centro Vasco Da Gama",
+                "Vila Nova de Gaia Republica",
                 "Coimbra",
-                "Estacao Viana",
-                "Forum Algarve",
+                "Glicínias Plaza",
+                "Avenida Sao Joao Da Madeira",
+                "Loures Shopping",
                 "Forum Castelo Branco",
+                "Maia Shopping",
+                "Braga Parque",
+                "Torres Vedras Arena Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Serra Shopping",
+                "Rio Sul Shopping",
+                "Telheiras",
                 "Forum Coimbra",
+                "Forum Algarve",
+                "Centro Vasco Da Gama",
+                "Barra Shopping",
+                "Oeiras Parque",
+                "Parque Nascente",
+                "Alegro Sintra",
+                "Vila Real Nosso",
+                "Porto Alameda",
+                "Estacao Viana",
+                "Olhao Algarve Outlet",
+                "LA Vie Guarda",
+                "Almada Forum",
                 "Forum Montijo",
                 "Forum Viseu",
-                "Glicínias Plaza",
-                "La Vie Funchal",
-                "LA Vie Guarda",
-                "Lisboa Chiado",
-                "Loures Shopping",
-                "Maia Shopping",
-                "Oeiras Parque",
-                "Olhao Algarve Outlet",
-                "Parque Nascente",
-                "Porto Alameda",
-                "Porto Santa Catarina",
-                "Rio Sul Shopping",
-                "Serra Shopping",
-                "Telheiras",
-                "Torres Vedras Arena Shopping",
                 "Ubbo",
-                "Vila Nova de Gaia Republica",
-                "Vila Real Nosso"
+                "La Vie Funchal",
+                "Lisboa Chiado",
+                "Barreiro B Planet"
               ],
               "score": 95,
               "titleScore": 0.5,
@@ -58176,104 +60182,25 @@
               "url": "https://pt.webuy.com/product-detail?id=045496367701"
             },
             {
-              "boxId": "45496901424",
-              "boxName": "Mario Power Tennis",
-              "categoryName": "Wii Jogos",
-              "sellPrice": 10,
+              "boxId": "617885007378",
+              "boxName": "Mario Kart 8 Racing Wheel",
+              "categoryName": "Wii-U Acessorios",
+              "sellPrice": 15,
               "cashPrice": 3,
-              "exchangePrice": 4,
+              "exchangePrice": 5,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Almada Forum",
-                "Aqua Portimao Shopping Centre",
-                "Barreiro B Planet",
-                "Centro Vasco Da Gama",
-                "Coimbra",
-                "Oeiras Parque",
-                "Olhao Algarve Outlet",
-                "Rio Sul Shopping",
-                "Vila Nova de Gaia Republica"
-              ],
-              "score": 70,
-              "titleScore": 0.4,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=45496901424"
-            },
-            {
-              "boxId": "45496902131",
-              "boxName": "Mario Sports Mix",
-              "categoryName": "Wii Jogos",
-              "sellPrice": 28,
-              "cashPrice": 9,
-              "exchangePrice": 13,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Alegro Sintra",
-                "Almada Forum",
-                "Aveiro",
-                "Barra Shopping",
-                "Braga Parque",
-                "Estacao Viana",
-                "Forum Montijo",
-                "Maia Shopping",
-                "Parque Nascente",
-                "Porto Alameda",
-                "Porto Santa Catarina",
-                "Rio Sul Shopping",
                 "Telheiras",
-                "Ubbo",
-                "Vila Nova de Gaia Republica"
+                "Torres Vedras Arena Shopping"
               ],
-              "score": 70,
-              "titleScore": 0.4,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
+              "score": 57.1,
+              "titleScore": 0.571,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -58311,54 +60238,48 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=45496902131"
+              "url": "https://pt.webuy.com/product-detail?id=617885007378"
             },
             {
-              "boxId": "045496900434",
-              "boxName": "Super Mario Galaxy",
-              "categoryName": "Wii Jogos",
-              "sellPrice": 22,
-              "cashPrice": 7,
-              "exchangePrice": 10,
+              "boxId": "45496333164",
+              "boxName": "Mario Kart 8",
+              "categoryName": "Wii-U Jogos",
+              "sellPrice": 12,
+              "cashPrice": 4,
+              "exchangePrice": 5,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
+                "Guimaraes Shopping",
                 "Alegro Sintra",
-                "Almada Forum",
-                "Aqua Portimao Shopping Centre",
-                "Aveiro",
-                "Avenida Sao Joao Da Madeira",
-                "Barra Shopping",
-                "Barreiro B Planet",
-                "Braga Avenida Central",
-                "Braga Parque",
-                "Centro Vasco Da Gama",
-                "Coimbra",
-                "Estacao Viana",
-                "Forum Algarve",
-                "Forum Castelo Branco",
-                "Forum Coimbra",
-                "Forum Madeira",
-                "Forum Viseu",
                 "LA Vie Guarda",
-                "Leiria Shopping",
+                "Olhao Algarve Outlet",
+                "Estacao Viana",
+                "Porto Alameda",
+                "Vila Real Nosso",
+                "Coimbra",
+                "Aveiro",
                 "Lisboa Almirante",
-                "Oeiras Parque",
-                "Parque Nascente",
-                "Porto Santa Catarina",
-                "Rio Sul Shopping",
-                "Serra Shopping",
-                "Telheiras",
-                "Torres Vedras Arena Shopping",
-                "Ubbo",
                 "Vila Nova de Gaia Republica",
-                "Vila Real Nosso"
+                "Braga Avenida Central",
+                "Forum Montijo",
+                "Almada Forum",
+                "Oeiras Parque",
+                "Barra Shopping",
+                "Forum Coimbra",
+                "Glicínias Plaza",
+                "Aqua Portimao Shopping Centre",
+                "Loures Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Rio Sul Shopping",
+                "Barreiro B Planet",
+                "Ubbo"
               ],
-              "score": 70,
-              "titleScore": 0.4,
-              "platformMatch": true,
+              "score": 40,
+              "titleScore": 0.8,
+              "platformMatch": false,
               "productKind": "game",
               "productKindMatch": true,
               "hardwareModelMatch": true,
@@ -58369,9 +60290,11 @@
               "unexpectedEditionTerms": [],
               "cameraVariantExact": true,
               "cameraVariantReason": null,
-              "numberingExact": true,
+              "numberingExact": false,
               "wantedNumbering": [],
-              "resultNumbering": [],
+              "resultNumbering": [
+                "8"
+              ],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -58398,7 +60321,7 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=045496900434"
+              "url": "https://pt.webuy.com/product-detail?id=45496333164"
             }
           ],
           "error": null,
@@ -58407,14 +60330,14 @@
       ],
       "cexTargetCount": 2,
       "cexMatchedCount": 2,
-      "cexSellTotal": 19.5,
-      "cexCashTotal": 6.2,
-      "cexVoucherTotal": 8.4,
-      "cexBaselineSellTotal": 19.5,
-      "cexDiscountPct": 7.7,
-      "cexBaselineDiscountPct": 7.7,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
+      "cexSellTotal": 31.5,
+      "cexCashTotal": 10.2,
+      "cexVoucherTotal": 14.4,
+      "cexBaselineSellTotal": 31.5,
+      "cexDiscountPct": 42.9,
+      "cexBaselineDiscountPct": 42.9,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
       "cexHttpAttempts": 1,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
@@ -58438,9 +60361,9 @@
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
           "targetCount": 2,
-          "matchedCount": 2,
+          "matchedCount": 1,
           "usableCount": 0,
-          "fullMatchCoverage": true,
+          "fullMatchCoverage": false,
           "fullPriceCoverage": false,
           "selectedCondition": "Unknown",
           "selectedReferenceEur": null,
@@ -58469,19 +60392,19 @@
             },
             {
               "platform": "Wii",
-              "queryTitle": "Mario Kart Wii",
-              "identitySource": "marketplace-query",
-              "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "Mario Kart Wii",
-              "localUrl": "https://www.pricecharting.com/game/pal-wii/mario-kart-wii",
-              "looseUsd": 13.16,
-              "cibUsd": 18.44,
-              "newUsd": 39.35,
-              "looseEur": 12.18,
-              "cibEur": 17.07,
-              "newEur": 36.43,
+              "queryTitle": "Mario Kart Wii + Volante",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
               "selectedCondition": "Unknown",
               "selectedLocalEur": null,
               "selectedCurrentEur": null,
@@ -58493,9 +60416,9 @@
           "sellTotal": null,
           "cashTotal": null,
           "voucherTotal": null,
-          "identitySellTotal": 19.5,
-          "identityCashTotal": 6.2,
-          "identityVoucherTotal": 8.4
+          "identitySellTotal": 31.5,
+          "identityCashTotal": 10.2,
+          "identityVoucherTotal": 14.4
         },
         "coverage": {
           "targetCount": 2,
@@ -58539,7 +60462,7 @@
             },
             {
               "query": "Mario Kart Wii",
-              "boxName": "Mario Kart Wii (Cardboard Sleeve)",
+              "boxName": "Mario Kart Wii + Volante",
               "condition": "Unknown",
               "variant": "standard",
               "reason": "optical-condition-unknown"
@@ -58660,48 +60583,63 @@
     },
     {
       "source": "vinted",
-      "id": "10997803088",
-      "url": "https://www.vinted.pt/items/10997803088-zelda-ii-the-adventure-of-link-nintendo-nes-pal-b-noe-solo-cartuccia",
-      "title": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
-      "description": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia - 🎮 Zelda II: The Adventure of Link per Nintendo Entertainment System NES - Edizione PAL-B NOE\nSolo cartuccia originale con custodia protettiva Nintendo.\n\n📦 Condizioni estetiche:\nCartuccia e custodia in ottime condizioni estetiche. Adesivo in ottime condizioni, con un piccolo difetto sul bordo superiore dove risulta leggermente rialzato, come visibile nelle foto.\n\n🧪 Testato con cura:\nProvato su console reale e perfettamente funzionante.\n\n🚚 Spedizione sicura: \nSpedizione rapida e accurata, con imballaggio protettivo.",
-      "platform": "NES",
-      "price": 39.9,
+      "id": "11025317168",
+      "url": "https://www.vinted.pt/items/11025317168",
+      "title": "The Legend of Zelda : Twilight Princess - Nintendo Wii",
+      "description": "",
+      "platform": "Wii",
+      "price": 25,
       "currency": "EUR",
       "isBundle": false,
       "sourceTriage": {
-        "category": "zelda-nes",
+        "category": "zelda-wii",
         "confidence": "high",
-        "score": 170,
+        "score": 122,
         "isBundle": false,
         "isConsoleLead": false,
         "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
+          "Wii is explicit in title"
         ],
         "warnings": []
       },
       "bundleParse": null,
-      "queueKey": "vinted:10997803088",
+      "queueKey": "vinted:11025317168",
       "availability": null,
       "lookups": [
         {
-          "query": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
-          "platform": "NES",
+          "query": "The Legend of Zelda : Twilight Princess - Nintendo Wii",
+          "platform": "Wii",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-05T09:23:33.526Z",
-          "confidence": "low",
+          "fetchedAt": "2026-12-05T10:24:08.822Z",
+          "confidence": "high",
           "match": {
-            "boxId": "045496630331B",
-            "boxName": "Zelda II: The Adventures of Link, Sem Manual, Caixa",
-            "categoryName": "NES Jogos",
-            "sellPrice": 95,
-            "cashPrice": 52,
-            "exchangePrice": 64,
-            "availability": [],
-            "stores": [],
-            "score": 80,
-            "titleScore": 0.5,
+            "boxId": "095496362430",
+            "boxName": "Legend Of Zelda: Twilight Princess",
+            "categoryName": "Wii Jogos",
+            "sellPrice": 30,
+            "cashPrice": 10,
+            "exchangePrice": 14,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Almada Forum",
+              "Aqua Portimao Shopping Centre",
+              "Braga Avenida Central",
+              "Braga Parque",
+              "Estacao Viana",
+              "Forum Algarve",
+              "Forum Montijo",
+              "Leiria Shopping",
+              "Olhao Algarve Outlet",
+              "Parque Nascente",
+              "Rio Sul Shopping",
+              "Vila Real Nosso"
+            ],
+            "score": 145,
+            "titleScore": 1,
             "platformMatch": true,
             "productKind": "game",
             "productKindMatch": true,
@@ -58714,12 +60652,8 @@
             "cameraVariantExact": true,
             "cameraVariantReason": null,
             "numberingExact": true,
-            "wantedNumbering": [
-              "ii"
-            ],
-            "resultNumbering": [
-              "ii"
-            ],
+            "wantedNumbering": [],
+            "resultNumbering": [],
             "variantSignals": {
               "version": 1,
               "edition": {
@@ -58739,26 +60673,37 @@
                 "premium": [],
                 "isStandard": true
               },
-              "packaging": "boxed-no-manual",
+              "packaging": "standard",
               "accessory": {
                 "camera": "unspecified",
                 "withoutGame": false
               },
               "hardwareModel": null
             },
-            "url": "https://pt.webuy.com/product-detail?id=045496630331B"
+            "url": "https://pt.webuy.com/product-detail?id=095496362430"
           },
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "045496630331AB",
-              "boxName": "Zelda II: The Adventures of Link, + Manual, Caixa",
-              "categoryName": "NES Jogos",
-              "sellPrice": 125,
-              "cashPrice": 78,
-              "exchangePrice": 91,
-              "availability": [],
-              "stores": [],
+              "boxId": "45496400699",
+              "boxName": "Legend of Zelda: Skyward Sword",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 30,
+              "cashPrice": 13,
+              "exchangePrice": 17,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum",
+                "Avenida Sao Joao Da Madeira",
+                "Centro Vasco Da Gama",
+                "Forum Coimbra",
+                "Leiria Shopping",
+                "Vila Nova de Gaia Republica",
+                "Vila Real Nosso"
+              ],
               "score": 80,
               "titleScore": 0.5,
               "platformMatch": true,
@@ -58773,69 +60718,8 @@
               "cameraVariantExact": true,
               "cameraVariantReason": null,
               "numberingExact": true,
-              "wantedNumbering": [
-                "ii"
-              ],
-              "resultNumbering": [
-                "ii"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496630331AB"
-            },
-            {
-              "boxId": "045496630331A",
-              "boxName": "Zelda II: The Adventures of Link, Perfeito",
-              "categoryName": "NES Jogos",
-              "sellPrice": 180,
-              "cashPrice": 113,
-              "exchangePrice": 131,
-              "availability": [],
-              "stores": [],
-              "score": 80,
-              "titleScore": 0.5,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "ii"
-              ],
-              "resultNumbering": [
-                "ii"
-              ],
+              "wantedNumbering": [],
+              "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -58862,24 +60746,30 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=045496630331A"
+              "url": "https://pt.webuy.com/product-detail?id=45496400699"
             },
             {
-              "boxId": "045496630331C",
-              "boxName": "Zelda II: The Adventures of Link, Sem Caixa",
-              "categoryName": "NES Jogos",
-              "sellPrice": 50,
-              "cashPrice": 27,
-              "exchangePrice": 34,
-              "availability": [],
-              "stores": [],
-              "score": 54.5,
-              "titleScore": 0.545,
+              "boxId": "5743211720026",
+              "boxName": "Legend of the Dragon",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Barreiro B Planet",
+                "Centro Vasco Da Gama"
+              ],
+              "score": 63.3,
+              "titleScore": 0.333,
               "platformMatch": true,
               "productKind": "game",
               "productKindMatch": true,
               "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
+              "mediumIdentityCoherent": true,
               "editionExact": true,
               "baselineOnly": false,
               "missingEditionTerms": [],
@@ -58887,12 +60777,8 @@
               "cameraVariantExact": true,
               "cameraVariantReason": null,
               "numberingExact": true,
-              "wantedNumbering": [
-                "ii"
-              ],
-              "resultNumbering": [
-                "ii"
-              ],
+              "wantedNumbering": [],
+              "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -58912,31 +60798,37 @@
                   "premium": [],
                   "isStandard": true
                 },
-                "packaging": "loose",
+                "packaging": "standard",
                 "accessory": {
                   "camera": "unspecified",
                   "withoutGame": false
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=045496630331C"
+              "url": "https://pt.webuy.com/product-detail?id=5743211720026"
             },
             {
-              "boxId": "SNINGBAG054C",
-              "boxName": "Legend Of Zelda II: The Adventure of Link, Sem Caixa",
-              "categoryName": "GBA Jogos",
-              "sellPrice": 32,
-              "cashPrice": 14,
-              "exchangePrice": 18,
-              "availability": [],
-              "stores": [],
-              "score": 36.7,
-              "titleScore": 0.667,
-              "platformMatch": false,
+              "boxId": "8717418238919",
+              "boxName": "Princess And The Frog",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 5,
+              "cashPrice": 1.7,
+              "exchangePrice": 2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Parque Nascente",
+                "Rio Sul Shopping"
+              ],
+              "score": 63.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
               "productKind": "game",
               "productKindMatch": true,
               "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
+              "mediumIdentityCoherent": true,
               "editionExact": true,
               "baselineOnly": false,
               "missingEditionTerms": [],
@@ -58944,12 +60836,8 @@
               "cameraVariantExact": true,
               "cameraVariantReason": null,
               "numberingExact": true,
-              "wantedNumbering": [
-                "ii"
-              ],
-              "resultNumbering": [
-                "ii"
-              ],
+              "wantedNumbering": [],
+              "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -58969,14 +60857,73 @@
                   "premium": [],
                   "isStandard": true
                 },
-                "packaging": "loose",
+                "packaging": "standard",
                 "accessory": {
                   "camera": "unspecified",
                   "withoutGame": false
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SNINGBAG054C"
+              "url": "https://pt.webuy.com/product-detail?id=8717418238919"
+            },
+            {
+              "boxId": "5030917050152",
+              "boxName": "Barbie Island Princess",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 10,
+              "cashPrice": 3,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Leiria Shopping",
+                "Vila Real Nosso"
+              ],
+              "score": 58.6,
+              "titleScore": 0.286,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030917050152"
             }
           ],
           "error": null,
@@ -58984,19 +60931,19 @@
         }
       ],
       "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 95,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": 58,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 30,
+      "cexCashTotal": 10,
+      "cexVoucherTotal": 14,
+      "cexBaselineSellTotal": 30,
+      "cexDiscountPct": 16.7,
+      "cexBaselineDiscountPct": 16.7,
       "valuationQueueAttempts": 0,
       "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": true,
+      "cexHttpAttempts": 0,
+      "pricechartingNeededForDealDetection": false,
       "valuation": {
-        "askPrice": 39.9,
+        "askPrice": 25,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -59004,7 +60951,7 @@
           "looseEur": null,
           "cibEur": null,
           "newEur": null,
-          "selectedCondition": "Loose",
+          "selectedCondition": "Unknown",
           "selectedReferenceEur": null,
           "localReferenceCount": 0,
           "remoteFallbackCount": 0,
@@ -59016,31 +60963,31 @@
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
           "targetCount": 1,
-          "matchedCount": 0,
+          "matchedCount": 1,
           "usableCount": 0,
-          "fullMatchCoverage": false,
+          "fullMatchCoverage": true,
           "fullPriceCoverage": false,
-          "selectedCondition": "Loose",
+          "selectedCondition": "Unknown",
           "selectedReferenceEur": null,
           "currentSelectedReferenceEur": null,
           "differencePct": null,
           "references": [
             {
-              "platform": "NES",
-              "queryTitle": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
+              "platform": "Wii",
+              "queryTitle": "Legend Of Zelda: Twilight Princess",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "medium",
+              "matchedBy": "token-boundary-equivalent",
+              "localTitle": "Zelda Twilight Princess",
+              "localUrl": "https://www.pricecharting.com/game/pal-wii/zelda-twilight-princess",
+              "looseUsd": 11.37,
+              "cibUsd": 15.34,
+              "newUsd": 35.29,
+              "looseEur": 10.53,
+              "cibEur": 14.2,
+              "newEur": 32.67,
+              "selectedCondition": "Unknown",
               "selectedLocalEur": null,
               "selectedCurrentEur": null,
               "selectedDifferencePct": null
@@ -59051,16 +60998,16 @@
           "sellTotal": null,
           "cashTotal": null,
           "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
+          "identitySellTotal": 30,
+          "identityCashTotal": 10,
+          "identityVoucherTotal": 14
         },
         "coverage": {
           "targetCount": 1,
-          "cexIdentityExactCount": 0,
+          "cexIdentityExactCount": 1,
           "cexExactCount": 0,
           "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
+          "cexConditionMismatchCount": 1,
           "cexAllHighConfidence": false,
           "pricechartingUsableCount": 0,
           "pricechartingFullCoverage": false,
@@ -59068,21 +61015,29 @@
           "pricechartingRemoteFallbackCount": 0
         },
         "safety": {
-          "mediaType": "cartridge",
-          "conditionVerificationRequired": false,
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
-              "platform": "NES",
+              "query": "The Legend of Zelda : Twilight Princess - Nintendo Wii",
+              "platform": "Wii",
               "condition": "Unknown",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "Loose"
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
             }
           ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
+          "cexConditionMismatchCount": 1,
+          "cexConditionMismatches": [
+            {
+              "query": "The Legend of Zelda : Twilight Princess - Nintendo Wii",
+              "boxName": "Legend Of Zelda: Twilight Princess",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            }
+          ],
+          "provisionalReferenceEur": 30,
+          "provisionalReferenceSource": "CeX sell identity-only; condition verification required"
         },
         "conservativeReferenceEur": null,
         "conservativeReferenceSource": null,
@@ -59127,26 +61082,27 @@
           "liquidity": 0,
           "condition": -3,
           "bundle": 0,
-          "targetPriority": 8,
+          "targetPriority": 6,
           "explicitFakeRisk": 0
         },
         "reasons": [
-          "Zelda NES priority contributes 8 points.",
+          "other Zelda priority contributes 6 points.",
           "Identification confidence: high.",
           "Identity confirmation: not-explicit."
         ],
         "warnings": [
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
           "Condition is inferred as Unknown and receives less trust.",
-          "Games-only buyer profile suppresses this ordinary mixed console bundle because the included games alone do not clear the normal deal threshold."
+          "1 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
         ],
         "buyerProfile": {
           "version": "games-only-v1",
-          "kind": "mixed-bundle",
+          "kind": "game",
           "specialHardware": false,
-          "allowAlert": false,
-          "reason": "mixed-console-bundle-games-insufficient",
-          "gamesOnlyClass": "Pass"
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
         },
         "signals": {
           "conservativeReferenceAvailable": false,
@@ -59156,12 +61112,12 @@
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
-          "targetPriority": "Zelda NES",
+          "targetPriority": "other Zelda",
           "inferredCondition": "Unknown",
-          "mediaType": "cartridge",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
           "blastEconomics": false,
           "strongEconomics": false,
           "blastMaxRatio": 0.25,
@@ -59169,8 +61125,8 @@
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
           "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
+          "cexIdentityMatchCoverage": "1/1",
+          "cexConditionMismatchCount": 1,
           "pricechartingCoverage": "0/1",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
@@ -59184,8 +61140,8 @@
           "foreignLanguageEdition": false,
           "tinyAbsoluteSpread": false,
           "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "mixed-bundle",
-          "buyerProfileAllowsAlert": false
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true
         }
       },
       "pricechartingDeferred": false,
@@ -59878,9 +61834,9 @@
       "cexBaselineSellTotal": 18,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 2,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
         "askPrice": 84,
@@ -60119,5 +62075,5 @@
     }
   ],
   "errors": [],
-  "generationId": "4e2d2a0c-62a5-4384-abec-272773e91db4"
+  "generationId": "7873a172-01c6-4de6-a8cb-cd36aa11f115"
 }

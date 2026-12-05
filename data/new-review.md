@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T09:22:36.899Z
+Generated: 2026-12-05T10:23:21.667Z
 Detail provider: direct-browser
-New candidates received: 100
+New candidates received: 193
 Carried from previous queue: 299
-Review queue considered: 399
-Uncached candidates before retention: 399
+Review queue considered: 492
+Uncached candidates before retention: 492
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 99 (0 stale + 99 over capacity)
+Evicted by queue retention: 192 (0 stale + 192 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia | 39.90 EUR | — | NES confirmed | Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia - 🎮 Zelda II: The Adventure of Link per Nintendo Entertainment System NES - Edizione PAL-B NOE Solo cartuccia originale con custo… | — | [Open on Vinted](https://www.vinted.pt/items/10997803088-zelda-ii-the-adventure-of-link-nintendo-nes-pal-b-noe-solo-cartuccia) |
+| Zelda NES | Jeu NES / Nintendo - The legend of the zelda | 40.00 EUR | — | NES confirmed | Jeu NES / Nintendo - The legend of the zelda - Jeu NES / Nintendo - The legend of the zelda. 🚨la cartouche a un défaut à l’arrière voir photos 🚨 mais elle fonctionne parfaitement 😉 | — | [Open on Vinted](https://www.vinted.pt/items/11013489541-jeu-nes-nintendo-the-legend-of-the-zelda) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu NES / Nintendo - The legend of the zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Classic NES Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -89,6 +88,7 @@ Terminal detail failures evicted: 0
 - Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Link Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II the adventure of Link – NES Pal Fra + protège-cartouche – testée — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -304,6 +304,9 @@ Terminal detail failures evicted: 0
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -316,12 +319,9 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda: Twillight Princess EN GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: Collector's Edition EN GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: The Wind Waker GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux game cube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Piedras Espirituales Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda A Link to the Past Four Swords GBA Multiidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - House de protection - Nintendo Switch - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Link’s Awakening DX – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
-- Juegos Zelda GBA — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GBA Zelda The Minish Cap — remains in bounded persistent queue; detail budget exhausted for this run
-- 🎮 boîte custom SFC Super Famicom – Zelda no Densetsu: Kamigami no Triforce (A Link to the Past) — remains in bounded persistent queue; detail budget exhausted for this run

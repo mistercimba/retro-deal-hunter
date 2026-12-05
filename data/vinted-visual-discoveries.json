@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T09:23:31.496Z",
-    "sourceReviewGeneratedAt": "2026-12-05T09:22:36.899Z",
-    "sourceCandidatesGeneratedAt": "2026-12-05T09:21:29.128Z",
+    "generatedAt": "2026-12-05T10:24:08.640Z",
+    "sourceReviewGeneratedAt": "2026-12-05T10:23:21.667Z",
+    "sourceCandidatesGeneratedAt": "2026-12-05T10:21:34.834Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 76,
-    "visualInputCount": 77,
+    "freshCandidateInputCount": 129,
+    "visualInputCount": 130,
     "enabled": true,
-    "eligibleCount": 77,
+    "eligibleCount": 130,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 6,
-      "ps1-ps2": 58,
-      "bundle": 4,
-      "other": 7
+      "zelda-nes": 2,
+      "zelda-other": 3,
+      "gamecube": 14,
+      "ps1-ps2": 73,
+      "bundle": 8,
+      "other": 30
     },
     "selectedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 2,
+      "gamecube": 2,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 5,
-      "ps1-ps2": 56,
-      "bundle": 3,
-      "other": 7
+      "zelda-nes": 1,
+      "zelda-other": 2,
+      "gamecube": 12,
+      "ps1-ps2": 72,
+      "bundle": 7,
+      "other": 30
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 71,
+    "deferredByBudget": 124,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,18 +55,18 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.7-flash",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 0,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "activeModel": "gemini-3.5-flash-lite",
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 1,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": false,
-      "fallbackActivations": 0,
-      "primaryCircuitBreakerOpen": false,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
@@ -76,71 +76,180 @@
       "listingTimeouts": 0
     },
     "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11092081164",
-      "title": "🎮 boîte custom SFC Super Famicom – Zelda no Densetsu: Kamigami no Triforce (A Link to the Past)",
-      "price": "15.00",
+      "listingId": "11013489541",
+      "title": "Jeu NES / Nintendo - The legend of the zelda",
+      "price": "40.00",
       "currency": "EUR",
-      "platform": "Zelda platform unconfirmed",
-      "url": "https://www.vinted.pt/items/11092081164-boite-custom-sfc-super-famicom-zelda-no-densetsu-kamigami-no-triforce-a-link-to-the-past",
-      "components": [],
-      "risks": [
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11013489541-jeu-nes-nintendo-the-legend-of-the-zelda",
+      "components": [
         {
-          "type": "packaging-only",
-          "label": "Zelda no Densetsu: Kamigami no Triforce box and tray",
-          "platform": "Super Famicom",
+          "label": "The Legend of Zelda",
+          "type": "game",
+          "platform": "NES",
           "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": false,
-          "packagingOnly": true
-        },
-        {
-          "type": "repro-risk",
-          "label": "Reproduction / custom box",
-          "platform": "Super Famicom",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": false,
-          "packagingOnly": false
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
         }
       ],
-      "blockingAutomatedValuation": true,
+      "risks": [],
+      "blockingAutomatedValuation": false,
       "visualBundleValuable": false,
-      "visualBundleParse": null,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 40,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 40,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.025
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 40,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7445350c4cf7311bef07fd73770697bba8cd6c3ea18e960a8b5d6468b6b80402"
+      "visualInputFingerprint": "a31d3e8a064a1af99775c66bbad4d22d4d1b4877134a51aa7f11e054d86ed632"
     },
     {
       "source": "vinted",
-      "listingId": "11091995870",
-      "title": "Pack Mario Kart Wii Wheel - Nintendo Wii",
-      "price": "18.00",
+      "listingId": "11025317168",
+      "title": "The Legend of Zelda : Twilight Princess - Nintendo Wii",
+      "price": "25.00",
       "currency": "EUR",
       "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11091995870-pack-mario-kart-wii-wheel-nintendo-wii",
+      "url": "https://www.vinted.pt/items/11025317168",
       "components": [
         {
-          "label": "Wii Wheel",
-          "type": "accessory",
+          "label": "The Legend of Zelda: Twilight Princess",
+          "type": "game",
           "platform": "Wii",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda: Twilight Princess",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 25,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 25,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.04
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "a1905f61e064b4ec530a01df23b4887f43b46809e5caaa3bddb8949d526e7856"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11092821770",
+      "title": "Spec Ops : lot de 4 épisodes - Jeux Sony PlayStation 1",
+      "price": "12.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11092821770-spec-ops-lot-de-4-episodes-jeux-sony-playstation-1",
+      "components": [
+        {
+          "label": "Spec Ops: Airborne Commando",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -148,12 +257,36 @@
           ]
         },
         {
-          "label": "Mario Kart Wii",
+          "label": "Spec Ops: Covert Assault",
           "type": "game",
-          "platform": "Wii",
+          "platform": "PlayStation",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.98,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Spec Ops: Ranger Elite",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Spec Ops: Stealth Patrol",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -166,8 +299,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Wii Wheel",
-            "platform": "Wii",
+            "title": "Spec Ops: Airborne Commando",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -180,139 +313,62 @@
             ]
           },
           {
-            "title": "Mario Kart Wii",
-            "platform": "Wii",
+            "title": "Spec Ops: Covert Assault",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 18,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 9,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1111
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 18,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "d09e63a61e3d5c7a03fb3a559a0be1a5d68499b551c538829c9956dfc8fd6b96"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11092201455",
-      "title": "Console Game Cube et Jeu Dragon Ball.",
-      "price": "84.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11092201455-console-game-cube-et-jeu-dragon-ball",
-      "components": [
-        {
-          "label": "Nintendo GameCube Console (Black)",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dragon Ball Z: Budokai 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Console (Black)",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Dragon Ball Z: Budokai 2",
-            "platform": "GameCube",
+            "title": "Spec Ops: Ranger Elite",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Spec Ops: Stealth Patrol",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 84,
+        "effectiveListingPrice": 12,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 42,
+          "bundleUnitPrice": 3,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0238
+          "identifiedValueDensity": 0.3333
         },
         "evidence": {
           "positive": {
@@ -321,20 +377,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 84,
+            "listingWideAskingPrice": 12,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "c3e7a70d6b6f6daf59c2c5c89ada5f5b1b3ce603908b698f475ed4b6f6b20d40"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "0bdf93ec1821e814c26eeab11592522564d3540cf0d4de1b933ca8886370c86f"
     }
   ]
 }
