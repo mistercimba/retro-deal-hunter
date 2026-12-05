@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T07:23:18.275Z
+Generated: 2026-12-05T08:22:53.202Z
 Detail provider: direct-browser
-New candidates received: 245
+New candidates received: 70
 Carried from previous queue: 299
-Review queue considered: 544
-Uncached candidates before retention: 541
+Review queue considered: 369
+Uncached candidates before retention: 369
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 241 (0 stale + 241 over capacity)
+Evicted by queue retention: 69 (0 stale + 69 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Lot jeux GameCube : Zelda the Windwaker édition limitée+ Pokémon Colosseum | 115.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux GameCube : Zelda the Windwaker édition limitée+ Pokémon Colosseum - Lot de 2 jeux incontournables pour GameCube : - The legend of Zelda the Windwaker, édition limitée ( boîte dorée avec jeu … | — | [Open on Vinted](https://www.vinted.pt/items/10417413891-lot-jeux-gamecube-zelda-the-windwaker-edition-limitee-pokemon-colosseum) |
+| Zelda NES | The Legend of Zelda Nes Classic | 38.00 EUR | — | NES confirmed | The Legend of Zelda Nes Classic - The Legend of Zelda NES CLASSIC para gameboy. | — | [Open on Vinted](https://www.vinted.pt/items/10571335889-the-legend-of-zelda-nes-classic) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Nes Classic — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES / Nintendo - The legend of the zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Classic NES Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -316,6 +315,7 @@ Terminal detail failures evicted: 0
 - Pack Nintendo game cube + Mario kart sans boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: Twillight Princess EN GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: Collector's Edition EN GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda: The Wind Waker GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - Piedras Espirituales Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda A Link to the Past Four Swords GBA Multiidioma — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,9 +325,3 @@ Terminal detail failures evicted: 0
 - Juegos Zelda GBA — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GBA Zelda The Minish Cap — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube + 48 games — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lote jogos PC — Explicit unsupported platform in title
-- Gamepad Nintendo wii u — Obvious non-game/accessory/packaging listing
-- Custodia di ricambio Sega Dreamcast autentica top shell PAL — Obvious non-game/accessory/packaging listing

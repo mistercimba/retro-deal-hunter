@@ -1,8 +1,8 @@
 # Retro deal shortlist
 
-Generated: 2026-12-05T07:24:03.061Z
-Source valuation: 2026-12-05T07:24:02.413Z
-Opportunities: 10/89 evaluated
+Generated: 2026-12-05T08:25:26.145Z
+Source valuation: 2026-12-05T08:25:25.479Z
+Opportunities: 10/90 evaluated
 Globally notifiable this run: 0
 
 > Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
@@ -18,4 +18,4 @@ Globally notifiable this run: 0
 | 🔥 Strong Deal | 77 | no material delta | vinted | Lot Jeux DS 3ds | 10,00 € | Unknown | Loose — | 37,00 € | 12,00 € | 37,00 € (CeX sell) | 27.0% / 27,00 € | [Open listing](https://www.vinted.pt/items/10556364592-lot-jeux-ds-3ds) |
 | 🔥 Strong Deal | 66 | no material delta | olx | 4 jogos Nintendo Ds | 20,00 € | Unknown | Loose — | 62,00 € | 21,00 € | 62,00 € (CeX sell) | 32.3% / 42,00 € | [Open listing](https://www.olx.pt/d/anuncio/4-jogos-nintendo-ds-IDBOmJy.html) |
 | 🔥 Strong Deal | 66 | no material delta | olx | 4 jogos nintendo switch | 25,00 € | Unknown | Loose — | 72,00 € | 28,00 € | 72,00 € (CeX sell) | 34.7% / 47,00 € | [Open listing](https://www.olx.pt/d/anuncio/4-jogos-nintendo-switch-IDJHRzg.html) |
-| 👀 Watch | 52 | no material delta | olx | Nintendo DS/3DS - 2 jogos | 13,00 € | Unknown | Loose — | 30,00 € | 10,00 € | 30,00 € (CeX sell) | 43.3% / 17,00 € | [Open listing](https://www.olx.pt/d/anuncio/nintendo-ds-3ds-2-jogos-IDFLbdF.html) |
+| 🔥 Strong Deal | 61 | no material delta | vinted | The Legend of Zelda Nes Classic | 38,00 € | Unknown | Loose — | 70,00 € | 38,00 € | 70,00 € (CeX sell) | 54.3% / 32,00 € | [Open listing](https://www.vinted.pt/items/10571335889-the-legend-of-zelda-nes-classic) |

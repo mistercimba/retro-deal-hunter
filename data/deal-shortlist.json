@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T07:24:03.061Z",
-    "sourceGeneratedAt": "2026-12-05T07:24:02.413Z",
+    "generatedAt": "2026-12-05T08:25:26.145Z",
+    "sourceGeneratedAt": "2026-12-05T08:25:25.479Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 89,
+    "evaluatedCount": 90,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "47493550107",
+      "runId": "47498590598",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -33,8 +33,8 @@
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 0,
-      "matchedTargetCount": 0
+      "matchedItemCount": 1,
+      "matchedTargetCount": 1
     }
   },
   "items": [
@@ -480,51 +480,109 @@
       }
     },
     {
-      "source": "olx",
-      "id": "IDFLbdF",
-      "url": "https://www.olx.pt/d/anuncio/nintendo-ds-3ds-2-jogos-IDFLbdF.html",
-      "title": "Nintendo DS/3DS - 2 jogos",
-      "platform": "3DS",
-      "askPrice": 13,
+      "source": "vinted",
+      "id": "10571335889",
+      "url": "https://www.vinted.pt/items/10571335889-the-legend-of-zelda-nes-classic",
+      "title": "The Legend of Zelda Nes Classic",
+      "platform": "NES",
+      "askPrice": 38,
       "condition": "Unknown",
       "pricecharting": {
         "selectedCondition": "Loose",
         "selectedReferenceEur": null
       },
       "cex": {
-        "sellEur": 30,
-        "cashEur": 10,
-        "voucherEur": 13
+        "sellEur": 70,
+        "cashEur": 38,
+        "voucherEur": 47
       },
-      "conservativeReferenceEur": 30,
+      "conservativeReferenceEur": 70,
       "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.4333,
-      "absoluteSpreadEur": 17,
-      "score": 52,
-      "class": "👀 Watch",
+      "askReferenceRatio": 0.5429,
+      "absoluteSpreadEur": 32,
+      "score": 61,
+      "class": "🔥 Strong Deal",
       "reasons": [
-        "Ask is 43.3% of the conservative reference (17.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: medium.",
-        "Identity confirmation: confirmed via triage+high-cex."
+        "Ask is 54.3% of the conservative reference (32.00 EUR spread).",
+        "Zelda NES priority contributes 8 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
       ],
       "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+        "Condition is inferred as Unknown and receives less trust."
       ],
       "notification": {
         "shouldNotify": false,
-        "key": "olx:IDFLbdF",
+        "key": "vinted:10571335889",
         "deltas": [],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
-        "notifiedAt": "2026-09-14T19:42:17.594Z",
+        "notifiedAt": "2026-10-28T19:21:29.736Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
           "kind": "game",
           "specialHardware": false
         }
+      },
+      "huntTarget": {
+        "version": 1,
+        "mode": "shadow",
+        "primary": {
+          "targetId": "nes:the-legend-of-zelda",
+          "priority": "P1",
+          "state": "active",
+          "targetType": "game",
+          "rolloutPhase": "A",
+          "matchingMode": "automatic",
+          "matchConfidence": "medium",
+          "matchReasons": [
+            "platform-compatible",
+            "title-phrase",
+            "region-unverified"
+          ],
+          "matchedName": "The Legend of Zelda",
+          "region": "PAL",
+          "fulfillment": null,
+          "conditions": [
+            {
+              "label": "Loose",
+              "maxPayEur": 50,
+              "dealTargetEur": 40,
+              "basis": "PAL loose",
+              "confidence": null
+            }
+          ]
+        },
+        "matches": [
+          {
+            "targetId": "nes:the-legend-of-zelda",
+            "priority": "P1",
+            "state": "active",
+            "targetType": "game",
+            "rolloutPhase": "A",
+            "matchingMode": "automatic",
+            "matchConfidence": "medium",
+            "matchReasons": [
+              "platform-compatible",
+              "title-phrase",
+              "region-unverified"
+            ],
+            "matchedName": "The Legend of Zelda",
+            "region": "PAL",
+            "fulfillment": null,
+            "conditions": [
+              {
+                "label": "Loose",
+                "maxPayEur": 50,
+                "dealTargetEur": 40,
+                "basis": "PAL loose",
+                "confidence": null
+              }
+            ]
+          }
+        ]
       }
     }
   ]
