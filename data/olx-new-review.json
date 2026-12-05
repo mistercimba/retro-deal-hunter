@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T23:24:20.892Z",
+    "generatedAt": "2026-12-05T02:23:59.258Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83167,
-      "rotationOffset": 13,
+      "rotationSlot": 83168,
+      "rotationOffset": 32,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 226,
+    "feedbackSuppressedCount": 215,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 82,
-      "terminal-card:unsupported-platform": 131,
+      "terminal-card:standalone-accessory": 88,
+      "terminal-card:unsupported-platform": 120,
       "terminal-card:wanted-only": 3,
-      "terminal-card:per-item-catalogue": 10
+      "terminal-card:per-item-catalogue": 4
     },
-    "directLinksFound": 1549,
-    "candidates": 1,
-    "eligible": 106,
-    "newCandidates": 1,
+    "directLinksFound": 1484,
+    "candidates": 0,
+    "eligible": 94,
+    "newCandidates": 0,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18508,
-    "reviewQueueRemaining": 18508,
+    "detailDeferred": 18521,
+    "reviewQueueRemaining": 18521,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -75,7 +75,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -108,7 +108,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 76,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -119,7 +119,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -130,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -173,7 +173,7 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 69,
+          "uniqueIds": 65,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -257,85 +257,8 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "consola sega",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 42,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
+          "label": "GBC",
+          "query": "jogos game boy color",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -345,19 +268,19 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos master system",
+          "label": "GBA",
+          "query": "jogos gameboy advance",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 27,
-          "seenStreak": 1,
+          "uniqueIds": 40,
+          "seenStreak": 2,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos mega cd",
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -367,74 +290,30 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos sega saturn",
+          "label": "DS",
+          "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 44,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos dreamcast",
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 44,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos ps1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos playstation 1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "NES",
-          "query": "jogos nes",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "SNES",
-          "query": "jogos snes",
+          "label": "Wii",
+          "query": "jogos nintendo wii",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -444,22 +323,143 @@
           "truncated": true
         },
         {
-          "label": "N64",
-          "query": "jogos nintendo 64",
+          "label": "Wii U",
+          "query": "jogos wii u",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 49,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 86,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 86,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "super nintendo consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 81,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,20 +469,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 118,
+      "queuedForVisual": 113,
       "attemptedListings": 6,
-      "completedThisRun": 71,
-      "cacheHitsThisRun": 65,
+      "completedThisRun": 75,
+      "cacheHitsThisRun": 69,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 46,
-      "noImagesThisRun": 1,
+      "deferredThisRun": 38,
+      "noImagesThisRun": 0,
       "imagesSelected": 27,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 49993,
+      "elapsedMs": 53702,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -500,258 +500,22 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 190,
-        "deferred": 46,
-        "no-images": 1
+        "completed": 191,
+        "deferred": 38
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "reviewCount": 0,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
-  "items": [
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKtlm",
-      "url": "https://www.olx.pt/d/anuncio/playstation-1-jogos-todos-com-manuais-IDJKtlm.html",
-      "title": "PlayStation 1 Jogos todos com manuais.",
-      "description": "PlayStation 1 Jogos todos com manuais vários valores.",
-      "price": 20,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/aehm8va9rn2d2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/aehm8va9rn2d2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/aehm8va9rn2d2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-04T23:30:33.828Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "PlayStation 1 Jogos todos com manuais.",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": 20,
-        "currency": "EUR",
-        "description": "PlayStation 1 Jogos todos com manuais vários valores.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/aehm8va9rn2d2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/aehm8va9rn2d2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 1,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Final Fantasy VII",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tenchu 2",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Porsche Challenge",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tomb Raider III",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA: Road to World Cup 98",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "UEFA Challenge",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "PlayStation 1 Jogos todos com manuais.",
-          "advertisedPlatform": "PS1",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS1",
-      "identifiedTarget": "PS1",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "playstation 1 consola jogos",
-          "overlapTerms": [
-            "playstation"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "PS1",
-          "query": "jogos playstation 1",
-          "overlapTerms": [
-            "playstation"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 75,
-      "effectivePrice": 20,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 20,
-        "effectivePrice": 20,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "playstation 1 consola jogos"
-        },
-        {
-          "label": "PS1",
-          "query": "jogos playstation 1"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 20,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 20,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-04T23:24:20.892Z",
-        "detailSelectedAt": "2026-12-04T23:29:32.227Z",
-        "detailFetchedAt": "2026-12-04T23:30:33.828Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    }
-  ],
-  "generationId": "0cea69c3-df77-4733-ada1-8811c4e00328"
+  "items": [],
+  "generationId": "cbb2e338-3017-485c-a906-641609591af5"
 }
