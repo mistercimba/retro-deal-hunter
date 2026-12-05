@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T16:25:41.826Z",
-    "sourceReviewGeneratedAt": "2026-12-05T16:25:02.781Z",
-    "sourceCandidatesGeneratedAt": "2026-12-05T16:23:45.211Z",
+    "generatedAt": "2026-12-05T17:23:41.368Z",
+    "sourceReviewGeneratedAt": "2026-12-05T17:22:59.886Z",
+    "sourceCandidatesGeneratedAt": "2026-12-05T17:21:33.341Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 98,
-    "visualInputCount": 99,
+    "freshCandidateInputCount": 85,
+    "visualInputCount": 86,
     "enabled": true,
-    "eligibleCount": 99,
+    "eligibleCount": 86,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 3,
+      "zelda-nes": 2,
+      "zelda-other": 1,
       "gamecube": 1,
-      "ps1-ps2": 81,
-      "bundle": 10,
+      "ps1-ps2": 73,
+      "bundle": 6,
       "other": 3
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 2,
       "zelda-other": 1,
       "gamecube": 1,
-      "ps1-ps2": 2,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 79,
-      "bundle": 9,
+      "ps1-ps2": 72,
+      "bundle": 5,
       "other": 3
     },
-    "completedCount": 3,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 93,
+    "deferredByBudget": 80,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 3,
-      "transientRetries": 3,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,56 +75,465 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11088739473",
-      "title": "Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH",
-      "price": "24.00",
+      "listingId": "10566101247",
+      "title": "Zelda 2 nes",
+      "price": "40.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/11088739473-reproduction-cartes-et-strategies-zelda-nintendo-nes-fah",
-      "components": [],
-      "risks": [
+      "url": "https://www.vinted.pt/items/10566101247-zelda-2-nes",
+      "components": [
         {
-          "type": "repro-risk",
-          "label": "Reproduction Strategy Guide",
-          "platform": null,
+          "label": "Zelda II: The Adventure of Link",
+          "type": "game",
+          "platform": "NES",
           "edition": null,
-          "region": null,
+          "region": "FAH",
           "confidence": 0.99,
           "sourceImageIndex": 1,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": false,
-          "packagingOnly": false
+          "sourceImageIndexes": [
+            1,
+            2,
+            3
+          ]
         }
       ],
-      "blockingAutomatedValuation": true,
+      "risks": [],
+      "blockingAutomatedValuation": false,
       "visualBundleValuable": false,
-      "visualBundleParse": null,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Zelda II: The Adventure of Link",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "newline",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 40,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 40,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.025
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 40,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c2c619e95ef439cac01f73a6af58cb51e6c282ae3093d1e0c9ad3525f7d73c75"
+      "visualInputFingerprint": "8b5bf4093f109cb2e73787c897d226087aef0cdf124a688012d2b70e2be12e82"
     },
     {
       "source": "vinted",
-      "listingId": "11097093631",
-      "title": "Zelda twilight Princess HD WII U",
-      "price": "60.00",
+      "listingId": "11098330405",
+      "title": "Jeu console NES Zelda 2 adventure of link",
+      "price": "35.00",
       "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11097093631-zelda-twilight-princess-hd-wii-u",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11098330405-jeu-console-nes-zelda-2-adventure-of-link",
       "components": [
         {
-          "label": "The Legend of Zelda: Twilight Princess HD",
+          "label": "Zelda II: The Adventure of Link",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Zelda II: The Adventure of Link",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 35,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 35,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0286
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 35,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "7da4d7d4df7a4841a517f27e335651a07e4f795e4dcb5c29c3bea467992564f2"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11098058795",
+      "title": "Lot Pièces manettes playStation / DualShock – Pour Réparation Ou bricolage",
+      "price": "10.76",
+      "currency": "EUR",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11098058795-lot-pieces-manettes-playstation-dualshock-pour-reparation-ou-bricolage",
+      "components": [
+        {
+          "label": "PlayStation Controller Parts Lot",
+          "type": "accessory",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation Controller Parts Lot",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 10.76,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10.76,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0929
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 10.76,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b0b3d614c3f510eb5f71ea6b8aaa8941e41fa5aca3fe9b281d80a1dcc6b6dd26"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11097987880",
+      "title": "Lot 6 Jeux Xbox 360 + PS2 FIFA 13 COD MW3 PES 2009 PES 6 FIFA 07 Lapins Cretins",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11097987880-lot-6-jeux-xbox-360-ps2-fifa-13-cod-mw3-pes-2009-pes-6-fifa-07-lapins-cretins",
+      "components": [
+        {
+          "label": "Call of Duty: Modern Warfare 3",
+          "type": "game",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 07",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 13",
+          "type": "game",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Lapins Crétins Partent en Live",
+          "type": "game",
+          "platform": "Xbox 360",
+          "edition": "Kinect Classics",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PES 2009: Pro Evolution Soccer",
+          "type": "game",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PES 6: Pro Evolution Soccer",
+          "type": "game",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Call of Duty: Modern Warfare 3",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA 07",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA 13",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Lapins Crétins Partent en Live",
+            "platform": null,
+            "edition": "Kinect Classics",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PES 2009: Pro Evolution Soccer",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PES 6: Pro Evolution Soccer",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 6,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
+        "signals": {
+          "totalUnits": 6,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 2.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.4
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "d821822ce2ff5318ba676a4a14afee6009938dc69370127d2a9292b565b21bb4"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11097998325",
+      "title": "Zelda windwaker Wii u",
+      "price": "44.99",
+      "currency": "EUR",
+      "platform": "Wii U",
+      "url": "https://www.vinted.pt/items/11097998325-zelda-windwaker-wii-u",
+      "components": [
+        {
+          "label": "The Legend of Zelda: The Wind Waker HD",
           "type": "game",
           "platform": "Wii U",
-          "edition": null,
+          "edition": "Nintendo Selects",
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -139,8 +548,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: Twilight Princess HD",
+            "title": "The Legend of Zelda: The Wind Waker HD",
             "platform": "Wii U",
+            "edition": "Nintendo Selects",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -164,13 +574,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 60,
+        "effectiveListingPrice": 44.99,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 60,
+          "bundleUnitPrice": 44.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0167
+          "identifiedValueDensity": 0.0222
         },
         "evidence": {
           "positive": {
@@ -179,7 +589,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
+            "listingWideAskingPrice": 44.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -187,23 +597,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "909bcfe1bfdd4355ac162d5dd2a48f2493d64a279a000f94fee0dfdbbf86a3c5"
+      "visualInputFingerprint": "68ed22ac5b8a53c004dc03e1023b13e2009546b214300fbeccf78d7ef9394a4e"
     },
     {
       "source": "vinted",
-      "listingId": "11097279605",
-      "title": "Nintendo game cube OOL-001",
-      "price": "50.00",
+      "listingId": "11098588669",
+      "title": "Call of duty 2 Gamecube",
+      "price": "7.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11097279605-nintendo-game-cube-ool-001",
+      "url": "https://www.vinted.pt/items/11098588669-call-of-duty-2-gamecube",
       "components": [
         {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
+          "label": "Call of Duty 2: Big Red One",
+          "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -217,7 +627,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Console",
+            "title": "Call of Duty 2: Big Red One",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -242,13 +652,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 7,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 50,
+          "bundleUnitPrice": 7,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
+          "identifiedValueDensity": 0.1429
         },
         "evidence": {
           "positive": {
@@ -257,20 +667,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 7,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "b56dd2ac88f11895d19c1fef7d1213c1babf35c30e61081541c247edeaa9c690"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b4ad3db589ab37c0e6530a2889fb6dd8915539543173144d15922866caf6adbe"
     }
   ]
 }

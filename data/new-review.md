@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T16:25:02.781Z
+Generated: 2026-12-05T17:22:59.886Z
 Detail provider: direct-browser
-New candidates received: 119
+New candidates received: 109
 Carried from previous queue: 299
-Review queue considered: 418
-Uncached candidates before retention: 416
+Review queue considered: 408
+Uncached candidates before retention: 406
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 116 (0 stale + 116 over capacity)
+Evicted by queue retention: 106 (0 stale + 106 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,12 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH | 24.00 EUR | — | NES confirmed | Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH - Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH Reproduction du document Cartes et stratégies Zelda Nintendo Nes présent dans le je… | — | [Open on Vinted](https://www.vinted.pt/items/11088739473-reproduction-cartes-et-strategies-zelda-nintendo-nes-fah) |
+| Zelda NES | Zelda 2 nes | 40.00 EUR | — | NES confirmed | Zelda 2 nes - Je véds ce jeu zelda 2 sur nintendo nes. Pile de sauvegarde ok. Fonctionne parfaitement. Vous achetez ce que vous voyez Pas de vinted go merci | — | [Open on Vinted](https://www.vinted.pt/items/10566101247-zelda-2-nes) |
 
 ## Deferred
 
+- Jeu console NES Zelda 2 adventure of link — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,5 +328,5 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Lot 3 manettes + Adaptateur Multiplayers — Obvious non-game/accessory/packaging listing
-- Chargeur officiel 3ds neuf enboite new 2ds xl xl — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes Sony PlayStation 2 PS2 DualShock 2 – Originales – Rétrogaming — Obvious non-game/accessory/packaging listing
+- Gamepad Nintendo Wii U con soportes — Obvious non-game/accessory/packaging listing
