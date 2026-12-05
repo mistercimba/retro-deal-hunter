@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T22:22:54.046Z
+Generated: 2026-12-05T23:22:33.140Z
 Detail provider: direct-browser
-New candidates received: 88
+New candidates received: 84
 Carried from previous queue: 299
-Review queue considered: 387
-Uncached candidates before retention: 386
+Review queue considered: 383
+Uncached candidates before retention: 383
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 86 (0 stale + 86 over capacity)
+Evicted by queue retention: 83 (0 stale + 83 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -29,7 +29,6 @@ No queued candidates have item details available yet.
 - Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda orcarina of Time sur nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Game boy advancesp console caricatore zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot zelda skywardsword wii — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II : The Adventure of Link Nintendo NES – cartouche dorée + fourreau (PAL FRA) — remains in bounded persistent queue; detail budget exhausted for this run
 - Vend jeu Zelda II The Adventure of Link, cartouche loose NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +322,8 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Seasons Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux WIIU zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux WIIU zelda — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- 🇫🇷 Zelda fr super nes — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Lot de 4 manettes officielle ps2 HS — Obvious non-game/accessory/packaging listing
+- Game boy advancesp console caricatore zelda — Vinted public item returned HTTP 404; removed from persistent queue
