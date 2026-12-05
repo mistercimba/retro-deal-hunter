@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T13:22:33.172Z
+Generated: 2026-12-05T14:23:19.312Z
 Detail provider: direct-browser
-New candidates received: 116
+New candidates received: 147
 Carried from previous queue: 299
-Review queue considered: 415
-Uncached candidates before retention: 413
+Review queue considered: 446
+Uncached candidates before retention: 444
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 113 (0 stale + 113 over capacity)
+Evicted by queue retention: 144 (0 stale + 144 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées ici. Une cartouche assez rare. Cette compilation Zelda est la plus complète jamais proposée sur GBA — des classiques NES aux ex… | — | [Open on Vinted](https://www.vinted.pt/items/11086227561-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda NES | Zelda 2 the adventure of Link Nintendo nes | 40.00 EUR | — | NES confirmed | Zelda 2 the adventure of Link Nintendo nes - Jeu pour console Nintendo NES Zelda II The adventure of Link Quelques traces sur l'étiquette sinon bon état | — | [Open on Vinted](https://www.vinted.pt/items/10724028977-zelda-2-the-adventure-of-link-nintendo-nes) |
 
 ## Deferred
 
 - Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 the adventure of Link Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
@@ -131,6 +130,8 @@ Terminal detail failures evicted: 0
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 Jeux Game Boy Advance - Metroid Fusion + Zelda four swords link to the past en boite version fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Consola Game Boy Advance SP edición Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link – Nintendo NES – Version Française PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,9 +325,8 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda A Link to the Past Four Swords GBA Multiidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - House de protection - Nintendo Switch - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda phantom hourglass nontendo ds version USA — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeu ps2 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Chargeur secteur pour gamepad Nintendo wii u — Obvious non-game/accessory/packaging listing
-- Gamepad WIIU — Obvious non-game/accessory/packaging listing
+- Lot 2 jeux Les Sims + Les Sims : Permis de sortir – Xbox Originale (Complets / PAL FR) — Explicit unsupported platform in title
+- Nunchuk Nintendo Wii noir & blanc — Obvious non-game/accessory/packaging listing
