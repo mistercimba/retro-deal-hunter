@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-05T14:47:33.624Z",
-    "catalogGeneratedAt": "2026-12-05T14:47:31.703Z",
+    "generatedAt": "2026-12-05T17:48:38.873Z",
+    "catalogGeneratedAt": "2026-12-05T17:48:37.514Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5283,
+    "currentOnlineCount": 5284,
     "trackedProductCount": 16535,
-    "eventCount": 6,
+    "eventCount": 19,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 3,
-      "OUT_OF_STOCK": 3,
+      "RESTOCK": 10,
+      "OUT_OF_STOCK": 9,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,64 +23,194 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "RESTOCK",
-      "key": "GBC|SGBCG394C",
-      "at": "2026-12-05T14:47:33.624Z",
+      "type": "OUT_OF_STOCK",
+      "key": "DS|045496737351",
+      "at": "2026-12-05T17:48:38.873Z",
       "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG394C",
-      "boxName": "Tintin In Tibet, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG394C"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "GBC|SGBCG454C",
-      "at": "2026-12-05T14:47:33.624Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG454C",
-      "boxName": "X Men Mutant Wars, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG454C"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "GBC|SGBCG455C",
-      "at": "2026-12-05T14:47:33.624Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG455C",
-      "boxName": "X-Men: Mutant Academy, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG455C"
+      "platform": "DS",
+      "boxId": "045496737351",
+      "boxName": "Pokemon Ranger",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496737351"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "N64|045496870928C",
-      "at": "2026-12-05T14:47:33.624Z",
+      "key": "Game Boy|SGBOS043C",
+      "at": "2026-12-05T17:48:38.873Z",
       "freshnessState": "live-confirmed",
-      "platform": "N64",
-      "boxId": "045496870928C",
-      "boxName": "Pokemon Stadium 2, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496870928C"
+      "platform": "Game Boy",
+      "boxId": "SGBOS043C",
+      "boxName": "Battletoads, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS043C"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|5603625225473",
-      "at": "2026-12-05T14:47:33.624Z",
+      "key": "GameCube|023272997939",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "023272997939",
+      "boxName": "Star Wars Rogue Squadron III: Rebel Strike",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=023272997939"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GameCube|SLEGGCS084A",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "SLEGGCS084A",
+      "boxName": "Eternal Darkness, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS084A"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G328B",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G328B",
+      "boxName": "Rayman, Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G328B"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|3554540514079",
+      "at": "2026-12-05T17:48:38.873Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "5603625225473",
-      "boxName": "Call Of Duty Trilogy (3 Disc)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625225473"
+      "boxId": "3554540514079",
+      "boxName": "MegaRace 3: Nanotech Disaster",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3554540514079"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|SLEGPS2S1634C",
-      "at": "2026-12-05T14:47:33.624Z",
+      "key": "PS2|3700211502610",
+      "at": "2026-12-05T17:48:38.873Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "SLEGPS2S1634C",
-      "boxName": "Shadow Hearts, Sem Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1634C"
+      "boxId": "3700211502610",
+      "boxName": "Armored Core Nexus (2DVD)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3700211502610"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030942049190",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030942049190",
+      "boxName": "Need For Speed Most Wanted Black Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5037930071409",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5037930071409",
+      "boxName": "Roadkill",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5037930071409"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|SLEGPS2S1666A",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S1666A",
+      "boxName": "Silent Hill - Origins, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1666A"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|SLEGPS2S1669A",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S1669A",
+      "boxName": "Silent Hill 2 Directors Cut Platinum Edition (Sem DLC), Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1669A"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|SLEGPS2S1670A",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S1670A",
+      "boxName": "Silent Hill 3, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1670A"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3391892044829",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3391892044829",
+      "boxName": "Hello Kitty Party Land",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3391892044829"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3770017623253",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3770017623253",
+      "boxName": "Young Souls",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3770017623253"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|4251809523641",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4251809523641",
+      "boxName": "Winter Games 2023",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4251809523641"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5060997482277",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5060997482277",
+      "boxName": "Harvest Moon: The Winds of Anthos",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060997482277"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|9120080070647",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "9120080070647",
+      "boxName": "This Is The Police",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=9120080070647"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|5060034556589",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5060034556589",
+      "boxName": "Twin Strike: Operation Thunder",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060034556589"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|5060102952183",
+      "at": "2026-12-05T17:48:38.873Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5060102952183",
+      "boxName": "Ju-On The Grudge",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060102952183"
     }
   ]
 }
