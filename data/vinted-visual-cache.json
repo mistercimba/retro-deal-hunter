@@ -1,6 +1,84 @@
 {
   "version": 1,
   "entries": {
+    "04c725b34510996a85fb599f31323f88f2d529dc37da60d969e6ac33505521ca": {
+      "createdAt": "2026-12-05T16:25:33.548Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo GameCube Console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "c47788d351736aa41416a05550d741561a829afe89399d4d3073cf6f2e7dcfb5": {
+      "createdAt": "2026-12-05T16:25:26.292Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Twilight Princess HD",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "fd8930fcb4d81aa8b58ba791a088b990e3d2248550b46b35bb4f4a0631b157c9": {
+      "createdAt": "2026-12-05T16:25:07.790Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "The Legend of Zelda Strategy Map and Guide",
+          "platform": "NES",
+          "edition": null,
+          "region": "FAH",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        },
+        {
+          "type": "repro-risk",
+          "label": "Reproduction Strategy Guide",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "2efc08104e049f7f9263cb4e030a7f21841e685750aa1f111ecba8af3e3c379b": {
       "createdAt": "2026-12-05T15:24:43.110Z",
       "model": "gemini-3.5-flash-lite",
@@ -46098,5 +46176,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-05T15:24:43.110Z"
+  "updatedAt": "2026-12-05T16:25:33.548Z"
 }

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T15:23:12.832Z
+Generated: 2026-12-05T16:25:02.781Z
 Detail provider: direct-browser
-New candidates received: 130
+New candidates received: 119
 Carried from previous queue: 299
-Review queue considered: 429
-Uncached candidates before retention: 429
+Review queue considered: 418
+Uncached candidates before retention: 416
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 129 (0 stale + 129 over capacity)
+Evicted by queue retention: 116 (0 stale + 116 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Jeux Zelda nes fonctionnelle | 40.00 EUR | — | NES confirmed | Jeux Zelda nes fonctionnelle - Jeux Zelda nes fonctionnelle | — | [Open on Vinted](https://www.vinted.pt/items/10684038575-jeux-zelda-nes-fonctionnelle) |
+| Zelda NES | Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH | 24.00 EUR | — | NES confirmed | Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH - Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH Reproduction du document Cartes et stratégies Zelda Nintendo Nes présent dans le je… | — | [Open on Vinted](https://www.vinted.pt/items/11088739473-reproduction-cartes-et-strategies-zelda-nintendo-nes-fah) |
 
 ## Deferred
 
-- Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
@@ -200,6 +199,7 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES avec le jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend Of Zelda - Nintendo Nes Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda gioco nes Nintendo oro — remains in bounded persistent queue; detail budget exhausted for this run
 - Lotto 2x Zelda NES - The Legend of Zelda + Zelda II Adventure of Link - Hong Kong Version Rarissima — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda jogo NES - Classic Series — remains in bounded persistent queue; detail budget exhausted for this run
@@ -259,7 +259,6 @@ Terminal detail failures evicted: 0
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend Of Zelda - Nintendo Nes Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de 3 plaques métalliques internes de dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 notices de sécurité Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,9 @@ Terminal detail failures evicted: 0
 - House de protection - Nintendo Switch - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube Grise + 2 Manettes + 2 Jeux Complets + Carte Mémoire & Câbles — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda phantom hourglass nontendo ds version USA — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda: Four Swords sur game boy advance officiel — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot 3 manettes + Adaptateur Multiplayers — Obvious non-game/accessory/packaging listing
+- Chargeur officiel 3ds neuf enboite new 2ds xl xl — Obvious non-game/accessory/packaging listing
