@@ -1,6 +1,42 @@
 {
   "version": 1,
   "entries": {
+    "459073c8fb049fc540991d3f752f530d49282b9043ff9a6cd70de5443e152458": {
+      "createdAt": "2026-12-05T11:36:02.918Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "1a46befc4bc12a4d2efbe471fbde1775d80799116d1a9069b3f49cdf8e52dc58": {
+      "createdAt": "2026-12-05T11:35:56.055Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "lot of assorted figurines",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 22,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "28eec755cde6e6b0620a3e9fcb5f414380bbc745546fd4d3243448d31b0832ee": {
+      "createdAt": "2026-12-05T11:35:52.593Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "8d3d98a40559e1d06f0e485f8c550052a16cfb315c5d3db5b1074bb385932e25": {
+      "createdAt": "2026-12-05T11:35:45.234Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
     "79ed8e6a4fb62bb9008073917d1149ca9fb9afc0ac2535593d6132701afb8b6f": {
       "createdAt": "2026-12-05T08:37:53.704Z",
       "model": "gemini-3.7-flash",
@@ -125023,211 +125059,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "27e9da582f8122b04da5cce3777600a84da74abd9fd3622d93b0b3ff5b00df69": {
-      "createdAt": "2026-09-01T11:42:21.429Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "F-1 World Grand Prix",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Disney's Mulan",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "2 games",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 2,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "F-1 World Grand Prix",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Disney's Mulan",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "4a020aeb02bc54056b9517781c0f0b1d09b10aa2d14b1dfff596fe3be3ddc53a": {
-      "createdAt": "2026-09-01T00:42:45.528Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Mario Golf: Super Rush",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: Breath of the Wild",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": true,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Suikoden I & II HD Remaster",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "The Messenger",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Emio - The Smiling Man: Famicom Detective Club",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Fire Emblem Warriors: Three Hopes Limited Edition",
-          "confidence": 0.95,
-          "sourceImageIndex": 3,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Super Mario Party Joy-Con Bundle",
-          "confidence": 0.95,
-          "sourceImageIndex": 4,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "6834f0ea5b2881c9b6ff977302884e39fb4c261e1cde5c9d20b5f25ce43d8c88": {
-      "createdAt": "2026-09-01T00:40:27.223Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "Nintendo Switch Joy-Con AA Battery Pack Pair",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "total items",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 1,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "46195a9ec5bc2dda5aa05aeb7380a51c3558049a9ddfeac0a44dbed892cb2c29": {
-      "createdAt": "2026-09-01T00:39:46.476Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Nintendo Switch OLED Model The Legend of Zelda: Tears of the Kingdom Edition",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-05T08:37:53.704Z"
+  "updatedAt": "2026-12-05T11:36:02.918Z"
 }

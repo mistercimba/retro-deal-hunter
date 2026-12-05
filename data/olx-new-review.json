@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T08:26:33.819Z",
+    "generatedAt": "2026-12-05T11:26:10.202Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -27,27 +27,20 @@
     "feedbackSuppressedCount": 226,
     "feedbackSuppressedReasons": {
       "terminal-card:standalone-accessory": 87,
-      "terminal-card:unsupported-platform": 126,
+      "terminal-card:unsupported-platform": 125,
       "terminal-card:wanted-only": 3,
-      "terminal-card:per-item-catalogue": 10
+      "terminal-card:per-item-catalogue": 11
     },
-    "directLinksFound": 1536,
+    "directLinksFound": 1530,
     "candidates": 1,
-    "eligible": 89,
+    "eligible": 76,
     "newCandidates": 1,
     "detailAttempts": 90,
-    "detailSuccesses": 89,
-    "detailFailures": 1,
-    "detailDeferred": 18587,
-    "reviewQueueRemaining": 18587,
-    "detailFailureDetails": [
-      {
-        "id": "IDJKfT4",
-        "status": 404,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/stock-disponvel-consolas-retro-r36s-15-000-jogos-IDJKfT4.html"
-      }
-    ],
+    "detailSuccesses": 90,
+    "detailFailures": 0,
+    "detailDeferred": 18575,
+    "reviewQueueRemaining": 18575,
+    "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -103,11 +96,11 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 50,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -137,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -291,7 +284,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -346,7 +339,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 3,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -379,7 +372,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 27,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -390,7 +383,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -412,7 +405,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -456,7 +449,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -467,7 +460,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -476,40 +469,39 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 96,
+      "queuedForVisual": 103,
       "attemptedListings": 7,
-      "completedThisRun": 79,
-      "cacheHitsThisRun": 73,
+      "completedThisRun": 70,
+      "cacheHitsThisRun": 66,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 17,
+      "deferredThisRun": 33,
       "noImagesThisRun": 0,
-      "imagesSelected": 24,
+      "imagesSelected": 14,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
-      "phaseBudgetExhausted": true,
-      "elapsedMs": 180005,
+      "phaseBudgetExhausted": false,
+      "elapsedMs": 158255,
       "provider": {
-        "apiRequests": 7,
+        "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.7-flash",
-        "primaryApiRequests": 7,
-        "fallbackApiRequests": 0,
+        "activeModel": "gemini-3.5-flash-lite",
+        "primaryApiRequests": 4,
+        "fallbackApiRequests": 4,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
-        "fallbackActive": false,
-        "fallbackActivations": 0,
+        "fallbackActive": true,
+        "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 144,
-        "deferred": 17,
-        "missing": 1
+        "completed": 145,
+        "deferred": 33
       }
     },
     "qualityFilterVersion": 5,
@@ -527,359 +519,43 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJKeX6",
-      "url": "https://www.olx.pt/d/anuncio/coleo-de-18-jogos-originais-ps2-gta-fifa-street-sonic-tekken-e-mais-IDJKeX6.html",
-      "title": "Coleção de 18 Jogos Originais PS2 – GTA, FIFA Street, Sonic, Tekken e Mais",
-      "description": "Coleção de 18 jogos originais para PlayStation 2, com títulos das séries GTA, FIFA Street, Sonic e Tekken, entre outros. Vendo coleção de 18 jogos originais para PlayStation 2 (PS2). Inclui os seguintes títulos: * GTA III * FIFA Street * FIFA Street 2 (2 unidades) * Sonic Heroes * Tekken 4 * Rocky Legends * FIFA 07 * FIFA 08 * FIFA 09 * FIFA 10 * UEFA Euro 2008 * Sensible Soccer 2006 * Narnia: Prince Caspian * Soccer Life 2 * Drag USA * Top Trumps: Dogs & Dinosaurs * Operation Air Assault 2 Estado: * Jogos usados. * Caixas originais. * Não testados por falta de consola PS2. * Vendidos no estado em que se encontram. Boa oportunidade para colecionadores ou apreciadores da PlayStation 2. Possibilidade de venda do conjunto completo ou individualmente. Preço do lote: 70€ negociáveis. Entrega em mão ou envio a combinar. Mais informações ou fotografias por mensagem privada.",
-      "price": 70,
+      "id": "IDJKfdn",
+      "url": "https://www.olx.pt/d/anuncio/gameboy-advance-com-2-jogos-IDJKfdn.html",
+      "title": "Gameboy advance com 2 jogos",
+      "description": "Consola portátil de videojogos Game Boy Advance, com corpo cinzento translúcido, ecrã central e comandos integrados. Falta a tampa das pilhas",
+      "price": 75,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/4tryfcsryrji-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xzxv6xs4bnhh1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4tryfcsryrji-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4tryfcsryrji-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xzxv6xs4bnhh1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xzxv6xs4bnhh1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-05T08:35:36.063Z",
+      "fetchedAt": "2026-12-05T11:33:22.813Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Coleção de 18 Jogos Originais PS2 – GTA, FIFA Street, Sonic, Tekken e Mais",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 70,
+        "advertisedTitle": "Gameboy advance com 2 jogos",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 75,
         "currency": "EUR",
-        "description": "Coleção de 18 jogos originais para PlayStation 2, com títulos das séries GTA, FIFA Street, Sonic e Tekken, entre outros. Vendo coleção de 18 jogos originais para PlayStation 2 (PS2). Inclui os seguintes títulos: * GTA III * FIFA Street * FIFA Street 2 (2 unidades) * Sonic Heroes * Tekken 4 * Rocky Legends * FIFA 07 * FIFA 08 * FIFA 09 * FIFA 10 * UEFA Euro 2008 * Sensible Soccer 2006 * Narnia: Prince Caspian * Soccer Life 2 * Drag USA * Top Trumps: Dogs & Dinosaurs * Operation Air Assault 2 Estado: * Jogos usados. * Caixas originais. * Não testados por falta de consola PS2. * Vendidos no estado em que se encontram. Boa oportunidade para colecionadores ou apreciadores da PlayStation 2. Possibilidade de venda do conjunto completo ou individualmente. Preço do lote: 70€ negociáveis. Entrega em mão ou envio a combinar. Mais informações ou fotografias por mensagem privada.",
+        "description": "Consola portátil de videojogos Game Boy Advance, com corpo cinzento translúcido, ecrã central e comandos integrados. Falta a tampa das pilhas",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4tryfcsryrji-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4tryfcsryrji-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xzxv6xs4bnhh1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xzxv6xs4bnhh1-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 18,
-          "soldSignal": true,
-          "exclusionSignal": true,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Hitman: Blood Money",
-            "platform": "PC",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Operation Air Assault 2",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Rocky Legends",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Kane & Lynch 2: Dog Days",
-            "platform": "PC",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Grand Theft Auto III",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Drag Racer USA",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 09",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA Street 2",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Soccer Life 2",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 10",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA Street 2",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sensible Soccer 2006",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sonic Heroes",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA Street",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 08",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "UEFA Euro 2008",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Top Trumps: Dogs & Dinosaurs",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Chronicles of Narnia: Prince Caspian",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tekken 4",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 07",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Games total",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 20,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
+        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -889,8 +565,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Coleção de 18 Jogos Originais PS2 – GTA, FIFA Street, Sonic, Tekken e Mais",
-          "advertisedPlatform": "PS2",
+          "advertisedTitle": "Gameboy advance com 2 jogos",
+          "advertisedPlatform": "GBA",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -899,59 +575,50 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "text-visual-count",
-            "severity": "high",
-            "textCount": 18,
-            "visibleCount": 20,
-            "message": "Photos and listing text disagree on the advertised item count."
-          },
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
       },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 130,
+      "discoveryPriority": 120,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "Bundle",
-          "query": "lote ps2",
+          "query": "lote gameboy advance",
           "overlapTerms": [
-            "ps2"
+            "gameboy",
+            "advance"
           ],
           "confidenceBonus": 5
         },
         {
-          "label": "Bundle",
-          "query": "ps2 consola jogos",
+          "label": "GBA",
+          "query": "jogos gameboy advance",
           "overlapTerms": [
-            "ps2"
+            "gameboy",
+            "advance"
           ],
           "confidenceBonus": 5
         },
         {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos",
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
           "overlapTerms": [
-            "ps2"
+            "gameboy",
+            "advance"
           ],
           "confidenceBonus": 5
         },
         {
           "label": "Console Lead",
-          "query": "consola ps2",
+          "query": "game boy advance consola",
           "overlapTerms": [
-            "ps2"
+            "advance"
           ],
           "confidenceBonus": 5
         }
@@ -959,12 +626,12 @@
       "dealType": "Bundle",
       "priority": 125,
       "dealScore": 90,
-      "effectivePrice": 70,
+      "effectivePrice": 75,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 70,
-        "effectivePrice": 70,
-        "saleMode": "whole-lot",
+        "advertisedPrice": 75,
+        "effectivePrice": 75,
+        "saleMode": "advertised",
         "note": null
       },
       "skipAutomatedValuation": false,
@@ -972,19 +639,27 @@
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote ps2"
+          "query": "lote gameboy advance"
         },
         {
-          "label": "Bundle",
-          "query": "ps2 consola jogos"
+          "label": "Game Boy",
+          "query": "jogos game boy"
         },
         {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos"
+          "label": "GBA",
+          "query": "jogos gameboy advance"
+        },
+        {
+          "label": "GBA SP",
+          "query": "gameboy advance sp"
         },
         {
           "label": "Console Lead",
-          "query": "consola ps2"
+          "query": "game boy consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola"
         }
       ],
       "verdict": "REVIEW",
@@ -997,18 +672,12 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 70,
+        "headlinePriceEur": 75,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 70,
+        "effectivePriceEur": 75,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 70,
-            "status": "unknown",
-            "evidence": "Coleção de 18 jogos originais para PlayStation 2, com títulos das séries GTA, FIFA Street, Sonic e Tekken, entre outros. Vendo coleção de 18 jogos originais para PlayStation 2 (PS2). Inclui os seguintes títulos: * GTA II"
-          }
-        ],
+        "priceVariants": [],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
@@ -1016,16 +685,16 @@
       "dealTiming": {
         "version": 1,
         "firstDirectObservedAt": "2026-12-01T17:24:32.055Z",
-        "detailSelectedAt": "2026-12-05T08:33:14.598Z",
-        "detailFetchedAt": "2026-12-05T08:35:36.063Z",
+        "detailSelectedAt": "2026-12-05T11:31:22.188Z",
+        "detailFetchedAt": "2026-12-05T11:33:22.813Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 25
+        "detailDeferredRunsBeforeSelection": 26
       }
     }
   ],
-  "generationId": "09fee2c0-9092-46d7-a270-5d79ec66977e"
+  "generationId": "e7c7b7ba-22dd-4e58-b820-cf1186d52f6e"
 }
