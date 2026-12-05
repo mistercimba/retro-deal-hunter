@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T20:22:46.472Z
+Generated: 2026-12-05T21:22:38.087Z
 Detail provider: direct-browser
-New candidates received: 105
+New candidates received: 91
 Carried from previous queue: 299
-Review queue considered: 404
-Uncached candidates before retention: 403
+Review queue considered: 390
+Uncached candidates before retention: 390
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 103 (0 stale + 103 over capacity)
+Evicted by queue retention: 90 (0 stale + 90 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -28,7 +28,7 @@ No queued candidates have item details available yet.
 - Lot 2 jeux Zelda GameBoyAdvance — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda orcarina of Time sur nes — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Zelda fr super nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Game boy advancesp console caricatore zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot zelda skywardsword wii — remains in bounded persistent queue; detail budget exhausted for this run
@@ -327,7 +327,3 @@ No queued candidates have item details available yet.
 ## Detail errors
 
 - Zelda nes fonctionnelle — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Nunchuk nintendo wii blanc — Obvious non-game/accessory/packaging listing

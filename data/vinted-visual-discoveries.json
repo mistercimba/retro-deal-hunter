@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T20:23:24.973Z",
-    "sourceReviewGeneratedAt": "2026-12-05T20:22:46.472Z",
-    "sourceCandidatesGeneratedAt": "2026-12-05T20:21:33.349Z",
+    "generatedAt": "2026-12-05T21:23:34.676Z",
+    "sourceReviewGeneratedAt": "2026-12-05T21:22:38.087Z",
+    "sourceCandidatesGeneratedAt": "2026-12-05T21:21:30.262Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 82,
-    "visualInputCount": 82,
+    "freshCandidateInputCount": 62,
+    "visualInputCount": 62,
     "enabled": true,
-    "eligibleCount": 82,
+    "eligibleCount": 62,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 3,
-      "gamecube": 1,
-      "ps1-ps2": 72,
-      "bundle": 4,
-      "other": 2
-    },
-    "selectedByBucket": {
-      "zelda-nes": 0,
+      "zelda-nes": 1,
       "zelda-other": 1,
       "gamecube": 1,
-      "ps1-ps2": 3,
+      "ps1-ps2": 53,
+      "bundle": 6,
+      "other": 0
+    },
+    "selectedByBucket": {
+      "zelda-nes": 1,
+      "zelda-other": 1,
+      "gamecube": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 69,
-      "bundle": 3,
-      "other": 2
+      "ps1-ps2": 51,
+      "bundle": 5,
+      "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 76,
+    "deferredByBudget": 56,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,8 +56,8 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 5,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -73,27 +73,39 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11100371075",
-      "title": "Lot jeux football Playstation2",
-      "price": "13.00",
+      "listingId": "11101295569",
+      "title": "Lot console PS1 + jeu et accessoires",
+      "price": "55.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11100371075-lot-jeux-football-playstation2",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11101295569-lot-console-ps1-jeu-et-accessoires",
       "components": [
         {
-          "label": "FIFA 06",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Mad Catz Steering Wheel and Pedals",
+          "type": "accessory",
+          "platform": "PS1",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation console",
+          "type": "console",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,48 +113,12 @@
           ]
         },
         {
-          "label": "FIFA 07",
+          "label": "Jonah Lomu Rugby",
           "type": "game",
-          "platform": "PS2",
+          "platform": "PS1",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA Football 2005",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 5",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -155,8 +131,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "FIFA 06",
-            "platform": "PS2",
+            "title": "Mad Catz Steering Wheel and Pedals",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation console",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -169,57 +159,192 @@
             ]
           },
           {
-            "title": "FIFA 07",
+            "title": "Jonah Lomu Rugby",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 55,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 18.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0545
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 55,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "f2e43fe86c8bcf8b9e6daec58b1f5b38b436f51eca94f0f1a2239815455a7c61"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11101302473",
+      "title": "Lot de 5",
+      "price": "60.00",
+      "currency": "EUR",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11101302473-lot-de-5",
+      "components": [
+        {
+          "label": "Dragon Ball Z: Budokai",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Dragon Ball Z: Budokai 2",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Dragon Ball Z: Budokai Tenkaichi",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Dragon Ball Z: Budokai Tenkaichi 2",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Dragon Ball Z: Budokai Tenkaichi 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Dragon Ball Z: Budokai",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "FIFA Football 2005",
+            "title": "Dragon Ball Z: Budokai 2",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Pro Evolution Soccer 4",
+            "title": "Dragon Ball Z: Budokai Tenkaichi",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Pro Evolution Soccer 5",
+            "title": "Dragon Ball Z: Budokai Tenkaichi 2",
             "platform": "PS2",
-            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Dragon Ball Z: Budokai Tenkaichi 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -233,13 +358,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 13,
+        "effectiveListingPrice": 60,
         "signals": {
           "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.6,
+          "bundleUnitPrice": 12,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3846
+          "identifiedValueDensity": 0.0833
         },
         "evidence": {
           "positive": {
@@ -248,7 +373,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 13,
+            "listingWideAskingPrice": 60,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -256,120 +381,20 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a3ede5b6dcbeaff5550fbb7d8c981551db0337ae3948c313f140d3da5a239498"
+      "visualInputFingerprint": "4f6f53649dfc99245804edf6f48155cf9c3a6903035511060f68fb16897d46bd"
     },
     {
       "source": "vinted",
-      "listingId": "11100640535",
-      "title": "Lot jeux ps2",
-      "price": "26.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11100640535-lot-jeux-ps2",
-      "components": [
-        {
-          "label": "Medal of Honor: Les Faucons de Guerre",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Medal of Honor: Soleil Levant",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Medal of Honor: Les Faucons de Guerre",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Medal of Honor: Soleil Levant",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 26,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 13,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0769
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 26,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "05bc3a9d8cd53cb24f2170b3203a4e6dcd63035041e41e16c9fe3259f67836e2"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11096756465",
-      "title": "Jeux PlayStation 2 ps2 (unité ou lot)",
+      "listingId": "11101284967",
+      "title": "Lot console PS2 + 10 jeux",
       "price": "75.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11096756465-jeux-playstation-2-ps2-unite-ou-lot",
+      "url": "https://www.vinted.pt/items/11101284967-lot-console-ps2-10-jeux",
       "components": [
         {
-          "label": "Code Lyoko: Plongez Vers L'Infini",
-          "type": "game",
+          "label": "PlayStation 2 Controller",
+          "type": "accessory",
           "platform": "PS2",
           "edition": null,
           "region": null,
@@ -380,8 +405,8 @@
           ]
         },
         {
-          "label": "Disney-Pixar WALL-E",
-          "type": "game",
+          "label": "PlayStation 2 Memory Card",
+          "type": "accessory",
           "platform": "PS2",
           "edition": null,
           "region": null,
@@ -392,8 +417,8 @@
           ]
         },
         {
-          "label": "Killer7",
-          "type": "game",
+          "label": "PlayStation 2 Console",
+          "type": "console",
           "platform": "PS2",
           "edition": null,
           "region": null,
@@ -404,24 +429,24 @@
           ]
         },
         {
-          "label": "Smash Court Tennis Pro Tournament 2",
+          "label": "Burnout 2: Point of Impact",
           "type": "game",
           "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Tony Hawk's Underground",
+          "label": "Runaway",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.85,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -434,7 +459,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Code Lyoko: Plongez Vers L'Infini",
+            "title": "PlayStation 2 Controller",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -448,7 +473,7 @@
             ]
           },
           {
-            "title": "Disney-Pixar WALL-E",
+            "title": "PlayStation 2 Memory Card",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -462,7 +487,7 @@
             ]
           },
           {
-            "title": "Killer7",
+            "title": "PlayStation 2 Console",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -476,28 +501,29 @@
             ]
           },
           {
-            "title": "Smash Court Tennis Pro Tournament 2",
+            "title": "Burnout 2: Point of Impact",
             "platform": "PS2",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Tony Hawk's Underground",
+            "title": "Runaway",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.85",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -533,37 +559,30 @@
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e23bf9abaf3a15a18b79ed97d9fe1e55758f610664487d91d61683fdc6b1f998"
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "c58eec67498da6b420a97623bcf6f655db88a27058dea4e449cad7b77e21a3e3"
     },
     {
       "source": "vinted",
-      "listingId": "11100334436",
-      "title": "Lot 2 jeux Zelda GameBoyAdvance",
-      "price": "22.50",
+      "listingId": "11101499578",
+      "title": "Custodia Originale Nintendo GameCube Viola – Borsello Porta Console e Accessori",
+      "price": "35.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11100334436-lot-2-jeux-zelda-gameboyadvance",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11101499578-custodia-originale-nintendo-gamecube-viola-borsello-porta-console-e-accessori",
       "components": [
         {
-          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
-          "type": "game",
-          "platform": "GBA",
+          "label": "Nintendo GameCube Carrying Case",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Legend of Zelda: The Minish Cap",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -572,52 +591,42 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
-            "platform": "GBA",
+            "title": "Nintendo GameCube Carrying Case",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Legend of Zelda: The Minish Cap",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 22.5,
+        "effectiveListingPrice": 35,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 11.25,
+          "bundleUnitPrice": 35,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0889
+          "identifiedValueDensity": 0.0286
         },
         "evidence": {
           "positive": {
@@ -626,110 +635,9 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 22.5,
+            "listingWideAskingPrice": 35,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5688f3a9e79ce8b97113a5d712e6b4d0460acf6603b90feade38dd0a9437ae6a"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11100904153",
-      "title": "Pack Nintendo GameCube Violet + boîte Harry Potter",
-      "price": "130.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11100904153-pack-nintendo-gamecube-violet-boite-harry-potter",
-      "components": [
-        {
-          "label": "Nintendo GameCube Console Box",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": "Indigo",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Harry Potter and the Chamber of Secrets",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Console Box",
-            "platform": "GameCube",
-            "edition": "Indigo",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Harry Potter and the Chamber of Secrets",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 130,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 65,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0154
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 130,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
@@ -740,7 +648,7 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "7f7522cd0cd06ff43da813a45357183436350408a0635c4f7b86d07d7a076118"
+      "visualInputFingerprint": "9445982cc2f6c414899bc08f3dd33a5f7d36962236e993b0741fbce34072fa23"
     }
   ]
 }
