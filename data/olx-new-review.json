@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T02:23:59.258Z",
+    "generatedAt": "2026-12-05T05:24:00.694Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,23 +24,30 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 215,
+    "feedbackSuppressedCount": 214,
     "feedbackSuppressedReasons": {
       "terminal-card:standalone-accessory": 88,
-      "terminal-card:unsupported-platform": 120,
+      "terminal-card:unsupported-platform": 119,
       "terminal-card:wanted-only": 3,
       "terminal-card:per-item-catalogue": 4
     },
     "directLinksFound": 1484,
-    "candidates": 0,
-    "eligible": 94,
-    "newCandidates": 0,
+    "candidates": 2,
+    "eligible": 104,
+    "newCandidates": 2,
     "detailAttempts": 90,
-    "detailSuccesses": 90,
-    "detailFailures": 0,
-    "detailDeferred": 18521,
-    "reviewQueueRemaining": 18521,
-    "detailFailureDetails": [],
+    "detailSuccesses": 89,
+    "detailFailures": 1,
+    "detailDeferred": 18491,
+    "reviewQueueRemaining": 18491,
+    "detailFailureDetails": [
+      {
+        "id": "IDJAtsl",
+        "status": 410,
+        "retryable": false,
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/vendo-consola-de-jogos-novo-IDJAtsl.html"
+      }
+    ],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -96,7 +103,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -360,7 +367,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -469,20 +476,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 113,
+      "queuedForVisual": 120,
       "attemptedListings": 6,
-      "completedThisRun": 75,
-      "cacheHitsThisRun": 69,
+      "completedThisRun": 79,
+      "cacheHitsThisRun": 73,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 38,
+      "deferredThisRun": 41,
       "noImagesThisRun": 0,
-      "imagesSelected": 27,
+      "imagesSelected": 16,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 53702,
+      "elapsedMs": 47694,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -500,22 +507,394 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 191,
-        "deferred": 38
+        "completed": 212,
+        "deferred": 41,
+        "missing": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 0,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
-  "items": [],
-  "generationId": "cbb2e338-3017-485c-a906-641609591af5"
+  "items": [
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJKmAu",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-de-jogos-nintendo-wii-testados-a-4-99-cada-IDJKmAu.html",
+      "title": "Conjunto de Jogos Nintendo WII testados a 4,99 cada",
+      "description": "Vendo conjunto de jogos de NINTENDO WII testados, cada um a 4 ,99 . Ótima oportunidade para adicionar novos títulos à tua coleção! Veja a lista para saber quais estão disponíveis Preço unitário. Se comprar em quantidade faço desconto Entrego em mão ou envio pelo correio Jogos: - Billy the Wizard Rocket Broomstick Racing Nintendo WII - Monopoly -)",
+      "price": 4.99,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/fs55puiwddyf-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fs55puiwddyf-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fs55puiwddyf-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-05T05:29:07.228Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Conjunto de Jogos Nintendo WII testados a 4,99 cada",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 4.99,
+        "currency": "EUR",
+        "description": "Vendo conjunto de jogos de NINTENDO WII testados, cada um a 4 ,99 . Ótima oportunidade para adicionar novos títulos à tua coleção! Veja a lista para saber quais estão disponíveis Preço unitário. Se comprar em quantidade faço desconto Entrego em mão ou envio pelo correio Jogos: - Billy the Wizard Rocket Broomstick Racing Nintendo WII - Monopoly -)",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fs55puiwddyf-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fs55puiwddyf-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Super Mario Galaxy",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario Galaxy 2",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Wii Party",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Smash Bros. Brawl",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario Kart Wii",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Conjunto de Jogos Nintendo WII testados a 4,99 cada",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 115,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 4.99,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 4.99,
+        "effectivePrice": 4.99,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 4.99,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 4.99,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-03T17:25:03.341Z",
+        "detailSelectedAt": "2026-12-03T20:30:08.896Z",
+        "detailFetchedAt": "2026-12-05T05:29:07.228Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDHf2iu",
+      "url": "https://www.olx.pt/d/anuncio/consola-wii-com-jogos-IDHf2iu.html",
+      "title": "Consola Wii com jogos",
+      "description": "Consola Wii preta com jogos Como nova Utilizada poucas vezes Com cabos e sensor de movimento",
+      "price": 55,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/dnf7k2sdq9un2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dnf7k2sdq9un2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7y3og5147qqx1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/05lslk0ybrmk-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ez8osc9qrzj42-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/c9bnxw8fftjc1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dnf7k2sdq9un2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-05T05:30:55.833Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Consola Wii com jogos",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 55,
+        "currency": "EUR",
+        "description": "Consola Wii preta com jogos Como nova Utilizada poucas vezes Com cabos e sensor de movimento",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dnf7k2sdq9un2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7y3og5147qqx1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/05lslk0ybrmk-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ez8osc9qrzj42-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/c9bnxw8fftjc1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dnf7k2sdq9un2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Consola Wii com jogos",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 50,
+      "matchedQueryEvidence": [
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 50,
+      "dealScore": 40,
+      "effectivePrice": 55,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 55,
+        "effectivePrice": 55,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "gamecube consola jogos"
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola gamecube"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo nes consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 55,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 55,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-09-23T05:23:58.144Z",
+        "detailSelectedAt": "2026-12-05T05:28:59.995Z",
+        "detailFetchedAt": "2026-12-05T05:30:55.833Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 263
+      }
+    }
+  ],
+  "generationId": "993bdc40-c9ed-4039-a5f1-c64bd3dbbdad"
 }

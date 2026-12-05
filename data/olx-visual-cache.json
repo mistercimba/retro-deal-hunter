@@ -1,6 +1,128 @@
 {
   "version": 1,
   "entries": {
+    "377b9367db570f0eca707e2d1a850157709a5ab49a69fe2d93ec72aaa5f998fd": {
+      "createdAt": "2026-12-05T05:31:50.953Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "f0214f1c8642f4825d209ff19c6988416fa512cc88cf57367bac66bc3b904a76": {
+      "createdAt": "2026-12-05T05:31:43.206Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "58af4726692255d208a06386d1c809f346bc13ec11cfb1232fc394762e71d1b6": {
+      "createdAt": "2026-12-05T05:31:35.418Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "bd23342b6b1070eb9d77528fa286e4a7b08d91a3d1499db188f5b7ca8536edd4": {
+      "createdAt": "2026-12-05T05:31:25.576Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "77a88e0308d32bea00df8c7955cd6699d1d0a9a8b4766709afba8fc522aba141": {
+      "createdAt": "2026-12-05T05:31:14.734Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Super Mario Galaxy",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Super Mario Galaxy 2",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Wii Party",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Super Smash Bros. Brawl",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Mario Kart Wii",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "e6b15a0d124032e31e38e66e014866a2686582fc796d823749ee7ed819b7004a": {
+      "createdAt": "2026-12-05T05:31:09.019Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "MP5 Portable Handheld Game Console",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
     "8851a4dd44181a09c945c78dbc0d706ce12c586dc7fe0ccd86f34884c4556f4b": {
       "createdAt": "2026-12-05T02:32:54.737Z",
       "model": "gemini-3.5-flash-lite",
@@ -124665,5 +124787,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-05T02:32:54.737Z"
+  "updatedAt": "2026-12-05T05:31:50.953Z"
 }
