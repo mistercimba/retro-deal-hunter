@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T21:22:38.087Z
+Generated: 2026-12-05T22:22:54.046Z
 Detail provider: direct-browser
-New candidates received: 91
+New candidates received: 88
 Carried from previous queue: 299
-Review queue considered: 390
-Uncached candidates before retention: 390
+Review queue considered: 387
+Uncached candidates before retention: 386
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 90 (0 stale + 90 over capacity)
+Evicted by queue retention: 86 (0 stale + 86 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -29,7 +29,6 @@ No queued candidates have item details available yet.
 - Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda orcarina of Time sur nes — remains in bounded persistent queue; detail budget exhausted for this run
-- 🇫🇷 Zelda fr super nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Game boy advancesp console caricatore zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot zelda skywardsword wii — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II : The Adventure of Link Nintendo NES – cartouche dorée + fourreau (PAL FRA) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -68,6 +67,7 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Nintendo NES PAL cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo nes fr Classic séries — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II the adventure of Link – NES Pal Fra + protège-cartouche – testée — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -80,7 +80,6 @@ No queued candidates have item details available yet.
 - Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Link Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II the adventure of Link – NES Pal Fra + protège-cartouche – testée — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the avventure of Link gioco nintedo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +322,12 @@ No queued candidates have item details available yet.
 - House de protection - Nintendo Switch - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Seasons Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux WIIU zelda — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Zelda nes fonctionnelle — Vinted public item returned HTTP 404; removed from persistent queue
+- 🇫🇷 Zelda fr super nes — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Lot de 4 manettes officielle ps2 HS — Obvious non-game/accessory/packaging listing
