@@ -1,34 +1,33 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T17:22:59.886Z
+Generated: 2026-12-05T18:23:10.831Z
 Detail provider: direct-browser
-New candidates received: 109
+New candidates received: 119
 Carried from previous queue: 299
-Review queue considered: 408
-Uncached candidates before retention: 406
+Review queue considered: 418
+Uncached candidates before retention: 413
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 106 (0 stale + 106 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 113 (0 stale + 113 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 5
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 nes | 40.00 EUR | — | NES confirmed | Zelda 2 nes - Je véds ce jeu zelda 2 sur nintendo nes. Pile de sauvegarde ok. Fonctionne parfaitement. Vous achetez ce que vous voyez Pas de vinted go merci | — | [Open on Vinted](https://www.vinted.pt/items/10566101247-zelda-2-nes) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Jeu console NES Zelda 2 adventure of link — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Zelda fr super nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,14 +318,20 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda: The Wind Waker GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Piedras Espirituales Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda A Link to the Past Four Swords GBA Multiidioma — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - House de protection - Nintendo Switch - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Nintendo GameCube Grise + 2 Manettes + 2 Jeux Complets + Carte Mémoire & Câbles — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda phantom hourglass nontendo ds version USA — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda: Four Swords sur game boy advance officiel — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Oracle of Seasons Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Zelda nes fonctionnelle — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot de 2 manettes Sony PlayStation 2 PS2 DualShock 2 – Originales – Rétrogaming — Obvious non-game/accessory/packaging listing
-- Gamepad Nintendo Wii U con soportes — Obvious non-game/accessory/packaging listing
+- Lot 2 jeux Xbox 360 FIFA 12 et Virtua tennis 4 — Explicit unsupported platform in title
+- Lot de manettes — Obvious non-game/accessory/packaging listing
+- Jeux pc différents titres (unité ou lot) — Explicit unsupported platform in title
+- Lot de 2 Wiimotes MotionPlus Inside Noires – Wii — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo Switch Officielle (US) — Obvious non-game/accessory/packaging listing

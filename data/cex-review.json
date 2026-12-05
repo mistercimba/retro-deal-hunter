@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T17:35:25.619Z",
+    "generatedAt": "2026-12-05T18:24:20.467Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -14,27 +14,28 @@
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
     "listingCount": 90,
-    "queryCount": 8,
-    "newRequestCount": 8,
-    "cacheHitCount": 0,
+    "queryCount": 12,
+    "newRequestCount": 5,
+    "cacheHitCount": 7,
     "errorCount": 0,
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
       "eligibleCount": 2,
       "selectedCount": 2,
-      "currentRunPriorityEligible": 2,
-      "currentRunPrioritySelected": 2,
+      "currentRunPriorityEligible": 0,
+      "currentRunPrioritySelected": 0,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 2,
+      "neverAttemptedSelected": 0,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 0,
-      "retrySelectedShare": 0,
+      "retrySelectedTotal": 2,
+      "retrySelectedShare": 1,
       "byRetryState": {
-        "pending": 2
+        "partial-bundle-coverage": 2
       },
       "bySource": {
-        "olx": 2
+        "vinted": 1,
+        "olx": 1
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -45,7 +46,7 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 8
+        "partial-bundle-coverage": 5
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -58,7 +59,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 8,
+      "candidateCount": 12,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -67,8 +68,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 8,
-      "cacheSkips": 8,
+      "httpAttemptsSaved": 12,
+      "cacheSkips": 12,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -60689,378 +60690,169 @@
       "pricechartingHttpAttempts": 0
     },
     {
-      "source": "olx",
-      "id": "IDJKwdD",
-      "url": "https://www.olx.pt/d/anuncio/conjunto-just-dance-3-e-4-para-nintendo-wii-completos-com-caixa-e-manuais-IDJKwdD.html",
-      "title": "Conjunto Just Dance 3 e 4 para Nintendo Wii completos com caixa e manuais",
-      "description": "Just Dance 3 e 4 para Nintendo Wii, completos com caixa e manuais, os 2 jogos por 10€ Os jogos podem ser jogado em várias línguas, incluindo inglês. Meios de pagamento aceites: MB Way Transferência bancária Envio à cobrança: apenas com pagamento antecipado dos portes de envio. Envios por CTT: Os portes são pagos pelo comprador e seguem a tabela oficial dos CTT. Entrego em mãos na zona de Santo André / Sines ou envio por correio. Qualquer dúvida, envie mensagem!",
-      "platform": "Wii",
-      "price": 10,
+      "source": "vinted",
+      "id": "11097987880",
+      "url": "https://www.vinted.pt/items/11097987880-lot-6-jeux-xbox-360-ps2-fifa-13-cod-mw3-pes-2009-pes-6-fifa-07-lapins-cretins",
+      "title": "Lot 6 Jeux Xbox 360 + PS2 FIFA 13 COD MW3 PES 2009 PES 6 FIFA 07 Lapins Cretins",
+      "description": "Lote completo confirmado por análise visual\n• Call of Duty: Modern Warfare 3\n• FIFA 07\n• FIFA 13\n• The Lapins Crétins Partent en Live\n• PES 2009: Pro Evolution Soccer\n• PES 6: Pro Evolution Soccer",
+      "platform": "PS2",
+      "price": 15,
       "currency": "EUR",
       "isBundle": true,
       "sourceTriage": {
-        "dealType": "Bundle",
-        "confidence": null,
-        "score": 105,
-        "verdict": "REVIEW",
-        "reasons": [],
-        "warnings": [],
-        "visualEvidenceBundleDerived": true
+        "category": "bundle",
+        "confidence": "high",
+        "score": 140,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "Matched bundle/lot search",
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ]
       },
       "bundleParse": {
         "components": [
           {
-            "title": "Just Dance 3",
-            "platform": "Wii",
+            "title": "Call of Duty: Modern Warfare 3",
+            "quantity": 1,
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
+            "confidence": "low"
           },
           {
-            "title": "Just Dance 4",
-            "platform": "Wii",
+            "title": "FIFA 07",
+            "quantity": 1,
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "FIFA 13",
             "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "The Lapins Crétins Partent en Live",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "PES 2009: Pro Evolution Soccer",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "PES 6: Pro Evolution Soccer",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "visual-evidence",
+        "format": "bullet",
         "warnings": [],
-        "marketplace": "olx",
-        "effectiveListingPrice": 10,
+        "marketplace": "vinted",
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 2.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.4
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": 2,
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
-            "descriptionQuantityInventory": 2,
+            "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 10,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true
           },
           "negative": []
-        },
-        "visualComponents": [
-          {
-            "label": "Just Dance 3",
-            "type": "game",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "label": "Just Dance 4",
-            "type": "game",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ]
+        }
       },
-      "queueKey": "olx:IDJKwdD",
-      "availability": "https://schema.org/InStock",
+      "queueKey": "vinted:11097987880",
+      "availability": null,
       "lookups": [
         {
-          "query": "Just Dance 3",
-          "platform": "Wii",
+          "query": "Call of Duty: Modern Warfare 3",
+          "platform": "PS2",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-05T17:35:22.096Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "3307215586921",
-            "boxName": "Just Dance 3",
-            "categoryName": "Wii Jogos",
-            "sellPrice": 10,
-            "cashPrice": 3,
-            "exchangePrice": 4,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "LA Vie Guarda",
-              "Alegro Sintra",
-              "Guimaraes Shopping",
-              "Almada Forum",
-              "Forum Montijo",
-              "Forum Viseu",
-              "Ubbo",
-              "La Vie Funchal",
-              "Olhao Algarve Outlet",
-              "Vila Real Nosso",
-              "Coimbra",
-              "Aveiro",
-              "Vila Nova de Gaia Republica",
-              "Braga Avenida Central",
-              "Porto Santa Catarina",
-              "Porto Alameda",
-              "Barreiro B Planet",
-              "Lisboa Chiado",
-              "Parque Nascente",
-              "Oeiras Parque",
-              "Barra Shopping",
-              "Centro Vasco Da Gama",
-              "Forum Coimbra",
-              "Telheiras",
-              "Serra Shopping",
-              "Maia Shopping",
-              "Madeira Shopping",
-              "Forum Castelo Branco",
-              "Forum Madeira",
-              "Avenida Sao Joao Da Madeira",
-              "Rio Sul Shopping",
-              "Aqua Portimao Shopping Centre"
-            ],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [
-              "3"
-            ],
-            "resultNumbering": [
-              "3"
-            ],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=3307215586921"
-          },
+          "fetchedAt": "2026-12-05T18:24:18.179Z",
+          "confidence": "none",
+          "match": null,
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "3307215601402",
-              "boxName": "Just Dance 3: Special Edition",
-              "categoryName": "Wii Jogos",
-              "sellPrice": 20,
-              "cashPrice": 7,
-              "exchangePrice": 9,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Centro Vasco Da Gama",
-                "Forum Coimbra",
-                "Rio Sul Shopping",
-                "Barreiro B Planet",
-                "Forum Montijo",
-                "Guimaraes Shopping",
-                "LA Vie Guarda",
-                "Vila Real Nosso",
-                "Porto Santa Catarina"
-              ],
-              "score": 130.7,
-              "titleScore": 0.857,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "3"
-              ],
-              "resultNumbering": [
-                "3"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=3307215601402"
-            },
-            {
-              "boxId": "3307215591116",
-              "boxName": "Just Dance 3 (Move)",
+              "boxId": "5030917096761",
+              "boxName": "Call of Duty - Modern Warfare 3",
               "categoryName": "Playstation3 Jogos",
-              "sellPrice": 4,
-              "cashPrice": 0.9,
-              "exchangePrice": 1.5,
+              "sellPrice": 1.5,
+              "cashPrice": 0.2,
+              "exchangePrice": 0.4,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Guimaraes Shopping",
+                "Ubbo",
                 "Rio Sul Shopping",
-                "Aqua Portimao Shopping Centre",
-                "Telheiras",
-                "Oeiras Parque"
-              ],
-              "score": 100.7,
-              "titleScore": 0.857,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "3"
-              ],
-              "resultNumbering": [
-                "3"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=3307215591116"
-            },
-            {
-              "boxId": "3307215674079",
-              "boxName": "Just Dance 3 (Kinect)",
-              "categoryName": "Xbox 360 Jogos",
-              "sellPrice": 10,
-              "cashPrice": 4,
-              "exchangePrice": 5,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
+                "La Vie Funchal",
+                "Barreiro B Planet",
+                "Torres Vedras Arena Shopping",
+                "Maia Shopping",
+                "Forum Castelo Branco",
+                "Avenida Sao Joao Da Madeira",
+                "Loures Shopping",
+                "Forum Montijo",
+                "Parque Nascente",
                 "Oeiras Parque",
-                "Braga Avenida Central",
+                "Leiria Shopping",
+                "Forum Algarve",
+                "Telheiras",
+                "Glicínias Plaza",
+                "Aqua Portimao Shopping Centre",
+                "Porto Santa Catarina",
+                "Vila Nova de Gaia Republica",
+                "Lisboa Almirante",
                 "Aveiro",
                 "Porto Alameda",
+                "Estacao Viana",
+                "Olhao Algarve Outlet",
                 "Alegro Sintra",
-                "Ubbo",
-                "La Vie Funchal",
-                "Rio Sul Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "Forum Madeira",
-                "Maia Shopping",
-                "Braga Parque"
+                "Almada Forum",
+                "Forum Viseu"
               ],
-              "score": 100.7,
-              "titleScore": 0.857,
+              "score": 115,
+              "titleScore": 1,
               "platformMatch": false,
               "productKind": "game",
               "productKindMatch": true,
@@ -61105,167 +60897,12 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=3307215674079"
+              "url": "https://pt.webuy.com/product-detail?id=5030917096761"
             },
             {
-              "boxId": "3307215586594",
-              "boxName": "Just Dance 3: Special Edition (Move)",
-              "categoryName": "Playstation3 Jogos",
-              "sellPrice": 8,
-              "cashPrice": 3,
-              "exchangePrice": 4,
-              "availability": [],
-              "stores": [],
-              "score": 90,
-              "titleScore": 0.75,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "3"
-              ],
-              "resultNumbering": [
-                "3"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=3307215586594"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Just Dance 4",
-          "platform": "Wii",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-05T17:35:22.907Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "3307215647080",
-            "boxName": "Just Dance 4",
-            "categoryName": "Wii Jogos",
-            "sellPrice": 12,
-            "cashPrice": 4,
-            "exchangePrice": 5,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Forum Coimbra",
-              "Parque Nascente",
-              "Leiria Shopping",
-              "Lisboa Almirante",
-              "Vila Nova de Gaia Republica",
-              "Braga Avenida Central",
-              "Porto Santa Catarina",
-              "Centro Vasco Da Gama",
-              "Forum Algarve",
-              "Porto Alameda",
-              "Coimbra",
-              "Aveiro",
-              "Braga Parque",
-              "Aqua Portimao Shopping Centre",
-              "Maia Shopping",
-              "Loures Shopping",
-              "Forum Madeira",
-              "Rio Sul Shopping",
-              "La Vie Funchal",
-              "Forum Viseu",
-              "Almada Forum",
-              "Alegro Sintra",
-              "Estacao Viana",
-              "Torres Vedras Arena Shopping"
-            ],
-            "score": 145,
-            "titleScore": 1,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [
-              "4"
-            ],
-            "resultNumbering": [
-              "4"
-            ],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=3307215647080"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "3307215654408",
-              "boxName": "Just Dance 4",
-              "categoryName": "Wii-U Jogos",
+              "boxId": "5603625287594",
+              "boxName": "Call of Duty: Modern Warfare 3",
+              "categoryName": "Wii Jogos",
               "sellPrice": 12,
               "cashPrice": 4,
               "exchangePrice": 5,
@@ -61274,12 +60911,640 @@
                 "Disponível online"
               ],
               "stores": [
-                "Braga Avenida Central",
-                "Vila Nova de Gaia Republica",
-                "Aveiro",
+                "Vila Real Nosso",
+                "Alegro Sintra",
                 "Almada Forum",
+                "Forum Madeira",
+                "Braga Parque",
+                "Forum Coimbra",
+                "Forum Algarve",
+                "Barra Shopping",
+                "Maia Shopping"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "3"
+              ],
+              "resultNumbering": [
+                "3"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5603625287594"
+            },
+            {
+              "boxId": "5030917096648",
+              "boxName": "Call Of Duty Modern Warfare 3",
+              "categoryName": "DS Jogos",
+              "sellPrice": 18,
+              "cashPrice": 6,
+              "exchangePrice": 8,
+              "availability": [],
+              "stores": [],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "3"
+              ],
+              "resultNumbering": [
+                "3"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030917096648"
+            },
+            {
+              "boxId": "5030917096754",
+              "boxName": "Call Of Duty Modern Warfare 3",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 12,
+              "cashPrice": 0,
+              "exchangePrice": 0,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Ubbo"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "3"
+              ],
+              "resultNumbering": [
+                "3"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030917096754"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "FIFA 07",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T18:24:18.577Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "5030944051405",
+            "boxName": "FIFA 07",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 2,
+            "cashPrice": 0.3,
+            "exchangePrice": 0.6,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Forum Madeira",
+              "Forum Algarve",
+              "Vila Real Nosso",
+              "Avenida Sao Joao Da Madeira",
+              "Barreiro B Planet",
+              "La Vie Funchal",
+              "Forum Viseu",
+              "Forum Montijo",
+              "Almada Forum",
+              "Guimaraes Shopping",
+              "Alegro Sintra",
+              "Estacao Viana",
+              "Leiria Shopping",
+              "Porto Santa Catarina",
+              "Madeira Shopping",
+              "Maia Shopping",
+              "Aqua Portimao Shopping Centre",
+              "Serra Shopping",
+              "Telheiras",
+              "Centro Vasco Da Gama",
+              "Barra Shopping"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "07"
+            ],
+            "resultNumbering": [
+              "07"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=5030944051405"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "8414185035696",
+              "boxName": "Fifa 07",
+              "categoryName": "PC Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.3,
+              "exchangePrice": 0.6,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Serra Shopping",
+                "Porto Alameda",
+                "Aveiro"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "07"
+              ],
+              "resultNumbering": [
+                "07"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8414185035696"
+            },
+            {
+              "boxId": "5030930054120",
+              "boxName": "FIFA 07",
+              "categoryName": "Xbox 360 Jogos",
+              "sellPrice": 6,
+              "cashPrice": 1.4,
+              "exchangePrice": 2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Castelo Branco",
+                "Lisboa Almirante"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "07"
+              ],
+              "resultNumbering": [
+                "07"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030930054120"
+            },
+            {
+              "boxId": "5030930051419",
+              "boxName": "Fifa 07",
+              "categoryName": "Xbox Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "07"
+              ],
+              "resultNumbering": [
+                "07"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030930051419"
+            },
+            {
+              "boxId": "5030935051810",
+              "boxName": "Fifa 07",
+              "categoryName": "DS Jogos",
+              "sellPrice": 8,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Coimbra",
+                "Aqua Portimao Shopping Centre",
+                "Forum Viseu"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "07"
+              ],
+              "resultNumbering": [
+                "07"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030935051810"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "FIFA 13",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T18:24:18.953Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "5030930109899",
+            "boxName": "Fifa 13",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 18,
+            "cashPrice": 4,
+            "exchangePrice": 6,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Porto Santa Catarina",
+              "Braga Avenida Central",
+              "Barra Shopping",
+              "Braga Parque",
+              "Vila Real Nosso",
+              "Guimaraes Shopping",
+              "Forum Viseu",
+              "Avenida Sao Joao Da Madeira",
+              "Forum Madeira",
+              "Loures Shopping",
+              "Centro Vasco Da Gama"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "13"
+            ],
+            "resultNumbering": [
+              "13"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=5030930109899"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5030930109905",
+              "boxName": "FIFA 13",
+              "categoryName": "PS Vita Jogos",
+              "sellPrice": 4,
+              "cashPrice": 0.9,
+              "exchangePrice": 1.5,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Vila Nova de Gaia Republica",
+                "Porto Santa Catarina",
+                "Coimbra",
+                "Vila Real Nosso",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "Rio Sul Shopping",
                 "Avenida Sao Joao Da Madeira",
-                "Leiria Shopping",
+                "Maia Shopping",
+                "Forum Coimbra",
+                "Forum Algarve",
                 "Oeiras Parque"
               ],
               "score": 115,
@@ -61297,10 +61562,10 @@
               "cameraVariantReason": null,
               "numberingExact": true,
               "wantedNumbering": [
-                "4"
+                "13"
               ],
               "resultNumbering": [
-                "4"
+                "13"
               ],
               "variantSignals": {
                 "version": 1,
@@ -61328,29 +61593,41 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=3307215654408"
+              "url": "https://pt.webuy.com/product-detail?id=5030930109905"
             },
             {
-              "boxId": "3307215673980",
-              "boxName": "Just Dance 4 (Move)",
-              "categoryName": "Playstation3 Jogos",
-              "sellPrice": 8,
-              "cashPrice": 2,
-              "exchangePrice": 3,
+              "boxId": "5030930109738",
+              "boxName": "FIFA 13",
+              "categoryName": "Xbox 360 Jogos",
+              "sellPrice": 4,
+              "cashPrice": 0.9,
+              "exchangePrice": 1.5,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
-                "Braga Avenida Central",
-                "Ubbo",
-                "Forum Madeira",
+                "Vila Real Nosso",
+                "Parque Nascente",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Forum Coimbra",
+                "Glicínias Plaza",
+                "Serra Shopping",
                 "Torres Vedras Arena Shopping",
-                "Loures Shopping",
-                "Forum Algarve"
+                "Braga Parque",
+                "Forum Castelo Branco",
+                "Avenida Sao Joao Da Madeira",
+                "Rio Sul Shopping",
+                "Lisboa Chiado",
+                "La Vie Funchal",
+                "Forum Viseu",
+                "Guimaraes Shopping",
+                "Porto Alameda",
+                "Forum Madeira"
               ],
-              "score": 100.7,
-              "titleScore": 0.857,
+              "score": 115,
+              "titleScore": 1,
               "platformMatch": false,
               "productKind": "game",
               "productKindMatch": true,
@@ -61364,10 +61641,10 @@
               "cameraVariantReason": null,
               "numberingExact": true,
               "wantedNumbering": [
-                "4"
+                "13"
               ],
               "resultNumbering": [
-                "4"
+                "13"
               ],
               "variantSignals": {
                 "version": 1,
@@ -61395,27 +61672,96 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=3307215673980"
+              "url": "https://pt.webuy.com/product-detail?id=5030930109738"
             },
             {
-              "boxId": "3307215653494",
-              "boxName": "Just Dance 4 (Kinect)",
-              "categoryName": "Xbox 360 Jogos",
-              "sellPrice": 12,
-              "cashPrice": 5,
-              "exchangePrice": 6,
+              "boxId": "5030948111617",
+              "boxName": "Fifa 13",
+              "categoryName": "PSP Jogos",
+              "sellPrice": 6,
+              "cashPrice": 1.4,
+              "exchangePrice": 2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Castelo Branco",
+                "Lisboa Almirante",
+                "Aveiro",
+                "Coimbra",
+                "Rio Sul Shopping",
+                "Loures Shopping",
+                "Maia Shopping",
+                "Braga Parque",
+                "Glicínias Plaza"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "13"
+              ],
+              "resultNumbering": [
+                "13"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030948111617"
+            },
+            {
+              "boxId": "5030930110062",
+              "boxName": "FIFA 13",
+              "categoryName": "Wii-U Jogos",
+              "sellPrice": 4,
+              "cashPrice": 0.9,
+              "exchangePrice": 1.5,
               "availability": [
                 "Disponível em loja",
                 "Disponível online"
               ],
               "stores": [
                 "Glicínias Plaza",
-                "Maia Shopping",
                 "Porto Alameda",
-                "Lisboa Almirante"
+                "Ubbo"
               ],
-              "score": 100.7,
-              "titleScore": 0.857,
+              "score": 115,
+              "titleScore": 1,
               "platformMatch": false,
               "productKind": "game",
               "productKindMatch": true,
@@ -61429,10 +61775,10 @@
               "cameraVariantReason": null,
               "numberingExact": true,
               "wantedNumbering": [
-                "4"
+                "13"
               ],
               "resultNumbering": [
-                "4"
+                "13"
               ],
               "variantSignals": {
                 "version": 1,
@@ -61460,27 +61806,1060 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=3307215653494"
+              "url": "https://pt.webuy.com/product-detail?id=5030930110062"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "The Lapins Crétins Partent en Live",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T17:23:45.089Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "3307211503465",
+              "boxName": "Lapins Cretins Show, The",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 3.5,
+              "cashPrice": 0.5,
+              "exchangePrice": 1,
+              "availability": [],
+              "stores": [],
+              "score": 50,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3307211503465"
+            },
+            {
+              "boxId": "3307211503281",
+              "boxName": "Lapins Cretins Show, The",
+              "categoryName": "DS Jogos",
+              "sellPrice": 5,
+              "cashPrice": 1.7,
+              "exchangePrice": 2,
+              "availability": [],
+              "stores": [],
+              "score": 50,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3307211503281"
+            },
+            {
+              "boxId": "045496429911",
+              "boxName": "Live A Live",
+              "categoryName": "Switch Jogos",
+              "sellPrice": 25,
+              "cashPrice": 12,
+              "exchangePrice": 15,
+              "availability": [],
+              "stores": [],
+              "score": 33.3,
+              "titleScore": 0.333,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496429911"
+            },
+            {
+              "boxId": "711719627012",
+              "boxName": "Dogs Life",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 8,
+              "cashPrice": 1.9,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Ubbo",
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Lisboa Almirante",
+                "Olhao Algarve Outlet",
+                "LA Vie Guarda",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "Forum Viseu",
+                "Avenida Sao Joao Da Madeira",
+                "Loures Shopping",
+                "Maia Shopping",
+                "Braga Parque",
+                "Aqua Portimao Shopping Centre",
+                "Glicínias Plaza",
+                "Forum Algarve",
+                "Leiria Shopping",
+                "Oeiras Parque"
+              ],
+              "score": 30,
+              "titleScore": 0,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719627012"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "PES 2009: Pro Evolution Soccer",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T18:24:19.357Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "4012927121757",
+            "boxName": "Pro Evolution Soccer 2009",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 4,
+            "cashPrice": 0.6,
+            "exchangePrice": 1.2,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Serra Shopping",
+              "Madeira Shopping",
+              "Braga Parque",
+              "Torres Vedras Arena Shopping",
+              "Olhao Algarve Outlet",
+              "Loures Shopping",
+              "Avenida Sao Joao Da Madeira",
+              "Barreiro B Planet",
+              "Lisboa Chiado",
+              "La Vie Funchal",
+              "Ubbo",
+              "Almada Forum",
+              "Alegro Sintra",
+              "Telheiras",
+              "Forum Algarve",
+              "Leiria Shopping",
+              "Oeiras Parque",
+              "Vila Real Nosso"
+            ],
+            "score": 118.9,
+            "titleScore": 0.889,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "2009"
+            ],
+            "resultNumbering": [
+              "2009"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=4012927121757"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "4012927033357",
+              "boxName": "Pro Evolution Soccer (PES) 2009",
+              "categoryName": "Xbox 360 Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.1,
+              "exchangePrice": 0.2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Rio Sul Shopping",
+                "Forum Viseu",
+                "Alegro Sintra",
+                "Olhao Algarve Outlet",
+                "Porto Alameda",
+                "Vila Nova de Gaia Republica",
+                "LA Vie Guarda",
+                "Torres Vedras Arena Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Telheiras",
+                "Avenida Sao Joao Da Madeira",
+                "Forum Algarve",
+                "Barra Shopping",
+                "Oeiras Parque"
+              ],
+              "score": 100,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2009"
+              ],
+              "resultNumbering": [
+                "2009"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927033357"
+            },
+            {
+              "boxId": "4012927050910",
+              "boxName": "Pro Evolution Soccer 2009",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.1,
+              "exchangePrice": 0.2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Glicínias Plaza",
+                "Oeiras Parque",
+                "Leiria Shopping",
+                "Barra Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Telheiras",
+                "Lisboa Almirante",
+                "Aveiro",
+                "Coimbra",
+                "Vila Real Nosso",
+                "Vila Nova de Gaia Republica",
+                "Braga Avenida Central",
+                "Porto Santa Catarina",
+                "Porto Alameda",
+                "Estacao Viana",
+                "Olhao Algarve Outlet",
+                "LA Vie Guarda",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Almada Forum",
+                "Ubbo",
+                "Maia Shopping",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Torres Vedras Arena Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Forum Coimbra",
+                "Forum Montijo",
+                "Loures Shopping",
+                "Forum Madeira",
+                "Avenida Sao Joao Da Madeira",
+                "Barreiro B Planet",
+                "Lisboa Chiado",
+                "La Vie Funchal"
+              ],
+              "score": 88.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2009"
+              ],
+              "resultNumbering": [
+                "2009"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927050910"
+            },
+            {
+              "boxId": "4012927091135",
+              "boxName": "Pro Evolution Soccer 2009",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 3.5,
+              "cashPrice": 0.5,
+              "exchangePrice": 1,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Centro Vasco Da Gama",
+                "Aqua Portimao Shopping Centre",
+                "Braga Parque",
+                "Loures Shopping",
+                "LA Vie Guarda",
+                "Coimbra"
+              ],
+              "score": 88.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2009"
+              ],
+              "resultNumbering": [
+                "2009"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927091135"
+            },
+            {
+              "boxId": "4012927121085",
+              "boxName": "Pro Evolution Soccer 2008",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "LA Vie Guarda",
+                "Rio Sul Shopping",
+                "Almada Forum",
+                "Avenida Sao Joao Da Madeira",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Braga Avenida Central",
+                "Lisboa Almirante",
+                "Coimbra",
+                "Vila Real Nosso",
+                "Estacao Viana",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Braga Parque",
+                "Torres Vedras Arena Shopping",
+                "Serra Shopping",
+                "Forum Algarve",
+                "Centro Vasco Da Gama",
+                "Telheiras",
+                "Oeiras Parque",
+                "Parque Nascente"
+              ],
+              "score": 26.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "2009"
+              ],
+              "resultNumbering": [
+                "2008"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927121085"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "PES 6: Pro Evolution Soccer",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T18:24:19.743Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "4012927120088",
+            "boxName": "Pro Evolution Soccer 6",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 10,
+            "cashPrice": 2,
+            "exchangePrice": 3,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Alegro Sintra",
+              "Forum Algarve",
+              "Forum Coimbra",
+              "Telheiras",
+              "Porto Santa Catarina",
+              "Braga Avenida Central",
+              "Lisboa Almirante",
+              "Aveiro",
+              "Coimbra",
+              "Vila Real Nosso",
+              "Porto Alameda",
+              "Estacao Viana",
+              "Olhao Algarve Outlet",
+              "LA Vie Guarda",
+              "Leiria Shopping",
+              "Guimaraes Shopping",
+              "Almada Forum",
+              "Forum Viseu",
+              "Ubbo",
+              "La Vie Funchal",
+              "Lisboa Chiado",
+              "Rio Sul Shopping",
+              "Avenida Sao Joao Da Madeira",
+              "Forum Castelo Branco",
+              "Madeira Shopping",
+              "Braga Parque",
+              "Torres Vedras Arena Shopping",
+              "Aqua Portimao Shopping Centre",
+              "Serra Shopping",
+              "Parque Nascente",
+              "Centro Vasco Da Gama"
+            ],
+            "score": 118.9,
+            "titleScore": 0.889,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "6"
+            ],
+            "resultNumbering": [
+              "6"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=4012927120088"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "4012927032343",
+              "boxName": "Pro Evolution Soccer 6",
+              "categoryName": "Xbox 360 Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Leiria Shopping",
+                "Vila Nova de Gaia Republica",
+                "Coimbra",
+                "Porto Alameda",
+                "Estacao Viana",
+                "LA Vie Guarda",
+                "Alegro Sintra",
+                "Rio Sul Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Loures Shopping",
+                "Centro Vasco Da Gama"
+              ],
+              "score": 88.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "6"
+              ],
+              "resultNumbering": [
+                "6"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927032343"
+            },
+            {
+              "boxId": "4012927061848",
+              "boxName": "Pro Evolution Soccer 6",
+              "categoryName": "PSP Jogos",
+              "sellPrice": 6,
+              "cashPrice": 1.4,
+              "exchangePrice": 2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Lisboa Almirante",
+                "Aveiro",
+                "Olhao Algarve Outlet",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Ubbo",
+                "Rio Sul Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Forum Madeira",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Braga Parque",
+                "Serra Shopping"
+              ],
+              "score": 88.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "6"
+              ],
+              "resultNumbering": [
+                "6"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927061848"
+            },
+            {
+              "boxId": "4012927081778",
+              "boxName": "Pro Evolution Soccer 6",
+              "categoryName": "DS Jogos",
+              "sellPrice": 6,
+              "cashPrice": 2,
+              "exchangePrice": 2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Braga Parque",
+                "Loures Shopping",
+                "Ubbo"
+              ],
+              "score": 88.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "6"
+              ],
+              "resultNumbering": [
+                "6"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927081778"
+            },
+            {
+              "boxId": "4012927071922",
+              "boxName": "Pro evolution Soccer 6 (Offline)",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [],
+              "stores": [],
+              "score": 80,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "6"
+              ],
+              "resultNumbering": [
+                "6"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927071922"
             }
           ],
           "error": null,
           "deferred": false
         }
       ],
-      "cexTargetCount": 2,
-      "cexMatchedCount": 2,
-      "cexSellTotal": 22,
-      "cexCashTotal": 7,
-      "cexVoucherTotal": 9,
-      "cexBaselineSellTotal": 22,
-      "cexDiscountPct": 54.5,
-      "cexBaselineDiscountPct": 54.5,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 2,
+      "cexTargetCount": 6,
+      "cexMatchedCount": 4,
+      "cexSellTotal": 34,
+      "cexCashTotal": 6.9,
+      "cexVoucherTotal": 10.8,
+      "cexBaselineSellTotal": 34,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 5,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
-        "askPrice": 10,
+        "askPrice": 15,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -61499,10 +62878,10 @@
           "mode": "local-first-comparison",
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 2,
-          "matchedCount": 2,
+          "targetCount": 6,
+          "matchedCount": 4,
           "usableCount": 0,
-          "fullMatchCoverage": true,
+          "fullMatchCoverage": false,
           "fullPriceCoverage": false,
           "selectedCondition": "Unknown",
           "selectedReferenceEur": null,
@@ -61510,40 +62889,120 @@
           "differencePct": null,
           "references": [
             {
-              "platform": "Wii",
-              "queryTitle": "Just Dance 3",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "Just Dance 3",
-              "localUrl": "https://www.pricecharting.com/game/pal-wii/just-dance-3",
-              "looseUsd": 5.29,
-              "cibUsd": 5.52,
-              "newUsd": 9.61,
-              "looseEur": 4.9,
-              "cibEur": 5.11,
-              "newEur": 8.9,
+              "platform": "PS2",
+              "queryTitle": "Call of Duty: Modern Warfare 3",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
               "selectedCondition": "Unknown",
               "selectedLocalEur": null,
               "selectedCurrentEur": null,
               "selectedDifferencePct": null
             },
             {
-              "platform": "Wii",
-              "queryTitle": "Just Dance 4",
+              "platform": "PS2",
+              "queryTitle": "FIFA 07",
               "identitySource": "cex-high",
               "matchFound": true,
               "matchConfidence": "high",
               "matchedBy": "title",
-              "localTitle": "Just Dance 4",
-              "localUrl": "https://www.pricecharting.com/game/pal-wii/just-dance-4",
-              "looseUsd": 6.49,
-              "cibUsd": 11.27,
-              "newUsd": 14.66,
-              "looseEur": 6.01,
-              "cibEur": 10.43,
-              "newEur": 13.57,
+              "localTitle": "FIFA 07",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/fifa-07",
+              "looseUsd": 2.51,
+              "cibUsd": 3.48,
+              "newUsd": 23.43,
+              "looseEur": 2.32,
+              "cibEur": 3.22,
+              "newEur": 21.69,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Fifa 13",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "FIFA 13",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/fifa-13",
+              "looseUsd": 10.86,
+              "cibUsd": 17.61,
+              "newUsd": 41.32,
+              "looseEur": 10.05,
+              "cibEur": 16.3,
+              "newEur": 38.26,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "The Lapins Crétins Partent en Live",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Pro Evolution Soccer 2009",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Pro Evolution Soccer 2009",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/pro-evolution-soccer-2009",
+              "looseUsd": 3.36,
+              "cibUsd": 6.88,
+              "newUsd": 21.89,
+              "looseEur": 3.11,
+              "cibEur": 6.37,
+              "newEur": 20.27,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Pro Evolution Soccer 6",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Pro Evolution Soccer 6",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/pro-evolution-soccer-6",
+              "looseUsd": 3.08,
+              "cibUsd": 9.66,
+              "newUsd": 40.29,
+              "looseEur": 2.85,
+              "cibEur": 8.94,
+              "newEur": 37.3,
               "selectedCondition": "Unknown",
               "selectedLocalEur": null,
               "selectedCurrentEur": null,
@@ -61555,16 +63014,16 @@
           "sellTotal": null,
           "cashTotal": null,
           "voucherTotal": null,
-          "identitySellTotal": 22,
-          "identityCashTotal": 7,
-          "identityVoucherTotal": 9
+          "identitySellTotal": 34,
+          "identityCashTotal": 6.9,
+          "identityVoucherTotal": 10.8
         },
         "coverage": {
-          "targetCount": 2,
-          "cexIdentityExactCount": 2,
+          "targetCount": 6,
+          "cexIdentityExactCount": 4,
           "cexExactCount": 0,
           "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 2,
+          "cexConditionMismatchCount": 4,
           "cexAllHighConfidence": false,
           "pricechartingUsableCount": 0,
           "pricechartingFullCoverage": false,
@@ -61576,39 +63035,81 @@
           "conditionVerificationRequired": true,
           "componentConditions": [
             {
-              "query": "Just Dance 3",
-              "platform": "Wii",
+              "query": "Call of Duty: Modern Warfare 3",
+              "platform": "PS2",
               "condition": "Unknown",
               "mediaType": "optical",
               "pricechartingCondition": "Unknown"
             },
             {
-              "query": "Just Dance 4",
-              "platform": "Wii",
+              "query": "FIFA 07",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "FIFA 13",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "The Lapins Crétins Partent en Live",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "PES 2009: Pro Evolution Soccer",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "PES 6: Pro Evolution Soccer",
+              "platform": "PS2",
               "condition": "Unknown",
               "mediaType": "optical",
               "pricechartingCondition": "Unknown"
             }
           ],
-          "cexConditionMismatchCount": 2,
+          "cexConditionMismatchCount": 4,
           "cexConditionMismatches": [
             {
-              "query": "Just Dance 3",
-              "boxName": "Just Dance 3",
+              "query": "FIFA 07",
+              "boxName": "FIFA 07",
               "condition": "Unknown",
               "variant": "standard",
               "reason": "optical-condition-unknown"
             },
             {
-              "query": "Just Dance 4",
-              "boxName": "Just Dance 4",
+              "query": "FIFA 13",
+              "boxName": "Fifa 13",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            },
+            {
+              "query": "PES 2009: Pro Evolution Soccer",
+              "boxName": "Pro Evolution Soccer 2009",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            },
+            {
+              "query": "PES 6: Pro Evolution Soccer",
+              "boxName": "Pro Evolution Soccer 6",
               "condition": "Unknown",
               "variant": "standard",
               "reason": "optical-condition-unknown"
             }
           ],
-          "provisionalReferenceEur": 22,
-          "provisionalReferenceSource": "CeX sell identity-only; condition verification required"
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
         },
         "conservativeReferenceEur": null,
         "conservativeReferenceSource": null,
@@ -61624,7 +63125,7 @@
           "channel": "liquidation",
           "status": "unavailable",
           "advisoryOnly": true,
-          "targetCount": 2,
+          "targetCount": 6,
           "compatibleCount": 0,
           "fullCompatibleCoverage": false,
           "allHighConfidence": false,
@@ -61640,12 +63141,12 @@
       },
       "dealScore": {
         "score": 0,
-        "class": "👀 Watch",
+        "class": "Pass",
         "askReferenceRatio": null,
         "absoluteSpreadEur": null,
         "components": {
           "economics": 0,
-          "identification": 4,
+          "identification": 8,
           "valuationCoverage": -16,
           "cexMatchConfidence": -3,
           "pricechartingCoverage": -1,
@@ -61653,20 +63154,19 @@
           "liquidity": 0,
           "condition": -3,
           "bundle": -5,
-          "targetPriority": 1,
+          "targetPriority": 2,
           "explicitFakeRisk": 0
         },
         "reasons": [
-          "supported Nintendo priority contributes 1 point.",
-          "Identification confidence: medium.",
-          "Identity confirmation: not-explicit.",
-          "Identity-only CeX economics justify a condition-verification Watch, not an automated buy recommendation."
+          "PS1/PS2 priority contributes 2 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
         ],
         "warnings": [
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
           "Condition is inferred as Unknown and receives less trust.",
           "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-          "2 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "4 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
           "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
         ],
         "buyerProfile": {
@@ -61680,12 +63180,12 @@
         "signals": {
           "conservativeReferenceAvailable": false,
           "realizableReference": false,
-          "identificationConfidence": "medium",
+          "identificationConfidence": "high",
           "identityStatus": "not-explicit",
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
-          "targetPriority": "supported Nintendo",
+          "targetPriority": "PS1/PS2",
           "inferredCondition": "Unknown",
           "mediaType": "optical",
           "conditionCompatible": false,
@@ -61697,10 +63197,10 @@
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/2",
-          "cexIdentityMatchCoverage": "2/2",
-          "cexConditionMismatchCount": 2,
-          "pricechartingCoverage": "0/2",
+          "cexMatchCoverage": "0/6",
+          "cexIdentityMatchCoverage": "4/6",
+          "cexConditionMismatchCount": 4,
+          "pricechartingCoverage": "0/6",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
           "cexCashSupportsAsk": false,
@@ -61709,7 +63209,7 @@
           "explicitFakeRisk": false,
           "opticalDiscOnly": false,
           "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": true,
+          "provisionalConditionWatch": false,
           "foreignLanguageEdition": false,
           "tinyAbsoluteSpread": false,
           "gameCubeCollectorWatch": false,
@@ -63883,9 +65383,9 @@
       "cexBaselineSellTotal": 90,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 6,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
       "pricechartingNeededForDealDetection": true,
       "valuation": {
         "askPrice": 240,
@@ -64249,5 +65749,5 @@
     }
   ],
   "errors": [],
-  "generationId": "aaed46a2-3453-410d-9295-93281fd5c57e"
+  "generationId": "46ed0608-7234-42d9-8a95-73667406515e"
 }
