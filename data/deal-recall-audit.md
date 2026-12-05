@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-05T11:36:05.183Z
+Generated: 2026-12-05T12:24:41.327Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 0; selected 0; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 40
+Queue selection: eligible 7; selected 7; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -26,6 +26,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Lote 11 jogos Playstation 1 (PS1) - Em atualização](https://www.olx.pt/d/anuncio/lote-11-jogos-playstation-1-ps1-em-atualizao-IDJDC0v.html) | PS1/PS2, Bundles, High Priority | 2026-10-11T02:15:13.655Z | 2026-10-23T17:30:21.956Z | 303.252 | 31 | — | detail-queue-capacity |
 | [Caixa de transporte para jogos/cartões Nintendo 3DS (23 slots)](https://www.olx.pt/d/anuncio/caixa-de-transporte-para-jogos-cartes-nintendo-3ds-23-slots-IDIoeM7.html) | Bundles, High Priority | 2026-09-14T17:35:31.932Z | 2026-09-18T11:36:42.663Z | 90.02 | 27 | — | detail-queue-capacity |
 | [Gameboy vários jogos.](https://www.olx.pt/d/anuncio/gameboy-vrios-jogos-IDJnyHM.html) | Bundles, High Priority | 2026-10-04T16:00:25.690Z | 2026-10-16T17:31:02.545Z | 289.51 | 26 | — | detail-queue-capacity |
+| [Gameboy advance com 2 jogos](https://www.olx.pt/d/anuncio/gameboy-advance-com-2-jogos-IDJKfdn.html) | Bundles, High Priority | 2026-12-01T17:24:32.055Z | 2026-12-05T11:31:22.188Z | 90.114 | 26 | — | detail-queue-capacity |
 | [jogos ps2 usados](https://www.olx.pt/d/anuncio/jogos-ps2-usados-IDIKFPZ.html) | PS1/PS2, High Priority | 2026-09-14T19:35:40.607Z | 2026-09-18T11:36:42.663Z | 88.017 | 26 | Pass | detail-queue-capacity |
 | [Lote jogos carros ps2 com volante](https://www.olx.pt/d/anuncio/lote-jogos-carros-ps2-com-volante-IDJ8h57.html) | PS1/PS2, Bundles, High Priority | 2026-10-15T23:24:02.418Z | 2026-10-25T05:32:28.843Z | 222.141 | 25 | Pass | detail-queue-capacity |
 | [Coleção de 18 Jogos Originais PS2 – GTA, FIFA Street, Sonic, Tekken e Mais](https://www.olx.pt/d/anuncio/coleo-de-18-jogos-originais-ps2-gta-fifa-street-sonic-tekken-e-mais-IDJKeX6.html) | PS1/PS2, Bundles, High Priority | 2026-12-01T17:24:32.055Z | 2026-12-05T08:33:14.598Z | 87.145 | 25 | — | detail-queue-capacity |
@@ -445,31 +446,31 @@ Reconciled: eligible true; selected true; deferred true
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
 - **Current known timing rows:** 0
 - **Current post-deploy instrumented rows:** 0
-- **Persisted snapshot/history rows considered:** 1043
-- **Known timing timelines (historical + rigorous):** 710
+- **Persisted snapshot/history rows considered:** 1044
+- **Known timing timelines (historical + rigorous):** 711
 - **Excluded pre-deploy timing timelines:** 63
-- **Unique post-deploy instrumented timelines:** 647
+- **Unique post-deploy instrumented timelines:** 648
 - **Complete T0 → T4 timelines:** 81 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 647 | 81 | 23.5% | 75.972 | 77.04 |
-| High Priority | 568 | 60 | 24.8% | 66.127 | 50.142 |
+| All eligible | 648 | 81 | 23.5% | 75.972 | 77.04 |
+| High Priority | 569 | 60 | 24.8% | 66.127 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 171 | 52 | 52.6% | 7.765 | 12.229 |
 | GameCube | 4 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 198 | 0 | 16.2% | 80.056 | 108.142 |
-| Bundles | 393 | 11 | 15.5% | 74.011 | 51.194 |
+| Bundles | 394 | 11 | 15.5% | 75.043 | 51.194 |
 
 ## Run metrics
 
-- **eligible_total:** 0
-- **selected_total:** 0
+- **eligible_total:** 7
+- **selected_total:** 7
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 0
-- **fresh_unattempted_selected:** 0
+- **fresh_unattempted_total:** 5
+- **fresh_unattempted_selected:** 5
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -483,24 +484,24 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 0
+- **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 0
+- **eligible_retry_state_partial_bundle:** 2
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 0
-- **retry_selected_share:** unknown
+- **retry_selected_total:** 2
+- **retry_selected_share:** 0.2857
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 0 | — | — | — | — |
-| queue_to_first_valuation_attempt | 0 | — | — | — | — |
+| discovery_to_queue | 7 | 0 | 0 | 0.01 | 0.01 |
+| queue_to_first_valuation_attempt | 7 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 81 | 6.12 | 12.17 | 42.22 | 144.23 |
 | discovery_to_shortlist_watch_or_better | 14 | 6.19 | 24.2 | 42.22 | 77.04 |
-| t0_to_t1_detail_selection | 647 | 6.12 | 24.53 | 75.97 | 1752.08 |
-| t1_to_t2_detail_fetch | 647 | 0.03 | 0.05 | 0.07 | 329.99 |
+| t0_to_t1_detail_selection | 648 | 6.12 | 24.53 | 75.97 | 1752.08 |
+| t1_to_t2_detail_fetch | 648 | 0.03 | 0.05 | 0.07 | 329.99 |
 | t2_to_t3_first_reference | 81 | 0.06 | 0.09 | 0.11 | 39.07 |
 | t3_to_t4_final_decision | 81 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 268 | 6.2 | 42.2 | 77.04 | 1752.13 |
