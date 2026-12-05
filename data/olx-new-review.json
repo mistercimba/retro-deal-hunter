@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T05:24:00.694Z",
+    "generatedAt": "2026-12-05T08:26:33.819Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,36 +16,36 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83168,
-      "rotationOffset": 32,
+      "rotationSlot": 83169,
+      "rotationOffset": 11,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 214,
+    "feedbackSuppressedCount": 226,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 88,
-      "terminal-card:unsupported-platform": 119,
+      "terminal-card:standalone-accessory": 87,
+      "terminal-card:unsupported-platform": 126,
       "terminal-card:wanted-only": 3,
-      "terminal-card:per-item-catalogue": 4
+      "terminal-card:per-item-catalogue": 10
     },
-    "directLinksFound": 1484,
-    "candidates": 2,
-    "eligible": 104,
-    "newCandidates": 2,
+    "directLinksFound": 1536,
+    "candidates": 1,
+    "eligible": 89,
+    "newCandidates": 1,
     "detailAttempts": 90,
     "detailSuccesses": 89,
     "detailFailures": 1,
-    "detailDeferred": 18491,
-    "reviewQueueRemaining": 18491,
+    "detailDeferred": 18587,
+    "reviewQueueRemaining": 18587,
     "detailFailureDetails": [
       {
-        "id": "IDJAtsl",
-        "status": 410,
+        "id": "IDJKfT4",
+        "status": 404,
         "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/vendo-consola-de-jogos-novo-IDJAtsl.html"
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/stock-disponvel-consolas-retro-r36s-15-000-jogos-IDJKfT4.html"
       }
     ],
     "searchErrors": [],
@@ -82,7 +82,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -103,11 +103,11 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 50,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
@@ -126,7 +126,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -137,7 +137,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -169,7 +169,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 88,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -236,7 +236,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -264,8 +264,107 @@
           "truncated": true
         },
         {
-          "label": "GBC",
-          "query": "jogos game boy color",
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "lote jogos sega",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "consola sega",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 42,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega drive",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -275,19 +374,30 @@
           "truncated": true
         },
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
+          "label": "Sega",
+          "query": "jogos master system",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 27,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega cd",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
+          "label": "Sega",
+          "query": "jogos sega saturn",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -297,41 +407,8 @@
           "truncated": true
         },
         {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii U",
-          "query": "jogos wii u",
+          "label": "Sega",
+          "query": "jogos dreamcast",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -341,132 +418,55 @@
           "truncated": true
         },
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
+          "label": "PS1",
+          "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 49,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
+          "label": "PS1",
+          "query": "jogos playstation 1",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "consola ps2",
+          "label": "PS2",
+          "query": "jogos ps2",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 87,
+          "pagesFetched": 1,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "playstation 1 consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 86,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola nintendo 64",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "super nintendo consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo nes consola",
+          "label": "NES",
+          "query": "jogos nes",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy consola",
+          "label": "SNES",
+          "query": "jogos snes",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy color consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance sp",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -476,39 +476,39 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 120,
-      "attemptedListings": 6,
+      "queuedForVisual": 96,
+      "attemptedListings": 7,
       "completedThisRun": 79,
       "cacheHitsThisRun": 73,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 41,
+      "deferredThisRun": 17,
       "noImagesThisRun": 0,
-      "imagesSelected": 16,
+      "imagesSelected": 24,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
-      "phaseBudgetExhausted": false,
-      "elapsedMs": 47694,
+      "phaseBudgetExhausted": true,
+      "elapsedMs": 180005,
       "provider": {
-        "apiRequests": 8,
+        "apiRequests": 7,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 1,
-        "fallbackApiRequests": 7,
+        "activeModel": "gemini-3.7-flash",
+        "primaryApiRequests": 7,
+        "fallbackApiRequests": 0,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 1,
-        "transientRetries": 1,
-        "fallbackActive": true,
-        "fallbackActivations": 1,
+        "fallbackTransientRetries": 0,
+        "transientRetries": 0,
+        "fallbackActive": false,
+        "fallbackActivations": 0,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 212,
-        "deferred": 41,
+        "completed": 144,
+        "deferred": 17,
         "missing": 1
       }
     },
@@ -518,7 +518,7 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 1,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -527,47 +527,47 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJKmAu",
-      "url": "https://www.olx.pt/d/anuncio/conjunto-de-jogos-nintendo-wii-testados-a-4-99-cada-IDJKmAu.html",
-      "title": "Conjunto de Jogos Nintendo WII testados a 4,99 cada",
-      "description": "Vendo conjunto de jogos de NINTENDO WII testados, cada um a 4 ,99 . Ótima oportunidade para adicionar novos títulos à tua coleção! Veja a lista para saber quais estão disponíveis Preço unitário. Se comprar em quantidade faço desconto Entrego em mão ou envio pelo correio Jogos: - Billy the Wizard Rocket Broomstick Racing Nintendo WII - Monopoly -)",
-      "price": 4.99,
+      "id": "IDJKeX6",
+      "url": "https://www.olx.pt/d/anuncio/coleo-de-18-jogos-originais-ps2-gta-fifa-street-sonic-tekken-e-mais-IDJKeX6.html",
+      "title": "Coleção de 18 Jogos Originais PS2 – GTA, FIFA Street, Sonic, Tekken e Mais",
+      "description": "Coleção de 18 jogos originais para PlayStation 2, com títulos das séries GTA, FIFA Street, Sonic e Tekken, entre outros. Vendo coleção de 18 jogos originais para PlayStation 2 (PS2). Inclui os seguintes títulos: * GTA III * FIFA Street * FIFA Street 2 (2 unidades) * Sonic Heroes * Tekken 4 * Rocky Legends * FIFA 07 * FIFA 08 * FIFA 09 * FIFA 10 * UEFA Euro 2008 * Sensible Soccer 2006 * Narnia: Prince Caspian * Soccer Life 2 * Drag USA * Top Trumps: Dogs & Dinosaurs * Operation Air Assault 2 Estado: * Jogos usados. * Caixas originais. * Não testados por falta de consola PS2. * Vendidos no estado em que se encontram. Boa oportunidade para colecionadores ou apreciadores da PlayStation 2. Possibilidade de venda do conjunto completo ou individualmente. Preço do lote: 70€ negociáveis. Entrega em mão ou envio a combinar. Mais informações ou fotografias por mensagem privada.",
+      "price": 70,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/fs55puiwddyf-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/4tryfcsryrji-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/fs55puiwddyf-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/fs55puiwddyf-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4tryfcsryrji-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4tryfcsryrji-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-05T05:29:07.228Z",
+      "fetchedAt": "2026-12-05T08:35:36.063Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Conjunto de Jogos Nintendo WII testados a 4,99 cada",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 4.99,
+        "advertisedTitle": "Coleção de 18 Jogos Originais PS2 – GTA, FIFA Street, Sonic, Tekken e Mais",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 70,
         "currency": "EUR",
-        "description": "Vendo conjunto de jogos de NINTENDO WII testados, cada um a 4 ,99 . Ótima oportunidade para adicionar novos títulos à tua coleção! Veja a lista para saber quais estão disponíveis Preço unitário. Se comprar em quantidade faço desconto Entrego em mão ou envio pelo correio Jogos: - Billy the Wizard Rocket Broomstick Racing Nintendo WII - Monopoly -)",
+        "description": "Coleção de 18 jogos originais para PlayStation 2, com títulos das séries GTA, FIFA Street, Sonic e Tekken, entre outros. Vendo coleção de 18 jogos originais para PlayStation 2 (PS2). Inclui os seguintes títulos: * GTA III * FIFA Street * FIFA Street 2 (2 unidades) * Sonic Heroes * Tekken 4 * Rocky Legends * FIFA 07 * FIFA 08 * FIFA 09 * FIFA 10 * UEFA Euro 2008 * Sensible Soccer 2006 * Narnia: Prince Caspian * Soccer Life 2 * Drag USA * Top Trumps: Dogs & Dinosaurs * Operation Air Assault 2 Estado: * Jogos usados. * Caixas originais. * Não testados por falta de consola PS2. * Vendidos no estado em que se encontram. Boa oportunidade para colecionadores ou apreciadores da PlayStation 2. Possibilidade de venda do conjunto completo ou individualmente. Preço do lote: 70€ negociáveis. Entrega em mão ou envio a combinar. Mais informações ou fotografias por mensagem privada.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/fs55puiwddyf-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/fs55puiwddyf-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4tryfcsryrji-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4tryfcsryrji-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
+          "statedCount": 18,
+          "soldSignal": true,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Super Mario Galaxy",
-            "platform": "Wii",
+            "label": "Hitman: Blood Money",
+            "platform": "PC",
             "edition": null,
             "region": null,
             "confidence": 0.95,
@@ -581,8 +581,38 @@
           },
           {
             "type": "game",
-            "label": "Super Mario Galaxy 2",
-            "platform": "Wii",
+            "label": "Operation Air Assault 2",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Rocky Legends",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Kane & Lynch 2: Dog Days",
+            "platform": "PC",
             "edition": null,
             "region": null,
             "confidence": 0.95,
@@ -596,10 +626,10 @@
           },
           {
             "type": "game",
-            "label": "Wii Party",
-            "platform": "Wii",
+            "label": "Grand Theft Auto III",
+            "platform": "PS2",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -611,10 +641,10 @@
           },
           {
             "type": "game",
-            "label": "Super Smash Bros. Brawl",
-            "platform": "Wii",
+            "label": "Drag Racer USA",
+            "platform": "PS2",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -626,13 +656,223 @@
           },
           {
             "type": "game",
-            "label": "Mario Kart Wii",
-            "platform": "Wii",
+            "label": "FIFA 09",
+            "platform": "PS2",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA Street 2",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Soccer Life 2",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 10",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA Street 2",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sensible Soccer 2006",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sonic Heroes",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA Street",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 08",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "UEFA Euro 2008",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Top Trumps: Dogs & Dinosaurs",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Chronicles of Narnia: Prince Caspian",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tekken 4",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 07",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Games total",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 20,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -649,8 +889,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Conjunto de Jogos Nintendo WII testados a 4,99 cada",
-          "advertisedPlatform": "Wii",
+          "advertisedTitle": "Coleção de 18 Jogos Originais PS2 – GTA, FIFA Street, Sonic, Tekken e Mais",
+          "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -659,36 +899,72 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
+        "conflicts": [
+          {
+            "type": "text-visual-count",
+            "severity": "high",
+            "textCount": 18,
+            "visibleCount": 20,
+            "message": "Photos and listing text disagree on the advertised item count."
+          },
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 115,
+      "discoveryPriority": 130,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "Bundle",
-          "query": "lote nintendo wii",
+          "query": "lote ps2",
           "overlapTerms": [
-            "wii"
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "overlapTerms": [
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 4.99,
+      "dealScore": 90,
+      "effectivePrice": 70,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 4.99,
-        "effectivePrice": 4.99,
-        "saleMode": "advertised",
+        "advertisedPrice": 70,
+        "effectivePrice": 70,
+        "saleMode": "whole-lot",
         "note": null
       },
       "skipAutomatedValuation": false,
@@ -696,7 +972,19 @@
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote nintendo wii"
+          "query": "lote ps2"
+        },
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos"
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2"
         }
       ],
       "verdict": "REVIEW",
@@ -709,192 +997,35 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 4.99,
+        "headlinePriceEur": 70,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 4.99,
+        "effectivePriceEur": 70,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-03T17:25:03.341Z",
-        "detailSelectedAt": "2026-12-03T20:30:08.896Z",
-        "detailFetchedAt": "2026-12-05T05:29:07.228Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDHf2iu",
-      "url": "https://www.olx.pt/d/anuncio/consola-wii-com-jogos-IDHf2iu.html",
-      "title": "Consola Wii com jogos",
-      "description": "Consola Wii preta com jogos Como nova Utilizada poucas vezes Com cabos e sensor de movimento",
-      "price": 55,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/dnf7k2sdq9un2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dnf7k2sdq9un2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7y3og5147qqx1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/05lslk0ybrmk-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ez8osc9qrzj42-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/c9bnxw8fftjc1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dnf7k2sdq9un2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-05T05:30:55.833Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Consola Wii com jogos",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 55,
-        "currency": "EUR",
-        "description": "Consola Wii preta com jogos Como nova Utilizada poucas vezes Com cabos e sensor de movimento",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dnf7k2sdq9un2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7y3og5147qqx1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/05lslk0ybrmk-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ez8osc9qrzj42-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/c9bnxw8fftjc1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dnf7k2sdq9un2-PT/image;s=1200x0"
+        "priceVariants": [
+          {
+            "priceEur": 70,
+            "status": "unknown",
+            "evidence": "Coleção de 18 jogos originais para PlayStation 2, com títulos das séries GTA, FIFA Street, Sonic e Tekken, entre outros. Vendo coleção de 18 jogos originais para PlayStation 2 (PS2). Inclui os seguintes títulos: * GTA II"
+          }
         ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Consola Wii com jogos",
-          "advertisedPlatform": "Wii",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
-      },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 50,
-      "matchedQueryEvidence": [
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
-          "overlapTerms": [
-            "wii"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola",
-          "overlapTerms": [
-            "wii"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 50,
-      "dealScore": 40,
-      "effectivePrice": 55,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 55,
-        "effectivePrice": 55,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "gamecube consola jogos"
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube"
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo nes consola"
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola"
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 55,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 55,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-09-23T05:23:58.144Z",
-        "detailSelectedAt": "2026-12-05T05:28:59.995Z",
-        "detailFetchedAt": "2026-12-05T05:30:55.833Z",
+        "firstDirectObservedAt": "2026-12-01T17:24:32.055Z",
+        "detailSelectedAt": "2026-12-05T08:33:14.598Z",
+        "detailFetchedAt": "2026-12-05T08:35:36.063Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 263
+        "detailDeferredRunsBeforeSelection": 25
       }
     }
   ],
-  "generationId": "993bdc40-c9ed-4039-a5f1-c64bd3dbbdad"
+  "generationId": "09fee2c0-9092-46d7-a270-5d79ec66977e"
 }
