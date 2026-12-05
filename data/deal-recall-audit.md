@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-05T18:24:20.467Z
+Generated: 2026-12-05T19:23:44.204Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 2; selected 2; deferred 0
+Queue selection: eligible 12; selected 12; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -26,7 +26,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Lote 11 jogos Playstation 1 (PS1) - Em atualização](https://www.olx.pt/d/anuncio/lote-11-jogos-playstation-1-ps1-em-atualizao-IDJDC0v.html) | PS1/PS2, Bundles, High Priority | 2026-10-11T02:15:13.655Z | 2026-10-23T17:30:21.956Z | 303.252 | 31 | — | detail-queue-capacity |
 | [Caixa de transporte para jogos/cartões Nintendo 3DS (23 slots)](https://www.olx.pt/d/anuncio/caixa-de-transporte-para-jogos-cartes-nintendo-3ds-23-slots-IDIoeM7.html) | Bundles, High Priority | 2026-09-14T17:35:31.932Z | 2026-09-18T11:36:42.663Z | 90.02 | 27 | — | detail-queue-capacity |
 | [Gameboy vários jogos.](https://www.olx.pt/d/anuncio/gameboy-vrios-jogos-IDJnyHM.html) | Bundles, High Priority | 2026-10-04T16:00:25.690Z | 2026-10-16T17:31:02.545Z | 289.51 | 26 | — | detail-queue-capacity |
-| [Gameboy advance com 2 jogos](https://www.olx.pt/d/anuncio/gameboy-advance-com-2-jogos-IDJKfdn.html) | Bundles, High Priority | 2026-12-01T17:24:32.055Z | 2026-12-05T11:31:22.188Z | 90.114 | 26 | — | detail-queue-capacity |
+| [Gameboy advance com 2 jogos](https://www.olx.pt/d/anuncio/gameboy-advance-com-2-jogos-IDJKfdn.html) | Bundles, High Priority | 2026-12-01T17:24:32.055Z | 2026-12-05T11:31:22.188Z | 90.114 | 26 | Pass | detail-queue-capacity |
 | [jogos ps2 usados](https://www.olx.pt/d/anuncio/jogos-ps2-usados-IDIKFPZ.html) | PS1/PS2, High Priority | 2026-09-14T19:35:40.607Z | 2026-09-18T11:36:42.663Z | 88.017 | 26 | Pass | detail-queue-capacity |
 | [Lote jogos carros ps2 com volante](https://www.olx.pt/d/anuncio/lote-jogos-carros-ps2-com-volante-IDJ8h57.html) | PS1/PS2, Bundles, High Priority | 2026-10-15T23:24:02.418Z | 2026-10-25T05:32:28.843Z | 222.141 | 25 | Pass | detail-queue-capacity |
 | [Coleção de 18 Jogos Originais PS2 – GTA, FIFA Street, Sonic, Tekken e Mais](https://www.olx.pt/d/anuncio/coleo-de-18-jogos-originais-ps2-gta-fifa-street-sonic-tekken-e-mais-IDJKeX6.html) | PS1/PS2, Bundles, High Priority | 2026-12-01T17:24:32.055Z | 2026-12-05T08:33:14.598Z | 87.145 | 25 | — | detail-queue-capacity |
@@ -426,7 +426,6 @@ Reconciled: eligible true; selected true; deferred true
 | [Zelda " The legend of breath of the wild"](https://www.olx.pt/d/anuncio/zelda-the-legend-of-breath-of-the-wild-IDJEwWM.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos](https://www.olx.pt/d/anuncio/consola-super-nintendo-classic-mini-2-comandos-21-jogos-IDJKk9A.html) | Bundles, High Priority | 2026-12-02T20:24:45.494Z | 2026-12-02T23:30:27.321Z | 3.095 | 1 | — | detail-queue-capacity |
 | [Conjunto de Jogos Nintendo WII testados a 4,99 cada](https://www.olx.pt/d/anuncio/conjunto-de-jogos-nintendo-wii-testados-a-4-99-cada-IDJKmAu.html) | Bundles, High Priority | 2026-12-03T17:25:03.341Z | 2026-12-03T20:30:08.896Z | 3.085 | 1 | — | detail-queue-capacity |
-| [Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance](https://www.olx.pt/d/anuncio/nintendo-switch-v1-2017-unpatched-dock-zelda-just-dance-IDJKuMl.html) | Zelda, Bundles, High Priority | 2026-12-05T14:26:37.257Z | 2026-12-05T17:31:17.336Z | 3.078 | 1 | Pass | partial-bundle-coverage |
 | [4 jogos PS2 - Bakugan Duel Masters Crazy Frog](https://www.olx.pt/d/anuncio/4-jogos-ps2-bakugan-duel-masters-crazy-frog-IDI21mX.html) | PS1/PS2, Bundles, High Priority | 2026-09-15T14:41:29.859Z | 2026-09-15T17:35:28.134Z | 2.9 | 1 | — | detail-queue-capacity |
 | [Pack 3 jogos para GBA](https://www.olx.pt/d/anuncio/pack-3-jogos-para-gba-IDJmfi7.html) | Bundles, High Priority | 2026-09-18T15:34:07.442Z | 2026-09-18T17:36:22.729Z | 2.038 | 1 | — | detail-queue-capacity |
 | [Pack 3 jogos para GBA](https://www.olx.pt/d/anuncio/pack-3-jogos-para-gba-IDJmfg9.html) | Bundles, High Priority | 2026-09-18T15:34:07.442Z | 2026-09-18T17:36:22.729Z | 2.038 | 1 | — | detail-queue-capacity |
@@ -445,8 +444,8 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
+- **Current known timing rows:** 2
+- **Current post-deploy instrumented rows:** 2
 - **Persisted snapshot/history rows considered:** 1045
 - **Known timing timelines (historical + rigorous):** 712
 - **Excluded pre-deploy timing timelines:** 63
@@ -457,21 +456,21 @@ Reconciled: eligible true; selected true; deferred true
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 649 | 82 | 23.4% | 75.972 | 77.04 |
-| High Priority | 570 | 61 | 24.7% | 66.127 | 50.142 |
+| All eligible | 649 | 82 | 23.6% | 75.972 | 77.04 |
+| High Priority | 570 | 61 | 24.9% | 66.127 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
-| Zelda | 172 | 52 | 52.3% | 7.765 | 12.229 |
+| Zelda | 171 | 52 | 52.6% | 7.765 | 12.229 |
 | GameCube | 4 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 198 | 0 | 16.2% | 80.056 | 108.142 |
-| Bundles | 395 | 12 | 15.4% | 75.043 | 144.226 |
+| Bundles | 395 | 12 | 15.7% | 75.043 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 2
-- **selected_total:** 2
+- **eligible_total:** 12
+- **selected_total:** 12
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 0
-- **fresh_unattempted_selected:** 0
+- **fresh_unattempted_total:** 5
+- **fresh_unattempted_selected:** 5
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -485,20 +484,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 2
+- **bundle_deferred:** 5
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 2
+- **eligible_retry_state_partial_bundle:** 7
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 2
-- **retry_selected_share:** 1
+- **retry_selected_total:** 7
+- **retry_selected_share:** 0.5833
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 1 | 0.05 | 0.05 | 0.05 | 0.05 |
-| queue_to_first_valuation_attempt | 2 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 11 | 0 | 0.01 | 0.03 | 3.04 |
+| queue_to_first_valuation_attempt | 12 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 82 | 6.12 | 12.2 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 14 | 6.19 | 24.2 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 649 | 6.12 | 24.53 | 75.97 | 1752.08 |
