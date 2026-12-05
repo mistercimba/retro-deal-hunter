@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T10:24:08.640Z",
-    "sourceReviewGeneratedAt": "2026-12-05T10:23:21.667Z",
-    "sourceCandidatesGeneratedAt": "2026-12-05T10:21:34.834Z",
+    "generatedAt": "2026-12-05T11:25:08.721Z",
+    "sourceReviewGeneratedAt": "2026-12-05T11:23:03.222Z",
+    "sourceCandidatesGeneratedAt": "2026-12-05T11:21:33.471Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 129,
-    "visualInputCount": 130,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 82,
+    "visualInputCount": 82,
     "enabled": true,
-    "eligibleCount": 130,
+    "eligibleCount": 82,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 2,
-      "zelda-other": 3,
-      "gamecube": 14,
-      "ps1-ps2": 73,
+      "zelda-nes": 0,
+      "zelda-other": 1,
+      "gamecube": 13,
+      "ps1-ps2": 47,
       "bundle": 8,
-      "other": 30
+      "other": 13
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 1,
       "gamecube": 2,
-      "ps1-ps2": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 2,
-      "gamecube": 12,
-      "ps1-ps2": 72,
+      "zelda-nes": 0,
+      "zelda-other": 0,
+      "gamecube": 11,
+      "ps1-ps2": 45,
       "bundle": 7,
-      "other": 30
+      "other": 13
     },
-    "completedCount": 5,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 124,
+    "deferredByBudget": 76,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,337 +55,28 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 6,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
       "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 2,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 5
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11013489541",
-      "title": "Jeu NES / Nintendo - The legend of the zelda",
-      "price": "40.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11013489541-jeu-nes-nintendo-the-legend-of-the-zelda",
-      "components": [
-        {
-          "label": "The Legend of Zelda",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 40,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 40,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a31d3e8a064a1af99775c66bbad4d22d4d1b4877134a51aa7f11e054d86ed632"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11025317168",
-      "title": "The Legend of Zelda : Twilight Princess - Nintendo Wii",
-      "price": "25.00",
-      "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11025317168",
-      "components": [
-        {
-          "label": "The Legend of Zelda: Twilight Princess",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: Twilight Princess",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 25,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a1905f61e064b4ec530a01df23b4887f43b46809e5caaa3bddb8949d526e7856"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11092821770",
-      "title": "Spec Ops : lot de 4 épisodes - Jeux Sony PlayStation 1",
-      "price": "12.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11092821770-spec-ops-lot-de-4-episodes-jeux-sony-playstation-1",
-      "components": [
-        {
-          "label": "Spec Ops: Airborne Commando",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Spec Ops: Covert Assault",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Spec Ops: Ranger Elite",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Spec Ops: Stealth Patrol",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Spec Ops: Airborne Commando",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Spec Ops: Covert Assault",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Spec Ops: Ranger Elite",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Spec Ops: Stealth Patrol",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 12,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0bdf93ec1821e814c26eeab11592522564d3540cf0d4de1b933ca8886370c86f"
-    }
-  ]
+  "items": []
 }

@@ -1,35 +1,32 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T10:23:21.667Z
+Generated: 2026-12-05T11:23:03.222Z
 Detail provider: direct-browser
-New candidates received: 193
+New candidates received: 133
 Carried from previous queue: 299
-Review queue considered: 492
-Uncached candidates before retention: 492
+Review queue considered: 432
+Uncached candidates before retention: 430
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 192 (0 stale + 192 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 130 (0 stale + 130 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Jeu NES / Nintendo - The legend of the zelda | 40.00 EUR | — | NES confirmed | Jeu NES / Nintendo - The legend of the zelda - Jeu NES / Nintendo - The legend of the zelda. 🚨la cartouche a un défaut à l’arrière voir photos 🚨 mais elle fonctionne parfaitement 😉 | — | [Open on Vinted](https://www.vinted.pt/items/11013489541-jeu-nes-nintendo-the-legend-of-the-zelda) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Classic NES Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
@@ -134,13 +131,13 @@ Terminal detail failures evicted: 0
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 Jeux Game Boy Advance - Metroid Fusion + Zelda four swords link to the past en boite version fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Consola Game Boy Advance SP edición Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link – Nintendo NES – Version Française PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes ita — remains in bounded persistent queue; detail budget exhausted for this run
@@ -314,8 +311,10 @@ Terminal detail failures evicted: 0
 - 11 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Game cube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Cube et Jeu Dragon Ball. — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo game cube + Mario kart sans boîte — remains in bounded persistent queue; detail budget exhausted for this run
+- Link's Crossbow Training Zelda Nintendo Wii PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: Twillight Princess EN GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: Collector's Edition EN GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: The Wind Waker GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +323,12 @@ Terminal detail failures evicted: 0
 - Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda A Link to the Past Four Swords GBA Multiidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - House de protection - Nintendo Switch - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Link’s Awakening DX – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Classic NES Zelda — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Manette Nintendo wii noire lot complet non officiel #2258 #2257 — Obvious non-game/accessory/packaging listing
+- Action Replay PS1 violet – Fonctionnel — Obvious non-game/accessory/packaging listing
