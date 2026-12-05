@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T05:48:56.521Z",
+  "generatedAt": "2026-12-05T09:48:56.885Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -435753,11 +435753,10 @@
       "sellPrice": 8,
       "cashPrice": 1.9,
       "exchangePrice": 3,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Loures Shopping"
@@ -655282,7 +655281,6 @@
         "Madeira Shopping",
         "Maia Shopping",
         "Oeiras Parque",
-        "Olhao Algarve Outlet",
         "Porto Alameda",
         "Porto Santa Catarina",
         "Rio Sul Shopping",
@@ -739045,85 +739043,24 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-05T03:09:37.202Z",
+    "previousGeneratedAt": "2026-12-05T05:48:56.521Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 2,
-    "sellPriceChangedCount": 21,
-    "cashPriceChangedCount": 17,
-    "voucherPriceChangedCount": 19,
+    "removedOnlineCount": 1,
+    "sellPriceChangedCount": 0,
+    "cashPriceChangedCount": 0,
+    "voucherPriceChangedCount": 0,
     "availabilityChangedCount": 2,
-    "changedProductCount": 23,
+    "changedProductCount": 2,
     "addedOnlineKeys": [],
     "removedOnlineKeys": [
-      "NES|045496430399C",
-      "NES|045496630621C"
+      "PS2|711719647652"
     ],
-    "sellPriceChangedKeys": [
-      "GameCube|045496393564",
-      "GameCube|045496960018",
-      "GameCube|045496960346",
-      "GameCube|045496960384",
-      "GameCube|045496960421",
-      "GameCube|045496961275",
-      "GameCube|045496961305",
-      "GameCube|3546430102596",
-      "GameCube|4012927090077",
-      "GameCube|5026555250399",
-      "GameCube|5030917016486",
-      "GameCube|5030917018923",
-      "GameCube|5030917023125",
-      "GameCube|5030930031176",
-      "GameCube|5030931031380",
-      "GameCube|5030931052347",
-      "GameCube|5030944029800",
-      "GameCube|5032921018012",
-      "GameCube|5055060950135",
-      "GameCube|5055060950456",
-      "GameCube|5060004763580"
-    ],
-    "cashPriceChangedKeys": [
-      "GameCube|045496393564",
-      "GameCube|045496960018",
-      "GameCube|045496960384",
-      "GameCube|045496960421",
-      "GameCube|045496961305",
-      "GameCube|3546430102596",
-      "GameCube|4012927090077",
-      "GameCube|5026555250399",
-      "GameCube|5030917016486",
-      "GameCube|5030917018923",
-      "GameCube|5030917023125",
-      "GameCube|5030930031176",
-      "GameCube|5030931031380",
-      "GameCube|5030931052347",
-      "GameCube|5030944029800",
-      "GameCube|5055060950135",
-      "GameCube|5060004763580"
-    ],
-    "voucherPriceChangedKeys": [
-      "GameCube|045496393564",
-      "GameCube|045496960018",
-      "GameCube|045496960346",
-      "GameCube|045496960384",
-      "GameCube|045496960421",
-      "GameCube|045496961275",
-      "GameCube|045496961305",
-      "GameCube|3546430102596",
-      "GameCube|4012927090077",
-      "GameCube|5030917016486",
-      "GameCube|5030917018923",
-      "GameCube|5030917023125",
-      "GameCube|5030930031176",
-      "GameCube|5030931031380",
-      "GameCube|5030944029800",
-      "GameCube|5032921018012",
-      "GameCube|5055060950135",
-      "GameCube|5055060950456",
-      "GameCube|5060004763580"
-    ],
+    "sellPriceChangedKeys": [],
+    "cashPriceChangedKeys": [],
+    "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "NES|045496430399C",
-      "NES|045496630621C"
+      "PS2|711719647652",
+      "Switch|0045496420444"
     ]
   }
 }

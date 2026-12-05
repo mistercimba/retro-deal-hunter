@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-05T05:48:58.363Z
+Generated: 2026-12-05T09:48:58.217Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-05T05:48:56.521Z
+Catalog: 2026-12-05T09:48:56.885Z
 Bootstrap: no
-Current online: 5289
+Current online: 5288
 Tracked products: 16535
-Events: 2
+Events: 1
 Deal alerts: 0
 
 ## Event counts
@@ -16,7 +16,7 @@ Deal alerts: 0
 |---|---:|
 | NEW_ONLINE | 0 |
 | RESTOCK | 0 |
-| OUT_OF_STOCK | 2 |
+| OUT_OF_STOCK | 1 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
 | VOUCHER_PRICE_INCREASE | 0 |
@@ -25,6 +25,5 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| OUT_OF_STOCK | Boulder Dash, Sem Caixa | NES | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496430399C) |
-| OUT_OF_STOCK | Dr. Mario, Sem Caixa | NES | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496630621C) |
+| OUT_OF_STOCK | Eyetoy Monkey Mania | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=711719647652) |
 
