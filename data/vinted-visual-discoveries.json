@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T23:23:10.480Z",
-    "sourceReviewGeneratedAt": "2026-12-04T23:22:30.491Z",
-    "sourceCandidatesGeneratedAt": "2026-12-04T23:21:23.407Z",
+    "generatedAt": "2026-12-05T07:23:56.628Z",
+    "sourceReviewGeneratedAt": "2026-12-05T07:23:18.275Z",
+    "sourceCandidatesGeneratedAt": "2026-12-05T07:21:32.634Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 43,
-    "visualInputCount": 44,
+    "freshCandidateInputCount": 186,
+    "visualInputCount": 187,
     "enabled": true,
-    "eligibleCount": 44,
+    "eligibleCount": 187,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 4,
-      "gamecube": 1,
-      "ps1-ps2": 30,
-      "bundle": 5,
-      "other": 3
+      "zelda-nes": 0,
+      "zelda-other": 26,
+      "gamecube": 33,
+      "ps1-ps2": 83,
+      "bundle": 24,
+      "other": 21
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
+      "zelda-nes": 0,
+      "zelda-other": 3,
       "gamecube": 1,
-      "ps1-ps2": 2,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 3,
-      "gamecube": 0,
-      "ps1-ps2": 28,
-      "bundle": 4,
-      "other": 3
+      "zelda-other": 23,
+      "gamecube": 32,
+      "ps1-ps2": 82,
+      "bundle": 23,
+      "other": 21
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 38,
+    "deferredByBudget": 181,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -81,20 +81,32 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11014024238",
-      "title": "The Legend of Zelda (nes-ZL-FRA)",
-      "price": "35.00",
+      "listingId": "10417413891",
+      "title": "Lot jeux GameCube : Zelda the Windwaker édition limitée+ Pokémon Colosseum",
+      "price": "115.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11014024238-the-legend-of-zelda-nes-zl-fra",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/10417413891-lot-jeux-gamecube-zelda-the-windwaker-edition-limitee-pokemon-colosseum",
       "components": [
         {
-          "label": "The Legend of Zelda",
+          "label": "The Legend of Zelda: The Wind Waker Limited Edition",
           "type": "game",
-          "platform": "NES",
+          "platform": "GameCube",
+          "edition": "Limited Edition",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Pokémon Colosseum",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
-          "region": "FRA",
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
@@ -103,40 +115,53 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
+            "title": "The Legend of Zelda: The Wind Waker Limited Edition",
+            "platform": "GameCube",
+            "edition": "Limited Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Pokémon Colosseum",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
               1
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
+        "saleMode": "whole-lot",
+        "confidence": "high",
         "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 35,
+        "effectiveListingPrice": 115,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 35,
+          "bundleUnitPrice": 57.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0286
+          "identifiedValueDensity": 0.0174
         },
         "evidence": {
           "positive": {
@@ -145,30 +170,291 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
+            "listingWideAskingPrice": 115,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8180f82a8744190928369b2c3dff9edd5dc3eeb0700583b0f0dcf6a9d2282a44"
+      "visualInputFingerprint": "f52fee84e42b9481470376d7f51f14b7c65a920bd9cacced11b4eddefd9cc2f7"
     },
     {
       "source": "vinted",
-      "listingId": "11079964776",
-      "title": "The Legend of Zelda Ocarina of Time 3D Nintendo 3Ds",
-      "price": "26.99",
+      "listingId": "11060975498",
+      "title": "Lote 8 Jogos Playstation 2",
+      "price": "10.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11079964776",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11060975498-lote-8-jogos-playstation-2",
       "components": [
         {
-          "label": "The Legend of Zelda Ocarina of Time 3D",
+          "label": "The Getaway",
           "type": "game",
-          "platform": "3DS",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Gran Turismo 3: A-Spec",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "LMA Manager 2006",
+          "type": "game",
+          "platform": "PS2",
           "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "NHL 2K6",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pro Evolution Soccer 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Rayman Revolution",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Smash Court Tennis Pro Tournament 2",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tiger Woods PGA Tour 2005",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Getaway",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Gran Turismo 3: A-Spec",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "LMA Manager 2006",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "NHL 2K6",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pro Evolution Soccer 3",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Rayman Revolution",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Smash Court Tennis Pro Tournament 2",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tiger Woods PGA Tour 2005",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 8,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 10,
+        "signals": {
+          "totalUnits": 8,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 1.25,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.8
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": 8,
+            "titleQuantityInventory": 8,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 10,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "6a46a695160c8d8d1beb3da24dcdf93c6c692be25959f1ae672b27b2804cbd35"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11087124474",
+      "title": "Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux",
+      "price": "105.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11087124474-zelda-the-wind-waker-edition-limitee-collector-gamecube-2-jeux",
+      "components": [
+        {
+          "label": "The Legend of Zelda: The Wind Waker - Édition Limitée",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Limited Edition",
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -183,8 +469,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda Ocarina of Time 3D",
-            "platform": "3DS",
+            "title": "The Legend of Zelda: The Wind Waker - Édition Limitée",
+            "platform": "GameCube",
+            "edition": "Limited Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -208,13 +495,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 26.99,
+        "effectiveListingPrice": 105,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 26.99,
+          "bundleUnitPrice": 105,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0371
+          "identifiedValueDensity": 0.0095
         },
         "evidence": {
           "positive": {
@@ -223,7 +510,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 26.99,
+            "listingWideAskingPrice": 105,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -231,84 +518,48 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ada0117b4dc5464efc81558e0a8ddb8aeafb03b40073096490a8967e2f80fe51"
+      "visualInputFingerprint": "6717b00969dbee444e98764a5be9f1066a6baaf6dc068437b6de7e6c34cdebd4"
     },
     {
       "source": "vinted",
-      "listingId": "11089520276",
-      "title": "Lot de 6 jeux ps2",
-      "price": "35.00",
+      "listingId": "11085581360",
+      "title": "3 jeux the legend of Zelda",
+      "price": "138.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11089520276-lot-de-6-jeux-ps2",
+      "platform": "Zelda platform unconfirmed",
+      "url": "https://www.vinted.pt/items/11085581360-3-jeux-the-legend-of-zelda",
       "components": [
         {
-          "label": "Dynasty Warriors 4",
+          "label": "The Legend of Zelda",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Game Boy",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Enter the Matrix",
+          "label": "The Legend of Zelda: A Link Between Worlds",
           "type": "game",
-          "platform": "PS2",
+          "platform": "3DS",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Final Fantasy X",
+          "label": "The Legend of Zelda: The Wind Waker",
           "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Max Payne",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Rayman Revolution",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "X-Men: Le Jeu Officiel",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -321,211 +572,42 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Dynasty Warriors 4",
-            "platform": "PS2",
+            "title": "The Legend of Zelda",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Enter the Matrix",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Final Fantasy X",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Max Payne",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Rayman Revolution",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "X-Men: Le Jeu Officiel",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 6,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 35,
-        "signals": {
-          "totalUnits": 6,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5.83,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1714
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "da3cc01fed60592d2660f4f5f537fffedd85bdb7d22f17126426924d6c38e8a6"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11089473062",
-      "title": "Pack 3 juegos Nintendo 3DS",
-      "price": "50.00",
-      "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11089473062-pack-3-juegos-nintendo-3ds",
-      "components": [
-        {
-          "label": "Animal Crossing: Happy Home Designer",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Animal Crossing: New Leaf",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "New Style Boutique 3 - Styling Star",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Animal Crossing: Happy Home Designer",
+            "title": "The Legend of Zelda: A Link Between Worlds",
             "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Animal Crossing: New Leaf",
-            "platform": "3DS",
+            "title": "The Legend of Zelda: The Wind Waker",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "New Style Boutique 3 - Styling Star",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -539,22 +621,22 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 138,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 16.67,
+          "bundleUnitPrice": 46,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.06
+          "identifiedValueDensity": 0.0217
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 138,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -562,24 +644,60 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f2be5f7116bbd02bbca2057334c8f9a6284c0af26af66d7181b9e9413ef62569"
+      "visualInputFingerprint": "484d14902da30754f1bec6a60d443014c97a9004616733a7abdd9c547a10cfd0"
     },
     {
       "source": "vinted",
-      "listingId": "11089466972",
-      "title": "GTA double pack PlayStation 2",
-      "price": "65.00",
+      "listingId": "11086371738",
+      "title": "Nintendo Wii Bundle con Wii Sports",
+      "price": "29.33",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11089466972-gta-double-pack-playstation-2",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11086371738-nintendo-wii-bundle-con-wii-sports",
       "components": [
         {
-          "label": "Grand Theft Auto Double Pack",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Wii Power Supply and AV Cables",
+          "type": "accessory",
+          "platform": "Wii",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Remote",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Console",
+          "type": "console",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Sports",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -588,12 +706,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Grand Theft Auto Double Pack",
-            "platform": "PS2",
+            "title": "Wii Power Supply and AV Cables",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -604,26 +722,64 @@
             "sourceImageIndexes": [
               0
             ]
+          },
+          {
+            "title": "Wii Remote",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Console",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Sports",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 4,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 65,
+        "effectiveListingPrice": 29.33,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 65,
+          "bundleUnitPrice": 7.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0154
+          "identifiedValueDensity": 0.1364
         },
         "evidence": {
           "positive": {
@@ -632,24 +788,29 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
+            "listingWideAskingPrice": 29.33,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d7b2c503b89de32330f1294a46aed4598ae1ee80ccb0ee79dec2ad4996ece995"
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "fdc67c50fedcee1bf95c0a0e1fbb7712e8692633d7f83c0670959d7c8d75ba2e"
     },
     {
       "source": "vinted",
-      "listingId": "11089495220",
-      "title": "Gamecube ne lit pas les jeux",
-      "price": "45.00",
+      "listingId": "11089393910",
+      "title": "Pack Nintendo game cube + Mario kart sans boîte",
+      "price": "87.50",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11089495220-gamecube-ne-lit-pas-les-jeux",
+      "url": "https://www.vinted.pt/items/11089393910-pack-nintendo-game-cube-mario-kart-sans-boite",
       "components": [
         {
           "label": "Nintendo GameCube Controller",
@@ -664,7 +825,7 @@
           ]
         },
         {
-          "label": "Nintendo GameCube Power Supply and AV Cables",
+          "label": "Nintendo GameCube Power/AV Cables",
           "type": "accessory",
           "platform": "GameCube",
           "edition": null,
@@ -682,6 +843,18 @@
           "edition": null,
           "region": null,
           "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Kart: Double Dash!!",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -708,7 +881,7 @@
             ]
           },
           {
-            "title": "Nintendo GameCube Power Supply and AV Cables",
+            "title": "Nintendo GameCube Power/AV Cables",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -734,31 +907,45 @@
             "sourceImageIndexes": [
               0
             ]
+          },
+          {
+            "title": "Mario Kart: Double Dash!!",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 45,
+        "effectiveListingPrice": 87.5,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 15,
+          "bundleUnitPrice": 21.88,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.0457
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
+            "listingWideAskingPrice": 87.5,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -771,7 +958,7 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "5848dd6e9db149bd54418fc40e46cf918781c4ef453e60033f59b7dd6d804d52"
+      "visualInputFingerprint": "1e8e17c597976340827bff712ed29681a8ae0c76144c01e6f3c24adcb3a9b3c8"
     }
   ]
 }

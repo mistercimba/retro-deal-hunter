@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-04T23:22:30.491Z
+Generated: 2026-12-05T07:23:18.275Z
 Detail provider: direct-browser
-New candidates received: 97
+New candidates received: 245
 Carried from previous queue: 299
-Review queue considered: 396
-Uncached candidates before retention: 395
+Review queue considered: 544
+Uncached candidates before retention: 541
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 95 (0 stale + 95 over capacity)
+Evicted by queue retention: 241 (0 stale + 241 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,13 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda (nes-ZL-FRA) | 35.00 EUR | — | NES confirmed | The Legend of Zelda (nes-ZL-FRA) - Je vends le jeu The Legend of Zelda sur Nintendo NES, - Titre : The Legend of Zelda - Type de produit : Jeu vidéo - Plateforme : Nintendo NES - Marque : Nintendo - … | — | [Open on Vinted](https://www.vinted.pt/items/11014024238-the-legend-of-zelda-nes-zl-fra) |
+| Zelda GameCube | Lot jeux GameCube : Zelda the Windwaker édition limitée+ Pokémon Colosseum | 115.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux GameCube : Zelda the Windwaker édition limitée+ Pokémon Colosseum - Lot de 2 jeux incontournables pour GameCube : - The legend of Zelda the Windwaker, édition limitée ( boîte dorée avec jeu … | — | [Open on Vinted](https://www.vinted.pt/items/10417413891-lot-jeux-gamecube-zelda-the-windwaker-edition-limitee-pokemon-colosseum) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Cartes et Stratégies Zelda Nintendo Nes FAH — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux GameCube : Zelda the Windwaker édition limitée+ Pokémon Colosseum — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes Classic — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES / Nintendo - The legend of the zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -311,6 +311,11 @@ Terminal detail failures evicted: 0
 - Lot jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
 - 11 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack Nintendo game cube + Mario kart sans boîte — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda: Twillight Princess EN GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda: Collector's Edition EN GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - Piedras Espirituales Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda A Link to the Past Four Swords GBA Multiidioma — remains in bounded persistent queue; detail budget exhausted for this run
@@ -320,12 +325,9 @@ Terminal detail failures evicted: 0
 - Juegos Zelda GBA — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GBA Zelda The Minish Cap — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube + 48 games — remains in bounded persistent queue; detail budget exhausted for this run
-- Flashcard R4 Ds Dsi 2Ds 3Ds con tutti i giochi Pokémon dal Gb al Ds Super Mario e Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot Console Nintendo Gamecube + 2 Manettes + 1 Carte Mémoire & 2 Jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda a Link between Worlds ,3ds Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
-- Tarjeta +545 juegos Pokemon Animal Crossing Zelda válido para todas las NDS/3DS — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Ocarina of Time 3D Nintendo 3Ds — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Custodia Crystal Case Trasparente Rigida New 3ds XL — Obvious non-game/accessory/packaging listing
+- Lote jogos PC — Explicit unsupported platform in title
+- Gamepad Nintendo wii u — Obvious non-game/accessory/packaging listing
+- Custodia di ricambio Sega Dreamcast autentica top shell PAL — Obvious non-game/accessory/packaging listing
