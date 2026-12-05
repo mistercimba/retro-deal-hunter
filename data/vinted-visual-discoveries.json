@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T08:25:23.858Z",
-    "sourceReviewGeneratedAt": "2026-12-05T08:22:53.202Z",
-    "sourceCandidatesGeneratedAt": "2026-12-05T08:21:39.489Z",
+    "generatedAt": "2026-12-05T09:23:31.496Z",
+    "sourceReviewGeneratedAt": "2026-12-05T09:22:36.899Z",
+    "sourceCandidatesGeneratedAt": "2026-12-05T09:21:29.128Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 49,
-    "visualInputCount": 50,
+    "freshCandidateInputCount": 76,
+    "visualInputCount": 77,
     "enabled": true,
-    "eligibleCount": 50,
+    "eligibleCount": 77,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 5,
-      "ps1-ps2": 36,
-      "bundle": 3,
-      "other": 4
+      "gamecube": 6,
+      "ps1-ps2": 58,
+      "bundle": 4,
+      "other": 7
     },
     "selectedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 2,
-      "ps1-ps2": 1,
+      "gamecube": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 35,
-      "bundle": 2,
-      "other": 4
+      "gamecube": 5,
+      "ps1-ps2": 56,
+      "bundle": 3,
+      "other": 7
     },
-    "completedCount": 0,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 6,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 44,
+    "deferredByBudget": 71,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -73,10 +73,268 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 6
+      "listingTimeouts": 0
     },
-    "itemCount": 0,
-    "promotedVisualOnlyReviewCount": 0
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
-  "items": []
+  "items": [
+    {
+      "source": "vinted",
+      "listingId": "11092081164",
+      "title": "🎮 boîte custom SFC Super Famicom – Zelda no Densetsu: Kamigami no Triforce (A Link to the Past)",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "Zelda platform unconfirmed",
+      "url": "https://www.vinted.pt/items/11092081164-boite-custom-sfc-super-famicom-zelda-no-densetsu-kamigami-no-triforce-a-link-to-the-past",
+      "components": [],
+      "risks": [
+        {
+          "type": "packaging-only",
+          "label": "Zelda no Densetsu: Kamigami no Triforce box and tray",
+          "platform": "Super Famicom",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "repro-risk",
+          "label": "Reproduction / custom box",
+          "platform": "Super Famicom",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "7445350c4cf7311bef07fd73770697bba8cd6c3ea18e960a8b5d6468b6b80402"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11091995870",
+      "title": "Pack Mario Kart Wii Wheel - Nintendo Wii",
+      "price": "18.00",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11091995870-pack-mario-kart-wii-wheel-nintendo-wii",
+      "components": [
+        {
+          "label": "Wii Wheel",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Kart Wii",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Wii Wheel",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Kart Wii",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 18,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1111
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 18,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "d09e63a61e3d5c7a03fb3a559a0be1a5d68499b551c538829c9956dfc8fd6b96"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11092201455",
+      "title": "Console Game Cube et Jeu Dragon Ball.",
+      "price": "84.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11092201455-console-game-cube-et-jeu-dragon-ball",
+      "components": [
+        {
+          "label": "Nintendo GameCube Console (Black)",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Dragon Ball Z: Budokai 2",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Console (Black)",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Dragon Ball Z: Budokai 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 84,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 42,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0238
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 84,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "c3e7a70d6b6f6daf59c2c5c89ada5f5b1b3ce603908b698f475ed4b6f6b20d40"
+    }
+  ]
 }

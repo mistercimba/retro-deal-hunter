@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T08:38:39.406Z",
+    "generatedAt": "2026-12-05T09:23:34.936Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,25 +13,29 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 85,
-    "queryCount": 0,
-    "newRequestCount": 0,
-    "cacheHitCount": 0,
+    "listingCount": 88,
+    "queryCount": 5,
+    "newRequestCount": 4,
+    "cacheHitCount": 1,
     "errorCount": 0,
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 0,
-      "selectedCount": 0,
-      "currentRunPriorityEligible": 0,
-      "currentRunPrioritySelected": 0,
+      "eligibleCount": 3,
+      "selectedCount": 3,
+      "currentRunPriorityEligible": 3,
+      "currentRunPrioritySelected": 3,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 0,
+      "neverAttemptedSelected": 3,
       "olderNeverAttemptedSelected": 0,
       "retrySelectedTotal": 0,
       "retrySelectedShare": 0,
-      "byRetryState": {},
-      "bySource": {},
+      "byRetryState": {
+        "pending": 3
+      },
+      "bySource": {
+        "vinted": 3
+      },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
       "pricechartingRetrySelected": 0,
@@ -40,7 +44,9 @@
       "pricechartingRetryOverflowSelected": 0,
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
-      "cexHttpRequestsByRetryState": {},
+      "cexHttpRequestsByRetryState": {
+        "pending": 4
+      },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
         "retry": 0
@@ -52,7 +58,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 0,
+      "candidateCount": 5,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -61,8 +67,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 0,
-      "cacheSkips": 0,
+      "httpAttemptsSaved": 5,
+      "cacheSkips": 5,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -57593,8 +57599,2525 @@
       "pricechartingDeferred": false,
       "pricechartingError": false,
       "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11091995870",
+      "url": "https://www.vinted.pt/items/11091995870-pack-mario-kart-wii-wheel-nintendo-wii",
+      "title": "Pack Mario Kart Wii Wheel - Nintendo Wii",
+      "description": "Lote completo confirmado por análise visual\n• Wii Wheel\n• Mario Kart Wii",
+      "platform": "Wii",
+      "price": 18,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "wii",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "Wii is explicit in title",
+          "Bundle/lot signal in title",
+          "Wii is explicit in visual evidence"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ]
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Wii Wheel",
+            "quantity": 1,
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Mario Kart Wii",
+            "quantity": 1,
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 18,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1111
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 18,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11091995870",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Wii Wheel",
+          "platform": "Wii",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T09:23:33.136Z",
+          "confidence": "medium",
+          "match": {
+            "boxId": "4005209135757",
+            "boxName": "Wheel of Fortune",
+            "categoryName": "Wii Jogos",
+            "sellPrice": 1.5,
+            "cashPrice": 0.2,
+            "exchangePrice": 0.4,
+            "availability": [],
+            "stores": [],
+            "score": 96.7,
+            "titleScore": 0.667,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=4005209135757"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "0045496890216",
+              "boxName": "Nintendo Wii Official Wheel",
+              "categoryName": "Wii Acessorios",
+              "sellPrice": 2.5,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.7,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Olhao Algarve Outlet",
+                "Barreiro B Planet",
+                "La Vie Funchal",
+                "Ubbo",
+                "Forum Viseu",
+                "Forum Montijo",
+                "Almada Forum",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Oeiras Parque",
+                "Estacao Viana",
+                "Porto Alameda",
+                "Vila Real Nosso",
+                "Coimbra",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Vila Nova de Gaia Republica",
+                "Porto Santa Catarina",
+                "Parque Nascente",
+                "Avenida Sao Joao Da Madeira",
+                "Rio Sul Shopping",
+                "Leiria Shopping",
+                "Barra Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Forum Coimbra",
+                "Telheiras",
+                "Glicínias Plaza",
+                "Serra Shopping",
+                "Torres Vedras Arena Shopping",
+                "Braga Parque",
+                "Maia Shopping",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Loures Shopping",
+                "Forum Madeira",
+                "Aqua Portimao Shopping Centre"
+              ],
+              "score": 100,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0045496890216"
+            },
+            {
+              "boxId": "5603625261679",
+              "boxName": "Madagascar Kartz (With Wheel)",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 6,
+              "cashPrice": 2,
+              "exchangePrice": 2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Leiria Shopping",
+                "Ubbo"
+              ],
+              "score": 80,
+              "titleScore": 0.5,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5603625261679"
+            },
+            {
+              "boxId": "SACCWIIGOLWHE",
+              "boxName": "Wii Golden Wheel",
+              "categoryName": "Wii Acessorios",
+              "sellPrice": 30,
+              "cashPrice": 13,
+              "exchangePrice": 17,
+              "availability": [],
+              "stores": [],
+              "score": 66.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SACCWIIGOLWHE"
+            },
+            {
+              "boxId": "5055277005215",
+              "boxName": "Sonic & Sega All-Star Racing & Wheel",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 18,
+              "cashPrice": 6,
+              "exchangePrice": 8,
+              "availability": [],
+              "stores": [],
+              "score": 58.6,
+              "titleScore": 0.286,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5055277005215"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Mario Kart Wii",
+          "platform": "Wii",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T09:23:31.678Z",
+          "confidence": "medium",
+          "match": {
+            "boxId": "04549636MKNC",
+            "boxName": "Mario Kart Wii (Cardboard Sleeve)",
+            "categoryName": "Wii Jogos",
+            "sellPrice": 18,
+            "cashPrice": 6,
+            "exchangePrice": 8,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Alegro Sintra",
+              "Almada Forum",
+              "Braga Parque",
+              "Centro Vasco Da Gama",
+              "Forum Algarve",
+              "Forum Castelo Branco",
+              "Forum Viseu",
+              "Lisboa Chiado",
+              "Oeiras Parque",
+              "Porto Alameda",
+              "Rio Sul Shopping",
+              "Serra Shopping",
+              "Ubbo",
+              "Vila Real Nosso"
+            ],
+            "score": 111.7,
+            "titleScore": 0.667,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=04549636MKNC"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "045496367701",
+              "boxName": "Mario Kart Wii (Solo Jogo, Normal DVD Case)",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 28,
+              "cashPrice": 9,
+              "exchangePrice": 13,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra",
+                "Almada Forum",
+                "Aqua Portimao Shopping Centre",
+                "Aveiro",
+                "Avenida Sao Joao Da Madeira",
+                "Barra Shopping",
+                "Barreiro B Planet",
+                "Braga Avenida Central",
+                "Braga Parque",
+                "Centro Vasco Da Gama",
+                "Coimbra",
+                "Estacao Viana",
+                "Forum Algarve",
+                "Forum Castelo Branco",
+                "Forum Coimbra",
+                "Forum Montijo",
+                "Forum Viseu",
+                "Glicínias Plaza",
+                "La Vie Funchal",
+                "LA Vie Guarda",
+                "Lisboa Chiado",
+                "Loures Shopping",
+                "Maia Shopping",
+                "Oeiras Parque",
+                "Olhao Algarve Outlet",
+                "Parque Nascente",
+                "Porto Alameda",
+                "Porto Santa Catarina",
+                "Rio Sul Shopping",
+                "Serra Shopping",
+                "Telheiras",
+                "Torres Vedras Arena Shopping",
+                "Ubbo",
+                "Vila Nova de Gaia Republica",
+                "Vila Real Nosso"
+              ],
+              "score": 95,
+              "titleScore": 0.5,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496367701"
+            },
+            {
+              "boxId": "45496901424",
+              "boxName": "Mario Power Tennis",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 10,
+              "cashPrice": 3,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum",
+                "Aqua Portimao Shopping Centre",
+                "Barreiro B Planet",
+                "Centro Vasco Da Gama",
+                "Coimbra",
+                "Oeiras Parque",
+                "Olhao Algarve Outlet",
+                "Rio Sul Shopping",
+                "Vila Nova de Gaia Republica"
+              ],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=45496901424"
+            },
+            {
+              "boxId": "45496902131",
+              "boxName": "Mario Sports Mix",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 28,
+              "cashPrice": 9,
+              "exchangePrice": 13,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra",
+                "Almada Forum",
+                "Aveiro",
+                "Barra Shopping",
+                "Braga Parque",
+                "Estacao Viana",
+                "Forum Montijo",
+                "Maia Shopping",
+                "Parque Nascente",
+                "Porto Alameda",
+                "Porto Santa Catarina",
+                "Rio Sul Shopping",
+                "Telheiras",
+                "Ubbo",
+                "Vila Nova de Gaia Republica"
+              ],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=45496902131"
+            },
+            {
+              "boxId": "045496900434",
+              "boxName": "Super Mario Galaxy",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 22,
+              "cashPrice": 7,
+              "exchangePrice": 10,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra",
+                "Almada Forum",
+                "Aqua Portimao Shopping Centre",
+                "Aveiro",
+                "Avenida Sao Joao Da Madeira",
+                "Barra Shopping",
+                "Barreiro B Planet",
+                "Braga Avenida Central",
+                "Braga Parque",
+                "Centro Vasco Da Gama",
+                "Coimbra",
+                "Estacao Viana",
+                "Forum Algarve",
+                "Forum Castelo Branco",
+                "Forum Coimbra",
+                "Forum Madeira",
+                "Forum Viseu",
+                "LA Vie Guarda",
+                "Leiria Shopping",
+                "Lisboa Almirante",
+                "Oeiras Parque",
+                "Parque Nascente",
+                "Porto Santa Catarina",
+                "Rio Sul Shopping",
+                "Serra Shopping",
+                "Telheiras",
+                "Torres Vedras Arena Shopping",
+                "Ubbo",
+                "Vila Nova de Gaia Republica",
+                "Vila Real Nosso"
+              ],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496900434"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 2,
+      "cexMatchedCount": 2,
+      "cexSellTotal": 19.5,
+      "cexCashTotal": 6.2,
+      "cexVoucherTotal": 8.4,
+      "cexBaselineSellTotal": 19.5,
+      "cexDiscountPct": 7.7,
+      "cexBaselineDiscountPct": 7.7,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 18,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.92584
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 2,
+          "matchedCount": 2,
+          "usableCount": 0,
+          "fullMatchCoverage": true,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Wii",
+              "queryTitle": "Wii Wheel",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Wii Wheel",
+              "localUrl": "https://www.pricecharting.com/game/pal-wii/wii-wheel",
+              "looseUsd": 7.84,
+              "cibUsd": 20.72,
+              "newUsd": 14.12,
+              "looseEur": 7.26,
+              "cibEur": 19.18,
+              "newEur": 13.07,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "Wii",
+              "queryTitle": "Mario Kart Wii",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Mario Kart Wii",
+              "localUrl": "https://www.pricecharting.com/game/pal-wii/mario-kart-wii",
+              "looseUsd": 13.16,
+              "cibUsd": 18.44,
+              "newUsd": 39.35,
+              "looseEur": 12.18,
+              "cibEur": 17.07,
+              "newEur": 36.43,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": 19.5,
+          "identityCashTotal": 6.2,
+          "identityVoucherTotal": 8.4
+        },
+        "coverage": {
+          "targetCount": 2,
+          "cexIdentityExactCount": 2,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 2,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
+          "componentConditions": [
+            {
+              "query": "Wii Wheel",
+              "platform": "Wii",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Mario Kart Wii",
+              "platform": "Wii",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            }
+          ],
+          "cexConditionMismatchCount": 2,
+          "cexConditionMismatches": [
+            {
+              "query": "Wii Wheel",
+              "boxName": "Wheel of Fortune",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            },
+            {
+              "query": "Mario Kart Wii",
+              "boxName": "Mario Kart Wii (Cardboard Sleeve)",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            }
+          ],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 2,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 1,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "supported Nintendo priority contributes 1 point.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "2 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "supported Nintendo",
+          "inferredCondition": "Unknown",
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/2",
+          "cexIdentityMatchCoverage": "2/2",
+          "cexConditionMismatchCount": 2,
+          "pricechartingCoverage": "0/2",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "10997803088",
+      "url": "https://www.vinted.pt/items/10997803088-zelda-ii-the-adventure-of-link-nintendo-nes-pal-b-noe-solo-cartuccia",
+      "title": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
+      "description": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia - 🎮 Zelda II: The Adventure of Link per Nintendo Entertainment System NES - Edizione PAL-B NOE\nSolo cartuccia originale con custodia protettiva Nintendo.\n\n📦 Condizioni estetiche:\nCartuccia e custodia in ottime condizioni estetiche. Adesivo in ottime condizioni, con un piccolo difetto sul bordo superiore dove risulta leggermente rialzato, come visibile nelle foto.\n\n🧪 Testato con cura:\nProvato su console reale e perfettamente funzionante.\n\n🚚 Spedizione sicura: \nSpedizione rapida e accurata, con imballaggio protettivo.",
+      "platform": "NES",
+      "price": 39.9,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "zelda-nes",
+        "confidence": "high",
+        "score": 170,
+        "isBundle": false,
+        "isConsoleLead": false,
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:10997803088",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
+          "platform": "NES",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T09:23:33.526Z",
+          "confidence": "low",
+          "match": {
+            "boxId": "045496630331B",
+            "boxName": "Zelda II: The Adventures of Link, Sem Manual, Caixa",
+            "categoryName": "NES Jogos",
+            "sellPrice": 95,
+            "cashPrice": 52,
+            "exchangePrice": 64,
+            "availability": [],
+            "stores": [],
+            "score": 80,
+            "titleScore": 0.5,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "ii"
+            ],
+            "resultNumbering": [
+              "ii"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "boxed-no-manual",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=045496630331B"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "045496630331AB",
+              "boxName": "Zelda II: The Adventures of Link, + Manual, Caixa",
+              "categoryName": "NES Jogos",
+              "sellPrice": 125,
+              "cashPrice": 78,
+              "exchangePrice": 91,
+              "availability": [],
+              "stores": [],
+              "score": 80,
+              "titleScore": 0.5,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "ii"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496630331AB"
+            },
+            {
+              "boxId": "045496630331A",
+              "boxName": "Zelda II: The Adventures of Link, Perfeito",
+              "categoryName": "NES Jogos",
+              "sellPrice": 180,
+              "cashPrice": 113,
+              "exchangePrice": 131,
+              "availability": [],
+              "stores": [],
+              "score": 80,
+              "titleScore": 0.5,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "ii"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496630331A"
+            },
+            {
+              "boxId": "045496630331C",
+              "boxName": "Zelda II: The Adventures of Link, Sem Caixa",
+              "categoryName": "NES Jogos",
+              "sellPrice": 50,
+              "cashPrice": 27,
+              "exchangePrice": 34,
+              "availability": [],
+              "stores": [],
+              "score": 54.5,
+              "titleScore": 0.545,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "ii"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496630331C"
+            },
+            {
+              "boxId": "SNINGBAG054C",
+              "boxName": "Legend Of Zelda II: The Adventure of Link, Sem Caixa",
+              "categoryName": "GBA Jogos",
+              "sellPrice": 32,
+              "cashPrice": 14,
+              "exchangePrice": 18,
+              "availability": [],
+              "stores": [],
+              "score": 36.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "ii"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBAG054C"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 95,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": 58,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 39.9,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.92584
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "NES",
+              "queryTitle": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
+              "platform": "NES",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 8,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "Zelda NES priority contributes 8 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Games-only buyer profile suppresses this ordinary mixed console bundle because the included games alone do not clear the normal deal threshold."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "mixed-bundle",
+          "specialHardware": false,
+          "allowAlert": false,
+          "reason": "mixed-console-bundle-games-insufficient",
+          "gamesOnlyClass": "Pass"
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "Zelda NES",
+          "inferredCondition": "Unknown",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/1",
+          "cexIdentityMatchCoverage": "0/1",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "mixed-bundle",
+          "buyerProfileAllowsAlert": false
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11092201455",
+      "url": "https://www.vinted.pt/items/11092201455-console-game-cube-et-jeu-dragon-ball",
+      "title": "Console Game Cube et Jeu Dragon Ball.",
+      "description": "Lote completo confirmado por análise visual\n• Nintendo GameCube Console (Black)\n• Dragon Ball Z: Budokai 2",
+      "platform": "GameCube",
+      "price": 84,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "gamecube",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "GameCube is explicit in title",
+          "Bundle/lot signal in title",
+          "GameCube is explicit in visual evidence"
+        ],
+        "warnings": []
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Console (Black)",
+            "quantity": 1,
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Dragon Ball Z: Budokai 2",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 84,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 42,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0238
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 84,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11092201455",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Nintendo GameCube Console (Black)",
+          "platform": "GameCube",
+          "expectedProductKind": "hardware",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T09:23:33.931Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SGCUGAMEB002",
+              "boxName": "Gamecube, Preto (Sem Jogo), Sem Caixa",
+              "categoryName": "GameCube Consolas",
+              "sellPrice": 145,
+              "cashPrice": 79,
+              "exchangePrice": 98,
+              "availability": [],
+              "stores": [],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": true
+                },
+                "hardwareModel": "gamecube"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGCUGAMEB002"
+            },
+            {
+              "boxId": "0454969500BL",
+              "boxName": "Official Gamecube Preto Controller, B",
+              "categoryName": "GameCube Comandos",
+              "sellPrice": 48,
+              "cashPrice": 21,
+              "exchangePrice": 27,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Algarve",
+                "Braga Avenida Central",
+                "Avenida Sao Joao Da Madeira",
+                "Maia Shopping",
+                "Braga Parque"
+              ],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "gamecube"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0454969500BL"
+            },
+            {
+              "boxId": "SGCUGAMEB003",
+              "boxName": "Gamecube, Preto (Sem Jogo), Descontada",
+              "categoryName": "GameCube Consolas",
+              "sellPrice": 125,
+              "cashPrice": 68,
+              "exchangePrice": 85,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Avenida Sao Joao Da Madeira",
+                "Almada Forum"
+              ],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": true
+                },
+                "hardwareModel": "gamecube"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGCUGAMEB003"
+            },
+            {
+              "boxId": "SGCUGAMEB001",
+              "boxName": "Gamecube, Preto (Sem Jogo), Caixa",
+              "categoryName": "GameCube Consolas",
+              "sellPrice": 160,
+              "cashPrice": 88,
+              "exchangePrice": 108,
+              "availability": [],
+              "stores": [],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "hardware",
+              "productKindMatch": true,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": true
+                },
+                "hardwareModel": "gamecube"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGCUGAMEB001"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Dragon Ball Z: Budokai 2",
+          "platform": "GameCube",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-05T09:23:34.309Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "3296580805365",
+            "boxName": "Dragon Ball Z Budokai 2",
+            "categoryName": "GameCube Jogos",
+            "sellPrice": 18,
+            "cashPrice": 4,
+            "exchangePrice": 6,
+            "availability": [
+              "Disponível em loja"
+            ],
+            "stores": [
+              "Forum Algarve"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "2"
+            ],
+            "resultNumbering": [
+              "2"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=3296580805365"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "3546430108147",
+              "boxName": "Dragon Ball Z Budokai 2",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 15,
+              "cashPrice": 3,
+              "exchangePrice": 5,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Leiria Shopping",
+                "Porto Santa Catarina",
+                "Vila Nova de Gaia Republica",
+                "Lisboa Almirante",
+                "Aveiro",
+                "Guimaraes Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Forum Madeira",
+                "Forum Castelo Branco",
+                "Braga Parque",
+                "Telheiras",
+                "Forum Algarve",
+                "Centro Vasco Da Gama"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3546430108147"
+            },
+            {
+              "boxId": "3391891955591",
+              "boxName": "Dragon Ball Z Shin Budokai 2",
+              "categoryName": "PSP Jogos",
+              "sellPrice": 15,
+              "cashPrice": 3,
+              "exchangePrice": 5,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Parque Nascente",
+                "Braga Avenida Central",
+                "Vila Real Nosso",
+                "Porto Alameda",
+                "Olhao Algarve Outlet",
+                "Alegro Sintra",
+                "Forum Viseu",
+                "Ubbo",
+                "Lisboa Chiado",
+                "Avenida Sao Joao Da Madeira",
+                "Braga Parque",
+                "Serra Shopping",
+                "Glicínias Plaza",
+                "Forum Coimbra",
+                "Centro Vasco Da Gama",
+                "Leiria Shopping",
+                "Oeiras Parque",
+                "Maia Shopping"
+              ],
+              "score": 88.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3391891955591"
+            },
+            {
+              "boxId": "3296580802869",
+              "boxName": "Dragonball Z Budokai Tenkaichi 2",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 20,
+              "cashPrice": 4,
+              "exchangePrice": 7,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Forum Castelo Branco",
+                "Maia Shopping",
+                "Leiria Shopping",
+                "La Vie Funchal"
+              ],
+              "score": 50,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3296580802869"
+            },
+            {
+              "boxId": "3296580803262",
+              "boxName": "Dragonball Z Budokai Tenkaichi 2",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 15,
+              "cashPrice": 5,
+              "exchangePrice": 7,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Castelo Branco",
+                "Almada Forum",
+                "Vila Real Nosso",
+                "Forum Coimbra"
+              ],
+              "score": 50,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3296580803262"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 2,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 18,
+      "cexCashTotal": 4,
+      "cexVoucherTotal": 6,
+      "cexBaselineSellTotal": 18,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 2,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 84,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.92584
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 2,
+          "matchedCount": 1,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "GameCube",
+              "queryTitle": "Nintendo GameCube Console (Black)",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "GameCube",
+              "queryTitle": "Dragon Ball Z Budokai 2",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Dragon Ball Z Budokai 2",
+              "localUrl": "https://www.pricecharting.com/game/pal-gamecube/dragon-ball-z-budokai-2",
+              "looseUsd": 20.17,
+              "cibUsd": 43.38,
+              "newUsd": 121,
+              "looseEur": 18.67,
+              "cibEur": 40.16,
+              "newEur": 112.03,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": 18,
+          "identityCashTotal": 4,
+          "identityVoucherTotal": 6
+        },
+        "coverage": {
+          "targetCount": 2,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 1,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
+          "componentConditions": [
+            {
+              "query": "Nintendo GameCube Console (Black)",
+              "platform": "GameCube",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Dragon Ball Z: Budokai 2",
+              "platform": "GameCube",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            }
+          ],
+          "cexConditionMismatchCount": 1,
+          "cexConditionMismatches": [
+            {
+              "query": "Dragon Ball Z: Budokai 2",
+              "boxName": "Dragon Ball Z Budokai 2",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            }
+          ],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 2,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 4,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "GameCube priority contributes 4 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "1 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified.",
+          "Games-only buyer profile suppresses this ordinary mixed console bundle because the included games alone do not clear the normal deal threshold."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "mixed-bundle",
+          "specialHardware": false,
+          "allowAlert": false,
+          "reason": "mixed-console-bundle-games-insufficient",
+          "gamesOnlyClass": "Pass"
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "GameCube",
+          "inferredCondition": "Unknown",
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/2",
+          "cexIdentityMatchCoverage": "1/2",
+          "cexConditionMismatchCount": 1,
+          "pricechartingCoverage": "0/2",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "mixed-bundle",
+          "buyerProfileAllowsAlert": false
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
     }
   ],
   "errors": [],
-  "generationId": "6fa33632-39bf-485c-8e56-8221739867d0"
+  "generationId": "4e2d2a0c-62a5-4384-abec-272773e91db4"
 }

@@ -1,7 +1,681 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T08:25:23.855Z",
+  "updatedAt": "2026-12-05T09:23:31.492Z",
   "items": {
+    "11092043656": {
+      "fingerprint": "e76a36c3730f2307b746f1aea88460e8fa48d4478dda3eb677f4dc2f0609b9c8",
+      "analyzedAt": "2026-12-05T09:23:31.492Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "PlayStation 1",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": "35.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/06_01725_tw2i8XSe9Q39npvGuBUfb8nG/310x430/e9441df1.webp?s=f7b161565fe352a5f2e9083ac687816d8ea3a7f2"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "PlayStation",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "PlayStation",
+        "visualPlatform": "PlayStation",
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": 0.98,
+        "identityStatus": "mismatch",
+        "identityReasons": [
+          {
+            "type": "platform-mismatch",
+            "advertised": "PS1",
+            "visual": "PlayStation"
+          }
+        ],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "PlayStation 1",
+          "advertisedPlatform": "PS1",
+          "visualTitle": "PlayStation",
+          "visualPlatform": "PlayStation",
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": 0.98,
+          "status": "mismatch",
+          "reasons": [
+            {
+              "type": "platform-mismatch",
+              "advertised": "PS1",
+              "visual": "PlayStation"
+            }
+          ]
+        },
+        "conflicts": [
+          {
+            "type": "metadata-mismatch",
+            "code": "METADATA_MISMATCH",
+            "severity": "high",
+            "message": "High-confidence visual identity contradicts the advertised listing metadata.",
+            "reasons": [
+              {
+                "type": "platform-mismatch",
+                "advertised": "PS1",
+                "visual": "PlayStation"
+              }
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": true
+    },
+    "11091995870": {
+      "fingerprint": "d09e63a61e3d5c7a03fb3a559a0be1a5d68499b551c538829c9956dfc8fd6b96",
+      "analyzedAt": "2026-12-05T09:23:22.503Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Pack Mario Kart Wii Wheel - Nintendo Wii",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": "18.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/06_003a8_99UDAwzLRd9HSwxj12jMgXhf/310x430/f72dba89.webp?s=c26233ddffe62b4d6433f23187e518dc242b5065"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Mario Kart Wii",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Wii Wheel",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Mario Kart Wii",
+        "visualPlatform": "Wii",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.98,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Pack Mario Kart Wii Wheel - Nintendo Wii",
+          "advertisedPlatform": "Wii",
+          "visualTitle": "Mario Kart Wii",
+          "visualPlatform": "Wii",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.98,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Wii Wheel",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Kart Wii",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 18,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1111
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 18,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11092209577": {
+      "fingerprint": "d341cace0ed524e34b2dbb95a06b1fc0f136263ba63b1efdd46cc84d500b0ae1",
+      "analyzedAt": "2026-12-05T09:23:15.347Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jeu console PlayStation PS1 Adibou et l’ombre verte sans le livret",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": "2.50",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/04_00e84_VnTJgEonwHdR5Ecq6ERHuREm/310x430/d73b0195.webp?s=4118f6cf661a2b80e4f5b98fe396307bb4081e15"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Adibou et l'ombre verte",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "1 game",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 1,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Adibou et l'ombre verte",
+        "visualPlatform": "PlayStation",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.98,
+        "identityStatus": "mismatch",
+        "identityReasons": [
+          {
+            "type": "platform-mismatch",
+            "advertised": "PS1",
+            "visual": "PlayStation"
+          }
+        ],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jeu console PlayStation PS1 Adibou et l’ombre verte sans le livret",
+          "advertisedPlatform": "PS1",
+          "visualTitle": "Adibou et l'ombre verte",
+          "visualPlatform": "PlayStation",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.98,
+          "status": "mismatch",
+          "reasons": [
+            {
+              "type": "platform-mismatch",
+              "advertised": "PS1",
+              "visual": "PlayStation"
+            }
+          ]
+        },
+        "conflicts": [
+          {
+            "type": "metadata-mismatch",
+            "code": "METADATA_MISMATCH",
+            "severity": "high",
+            "message": "High-confidence visual identity contradicts the advertised listing metadata.",
+            "reasons": [
+              {
+                "type": "platform-mismatch",
+                "advertised": "PS1",
+                "visual": "PlayStation"
+              }
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": true
+    },
+    "11092201455": {
+      "fingerprint": "c3e7a70d6b6f6daf59c2c5c89ada5f5b1b3ce603908b698f475ed4b6f6b20d40",
+      "analyzedAt": "2026-12-05T09:23:11.317Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Console Game Cube et Jeu Dragon Ball.",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "84.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_01ecc_2LwMmasXqTjh2KqYLpoizntv/310x430/726f6fb4.webp?s=db6737c8674e5bfa94d43fff360344c3dc0f817e"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo GameCube Console (Black)",
+            "platform": "GameCube",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Dragon Ball Z: Budokai 2",
+            "platform": "GameCube",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Console Game Cube et Jeu Dragon Ball.",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Console (Black)",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Dragon Ball Z: Budokai 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 84,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 42,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0238
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 84,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
+    },
+    "11092081164": {
+      "fingerprint": "7445350c4cf7311bef07fd73770697bba8cd6c3ea18e960a8b5d6468b6b80402",
+      "analyzedAt": "2026-12-05T09:23:02.081Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "🎮 boîte custom SFC Super Famicom – Zelda no Densetsu: Kamigami no Triforce (A Link to the Past)",
+        "advertisedPlatform": null,
+        "advertisedPrice": "15.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_008eb_Y6faRauReLqvmE4V3rDKKmRY/310x430/c2eb8b11.webp?s=ccb13882cf009d8d4aea969666507778d4a3ed36"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "packaging-only",
+            "label": "Zelda no Densetsu: Kamigami no Triforce box and tray",
+            "platform": "Super Famicom",
+            "edition": null,
+            "region": "NTSC-J",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": true,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "repro-risk",
+            "label": "Reproduction / custom box",
+            "platform": "Super Famicom",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": true,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "🎮 boîte custom SFC Super Famicom – Zelda no Densetsu: Kamigami no Triforce (A Link to the Past)",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": true
+    },
+    "10997803088": {
+      "fingerprint": "66714c9f46658005919e3fbcdb4acea2d6608cf27042e8e79b57a6591782a981",
+      "analyzedAt": "2026-12-05T09:22:58.582Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
+        "advertisedPlatform": "NES",
+        "advertisedPrice": "39.90",
+        "currency": "EUR",
+        "description": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia - 🎮 Zelda II: The Adventure of Link per Nintendo Entertainment System NES - Edizione PAL-B NOE\nSolo cartuccia originale con custodia protettiva Nintendo.\n\n📦 Condizioni estetiche:\nCartuccia e custodia in ottime condizioni estetiche. Adesivo in ottime condizioni, con un piccolo difetto sul bordo superiore dove risulta leggermente rialzato, come visibile nelle foto.\n\n🧪 Testato con cura:\nProvato su console reale e perfettamente funzionante.\n\n🚚 Spedizione sicura: \nSpedizione rapida e accurata, con imballaggio protettivo.",
+        "images": [
+          "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
+          "https://images1.vinted.net/t/03_022fb_hQBYTu82fmMYbRPKvQBWrguW/f800/4bdb6341.webp?s=0b40c56e487d6bc6cbc5c275f7920d8627c7a806",
+          "https://images1.vinted.net/t/01_0216d_mGYHRJrrcTTYKSJWFPGhBRtc/f800/80c8b0aa.webp?s=a3b6ba4203a3c2cd9bb646665141a49c42bcac8f",
+          "https://images1.vinted.net/t/04_01420_zGxG5rYdqaZrTEpfru9t2WoD/f800/e6121f04.webp?s=e7c84ac4d3e23363a37fe17c3cb1c37f9a3d6390",
+          "https://images1.vinted.net/t/05_00ced_ofi6XVNWxMfDZ2zQMuDm4H9M/f800/c95d71fb.webp?s=f7c8298cc242d615a531590792c3dd7a4cd6b9cf",
+          "https://images1.vinted.net/t/06_01d3c_VvbZvza6srVcE7ymw8hHtR85/f800/3e4245c0.webp?s=f5d339c1ee30429f963e8d6712408c1dd0a26d25",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
+          "https://images1.vinted.net/t/06_01dac_s2KSybEQDrriZb1m6wxuGcH4/f800/388efb9e.webp?s=9056eb010de26ef5a18e31101294ac2098b11a3b",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
+          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg",
+          "https://images1.vinted.net/t/03_022fb_hQBYTu82fmMYbRPKvQBWrguW/310x430/4bdb6341.webp?s=53795205d772ffe6a166469dd4371b0c955d549c"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Zelda II: The Adventure of Link",
+            "platform": "NES",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "NES Dust Sleeve",
+            "platform": "NES",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Total sale items count",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 1,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Zelda II: The Adventure of Link",
+        "visualPlatform": "NES",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.98,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
+          "advertisedPlatform": "NES",
+          "visualTitle": "Zelda II: The Adventure of Link",
+          "visualPlatform": "NES",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.98,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": false
+    },
     "11085581360": {
       "fingerprint": "484d14902da30754f1bec6a60d443014c97a9004616733a7abdd9c547a10cfd0",
       "analyzedAt": "2026-12-05T07:23:56.624Z",
@@ -44089,121 +44763,6 @@
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
             "listingWideAskingPrice": 10.5,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "blockingAutomatedValuation": false
-    },
-    "10997803088": {
-      "fingerprint": "4682b06614dc61596f917f446a8c1a7f254ba41d89ae89b78ee8b76067625034",
-      "analyzedAt": "2026-11-28T07:24:26.669Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
-        "advertisedPlatform": "NES",
-        "advertisedPrice": "39.90",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/03_022fb_hQBYTu82fmMYbRPKvQBWrguW/310x430/4bdb6341.webp?s=53795205d772ffe6a166469dd4371b0c955d549c"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Zelda II: The Adventure of Link",
-            "platform": "NES",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "Zelda II: The Adventure of Link",
-        "visualPlatform": "NES",
-        "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.95,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda II The Adventure of Link Nintendo Nes Pal B NOE Solo Cartuccia",
-          "advertisedPlatform": "NES",
-          "visualTitle": "Zelda II: The Adventure of Link",
-          "visualPlatform": "NES",
-          "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.95,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Zelda II: The Adventure of Link",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 39.9,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 39.9,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0251
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 39.9,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },

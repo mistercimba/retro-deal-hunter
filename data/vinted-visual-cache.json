@@ -1,6 +1,222 @@
 {
   "version": 1,
   "entries": {
+    "4e050c92c1f1eda048cb726cbb6ffa4b8cf192bb596944e650080fac0dc319b4": {
+      "createdAt": "2026-12-05T09:23:31.475Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "console",
+          "label": "PlayStation",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "afbd8b49532e5ead87c5a506583e3687b8de2b4a09b01b51226a26695406f03d": {
+      "createdAt": "2026-12-05T09:23:22.483Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Mario Kart Wii",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Wii Wheel",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "a09c25032e470ff132ea9235ef8d15373465419088f74b47611673f51de7b6dc": {
+      "createdAt": "2026-12-05T09:23:15.326Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Adibou et l'ombre verte",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "1 game",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 1,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "d5ce3862c18543f6bd768b129c4124e4d04f9c0d6745b2967730b49af1a3ee5b": {
+      "createdAt": "2026-12-05T09:23:11.296Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo GameCube Console (Black)",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Dragon Ball Z: Budokai 2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "cfac75e92d04bc7506a874ab5e848b776c03c6a8118a49f81c5b766377658df3": {
+      "createdAt": "2026-12-05T09:23:02.064Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "packaging-only",
+          "label": "Zelda no Densetsu: Kamigami no Triforce box and tray",
+          "platform": "Super Famicom",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "repro-risk",
+          "label": "Reproduction / custom box",
+          "platform": "Super Famicom",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "4549e9b192ce3418664a82aa0ff9d936f6466933932ffc584d98fb605346c450": {
+      "createdAt": "2026-12-05T09:22:58.562Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Zelda II: The Adventure of Link",
+          "platform": "NES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "NES Dust Sleeve",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Total sale items count",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": 1,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "17b0bd34ca2af56e15c6b6b222b16e7384340559ac0bf8f456ea3391ab01f0bf": {
       "createdAt": "2026-12-05T07:23:56.609Z",
       "model": "gemini-3.5-flash-lite",
@@ -44400,5 +44616,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-05T07:23:56.609Z"
+  "updatedAt": "2026-12-05T09:23:31.475Z"
 }
