@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-05T01:48:58.603Z",
-    "catalogGeneratedAt": "2026-12-05T01:48:56.885Z",
+    "generatedAt": "2026-12-05T03:09:38.366Z",
+    "catalogGeneratedAt": "2026-12-05T03:09:37.202Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5291,
     "trackedProductCount": 16535,
-    "eventCount": 6,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 1,
-      "OUT_OF_STOCK": 5,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,66 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|45496471224",
-      "at": "2026-12-05T01:48:58.603Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "45496471224",
-      "boxName": "Dragon Quest VI: Realms Of Reverie",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=45496471224"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "GameCube|3296580805365",
-      "at": "2026-12-05T01:48:58.603Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "3296580805365",
-      "boxName": "Dragon Ball Z Budokai 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3296580805365"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "GameCube|3546430107430",
-      "at": "2026-12-05T01:48:58.603Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "3546430107430",
-      "boxName": "Dragon Ball Z Budokai",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430107430"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5024866330700",
-      "at": "2026-12-05T01:48:58.603Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5024866330700",
-      "boxName": "Micro Machines V4",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5024866330700"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5030930053840",
-      "at": "2026-12-05T01:48:58.603Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5030930053840",
-      "boxName": "Need For Speed: Carbon Collectors Ed.",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030930053840"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Wii|5060136650314",
-      "at": "2026-12-05T01:48:58.603Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5060136650314",
-      "boxName": "Zoo Hospital",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060136650314"
-    }
-  ]
+  "events": []
 }
