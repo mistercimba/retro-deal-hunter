@@ -1,35 +1,33 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-05T19:22:46.821Z
+Generated: 2026-12-05T20:22:46.472Z
 Detail provider: direct-browser
-New candidates received: 119
+New candidates received: 105
 Carried from previous queue: 299
-Review queue considered: 418
-Uncached candidates before retention: 417
+Review queue considered: 404
+Uncached candidates before retention: 403
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 117 (0 stale + 117 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 103 (0 stale + 103 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux | 105.00 EUR | — | GameCube explicit/inferred in search listing | Zelda The Wind Waker Édition Limitée Collector GameCube 2 Jeux - Magnifique édition limitée collector de The Legend of Zelda: The Wind Waker sur Nintendo GameCube. Édition spéciale avec son superbe b… | — | [Open on Vinted](https://www.vinted.pt/items/11087124474-zelda-the-wind-waker-edition-limitee-collector-gamecube-2-jeux) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Jeu console NES Zelda 2 adventure of link — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Zelda GameBoyAdvance — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇫🇷 Zelda fr super nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Game boy advancesp console caricatore zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -315,9 +313,9 @@ Terminal detail failures evicted: 0
 - Console Game Cube et Jeu Dragon Ball. — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo game cube + Mario kart sans boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Link's Crossbow Training Zelda Nintendo Wii PAL — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda: The Wind Waker GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: Twillight Princess EN GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: Collector's Edition EN GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda: The Wind Waker GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Piedras Espirituales Zelda Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda A Link to the Past Four Swords GBA Multiidioma — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,6 +324,10 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Seasons Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 
+## Detail errors
+
+- Zelda nes fonctionnelle — Vinted public item returned HTTP 404; removed from persistent queue
+
 ## Skipped before details
 
-- Wiimote noire Motion Plus Inside + Nunchuk noir, Nintendo Wii / Wii U — Obvious non-game/accessory/packaging listing
+- Nunchuk nintendo wii blanc — Obvious non-game/accessory/packaging listing

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T19:23:44.809Z",
-    "sourceGeneratedAt": "2026-12-05T19:23:44.204Z",
+    "generatedAt": "2026-12-05T20:23:30.309Z",
+    "sourceGeneratedAt": "2026-12-05T20:23:29.725Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,29 +12,29 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 100,
+    "evaluatedCount": 94,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "47559027557",
+      "runId": "47564831320",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 1,
-      "matchedTargetCount": 1
+      "matchedItemCount": 0,
+      "matchedTargetCount": 0
     }
   },
   "items": [
@@ -284,6 +284,57 @@
     },
     {
       "source": "vinted",
+      "id": "11100334436",
+      "url": "https://www.vinted.pt/items/11100334436-lot-2-jeux-zelda-gameboyadvance",
+      "title": "Lot 2 jeux Zelda GameBoyAdvance",
+      "platform": "GBA",
+      "askPrice": 22.5,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 110,
+        "cashEur": 59,
+        "voucherEur": 74
+      },
+      "conservativeReferenceEur": 110,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.2045,
+      "absoluteSpreadEur": 87.5,
+      "score": 82,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 20.5% of the conservative reference (87.50 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11100334436",
+        "deltas": [
+          "bundle-components-changed"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-05T20:23:29.725Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
       "id": "10372960870",
       "url": "https://www.vinted.pt/items/10372960870-jp-pack-2-zelda-ocarina-majora-nintendo-64",
       "title": "JP pack 2 zelda ocarina majora - Nintendo 64",
@@ -477,112 +528,6 @@
           "kind": "mixed-bundle",
           "specialHardware": false
         }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "10571335889",
-      "url": "https://www.vinted.pt/items/10571335889-the-legend-of-zelda-nes-classic",
-      "title": "The Legend of Zelda Nes Classic",
-      "platform": "NES",
-      "askPrice": 38,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 70,
-        "cashEur": 38,
-        "voucherEur": 47
-      },
-      "conservativeReferenceEur": 70,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.5429,
-      "absoluteSpreadEur": 32,
-      "score": 61,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 54.3% of the conservative reference (32.00 EUR spread).",
-        "Zelda NES priority contributes 8 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:10571335889",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-10-28T19:21:29.736Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      },
-      "huntTarget": {
-        "version": 1,
-        "mode": "shadow",
-        "primary": {
-          "targetId": "nes:the-legend-of-zelda",
-          "priority": "P1",
-          "state": "active",
-          "targetType": "game",
-          "rolloutPhase": "A",
-          "matchingMode": "automatic",
-          "matchConfidence": "medium",
-          "matchReasons": [
-            "platform-compatible",
-            "title-phrase",
-            "region-unverified"
-          ],
-          "matchedName": "The Legend of Zelda",
-          "region": "PAL",
-          "fulfillment": null,
-          "conditions": [
-            {
-              "label": "Loose",
-              "maxPayEur": 50,
-              "dealTargetEur": 40,
-              "basis": "PAL loose",
-              "confidence": null
-            }
-          ]
-        },
-        "matches": [
-          {
-            "targetId": "nes:the-legend-of-zelda",
-            "priority": "P1",
-            "state": "active",
-            "targetType": "game",
-            "rolloutPhase": "A",
-            "matchingMode": "automatic",
-            "matchConfidence": "medium",
-            "matchReasons": [
-              "platform-compatible",
-              "title-phrase",
-              "region-unverified"
-            ],
-            "matchedName": "The Legend of Zelda",
-            "region": "PAL",
-            "fulfillment": null,
-            "conditions": [
-              {
-                "label": "Loose",
-                "maxPayEur": 50,
-                "dealTargetEur": 40,
-                "basis": "PAL loose",
-                "confidence": null
-              }
-            ]
-          }
-        ]
       }
     }
   ]
