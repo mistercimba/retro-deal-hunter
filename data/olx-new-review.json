@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T14:26:37.257Z",
+    "generatedAt": "2026-12-05T17:24:55.495Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,23 +24,30 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 212,
+    "feedbackSuppressedCount": 218,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 88,
-      "terminal-card:unsupported-platform": 115,
+      "terminal-card:standalone-accessory": 90,
+      "terminal-card:unsupported-platform": 120,
       "terminal-card:wanted-only": 4,
-      "terminal-card:per-item-catalogue": 5
+      "terminal-card:per-item-catalogue": 4
     },
-    "directLinksFound": 1503,
+    "directLinksFound": 1514,
     "candidates": 3,
-    "eligible": 98,
+    "eligible": 105,
     "newCandidates": 3,
     "detailAttempts": 90,
-    "detailSuccesses": 90,
-    "detailFailures": 0,
-    "detailDeferred": 18525,
-    "reviewQueueRemaining": 18525,
-    "detailFailureDetails": [],
+    "detailSuccesses": 89,
+    "detailFailures": 1,
+    "detailDeferred": 18535,
+    "reviewQueueRemaining": 18535,
+    "detailFailureDetails": [
+      {
+        "id": "IDJJ4iM",
+        "status": 410,
+        "retryable": false,
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/pack-acessrios-nintendo-wii-base-de-carregamento-para-4-comandos-volantes-conversor-hdmi-capas-suporte-jogo-IDJJ4iM.html"
+      }
+    ],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -52,8 +59,8 @@
           "query": "zelda nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 1,
+          "uniqueIds": 80,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -75,7 +82,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -96,11 +103,11 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 49,
+          "uniqueIds": 84,
           "seenStreak": 1,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -118,8 +125,8 @@
           "query": "gamecube consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
+          "uniqueIds": 79,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -130,7 +137,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -140,7 +147,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -152,7 +159,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -174,7 +181,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 0,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -184,7 +191,7 @@
           "query": "lote snes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -218,7 +225,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 5,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -240,7 +247,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -272,8 +279,8 @@
           "query": "jogos game boy",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
-          "seenStreak": 1,
+          "uniqueIds": 43,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -284,7 +291,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -316,7 +323,7 @@
           "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 44,
+          "uniqueIds": 45,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -339,7 +346,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -350,7 +357,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 5,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -360,7 +367,7 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 50,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -382,7 +389,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 89,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -393,7 +400,7 @@
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 88,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -460,7 +467,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,45 +476,44 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 111,
-      "attemptedListings": 5,
-      "completedThisRun": 83,
-      "cacheHitsThisRun": 78,
+      "queuedForVisual": 109,
+      "attemptedListings": 7,
+      "completedThisRun": 80,
+      "cacheHitsThisRun": 74,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 27,
-      "noImagesThisRun": 1,
-      "imagesSelected": 11,
+      "deferredThisRun": 29,
+      "noImagesThisRun": 0,
+      "imagesSelected": 20,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 45926,
+      "elapsedMs": 83600,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 5,
-        "primaryTransientRetries": 2,
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 6,
+        "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
-        "transientRetries": 2,
+        "transientRetries": 0,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 201,
-        "deferred": 27,
-        "no-images": 1
+        "completed": 215,
+        "deferred": 29
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 3,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
@@ -520,37 +526,43 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDISx98",
-      "url": "https://www.olx.pt/d/anuncio/jogo-game-boy-da-nintendo-4-jogos-tetris-tennis-battelcity-mel-IDISx98.html",
-      "title": "Jogo Game Boy da Nintendo - 4 jogos Tetris + tennis + BattelCity + mel",
-      "description": "Jogo Game Boy da Nintendo - 4 jogos Tetris + tennis + BattelCity + meldoc Não sei se funciona Não foi experimentado",
-      "price": 15,
+      "id": "IDJKwdD",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-just-dance-3-e-4-para-nintendo-wii-completos-com-caixa-e-manuais-IDJKwdD.html",
+      "title": "Conjunto Just Dance 3 e 4 para Nintendo Wii completos com caixa e manuais",
+      "description": "Just Dance 3 e 4 para Nintendo Wii, completos com caixa e manuais, os 2 jogos por 10€ Os jogos podem ser jogado em várias línguas, incluindo inglês. Meios de pagamento aceites: MB Way Transferência bancária Envio à cobrança: apenas com pagamento antecipado dos portes de envio. Envios por CTT: Os portes são pagos pelo comprador e seguem a tabela oficial dos CTT. Entrego em mãos na zona de Santo André / Sines ou envio por correio. Qualquer dúvida, envie mensagem!",
+      "price": 10,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/whjace851udr-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/6c5t9hq7wx7i3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/whjace851udr-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/whjace851udr-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6c5t9hq7wx7i3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/neuyoe7kkh6a3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/orgawhhdc3pp3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d8jr52mql4ub3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6c5t9hq7wx7i3-PT/image;s=1200x0;r=180"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-05T14:34:45.264Z",
+      "fetchedAt": "2026-12-05T17:33:46.165Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogo Game Boy da Nintendo - 4 jogos Tetris + tennis + BattelCity + mel",
-        "advertisedPlatform": "Game Boy",
-        "advertisedPrice": 15,
+        "advertisedTitle": "Conjunto Just Dance 3 e 4 para Nintendo Wii completos com caixa e manuais",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 10,
         "currency": "EUR",
-        "description": "Jogo Game Boy da Nintendo - 4 jogos Tetris + tennis + BattelCity + meldoc Não sei se funciona Não foi experimentado",
+        "description": "Just Dance 3 e 4 para Nintendo Wii, completos com caixa e manuais, os 2 jogos por 10€ Os jogos podem ser jogado em várias línguas, incluindo inglês. Meios de pagamento aceites: MB Way Transferência bancária Envio à cobrança: apenas com pagamento antecipado dos portes de envio. Envios por CTT: Os portes são pagos pelo comprador e seguem a tabela oficial dos CTT. Entrego em mãos na zona de Santo André / Sines ou envio por correio. Qualquer dúvida, envie mensagem!",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/whjace851udr-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/whjace851udr-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6c5t9hq7wx7i3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/neuyoe7kkh6a3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/orgawhhdc3pp3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d8jr52mql4ub3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6c5t9hq7wx7i3-PT/image;s=1200x0;r=180"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 4,
+          "statedCount": 2,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -559,13 +571,43 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "4-in-1 Game Boy Multi-cart (Tetris, Tennis, Battle City, Meldoc)",
-            "platform": "Game Boy",
+            "label": "Just Dance 3",
+            "platform": "Wii",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Just Dance 4",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "2 games bundle",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 2,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -582,8 +624,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo Game Boy da Nintendo - 4 jogos Tetris + tennis + BattelCity + mel",
-          "advertisedPlatform": "Game Boy",
+          "advertisedTitle": "Conjunto Just Dance 3 e 4 para Nintendo Wii completos com caixa e manuais",
+          "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -596,13 +638,167 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Game Boy",
-      "identifiedTarget": "Game Boy",
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 55,
+      "discoveryPriority": 45,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 10,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 10,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Just Dance 3 e 4 para Nintendo Wii, completos com caixa e manuais, os 2 jogos por 10€ Os jogos podem ser jogado em várias línguas, incluindo inglês. Meios de pagamento aceites: MB Way Transferência bancária Envio à cobra"
+          }
+        ],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-05T17:24:55.495Z",
+        "detailSelectedAt": "2026-12-05T17:31:17.336Z",
+        "detailFetchedAt": "2026-12-05T17:33:46.165Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJKwsq",
+      "url": "https://www.olx.pt/d/anuncio/jogos-dragon-ball-z-game-boy-advance-gba-originais-pal-ukv-eur-unidade-ou-lote-IDJKwsq.html",
+      "title": "Jogos Dragon Ball Z Game Boy Advance GBA (Originais PAL UKV/EUR) — Unidade ou Lote",
+      "description": "Vendo 4 jogos 100% ORIGINAIS da saga Dragon Ball Z para Nintendo Game Boy Advance (GBA), todos em versão europeia (PAL) — funcionam perfeitamente em GBA, GBA SP, Game Boy Micro e Nintendo DS / DS Lite. Cartuchos originais Nintendo (com selo oficial e número gravado no autocolante), em bom estado e testados: • DBZ: The Legacy of Goku (AGB-ALGP-UKV, em Inglês) — 18 € • DBZ: The Legacy of Goku II (AGB-ALFP-UKV, em Inglês) — 25 € -> Pack Legacy of Goku I + II: 38 € • DBZ: Supersonic Warriors (AGB-AZJP-UKV, em Inglês) — 22 € • DBZ: Taiketsu (AGB-BDBP-EUR, Multi-5 c/ Inglês) — 15 € -> PREÇO DE LOTE (os 4 jogos): 68 € (poupança de 12 € face aos valores individuais!) *(Nota: Tenho também disponível em outro anúncio o raro Dragon Ball: Advanced Adventure original PAL EUR por 80 €. Posso fazer preço especial pelos 5 jogos em conjunto por 140 €!)* --- ENTREGA E ENVIOS --- • Entrega em mão: Zona de Benfica, Lisboa • Envios por CTT (pagamento prévio por MBWay ou Transferência Bancária)",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/n1z56t1pdwze-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n1z56t1pdwze-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n1z56t1pdwze-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-05T17:32:46.568Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Dragon Ball Z Game Boy Advance GBA (Originais PAL UKV/EUR) — Unidade ou Lote",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Vendo 4 jogos 100% ORIGINAIS da saga Dragon Ball Z para Nintendo Game Boy Advance (GBA), todos em versão europeia (PAL) — funcionam perfeitamente em GBA, GBA SP, Game Boy Micro e Nintendo DS / DS Lite. Cartuchos originais Nintendo (com selo oficial e número gravado no autocolante), em bom estado e testados: • DBZ: The Legacy of Goku (AGB-ALGP-UKV, em Inglês) — 18 € • DBZ: The Legacy of Goku II (AGB-ALFP-UKV, em Inglês) — 25 € -> Pack Legacy of Goku I + II: 38 € • DBZ: Supersonic Warriors (AGB-AZJP-UKV, em Inglês) — 22 € • DBZ: Taiketsu (AGB-BDBP-EUR, Multi-5 c/ Inglês) — 15 € -> PREÇO DE LOTE (os 4 jogos): 68 € (poupança de 12 € face aos valores individuais!) *(Nota: Tenho também disponível em outro anúncio o raro Dragon Ball: Advanced Adventure original PAL EUR por 80 €. Posso fazer preço especial pelos 5 jogos em conjunto por 140 €!)* --- ENTREGA E ENVIOS --- • Entrega em mão: Zona de Benfica, Lisboa • Envios por CTT (pagamento prévio por MBWay ou Transferência Bancária)",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n1z56t1pdwze-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n1z56t1pdwze-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 4,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Dragon Ball Z Game Boy Advance GBA (Originais PAL UKV/EUR) — Unidade ou Lote",
+          "advertisedPlatform": "GBA",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+      },
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 125,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo ds",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
         {
           "label": "Game Boy",
           "query": "jogos game boy",
@@ -623,17 +819,30 @@
         "saleMode": "advertised",
         "note": null
       },
-      "skipAutomatedValuation": false,
+      "skipAutomatedValuation": true,
       "triageVersion": 4,
       "searchMatches": [
         {
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo ds"
+        },
+        {
           "label": "Game Boy",
           "query": "jogos game boy"
+        },
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds"
         }
       ],
       "verdict": "REVIEW",
       "rejectReasons": [],
       "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
       "observedQualityVersion": 6,
       "detailStatus": "available",
       "evaluationConfidence": "description-aware",
@@ -646,16 +855,64 @@
         "effectivePriceEur": 15,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
+        "priceVariants": [
+          {
+            "priceEur": 18,
+            "status": "unknown",
+            "evidence": "DBZ: The Legacy of Goku (AGB-ALGP-UKV, em Inglês) — 18 €"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "DBZ: The Legacy of Goku II (AGB-ALFP-UKV, em Inglês) — 25 € -> Pack Legacy of Goku I + II: 38 €"
+          },
+          {
+            "priceEur": 38,
+            "status": "unknown",
+            "evidence": "DBZ: The Legacy of Goku II (AGB-ALFP-UKV, em Inglês) — 25 € -> Pack Legacy of Goku I + II: 38 €"
+          },
+          {
+            "priceEur": 22,
+            "status": "unknown",
+            "evidence": "DBZ: Supersonic Warriors (AGB-AZJP-UKV, em Inglês) — 22 €"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "DBZ: Taiketsu (AGB-BDBP-EUR, Multi-5 c/ Inglês) — 15 € -> PREÇO DE LOTE (os 4 jogos): 68 € (poupança de 12 € face aos valores individuais!) *(Nota: Tenho também disponível em outro anúncio o raro Dragon Ball: Advanced Ad"
+          },
+          {
+            "priceEur": 68,
+            "status": "unknown",
+            "evidence": "DBZ: Taiketsu (AGB-BDBP-EUR, Multi-5 c/ Inglês) — 15 € -> PREÇO DE LOTE (os 4 jogos): 68 € (poupança de 12 € face aos valores individuais!) *(Nota: Tenho também disponível em outro anúncio o raro Dragon Ball: Advanced Ad"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "DBZ: Taiketsu (AGB-BDBP-EUR, Multi-5 c/ Inglês) — 15 € -> PREÇO DE LOTE (os 4 jogos): 68 € (poupança de 12 € face aos valores individuais!) *(Nota: Tenho também disponível em outro anúncio o raro Dragon Ball: Advanced Ad"
+          },
+          {
+            "priceEur": 80,
+            "status": "unknown",
+            "evidence": "DBZ: Taiketsu (AGB-BDBP-EUR, Multi-5 c/ Inglês) — 15 € -> PREÇO DE LOTE (os 4 jogos): 68 € (poupança de 12 € face aos valores individuais!) *(Nota: Tenho também disponível em outro anúncio o raro Dragon Ball: Advanced Ad"
+          },
+          {
+            "priceEur": 140,
+            "status": "unknown",
+            "evidence": "DBZ: Taiketsu (AGB-BDBP-EUR, Multi-5 c/ Inglês) — 15 € -> PREÇO DE LOTE (os 4 jogos): 68 € (poupança de 12 € face aos valores individuais!) *(Nota: Tenho também disponível em outro anúncio o raro Dragon Ball: Advanced Ad"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-05T14:26:37.257Z",
-        "detailSelectedAt": "2026-12-05T14:32:32.984Z",
-        "detailFetchedAt": "2026-12-05T14:34:45.264Z",
+        "firstDirectObservedAt": "2026-12-05T17:24:55.495Z",
+        "detailSelectedAt": "2026-12-05T17:31:17.336Z",
+        "detailFetchedAt": "2026-12-05T17:32:46.568Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -666,31 +923,33 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJKfdn",
-      "url": "https://www.olx.pt/d/anuncio/gameboy-advance-com-2-jogos-IDJKfdn.html",
-      "title": "Gameboy advance com 2 jogos",
-      "description": "Consola portátil de videojogos Game Boy Advance, com corpo cinzento translúcido, ecrã central e comandos integrados. Falta a tampa das pilhas",
-      "price": 75,
+      "id": "IDJKuMl",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-v1-2017-unpatched-dock-zelda-just-dance-IDJKuMl.html",
+      "title": "Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance",
+      "description": "Vendo Nintendo Switch V1 de 2017, versão Unpatched, com dock e dois jogos incluídos: Zelda e Just Dance. A consola pode ser usada em modo portátil ou ligada à televisão através da dock. O conjunto inclui - Consola Nintendo Switch V1 (2017) - Dock para ligação à TV - Jogo The Legend of Zelda - Breath of the Wild - Jogo Just Dance 2017 Estado da consola · Muito bom Preço do conjunto · 240 EUR Entrega · Albufeira (mas possibilidade de entregar em Lisboa)",
+      "price": 240,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xzxv6xs4bnhh1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xzxv6xs4bnhh1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xzxv6xs4bnhh1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l6c5y2dx5xes1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-05T11:33:22.813Z",
+      "fetchedAt": "2026-12-05T17:32:03.440Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Gameboy advance com 2 jogos",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 75,
+        "advertisedTitle": "Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 240,
         "currency": "EUR",
-        "description": "Consola portátil de videojogos Game Boy Advance, com corpo cinzento translúcido, ecrã central e comandos integrados. Falta a tampa das pilhas",
+        "description": "Vendo Nintendo Switch V1 de 2017, versão Unpatched, com dock e dois jogos incluídos: Zelda e Just Dance. A consola pode ser usada em modo portátil ou ligada à televisão através da dock. O conjunto inclui - Consola Nintendo Switch V1 (2017) - Dock para ligação à TV - Jogo The Legend of Zelda - Breath of the Wild - Jogo Just Dance 2017 Estado da consola · Muito bom Preço do conjunto · 240 EUR Entrega · Albufeira (mas possibilidade de entregar em Lisboa)",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xzxv6xs4bnhh1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xzxv6xs4bnhh1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l6c5y2dx5xes1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
@@ -705,8 +964,8 @@
         "visualEvidence": [
           {
             "type": "console",
-            "label": "Game Boy Advance",
-            "platform": "GBA",
+            "label": "Nintendo Switch",
+            "platform": "Switch",
             "edition": null,
             "region": null,
             "confidence": 0.99,
@@ -720,12 +979,12 @@
           },
           {
             "type": "game",
-            "label": "Eragon",
-            "platform": "GBA",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
             "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -735,12 +994,57 @@
           },
           {
             "type": "game",
-            "label": "Harry Potter and the Philosopher's Stone",
-            "platform": "GBA",
+            "label": "Just Dance 2017",
+            "platform": "Switch",
             "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo Switch Dock",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Joy-Con Grip",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Joy-Con Straps",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -758,8 +1062,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Gameboy advance com 2 jogos",
-          "advertisedPlatform": "GBA",
+          "advertisedTitle": "Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance",
+          "advertisedPlatform": "Switch",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -772,28 +1076,18 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 120,
+      "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote gameboy advance",
+          "label": "Switch",
+          "query": "jogos nintendo switch",
           "overlapTerms": [
-            "gameboy",
-            "advance"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
-          "overlapTerms": [
-            "gameboy",
-            "advance"
+            "switch"
           ],
           "confidenceBonus": 5
         }
@@ -802,11 +1096,11 @@
       "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 90,
-      "effectivePrice": 75,
+      "effectivePrice": 240,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 75,
-        "effectivePrice": 75,
+        "advertisedPrice": 240,
+        "effectivePrice": 240,
         "saleMode": "advertised",
         "note": null
       },
@@ -815,11 +1109,11 @@
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote gameboy advance"
+          "query": "consola nintendo jogos"
         },
         {
-          "label": "GBA SP",
-          "query": "gameboy advance sp"
+          "label": "Switch",
+          "query": "jogos nintendo switch"
         }
       ],
       "verdict": "REVIEW",
@@ -832,9 +1126,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 75,
+        "headlinePriceEur": 240,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 75,
+        "effectivePriceEur": 240,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -844,286 +1138,17 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-01T17:24:32.055Z",
-        "detailSelectedAt": "2026-12-05T11:31:22.188Z",
-        "detailFetchedAt": "2026-12-05T11:33:22.813Z",
+        "firstDirectObservedAt": "2026-12-05T14:26:37.257Z",
+        "detailSelectedAt": "2026-12-05T17:31:17.336Z",
+        "detailFetchedAt": "2026-12-05T17:32:03.440Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 26
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJJwmu",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-4-jogos-de-gbc-IDJJwmu.html",
-      "title": "Lote de 4 jogos de GBC",
-      "description": "Vendo lote ou individual ,4jogos para Nintendo Game Boy Color, todos testados e a funcionar perfeitamente: Return of the Ninja - Original EUR (CGB-BNJP-EUR ), exclusivo Game Boy Color €65 Street Fighter II - Original Game Boy €20 Disney's The Lion King: Simba's Mighty Adventure - Original (CGB-BLKP-UKV), exclusivo Game Boy Color €6 Disney's The Jungle Book: Mowgli's Wild Adventure - Original EUR (CGB-BJGP-EUR), exclusivo Game Boy €5 Valor lote : € 85(valor somado individualmente é 100) Aceito trocas por old 3ds /2ds / New 3ds /2xl Ds +volta",
-      "price": 85,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gywhet1e3xbv-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gywhet1e3xbv-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/u71f3q6x89md1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gywhet1e3xbv-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-05T14:34:59.616Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote de 4 jogos de GBC",
-        "advertisedPlatform": "GBC",
-        "advertisedPrice": 85,
-        "currency": "EUR",
-        "description": "Vendo lote ou individual ,4jogos para Nintendo Game Boy Color, todos testados e a funcionar perfeitamente: Return of the Ninja - Original EUR (CGB-BNJP-EUR ), exclusivo Game Boy Color €65 Street Fighter II - Original Game Boy €20 Disney's The Lion King: Simba's Mighty Adventure - Original (CGB-BLKP-UKV), exclusivo Game Boy Color €6 Disney's The Jungle Book: Mowgli's Wild Adventure - Original EUR (CGB-BJGP-EUR), exclusivo Game Boy €5 Valor lote : € 85(valor somado individualmente é 100) Aceito trocas por old 3ds /2ds / New 3ds /2xl Ds +volta",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gywhet1e3xbv-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/u71f3q6x89md1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gywhet1e3xbv-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 4,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Return of the Ninja",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Walt Disney's The Jungle Book: Mowgli's Wild Adventure",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Street Fighter II",
-            "platform": "Game Boy",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Disney's The Lion King: Simba's Mighty Adventure",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "4 Game Boy / Game Boy Color game cartridges",
-            "platform": "GBC",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 4,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de 4 jogos de GBC",
-          "advertisedPlatform": "GBC",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "GBC",
-      "identifiedTarget": "GBC",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote gamecube",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote gameboy",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote game boy color",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo 3ds",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 90,
-      "effectivePrice": 85,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 85,
-        "effectivePrice": 85,
-        "saleMode": "whole-lot",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote gamecube"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote gameboy"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote game boy color"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo 3ds"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "functional",
-        "headlinePriceEur": 85,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 85,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-11-26T17:24:35.002Z",
-        "detailSelectedAt": "2026-12-01T11:30:34.668Z",
-        "detailFetchedAt": "2026-12-05T14:34:59.616Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 19
+        "detailDeferredRunsBeforeSelection": 1
       }
     }
   ],
-  "generationId": "bb61687c-5f80-42c5-ab19-8e73fbcecffa"
+  "generationId": "6fba8ed5-bde3-4501-b042-c82f7eb55ecf"
 }
