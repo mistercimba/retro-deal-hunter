@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T12:24:30.625Z",
-    "sourceReviewGeneratedAt": "2026-12-05T12:23:39.364Z",
-    "sourceCandidatesGeneratedAt": "2026-12-05T12:21:34.106Z",
+    "generatedAt": "2026-12-05T13:23:29.086Z",
+    "sourceReviewGeneratedAt": "2026-12-05T13:22:33.172Z",
+    "sourceCandidatesGeneratedAt": "2026-12-05T13:21:22.816Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 147,
-    "visualInputCount": 148,
+    "freshCandidateInputCount": 89,
+    "visualInputCount": 90,
     "enabled": true,
-    "eligibleCount": 148,
+    "eligibleCount": 90,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 19,
-      "gamecube": 1,
-      "ps1-ps2": 104,
-      "bundle": 16,
-      "other": 7
-    },
-    "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 1,
       "gamecube": 1,
-      "ps1-ps2": 2,
+      "ps1-ps2": 81,
+      "bundle": 2,
+      "other": 5
+    },
+    "selectedByBucket": {
+      "zelda-nes": 0,
+      "zelda-other": 1,
+      "gamecube": 1,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 18,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 102,
-      "bundle": 15,
-      "other": 7
+      "ps1-ps2": 78,
+      "bundle": 1,
+      "other": 5
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 142,
+    "deferredByBudget": 84,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,10 +57,10 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 2,
-      "fallbackApiRequests": 6,
+      "fallbackApiRequests": 5,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,154 +73,40 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
     "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10836710989",
-      "title": "Zelda 2 nintendo nes",
-      "price": "40.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/10836710989-zelda-2-nintendo-nes",
-      "components": [
-        {
-          "label": "Zelda II: The Adventure of Link",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.98,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Zelda II: The Adventure of Link",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "per-item",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [
-          "Seller catalogue, unavailable components, or per-item list must not be valued as one lot."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 40,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 40,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": [
-            "component-specific-price"
-          ]
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "880b7112f5359454d0dd5ed037d82355e9e9c315b6259e0b15b859e2303014cc"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11090651159",
-      "title": "Lot de jeux fifa PS2",
-      "price": "5.00",
+      "listingId": "11094648814",
+      "title": "Lot jeu ps2",
+      "price": "3.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11090651159-lot-de-jeux-fifa-ps2",
+      "url": "https://www.vinted.pt/items/11094648814-lot-jeu-ps2",
       "components": [
         {
-          "label": "Championship Manager 2007",
+          "label": "FIFA 10",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "FIFA 11",
+          "label": "PES 2010: Pro Evolution Soccer",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA Football 2005",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 2010",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -233,90 +119,48 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Championship Manager 2007",
+            "title": "FIFA 10",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "FIFA 11",
+            "title": "PES 2010: Pro Evolution Soccer",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA Football 2005",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 2010",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 4",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 5,
+        "effectiveListingPrice": 3,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 1,
+          "bundleUnitPrice": 1.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 1
+          "identifiedValueDensity": 0.6667
         },
         "evidence": {
           "positive": {
@@ -325,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
+            "listingWideAskingPrice": 3,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -333,192 +177,48 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "fb02fd6b4d554fe81aeba0b1e88aa64f36a83c5d142e5456339f6e2ce4f586c3"
+      "visualInputFingerprint": "5786051f8182fbbf6608e8276e4aaed64f50aaf1a58c8680a6ca9e9191c97b77"
     },
     {
       "source": "vinted",
-      "listingId": "11093718876",
-      "title": "Lot de 15 jeux vidéo PS2 PS3 PS4 Xbox Wii",
-      "price": "45.00",
+      "listingId": "11094837791",
+      "title": "Lot de jeux / accessoires Nintendo + PlayStation",
+      "price": "60.00",
       "currency": "EUR",
       "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11093718876-lot-de-15-jeux-video-ps2-ps3-ps4-xbox-wii",
+      "url": "https://www.vinted.pt/items/11094837791-lot-de-jeux-accessoires-nintendo-playstation",
       "components": [
         {
-          "label": "Cérébrale Académie sur Wii",
+          "label": "Wii Wheel",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Lego Pirates of the Caribbean",
+          "type": "game",
+          "platform": "PSP",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Smash Bros. Brawl",
           "type": "game",
           "platform": "Wii",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 12",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 14",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 16",
-          "type": "game",
-          "platform": "PS4",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 18",
-          "type": "game",
-          "platform": "Xbox One",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Fight Night Champion",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Formula One Championship Edition",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mark Davis Pro Bass Challenge",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NBA 2K17",
-          "type": "game",
-          "platform": "Xbox 360",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 2012",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 3",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Fit",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Fit Plus",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Sports",
-          "type": "game",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -531,230 +231,62 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Cérébrale Académie sur Wii",
+            "title": "Wii Wheel",
             "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "FIFA 12",
+            "title": "Lego Pirates of the Caribbean",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "FIFA 14",
+            "title": "Super Smash Bros. Brawl",
             "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 16",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 18",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Fight Night Champion",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Formula One Championship Edition",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mark Davis Pro Bass Challenge",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NBA 2K17",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 2012",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 3",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wii Fit",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wii Fit Plus",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Wii Sports",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 15,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 45,
+        "effectiveListingPrice": 60,
         "signals": {
-          "totalUnits": 15,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3,
+          "bundleUnitPrice": 20,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
+          "identifiedValueDensity": 0.05
         },
         "evidence": {
           "positive": {
@@ -763,7 +295,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
+            "listingWideAskingPrice": 60,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -776,24 +308,24 @@
         "label": "Wii",
         "source": "visual"
       },
-      "visualInputFingerprint": "9dccb7e94e11c01093fe3fa6206eaec4a288f0c27116d3d69e5792b62ead7486"
+      "visualInputFingerprint": "05c96e09ac25bfb23b7dc8532b1cc08b7718c9bd62e158adccce476514844697"
     },
     {
       "source": "vinted",
-      "listingId": "11013373166",
-      "title": "Game Boy Advance modifiée Thème Zelda – Écran IPS – Batterie USB-C 1800 mAh",
-      "price": "209.99",
+      "listingId": "11095066808",
+      "title": "PlayStation 2 Welcome Pack PAL originale con PS2 Bonus Demo 03 (2 Dischi)",
+      "price": "10.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11013373166-game-boy-advance-modifiee-theme-zelda-ecran-ips-batterie-usb-c-1800-mah",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11095066808-playstation-2-welcome-pack-pal-originale-con-ps2-bonus-demo-03-2-dischi",
       "components": [
         {
-          "label": "Game Boy Advance",
-          "type": "console",
-          "platform": "GBA",
-          "edition": "Custom Modded",
-          "region": null,
-          "confidence": 0.95,
+          "label": "PlayStation 2 Welcome Pack",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Welcome Pack",
+          "region": "PAL",
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -806,15 +338,15 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Boy Advance",
-            "platform": "GBA",
-            "edition": "Custom Modded",
+            "title": "PlayStation 2 Welcome Pack",
+            "platform": "PS2",
+            "edition": "Welcome Pack",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -832,13 +364,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 209.99,
+        "effectiveListingPrice": 10,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 209.99,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0048
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
@@ -847,7 +379,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 209.99,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -855,36 +387,280 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "GBA",
-        "category": "gba",
-        "label": "GBA",
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
         "source": "visual"
       },
-      "visualInputFingerprint": "f7b69771f77040acb7abf2eb3c83853a4eb5fb8e97c6422d8dfdee9f0afc676a"
+      "visualInputFingerprint": "d6e8de30a24069dd86d1a59da693065ebe1ee9a5698d51b4edb5bc925ff4fa63"
     },
     {
       "source": "vinted",
-      "listingId": "11093961229",
-      "title": "Game cube fonctionnelle aucune négociation",
-      "price": "80.00",
+      "listingId": "11095178927",
+      "title": "PS2 Bundle",
+      "price": "35.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11093961229-game-cube-fonctionnelle-aucune-negociation",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11095178927-ps2-bundle",
       "components": [
         {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "24: The Game",
+          "type": "game",
+          "platform": "PS2",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Nintendo GameCube Power Supply",
+          "label": "Burnout 3: Takedown",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 08",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 12",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Jak X",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "James Bond 007: Everything or Nothing",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Need for Speed Carbon",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Search & Destroy",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "24: The Game",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Burnout 3: Takedown",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA 08",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA 12",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Jak X",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "James Bond 007: Everything or Nothing",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Need for Speed Carbon",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Search & Destroy",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 8,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 35,
+        "signals": {
+          "totalUnits": 8,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4.38,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2286
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 35,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "cbc1766668a515b16cb584ee38a6a054679b7b16509e2e847b8232378dbf2735"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11094690412",
+      "title": "Game cube",
+      "price": "100.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11094690412-game-cube",
+      "components": [
+        {
+          "label": "GameCube Power Supply and AV Cables",
           "type": "accessory",
           "platform": "GameCube",
           "edition": null,
@@ -914,21 +690,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Power Supply",
+            "title": "GameCube Power Supply and AV Cables",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -956,20 +718,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 80,
+        "effectiveListingPrice": 100,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 26.67,
+          "bundleUnitPrice": 50,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0375
+          "identifiedValueDensity": 0.02
         },
         "evidence": {
           "positive": {
@@ -978,7 +740,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 80,
+            "listingWideAskingPrice": 100,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -991,7 +753,7 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "28fe6422ceafbd0871c384e11f4602a397b4539860132022918ad4842af1ebd2"
+      "visualInputFingerprint": "002fa5058689d80d9a2d071ba2c3ccb10be6cbfa676fc0aa8cb41c01a088415b"
     }
   ]
 }
