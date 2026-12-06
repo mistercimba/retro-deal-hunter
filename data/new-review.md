@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-06T09:23:04.298Z
+Generated: 2026-12-06T10:22:51.247Z
 Detail provider: direct-browser
-New candidates received: 134
+New candidates received: 143
 Carried from previous queue: 299
-Review queue considered: 433
-Uncached candidates before retention: 431
+Review queue considered: 442
+Uncached candidates before retention: 442
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 131 (0 stale + 131 over capacity)
+Evicted by queue retention: 142 (0 stale + 142 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -29,7 +29,6 @@ No queued candidates have item details available yet.
 - Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda orcarina of Time sur nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Vend notice Zelda NES FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link NES - Version originale NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,13 +321,9 @@ No queued candidates have item details available yet.
 - Pochette rangement Nintendo Switch The legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: Oracle of Seasons (GBC) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux WIIU zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of zelda breath of the wild nintendo switch spel — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo Switch : The Legend of Zelda: Link's Awakening #JVM-463 — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Vend jeu Zelda II The Adventure of Link, cartouche loose NES — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Custodia Nintendo switch — Obvious non-game/accessory/packaging listing
-- Custodia per Nintendo Switch Atrix — Obvious non-game/accessory/packaging listing
+- Vend notice Zelda NES FAH — Vinted public item returned HTTP 404; removed from persistent queue

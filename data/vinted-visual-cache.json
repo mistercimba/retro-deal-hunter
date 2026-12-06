@@ -1,6 +1,168 @@
 {
   "version": 1,
   "entries": {
+    "080cef203b29a51dcda93090037d63a6e03acb77704179cb3fd326a419b6b3b8": {
+      "createdAt": "2026-12-06T10:24:48.921Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "PlayStation 2 Fat Console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "PlayStation 2 Controller",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Metal Gear Solid 2: Sons of Liberty",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Hitman 2: Silent Assassin",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "SOCOM: US Navy SEALs",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Gran Turismo 3: A-Spec",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Call of Duty: Finest Hour",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Getaway: Black Monday",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Grand Theft Auto: Vice City",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "8bee55b7c8750f587df308abad0274dd52b00f859ffb4ced24e82ba478c22ed7": {
+      "createdAt": "2026-12-06T10:23:03.814Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "fake-risk",
+          "label": "Fictional / Unreleased Console Box (Nintendo Switch 2 The Legend of Zelda 40th Anniversary)",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
     "69223f158f32d82fe4fae56ee1f02cb44c3c0f6fe4abe349f2a97e364c81e353": {
       "createdAt": "2026-12-06T08:23:28.489Z",
       "model": "gemini-3.7-flash",
@@ -48516,5 +48678,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-06T08:23:28.489Z"
+  "updatedAt": "2026-12-06T10:24:48.921Z"
 }
