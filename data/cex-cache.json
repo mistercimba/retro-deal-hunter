@@ -92720,13 +92720,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|motogp 4": {
-      "fetchedAt": "2026-12-06T14:23:58.800Z",
+      "fetchedAt": "2026-12-06T14:34:53.888Z",
       "query": "MotoGP 4",
       "platform": "PS2",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-06T13:48:40.554Z",
-      "catalogAgeMinutesAtSeed": 35.3,
+      "catalogAgeMinutesAtSeed": 46.22,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -93088,13 +93088,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|the sims 2": {
-      "fetchedAt": "2026-12-06T14:23:58.800Z",
+      "fetchedAt": "2026-12-06T14:34:53.888Z",
       "query": "The Sims 2",
       "platform": "PS2",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-06T13:48:40.554Z",
-      "catalogAgeMinutesAtSeed": 35.3,
+      "catalogAgeMinutesAtSeed": 46.22,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -180869,13 +180869,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|sonic heroes": {
-      "fetchedAt": "2026-12-06T14:23:58.800Z",
+      "fetchedAt": "2026-12-06T14:34:53.888Z",
       "query": "Sonic Heroes",
       "platform": "PS2",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-06T13:48:40.554Z",
-      "catalogAgeMinutesAtSeed": 35.3,
+      "catalogAgeMinutesAtSeed": 46.22,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -184751,7 +184751,571 @@
       "alternatives": [],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|zelda|game|zelda ocarina of time foil edition": {
+      "fetchedAt": "2026-12-06T14:34:55.187Z",
+      "query": "Zelda Ocarina of Time (foil edition)",
+      "platform": "Zelda",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "0045496315511",
+          "boxName": "Legend of Zelda: Ocarina of Time",
+          "categoryName": "Switch 2 Jogos",
+          "sellPrice": 68,
+          "cashPrice": 42,
+          "exchangePrice": 49,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Montijo",
+            "Porto Alameda",
+            "Estacao Viana",
+            "Guimaraes Shopping",
+            "Braga Parque",
+            "Forum Algarve",
+            "Oeiras Parque"
+          ],
+          "score": 75,
+          "titleScore": 0.75,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=0045496315511"
+        },
+        {
+          "boxId": "045496870041C",
+          "boxName": "Legend of Zelda: Ocarina of Time, Sem Caixa",
+          "categoryName": "Nintendo 64 Jogos",
+          "sellPrice": 40,
+          "cashPrice": 18,
+          "exchangePrice": 23,
+          "availability": [],
+          "stores": [],
+          "score": 75,
+          "titleScore": 0.75,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496870041C"
+        },
+        {
+          "boxId": "045496870041GB",
+          "boxName": "Legend of Zelda: Ocarina of Time (Gold Cart) (AUS), Sem Manual, Caixa",
+          "categoryName": "Nintendo 64 Jogos",
+          "sellPrice": 145,
+          "cashPrice": 91,
+          "exchangePrice": 105,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496870041GB"
+        },
+        {
+          "boxId": "045496870041GAB",
+          "boxName": "Legend of Zelda: Ocarina of Time (Gold Cart) (AUS), + Manual, Caixa",
+          "categoryName": "Nintendo 64 Jogos",
+          "sellPrice": 290,
+          "cashPrice": 182,
+          "exchangePrice": 211,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496870041GAB"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|castlevania lamment of innocence ps2 playstation 2": {
+      "fetchedAt": "2026-12-06T14:34:55.617Z",
+      "query": "Castlevania Lamment of Innocence PS2 PlayStation 2",
+      "platform": "PS2",
+      "confidence": "low",
+      "match": {
+        "boxId": "4012927024072",
+        "boxName": "Castlevania",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 42,
+        "cashPrice": 18,
+        "exchangePrice": 24,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Avenida Sao Joao Da Madeira"
+        ],
+        "score": 85,
+        "titleScore": 0.4,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=4012927024072"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "4948872800204",
+          "boxName": "Playstation 2 Memory Card",
+          "categoryName": "Playstation2 Acessórios",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Ubbo",
+            "Almada Forum",
+            "Forum Viseu",
+            "Forum Montijo",
+            "Estacao Viana",
+            "La Vie Funchal",
+            "Lisboa Chiado",
+            "Barreiro B Planet",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Madeira",
+            "Loures Shopping",
+            "Forum Castelo Branco",
+            "Guimaraes Shopping",
+            "Alegro Sintra",
+            "LA Vie Guarda",
+            "Olhao Algarve Outlet",
+            "Glicínias Plaza",
+            "Porto Alameda",
+            "Vila Real Nosso",
+            "Braga Avenida Central",
+            "Vila Nova de Gaia Republica",
+            "Aveiro",
+            "Coimbra",
+            "Maia Shopping",
+            "Parque Nascente",
+            "Porto Santa Catarina",
+            "Oeiras Parque",
+            "Leiria Shopping",
+            "Barra Shopping",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Forum Coimbra",
+            "Telheiras",
+            "Serra Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Torres Vedras Arena Shopping",
+            "Braga Parque",
+            "Madeira Shopping"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4948872800204"
+        },
+        {
+          "boxId": "SPS2SVIE001",
+          "boxName": "Playstation 2 S-Video Cable",
+          "categoryName": "Playstation2 Acessórios",
+          "sellPrice": 6,
+          "cashPrice": 1.4,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Leiria Shopping",
+            "Porto Alameda"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS2SVIE001"
+        },
+        {
+          "boxId": "SLEGPS2S276B",
+          "boxName": "Castlevania - Curse of Darkness, + Manual, Caixa",
+          "categoryName": "Playstation2 Raridades",
+          "sellPrice": 70,
+          "cashPrice": 38,
+          "exchangePrice": 47,
+          "availability": [],
+          "stores": [],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGPS2S276B"
+        },
+        {
+          "boxId": "SLEGPS2S276C",
+          "boxName": "Castlevania - Curse of Darkness, Sem Manual, Caixa",
+          "categoryName": "Playstation2 Raridades",
+          "sellPrice": 55,
+          "cashPrice": 24,
+          "exchangePrice": 31,
+          "availability": [],
+          "stores": [],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGPS2S276C"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "2605bc44-acdd-4505-8a78-5ce4a9cd06f5"
+  "generationId": "c2fb9f38-07ee-4fb1-ba7b-63c2348dec56"
 }
