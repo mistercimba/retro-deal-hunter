@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-06T13:22:22.482Z
+Generated: 2026-12-06T14:23:19.685Z
 Detail provider: direct-browser
-New candidates received: 85
+New candidates received: 179
 Carried from previous queue: 299
-Review queue considered: 384
-Uncached candidates before retention: 380
+Review queue considered: 478
+Uncached candidates before retention: 478
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 80 (0 stale + 80 over capacity)
+Evicted by queue retention: 178 (0 stale + 178 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBC | Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés | 28.50 EUR | — | GBC confirmed | Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés - Pack de tres aventuras de The Legend of Zelda para Game Boy Color. 🔹 Link's Awakening DX 🔹 Oracle of Seasons 🔹 Oracle o… | — | [Open on Vinted](https://www.vinted.pt/items/11098831405-pack-zelda-links-awakening-dx-oracle-of-seasons-ages-game-boy-color-ingles) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées dans cette compilation. Une cartouche à elle seule. Cette compilation Zelda rassemble le plus grand nombre de titres jamais pub… | — | [Open on Vinted](https://www.vinted.pt/items/11098988442-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
 - Lot 2 jeux Zelda GameBoyAdvance — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario — remains in bounded persistent queue; detail budget exhausted for this run
@@ -79,9 +78,9 @@ Terminal detail failures evicted: 0
 - Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Link Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 the avventure of Link gioco nintedo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 the avventure of Link gioco nintedo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo ) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -308,6 +307,7 @@ Terminal detail failures evicted: 0
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,10 +325,3 @@ Terminal detail failures evicted: 0
 - Console Game cube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Cube et Jeu Dragon Ball. — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo game cube + Mario kart sans boîte — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot 4 jeux pc Conflit desert storm II 2, indoor karting, moorhuhn, myst l’apogée — Explicit unsupported platform in title
-- Lot 7 jeux pc variés A2 racer, american conquest, Amsterdam taxi, championship manager etc — Explicit unsupported platform in title
-- Lot 7 jeux pc Disney cars, les indestructibles, full spectum warriors — Explicit unsupported platform in title
-- Jeux PC variés 1 euro pièce (unité ou lot) — Explicit unsupported platform in title
