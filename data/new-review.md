@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-06T16:25:32.383Z
+Generated: 2026-12-06T17:22:30.500Z
 Detail provider: direct-browser
-New candidates received: 96
+New candidates received: 78
 Carried from previous queue: 299
-Review queue considered: 395
-Uncached candidates before retention: 395
+Review queue considered: 377
+Uncached candidates before retention: 376
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 95 (0 stale + 95 over capacity)
+Evicted by queue retention: 76 (0 stale + 76 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda orcarina of Time sur nes | 39.90 EUR | — | NES confirmed | Zelda orcarina of Time sur nes - Bonjour, Jeu Zelda orcarina of Time sur nes en très bon état. Jeu en version française. Pour tout renseignement, n’hésitez pas à me contacter ! Envoi rapide et sérieu… | — | [Open on Vinted](https://www.vinted.pt/items/11089611227-zelda-orcarina-of-time-sur-nes) |
+| Zelda NES | Zelda II: The Adventure of Link NES - Version originale NES | 48.00 EUR | — | NES confirmed | Zelda II: The Adventure of Link NES - Version originale NES - Vends le jeu culte Zelda II: The Adventure of Link sur console Nintendo Entertainment System (NES). Caractéristiques détaillées de la car… | — | [Open on Vinted](https://www.vinted.pt/items/10568098026-zelda-ii-the-adventure-of-link-nes-version-originale-nes) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario — remains in bounded persistent queue; detail budget exhausted for this run
 - NES The Legend of Zelda handleiding — remains in bounded persistent queue; detail budget exhausted for this run
 - Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II: The Adventure of Link NES - Version originale NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -289,6 +288,7 @@ Terminal detail failures evicted: 0
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +325,7 @@ Terminal detail failures evicted: 0
 - Pack Nintendo game cube + Mario kart sans boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot n°3 - jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot n°2 - jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- PlayStation 3 games — Explicit unsupported platform in title
