@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T20:24:19.294Z",
+    "generatedAt": "2026-12-06T23:24:44.230Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 196,
+    "feedbackSuppressedCount": 193,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 109,
-      "terminal-card:standalone-accessory": 80,
-      "terminal-card:wanted-only": 4,
-      "terminal-card:per-item-catalogue": 3
+      "terminal-card:standalone-accessory": 83,
+      "terminal-card:unsupported-platform": 103,
+      "terminal-card:wanted-only": 3,
+      "terminal-card:per-item-catalogue": 4
     },
-    "directLinksFound": 1527,
-    "candidates": 4,
-    "eligible": 89,
-    "newCandidates": 4,
+    "directLinksFound": 1526,
+    "candidates": 2,
+    "eligible": 110,
+    "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18700,
-    "reviewQueueRemaining": 18700,
+    "detailDeferred": 18702,
+    "reviewQueueRemaining": 18702,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -52,7 +52,7 @@
           "query": "zelda nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 89,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -173,7 +173,7 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 38,
+          "uniqueIds": 39,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
@@ -218,7 +218,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -229,7 +229,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -273,7 +273,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -317,7 +317,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 4,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -350,7 +350,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -405,7 +405,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -437,7 +437,7 @@
           "query": "jogos master system",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 26,
+          "uniqueIds": 27,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -469,20 +469,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 103,
+      "queuedForVisual": 96,
       "attemptedListings": 7,
-      "completedThisRun": 87,
-      "cacheHitsThisRun": 81,
+      "completedThisRun": 93,
+      "cacheHitsThisRun": 86,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 1,
-      "deferredThisRun": 15,
+      "failedThisRun": 0,
+      "deferredThisRun": 3,
       "noImagesThisRun": 0,
-      "imagesSelected": 40,
+      "imagesSelected": 22,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 50683,
+      "elapsedMs": 44664,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -500,18 +500,17 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 211,
-        "deferred": 15,
-        "failed": 1
+        "completed": 218,
+        "deferred": 3
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 2,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 4,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -520,923 +519,36 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDHddAL",
-      "url": "https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-IDHddAL.html",
-      "title": "2 Jogos Nintendo Ds",
-      "description": "Lote de 2 Jogos Nintendo Ds Testados, funcionam sem problema. Portes a cargo do comprador",
-      "price": 5,
+      "id": "IDJrBSN",
+      "url": "https://www.olx.pt/d/anuncio/mega-drive-super-hang-on-world-cup-90-2-jogos-clssicos-IDJrBSN.html",
+      "title": "Mega Drive – Super Hang-On + World Cup 90 (2 Jogos Clássicos)",
+      "description": "Jogos clássicos para Sega Mega Drive, ideais para colecionadores e amantes de retro gaming. Inclui: Super Hang-On – Corridas de motas cheias de velocidade e nostalgia World Cup 90 – O clássico futebol retro com toda a emoção dos anos 90 Perfeitos para reviver a era dourada da Mega Drive ou para completar a tua coleção. Jogos originais para Mega Drive Ótimo estado geral (funcional) Compatíveis com consolas Sega Mega Drive Envio bem protegido Ideal para colecionadores e fãs de retro gaming",
+      "price": 15,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/02cwcd9t2k-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/02cwcd9t2k-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/jx7z3fgep1ln-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/02cwcd9t2k-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-06T20:29:48.647Z",
+      "fetchedAt": "2026-12-06T20:31:17.852Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "2 Jogos Nintendo Ds",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": 5,
+        "advertisedTitle": "Mega Drive – Super Hang-On + World Cup 90 (2 Jogos Clássicos)",
+        "advertisedPlatform": "Mega Drive",
+        "advertisedPrice": 15,
         "currency": "EUR",
-        "description": "Lote de 2 Jogos Nintendo Ds Testados, funcionam sem problema. Portes a cargo do comprador",
+        "description": "Jogos clássicos para Sega Mega Drive, ideais para colecionadores e amantes de retro gaming. Inclui: Super Hang-On – Corridas de motas cheias de velocidade e nostalgia World Cup 90 – O clássico futebol retro com toda a emoção dos anos 90 Perfeitos para reviver a era dourada da Mega Drive ou para completar a tua coleção. Jogos originais para Mega Drive Ótimo estado geral (funcional) Compatíveis com consolas Sega Mega Drive Envio bem protegido Ideal para colecionadores e fãs de retro gaming",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/02cwcd9t2k-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/jx7z3fgep1ln-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/02cwcd9t2k-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 2,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "problema"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Imagine Fashion Model",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Style Boutique",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Imagine Fashion Model",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Style Boutique",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "2 Jogos Nintendo Ds",
-          "advertisedPlatform": "DS",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "DS",
-      "identifiedTarget": "DS",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds",
-          "overlapTerms": [
-            "ds"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 5,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 5,
-        "effectivePrice": 5,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 5,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 5,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-02T11:10:56.349Z",
-        "detailSelectedAt": "2026-12-02T11:37:21.141Z",
-        "detailFetchedAt": "2026-12-06T20:29:48.647Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDGYZPW",
-      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-ds-lote-7-ou-separado-IDGYZPW.html",
-      "title": "Jogos Nintendo DS - Lote (7) ou Separado",
-      "description": "Jogos Nintendo DS - Vários Todos - 25€ Nintendo Dogs - 5€ My Frogger - 5€ (Vendido) World Record - 5€ The Penguins - 5€ Picross - 3,5€ Imagina “Ser mamã” - 3,5€ My Baby & Friends 3 (sem caixa) - 2€ Panda Kung Fu 2 (sem caixa) - 3,5€ Ver Perfil para Lote + Consola Nintendo DS. Mais informações MP Entrego em mãos em Gaia e Porto . Envio por CTT",
-      "price": 25,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/lnbi031h6esh3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/lnbi031h6esh3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xpu8zcouek6e1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/noznk6pgafrt3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ry552u0d8ih21-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/czhtwsqs5ku33-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/lnbi031h6esh3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-06T20:29:45.005Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jogos Nintendo DS - Lote (7) ou Separado",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": 25,
-        "currency": "EUR",
-        "description": "Jogos Nintendo DS - Vários Todos - 25€ Nintendo Dogs - 5€ My Frogger - 5€ (Vendido) World Record - 5€ The Penguins - 5€ Picross - 3,5€ Imagina “Ser mamã” - 3,5€ My Baby & Friends 3 (sem caixa) - 2€ Panda Kung Fu 2 (sem caixa) - 3,5€ Ver Perfil para Lote + Consola Nintendo DS. Mais informações MP Entrego em mãos em Gaia e Porto . Envio por CTT",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/lnbi031h6esh3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xpu8zcouek6e1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/noznk6pgafrt3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ry552u0d8ih21-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/czhtwsqs5ku33-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/lnbi031h6esh3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "caixa 2 panda kung fu 2 sem caixa 3 5 ver perfil para lote consola nintendo ds"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Imagina Ser Mamã",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Penguins of Madagascar",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Guinness World Records The Videogame",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Picross DS",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "My Frogger Toy Trials",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Nintendogs Dachshund & Friends",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Nintendogs Dachshund & Friends",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "My Frogger Toy Trials",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Guinness World Records The Videogame",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Penguins of Madagascar",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos Nintendo DS - Lote (7) ou Separado",
-          "advertisedPlatform": "DS",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "DS",
-      "identifiedTarget": "DS",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 120,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote nintendo 3ds",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 25,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": 25,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": true,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote nintendo 3ds"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS - Vários Todos - 25€ Nintendo Dogs - 5€ My Frogger - 5€ (Vendido) World Record - 5€ The Penguins - 5€ Picross - 3,5€ Imagina “Ser mamã” - 3,5€ My Baby & Friends 3 (sem caixa) - 2€ Panda Kung Fu 2 (sem c"
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS - Vários Todos - 25€ Nintendo Dogs - 5€ My Frogger - 5€ (Vendido) World Record - 5€ The Penguins - 5€ Picross - 3,5€ Imagina “Ser mamã” - 3,5€ My Baby & Friends 3 (sem caixa) - 2€ Panda Kung Fu 2 (sem c"
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS - Vários Todos - 25€ Nintendo Dogs - 5€ My Frogger - 5€ (Vendido) World Record - 5€ The Penguins - 5€ Picross - 3,5€ Imagina “Ser mamã” - 3,5€ My Baby & Friends 3 (sem caixa) - 2€ Panda Kung Fu 2 (sem c"
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS - Vários Todos - 25€ Nintendo Dogs - 5€ My Frogger - 5€ (Vendido) World Record - 5€ The Penguins - 5€ Picross - 3,5€ Imagina “Ser mamã” - 3,5€ My Baby & Friends 3 (sem caixa) - 2€ Panda Kung Fu 2 (sem c"
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS - Vários Todos - 25€ Nintendo Dogs - 5€ My Frogger - 5€ (Vendido) World Record - 5€ The Penguins - 5€ Picross - 3,5€ Imagina “Ser mamã” - 3,5€ My Baby & Friends 3 (sem caixa) - 2€ Panda Kung Fu 2 (sem c"
-          },
-          {
-            "priceEur": 3.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS - Vários Todos - 25€ Nintendo Dogs - 5€ My Frogger - 5€ (Vendido) World Record - 5€ The Penguins - 5€ Picross - 3,5€ Imagina “Ser mamã” - 3,5€ My Baby & Friends 3 (sem caixa) - 2€ Panda Kung Fu 2 (sem c"
-          },
-          {
-            "priceEur": 3.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS - Vários Todos - 25€ Nintendo Dogs - 5€ My Frogger - 5€ (Vendido) World Record - 5€ The Penguins - 5€ Picross - 3,5€ Imagina “Ser mamã” - 3,5€ My Baby & Friends 3 (sem caixa) - 2€ Panda Kung Fu 2 (sem c"
-          },
-          {
-            "priceEur": 2,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS - Vários Todos - 25€ Nintendo Dogs - 5€ My Frogger - 5€ (Vendido) World Record - 5€ The Penguins - 5€ Picross - 3,5€ Imagina “Ser mamã” - 3,5€ My Baby & Friends 3 (sem caixa) - 2€ Panda Kung Fu 2 (sem c"
-          },
-          {
-            "priceEur": 3.5,
-            "status": "unknown",
-            "evidence": "Jogos Nintendo DS - Vários Todos - 25€ Nintendo Dogs - 5€ My Frogger - 5€ (Vendido) World Record - 5€ The Penguins - 5€ Picross - 3,5€ Imagina “Ser mamã” - 3,5€ My Baby & Friends 3 (sem caixa) - 2€ Panda Kung Fu 2 (sem c"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-11-27T23:24:23.530Z",
-        "detailSelectedAt": "2026-11-28T05:30:29.151Z",
-        "detailFetchedAt": "2026-12-06T20:29:45.005Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKntG",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-3-consolas-2-comandos-16-jogos-ps2-IDJKntG.html",
-      "title": "Lote de 3 consolas + 2 comandos + 16 jogos PS2",
-      "description": "O preço é para o conjunto completo para PS2 (não vendo produtos em separado). O conjunto inclui: - 1 PS2 Slim Prateada a funcionar perfeitamente (ver foto 4). Sem cabos incluídos! - 1 PS2 Slim Preta que liga, mas não lê os jogos (ver foto 5). Sem cabos incluídos! - 1 PS2 Fat Preta que liga, mas não lê os jogos (ver foto 6). Sem cabis incluídos! - 2 comandos PS2 Prateados. Um dos comandos tem o analógico metido para dentro, mas está totalmente funcional (ver foto 7). O outro comando tem o botão do \"quadrado\" não funcional. Todos os outros botões funcionam perfeitamente. - 16 jogos PS2, todos com as respetivas caixas, mas alguns sem os manuais. Entrego em mão em Portimão.",
-      "price": 100,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/qfjw9ukys2b21-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qfjw9ukys2b21-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/nfc601zbtmsi2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/eblh17gl16il1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/kufr3zxnjxnc3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ltf9xvu3otqn3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qfjw9ukys2b21-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-06T20:31:50.160Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote de 3 consolas + 2 comandos + 16 jogos PS2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 100,
-        "currency": "EUR",
-        "description": "O preço é para o conjunto completo para PS2 (não vendo produtos em separado). O conjunto inclui: - 1 PS2 Slim Prateada a funcionar perfeitamente (ver foto 4). Sem cabos incluídos! - 1 PS2 Slim Preta que liga, mas não lê os jogos (ver foto 5). Sem cabos incluídos! - 1 PS2 Fat Preta que liga, mas não lê os jogos (ver foto 6). Sem cabis incluídos! - 2 comandos PS2 Prateados. Um dos comandos tem o analógico metido para dentro, mas está totalmente funcional (ver foto 7). O outro comando tem o botão do \"quadrado\" não funcional. Todos os outros botões funcionam perfeitamente. - 16 jogos PS2, todos com as respetivas caixas, mas alguns sem os manuais. Entrego em mão em Portimão.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qfjw9ukys2b21-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/nfc601zbtmsi2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/eblh17gl16il1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/kufr3zxnjxnc3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ltf9xvu3otqn3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qfjw9ukys2b21-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 16,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": true,
-          "exclusions": [
-            "cabos incluidos",
-            "cabis incluidos",
-            "manuais"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "PlayStation 2 Silver Slim Console",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "console",
-            "label": "PlayStation 2 Black Slim Console",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "console",
-            "label": "PlayStation 2 Fat Console",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "PlayStation 2 Silver Controller",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "PlayStation 2 Silver Controller",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tom Clancy's Splinter Cell Chaos Theory",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tony Hawk's Underground",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "16 PS2 Games Stack",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 16,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de 3 consolas + 2 comandos + 16 jogos PS2",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote ps2",
-          "overlapTerms": [
-            "lote",
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "ps2 consola jogos",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote ps1",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola ps2",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 90,
-      "effectivePrice": 100,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 100,
-        "effectivePrice": 100,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote ps2"
-        },
-        {
-          "label": "Bundle",
-          "query": "ps2 consola jogos"
-        },
-        {
-          "label": "Bundle",
-          "query": "consola ps2 com jogos"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote ps1"
-        },
-        {
-          "label": "Bundle",
-          "query": "playstation 1 consola jogos"
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola ps2"
-        },
-        {
-          "label": "Console Lead",
-          "query": "playstation 1 consola"
-        },
-        {
-          "label": "PS1",
-          "query": "jogos ps1"
-        },
-        {
-          "label": "PS1",
-          "query": "jogos playstation 1"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "functional",
-        "headlinePriceEur": 100,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 100,
-        "completeness": "missing-accessories",
-        "missingAccessories": [
-          "cables"
-        ],
-        "priceVariants": [],
-        "conditionNotes": [
-          "missing-cables"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-03T17:25:03.341Z",
-        "detailSelectedAt": "2026-12-06T20:29:32.598Z",
-        "detailFetchedAt": "2026-12-06T20:31:50.160Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 25
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKzaL",
-      "url": "https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-IDJKzaL.html",
-      "title": "Zelda ocarina of time",
-      "description": "The Legend of Zelda: Ocarina of Time é um videojogo de aventura da série Zelda para Nintendo Switch.",
-      "price": 50,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/kvl5dw3v7xg63-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/kvl5dw3v7xg63-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/curyjwkwd77z1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/kvl5dw3v7xg63-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-06T20:30:53.677Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Zelda ocarina of time",
-        "advertisedPlatform": null,
-        "advertisedPrice": 50,
-        "currency": "EUR",
-        "description": "The Legend of Zelda: Ocarina of Time é um videojogo de aventura da série Zelda para Nintendo Switch.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/kvl5dw3v7xg63-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/curyjwkwd77z1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/kvl5dw3v7xg63-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -1445,7 +557,53 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Super Hang-On + World Cup Italia '90",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.5,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": true,
+            "packagingOnly": false
+          },
+          {
+            "type": "fake-risk",
+            "label": "Counterfeit label and back text typos",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": true,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Hang-On + World Cup Italia '90",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.5,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": true,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -1455,8 +613,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda ocarina of time",
-          "advertisedPlatform": null,
+          "advertisedTitle": "Mega Drive – Super Hang-On + World Cup 90 (2 Jogos Clássicos)",
+          "advertisedPlatform": "Mega Drive",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1465,35 +623,41 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
+      "platform": "Mega Drive",
+      "identifiedTarget": "Mega Drive",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 100,
-      "identifiedTargetPriority": 105,
+      "discoveryPriority": 72,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
+          "label": "Sega",
+          "query": "jogos mega drive",
           "overlapTerms": [
-            "zelda"
+            "mega",
+            "drive"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 10,
-      "effectivePrice": 50,
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 15,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 50,
-        "effectivePrice": 50,
+        "advertisedPrice": 15,
+        "effectivePrice": 15,
         "saleMode": "advertised",
         "note": null
       },
@@ -1501,8 +665,12 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
+          "label": "Sega",
+          "query": "consola sega"
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega drive"
         }
       ],
       "verdict": "REVIEW",
@@ -1515,9 +683,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 50,
+        "headlinePriceEur": 15,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 50,
+        "effectivePriceEur": 15,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1529,7 +697,168 @@
         "version": 1,
         "firstDirectObservedAt": "2026-12-06T20:24:19.294Z",
         "detailSelectedAt": "2026-12-06T20:29:32.598Z",
-        "detailFetchedAt": "2026-12-06T20:30:53.677Z",
+        "detailFetchedAt": "2026-12-06T20:31:17.852Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIjJJS",
+      "url": "https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-3d-nintendo-3ds-portes-envio-grtis-IDIjJJS.html",
+      "title": "zelda ocarina of time 3d nintendo 3ds -portes envio grátis",
+      "description": "Portes já incluídos no preço correio registado aceito transferência bancaria ou entrego em mao no alto famoes",
+      "price": 45,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/bky8oio5rj1x2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bky8oio5rj1x2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bky8oio5rj1x2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-06T23:30:55.905Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "zelda ocarina of time 3d nintendo 3ds -portes envio grátis",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": 45,
+        "currency": "EUR",
+        "description": "Portes já incluídos no preço correio registado aceito transferência bancaria ou entrego em mao no alto famoes",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bky8oio5rj1x2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bky8oio5rj1x2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Ocarina of Time 3D",
+            "platform": "3DS",
+            "edition": "Nintendo Selects",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Ocarina of Time 3D",
+            "platform": "3DS",
+            "edition": "Nintendo Selects",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda: Ocarina of Time 3D",
+        "visualPlatform": "3DS",
+        "visualEdition": "Nintendo Selects",
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "zelda ocarina of time 3d nintendo 3ds -portes envio grátis",
+          "advertisedPlatform": "3DS",
+          "visualTitle": "The Legend of Zelda: Ocarina of Time 3D",
+          "visualPlatform": "3DS",
+          "visualEdition": "Nintendo Selects",
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "3DS",
+      "identifiedTarget": "3DS",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 150,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda NES",
+          "query": "zelda nes",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 10,
+      "effectivePrice": 45,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 45,
+        "effectivePrice": 45,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda NES",
+          "query": "zelda nes"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 45,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 45,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-05T11:26:10.202Z",
+        "detailSelectedAt": "2026-12-05T11:31:22.188Z",
+        "detailFetchedAt": "2026-12-06T23:30:55.905Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1539,5 +868,5 @@
       }
     }
   ],
-  "generationId": "842e4d60-585a-4d39-a6f6-8b856fc2dd49"
+  "generationId": "62c7d523-4863-4155-8399-fdf070280e84"
 }
