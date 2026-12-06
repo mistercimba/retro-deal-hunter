@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T23:21:18.751Z",
+    "generatedAt": "2026-12-06T23:24:37.781Z",
     "source": "Vinted public catalog via ordinary browser",
     "discoveryProvider": "direct-browser",
     "country": "PT",
@@ -134,15 +134,15 @@
     "failedQueries": 0,
     "failedRequests": 0,
     "requestBudget": 6,
-    "requestsUsed": 5,
-    "pageRequestsAttempted": 5,
-    "paginationPageRequests": 0,
+    "requestsUsed": 6,
+    "pageRequestsAttempted": 6,
+    "paginationPageRequests": 1,
     "retryAttempts": 0,
     "estimatedCreditsUsed": 0,
     "stopAfterSeen": 5,
-    "uniqueListings": 498,
-    "newCount": 87,
-    "seenCount": 102422,
+    "uniqueListings": 539,
+    "newCount": 102,
+    "seenCount": 102437,
     "feedbackSuppressedCount": 0,
     "feedbackSuppressedReasons": {},
     "pagination": [
@@ -167,8 +167,8 @@
         "maxPages": 1,
         "paginationPriority": 90,
         "pagesFetched": 1,
-        "lastItemCount": 156,
-        "lastSeenCount": 149
+        "lastItemCount": 96,
+        "lastSeenCount": 95
       },
       {
         "name": "Bundle Retro",
@@ -190,9 +190,9 @@
         ],
         "maxPages": 2,
         "paginationPriority": 76,
-        "pagesFetched": 1,
-        "lastItemCount": 95,
-        "lastSeenCount": 9
+        "pagesFetched": 2,
+        "lastItemCount": 96,
+        "lastSeenCount": 87
       },
       {
         "name": "GBA SP",
@@ -210,14 +210,14 @@
     "errors": [],
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 87,
+    "reviewCount": 102,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     },
-    "triagedAt": "2026-12-06T23:21:19.899Z",
-    "candidateCount": 323,
-    "newCandidateCount": 60
+    "triagedAt": "2026-12-06T23:24:39.172Z",
+    "candidateCount": 368,
+    "newCandidateCount": 74
   },
   "items": [
     {
@@ -255,7 +255,7 @@
           "Console lead: ask whether the seller has games, accessories or old card collections",
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 69
+        "sourceIndex": 75
       }
     },
     {
@@ -293,7 +293,7 @@
           "Console lead: ask whether the seller has games, accessories or old card collections",
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 73
+        "sourceIndex": 79
       }
     },
     {
@@ -330,7 +330,43 @@
         "warnings": [
           "Console lead: ask whether the seller has games, accessories or old card collections"
         ],
-        "sourceIndex": 17
+        "sourceIndex": 23
+      }
+    },
+    {
+      "id": "11117463281",
+      "title": "Lot de 19 boîtes vide jeu ps2",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_01db2_QtZirJo1RYBXKK22s4SVNxDu/310x430/b8192236.webp?s=a6871ebfa292c0b202c153907fb9b6ba28e341ca",
+      "url": "https://www.vinted.pt/items/11117463281-lot-de-19-boites-vide-jeu-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2 bundle",
+        "platform": "PS2",
+        "isBundle": true,
+        "isConsoleLead": false,
+        "score": 108,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title",
+          "Bundle/lot signal in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 95
       }
     },
     {
@@ -366,7 +402,44 @@
           "Bundle/lot signal in title"
         ],
         "warnings": [],
-        "sourceIndex": 21
+        "sourceIndex": 28
+      }
+    },
+    {
+      "id": "11117289170",
+      "title": "Gran Turismo 4 – PS2 – Édition originale complète avec notice",
+      "price": "2.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00f70_gSbRLMBJA168tZHtMnGmcVpN/310x430/170b8eaf.webp?s=bdba04b8e78368402c8472373b7188cf30797a17",
+      "url": "https://www.vinted.pt/items/11117289170-gran-turismo-4-ps2-edition-originale-complete-avec-notice",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 100
       }
     },
     {
@@ -403,7 +476,81 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 23
+        "sourceIndex": 30
+      }
+    },
+    {
+      "id": "11118485394",
+      "title": "Pes 3 per Ps2",
+      "price": "3.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_00b20_qt3PtLdD5cTquqxCkEbNUQVH/310x430/419e30f6.webp?s=1cfa5e89a65cb14adb67ca65c2e9388ceff07eff",
+      "url": "https://www.vinted.pt/items/11118485394-pes-3-per-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 7
+      }
+    },
+    {
+      "id": "11118473785",
+      "title": "Smack Down vs Raw per Ps2",
+      "price": "3.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_01b93_SXUq7f9X8Vo6m9mLSTwhWUAm/310x430/1ca439c0.webp?s=b636956e3e183cee9e57c1a9766f1da313deb837",
+      "url": "https://www.vinted.pt/items/11118473785-smack-down-vs-raw-per-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 9
       }
     },
     {
@@ -440,7 +587,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 4
+        "sourceIndex": 11
       }
     },
     {
@@ -477,7 +624,155 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 7
+        "sourceIndex": 14
+      }
+    },
+    {
+      "id": "11117324847",
+      "title": "Red faction 2 PS2",
+      "price": "3.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_00753_d91kKdGCQ8nyHsWq4mimZpp4/310x430/dc090dfe.webp?s=59b87d6927502d82b9e5b0b8cc3e431de74fd53e",
+      "url": "https://www.vinted.pt/items/11117324847-red-faction-2-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 96
+      }
+    },
+    {
+      "id": "11117396328",
+      "title": "Burnout Revenge PS2",
+      "price": "3.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00e48_7tde5gM6nA4jq4u3d4vCpZje/310x430/01f9e163.webp?s=d9bc59163b7cae0cef259f64542d00049fbaa168",
+      "url": "https://www.vinted.pt/items/11117396328-burnout-revenge-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 98
+      }
+    },
+    {
+      "id": "11117350450",
+      "title": "The fast and the furious PS2",
+      "price": "3.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_020fc_xZ45U7aBtfT6WW97MoQnSFuS/310x430/4a41efbb.webp?s=a559280a4fad4ca8623461c654d77b974899628d",
+      "url": "https://www.vinted.pt/items/11117350450-the-fast-and-the-furious-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 101
+      }
+    },
+    {
+      "id": "11118496690",
+      "title": "Prince of Persia per Ps2",
+      "price": "4.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_0191e_zJLSAneJk4VAX6UcUBHHNA3r/310x430/05e35070.webp?s=df61f58743e7bf86f674dddf7edda438e671383e",
+      "url": "https://www.vinted.pt/items/11118496690-prince-of-persia-per-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 4
       }
     },
     {
@@ -514,7 +809,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 10
+        "sourceIndex": 17
       }
     },
     {
@@ -551,7 +846,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 32
+        "sourceIndex": 40
       }
     },
     {
@@ -588,7 +883,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 3
+        "sourceIndex": 10
       }
     },
     {
@@ -625,7 +920,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 8
+        "sourceIndex": 15
       }
     },
     {
@@ -662,7 +957,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 11
+        "sourceIndex": 18
       }
     },
     {
@@ -699,7 +994,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 25
+        "sourceIndex": 32
       }
     },
     {
@@ -736,7 +1031,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 31
+        "sourceIndex": 38
       }
     },
     {
@@ -773,7 +1068,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 33
+        "sourceIndex": 39
       }
     },
     {
@@ -810,7 +1105,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 37
+        "sourceIndex": 43
       }
     },
     {
@@ -847,7 +1142,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 39
+        "sourceIndex": 46
       }
     },
     {
@@ -884,7 +1179,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 42
+        "sourceIndex": 48
       }
     },
     {
@@ -921,7 +1216,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 46
+        "sourceIndex": 53
       }
     },
     {
@@ -958,7 +1253,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 52
+        "sourceIndex": 59
       }
     },
     {
@@ -995,7 +1290,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 60
+        "sourceIndex": 67
       }
     },
     {
@@ -1032,7 +1327,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 72
+        "sourceIndex": 80
       }
     },
     {
@@ -1069,7 +1364,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 83
+        "sourceIndex": 90
       }
     },
     {
@@ -1106,7 +1401,44 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 38
+        "sourceIndex": 45
+      }
+    },
+    {
+      "id": "11118485966",
+      "title": "Hitman 2 - Silent Assasin - PS2",
+      "price": "7.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_01c91_XWYi1RL7kuqWpcxLJc9Hz1aV/310x430/a9c35b30.webp?s=b3179cc5749147456bd5aabdb666768ea6a26652",
+      "url": "https://www.vinted.pt/items/11118485966-hitman-2-silent-assasin-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 6
       }
     },
     {
@@ -1143,7 +1475,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 50
+        "sourceIndex": 58
       }
     },
     {
@@ -1180,7 +1512,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 70
+        "sourceIndex": 78
       }
     },
     {
@@ -1217,7 +1549,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 71
+        "sourceIndex": 74
       }
     },
     {
@@ -1255,7 +1587,7 @@
           "Very low price: verify that this is the full game/lot",
           "Possible Japanese/NTSC-J version"
         ],
-        "sourceIndex": 82
+        "sourceIndex": 89
       }
     },
     {
@@ -1292,7 +1624,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 12
+        "sourceIndex": 19
       }
     },
     {
@@ -1329,7 +1661,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 13
+        "sourceIndex": 20
       }
     },
     {
@@ -1366,7 +1698,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 16
+        "sourceIndex": 24
       }
     },
     {
@@ -1403,7 +1735,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 19
+        "sourceIndex": 26
       }
     },
     {
@@ -1440,7 +1772,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 28
+        "sourceIndex": 35
       }
     },
     {
@@ -1477,7 +1809,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 35
+        "sourceIndex": 42
       }
     },
     {
@@ -1514,7 +1846,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 40
+        "sourceIndex": 47
       }
     },
     {
@@ -1551,7 +1883,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 41
+        "sourceIndex": 49
       }
     },
     {
@@ -1588,7 +1920,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 57
+        "sourceIndex": 64
       }
     },
     {
@@ -1625,7 +1957,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 62
+        "sourceIndex": 69
       }
     },
     {
@@ -1662,7 +1994,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 65
+        "sourceIndex": 72
       }
     },
     {
@@ -1699,7 +2031,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 68
+        "sourceIndex": 77
       }
     },
     {
@@ -1736,7 +2068,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 76
+        "sourceIndex": 82
       }
     },
     {
@@ -1774,7 +2106,7 @@
           "Very low price: verify that this is the full game/lot",
           "Possible Japanese/NTSC-J version"
         ],
-        "sourceIndex": 61
+        "sourceIndex": 68
       }
     },
     {
@@ -1811,7 +2143,44 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 66
+        "sourceIndex": 73
+      }
+    },
+    {
+      "id": "11102814678",
+      "title": "Lotto ps2 giochi sigillati lotto o singolo",
+      "price": "15.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Novo com etiquetas",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_0127c_p1wrPTqnuJnBqJNj1VnF9VGG/310x430/0c514d4b.webp?s=ade459102574ce0439c4913c64bf0aa28f9fd0e7",
+      "url": "https://www.vinted.pt/items/11102814678-lotto-ps2-giochi-sigillati-lotto-o-singolo",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 3
       }
     },
     {
@@ -1848,7 +2217,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 22
+        "sourceIndex": 29
       }
     },
     {
@@ -1885,7 +2254,7 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 81
+        "sourceIndex": 88
       }
     },
     {
@@ -1922,7 +2291,77 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 15
+        "sourceIndex": 22
+      }
+    },
+    {
+      "id": "11118492512",
+      "title": "Jeu PS2 Kingdom Hearts",
+      "price": "20.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_0056f_aXbvxz2xVrzkrL5J2XdRi5f1/310x430/49c65ed2.webp?s=dd61161a2f094eb17a735217bbab05e2e1cdddfc",
+      "url": "https://www.vinted.pt/items/11118492512-jeu-ps2-kingdom-hearts",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 5
+      }
+    },
+    {
+      "id": "11118480974",
+      "title": "Jeu PS2 Final Fantasy X-2",
+      "price": "20.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_00b0e_D8Vhumz6VrLLJr3jCLrnyHD5/310x430/6ef31d36.webp?s=3f4a28e67b922a2cd091c314f0196072bec63167",
+      "url": "https://www.vinted.pt/items/11118480974-jeu-ps2-final-fantasy-x-2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 8
       }
     },
     {
@@ -1957,7 +2396,7 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 9
+        "sourceIndex": 16
       }
     },
     {
@@ -1992,7 +2431,7 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 36
+        "sourceIndex": 44
       }
     },
     {
@@ -2027,7 +2466,7 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 53
+        "sourceIndex": 60
       }
     },
     {
@@ -2062,7 +2501,7 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 56
+        "sourceIndex": 63
       }
     },
     {
@@ -2097,7 +2536,42 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 84
+        "sourceIndex": 91
+      }
+    },
+    {
+      "id": "11117477438",
+      "title": "Metal gear solid 3 ps2",
+      "price": "20.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_0169d_y6jKDdZGTe4PFwdW335S9ka2/310x430/67139fa9.webp?s=b879e7971b87f662fb1b74cd55a600ac53c26b46",
+      "url": "https://www.vinted.pt/items/11117477438-metal-gear-solid-3-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 99
       }
     },
     {
@@ -2132,7 +2606,7 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 6
+        "sourceIndex": 13
       }
     },
     {
@@ -2167,7 +2641,42 @@
           "PS1 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 58
+        "sourceIndex": 65
+      }
+    },
+    {
+      "id": "11117479461",
+      "title": "Jeux de ps2",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_01de1_zRXP7gAo1bh3EWrrYcytcvZu/310x430/c923a8a3.webp?s=b9efa0a5295661c5e2e9a38d341028735a2a40dd",
+      "url": "https://www.vinted.pt/items/11117479461-jeux-de-ps2",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS2"
+      ],
+      "triage": {
+        "category": "ps2",
+        "label": "PS2",
+        "platform": "PS2",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS2 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 94
       }
     },
     {
@@ -2202,7 +2711,7 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 24
+        "sourceIndex": 31
       }
     },
     {
@@ -2237,7 +2746,7 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 49
+        "sourceIndex": 55
       }
     },
     {
@@ -2273,7 +2782,7 @@
           "Switch is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 43
+        "sourceIndex": 51
       }
     },
     {
@@ -2308,7 +2817,7 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 75
+        "sourceIndex": 83
       }
     },
     {
@@ -2343,7 +2852,7 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 54
+        "sourceIndex": 61
       }
     },
     {
@@ -2378,7 +2887,7 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 67
+        "sourceIndex": 76
       }
     },
     {
@@ -2413,7 +2922,7 @@
           "PS2 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 14
+        "sourceIndex": 21
       }
     }
   ]
