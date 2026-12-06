@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T19:23:51.052Z",
-    "sourceReviewGeneratedAt": "2026-12-06T19:23:13.250Z",
-    "sourceCandidatesGeneratedAt": "2026-12-06T19:21:29.285Z",
+    "generatedAt": "2026-12-06T20:23:12.470Z",
+    "sourceReviewGeneratedAt": "2026-12-06T20:22:33.401Z",
+    "sourceCandidatesGeneratedAt": "2026-12-06T20:21:29.164Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 138,
-    "visualInputCount": 139,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 72,
+    "visualInputCount": 72,
     "enabled": true,
-    "eligibleCount": 139,
+    "eligibleCount": 72,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 0,
+      "zelda-nes": 0,
+      "zelda-other": 2,
       "gamecube": 5,
-      "ps1-ps2": 128,
-      "bundle": 4,
+      "ps1-ps2": 64,
+      "bundle": 0,
       "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 3,
-      "bundle": 1,
+      "zelda-nes": 0,
+      "zelda-other": 1,
+      "gamecube": 3,
+      "ps1-ps2": 2,
+      "bundle": 0,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 4,
-      "ps1-ps2": 125,
-      "bundle": 3,
+      "zelda-other": 1,
+      "gamecube": 2,
+      "ps1-ps2": 62,
+      "bundle": 0,
       "other": 1
     },
-    "completedCount": 6,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 133,
+    "deferredByBudget": 66,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,23 +75,35 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11114293503",
-      "title": "Lot jeux wii U",
-      "price": "30.00",
+      "listingId": "11116034339",
+      "title": "Lot 10 jeux game cube",
+      "price": "120.00",
       "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11114293503-lot-jeux-wii-u",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11116034339-lot-10-jeux-game-cube",
       "components": [
         {
-          "label": "Call of Duty: Ghosts",
+          "label": "Def Jam Vendetta",
           "type": "game",
-          "platform": "Wii U",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Sims Permis de Sortir",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -101,9 +113,9 @@
           ]
         },
         {
-          "label": "Mario Kart 8",
+          "label": "Need for Speed Underground 2",
           "type": "game",
-          "platform": "Wii U",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -113,9 +125,9 @@
           ]
         },
         {
-          "label": "Minecraft: Wii U Edition",
+          "label": "The Sims 2",
           "type": "game",
-          "platform": "Wii U",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -125,21 +137,9 @@
           ]
         },
         {
-          "label": "New Super Mario Bros. U",
+          "label": "The Sims 2 Animais & Cia",
           "type": "game",
-          "platform": "Wii U",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario 3D World",
-          "type": "game",
-          "platform": "Wii U",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -149,9 +149,45 @@
           ]
         },
         {
-          "label": "ZombiU",
+          "label": "SSX Tricky",
           "type": "game",
-          "platform": "Wii U",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario Sunshine",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Smash Bros. Melee",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Player's Choice",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tales of Symphonia",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -167,8 +203,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Call of Duty: Ghosts",
-            "platform": "Wii U",
+            "title": "Def Jam Vendetta",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Sims Permis de Sortir",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -181,8 +231,8 @@
             ]
           },
           {
-            "title": "Mario Kart 8",
-            "platform": "Wii U",
+            "title": "Need for Speed Underground 2",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -195,8 +245,8 @@
             ]
           },
           {
-            "title": "Minecraft: Wii U Edition",
-            "platform": "Wii U",
+            "title": "The Sims 2",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -209,22 +259,8 @@
             ]
           },
           {
-            "title": "New Super Mario Bros. U",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Mario 3D World",
-            "platform": "Wii U",
+            "title": "The Sims 2 Animais & Cia",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -237,8 +273,51 @@
             ]
           },
           {
-            "title": "ZombiU",
-            "platform": "Wii U",
+            "title": "SSX Tricky",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Mario Sunshine",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Smash Bros. Melee",
+            "platform": "GameCube",
+            "edition": "Player's Choice",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tales of Symphonia",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -251,20 +330,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 9,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 120,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 9,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 13.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.075
         },
         "evidence": {
           "positive": {
@@ -273,32 +352,117 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 120,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Wii U",
-        "category": "wii-u",
-        "label": "Wii U",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "41164c11fd508e2f8adeb341e1dff7065dbc83717b6326977e1abc2fb233a8f5"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "67fd6eb89cfafdc67b093a6d493a387e83a0ddaf94467599e04265b181c20f1b"
     },
     {
       "source": "vinted",
-      "listingId": "11114625265",
-      "title": "Lot Console PlayStation 2 Slim (PS2) fonctionnelle + Manette + 5 jeux",
-      "price": "65.00",
+      "listingId": "11115859981",
+      "title": "Pierres ancestrales Zelda ocarina of time switch 2 bonus de précommande neuf sous blister",
+      "price": "63.00",
+      "currency": "EUR",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11115859981-pierres-ancestrales-zelda-ocarina-of-time-switch-2-bonus-de-precommande-neuf-sous-blister",
+      "components": [
+        {
+          "label": "The Legend of Zelda Ocarina of Time Pre-order Bonus Box",
+          "type": "accessory",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda Ocarina of Time Pre-order Bonus Box",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 63,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 63,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0159
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 63,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "939ead337432b7576ff0ce6e1150ba1436902193af434a051f74b3081ef6bb1a"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11116017372",
+      "title": "Lot PS2 + 2 manettes + 2 cartes mémoires + 14 jeux",
+      "price": "250.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11114625265-lot-console-playstation-2-slim-ps2-fonctionnelle-manette-5-jeux",
+      "url": "https://www.vinted.pt/items/11116017372-lot-ps2-2-manettes-2-cartes-memoires-14-jeux",
       "components": [
         {
           "label": "DualShock 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Memory Card",
           "type": "accessory",
           "platform": "PS2",
           "edition": null,
@@ -310,10 +474,10 @@
           ]
         },
         {
-          "label": "PlayStation 2 Slim",
+          "label": "PlayStation 2 Slim Console",
           "type": "console",
           "platform": "PS2",
-          "edition": "Slim",
+          "edition": null,
           "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -322,11 +486,11 @@
           ]
         },
         {
-          "label": "Gran Turismo 3 A-Spec",
+          "label": "Final Fantasy X",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -334,11 +498,11 @@
           ]
         },
         {
-          "label": "Le Seigneur des Anneaux: Les Deux Tours",
+          "label": "The Getaway",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -346,11 +510,11 @@
           ]
         },
         {
-          "label": "Pro Evolution Soccer 3",
+          "label": "Gran Turismo 3 A-spec",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -358,11 +522,11 @@
           ]
         },
         {
-          "label": "Salt Lake 2002",
+          "label": ".hack//Infection",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -370,11 +534,35 @@
           ]
         },
         {
-          "label": "SplashDown",
+          "label": "James Bond 007: Nightfire",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Metal Gear Solid 3: Snake Eater",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tom Clancy's Splinter Cell",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -395,6 +583,20 @@
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Memory Card",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
             "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
@@ -402,9 +604,8 @@
             ]
           },
           {
-            "title": "PlayStation 2 Slim",
+            "title": "PlayStation 2 Slim Console",
             "platform": "PS2",
-            "edition": "Slim",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -417,7 +618,7 @@
             ]
           },
           {
-            "title": "Gran Turismo 3 A-Spec",
+            "title": "Final Fantasy X",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -431,7 +632,7 @@
             ]
           },
           {
-            "title": "Le Seigneur des Anneaux: Les Deux Tours",
+            "title": "The Getaway",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -445,7 +646,7 @@
             ]
           },
           {
-            "title": "Pro Evolution Soccer 3",
+            "title": "Gran Turismo 3 A-spec",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -459,7 +660,7 @@
             ]
           },
           {
-            "title": "Salt Lake 2002",
+            "title": ".hack//Infection",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -473,7 +674,35 @@
             ]
           },
           {
-            "title": "SplashDown",
+            "title": "James Bond 007: Nightfire",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Metal Gear Solid 3: Snake Eater",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tom Clancy's Splinter Cell",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -487,20 +716,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 7,
+        "parsedComponentCount": 10,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 65,
+        "effectiveListingPrice": 250,
         "signals": {
-          "totalUnits": 7,
+          "totalUnits": 10,
           "boxedUnits": 0,
-          "bundleUnitPrice": 9.29,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1077
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -509,7 +738,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
+            "listingWideAskingPrice": 250,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -522,207 +751,7 @@
         "label": "PS2",
         "source": "visual"
       },
-      "visualInputFingerprint": "960fd69a461860c0fef9bd13d93b607c0c668a4d45d893a8a9dfb2636fb37f76"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11114676324",
-      "title": "Bundle transformers (ps2)",
-      "price": "90.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11114676324-bundle-transformers-ps2",
-      "components": [
-        {
-          "label": "Transformers: Revenge of the Fallen",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Transformers: The Game",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Transformers: Revenge of the Fallen",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Transformers: The Game",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 90,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 45,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0222
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 90,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7b777ec0c9b8e5521085b80e3839f640a168562d72973adcb3f2a4f22a7dc655"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11113582553",
-      "title": "Donkey Konga + DK Bongos officiels Nintendo – GameCube PAL FR",
-      "price": "45.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11113582553-donkey-konga-dk-bongos-officiels-nintendo-gamecube-pal-fr",
-      "components": [
-        {
-          "label": "DK Bongos",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Donkey Konga",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "DK Bongos",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Donkey Konga",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 45,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 22.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0444
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e3b7d13bb3e0c305fe3916770b4c00a9ef3e612f0e5d56e8ac8f20a8d38acd10"
+      "visualInputFingerprint": "50fb81dab496ade01d143a1e9a91b913634ee970085b2e0dbe2fa776fe262ef7"
     }
   ]
 }
