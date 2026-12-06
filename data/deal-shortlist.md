@@ -1,8 +1,8 @@
 # Retro deal shortlist
 
-Generated: 2026-12-06T21:23:25.756Z
-Source valuation: 2026-12-06T21:23:24.899Z
-Opportunities: 10/96 evaluated
+Generated: 2026-12-06T22:23:43.381Z
+Source valuation: 2026-12-06T22:23:42.292Z
+Opportunities: 10/99 evaluated
 Globally notifiable this run: 0
 
 > Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
@@ -17,5 +17,5 @@ Globally notifiable this run: 0
 | 🔥 GRANDA BLAST | 82 | no material delta | vinted | Lot 2 jeux Zelda GameBoyAdvance | 22,50 € | Unknown | Loose — | 110,00 € | 59,00 € | 110,00 € (CeX sell) | 20.4% / 87,50 € | [Open listing](https://www.vinted.pt/items/11100334436-lot-2-jeux-zelda-gameboyadvance) |
 | 🔥 GRANDA BLAST | 82 | no material delta | vinted | JP pack 2 zelda ocarina majora - Nintendo 64 | 22,00 € | Unknown | Loose — | 105,00 € | 53,00 € | 105,00 € (CeX sell) | 20.9% / 83,00 € | [Open listing](https://www.vinted.pt/items/10372960870-jp-pack-2-zelda-ocarina-majora-nintendo-64) |
 | 🔥 Strong Deal | 77 | no material delta | vinted | Lot Jeux DS 3ds | 10,00 € | Unknown | Loose — | 37,00 € | 12,00 € | 37,00 € (CeX sell) | 27.0% / 27,00 € | [Open listing](https://www.vinted.pt/items/10556364592-lot-jeux-ds-3ds) |
+| 🔥 Strong Deal | 70 | no material delta | vinted | The Legend of Zelda Oracle of Seasons – Nintendo Game Boy Color JAP JPN | 19,90 € | Unknown | Loose — | 45,00 € | 20,00 € | 45,00 € (CeX sell) | 44.2% / 25,10 € | [Open listing](https://www.vinted.pt/items/11117176486-the-legend-of-zelda-oracle-of-seasons-nintendo-game-boy-color-jap-jpn) |
 | 🔥 Strong Deal | 66 | no material delta | olx | 4 jogos Nintendo Ds | 20,00 € | Unknown | Loose — | 62,00 € | 21,00 € | 62,00 € (CeX sell) | 32.3% / 42,00 € | [Open listing](https://www.olx.pt/d/anuncio/4-jogos-nintendo-ds-IDBOmJy.html) |
-| 🔥 Strong Deal | 66 | no material delta | olx | 4 jogos nintendo switch | 25,00 € | Unknown | Loose — | 72,00 € | 28,00 € | 72,00 € (CeX sell) | 34.7% / 47,00 € | [Open listing](https://www.olx.pt/d/anuncio/4-jogos-nintendo-switch-IDJHRzg.html) |
