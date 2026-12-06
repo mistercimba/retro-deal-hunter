@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-06T09:49:08.242Z",
-    "catalogGeneratedAt": "2026-12-06T09:49:06.601Z",
+    "generatedAt": "2026-12-06T13:50:02.527Z",
+    "catalogGeneratedAt": "2026-12-06T13:48:40.554Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5275,
+    "currentOnlineCount": 5272,
     "trackedProductCount": 16535,
-    "eventCount": 0,
+    "eventCount": 21,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "RESTOCK": 9,
+      "OUT_OF_STOCK": 12,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,216 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "3DS|045496522308",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "045496522308",
+      "boxName": "New Art Academy",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496522308"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "3DS|5016488126724",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "5016488126724",
+      "boxName": "Funfair Party Games",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5016488126724"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "3DS|5030917134968",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "5030917134968",
+      "boxName": "Moshi Monsters - Katsuma Unleashed",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917134968"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|5060102950684",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5060102950684",
+      "boxName": "Honeycomb Beat",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060102950684"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|5603625239074",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5603625239074",
+      "boxName": "Zenses Rainforest",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625239074"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|8716051039655",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "8716051039655",
+      "boxName": "Lingo",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8716051039655"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GameCube|5030930051792",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "5030930051792",
+      "boxName": "Sims 2 Pets",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030930051792"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G1197A",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1197A",
+      "boxName": "Crash Bandicoot 2: Cortex Strikes Back, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1197A"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G1199A",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1199A",
+      "boxName": "Crash Bandicoot 3: Warped, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1199A"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G1306B",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1306B",
+      "boxName": "Driver, Platinum Ed., Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1306B"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G14287AB",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G14287AB",
+      "boxName": "Gex 3D: Deep Cover Gecko, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G14287AB"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS1|SPS1G216AB",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G216AB",
+      "boxName": "Parasite Eve II (2 Discos), + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G216AB"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G601A",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G601A",
+      "boxName": "Time Crisis, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G601A"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS1|SPS1G628A",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G628A",
+      "boxName": "Tomb Raider, Platinum Ed., Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G628A"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5055060921753",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5055060921753",
+      "boxName": "Hyper Street Fighter II",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5055060921753"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5060125481943",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5060125481943",
+      "boxName": "Zombie Hunters 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125481943"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5603625225473",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5603625225473",
+      "boxName": "Call Of Duty Trilogy (3 Disc)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625225473"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|SLEGPS2S1666A",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S1666A",
+      "boxName": "Silent Hill - Origins, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1666A"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|SLEGPS2S1672A",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S1672A",
+      "boxName": "Silent Hill Collection, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1672A"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|4020628737771",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4020628737771",
+      "boxName": "Dead By Daylight",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4020628737771"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5060528032780",
+      "at": "2026-12-06T13:50:02.527Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5060528032780",
+      "boxName": "Gigantosaurus - The Game",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060528032780"
+    }
+  ]
 }

@@ -1,12 +1,12 @@
 # PriceCharting local PAL miss report
 
-Generated: 2026-12-02T21:50:11.810Z
+Generated: 2026-12-06T13:50:02.234Z
 Matcher: pc-local-7
 CeX cleanup: cex-cleanup-2
-CeX catalog: 2026-12-02T21:49:17.312Z
+CeX catalog: 2026-12-06T13:48:40.554Z
 PriceCharting catalog: 2026-12-02T21:20:02Z
-CeX games checked: 16531
-Usable local matches: 10625
+CeX games checked: 16530
+Usable local matches: 10624
 Local misses: 5906
 
 ## Miss reasons

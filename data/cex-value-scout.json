@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T09:49:06.601Z",
+    "generatedAt": "2026-12-06T13:48:40.554Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
     "cexPagesFetched": 374,
-    "cexExpectedHits": 16612,
-    "cexFetchedHits": 16612,
-    "cexUniqueHits": 16612,
+    "cexExpectedHits": 16611,
+    "cexFetchedHits": 16611,
+    "cexUniqueHits": 16611,
     "cexDuplicateHits": 0,
     "cexTotalRequests": 374,
     "cexPartitionRequests": 252,
@@ -18,8 +18,8 @@
     "cexConfiguredHitsPerPage": 100,
     "cexConfiguredDelayMs": 100,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5275,
-    "cexReferenceCatalogCount": 16531,
+    "cexInStockCount": 5272,
+    "cexReferenceCatalogCount": 16530,
     "cexCategoryStats": [
       {
         "categoryFriendlyName": "Playstation2 Jogos",
@@ -138,9 +138,9 @@
       {
         "categoryFriendlyName": "DS Jogos",
         "platform": "DS",
-        "nbHits": 1479,
-        "fetchedHits": 1479,
-        "uniqueHits": 1479,
+        "nbHits": 1478,
+        "fetchedHits": 1478,
+        "uniqueHits": 1478,
         "duplicateHits": 0,
         "firstPageHits": 100,
         "pagesFetched": 47,
@@ -150,7 +150,7 @@
         "maxPartitionDepth": 3,
         "partitionStrategy": "numeric-range:sellPrice",
         "observedNbHitsMin": 77,
-        "observedNbHitsMax": 1479,
+        "observedNbHitsMax": 1478,
         "complete": true,
         "incompleteReason": null
       },
@@ -346,31 +346,194 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-06T09:49:06.601Z",
-    "cexLocalCatalogGameCount": 16531,
+    "cexLocalCatalogGeneratedAt": "2026-12-06T13:48:40.554Z",
+    "cexLocalCatalogGameCount": 16530,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-06T09:33:52.357Z",
-      "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "previousGeneratedAt": "2026-12-06T09:49:06.601Z",
+      "addedOnlineCount": 9,
+      "removedOnlineCount": 12,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 1,
-      "changedProductCount": 1,
-      "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "availabilityChangedCount": 141,
+      "changedProductCount": 142,
+      "addedOnlineKeys": [
+        "3DS|5016488126724",
+        "3DS|5030917134968",
+        "GameCube|5030930051792",
+        "PS1|SPS1G216AB",
+        "PS1|SPS1G628A",
+        "PS2|5060125481943",
+        "PS2|5603625225473",
+        "Switch|4020628737771",
+        "Switch|5060528032780"
+      ],
+      "removedOnlineKeys": [
+        "3DS|045496522308",
+        "DS|5060102950684",
+        "DS|5603625239074",
+        "DS|8716051039655",
+        "PS1|SPS1G1197A",
+        "PS1|SPS1G1199A",
+        "PS1|SPS1G1306B",
+        "PS1|SPS1G14287AB",
+        "PS1|SPS1G601A",
+        "PS2|5055060921753",
+        "PS2|SLEGPS2S1666A",
+        "PS2|SLEGPS2S1672A"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
-        "Switch|0045496479336"
+        "3DS|045496522308",
+        "3DS|3700577003189",
+        "3DS|5016488126724",
+        "3DS|5030917116001",
+        "3DS|5030917134968",
+        "DS|045496739270",
+        "DS|045496740641B",
+        "DS|4005209145817",
+        "DS|5016488118910",
+        "DS|5016488119320",
+        "DS|5060102950684",
+        "DS|5060138433540",
+        "DS|5603625239074",
+        "GameCube|5030930051792",
+        "GBA|SNINGBAG103C",
+        "GBC|SGBCG103C",
+        "GBC|SGBCG239C",
+        "N64|045496870041C",
+        "N64|045496870775C",
+        "PS1|SPS1G1197A",
+        "PS1|SPS1G1199A",
+        "PS1|SPS1G1306B",
+        "PS1|SPS1G14287AB",
+        "PS1|SPS1G191AB",
+        "PS1|SPS1G216AB",
+        "PS1|SPS1G601A",
+        "PS1|SPS1G626AB",
+        "PS1|SPS1G628A",
+        "PS1|SPS1G631AB",
+        "PS2|013388270019",
+        "PS2|023272007621",
+        "PS2|023272329259",
+        "PS2|3307210403216",
+        "PS2|3546430016039",
+        "PS2|3546430020739",
+        "PS2|3546430021064",
+        "PS2|3546430025338",
+        "PS2|3546430117767",
+        "PS2|4012927120088",
+        "PS2|5017783021592",
+        "PS2|5017783022100",
+        "PS2|5021290024212",
+        "PS2|5021290026278",
+        "PS2|5026555300148",
+        "PS2|5026555301213",
+        "PS2|5026555307079",
+        "PS2|5030917032929",
+        "PS2|5030917037054",
+        "PS2|5030930042875",
+        "PS2|5030944032398",
+        "PS2|5030944036006",
+        "PS2|5030944040089",
+        "PS2|5030944046357",
+        "PS2|5030944051405",
+        "PS2|5030944052228",
+        "PS2|5030944055090",
+        "PS2|5037930073694",
+        "PS2|5039225230287",
+        "PS2|5051272000675",
+        "PS2|5055060921753",
+        "PS2|5060004764266",
+        "PS2|5060004765256",
+        "PS2|5060004765737",
+        "PS2|5060043700164",
+        "PS2|5060125481943",
+        "PS2|5603625184107",
+        "PS2|5603625188877",
+        "PS2|5603625223769",
+        "PS2|5603625225473",
+        "PS2|711719102571",
+        "PS2|711719110453",
+        "PS2|711719616757",
+        "PS2|711719621959",
+        "PS2|711719636168",
+        "PS2|711719648093",
+        "PS2|711719656395",
+        "PS2|711719672975",
+        "PS2|711719675280",
+        "PS2|711719688358",
+        "PS2|711719793854",
+        "PS2|8717418144715",
+        "PS2|8717418185299",
+        "PS2|8717418216948",
+        "PS2|SLEGPS2S1666A",
+        "PS2|SLEGPS2S1672A",
+        "PS2|SLEGPS2S2217B",
+        "SNES|045496330217C",
+        "Switch|0045496420925",
+        "Switch|0045496423179",
+        "Switch|0045496429614",
+        "Switch|0045496429843",
+        "Switch|045496420079",
+        "Switch|045496421335",
+        "Switch|045496421823",
+        "Switch|045496423803",
+        "Switch|045496424718",
+        "Switch|045496426200",
+        "Switch|045496429751",
+        "Switch|045496478483",
+        "Switch|045496510626",
+        "Switch|3307216220923",
+        "Switch|3391892026399",
+        "Switch|3665962003123",
+        "Switch|3700664525600",
+        "Switch|3700664527376",
+        "Switch|4015918144803",
+        "Switch|4020628737771",
+        "Switch|5016488131773",
+        "Switch|5016488138192",
+        "Switch|5021290089358",
+        "Switch|5030930124052",
+        "Switch|5030944125519",
+        "Switch|5030949122339",
+        "Switch|5030949124289",
+        "Switch|5035223125129",
+        "Switch|5051890319326",
+        "Switch|5051890323422",
+        "Switch|5051892210478",
+        "Switch|5051892210744",
+        "Switch|5051892215275",
+        "Switch|5051895416716",
+        "Switch|5055277055593",
+        "Switch|5060236969491",
+        "Switch|5060528032780",
+        "Switch|5060528036849",
+        "Switch|5060540771766",
+        "Switch|5060760880514",
+        "Switch|5061005356801",
+        "Switch|8718591185892",
+        "Wii U|5030930110062",
+        "Wii|3296580803521",
+        "Wii|3307211503458",
+        "Wii|3307215902868",
+        "Wii|45496362119",
+        "Wii|5030917146978",
+        "Wii|5030930077228",
+        "Wii|5030930092337",
+        "Wii|5060102952183",
+        "Wii|5060125483954",
+        "Wii|5630917075735",
+        "Wii|8717418359591"
       ]
     },
-    "pricechartingLookups": 5275,
+    "pricechartingLookups": 5272,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3919,
-    "pricechartingLocalMatchCount": 3941,
-    "pricechartingLocalMissCount": 1334,
+    "pricechartingUsableCount": 3922,
+    "pricechartingLocalMatchCount": 3944,
+    "pricechartingLocalMissCount": 1328,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -378,7 +541,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.92584,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-06T09:41:18.907Z",
+    "fxFetchedAt": "2026-12-06T13:41:04.415Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -386,7 +549,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 665,
+      "observationCount": 702,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -395,11 +558,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-06T09:21:35.184Z",
-        "2026-12-06T09:21:37.125Z"
+        "2026-12-06T13:21:17.061Z",
+        "2026-12-06T13:21:18.307Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-06T08:25:42.954Z"
+        "2026-12-06T11:24:27.510Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -646,6 +809,69 @@
       "discountPct": 67.6,
       "looseGapEur": 51.29,
       "looseDiscountPct": 55,
+      "volumeAnnual": null,
+      "verdict": "BUY",
+      "risk": [
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+      ],
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
+    },
+    {
+      "boxId": "5060125481943",
+      "boxName": "Zombie Hunters 2",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Jogos",
+      "sellPrice": 42,
+      "cashPrice": 18,
+      "exchangePrice": 24,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Leiria Shopping"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125481943",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Zombie Hunters 2",
+        "lookupTitle": "Zombie Hunters 2",
+        "title": "Zombie Hunters 2",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/zombie-hunters-2",
+        "matchConfidence": "high",
+        "matchedBy": "title",
+        "looseUsd": 75.5,
+        "cibUsd": 138.04,
+        "newUsd": 331,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.92584,
+      "looseEur": 69.9,
+      "cibEur": 127.8,
+      "referenceEur": 127.8,
+      "referenceCondition": "CIB",
+      "gapEur": 85.8,
+      "discountPct": 67.1,
+      "looseGapEur": 27.9,
+      "looseDiscountPct": 39.9,
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
@@ -5324,21 +5550,32 @@
       "verdict": "PASS",
       "risk": [
         "gap depende de CIB; CeX não garante manual/completude total",
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+        "existe alternativa Vinted/OLX comparável mais barata do que a CeX"
       ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
+      "activeComparableCount": 1,
+      "marketplaceFloor": 40,
+      "marketplaceMedian": 40,
+      "marketplaceP25": 40,
+      "priceChartingVsMarketRatio": 2.12,
+      "marketReferenceConfidence": "undercut",
+      "marketReferenceReason": "cheaper-current-marketplace-alternative-exists",
+      "marketplaceCoverageStatus": "undercut",
+      "cheaperComparableCount": 1,
       "blockAutomatedPromotion": true,
       "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
+      "comparableListingIds": [
+        "11108983516"
+      ],
+      "cheaperComparableListings": [
+        {
+          "source": "vinted",
+          "id": "11108983516",
+          "title": "Silent Hill 4 The Room ps2",
+          "price": 40,
+          "currency": "EUR",
+          "url": "https://www.vinted.pt/items/11108983516-silent-hill-4-the-room-ps2"
+        }
+      ]
     },
     {
       "boxId": "8436566142045",
@@ -6833,69 +7070,6 @@
       "marketplaceActionable": false,
       "comparableListingIds": [],
       "cheaperComparableListings": []
-    },
-    {
-      "boxId": "8023171007298",
-      "boxName": "Taxi Rider",
-      "platform": "PS2",
-      "categoryName": "Playstation2 Jogos",
-      "sellPrice": 25,
-      "cashPrice": 6,
-      "exchangePrice": 9,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Guimaraes Shopping"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=8023171007298",
-      "pricecharting": {
-        "platform": "PS2",
-        "queryTitle": "Taxi Rider",
-        "lookupTitle": "Taxi Rider",
-        "title": "Taxi Rider",
-        "url": "https://www.pricecharting.com/game/pal-playstation-2/taxi-rider",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": 38.35,
-        "cibUsd": 45.35,
-        "newUsd": 87.87,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.92584,
-      "looseEur": 35.51,
-      "cibEur": 41.99,
-      "referenceEur": 41.99,
-      "referenceCondition": "CIB",
-      "gapEur": 16.99,
-      "discountPct": 40.5,
-      "looseGapEur": 10.51,
-      "looseDiscountPct": 29.6,
-      "volumeAnnual": null,
-      "verdict": "BUY",
-      "risk": [
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
     }
   ],
   "localMisses": [
@@ -7170,11 +7344,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "8717418185299",
-      "boxName": "Disney Sing It: High School Musical 3 (Sem Microfones)",
-      "platform": "PS2"
-    },
-    {
       "boxId": "8717249597315",
       "boxName": "G-Force (Phoenix)",
       "platform": "PS2"
@@ -7325,11 +7494,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "8717418216948",
-      "boxName": "Disney's G-force",
-      "platform": "PS2"
-    },
-    {
       "boxId": "711719619949",
       "boxName": "Isto E Futebol 2004",
       "platform": "PS2"
@@ -7342,6 +7506,11 @@
     {
       "boxId": "5021290027787",
       "boxName": "Who Wants To Be A Millionaire? Party Ed.",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "8717418185299",
+      "boxName": "Disney Sing It: High School Musical 3 (Sem Microfones)",
       "platform": "PS2"
     },
     {
@@ -7397,6 +7566,11 @@
     {
       "boxId": "SPS2GETE002",
       "boxName": "Get On Da Mic (Sem Micropfone)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "8717418216948",
+      "boxName": "Disney's G-force",
       "platform": "PS2"
     },
     {
@@ -7860,6 +8034,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "3546430117767",
+      "boxName": "Asterix & Obelix - XXL2 Mission Las Vegu",
+      "platform": "PS2"
+    },
+    {
       "boxId": "3307210247759",
       "boxName": "Teenage Mutant Ninja Turtles (2007)",
       "platform": "PS2"
@@ -8037,11 +8216,6 @@
     {
       "boxId": "3554540535074",
       "boxName": "Frank Herbert's Dune",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "3546430117767",
-      "boxName": "Asterix & Obelix - XXL2 Mission Las Vegu",
       "platform": "PS2"
     },
     {
@@ -8530,11 +8704,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5055060921753",
-      "boxName": "Hyper Street Fighter II",
-      "platform": "PS2"
-    },
-    {
       "boxId": "3348542196957",
       "boxName": "Red Ninja End of Honour (18)",
       "platform": "PS2"
@@ -8577,6 +8746,11 @@
     {
       "boxId": "5024866328622",
       "boxName": "SRS - Street Racing Syndicate",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5603625225473",
+      "boxName": "Call Of Duty Trilogy (3 Disc)",
       "platform": "PS2"
     },
     {
@@ -9577,6 +9751,69 @@
       "discountPct": 67.6,
       "looseGapEur": 51.29,
       "looseDiscountPct": 55,
+      "volumeAnnual": null,
+      "verdict": "BUY",
+      "risk": [
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+      ],
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
+    },
+    {
+      "boxId": "5060125481943",
+      "boxName": "Zombie Hunters 2",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Jogos",
+      "sellPrice": 42,
+      "cashPrice": 18,
+      "exchangePrice": 24,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Leiria Shopping"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125481943",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Zombie Hunters 2",
+        "lookupTitle": "Zombie Hunters 2",
+        "title": "Zombie Hunters 2",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/zombie-hunters-2",
+        "matchConfidence": "high",
+        "matchedBy": "title",
+        "looseUsd": 75.5,
+        "cibUsd": 138.04,
+        "newUsd": 331,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.92584,
+      "looseEur": 69.9,
+      "cibEur": 127.8,
+      "referenceEur": 127.8,
+      "referenceCondition": "CIB",
+      "gapEur": 85.8,
+      "discountPct": 67.1,
+      "looseGapEur": 27.9,
+      "looseDiscountPct": 39.9,
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
@@ -15829,70 +16066,6 @@
       "discountPct": 31.9,
       "looseGapEur": -8.28,
       "looseDiscountPct": -24.6,
-      "volumeAnnual": null,
-      "verdict": "WATCH",
-      "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total",
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
-    },
-    {
-      "boxId": "711719653073",
-      "boxName": "Shinobido: Way Of The Ninja",
-      "platform": "PS2",
-      "categoryName": "Playstation2 Jogos",
-      "sellPrice": 42,
-      "cashPrice": 10,
-      "exchangePrice": 15,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Serra Shopping"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=711719653073",
-      "pricecharting": {
-        "platform": "PS2",
-        "queryTitle": "Shinobido: Way Of The Ninja",
-        "lookupTitle": "Shinobido: Way Of The Ninja",
-        "title": "Shinobido: Way of the Ninja",
-        "url": "https://www.pricecharting.com/game/pal-playstation-2/shinobido-way-of-the-ninja",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": 34.14,
-        "cibUsd": 66.56,
-        "newUsd": 121.83,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.92584,
-      "looseEur": 31.61,
-      "cibEur": 61.62,
-      "referenceEur": 61.62,
-      "referenceCondition": "CIB",
-      "gapEur": 19.62,
-      "discountPct": 31.8,
-      "looseGapEur": -10.39,
-      "looseDiscountPct": -32.9,
       "volumeAnnual": null,
       "verdict": "WATCH",
       "risk": [
