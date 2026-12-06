@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T08:24:43.526Z",
-    "sourceReviewGeneratedAt": "2026-12-06T08:22:49.773Z",
-    "sourceCandidatesGeneratedAt": "2026-12-06T08:21:29.300Z",
+    "generatedAt": "2026-12-06T09:25:09.790Z",
+    "sourceReviewGeneratedAt": "2026-12-06T09:23:04.298Z",
+    "sourceCandidatesGeneratedAt": "2026-12-06T09:21:35.184Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 31,
-    "visualInputCount": 32,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 49,
+    "visualInputCount": 49,
     "enabled": true,
-    "eligibleCount": 32,
+    "eligibleCount": 49,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 3,
+      "zelda-nes": 0,
+      "zelda-other": 6,
       "gamecube": 0,
-      "ps1-ps2": 23,
-      "bundle": 2,
-      "other": 3
+      "ps1-ps2": 40,
+      "bundle": 3,
+      "other": 0
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 1,
       "gamecube": 0,
-      "ps1-ps2": 3,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-other": 5,
       "gamecube": 0,
-      "ps1-ps2": 20,
-      "bundle": 1,
-      "other": 3
+      "ps1-ps2": 36,
+      "bundle": 2,
+      "other": 0
     },
-    "completedCount": 1,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 5,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 26,
+    "deferredByBudget": 43,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -73,89 +73,10 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 4
+      "listingTimeouts": 5
     },
-    "itemCount": 1,
-    "promotedVisualOnlyReviewCount": 1
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11103437117",
-      "title": "Jeu Nintendo Switch : The Legend of Zelda: Tears of the Kingdom #JVM-547",
-      "price": "39.99",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11103437117",
-      "components": [
-        {
-          "label": "The Legend of Zelda: Tears of the Kingdom",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: Tears of the Kingdom",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 39.99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 39.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 39.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2de203c93ac44ae347fca40d6ad0a2d252d033efb02b2e23a64c52215c1b92a3"
-    }
-  ]
+  "items": []
 }

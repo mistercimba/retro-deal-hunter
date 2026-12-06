@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-06T08:22:49.773Z
+Generated: 2026-12-06T09:23:04.298Z
 Detail provider: direct-browser
-New candidates received: 102
+New candidates received: 134
 Carried from previous queue: 299
-Review queue considered: 401
-Uncached candidates before retention: 401
+Review queue considered: 433
+Uncached candidates before retention: 431
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 101 (0 stale + 101 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 131 (0 stale + 131 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda II : The Adventure of Link Nintendo NES – cartouche dorée + fourreau (PAL FRA) | 45.00 EUR | — | NES confirmed | Zelda II : The Adventure of Link Nintendo NES – cartouche dorée + fourreau (PAL FRA) - Vends cartouche dorée originale Zelda II : The Adventure of Link sur Nintendo NES, édition distribuée en France … | — | [Open on Vinted](https://www.vinted.pt/items/11063591222-zelda-ii-the-adventure-of-link-nintendo-nes-cartouche-doree-fourreau-pal-fra) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -31,7 +29,6 @@ Terminal detail failures evicted: 0
 - Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda orcarina of Time sur nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Vend jeu Zelda II The Adventure of Link, cartouche loose NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Vend notice Zelda NES FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link NES - Version originale NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -103,6 +100,8 @@ Terminal detail failures evicted: 0
 - Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube - Paper Mario, Zelda, Soulcalibur, Worms — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot zelda gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 4 Juegos The Legend of Zelda (Nintendo ds y 3ds) — remains in bounded persistent queue; detail budget exhausted for this run
 - New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
@@ -125,8 +124,6 @@ Terminal detail failures evicted: 0
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 Jeux Game Boy Advance - Metroid Fusion + Zelda four swords link to the past en boite version fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Consola Game Boy Advance SP edición Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link – Nintendo NES – Version Française PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,9 +316,19 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda A Link to the Past Four Swords GBA Multiidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords Game Boy Advance GBA Multidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - House de protection - Nintendo Switch - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Sacoche Zelda pour Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Seasons Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - Pochette rangement Nintendo Switch The legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: Oracle of Seasons (GBC) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux WIIU zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo Switch : The Legend of Zelda: Link's Awakening #JVM-463 — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Vend jeu Zelda II The Adventure of Link, cartouche loose NES — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Custodia Nintendo switch — Obvious non-game/accessory/packaging listing
+- Custodia per Nintendo Switch Atrix — Obvious non-game/accessory/packaging listing
