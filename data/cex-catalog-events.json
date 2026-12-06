@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-06T17:48:59.810Z",
-    "catalogGeneratedAt": "2026-12-06T17:48:58.081Z",
+    "generatedAt": "2026-12-06T18:17:42.816Z",
+    "catalogGeneratedAt": "2026-12-06T18:17:40.995Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5270,
+    "currentOnlineCount": 5269,
     "trackedProductCount": 16535,
-    "eventCount": 26,
+    "eventCount": 1,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 12,
-      "OUT_OF_STOCK": 14,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 1,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,263 +24,13 @@
   "events": [
     {
       "type": "OUT_OF_STOCK",
-      "key": "3DS|045496477530",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "3DS",
-      "boxId": "045496477530",
-      "boxName": "Yo-Kai Watch Blasters: Red Cat Corps",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496477530"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|045496465667",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "045496465667",
-      "boxName": "Naruto Ninja Council",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496465667"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|3307210323217",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "3307210323217",
-      "boxName": "Miami Nights",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210323217"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|3307210449771",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "3307210449771",
-      "boxName": "Imagine Gymnast",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210449771"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "DS|3348542220812",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "3348542220812",
-      "boxName": "Mummy - Tomb Of The Dragon Emperor",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3348542220812"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "DS|4012927081938",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "4012927081938",
-      "boxName": "Steel Horizon",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927081938"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "DS|5026555042741",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5026555042741",
-      "boxName": "Don King Boxing",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555042741"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|5707409002493",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5707409002493",
-      "boxName": "Hugo Magia Na Floresta De Trollwoods",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5707409002493"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Game Boy|SGBOS098A",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Game Boy",
-      "boxId": "SGBOS098A",
-      "boxName": "Donkey Kong Land 2, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS098A"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Game Boy|SGBOS379AB",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Game Boy",
-      "boxId": "SGBOS379AB",
-      "boxName": "Street Fighter II, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS379AB"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Game Boy|SGBOS448C",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Game Boy",
-      "boxId": "SGBOS448C",
-      "boxName": "World Cup 98, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS448C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "GBC|SGBCG402C",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG402C",
-      "boxName": "Tom And Jerry: Mouse Hunt, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG402C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G119B",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G119B",
-      "boxName": "Crash Bandicoot 3: Warped, Platinum Ed., Sem Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G119B"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1477B",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1477B",
-      "boxName": "Hogs of War: Born to Grill, Sem Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1477B"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS1|SPS1G605B",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G605B",
-      "boxName": "Tintin: Destino Aventura, Sem Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G605B"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|3257210140753",
-      "at": "2026-12-06T17:48:59.810Z",
+      "key": "PS2|8717418142155",
+      "at": "2026-12-06T18:17:42.816Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "3257210140753",
-      "boxName": "Crouching Tiger, Hidden Dragon",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3257210140753"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|3307210203526",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3307210203526",
-      "boxName": "Rayman 10th Anniversary 3 Title Pack",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210203526"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5037930070723",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5037930070723",
-      "boxName": "NHL Hitz 2003",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5037930070723"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5037930073588",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5037930073588",
-      "boxName": "Aqua Teen Hunger Force - Zombie Ninja Pro-Am",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5037930073588"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Switch|3760156482088",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "3760156482088",
-      "boxName": "Flashback Collector's Edition (With MetalCard)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3760156482088"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|3770017623154",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "3770017623154",
-      "boxName": "Neogeo Pocket Color Selection Vol. 1",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3770017623154"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|5060264376841",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5060264376841",
-      "boxName": "Trash Sailors",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060264376841"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Switch|5060528031912",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5060528031912",
-      "boxName": "Ugly Dolls: An Imperfect Adventure",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060528031912"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|4005209085533",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "4005209085533",
-      "boxName": "Disney Pixar Cars",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209085533"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|5060073308101",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5060073308101",
-      "boxName": "Champion Jockey",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060073308101"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|9006113166504",
-      "at": "2026-12-06T17:48:59.810Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "9006113166504",
-      "boxName": "Agatha Christies Evil Under The Sun",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=9006113166504"
+      "boxId": "8717418142155",
+      "boxName": "Disney Princess Enchanted Journey",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8717418142155"
     }
   ]
 }
