@@ -1,6 +1,190 @@
 {
   "version": 1,
   "entries": {
+    "58d4500d3b446c27fe65dd01c7d9e41c72698bf02deb137a0fbb2c00464bcca9": {
+      "createdAt": "2026-12-06T05:34:09.365Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "3ac2021a41861f72d9c5fe434e9a9196b77fa1c19ad2b2661b2f1edcd6c1567d": {
+      "createdAt": "2026-12-06T05:34:02.021Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "R36S Handheld Game Console",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "R36S Handheld Game Console",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 3,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "008e32fb11c25052678ec64ed51e946aa82094619a61eb69c2dc7fb1e9c21292": {
+      "createdAt": "2026-12-06T05:33:56.390Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Secret Neighbor + Hello Engineer: The Neighborhood Bundle",
+          "platform": "Nintendo Switch",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Secret Neighbor + Hello Engineer: The Neighborhood Bundle",
+          "platform": "Nintendo Switch",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Secret Neighbor + Hello Engineer: The Neighborhood Bundle",
+          "platform": "Nintendo Switch",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 2,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "237a0b4a78e37af7dcffa2c4504e20a97c602b7e39f649d36ec8e18effa13bda": {
+      "createdAt": "2026-12-06T05:33:07.064Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Zumba Fitness 2",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Zumba Fitness Belt",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "1c53466fb912d6d4aa520523f19b4172329e1319c076c1386d31748a15006085": {
+      "createdAt": "2026-12-06T05:32:59.408Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Legend of the Dragon",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Geometry Wars: Galaxies",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "2 jogos novos selados Nintendo wii",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "67f6b5ef0362d5712e5d77c396c93e772a1e89b1b23c07eb059fbf1535eed0aa": {
+      "createdAt": "2026-12-06T05:32:51.993Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
     "6b4062eeb9cdbba93a138a5649723892f9f8925ed9965b82a10b5d13ef1fee3d": {
       "createdAt": "2026-12-06T02:31:57.173Z",
       "model": "gemini-3.5-flash-lite",
@@ -123673,427 +123857,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "b1df476fb2385bef6d1a489b00fd07f9f8bd498a7451c56a62192e1e13f627fc": {
-      "createdAt": "2026-09-03T09:33:50.999Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "M15 GameStick 4K",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "console",
-          "label": "M15 GameStick 4K",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "console",
-          "label": "M15 GameStick 4K",
-          "confidence": 0.99,
-          "sourceImageIndex": 2,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "console",
-          "label": "M15 GameStick 4K",
-          "confidence": 0.99,
-          "sourceImageIndex": 3,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "d91c7fa276cb338205d471c3266b6a61ff370dd0138f9797468036295dc18fd4": {
-      "createdAt": "2026-09-03T09:32:10.118Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Data Frog SF2000 Retro Handheld Console",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "console",
-          "label": "Data Frog SF2000 Retro Handheld Console",
-          "confidence": 0.9,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "4a4775f77e4bd8909cadce03a80b0a27221227b1b79cd4ede2058be1e924c851": {
-      "createdAt": "2026-09-03T07:33:15.518Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Game Stick Lite 4K",
-          "confidence": 0.85,
-          "sourceImageIndex": 2,
-          "count": null,
-          "excluded": true,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "2.4G Wireless Gamepad",
-          "confidence": 0.8,
-          "sourceImageIndex": 2,
-          "count": null,
-          "excluded": true,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "e6d1950b06eafce1f6f9f7ffbdadbad9f5cf20f1b50fb04d5169d7c83e5fdbfb": {
-      "createdAt": "2026-09-03T07:32:49.436Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "item-count",
-          "label": "9 Nintendo DS / 3DS game cartridges",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 9,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Mario vs. Donkey Kong: Mini-Land Mayhem!",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Transformers: Dark of the Moon - Autobots",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Super Mario 64 DS",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Naruto: Ninja Destiny",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Rabbids 3D",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Mario & Sonic at the London 2012 Olympic Games",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Mario Kart 7",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "SpongeBob SquigglePants 3D",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "The Amazing Spider-Man 2",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "9e31c2318beacac26aafc8610d527bcfba3caa8a4bc7038c91214de01fdaa752": {
-      "createdAt": "2026-09-03T07:31:43.873Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "item-count",
-          "label": "PS2 Games Lot Count",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": 6,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Hugo: Bukkazoom! (PlayStation 2)",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Shark Tale (PlayStation 2)",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Just Cause (PlayStation 2)",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Shrek Smash n' Crash Racing (PlayStation 2)",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Disney's Tarzan Freeride (PlayStation 2)",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Ratchet: Gladiator (PlayStation 2)",
-          "confidence": 0.7,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "4fc5e8c1c1a2918ce3d34da578c70580755dfbb6a38fd2038229924c66709cda": {
-      "createdAt": "2026-09-03T07:31:18.734Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "item-count",
-          "label": "Famiclone / 60-pin Bootleg Game Cartridges",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": 5,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "fake-risk",
-          "label": "Bootleg / Famiclone Cartridges",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Tokkyuu Shirei Solbrain (Famiclone Bootleg Cartridge)",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Mickey Mouse III: Yume Fuusen (Famiclone Bootleg Cartridge)",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Robocop 3 / Super Rescue (Famiclone Bootleg Cartridge)",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Ghost 2 Casper / Ghostbusters (Famiclone Bootleg Cartridge)",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Super Mario & Sonic 2 / Chip 'n Dale 2 (Famiclone Bootleg Cartridge)",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-06T02:31:57.173Z"
+  "updatedAt": "2026-12-06T05:34:09.365Z"
 }

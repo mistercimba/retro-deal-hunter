@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T02:23:54.166Z",
+    "generatedAt": "2026-12-06T05:24:01.931Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,23 +24,30 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 224,
+    "feedbackSuppressedCount": 222,
     "feedbackSuppressedReasons": {
       "terminal-card:standalone-accessory": 95,
-      "terminal-card:unsupported-platform": 121,
+      "terminal-card:unsupported-platform": 119,
       "terminal-card:wanted-only": 4,
       "terminal-card:per-item-catalogue": 4
     },
-    "directLinksFound": 1528,
-    "candidates": 1,
-    "eligible": 105,
-    "newCandidates": 1,
+    "directLinksFound": 1524,
+    "candidates": 3,
+    "eligible": 115,
+    "newCandidates": 3,
     "detailAttempts": 90,
-    "detailSuccesses": 90,
-    "detailFailures": 0,
-    "detailDeferred": 18600,
-    "reviewQueueRemaining": 18600,
-    "detailFailureDetails": [],
+    "detailSuccesses": 89,
+    "detailFailures": 1,
+    "detailDeferred": 18575,
+    "reviewQueueRemaining": 18575,
+    "detailFailureDetails": [
+      {
+        "id": "IDJysQ3",
+        "status": 410,
+        "retryable": false,
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/consola-retro-mais-de-20mil-jogos-vem-viver-a-nostalgia-de-antigamente-IDJysQ3.html"
+      }
+    ],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -119,7 +126,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -163,7 +170,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 90,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -382,7 +389,7 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -404,7 +411,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 90,
+          "uniqueIds": 89,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -469,20 +476,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 101,
+      "queuedForVisual": 102,
       "attemptedListings": 7,
-      "completedThisRun": 86,
-      "cacheHitsThisRun": 79,
+      "completedThisRun": 90,
+      "cacheHitsThisRun": 84,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 15,
+      "deferredThisRun": 12,
       "noImagesThisRun": 0,
-      "imagesSelected": 16,
+      "imagesSelected": 27,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 44837,
+      "elapsedMs": 79994,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -500,17 +507,18 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 224,
-        "deferred": 15
+        "completed": 249,
+        "deferred": 12,
+        "missing": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
     "qualityRefresh": 1,
     "qualityRejected": 0,
-    "priceDropCount": 0,
-    "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "priceDropCount": 1,
+    "notifiablePriceDropCount": 1,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,42 +527,40 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJKwUR",
-      "url": "https://www.olx.pt/d/anuncio/metroid-other-m-nintendo-wii-novo-e-selado-IDJKwUR.html",
-      "title": "Metroid Other M Nintendo Wii Novo e Selado",
-      "description": "Metroid Other M Nintendo Wii Novo e Selado O jogo pode ser jogado em várias línguas, incluindo inglês. Meios de pagamento aceites: MB Way Transferência bancária Envio à cobrança: apenas com pagamento antecipado dos portes de envio. Envios por CTT: Os portes são pagos pelo comprador e seguem a tabela oficial dos CTT. Entrego em mãos na zona de Santo André / Sines ou envio por correio. Qualquer dúvida, envie mensagem!Nintendo Wii, em caixa branca com capa ilustrada. Novo e selado.",
-      "price": 40,
+      "id": "IDIs4DN",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-zumba-fitness-2-nintendo-wii-IDIs4DN.html",
+      "title": "Conjunto Zumba Fitness 2 Nintendo Wii",
+      "description": "Temos disponível este magnífico conjunto para quem gosta de se divertir e fazer exercicio, compatível Nintendo Wii. Inclui: Disco jogo Zumba Fitness 2 em bom estado de conservação Cinto para jogar o jogo Caixa original. Envio via ctt, em correio normal e registado, acresce o valor dos portes. -Correio Normal - 4€ (até 500g)(Não nos responsabilizamos por eventuais extravios) -Correio Registado - 6€ (até 500g) -Entrega em mão (Alverca) FORMAS DE PAGAMENTO: - MB Way - Transferência Bancária - Dinheiro (Entrega em mão em Alverca) Ambas as duas primeiras modalidades tem de ser pago via transferência bancária ou pagamento mbway, de seguida envia-nos o comprovativo da transferência e os dados, após o pagamento dar entrada na conta enviaremos a encomenda. Correio registado enviaremos uma foto com o número de registo para que possa seguir a encomenda ao pormenor Click em \"todos anúncios deste anunciante\", para visualizarem mais Itens que disponibilizamos para venda. Alguma dúvida disponha. Obrigado",
+      "price": 15,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/sovtxibd5tuj1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/cy1xwp09fo9m1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sovtxibd5tuj1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/116ycz83a4i51-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/jyaiz2qu5q863-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/1vszk1laeoyb1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/n8rfrke0fmpv3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sovtxibd5tuj1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/cy1xwp09fo9m1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f5e2ljgghoek3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7r0oy0ildn7i2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j0acqqssruef2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/cy1xwp09fo9m1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-06T02:29:12.330Z",
+      "fetchedAt": "2026-12-06T02:31:08.923Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Metroid Other M Nintendo Wii Novo e Selado",
+        "advertisedTitle": "Conjunto Zumba Fitness 2 Nintendo Wii",
         "advertisedPlatform": "Wii",
-        "advertisedPrice": 40,
+        "advertisedPrice": 15,
         "currency": "EUR",
-        "description": "Metroid Other M Nintendo Wii Novo e Selado O jogo pode ser jogado em várias línguas, incluindo inglês. Meios de pagamento aceites: MB Way Transferência bancária Envio à cobrança: apenas com pagamento antecipado dos portes de envio. Envios por CTT: Os portes são pagos pelo comprador e seguem a tabela oficial dos CTT. Entrego em mãos na zona de Santo André / Sines ou envio por correio. Qualquer dúvida, envie mensagem!Nintendo Wii, em caixa branca com capa ilustrada. Novo e selado.",
+        "description": "Temos disponível este magnífico conjunto para quem gosta de se divertir e fazer exercicio, compatível Nintendo Wii. Inclui: Disco jogo Zumba Fitness 2 em bom estado de conservação Cinto para jogar o jogo Caixa original. Envio via ctt, em correio normal e registado, acresce o valor dos portes. -Correio Normal - 4€ (até 500g)(Não nos responsabilizamos por eventuais extravios) -Correio Registado - 6€ (até 500g) -Entrega em mão (Alverca) FORMAS DE PAGAMENTO: - MB Way - Transferência Bancária - Dinheiro (Entrega em mão em Alverca) Ambas as duas primeiras modalidades tem de ser pago via transferência bancária ou pagamento mbway, de seguida envia-nos o comprovativo da transferência e os dados, após o pagamento dar entrada na conta enviaremos a encomenda. Correio registado enviaremos uma foto com o número de registo para que possa seguir a encomenda ao pormenor Click em \"todos anúncios deste anunciante\", para visualizarem mais Itens que disponibilizamos para venda. Alguma dúvida disponha. Obrigado",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sovtxibd5tuj1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/116ycz83a4i51-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/jyaiz2qu5q863-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/1vszk1laeoyb1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/n8rfrke0fmpv3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sovtxibd5tuj1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/cy1xwp09fo9m1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f5e2ljgghoek3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7r0oy0ildn7i2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j0acqqssruef2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/cy1xwp09fo9m1-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -563,7 +569,38 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Zumba Fitness 2",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Zumba Fitness Belt",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -573,7 +610,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Metroid Other M Nintendo Wii Novo e Selado",
+          "advertisedTitle": "Conjunto Zumba Fitness 2 Nintendo Wii",
           "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
@@ -584,16 +621,15 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Wii",
       "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 45,
-      "identifiedTargetPriority": 50,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "Wii",
@@ -604,14 +640,15 @@
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 50,
-      "dealScore": 40,
-      "effectivePrice": 40,
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 15,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
+        "advertisedPrice": 15,
+        "effectivePrice": 15,
         "saleMode": "advertised",
         "note": null
       },
@@ -633,9 +670,200 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
+        "headlinePriceEur": 15,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
+        "effectivePriceEur": 15,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 4,
+            "status": "unknown",
+            "evidence": "Temos disponível este magnífico conjunto para quem gosta de se divertir e fazer exercicio, compatível Nintendo Wii. Inclui: Disco jogo Zumba Fitness 2 em bom estado de conservação Cinto para jogar o jogo Caixa original. "
+          },
+          {
+            "priceEur": 6,
+            "status": "unknown",
+            "evidence": "Temos disponível este magnífico conjunto para quem gosta de se divertir e fazer exercicio, compatível Nintendo Wii. Inclui: Disco jogo Zumba Fitness 2 em bom estado de conservação Cinto para jogar o jogo Caixa original. "
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-05T02:23:59.258Z",
+        "detailSelectedAt": "2026-12-05T02:29:56.447Z",
+        "detailFetchedAt": "2026-12-06T02:31:08.923Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJr5Gx",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-the-neighborhood-bundle-novo-IDJr5Gx.html",
+      "title": "Nintendo Switch | The Neighborhood Bundle NOVO",
+      "description": "Jogo original. Novo, selado. Entrego em mãos e envio por CTT ou outras plataformas.",
+      "price": 18,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/dwfyt70lnjln2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dwfyt70lnjln2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/96s1tm75emd13-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dwfyt70lnjln2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-06T05:30:31.666Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo Switch | The Neighborhood Bundle NOVO",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 18,
+        "currency": "EUR",
+        "description": "Jogo original. Novo, selado. Entrego em mãos e envio por CTT ou outras plataformas.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dwfyt70lnjln2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/96s1tm75emd13-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dwfyt70lnjln2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Secret Neighbor + Hello Engineer: The Neighborhood Bundle",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Secret Neighbor + Hello Engineer: The Neighborhood Bundle",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Secret Neighbor + Hello Engineer: The Neighborhood Bundle",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo Switch | The Neighborhood Bundle NOVO",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 18,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 18,
+        "effectivePrice": 18,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 18,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 18,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -646,8 +874,215 @@
       "dealTiming": {
         "version": 1,
         "firstDirectObservedAt": "2026-12-06T02:23:54.166Z",
-        "detailSelectedAt": "2026-12-06T02:28:59.535Z",
-        "detailFetchedAt": "2026-12-06T02:29:12.330Z",
+        "detailSelectedAt": "2026-12-06T05:30:17.629Z",
+        "detailFetchedAt": "2026-12-06T05:30:31.666Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      },
+      "marketplaceEvent": {
+        "type": "PRICE_DROP",
+        "previousPrice": 24,
+        "currentPrice": 18,
+        "dropAmount": 6,
+        "dropPercent": 25,
+        "detectedAt": "2026-12-06T05:24:01.931Z"
+      },
+      "notification": {
+        "shouldNotify": true,
+        "key": "olx:IDJr5Gx",
+        "deltas": [
+          "new-listing"
+        ],
+        "surface": "olx-price-drop",
+        "reason": "price-drop",
+        "notifiedAt": "2026-12-06T05:24:01.931Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIFlUP",
+      "url": "https://www.olx.pt/d/anuncio/2-jogos-novos-selados-nintendo-wii-IDIFlUP.html",
+      "title": "2 jogos novos selados Nintendo wii",
+      "description": "O valor é pelas dois jogos 20 euros pelos 2 Portes a cargo do comprador Pode levantar em mãos em Lisboa ao final da tarde sete rios Ou taguspark das 9h as 17h",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/udc6qzynuupp-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/udc6qzynuupp-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/docb0y2assoy-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/jrdq3cn71obu-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8gtwi1bdt09o-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/udc6qzynuupp-PT/image;s=1200x0;r=90"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-06T02:29:45.199Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "2 jogos novos selados Nintendo wii",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "O valor é pelas dois jogos 20 euros pelos 2 Portes a cargo do comprador Pode levantar em mãos em Lisboa ao final da tarde sete rios Ou taguspark das 9h as 17h",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/udc6qzynuupp-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/docb0y2assoy-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/jrdq3cn71obu-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8gtwi1bdt09o-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/udc6qzynuupp-PT/image;s=1200x0;r=90"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Legend of the Dragon",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Geometry Wars: Galaxies",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "2 jogos novos selados Nintendo wii",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "2 jogos novos selados Nintendo wii",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 45,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 20,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 20,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 20,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-05T02:23:59.258Z",
+        "detailSelectedAt": "2026-12-05T02:29:56.447Z",
+        "detailFetchedAt": "2026-12-06T02:29:45.199Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -657,5 +1092,5 @@
       }
     }
   ],
-  "generationId": "47bccfbc-0963-479c-b1a7-07bc3a787af8"
+  "generationId": "14f60db2-2327-42c8-928a-54daa19af635"
 }
