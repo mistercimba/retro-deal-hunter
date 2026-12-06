@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-06T20:22:33.401Z
+Generated: 2026-12-06T21:22:40.437Z
 Detail provider: direct-browser
-New candidates received: 79
+New candidates received: 73
 Carried from previous queue: 299
-Review queue considered: 378
-Uncached candidates before retention: 378
+Review queue considered: 372
+Uncached candidates before retention: 372
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 78 (0 stale + 78 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 72 (0 stale + 72 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | Zelda II: The Adventure of Link – Nintendo NES (Edizione Mattel / PAL) | 50.00 EUR | — | NES confirmed | Zelda II: The Adventure of Link – Nintendo NES (Edizione Mattel / PAL) - Storico gioco per Nintendo Entertainment System (NES), versione Mattel PAL con distribuzione italiana (bollino Verte Italia).​… | — | [Open on Vinted](https://www.vinted.pt/items/10878864766-zelda-ii-the-adventure-of-link-nintendo-nes-edizione-mattel-pal) |
 
 ## Deferred
 
@@ -30,7 +32,6 @@ No queued candidates have item details available yet.
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario — remains in bounded persistent queue; detail budget exhausted for this run
 - NES The Legend of Zelda handleiding — remains in bounded persistent queue; detail budget exhausted for this run
 - Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II: The Adventure of Link – Nintendo NES (Edizione Mattel / PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Aventure Of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -276,6 +277,7 @@ No queued candidates have item details available yet.
 - Lote retro videojuegos mando Genius juegos PSP y GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Documents Notice GameCube Nintendo Eur — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +325,3 @@ No queued candidates have item details available yet.
 - Console Game Cube et Jeu Dragon Ball. — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo game cube + Mario kart sans boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot n°3 - jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Zelda 2 Nintendo NES — Vinted public item returned HTTP 404; removed from persistent queue

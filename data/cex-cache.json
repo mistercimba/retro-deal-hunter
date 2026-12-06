@@ -33053,7 +33053,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|mario power tennis": {
-      "fetchedAt": "2026-12-02T12:24:19.420Z",
+      "fetchedAt": "2026-12-06T21:23:23.426Z",
       "query": "Mario Power Tennis",
       "platform": "GameCube",
       "confidence": "high",
@@ -33124,15 +33124,14 @@
             "Disponível online"
           ],
           "stores": [
-            "Oeiras Parque",
-            "Centro Vasco Da Gama",
-            "Aqua Portimao Shopping Centre",
-            "Rio Sul Shopping",
-            "Barreiro B Planet",
-            "Almada Forum",
-            "Olhao Algarve Outlet",
+            "Vila Nova de Gaia Republica",
             "Coimbra",
-            "Vila Nova de Gaia Republica"
+            "Almada Forum",
+            "Rio Sul Shopping",
+            "Torres Vedras Arena Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Oeiras Parque",
+            "Centro Vasco Da Gama"
           ],
           "score": 115,
           "titleScore": 1,
@@ -202928,14 +202927,319 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|tony hawk s pro skater 3": {
-      "fetchedAt": "2026-12-06T20:23:19.615Z",
+      "fetchedAt": "2026-12-06T21:23:24.345Z",
       "query": "Tony Hawk's Pro Skater 3",
       "platform": "GameCube",
-      "confidence": "none",
-      "match": null,
+      "confidence": "high",
+      "match": {
+        "boxId": "5030917016059",
+        "boxName": "Tony Hawks Pro Skater 3",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 12,
+        "cashPrice": 2,
+        "exchangePrice": 4,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Braga Parque",
+          "Almada Forum"
+        ],
+        "score": 110,
+        "titleScore": 0.8,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "3"
+        ],
+        "resultNumbering": [
+          "3"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5030917016059"
+      },
       "baseline": null,
-      "alternatives": [],
-      "error": "HTTP 429: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1015/\",\"title\":\"Error 1015: You are being rate limited\",\"status\":429,\"detail\":\"You are being rate-limited by the website owner's configuration.\",\"instance\":\"a65e01fb8c7b3215\",\"error_code",
+      "alternatives": [
+        {
+          "boxId": "SPS1G636B",
+          "boxName": "Tony Hawk's Pro Skater 3, Sem Manual, Caixa",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 25,
+          "cashPrice": 11,
+          "exchangePrice": 14,
+          "availability": [],
+          "stores": [],
+          "score": 105.9,
+          "titleScore": 0.909,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G636B"
+        },
+        {
+          "boxId": "SPS1G636AB",
+          "boxName": "Tony Hawk's Pro Skater 3, + Manual, Caixa",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 32,
+          "cashPrice": 14,
+          "exchangePrice": 18,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra"
+          ],
+          "score": 105.9,
+          "titleScore": 0.909,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G636AB"
+        },
+        {
+          "boxId": "SPS1G636A",
+          "boxName": "Tony Hawk's Pro Skater 3, Perfeito",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 35,
+          "cashPrice": 15,
+          "exchangePrice": 20,
+          "availability": [],
+          "stores": [],
+          "score": 105.9,
+          "titleScore": 0.909,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G636A"
+        },
+        {
+          "boxId": "SPS1G637B",
+          "boxName": "Tony Hawk's Pro Skater 3, Platinum Ed., Sem Manual, Caixa",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 22,
+          "cashPrice": 9,
+          "exchangePrice": 12,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aqua Portimao Shopping Centre"
+          ],
+          "score": 91.9,
+          "titleScore": 0.769,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": false,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [
+            "platinum"
+          ],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": true,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [
+                "platinum"
+              ],
+              "premium": [],
+              "isStandard": false
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G637B"
+        }
+      ],
+      "error": null,
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|xiii": {
@@ -203260,7 +203564,1768 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|zelda platform unconfirmed|game|the legend of zelda the minish cap": {
+      "fetchedAt": "2026-12-06T21:23:20.268Z",
+      "query": "The Legend of Zelda: The Minish Cap",
+      "platform": "Zelda platform unconfirmed",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SNINGBAG056C",
+          "boxName": "Legend of Zelda - The Minish Cap, Sem Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 58,
+          "cashPrice": 31,
+          "exchangePrice": 39,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aveiro",
+            "Forum Montijo",
+            "Forum Viseu",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Castelo Branco",
+            "Barra Shopping"
+          ],
+          "score": 100,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056C"
+        },
+        {
+          "boxId": "SNINGBAG056B",
+          "boxName": "Legend of Zelda - The Minish Cap, Sem Manual, Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 155,
+          "cashPrice": 97,
+          "exchangePrice": 113,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Loures Shopping"
+          ],
+          "score": 88.9,
+          "titleScore": 0.889,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056B"
+        },
+        {
+          "boxId": "SNINGBAG056AB",
+          "boxName": "Legend of Zelda - The Minish Cap, + Manual, Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 195,
+          "cashPrice": 122,
+          "exchangePrice": 142,
+          "availability": [],
+          "stores": [],
+          "score": 88.9,
+          "titleScore": 0.889,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056AB"
+        },
+        {
+          "boxId": "SNINGBAG056A",
+          "boxName": "Legend of Zelda - The Minish Cap, Perfeito",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 210,
+          "cashPrice": 132,
+          "exchangePrice": 153,
+          "availability": [],
+          "stores": [],
+          "score": 88.9,
+          "titleScore": 0.889,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056A"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|nes|game|zelda ii the adventure of link nintendo nes edizione mattel pal": {
+      "fetchedAt": "2026-12-06T21:23:20.710Z",
+      "query": "Zelda II: The Adventure of Link – Nintendo NES (Edizione Mattel / PAL)",
+      "platform": "NES",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SNINGBAG054C",
+          "boxName": "Legend Of Zelda II: The Adventure of Link, Sem Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 32,
+          "cashPrice": 14,
+          "exchangePrice": 18,
+          "availability": [],
+          "stores": [],
+          "score": 72.7,
+          "titleScore": 0.727,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG054C"
+        },
+        {
+          "boxId": "045496630331C",
+          "boxName": "Zelda II: The Adventures of Link, Sem Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 50,
+          "cashPrice": 27,
+          "exchangePrice": 34,
+          "availability": [],
+          "stores": [],
+          "score": 60,
+          "titleScore": 0.6,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496630331C"
+        },
+        {
+          "boxId": "045496630331B",
+          "boxName": "Zelda II: The Adventures of Link, Sem Manual, Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 95,
+          "cashPrice": 52,
+          "exchangePrice": 64,
+          "availability": [],
+          "stores": [],
+          "score": 54.5,
+          "titleScore": 0.545,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496630331B"
+        },
+        {
+          "boxId": "045496630331AB",
+          "boxName": "Zelda II: The Adventures of Link, + Manual, Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 125,
+          "cashPrice": 78,
+          "exchangePrice": 91,
+          "availability": [],
+          "stores": [],
+          "score": 54.5,
+          "titleScore": 0.545,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496630331AB"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gba sp|game|3in1 advance power pack": {
+      "fetchedAt": "2026-12-06T21:23:21.255Z",
+      "query": "3in1 Advance Power Pack",
+      "platform": "GBA SP",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "711719749257",
+          "boxName": "PlayStation Network Collection - Power Pack",
+          "categoryName": "PSP Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719749257"
+        },
+        {
+          "boxId": "SACCNIKMBD14BGMBPP",
+          "boxName": "Nikon MB-D14 Battery Grip Multi Battery Power Pack",
+          "categoryName": "Câmaras - Acessórios",
+          "sellPrice": 12,
+          "cashPrice": 5,
+          "exchangePrice": 6,
+          "availability": [],
+          "stores": [],
+          "score": 36.4,
+          "titleScore": 0.364,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SACCNIKMBD14BGMBPP"
+        },
+        {
+          "boxId": "SACCSAMEBP5300B",
+          "boxName": "Samsung EB-P5300 25W 20000mAh Battery Pack Power Bank",
+          "categoryName": "Telemóveis - Acessórios",
+          "sellPrice": 35,
+          "cashPrice": 15,
+          "exchangePrice": 20,
+          "availability": [],
+          "stores": [],
+          "score": 33.3,
+          "titleScore": 0.333,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SACCSAMEBP5300B"
+        },
+        {
+          "boxId": "8806090279959",
+          "boxName": "Samsung EB-P3300 25W 10000mAh Battery Pack Power Bank (Type C)",
+          "categoryName": "Telemóveis - Acessórios",
+          "sellPrice": 30,
+          "cashPrice": 13,
+          "exchangePrice": 17,
+          "availability": [],
+          "stores": [],
+          "score": 30.8,
+          "titleScore": 0.308,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=8806090279959"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gba sp|game|battery pack": {
+      "fetchedAt": "2026-12-06T21:23:21.695Z",
+      "query": "Battery Pack",
+      "platform": "GBA SP",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SPS4VAL0221",
+          "boxName": "Generico PS4 Battery Pack",
+          "categoryName": "Playstation4 Acessorios",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Santa Catarina"
+          ],
+          "score": 81.7,
+          "titleScore": 0.667,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS4VAL0221"
+        },
+        {
+          "boxId": "SXB1VAL13",
+          "boxName": "Generico Xbox One Battery Pack",
+          "categoryName": "Xbox One Acessorios",
+          "sellPrice": 6,
+          "cashPrice": 1.4,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aveiro",
+            "Forum Viseu",
+            "Guimaraes Shopping",
+            "Alegro Sintra",
+            "LA Vie Guarda",
+            "Estacao Viana",
+            "Vila Real Nosso",
+            "Coimbra",
+            "Vila Nova de Gaia Republica",
+            "Braga Avenida Central",
+            "La Vie Funchal",
+            "Parque Nascente",
+            "Barra Shopping",
+            "Forum Algarve",
+            "Forum Coimbra",
+            "Glicínias Plaza",
+            "Madeira Shopping",
+            "Loures Shopping",
+            "Barreiro B Planet"
+          ],
+          "score": 72.1,
+          "titleScore": 0.571,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SXB1VAL13"
+        },
+        {
+          "boxId": "SACCSONNPFW50",
+          "boxName": "Sony NP-FW50 Battery Pack",
+          "categoryName": "Câmaras - Acessórios",
+          "sellPrice": 18,
+          "cashPrice": 8,
+          "exchangePrice": 10,
+          "availability": [],
+          "stores": [],
+          "score": 72.1,
+          "titleScore": 0.571,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SACCSONNPFW50"
+        },
+        {
+          "boxId": "SACCCANBP511A",
+          "boxName": "Canon BP-511A Battery Pack",
+          "categoryName": "Câmaras - Acessórios",
+          "sellPrice": 7,
+          "cashPrice": 1.1,
+          "exchangePrice": 2,
+          "availability": [],
+          "stores": [],
+          "score": 72.1,
+          "titleScore": 0.571,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SACCCANBP511A"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|nintendo gamecube power supply": {
+      "fetchedAt": "2026-12-06T21:23:22.135Z",
+      "query": "Nintendo GameCube Power Supply",
+      "platform": "GameCube",
+      "confidence": "low",
+      "match": {
+        "boxId": "045496962036",
+        "boxName": "Mario Power Tennis",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 25,
+        "cashPrice": 11,
+        "exchangePrice": 14,
+        "availability": [],
+        "stores": [],
+        "score": 70,
+        "titleScore": 0.4,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496962036"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "4005209053815",
+          "boxName": "Tak And The Power Of Juju",
+          "categoryName": "GameCube Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [],
+          "stores": [],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4005209053815"
+        },
+        {
+          "boxId": "889842008722",
+          "boxName": "Microsoft Surface 65W Power Supply",
+          "categoryName": "PC Acessórios",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [],
+          "stores": [],
+          "score": 57.1,
+          "titleScore": 0.571,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=889842008722"
+        },
+        {
+          "boxId": "5056561803401",
+          "boxName": "Raspberry Pi 27W USB-C Power Supply - Branco",
+          "categoryName": "PC Acessórios",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [],
+          "stores": [],
+          "score": 44.4,
+          "titleScore": 0.444,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5056561803401"
+        },
+        {
+          "boxId": "5056561801179",
+          "boxName": "Raspberry Pi 15W USB-C Power Supply - Preto",
+          "categoryName": "PC Acessórios",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [],
+          "stores": [],
+          "score": 44.4,
+          "titleScore": 0.444,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5056561801179"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gba|game|game boy advance sp magnifier case": {
+      "fetchedAt": "2026-12-06T21:23:22.571Z",
+      "query": "Game Boy Advance SP Magnifier Case",
+      "platform": "GBA",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SNINGBACSPCB002",
+          "boxName": "Gameboy Advance, SP AGS-001, Azul, Sem Caixa",
+          "categoryName": "GBA Consolas",
+          "sellPrice": 135,
+          "cashPrice": 74,
+          "exchangePrice": 91,
+          "availability": [],
+          "stores": [],
+          "score": 28.6,
+          "titleScore": 0.286,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPCB002"
+        },
+        {
+          "boxId": "SNINGBACSPSB002",
+          "boxName": "Gameboy Advance, SP AGS-001, Preto, Sem Caixa",
+          "categoryName": "GBA Consolas",
+          "sellPrice": 170,
+          "cashPrice": 93,
+          "exchangePrice": 115,
+          "availability": [],
+          "stores": [],
+          "score": 28.6,
+          "titleScore": 0.286,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPSB002"
+        },
+        {
+          "boxId": "SNINGBACSPCS002",
+          "boxName": "Gameboy Advance, SP AGS-001, Prateado, Sem Caixa",
+          "categoryName": "GBA Consolas",
+          "sellPrice": 180,
+          "cashPrice": 99,
+          "exchangePrice": 122,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Loures Shopping",
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 28.6,
+          "titleScore": 0.286,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPCS002"
+        },
+        {
+          "boxId": "SNINGBACSPPP002",
+          "boxName": "Gameboy Advance, SP AGS-001, Rosa, Sem Caixa",
+          "categoryName": "GBA Consolas",
+          "sellPrice": 120,
+          "cashPrice": 66,
+          "exchangePrice": 81,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Ubbo"
+          ],
+          "score": 28.6,
+          "titleScore": 0.286,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPPP002"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gba sp|game|guitar hero on tour modern hits": {
+      "fetchedAt": "2026-12-06T21:23:22.995Z",
+      "query": "Guitar Hero On Tour: Modern Hits",
+      "platform": "GBA SP",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030917064692",
+          "boxName": "Guitar Hero On Tour: Modern Hits (Solo Juego)",
+          "categoryName": "DS Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.7,
+          "exchangePrice": 2,
+          "availability": [],
+          "stores": [],
+          "score": 100.7,
+          "titleScore": 0.857,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917064692"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gba sp|game|pokemon emerald": {
+      "fetchedAt": "2026-12-06T21:23:23.857Z",
+      "query": "Pokémon Emerald",
+      "platform": "GBA SP",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SNINGBAG089C",
+          "boxName": "Pokemon Emerald, Sem Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 135,
+          "cashPrice": 74,
+          "exchangePrice": 91,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Almada Forum"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG089C"
+        },
+        {
+          "boxId": "SNINGBAG089B",
+          "boxName": "Pokemon Emerald, Sem Manual, Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 185,
+          "cashPrice": 116,
+          "exchangePrice": 135,
+          "availability": [],
+          "stores": [],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG089B"
+        },
+        {
+          "boxId": "SNINGBAG089AB",
+          "boxName": "Pokemon Emerald, + Manual, Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 295,
+          "cashPrice": 185,
+          "exchangePrice": 215,
+          "availability": [],
+          "stores": [],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG089AB"
+        },
+        {
+          "boxId": "SNINGBAG089A",
+          "boxName": "Pokemon Emerald, Perfeito",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 350,
+          "cashPrice": 220,
+          "exchangePrice": 255,
+          "availability": [],
+          "stores": [],
+          "score": 95,
+          "titleScore": 0.8,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG089A"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "df39d21b-48f2-4fd1-92b5-ff5d3ff86478"
+  "generationId": "b656a514-b6d4-451b-98f3-51c34c30b13f"
 }
