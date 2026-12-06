@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-06T07:23:40.174Z
+Generated: 2026-12-06T08:22:49.773Z
 Detail provider: direct-browser
-New candidates received: 227
+New candidates received: 102
 Carried from previous queue: 299
-Review queue considered: 526
-Uncached candidates before retention: 526
+Review queue considered: 401
+Uncached candidates before retention: 401
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 226 (0 stale + 226 over capacity)
+Evicted by queue retention: 101 (0 stale + 101 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda Wii | Lot zelda skywardsword wii | 120.00 EUR | — | Wii explicit/inferred in search listing | Lot zelda skywardsword wii - Le lot comprend. Le jeux, la manette collector link verte. Le porte clef de la Pré-commande, un pendentif coeur ,une boite bouclier. Et le cd audio de la bande son sympho… | — | [Open on Vinted](https://www.vinted.pt/items/10853261327-lot-zelda-skywardsword-wii) |
+| Zelda NES | Zelda II : The Adventure of Link Nintendo NES – cartouche dorée + fourreau (PAL FRA) | 45.00 EUR | — | NES confirmed | Zelda II : The Adventure of Link Nintendo NES – cartouche dorée + fourreau (PAL FRA) - Vends cartouche dorée originale Zelda II : The Adventure of Link sur Nintendo NES, édition distribuée en France … | — | [Open on Vinted](https://www.vinted.pt/items/11063591222-zelda-ii-the-adventure-of-link-nintendo-nes-cartouche-doree-fourreau-pal-fra) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda orcarina of Time sur nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II : The Adventure of Link Nintendo NES – cartouche dorée + fourreau (PAL FRA) — remains in bounded persistent queue; detail budget exhausted for this run
 - Vend jeu Zelda II The Adventure of Link, cartouche loose NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Vend notice Zelda NES FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link - NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,6 +321,7 @@ Terminal detail failures evicted: 0
 - House de protection - Nintendo Switch - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Oracle of Seasons Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
+- Pochette rangement Nintendo Switch The legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda: Oracle of Seasons (GBC) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux WIIU zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo Switch : The Legend of Zelda: Link's Awakening #JVM-463 — remains in bounded persistent queue; detail budget exhausted for this run

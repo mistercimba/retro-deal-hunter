@@ -1,6 +1,42 @@
 {
   "version": 1,
   "entries": {
+    "69223f158f32d82fe4fae56ee1f02cb44c3c0f6fe4abe349f2a97e364c81e353": {
+      "createdAt": "2026-12-06T08:23:28.489Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Tears of the Kingdom",
+          "platform": "Nintendo Switch",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Single game box",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": 1,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "aec143ea9d62a592a1a0c3600b41f16a3095f9140dd311576c26c89100daa5b8": {
       "createdAt": "2026-12-06T07:24:18.497Z",
       "model": "gemini-3.5-flash-lite",
@@ -48480,5 +48516,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-06T07:24:18.497Z"
+  "updatedAt": "2026-12-06T08:23:28.489Z"
 }
