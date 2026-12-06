@@ -1,6 +1,156 @@
 {
   "version": 1,
   "entries": {
+    "3f2ef81c887ba3961cd64dac966a6343a8a8da414ea3c35acb7373b8e136a3e1": {
+      "createdAt": "2026-12-06T23:23:17.077Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Maximo: Ghosts to Glory",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "6f3cb1f26ece7973b3aa9a74d77b25352358bb9edbe39cedf1e54e6e9bb5ea26": {
+      "createdAt": "2026-12-06T23:23:10.160Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Resident Evil 4",
+          "platform": "PlayStation 2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "c48cae8014f05caa3da196efa72cbb3dc9095ce959277b0e6e9843befcadf2f7": {
+      "createdAt": "2026-12-06T23:23:03.187Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Dragon Quest: L'Odyssée du roi maudit",
+          "platform": "PlayStation 2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "648d0fde99d7d04810fda8e9efb574daf0df43c87a4bec77abc79c5adcaaf408": {
+      "createdAt": "2026-12-06T23:22:56.333Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "PlayStation 2 8MB Memory Card",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "External HDD Enclosure",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "USB Cable",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "5eefc6c109f0386fb712a73ae80bdd5f3144d0a086cdd647124a84328c6b03ca": {
+      "createdAt": "2026-12-06T23:22:49.315Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "PlayStation 2 Slim Console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "PlayStation 2 Slim Consoles",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 3,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "b6bcb77f20f9b21793af3132319d7f4b551cbf7ff9026f4b8c5b8a156658f759": {
       "createdAt": "2026-12-06T22:23:20.095Z",
       "model": "gemini-3.5-flash-lite",
@@ -53226,5 +53376,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-06T22:23:20.095Z"
+  "updatedAt": "2026-12-06T23:23:17.077Z"
 }

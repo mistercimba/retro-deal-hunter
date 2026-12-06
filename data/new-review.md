@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-06T22:22:42.361Z
+Generated: 2026-12-06T23:22:21.771Z
 Detail provider: direct-browser
-New candidates received: 85
+New candidates received: 60
 Carried from previous queue: 299
-Review queue considered: 384
-Uncached candidates before retention: 384
+Review queue considered: 359
+Uncached candidates before retention: 359
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 84 (0 stale + 84 over capacity)
+Evicted by queue retention: 59 (0 stale + 59 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda II The Aventure Of Link NES | 50.00 EUR | — | NES confirmed | Zelda II The Aventure Of Link NES - Je vends le jeu Nintendo Zelda II : The Adventure of Link sur NES, qui plaira aux amateurs de jeux rétro et d'aventure. - Titre : Zelda II - The Adventure of Link … | — | [Open on Vinted](https://www.vinted.pt/items/10865885651-zelda-ii-the-aventure-of-link-nes) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette compilation. Une cartouche unique. Cette compilation Zelda réunit le plus grand nombre de titres jamais publiés sur GBA … | — | [Open on Vinted](https://www.vinted.pt/items/11106968341-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
 - Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,4 @@ Terminal detail failures evicted: 0
 - Lot van 13 Nintendo GameCube spellen — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game cube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Cube et Jeu Dragon Ball. — remains in bounded persistent queue; detail budget exhausted for this run
+- PS2 - Pack HDD 500Go - Plug & Play — remains in bounded persistent queue; detail budget exhausted for this run
