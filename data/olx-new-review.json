@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T05:24:01.931Z",
+    "generatedAt": "2026-12-06T08:25:42.954Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,38 +16,31 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83172,
-      "rotationOffset": 28,
+      "rotationSlot": 83173,
+      "rotationOffset": 7,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 222,
+    "feedbackSuppressedCount": 206,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 95,
-      "terminal-card:unsupported-platform": 119,
-      "terminal-card:wanted-only": 4,
-      "terminal-card:per-item-catalogue": 4
+      "terminal-card:standalone-accessory": 85,
+      "terminal-card:unsupported-platform": 111,
+      "terminal-card:wanted-only": 3,
+      "terminal-card:per-item-catalogue": 7
     },
-    "directLinksFound": 1524,
-    "candidates": 3,
-    "eligible": 115,
-    "newCandidates": 3,
+    "directLinksFound": 1510,
+    "candidates": 2,
+    "eligible": 66,
+    "newCandidates": 2,
     "detailAttempts": 90,
-    "detailSuccesses": 89,
-    "detailFailures": 1,
-    "detailDeferred": 18575,
-    "reviewQueueRemaining": 18575,
-    "detailFailureDetails": [
-      {
-        "id": "IDJysQ3",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/consola-retro-mais-de-20mil-jogos-vem-viver-a-nostalgia-de-antigamente-IDJysQ3.html"
-      }
-    ],
+    "detailSuccesses": 90,
+    "detailFailures": 0,
+    "detailDeferred": 18661,
+    "reviewQueueRemaining": 18661,
+    "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -92,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -103,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -147,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -169,8 +162,8 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 90,
-          "seenStreak": 1,
+          "uniqueIds": 89,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -264,74 +257,85 @@
           "truncated": true
         },
         {
-          "label": "NES",
-          "query": "jogos nes",
+          "label": "Console Lead",
+          "query": "game boy consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "SNES",
-          "query": "jogos snes",
+          "label": "Console Lead",
+          "query": "game boy color consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "N64",
-          "query": "jogos nintendo 64",
+          "label": "Console Lead",
+          "query": "game boy advance consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "Console Lead",
+          "query": "game boy advance sp",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 45,
-          "seenStreak": 0,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 5,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "GBC",
-          "query": "jogos game boy color",
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 6,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 1,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -341,30 +345,52 @@
           "truncated": true
         },
         {
-          "label": "DS",
-          "query": "jogos nintendo ds",
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
+          "label": "GameCube",
+          "query": "jogos gamecube",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "lote jogos sega",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "consola sega",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
@@ -374,8 +400,30 @@
           "truncated": true
         },
         {
-          "label": "Wii U",
-          "query": "jogos wii u",
+          "label": "Sega",
+          "query": "jogos mega drive",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos master system",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 24,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega cd",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -385,140 +433,84 @@
           "truncated": true
         },
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
+          "label": "Sega",
+          "query": "jogos sega saturn",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos dreamcast",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
+          "label": "PS1",
+          "query": "jogos ps1",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola ps2",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 89,
+          "pagesFetched": 1,
+          "uniqueIds": 50,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "playstation 1 consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 89,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola nintendo 64",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "super nintendo consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo nes consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         }
       ]
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 102,
-      "attemptedListings": 7,
-      "completedThisRun": 90,
-      "cacheHitsThisRun": 84,
+      "queuedForVisual": 91,
+      "attemptedListings": 5,
+      "completedThisRun": 84,
+      "cacheHitsThisRun": 83,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 12,
+      "deferredThisRun": 7,
       "noImagesThisRun": 0,
-      "imagesSelected": 27,
+      "imagesSelected": 18,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
-      "phaseBudgetExhausted": false,
-      "elapsedMs": 79994,
+      "phaseBudgetExhausted": true,
+      "elapsedMs": 180002,
       "provider": {
-        "apiRequests": 8,
+        "apiRequests": 5,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 1,
-        "fallbackApiRequests": 7,
+        "activeModel": "gemini-3.7-flash",
+        "primaryApiRequests": 5,
+        "fallbackApiRequests": 0,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
-        "fallbackActive": true,
-        "fallbackActivations": 1,
+        "fallbackActive": false,
+        "fallbackActivations": 0,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 249,
-        "deferred": 12,
-        "missing": 1
+        "completed": 154,
+        "deferred": 7
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
     "qualityRefresh": 1,
     "qualityRejected": 0,
-    "priceDropCount": 1,
-    "notifiablePriceDropCount": 1,
-    "reviewCount": 3,
+    "priceDropCount": 0,
+    "notifiablePriceDropCount": 0,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -527,217 +519,34 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDIs4DN",
-      "url": "https://www.olx.pt/d/anuncio/conjunto-zumba-fitness-2-nintendo-wii-IDIs4DN.html",
-      "title": "Conjunto Zumba Fitness 2 Nintendo Wii",
-      "description": "Temos disponível este magnífico conjunto para quem gosta de se divertir e fazer exercicio, compatível Nintendo Wii. Inclui: Disco jogo Zumba Fitness 2 em bom estado de conservação Cinto para jogar o jogo Caixa original. Envio via ctt, em correio normal e registado, acresce o valor dos portes. -Correio Normal - 4€ (até 500g)(Não nos responsabilizamos por eventuais extravios) -Correio Registado - 6€ (até 500g) -Entrega em mão (Alverca) FORMAS DE PAGAMENTO: - MB Way - Transferência Bancária - Dinheiro (Entrega em mão em Alverca) Ambas as duas primeiras modalidades tem de ser pago via transferência bancária ou pagamento mbway, de seguida envia-nos o comprovativo da transferência e os dados, após o pagamento dar entrada na conta enviaremos a encomenda. Correio registado enviaremos uma foto com o número de registo para que possa seguir a encomenda ao pormenor Click em \"todos anúncios deste anunciante\", para visualizarem mais Itens que disponibilizamos para venda. Alguma dúvida disponha. Obrigado",
-      "price": 15,
+      "id": "IDJKxdu",
+      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-links-awakening-switch-switch-2-IDJKxdu.html",
+      "title": "The Legend of Zelda Link's Awakening – Switch / Switch 2",
+      "description": "**The Legend of Zelda: Link's Awakening – Nintendo Switch** Vendo o jogo **The Legend of Zelda: Link's Awakening** para Nintendo Switch. Uma aventura fantástica no universo Zelda, com gráficos em estilo diorama e uma jogabilidade envolvente. **Características:** - Jogo original Nintendo Switch. - Compatível com Nintendo Switch 2. - Atualização gratuita disponível para Nintendo Switch 2. - Ideal para fãs da saga Zelda e colecionadores. Jogo em excelente oportunidade para quem procura uma aventura clássica da Nintendo! Qualquer dúvida ou interesse, enviar mensagem.",
+      "price": 40,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/cy1xwp09fo9m1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/esj87ovahos62-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/cy1xwp09fo9m1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/f5e2ljgghoek3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7r0oy0ildn7i2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/j0acqqssruef2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/cy1xwp09fo9m1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/esj87ovahos62-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/esj87ovahos62-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-06T02:31:08.923Z",
+      "fetchedAt": "2026-12-06T08:33:44.024Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Conjunto Zumba Fitness 2 Nintendo Wii",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 15,
-        "currency": "EUR",
-        "description": "Temos disponível este magnífico conjunto para quem gosta de se divertir e fazer exercicio, compatível Nintendo Wii. Inclui: Disco jogo Zumba Fitness 2 em bom estado de conservação Cinto para jogar o jogo Caixa original. Envio via ctt, em correio normal e registado, acresce o valor dos portes. -Correio Normal - 4€ (até 500g)(Não nos responsabilizamos por eventuais extravios) -Correio Registado - 6€ (até 500g) -Entrega em mão (Alverca) FORMAS DE PAGAMENTO: - MB Way - Transferência Bancária - Dinheiro (Entrega em mão em Alverca) Ambas as duas primeiras modalidades tem de ser pago via transferência bancária ou pagamento mbway, de seguida envia-nos o comprovativo da transferência e os dados, após o pagamento dar entrada na conta enviaremos a encomenda. Correio registado enviaremos uma foto com o número de registo para que possa seguir a encomenda ao pormenor Click em \"todos anúncios deste anunciante\", para visualizarem mais Itens que disponibilizamos para venda. Alguma dúvida disponha. Obrigado",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/cy1xwp09fo9m1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/f5e2ljgghoek3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7r0oy0ildn7i2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/j0acqqssruef2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/cy1xwp09fo9m1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Zumba Fitness 2",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Zumba Fitness Belt",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Conjunto Zumba Fitness 2 Nintendo Wii",
-          "advertisedPlatform": "Wii",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 45,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
-          "overlapTerms": [
-            "wii"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 15,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": 15,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 4,
-            "status": "unknown",
-            "evidence": "Temos disponível este magnífico conjunto para quem gosta de se divertir e fazer exercicio, compatível Nintendo Wii. Inclui: Disco jogo Zumba Fitness 2 em bom estado de conservação Cinto para jogar o jogo Caixa original. "
-          },
-          {
-            "priceEur": 6,
-            "status": "unknown",
-            "evidence": "Temos disponível este magnífico conjunto para quem gosta de se divertir e fazer exercicio, compatível Nintendo Wii. Inclui: Disco jogo Zumba Fitness 2 em bom estado de conservação Cinto para jogar o jogo Caixa original. "
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-05T02:23:59.258Z",
-        "detailSelectedAt": "2026-12-05T02:29:56.447Z",
-        "detailFetchedAt": "2026-12-06T02:31:08.923Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJr5Gx",
-      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-the-neighborhood-bundle-novo-IDJr5Gx.html",
-      "title": "Nintendo Switch | The Neighborhood Bundle NOVO",
-      "description": "Jogo original. Novo, selado. Entrego em mãos e envio por CTT ou outras plataformas.",
-      "price": 18,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/dwfyt70lnjln2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dwfyt70lnjln2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/96s1tm75emd13-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dwfyt70lnjln2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-06T05:30:31.666Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Nintendo Switch | The Neighborhood Bundle NOVO",
+        "advertisedTitle": "The Legend of Zelda Link's Awakening – Switch / Switch 2",
         "advertisedPlatform": "Switch",
-        "advertisedPrice": 18,
+        "advertisedPrice": 40,
         "currency": "EUR",
-        "description": "Jogo original. Novo, selado. Entrego em mãos e envio por CTT ou outras plataformas.",
+        "description": "**The Legend of Zelda: Link's Awakening – Nintendo Switch** Vendo o jogo **The Legend of Zelda: Link's Awakening** para Nintendo Switch. Uma aventura fantástica no universo Zelda, com gráficos em estilo diorama e uma jogabilidade envolvente. **Características:** - Jogo original Nintendo Switch. - Compatível com Nintendo Switch 2. - Atualização gratuita disponível para Nintendo Switch 2. - Ideal para fãs da saga Zelda e colecionadores. Jogo em excelente oportunidade para quem procura uma aventura clássica da Nintendo! Qualquer dúvida ou interesse, enviar mensagem.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dwfyt70lnjln2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/96s1tm75emd13-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dwfyt70lnjln2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/esj87ovahos62-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/esj87ovahos62-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -746,53 +555,7 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Secret Neighbor + Hello Engineer: The Neighborhood Bundle",
-            "platform": "Switch",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Secret Neighbor + Hello Engineer: The Neighborhood Bundle",
-            "platform": "Switch",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Secret Neighbor + Hello Engineer: The Neighborhood Bundle",
-            "platform": "Switch",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
+        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -802,7 +565,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo Switch | The Neighborhood Bundle NOVO",
+          "advertisedTitle": "The Legend of Zelda Link's Awakening – Switch / Switch 2",
           "advertisedPlatform": "Switch",
           "visualTitle": null,
           "visualPlatform": null,
@@ -813,33 +576,34 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
       },
       "platform": "Switch",
       "identifiedTarget": "Switch",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 40,
-      "identifiedTargetPriority": 125,
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 105,
       "matchedQueryEvidence": [
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
           "overlapTerms": [
-            "switch"
+            "zelda"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 18,
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 40,
+      "effectivePrice": 40,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 18,
-        "effectivePrice": 18,
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
         "saleMode": "advertised",
         "note": null
       },
@@ -847,8 +611,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch"
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
         }
       ],
       "verdict": "REVIEW",
@@ -861,9 +625,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 18,
+        "headlinePriceEur": 40,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 18,
+        "effectivePriceEur": 40,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -873,77 +637,49 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-06T02:23:54.166Z",
-        "detailSelectedAt": "2026-12-06T05:30:17.629Z",
-        "detailFetchedAt": "2026-12-06T05:30:31.666Z",
+        "firstDirectObservedAt": "2026-12-06T08:25:42.954Z",
+        "detailSelectedAt": "2026-12-06T08:33:15.775Z",
+        "detailFetchedAt": "2026-12-06T08:33:44.024Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      },
-      "marketplaceEvent": {
-        "type": "PRICE_DROP",
-        "previousPrice": 24,
-        "currentPrice": 18,
-        "dropAmount": 6,
-        "dropPercent": 25,
-        "detectedAt": "2026-12-06T05:24:01.931Z"
-      },
-      "notification": {
-        "shouldNotify": true,
-        "key": "olx:IDJr5Gx",
-        "deltas": [
-          "new-listing"
-        ],
-        "surface": "olx-price-drop",
-        "reason": "price-drop",
-        "notifiedAt": "2026-12-06T05:24:01.931Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
+        "detailDeferredRunsBeforeSelection": 0
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDIFlUP",
-      "url": "https://www.olx.pt/d/anuncio/2-jogos-novos-selados-nintendo-wii-IDIFlUP.html",
-      "title": "2 jogos novos selados Nintendo wii",
-      "description": "O valor é pelas dois jogos 20 euros pelos 2 Portes a cargo do comprador Pode levantar em mãos em Lisboa ao final da tarde sete rios Ou taguspark das 9h as 17h",
-      "price": 20,
+      "id": "IDItERF",
+      "url": "https://www.olx.pt/d/anuncio/zelda-a-link-between-worlds-ost-banda-sonora-novo-IDItERF.html",
+      "title": "Zelda - A Link Between Worlds OST (Banda Sonora) - NOVO",
+      "description": "The Legend of Zelda - A Link Between Worlds CD de música original, novo e ainda por abrir. Envio por correio registado ou entrego em mãos na zona de Corroios.",
+      "price": 40,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/udc6qzynuupp-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/u9qwodl04sot2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/udc6qzynuupp-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/docb0y2assoy-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/jrdq3cn71obu-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8gtwi1bdt09o-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/udc6qzynuupp-PT/image;s=1200x0;r=90"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u9qwodl04sot2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h44b0rzzl4a41-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u9qwodl04sot2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-06T02:29:45.199Z",
+      "fetchedAt": "2026-12-06T05:30:38.635Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "2 jogos novos selados Nintendo wii",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 20,
+        "advertisedTitle": "Zelda - A Link Between Worlds OST (Banda Sonora) - NOVO",
+        "advertisedPlatform": null,
+        "advertisedPrice": 40,
         "currency": "EUR",
-        "description": "O valor é pelas dois jogos 20 euros pelos 2 Portes a cargo do comprador Pode levantar em mãos em Lisboa ao final da tarde sete rios Ou taguspark das 9h as 17h",
+        "description": "The Legend of Zelda - A Link Between Worlds CD de música original, novo e ainda por abrir. Envio por correio registado ou entrego em mãos na zona de Corroios.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/udc6qzynuupp-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/docb0y2assoy-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/jrdq3cn71obu-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8gtwi1bdt09o-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/udc6qzynuupp-PT/image;s=1200x0;r=90"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u9qwodl04sot2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h44b0rzzl4a41-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u9qwodl04sot2-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -954,27 +690,12 @@
         },
         "visualEvidence": [
           {
-            "type": "game",
-            "label": "Legend of the Dragon",
-            "platform": "Wii",
+            "type": "accessory",
+            "label": "The Legend of Zelda: A Link Between Worlds Original Soundtrack",
+            "platform": null,
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Geometry Wars: Galaxies",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.98,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -985,13 +706,13 @@
           },
           {
             "type": "item-count",
-            "label": "2 jogos novos selados Nintendo wii",
-            "platform": "Wii",
+            "label": "1 item total",
+            "platform": null,
             "edition": null,
             "region": null,
-            "confidence": 0.99,
+            "confidence": 0.98,
             "sourceImageIndex": 0,
-            "count": 2,
+            "count": 1,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -1008,8 +729,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "2 jogos novos selados Nintendo wii",
-          "advertisedPlatform": "Wii",
+          "advertisedTitle": "Zelda - A Link Between Worlds OST (Banda Sonora) - NOVO",
+          "advertisedPlatform": null,
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1022,31 +743,30 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 45,
-      "identifiedTargetPriority": 125,
+      "discoveryPriority": 150,
+      "identifiedTargetPriority": 105,
       "matchedQueryEvidence": [
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
+          "label": "Zelda NES",
+          "query": "zelda nes",
           "overlapTerms": [
-            "wii"
+            "zelda"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 20,
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 10,
+      "effectivePrice": 40,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 20,
-        "effectivePrice": 20,
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
         "saleMode": "advertised",
         "note": null
       },
@@ -1054,8 +774,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii"
+          "label": "Zelda NES",
+          "query": "zelda nes"
         }
       ],
       "verdict": "REVIEW",
@@ -1068,9 +788,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 20,
+        "headlinePriceEur": 40,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 20,
+        "effectivePriceEur": 40,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1080,9 +800,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-05T02:23:59.258Z",
-        "detailSelectedAt": "2026-12-05T02:29:56.447Z",
-        "detailFetchedAt": "2026-12-06T02:29:45.199Z",
+        "firstDirectObservedAt": "2026-12-04T11:25:09.962Z",
+        "detailSelectedAt": "2026-12-04T11:31:36.286Z",
+        "detailFetchedAt": "2026-12-06T05:30:38.635Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1092,5 +812,5 @@
       }
     }
   ],
-  "generationId": "14f60db2-2327-42c8-928a-54daa19af635"
+  "generationId": "11c07546-3b45-4004-8a37-e80703908a9c"
 }
