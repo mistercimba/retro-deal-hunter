@@ -1,11 +1,14 @@
 # New OLX retro candidates
 
-Generated: 2026-12-06T08:25:42.954Z
-Candidates: 2
+Generated: 2026-12-06T11:24:27.510Z
+Candidates: 5
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed; Magic means a real bulk/collection, not tiny lots or accessories.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Single | Switch | The Legend of Zelda Link's Awakening – Switch / Switch 2 | 40,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/the-legend-of-zelda-links-awakening-switch-switch-2-IDJKxdu.html) |
-| Single | Zelda | Zelda - A Link Between Worlds OST (Banda Sonora) - NOVO | 40,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-a-link-between-worlds-ost-banda-sonora-novo-IDItERF.html) |
+| Bundle | PS2 | Jogos consola sony ps2 playstation 2 singstar | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-consola-sony-ps2-playstation-2-singstar-IDHuQ7v.html) |
+| Bundle | PS2 | Vendo lote de 11 jogos originais PlayStation 2. | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vendo-lote-de-11-jogos-originais-playstation-2-IDJ2tmr.html) |
+| Single | Mega Drive | [Mega Drive] Vendo jogo Castlevania: New Generation | 240,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/mega-drive-vendo-jogo-castlevania-new-generation-IDI4bh1.html) |
+| Single | GBA | The Legend of Zelda: The Minish Cap [Game Boy Advance, 2004] Tested | 60,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/the-legend-of-zelda-the-minish-cap-game-boy-advance-2004-tested-IDJ4lrN.html) |
+| Single | Zelda | Zelda Tears Of the Kingdom | 45,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-IDJJFA7.html) |
