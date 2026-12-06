@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T12:24:33.663Z",
-    "sourceReviewGeneratedAt": "2026-12-06T12:23:36.629Z",
-    "sourceCandidatesGeneratedAt": "2026-12-06T12:21:27.696Z",
+    "generatedAt": "2026-12-06T13:23:07.754Z",
+    "sourceReviewGeneratedAt": "2026-12-06T13:22:22.482Z",
+    "sourceCandidatesGeneratedAt": "2026-12-06T13:21:17.061Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 225,
-    "visualInputCount": 226,
+    "freshCandidateInputCount": 73,
+    "visualInputCount": 74,
     "enabled": true,
-    "eligibleCount": 226,
+    "eligibleCount": 74,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 8,
-      "gamecube": 41,
-      "ps1-ps2": 148,
-      "bundle": 17,
-      "other": 11
+      "zelda-other": 1,
+      "gamecube": 5,
+      "ps1-ps2": 58,
+      "bundle": 8,
+      "other": 1
     },
     "selectedByBucket": {
       "zelda-nes": 1,
@@ -30,22 +30,22 @@
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 7,
-      "gamecube": 39,
-      "ps1-ps2": 147,
-      "bundle": 16,
-      "other": 11
+      "zelda-other": 0,
+      "gamecube": 3,
+      "ps1-ps2": 57,
+      "bundle": 7,
+      "other": 1
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 220,
+    "deferredByBudget": 68,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,10 +57,10 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 2,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 0,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,155 +73,55 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11094591210",
-      "title": "Lot de 2 jeux gamecube : need for speed underground + ssx on tour",
-      "price": "10.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11094591210-lot-de-2-jeux-gamecube-need-for-speed-underground-ssx-on-tour",
-      "components": [
-        {
-          "label": "Need for Speed Underground",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SSX on Tour",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Need for Speed Underground",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SSX on Tour",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 10,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 10,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f7849ab20905fd1e2db75ad7720f568c1a505533311da05c9dd809f97d1f7e20"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11093436394",
-      "title": "Lot de 3 accessoires Nintendo Game Boy Color / Advance – Rétrogaming vintage",
-      "price": "24.00",
+      "listingId": "11098831405",
+      "title": "Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés",
+      "price": "28.50",
       "currency": "EUR",
       "platform": "GBC",
-      "url": "https://www.vinted.pt/items/11093436394-lot-de-3-accessoires-nintendo-game-boy-color-advance-retrogaming-vintage",
+      "url": "https://www.vinted.pt/items/11098831405-pack-zelda-links-awakening-dx-oracle-of-seasons-ages-game-boy-color-ingles",
       "components": [
         {
-          "label": "Game Boy Advance Link Cable",
-          "type": "accessory",
-          "platform": "GBA",
+          "label": "The Legend of Zelda: Link's Awakening DX",
+          "type": "game",
+          "platform": "GBC",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
+          "region": "USA",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "Nintendo Game Boy Color Carrying Pouch",
-          "type": "accessory",
+          "label": "The Legend of Zelda: Oracle of Ages",
+          "type": "game",
           "platform": "GBC",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
+          "region": "USA",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "Game Boy Color Universal Link Cable",
-          "type": "accessory",
+          "label": "The Legend of Zelda: Oracle of Seasons",
+          "type": "game",
           "platform": "GBC",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
+          "region": "USA",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         }
       ],
@@ -231,62 +131,212 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Boy Advance Link Cable",
-            "platform": "GBA",
+            "title": "Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés - Pack de tres aventuras de The Legend of Zelda para Game Boy Color.",
+            "quantity": 1,
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
+            "confidence": "low"
           },
           {
-            "title": "Nintendo Game Boy Color Carrying Pouch",
+            "title": "🔹 Link's Awakening DX",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "🔹 Oracle of Seasons",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "🔹 Oracle of Ages",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "🎮 Cartuchos de reproducción reciente.",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "🇬🇧 Idioma inglés.",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "📦 Incluye cajas protectoras individuales.",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "🕹️ Se venden los tres juntos.",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "The Legend of Zelda: Link's Awakening DX",
             "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           },
           {
-            "title": "Game Boy Color Universal Link Cable",
+            "title": "The Legend of Zelda: Oracle of Ages",
             "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "The Legend of Zelda: Oracle of Seasons",
+            "platform": "GBC",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 11,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 28.5,
+        "signals": {
+          "totalUnits": 11,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 2.59,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.386
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 28.5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b3a754c362e06639c534a390e6f11eb37fd207838737426dc3ae45629fae8224"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11108625639",
+      "title": "Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita",
+      "price": "45.00",
+      "currency": "EUR",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11108625639-top-gun-second-mission-nintendo-mario-zelda-nes-pal-a-ita",
+      "components": [
+        {
+          "label": "Top Gun: The Second Mission",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Top Gun: The Second Mission",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 24,
+        "effectiveListingPrice": 45,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8,
+          "bundleUnitPrice": 45,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.125
+          "identifiedValueDensity": 0.0222
         },
         "evidence": {
           "positive": {
@@ -295,30 +345,30 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 24,
+            "listingWideAskingPrice": 45,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7df9931cabb49732db8de04d78960a9e3de9e449e1db470ccb8dadbf157a5419"
+      "visualInputFingerprint": "fcce0b6ae5db440054ca99ab1473b480fc68846282abf2f247ef606977bd0e28"
     },
     {
       "source": "vinted",
-      "listingId": "9120982127",
-      "title": "Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario",
-      "price": "35.00",
+      "listingId": "11101511996",
+      "title": "Lot 4 jeux pc Conflit desert storm II 2, indoor karting, moorhuhn, myst l’apogée",
+      "price": "4.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/9120982127",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11101511996-lot-4-jeux-pc-conflit-desert-storm-ii-2-indoor-karting-moorhuhn-myst-lapogee",
       "components": [
         {
-          "label": "PowerA Wired Controller - Mario",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
+          "label": "Conflict: Desert Storm II",
+          "type": "game",
+          "platform": "PC",
+          "edition": "Hits Collection",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -327,10 +377,10 @@
           ]
         },
         {
-          "label": "PowerA Wired Controller - Pikachu",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
+          "label": "Indoor Karting",
+          "type": "game",
+          "platform": "PC",
+          "edition": "Hits Collection",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -339,10 +389,22 @@
           ]
         },
         {
-          "label": "PowerA Wired Controller - Zelda",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
+          "label": "Moorhuhn X",
+          "type": "game",
+          "platform": "PC",
+          "edition": "Hits Collection",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Myst: L'Apogée",
+          "type": "game",
+          "platform": "PC",
+          "edition": "Hits Collection",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -357,8 +419,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PowerA Wired Controller - Mario",
-            "platform": "Switch",
+            "title": "Conflict: Desert Storm II",
+            "platform": null,
+            "edition": "Hits Collection",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -371,8 +434,9 @@
             ]
           },
           {
-            "title": "PowerA Wired Controller - Pikachu",
-            "platform": "Switch",
+            "title": "Indoor Karting",
+            "platform": null,
+            "edition": "Hits Collection",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -385,8 +449,24 @@
             ]
           },
           {
-            "title": "PowerA Wired Controller - Zelda",
-            "platform": "Switch",
+            "title": "Moorhuhn X",
+            "platform": null,
+            "edition": "Hits Collection",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Myst: L'Apogée",
+            "platform": null,
+            "edition": "Hits Collection",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -399,7 +479,159 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 4,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 1,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 4,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "ea059af4d0370e1b103f55489b0552755618a6d8aef0ba5830cc973ecdb71939"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11108814569",
+      "title": "Lot jeux Nintendo gamecube",
+      "price": "35.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11108814569-lot-jeux-nintendo-gamecube",
+      "components": [
+        {
+          "label": "Medal of Honor En Première Ligne",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Need for Speed Carbon",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Need for Speed Poursuite Infernale 2",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Peter Jackson's King Kong",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Medal of Honor En Première Ligne",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Need for Speed Carbon",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Need for Speed Poursuite Infernale 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Peter Jackson's King Kong",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -408,11 +640,11 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 35,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 11.67,
+          "bundleUnitPrice": 8.75,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0857
+          "identifiedValueDensity": 0.1143
         },
         "evidence": {
           "positive": {
@@ -429,7 +661,164 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c315cb1caab3e9c611042d4d0c1f8fb69834f5f6dd5b05459813401b296854f4"
+      "visualInputFingerprint": "e29ee1f69959545d3d4c464ff5ddccdf9a45c7063ef632db84ec6251f910455f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11108475410",
+      "title": "Gamecube + 2 jeux",
+      "price": "79.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11108475410-gamecube-2-jeux",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Conflict: Desert Storm",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA Football 2004",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Conflict: Desert Storm",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA Football 2004",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 79,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 19.75,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0506
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 79,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "81641640e0236e5504291c3ea64ad2c47b79ae382528598e29867144fb4036ce"
     }
   ]
 }

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-06T12:23:36.629Z
+Generated: 2026-12-06T13:22:22.482Z
 Detail provider: direct-browser
-New candidates received: 319
+New candidates received: 85
 Carried from previous queue: 299
-Review queue considered: 618
-Uncached candidates before retention: 617
+Review queue considered: 384
+Uncached candidates before retention: 380
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 317 (0 stale + 317 over capacity)
+Evicted by queue retention: 80 (0 stale + 80 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,18 +22,18 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda II: The Adventure of Link - NES | 45.00 EUR | — | NES confirmed | Zelda II: The Adventure of Link - NES - Bonjour, Je vends le jeu vidéo Zelda II: The Adventure of Link pour Nintendo Entertainment System (NES). • État : Testé et 100 % fonctionnel. Bon état général … | — | [Open on Vinted](https://www.vinted.pt/items/10586410213-zelda-ii-the-adventure-of-link-nes) |
+| Zelda GBC | Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés | 28.50 EUR | — | GBC confirmed | Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés - Pack de tres aventuras de The Legend of Zelda para Game Boy Color. 🔹 Link's Awakening DX 🔹 Oracle of Seasons 🔹 Oracle o… | — | [Open on Vinted](https://www.vinted.pt/items/11098831405-pack-zelda-links-awakening-dx-oracle-of-seasons-ages-game-boy-color-ingles) |
 
 ## Deferred
 
 - Lot 2 jeux Zelda GameBoyAdvance — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack Zelda Links Awakening DX Oracle of Seasons Ages Game Boy Color Inglés — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario — remains in bounded persistent queue; detail budget exhausted for this run
 - NES The Legend of Zelda handleiding — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda orcarina of Time sur nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link NES - Version originale NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -300,6 +300,7 @@ Terminal detail failures evicted: 0
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -313,6 +314,7 @@ Terminal detail failures evicted: 0
 - Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube français — remains in bounded persistent queue; detail budget exhausted for this run
+- Gamecube + 2 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube grise câbles carte mémoire et jeu WarioWare — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,9 +325,10 @@ Terminal detail failures evicted: 0
 - Console Game cube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Cube et Jeu Dragon Ball. — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo game cube + Mario kart sans boîte — remains in bounded persistent queue; detail budget exhausted for this run
-- Link's Crossbow Training Zelda Nintendo Wii PAL — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda: The Wind Waker GameCube Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Scellé Fear 3 édition collection PS3 — Explicit unsupported platform in title
+- Lot 4 jeux pc Conflit desert storm II 2, indoor karting, moorhuhn, myst l’apogée — Explicit unsupported platform in title
+- Lot 7 jeux pc variés A2 racer, american conquest, Amsterdam taxi, championship manager etc — Explicit unsupported platform in title
+- Lot 7 jeux pc Disney cars, les indestructibles, full spectum warriors — Explicit unsupported platform in title
+- Jeux PC variés 1 euro pièce (unité ou lot) — Explicit unsupported platform in title
