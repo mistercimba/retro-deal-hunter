@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-06T14:23:19.685Z
+Generated: 2026-12-06T15:22:48.558Z
 Detail provider: direct-browser
-New candidates received: 179
+New candidates received: 99
 Carried from previous queue: 299
-Review queue considered: 478
-Uncached candidates before retention: 478
+Review queue considered: 398
+Uncached candidates before retention: 398
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 178 (0 stale + 178 over capacity)
+Evicted by queue retention: 98 (0 stale + 98 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées dans cette compilation. Une cartouche à elle seule. Cette compilation Zelda rassemble le plus grand nombre de titres jamais pub… | — | [Open on Vinted](https://www.vinted.pt/items/11098988442-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda GBA | Lot 2 jeux Zelda GameBoyAdvance | 22.50 EUR | — | GBA confirmed | Lot 2 jeux Zelda GameBoyAdvance - Lot de 2 jeux GBA Zelda sur Game Boy Advance : • A Link to the Past and Four Swords • The Minish Cap Jeux rêpro du ction bon état, fonctionnels et testés. Sauvegarde… | — | [Open on Vinted](https://www.vinted.pt/items/11100334436-lot-2-jeux-zelda-gameboyadvance) |
 
 ## Deferred
 
-- Lot 2 jeux Zelda GameBoyAdvance — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,4 @@ Terminal detail failures evicted: 0
 - Console Game cube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Cube et Jeu Dragon Ball. — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo game cube + Mario kart sans boîte — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu GBA The Legend of Zelda A Link to the Past Four Swords Officiel Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
