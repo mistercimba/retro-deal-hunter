@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T11:23:12.016Z",
-    "sourceReviewGeneratedAt": "2026-12-06T11:22:34.191Z",
-    "sourceCandidatesGeneratedAt": "2026-12-06T11:21:19.386Z",
+    "generatedAt": "2026-12-06T12:24:33.663Z",
+    "sourceReviewGeneratedAt": "2026-12-06T12:23:36.629Z",
+    "sourceCandidatesGeneratedAt": "2026-12-06T12:21:27.696Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 67,
-    "visualInputCount": 68,
+    "freshCandidateInputCount": 225,
+    "visualInputCount": 226,
     "enabled": true,
-    "eligibleCount": 68,
+    "eligibleCount": 226,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 2,
+      "zelda-nes": 1,
       "zelda-other": 8,
-      "gamecube": 1,
-      "ps1-ps2": 56,
-      "bundle": 1,
-      "other": 0
+      "gamecube": 41,
+      "ps1-ps2": 148,
+      "bundle": 17,
+      "other": 11
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 2,
-      "gamecube": 1,
+      "zelda-other": 1,
+      "gamecube": 2,
       "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 6,
-      "gamecube": 0,
-      "ps1-ps2": 55,
-      "bundle": 0,
-      "other": 0
+      "zelda-nes": 0,
+      "zelda-other": 7,
+      "gamecube": 39,
+      "ps1-ps2": 147,
+      "bundle": 16,
+      "other": 11
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 62,
+    "deferredByBudget": 220,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,8 +56,8 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 5,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -73,44 +73,43 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11098330405",
-      "title": "Jeu console NES Zelda 2 adventure of link",
-      "price": "35.00",
+      "listingId": "11094591210",
+      "title": "Lot de 2 jeux gamecube : need for speed underground + ssx on tour",
+      "price": "10.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11098330405-jeu-console-nes-zelda-2-adventure-of-link",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11094591210-lot-de-2-jeux-gamecube-need-for-speed-underground-ssx-on-tour",
       "components": [
         {
-          "label": "NES Cartridge Dust Sleeve",
-          "type": "accessory",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 3,
-          "sourceImageIndexes": [
-            3
-          ]
-        },
-        {
-          "label": "Zelda II: The Adventure of Link",
+          "label": "Need for Speed Underground",
           "type": "game",
-          "platform": "NES",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1,
-            2
+            0
+          ]
+        },
+        {
+          "label": "SSX on Tour",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
           ]
         }
       ],
@@ -120,32 +119,31 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "NES Cartridge Dust Sleeve",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 3,
-            "sourceImageIndexes": [
-              3
-            ]
-          },
-          {
-            "title": "Zelda II: The Adventure of Link",
-            "platform": "NES",
+            "title": "Need for Speed Underground",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              1,
-              2
+              0
+            ]
+          },
+          {
+            "title": "SSX on Tour",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
             ]
           }
         ],
@@ -156,13 +154,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 35,
+        "effectiveListingPrice": 10,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 17.5,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0571
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -171,133 +169,56 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "NES",
-        "category": "nes",
-        "label": "NES",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "a4d9608b13928b1cdf90da40fcf6607043223c00ec343dd626b439f9e40f6efd"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "f7849ab20905fd1e2db75ad7720f568c1a505533311da05c9dd809f97d1f7e20"
     },
     {
       "source": "vinted",
-      "listingId": "11093782180",
-      "title": "Lot van 13 Nintendo GameCube spellen",
-      "price": "95.00",
+      "listingId": "11093436394",
+      "title": "Lot de 3 accessoires Nintendo Game Boy Color / Advance – Rétrogaming vintage",
+      "price": "24.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11093782180-lot-van-13-nintendo-gamecube-spellen",
+      "platform": "GBC",
+      "url": "https://www.vinted.pt/items/11093436394-lot-de-3-accessoires-nintendo-game-boy-color-advance-retrogaming-vintage",
       "components": [
         {
-          "label": "1080 Avalanche",
-          "type": "game",
-          "platform": "GameCube",
+          "label": "Game Boy Advance Link Cable",
+          "type": "accessory",
+          "platform": "GBA",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "FIFA Street",
-          "type": "game",
-          "platform": "GameCube",
+          "label": "Nintendo Game Boy Color Carrying Pouch",
+          "type": "accessory",
+          "platform": "GBC",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Gun",
-          "type": "game",
-          "platform": "GameCube",
+          "label": "Game Boy Color Universal Link Cable",
+          "type": "accessory",
+          "platform": "GBC",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Medal of Honor European Assault",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed Underground",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tom Clancy's Ghost Recon",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tony Hawk's Pro Skater 3",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tony Hawk's Pro Skater 4",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "True Crime New York City",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -310,146 +231,62 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "1080 Avalanche",
-            "platform": "GameCube",
+            "title": "Game Boy Advance Link Cable",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "FIFA Street",
-            "platform": "GameCube",
+            "title": "Nintendo Game Boy Color Carrying Pouch",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Gun",
-            "platform": "GameCube",
+            "title": "Game Boy Color Universal Link Cable",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Medal of Honor European Assault",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed Underground",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tom Clancy's Ghost Recon",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tony Hawk's Pro Skater 3",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tony Hawk's Pro Skater 4",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "True Crime New York City",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 9,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 95,
+        "effectiveListingPrice": 24,
         "signals": {
-          "totalUnits": 9,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10.56,
+          "bundleUnitPrice": 8,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0947
+          "identifiedValueDensity": 0.125
         },
         "evidence": {
           "positive": {
@@ -458,7 +295,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 95,
+            "listingWideAskingPrice": 24,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -466,87 +303,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5d5e918540ff3001e39ac7b5f205f9cfb9cffc53a8ada13b15bb07c9a29aa0df"
+      "visualInputFingerprint": "7df9931cabb49732db8de04d78960a9e3de9e449e1db470ccb8dadbf157a5419"
     },
     {
       "source": "vinted",
-      "listingId": "11106968341",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
-      "price": "34.99",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11106968341-the-legend-of-zelda-collection-gba-7-jeux-en-1",
-      "components": [],
-      "risks": [
-        {
-          "type": "counterfeit-risk",
-          "label": "Unofficial bootleg multi-game cartridge",
-          "platform": "GBA",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "bd6de3a0eb24436b5f260f0d5ee4fcb71c7c60c3a3f3d6a3b437c6201840c11f"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11106866719",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
-      "price": "34.99",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11106866719-the-legend-of-zelda-collection-gba-7-jeux-en-1",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "Counterfeit GBA multi-cart and custom box",
-          "platform": "GBA",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5fe0e2b224457abc1f762630aa71f12242722439581ad630ad3da7390b4e854a"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11060679347",
-      "title": "Lot PlayStation 1",
+      "listingId": "9120982127",
+      "title": "Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario",
       "price": "35.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11060679347-lot-playstation-1",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/9120982127",
       "components": [
         {
-          "label": "Die Hard Trilogy",
-          "type": "game",
-          "platform": "PlayStation",
+          "label": "PowerA Wired Controller - Mario",
+          "type": "accessory",
+          "platform": "Switch",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -554,11 +327,11 @@
           ]
         },
         {
-          "label": "Formula 1 98",
-          "type": "game",
-          "platform": "PlayStation",
+          "label": "PowerA Wired Controller - Pikachu",
+          "type": "accessory",
+          "platform": "Switch",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -566,47 +339,11 @@
           ]
         },
         {
-          "label": "Jonah Lomu Rugby",
-          "type": "game",
-          "platform": "PlayStation",
+          "label": "PowerA Wired Controller - Zelda",
+          "type": "accessory",
+          "platform": "Switch",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NBA Live 98",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Rascal",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Ready 2 Rumble Boxing",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -620,8 +357,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Die Hard Trilogy",
-            "platform": null,
+            "title": "PowerA Wired Controller - Mario",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -634,8 +371,8 @@
             ]
           },
           {
-            "title": "Formula 1 98",
-            "platform": null,
+            "title": "PowerA Wired Controller - Pikachu",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -648,50 +385,8 @@
             ]
           },
           {
-            "title": "Jonah Lomu Rugby",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NBA Live 98",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Rascal",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Ready 2 Rumble Boxing",
-            "platform": null,
+            "title": "PowerA Wired Controller - Zelda",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -704,7 +399,7 @@
             ]
           }
         ],
-        "parsedComponentCount": 6,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -713,11 +408,11 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 35,
         "signals": {
-          "totalUnits": 6,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5.83,
+          "bundleUnitPrice": 11.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1714
+          "identifiedValueDensity": 0.0857
         },
         "evidence": {
           "positive": {
@@ -734,164 +429,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "69cd6034fcf7dbd38f2c924564c10318bd816ebac28f6b6e669c9c9214536983"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11107148185",
-      "title": "Pack nintendo switch",
-      "price": "125.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11107148185-pack-nintendo-switch",
-      "components": [
-        {
-          "label": "Joy-Con Controllers and Grips",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Carrying Case and Charger",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Dock",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Console",
-          "type": "console",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Joy-Con Controllers and Grips",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Carrying Case and Charger",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Dock",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Console",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 125,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 31.25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.032
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 125,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "9f991f0a33a7f57abf71abb1aa990744f27b312e71db4e24cdfd0356d4e14b07"
+      "visualInputFingerprint": "c315cb1caab3e9c611042d4d0c1f8fb69834f5f6dd5b05459813401b296854f4"
     }
   ]
 }

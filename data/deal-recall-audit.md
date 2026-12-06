@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-06T11:33:12.694Z
+Generated: 2026-12-06T12:24:39.626Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 8; selected 8; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 40
+Queue selection: eligible 7; selected 7; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -393,10 +393,10 @@ Reconciled: eligible true; selected true; deferred true
 | [The Legend Of Zelda - 25th Anniversary Orchestra CD](https://www.olx.pt/d/anuncio/the-legend-of-zelda-25th-anniversary-orchestra-cd-IDIPY9w.html) | Zelda, High Priority | 2026-10-15T23:24:02.418Z | 2026-10-16T05:29:31.233Z | 6.091 | 1 | Pass | detail-queue-capacity |
 | [2 Jogos Nintendo Wii](https://www.olx.pt/d/anuncio/2-jogos-nintendo-wii-IDIwiZD.html) | Bundles, High Priority | 2026-10-15T23:24:02.418Z | 2026-10-16T05:29:31.233Z | 6.091 | 1 | Pass | detail-queue-capacity |
 | [4 jogos PlayStation 1](https://www.olx.pt/d/anuncio/4-jogos-playstation-1-IDJAsyY.html) | PS1/PS2, Bundles, High Priority | 2026-10-15T23:24:02.418Z | 2026-10-16T05:29:31.233Z | 6.091 | 1 | — | detail-queue-capacity |
-| [Zelda Tears Of the Kingdom](https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-IDJJFA7.html) | Zelda, High Priority | 2026-11-27T17:24:31.539Z | 2026-11-27T23:29:50.239Z | 6.089 | 1 | Pass | detail-queue-capacity |
 | [Lote de Jogos Nintendo 3ds - Pokemon - PLaystation - Gameboy e Mais](https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-3ds-pokemon-playstation-gameboy-e-mais-IDJJHdc.html) | Bundles, High Priority | 2026-11-27T17:24:31.539Z | 2026-11-27T23:29:50.239Z | 6.089 | 1 | — | detail-queue-capacity |
 | [Zelda Breath of the Wild](https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJJIBH.html) | Zelda, High Priority | 2026-11-27T17:24:31.539Z | 2026-11-27T23:29:50.239Z | 6.089 | 1 | Pass | detail-queue-capacity |
 | [Zelda Ocarina of Time • Ocarina Elétrica SELADA/NOVA • HORI](https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-ocarina-eltrica-selada-nova-hori-IDJJDIM.html) | Zelda, High Priority | 2026-11-27T17:24:31.539Z | 2026-11-27T23:29:50.239Z | 6.089 | 1 | Pass | detail-queue-capacity |
+| [Zelda Tears Of the Kingdom](https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-IDJJFA7.html) | Zelda, High Priority | 2026-11-27T17:24:31.539Z | 2026-11-27T23:29:50.239Z | 6.089 | 1 | Pass | detail-queue-capacity |
 | [Lote 2 Jogos Game Boy Advance - W.I.T.C.H. + Pro Tennis WTA Tour (Originais)](https://www.olx.pt/d/anuncio/lote-2-jogos-game-boy-advance-w-i-t-c-h-pro-tennis-wta-tour-originais-IDJGuvm.html) | Bundles, High Priority | 2026-11-04T17:24:40.048Z | 2026-11-04T23:29:54.879Z | 6.087 | 1 | — | detail-queue-capacity |
 | [[SELADO] Jogo The Legend of Zelda Tears of the Kingdom](https://www.olx.pt/d/anuncio/selado-jogo-the-legend-of-zelda-tears-of-the-kingdom-IDJHZ0w.html) | Zelda, High Priority | 2026-11-12T23:25:14.966Z | 2026-11-13T05:30:20.106Z | 6.085 | 1 | Pass | detail-queue-capacity |
 | [Zelda Tears of the Kingdom](https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-IDJBOHd.html) | Zelda, High Priority | 2026-09-30T17:24:12.578Z | 2026-09-30T23:29:15.626Z | 6.084 | 1 | Pass | detail-queue-capacity |
@@ -445,9 +445,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1053
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1054
 - **Known timing timelines (historical + rigorous):** 716
 - **Excluded pre-deploy timing timelines:** 63
 - **Unique post-deploy instrumented timelines:** 653
@@ -467,8 +467,8 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 8
-- **selected_total:** 8
+- **eligible_total:** 7
+- **selected_total:** 7
 - **deferred_total:** 0
 - **fresh_unattempted_total:** 4
 - **fresh_unattempted_selected:** 4
@@ -485,20 +485,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 5
+- **bundle_deferred:** 6
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 4
+- **eligible_retry_state_partial_bundle:** 2
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 4
-- **retry_selected_share:** 0.5
+- **retry_selected_total:** 3
+- **retry_selected_share:** 0.4286
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 7 | 0.04 | 2.99 | 2.99 | 2.99 |
-| queue_to_first_valuation_attempt | 8 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 5 | 0 | 0.02 | 2.99 | 2.99 |
+| queue_to_first_valuation_attempt | 7 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 82 | 6.12 | 12.2 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 14 | 6.19 | 24.2 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 653 | 6.12 | 24.53 | 75.97 | 1752.08 |
