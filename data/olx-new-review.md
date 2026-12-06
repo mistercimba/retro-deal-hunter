@@ -1,12 +1,13 @@
 # New OLX retro candidates
 
-Generated: 2026-12-06T17:24:37.602Z
-Candidates: 3
+Generated: 2026-12-06T20:24:19.294Z
+Candidates: 4
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed; Magic means a real bulk/collection, not tiny lots or accessories.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | Switch | Suporte para 12 jogos compatível com Nintendo Switch | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/suporte-para-12-jogos-compatvel-com-nintendo-switch-IDJGWvh.html) |
-| Bundle | N64 | Nintendo 64 N64 Completa. Jogos N64 Mario Kart Consola retro coleção | 120,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/nintendo-64-n64-completa-jogos-n64-mario-kart-consola-retro-coleo-IDJjz4T.html) |
-| Bundle | PS1 | PlayStation 1 jogos | 100,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/playstation-1-jogos-IDJKmFV.html) |
+| Bundle | DS | 2 Jogos Nintendo Ds | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-IDHddAL.html) |
+| Bundle | DS | Jogos Nintendo DS - Lote (7) ou Separado | 25,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-nintendo-ds-lote-7-ou-separado-IDGYZPW.html) |
+| Bundle | PS2 | Lote de 3 consolas + 2 comandos + 16 jogos PS2 | 100,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-de-3-consolas-2-comandos-16-jogos-ps2-IDJKntG.html) |
+| Single | Zelda | Zelda ocarina of time | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-IDJKzaL.html) |

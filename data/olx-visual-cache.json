@@ -1,6 +1,173 @@
 {
   "version": 1,
   "entries": {
+    "d5724af7a94145b244fef89b4ecf9d0dbc1579627e21c63f61cd90f153dffb84": {
+      "createdAt": "2026-12-06T20:32:43.176Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "Lote de DVDs",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 21,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "b1ea2d7b66aaca4001759c4e15dd2e93e0f3f9c97af1f3e5c8317b9d193ab482": {
+      "createdAt": "2026-12-06T20:32:35.126Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "2586a8a1ce2628992d5957c3da7d23fa64a2112e8714b27e6295f3131e32578d": {
+      "createdAt": "2026-12-06T20:32:28.029Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "c03bb96549329c5c8f468726194b57254dadb2d54b4188825d724e79574421e1": {
+      "createdAt": "2026-12-06T20:32:21.169Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "b211cf2b6b94be59560e165a5cf0c36aa4d0c7f4e1fd6e011a7545ef9cf3244c": {
+      "createdAt": "2026-12-06T20:32:13.853Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "bd34147a0dac4e6771d4c73c40871920af2a7ecd5e553a38b9c45ca331a2bb9b": {
+      "createdAt": "2026-12-06T20:31:57.161Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "PlayStation 2 Silver Slim Console",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "console",
+          "label": "PlayStation 2 Black Slim Console",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "console",
+          "label": "PlayStation 2 Fat Console",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "PlayStation 2 Silver Controller",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "PlayStation 2 Silver Controller",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Tom Clancy's Splinter Cell Chaos Theory",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Tony Hawk's Underground",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "16 PS2 Games Stack",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 16,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "4abc4e9015b168b0aca8aa054060002d476f8786537b71b00e5b937733d0aefa": {
       "createdAt": "2026-12-06T17:33:31.319Z",
       "model": "gemini-3.5-flash-lite",
@@ -122442,271 +122609,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "9dce33ef4e76c454de2d552c3f74352bfc3298576759d6e7b9f704260e2b80f6": {
-      "createdAt": "2026-09-04T15:32:09.810Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "console",
-          "label": "M15 Game Stick 4K Console",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Wireless Game Controller",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Wireless Game Controller",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "599318ca4f07fff400777fd3238c2e886ff34861d5dbc957984c6f6bc1573f46": {
-      "createdAt": "2026-09-04T13:32:23.492Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Game Stick Lite 4K Console",
-          "confidence": 0.98,
-          "sourceImageIndex": 4,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "7472c621dcff92eb142af808eb77a08cc0ed8a663709dbfa34c855e1a1c083fe": {
-      "createdAt": "2026-09-04T11:32:42.706Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "item-count",
-          "label": "2 games",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": 2,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Ratchet: Gladiator (PS2)",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Ratchet & Clank 3 (PS2)",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "2737ad23394ce128d011dfd91afc7cbd9e7bcd4583610d89837abe9b935b7e56": {
-      "createdAt": "2026-09-04T11:32:32.806Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Game Boy 36 in 1 Multicart Bootleg",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "counterfeit-risk",
-          "label": "Bootleg / Pirate Multicart ('FOR GAME COLOR ADVANCE 36 in 1')",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "db2ea6736ba76e8bfe11295e103bfcac7bf60cadeb971b3e4c538089c841ffed": {
-      "createdAt": "2026-09-04T09:31:44.759Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "item-count",
-          "label": "5 Super Famicom cartridges overview",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 5,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Super Mario RPG (Super Famicom)",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Super Bonk / Chou Genjin (Super Famicom)",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Super Mario: Yoshi's Island (Super Famicom)",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Street Fighter II Turbo (Super Famicom)",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Derby Stallion III (Super Famicom)",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "1048967604d2f200b28fdd4d7b91ed00612ec175cda318838e2561ce6f16a0ac": {
-      "createdAt": "2026-09-04T09:31:36.095Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "game",
-          "label": "World of Warcraft",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "World of Warcraft Battle Chest",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "World of Warcraft: Wrath of the Lich King",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "World of Warcraft: Cataclysm",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-06T17:33:31.319Z"
+  "updatedAt": "2026-12-06T20:32:43.176Z"
 }
