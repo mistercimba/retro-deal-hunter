@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T05:48:47.785Z",
+  "generatedAt": "2026-12-06T09:33:52.357Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -410211,11 +410211,10 @@
       "sellPrice": 40,
       "cashPrice": 18,
       "exchangePrice": 23,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Barra Shopping"
@@ -520051,11 +520050,10 @@
       "sellPrice": 60,
       "cashPrice": 33,
       "exchangePrice": 40,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Leiria Shopping"
@@ -695408,11 +695406,10 @@
       "sellPrice": 38,
       "cashPrice": 13,
       "exchangePrice": 18,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Braga Avenida Central"
@@ -738908,23 +738905,27 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-06T01:48:46.994Z",
+    "previousGeneratedAt": "2026-12-06T05:48:47.785Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 3,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
     "availabilityChangedCount": 3,
     "changedProductCount": 3,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "PS2|711719671466",
+      "PS2|SLEGPS2S2217B",
+      "Wii|5060102952183"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "PS2|5030930036010",
-      "PS2|5051272001207",
-      "PS2|5603625172135"
+      "PS2|711719671466",
+      "PS2|SLEGPS2S2217B",
+      "Wii|5060102952183"
     ]
   }
 }
