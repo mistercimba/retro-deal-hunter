@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-06T18:22:53.858Z
+Generated: 2026-12-06T19:23:13.250Z
 Detail provider: direct-browser
-New candidates received: 118
+New candidates received: 160
 Carried from previous queue: 299
-Review queue considered: 417
-Uncached candidates before retention: 417
+Review queue considered: 459
+Uncached candidates before retention: 459
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 117 (0 stale + 117 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 159 (0 stale + 159 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | The Legend of Zelda II : The Adventure of Link Nintendo NES | 49.00 EUR | — | NES confirmed | The Legend of Zelda II : The Adventure of Link Nintendo NES - Bonjour à vendre le jeu The Legend of Zelda II : The Adventure of Link sur Nintendo NES. La boîte est une reproduction maison de très bon… | — | [Open on Vinted](https://www.vinted.pt/items/10591489612-the-legend-of-zelda-ii-the-adventure-of-link-nintendo-nes) |
 
 ## Deferred
 
@@ -30,7 +32,6 @@ No queued candidates have item details available yet.
 - Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario — remains in bounded persistent queue; detail budget exhausted for this run
 - NES The Legend of Zelda handleiding — remains in bounded persistent queue; detail budget exhausted for this run
 - Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link – Nintendo NES (Edizione Mattel / PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Aventure Of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +324,4 @@ No queued candidates have item details available yet.
 - Console Game Cube et Jeu Dragon Ball. — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo game cube + Mario kart sans boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot n°3 - jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — Vinted public item returned HTTP 404; removed from persistent queue
+- Lot de jeux PS2 (Pack Jeunesse) — remains in bounded persistent queue; detail budget exhausted for this run

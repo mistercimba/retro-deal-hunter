@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T18:23:31.720Z",
-    "sourceReviewGeneratedAt": "2026-12-06T18:22:53.858Z",
-    "sourceCandidatesGeneratedAt": "2026-12-06T18:21:24.117Z",
+    "generatedAt": "2026-12-06T19:23:51.052Z",
+    "sourceReviewGeneratedAt": "2026-12-06T19:23:13.250Z",
+    "sourceCandidatesGeneratedAt": "2026-12-06T19:21:29.285Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 80,
-    "visualInputCount": 80,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 138,
+    "visualInputCount": 139,
     "enabled": true,
-    "eligibleCount": 80,
+    "eligibleCount": 139,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 6,
-      "gamecube": 4,
-      "ps1-ps2": 66,
-      "bundle": 1,
-      "other": 3
+      "zelda-nes": 1,
+      "zelda-other": 0,
+      "gamecube": 5,
+      "ps1-ps2": 128,
+      "bundle": 4,
+      "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 2,
-      "ps1-ps2": 1,
+      "zelda-nes": 1,
+      "zelda-other": 0,
+      "gamecube": 1,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 4,
-      "gamecube": 2,
-      "ps1-ps2": 65,
-      "bundle": 0,
-      "other": 3
+      "zelda-other": 0,
+      "gamecube": 4,
+      "ps1-ps2": 125,
+      "bundle": 3,
+      "other": 1
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 74,
+    "deferredByBudget": 133,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,25 +75,25 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11113512777",
-      "title": "Lot jeux Megadrive",
-      "price": "18.00",
+      "listingId": "11114293503",
+      "title": "Lot jeux wii U",
+      "price": "30.00",
       "currency": "EUR",
-      "platform": "Mega Drive",
-      "url": "https://www.vinted.pt/items/11113512777-lot-jeux-megadrive",
+      "platform": "Wii U",
+      "url": "https://www.vinted.pt/items/11114293503-lot-jeux-wii-u",
       "components": [
         {
-          "label": "FIFA 95 Soccer",
+          "label": "Call of Duty: Ghosts",
           "type": "game",
-          "platform": "Mega Drive",
+          "platform": "Wii U",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,11 +101,11 @@
           ]
         },
         {
-          "label": "Toy Story",
+          "label": "Mario Kart 8",
           "type": "game",
-          "platform": "Mega Drive",
+          "platform": "Wii U",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -113,11 +113,47 @@
           ]
         },
         {
-          "label": "Virtua Racing",
+          "label": "Minecraft: Wii U Edition",
           "type": "game",
-          "platform": "Mega Drive",
+          "platform": "Wii U",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "New Super Mario Bros. U",
+          "type": "game",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario 3D World",
+          "type": "game",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "ZombiU",
+          "type": "game",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -131,8 +167,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "FIFA 95 Soccer",
-            "platform": null,
+            "title": "Call of Duty: Ghosts",
+            "platform": "Wii U",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -145,8 +181,8 @@
             ]
           },
           {
-            "title": "Toy Story",
-            "platform": null,
+            "title": "Mario Kart 8",
+            "platform": "Wii U",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -159,8 +195,50 @@
             ]
           },
           {
-            "title": "Virtua Racing",
-            "platform": null,
+            "title": "Minecraft: Wii U Edition",
+            "platform": "Wii U",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "New Super Mario Bros. U",
+            "platform": "Wii U",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Mario 3D World",
+            "platform": "Wii U",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "ZombiU",
+            "platform": "Wii U",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -173,20 +251,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 18,
+        "effectiveListingPrice": 30,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1667
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -195,29 +273,58 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 18,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4db4fb1bb719784e1c3b2d0cde7d6f73162daecb574da7dc75335f047eac7aa0"
+      "visualPlatformCorrection": {
+        "platform": "Wii U",
+        "category": "wii-u",
+        "label": "Wii U",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "41164c11fd508e2f8adeb341e1dff7065dbc83717b6326977e1abc2fb233a8f5"
     },
     {
       "source": "vinted",
-      "listingId": "11114102493",
-      "title": "Lot de jeux 7 Nintendo GameCube",
+      "listingId": "11114625265",
+      "title": "Lot Console PlayStation 2 Slim (PS2) fonctionnelle + Manette + 5 jeux",
       "price": "65.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11114102493-lot-de-jeux-7-nintendo-gamecube",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11114625265-lot-console-playstation-2-slim-ps2-fonctionnelle-manette-5-jeux",
       "components": [
         {
-          "label": "Bob L'Eponge: La Creature du Crabe Croustillant",
+          "label": "DualShock 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Slim",
+          "type": "console",
+          "platform": "PS2",
+          "edition": "Slim",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Gran Turismo 3 A-Spec",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -227,9 +334,9 @@
           ]
         },
         {
-          "label": "Les Sims: Permis de Sortir",
+          "label": "Le Seigneur des Anneaux: Les Deux Tours",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -239,9 +346,9 @@
           ]
         },
         {
-          "label": "Medal of Honor: Soleil Levant",
+          "label": "Pro Evolution Soccer 3",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -251,9 +358,9 @@
           ]
         },
         {
-          "label": "Naruto: Clash of Ninja",
+          "label": "Salt Lake 2002",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -263,33 +370,9 @@
           ]
         },
         {
-          "label": "Sonic Heroes",
+          "label": "SplashDown",
           "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Star Wars Jedi Knight II: Jedi Outcast",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "X-Men Legends",
-          "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -305,8 +388,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Bob L'Eponge: La Creature du Crabe Croustillant",
-            "platform": "GameCube",
+            "title": "DualShock 2 Controller",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -319,8 +402,23 @@
             ]
           },
           {
-            "title": "Les Sims: Permis de Sortir",
-            "platform": "GameCube",
+            "title": "PlayStation 2 Slim",
+            "platform": "PS2",
+            "edition": "Slim",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Gran Turismo 3 A-Spec",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -333,8 +431,8 @@
             ]
           },
           {
-            "title": "Medal of Honor: Soleil Levant",
-            "platform": "GameCube",
+            "title": "Le Seigneur des Anneaux: Les Deux Tours",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -347,8 +445,8 @@
             ]
           },
           {
-            "title": "Naruto: Clash of Ninja",
-            "platform": "GameCube",
+            "title": "Pro Evolution Soccer 3",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -361,8 +459,8 @@
             ]
           },
           {
-            "title": "Sonic Heroes",
-            "platform": "GameCube",
+            "title": "Salt Lake 2002",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -375,22 +473,8 @@
             ]
           },
           {
-            "title": "Star Wars Jedi Knight II: Jedi Outcast",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "X-Men Legends",
-            "platform": "GameCube",
+            "title": "SplashDown",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -432,24 +516,129 @@
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "823ce9cd5ab3bb26bc2ea03759fe6dfeaed507f767920f03ea949ab605c9af1d"
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "960fd69a461860c0fef9bd13d93b607c0c668a4d45d893a8a9dfb2636fb37f76"
     },
     {
       "source": "vinted",
-      "listingId": "11113674742",
-      "title": "Lot Resident Evil 4 & Code Veronica X Nintendo Gamecube neufs",
-      "price": "550.00",
+      "listingId": "11114676324",
+      "title": "Bundle transformers (ps2)",
+      "price": "90.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11113674742-lot-resident-evil-4-code-veronica-x-nintendo-gamecube-neufs",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11114676324-bundle-transformers-ps2",
       "components": [
         {
-          "label": "Resident Evil 4",
+          "label": "Transformers: Revenge of the Fallen",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Transformers: The Game",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Transformers: Revenge of the Fallen",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Transformers: The Game",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 90,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 45,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0222
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 90,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "7b777ec0c9b8e5521085b80e3839f640a168562d72973adcb3f2a4f22a7dc655"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11113582553",
+      "title": "Donkey Konga + DK Bongos officiels Nintendo – GameCube PAL FR",
+      "price": "45.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11113582553-donkey-konga-dk-bongos-officiels-nintendo-gamecube-pal-fr",
+      "components": [
+        {
+          "label": "DK Bongos",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -457,7 +646,7 @@
           ]
         },
         {
-          "label": "Resident Evil Code: Veronica X",
+          "label": "Donkey Konga",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -475,7 +664,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Resident Evil 4",
+            "title": "DK Bongos",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -489,7 +678,7 @@
             ]
           },
           {
-            "title": "Resident Evil Code: Veronica X",
+            "title": "Donkey Konga",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -510,13 +699,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 550,
+        "effectiveListingPrice": 45,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 275,
+          "bundleUnitPrice": 22.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0036
+          "identifiedValueDensity": 0.0444
         },
         "evidence": {
           "positive": {
@@ -525,7 +714,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 550,
+            "listingWideAskingPrice": 45,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -533,122 +722,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "068e0aa4012703d74a0fa5fdcd21121b4adfdcf4d6eea55bcabfe6c4b805cb88"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11113538805",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1 version vintage",
-      "price": "34.99",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11113538805-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "Unofficial multi-game cartridge/compilation",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0b85eef3b2124956f00b9ec374fa5746e7e084f11a54648d379fc77f3d4b598e"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11102730266",
-      "title": "PS2 Fat SCPH-30004 R • PlayStation 2",
-      "price": "19.99",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11102730266-ps2-fat-scph-30004-r-playstation-2",
-      "components": [
-        {
-          "label": "PlayStation 2 Console",
-          "type": "console",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "PlayStation 2 Console",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 19.99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 19.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "fa9755bc439cce0eaa3d90a47a38c54806b8137ac937cc221fedfa280db3f7e9"
+      "visualInputFingerprint": "e3b7d13bb3e0c305fe3916770b4c00a9ef3e612f0e5d56e8ac8f20a8d38acd10"
     }
   ]
 }
