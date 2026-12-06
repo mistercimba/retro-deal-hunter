@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-06T09:33:53.981Z",
-    "catalogGeneratedAt": "2026-12-06T09:33:52.357Z",
+    "generatedAt": "2026-12-06T09:49:08.242Z",
+    "catalogGeneratedAt": "2026-12-06T09:49:06.601Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5275,
     "trackedProductCount": 16535,
-    "eventCount": 3,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 3,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,36 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|711719671466",
-      "at": "2026-12-06T09:33:53.981Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "711719671466",
-      "boxName": "Ape Escape 3",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=711719671466"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|SLEGPS2S2217B",
-      "at": "2026-12-06T09:33:53.981Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "SLEGPS2S2217B",
-      "boxName": "Zombie Hunters, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S2217B"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|5060102952183",
-      "at": "2026-12-06T09:33:53.981Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5060102952183",
-      "boxName": "Ju-On The Grudge",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060102952183"
-    }
-  ]
+  "events": []
 }
