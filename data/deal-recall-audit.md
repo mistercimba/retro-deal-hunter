@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-06T17:23:31.745Z
+Generated: 2026-12-06T17:33:33.717Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 3; selected 3; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 5; selected 5; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -359,9 +359,9 @@ Reconciled: eligible true; selected true; deferred true
 | [Jogo Sega Saturn Virtua Fighter Ecofilmes CIB + Extra Coleção](https://www.olx.pt/d/anuncio/jogo-sega-saturn-virtua-fighter-ecofilmes-cib-extra-coleo-IDJHnwq.html) | Bundles, High Priority | 2026-11-09T17:24:46.842Z | 2026-11-09T23:30:50.646Z | 6.101 | 1 | — | detail-queue-capacity |
 | [Lote 5 Jogos PlayStation (PS1 e PS2)](https://www.olx.pt/d/anuncio/lote-5-jogos-playstation-ps1-e-ps2-IDJG4bf.html) | PS1/PS2, Bundles, High Priority | 2026-10-31T17:24:29.104Z | 2026-10-31T23:30:31.464Z | 6.101 | 1 | — | detail-queue-capacity |
 | [Lote 8 Jogos PS2 – PES, FIFA, WRC 3 e Tourist Trophy](https://www.olx.pt/d/anuncio/lote-8-jogos-ps2-pes-fifa-wrc-3-e-tourist-trophy-IDJDrBH.html) | PS1/PS2, Bundles, High Priority | 2026-11-17T11:24:35.068Z | 2026-11-17T17:30:36.727Z | 6.1 | 1 | — | detail-queue-capacity |
-| [Suporte para 12 jogos compatível com Nintendo Switch](https://www.olx.pt/d/anuncio/suporte-para-12-jogos-compatvel-com-nintendo-switch-IDJGWvh.html) | Bundles, High Priority | 2026-11-06T17:24:33.397Z | 2026-11-06T23:30:32.926Z | 6.1 | 1 | — | detail-queue-capacity |
 | [Pack Nintendo Wii Jogo Sniper Elite + Espingarda Sniper Modular](https://www.olx.pt/d/anuncio/pack-nintendo-wii-jogo-sniper-elite-espingarda-sniper-modular-IDJGTDJ.html) | Bundles, High Priority | 2026-11-06T17:24:33.397Z | 2026-11-06T23:30:32.926Z | 6.1 | 1 | — | detail-queue-capacity |
 | [Caixa de arrumação para 6 jogos Game Boy](https://www.olx.pt/d/anuncio/caixa-de-arrumao-para-6-jogos-game-boy-IDJGVVz.html) | Bundles, High Priority | 2026-11-06T17:24:33.397Z | 2026-11-06T23:30:32.926Z | 6.1 | 1 | — | detail-queue-capacity |
+| [Suporte para 12 jogos compatível com Nintendo Switch](https://www.olx.pt/d/anuncio/suporte-para-12-jogos-compatvel-com-nintendo-switch-IDJGWvh.html) | Bundles, High Priority | 2026-11-06T17:24:33.397Z | 2026-11-06T23:30:32.926Z | 6.1 | 1 | — | detail-queue-capacity |
 | [Zelda Breath of the Wild Switch 2](https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-switch-2-IDJIhJ0.html) | Zelda, High Priority | 2026-11-16T23:24:35.176Z | 2026-11-17T05:30:30.793Z | 6.099 | 1 | Pass | detail-queue-capacity |
 | [Assassins creed colecao de jogos para nintendo switch](https://www.olx.pt/d/anuncio/assassins-creed-colecao-de-jogos-para-nintendo-switch-IDJIcsN.html) | Bundles, High Priority | 2026-11-16T05:24:48.645Z | 2026-11-16T11:30:41.305Z | 6.098 | 1 | — | detail-queue-capacity |
 | [Zelda breath of the wild](https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJEkv5.html) | Zelda, High Priority | 2026-10-16T23:23:59.449Z | 2026-10-17T05:29:49.928Z | 6.097 | 1 | Pass | detail-queue-capacity |
@@ -467,11 +467,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 3
-- **selected_total:** 3
+- **eligible_total:** 5
+- **selected_total:** 5
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 3
-- **fresh_unattempted_selected:** 3
+- **fresh_unattempted_total:** 0
+- **fresh_unattempted_selected:** 0
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -485,20 +485,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 2
+- **bundle_deferred:** 4
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 0
+- **eligible_retry_state_partial_bundle:** 5
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 0
-- **retry_selected_share:** 0
+- **retry_selected_total:** 5
+- **retry_selected_share:** 1
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 3 | 0 | 0.02 | 0.02 | 0.02 |
-| queue_to_first_valuation_attempt | 3 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 5 | 0 | 0 | 0.01 | 0.01 |
+| queue_to_first_valuation_attempt | 5 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 82 | 6.12 | 12.2 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 14 | 6.19 | 24.2 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 656 | 6.12 | 24.53 | 75.97 | 1752.08 |
