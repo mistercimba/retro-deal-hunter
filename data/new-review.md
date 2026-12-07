@@ -1,34 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T13:23:00.623Z
+Generated: 2026-12-07T14:22:26.992Z
 Detail provider: direct-browser
-New candidates received: 98
+New candidates received: 87
 Carried from previous queue: 299
-Review queue considered: 397
-Uncached candidates before retention: 396
+Review queue considered: 386
+Uncached candidates before retention: 386
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 96 (0 stale + 96 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 86 (0 stale + 86 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda super nes + street fighter super nes | 50.00 EUR | — | NES confirmed | Zelda super nes + street fighter super nes - Sans boîte | — | [Open on Vinted](https://www.vinted.pt/items/10786252101-zelda-super-nes-street-fighter-super-nes) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Zelda II NOE — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Gold NES Mattel — remains in bounded persistent queue; detail budget exhausted for this run
@@ -248,6 +245,7 @@ Terminal detail failures evicted: 0
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Vente mains propres - Zelda II The Adventure Of Link pal fra cib - Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de 3 plaques métalliques internes de dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 notices de sécurité Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -313,8 +311,8 @@ Terminal detail failures evicted: 0
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux gamecube français — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube Violette Manette & Cables officiels DBZ Budokai 2 Sonic NFS — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux gamecube français — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube + 2 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube grise câbles carte mémoire et jeu WarioWare — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,6 +324,6 @@ Terminal detail failures evicted: 0
 - Lot van 13 Nintendo GameCube spellen — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda minish Cap Nintendo Game Boy advance — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Skipped before details
+## Detail errors
 
-- 🎄Lot jeux PS3 — Explicit unsupported platform in title
+- Zelda nes — Vinted public item returned HTTP 404; removed from persistent queue
