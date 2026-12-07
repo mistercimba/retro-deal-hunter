@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T23:36:38.152Z",
-    "sourceGeneratedAt": "2026-12-06T23:36:37.390Z",
+    "generatedAt": "2026-12-07T02:32:51.750Z",
+    "sourceGeneratedAt": "2026-12-07T02:32:51.224Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,17 +12,17 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 98,
+    "evaluatedCount": 104,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "Vinted Retro Search",
-      "workflowId": "438107285",
-      "runId": "47715955408",
+      "workflow": "OLX Retro Search",
+      "workflowId": "438107273",
+      "runId": "47735240898",
       "runAttempt": 1,
-      "event": "schedule",
-      "triggerSource": "native_schedule_fallback",
+      "event": "workflow_dispatch",
+      "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,

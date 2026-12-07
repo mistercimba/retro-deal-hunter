@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T23:24:44.230Z",
+    "generatedAt": "2026-12-07T02:23:58.361Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83175,
-      "rotationOffset": 5,
+      "rotationSlot": 83176,
+      "rotationOffset": 24,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 193,
+    "feedbackSuppressedCount": 267,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 83,
-      "terminal-card:unsupported-platform": 103,
-      "terminal-card:wanted-only": 3,
-      "terminal-card:per-item-catalogue": 4
+      "terminal-card:unsupported-platform": 165,
+      "terminal-card:standalone-accessory": 93,
+      "terminal-card:wanted-only": 2,
+      "terminal-card:per-item-catalogue": 7
     },
-    "directLinksFound": 1526,
-    "candidates": 2,
-    "eligible": 110,
-    "newCandidates": 2,
+    "directLinksFound": 1557,
+    "candidates": 4,
+    "eligible": 108,
+    "newCandidates": 4,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18702,
-    "reviewQueueRemaining": 18702,
+    "detailDeferred": 18711,
+    "reviewQueueRemaining": 18711,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -74,7 +74,7 @@
           "query": "lote ps2",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 78,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -129,7 +129,7 @@
           "query": "lote ps1",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 38,
+          "uniqueIds": 39,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -140,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -229,7 +229,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -257,19 +257,8 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "super nintendo consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo nes consola",
+          "label": "Sega",
+          "query": "jogos dreamcast",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
@@ -279,41 +268,173 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy consola",
+          "label": "PS1",
+          "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 96,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 96,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 51,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "NES",
+          "query": "jogos nes",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "SNES",
+          "query": "jogos snes",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "N64",
+          "query": "jogos nintendo 64",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 43,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBC",
+          "query": "jogos game boy color",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 45,
           "seenStreak": 1,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy color consola",
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 44,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
+          "label": "Wii",
+          "query": "jogos nintendo wii",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 42,
+          "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance sp",
+          "label": "Wii U",
+          "query": "jogos wii u",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 51,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
@@ -324,173 +445,52 @@
         },
         {
           "label": "Console Lead",
-          "query": "nintendo ds consola",
+          "query": "consola ps2",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
+          "pagesFetched": 2,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
           "label": "Console Lead",
-          "query": "nintendo 3ds consola",
+          "query": "playstation 1 consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "consola sega",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos master system",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 27,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega cd",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos sega saturn",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         }
       ]
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 96,
+      "queuedForVisual": 90,
       "attemptedListings": 7,
-      "completedThisRun": 93,
-      "cacheHitsThisRun": 86,
+      "completedThisRun": 87,
+      "cacheHitsThisRun": 80,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
       "deferredThisRun": 3,
       "noImagesThisRun": 0,
-      "imagesSelected": 22,
+      "imagesSelected": 24,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 44664,
+      "elapsedMs": 88159,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 1,
-        "fallbackApiRequests": 7,
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 6,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
@@ -500,17 +500,17 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 218,
+        "completed": 244,
         "deferred": 3
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 4,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,33 +519,35 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJrBSN",
-      "url": "https://www.olx.pt/d/anuncio/mega-drive-super-hang-on-world-cup-90-2-jogos-clssicos-IDJrBSN.html",
-      "title": "Mega Drive – Super Hang-On + World Cup 90 (2 Jogos Clássicos)",
-      "description": "Jogos clássicos para Sega Mega Drive, ideais para colecionadores e amantes de retro gaming. Inclui: Super Hang-On – Corridas de motas cheias de velocidade e nostalgia World Cup 90 – O clássico futebol retro com toda a emoção dos anos 90 Perfeitos para reviver a era dourada da Mega Drive ou para completar a tua coleção. Jogos originais para Mega Drive Ótimo estado geral (funcional) Compatíveis com consolas Sega Mega Drive Envio bem protegido Ideal para colecionadores e fãs de retro gaming",
-      "price": 15,
+      "id": "IDJKAPt",
+      "url": "https://www.olx.pt/d/anuncio/vendo-2-jogos-para-nintendods-IDJKAPt.html",
+      "title": "Vendo 2 jogos para nintendoDS",
+      "description": "Conjunto de dois cartuchos de jogos para Nintendo DS, e vai com carteira de super Mário não hesitem em contactar",
+      "price": 5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/02cwcd9t2k-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/lknuf3ficl5w-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/02cwcd9t2k-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/jx7z3fgep1ln-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/02cwcd9t2k-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lknuf3ficl5w-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h2eouwhp2gg32-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fqxgi62s9ygl2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lknuf3ficl5w-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-06T20:31:17.852Z",
+      "fetchedAt": "2026-12-07T02:30:58.553Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Mega Drive – Super Hang-On + World Cup 90 (2 Jogos Clássicos)",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 15,
+        "advertisedTitle": "Vendo 2 jogos para nintendoDS",
+        "advertisedPlatform": null,
+        "advertisedPrice": 5,
         "currency": "EUR",
-        "description": "Jogos clássicos para Sega Mega Drive, ideais para colecionadores e amantes de retro gaming. Inclui: Super Hang-On – Corridas de motas cheias de velocidade e nostalgia World Cup 90 – O clássico futebol retro com toda a emoção dos anos 90 Perfeitos para reviver a era dourada da Mega Drive ou para completar a tua coleção. Jogos originais para Mega Drive Ótimo estado geral (funcional) Compatíveis com consolas Sega Mega Drive Envio bem protegido Ideal para colecionadores e fãs de retro gaming",
+        "description": "Conjunto de dois cartuchos de jogos para Nintendo DS, e vai com carteira de super Mário não hesitem em contactar",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/02cwcd9t2k-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/jx7z3fgep1ln-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/02cwcd9t2k-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lknuf3ficl5w-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h2eouwhp2gg32-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fqxgi62s9ygl2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lknuf3ficl5w-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
@@ -560,47 +562,62 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Super Hang-On + World Cup Italia '90",
-            "platform": "Mega Drive",
+            "label": "Mind Your Language: Aprende español",
+            "platform": "DS",
             "edition": null,
-            "region": null,
-            "confidence": 0.5,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
-            "blocksAutomatedValuation": true,
+            "blocksAutomatedValuation": false,
             "reproRisk": false,
-            "fakeRisk": true,
-            "packagingOnly": false
-          },
-          {
-            "type": "fake-risk",
-            "label": "Counterfeit label and back text typos",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": false,
-            "fakeRisk": true,
+            "fakeRisk": false,
             "packagingOnly": false
           },
           {
             "type": "game",
-            "label": "Super Hang-On + World Cup Italia '90",
-            "platform": "Mega Drive",
+            "label": "Bomberman Story DS",
+            "platform": "DS",
             "edition": null,
-            "region": null,
-            "confidence": 0.5,
-            "sourceImageIndex": 2,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
-            "blocksAutomatedValuation": true,
+            "blocksAutomatedValuation": false,
             "reproRisk": false,
-            "fakeRisk": true,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Super Mario Nintendo DS Case / Wallet",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "2 Nintendo DS games",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
             "packagingOnly": false
           }
         ],
@@ -613,8 +630,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Mega Drive – Super Hang-On + World Cup 90 (2 Jogos Clássicos)",
-          "advertisedPlatform": "Mega Drive",
+          "advertisedTitle": "Vendo 2 jogos para nintendoDS",
+          "advertisedPlatform": null,
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -623,41 +640,25 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
+        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
+      "platform": "DS",
+      "identifiedTarget": "DS",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 72,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "overlapTerms": [
-            "mega",
-            "drive"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
+      "discoveryPriority": 50,
+      "identifiedTargetPriority": 120,
+      "matchedQueryEvidence": [],
       "dealType": "Bundle",
-      "priority": 125,
+      "priority": 120,
       "dealScore": 105,
-      "effectivePrice": 15,
+      "effectivePrice": 5,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": 15,
+        "advertisedPrice": 5,
+        "effectivePrice": 5,
         "saleMode": "advertised",
         "note": null
       },
@@ -665,12 +666,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Sega",
-          "query": "consola sega"
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
+          "label": "DS",
+          "query": "jogos nintendo ds"
         }
       ],
       "verdict": "REVIEW",
@@ -683,9 +680,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
+        "headlinePriceEur": 5,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
+        "effectivePriceEur": 5,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -695,9 +692,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-06T20:24:19.294Z",
-        "detailSelectedAt": "2026-12-06T20:29:32.598Z",
-        "detailFetchedAt": "2026-12-06T20:31:17.852Z",
+        "firstDirectObservedAt": "2026-12-07T02:23:58.361Z",
+        "detailSelectedAt": "2026-12-07T02:29:08.234Z",
+        "detailFetchedAt": "2026-12-07T02:30:58.553Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -708,31 +705,767 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDIjJJS",
-      "url": "https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-3d-nintendo-3ds-portes-envio-grtis-IDIjJJS.html",
-      "title": "zelda ocarina of time 3d nintendo 3ds -portes envio grátis",
-      "description": "Portes já incluídos no preço correio registado aceito transferência bancaria ou entrego em mao no alto famoes",
-      "price": 45,
+      "id": "IDJjz4T",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-64-n64-completa-jogos-n64-mario-kart-consola-retro-coleo-IDJjz4T.html",
+      "title": "Nintendo 64 N64 Completa. Jogos N64 Mario Kart Consola retro coleção",
+      "description": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador original, cabo de tv rcas original, comando original com a comum folga no analógico mas funciona perfeitamente, inclui também cartucho de jogo original F1 World Gran Prix ou World Cup 98. Pronta a jogar. Preço Apenas 120€ Tenho uma outra consola N64 mais barata, completa e perfeitamente funcional, pronta a jogar, com pequeno apontamento no aro da entrada do comando número 1, inclui transformador original, cabo de tv rcas, comando original com a comum folga no analógico mas funciona perfeitamente, inclui também cartucho de jogo original World Cup 98. Pronta a jogar. Preço Apenas 100€ Jogos para venda separadamente, Novas Novidades em breve. 007 Goldeneye Label desgastada 14€ 007 Goldeneye Label Impecável 20€ International Superstar Soccer 64 VENDIDO NBA Hangtime VENDIDO Madden Football 64 VENDIDO Chameleon Twist VENDIDO Diddy Kong Racing VENDIDO Fifa 98 15€ Fifa 64 VENDIDO F1 World Gran Prix 12€ Hexen 30€ Mario Kart 64 VENDIDO Pokemon Stadium Espanhol 25€ Super Mario 64 25€ Mario Party 1 35€ Yoshi's Story VENDIDO World Cup 98 10€ Pode vir testar antes de comprar Veja os meus outros anúncios, poderei ter disponível outras consolas retro e jogos, PlayStation 1, PlayStation 2, Jogos Ps1, Jogos Ps2, Nintendo Nes, Super Nintendo, Nintendo Famicom, jogos Nintendo 64, Gameboy e Gameboy Advance, Nintendo Wii, Gamecube, Dreamcast, Sega Saturn, Master System,Mega Drive, Xbox etc Entrego em mãos perto da fábrica Volkswagen Autoeuropa, perto da Quinta Do Anjo, exatamente entre Lisboa e Setúbal ou envio pelos ctt. Compre com segurança, sou vendedor activo no OLX á mais de 19 anos como poderá verificar.",
+      "price": 120,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/bky8oio5rj1x2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/69pvoj11zo9k-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bky8oio5rj1x2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bky8oio5rj1x2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/69pvoj11zo9k-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4aott7uef4lh-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/donrudhcfi9o3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l1n6w665vydg-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/p1gp3nkc2jbk1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/69pvoj11zo9k-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-06T23:30:55.905Z",
+      "fetchedAt": "2026-12-07T02:30:10.390Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "zelda ocarina of time 3d nintendo 3ds -portes envio grátis",
-        "advertisedPlatform": "3DS",
-        "advertisedPrice": 45,
+        "advertisedTitle": "Nintendo 64 N64 Completa. Jogos N64 Mario Kart Consola retro coleção",
+        "advertisedPlatform": "N64",
+        "advertisedPrice": 120,
         "currency": "EUR",
-        "description": "Portes já incluídos no preço correio registado aceito transferência bancaria ou entrego em mao no alto famoes",
+        "description": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador original, cabo de tv rcas original, comando original com a comum folga no analógico mas funciona perfeitamente, inclui também cartucho de jogo original F1 World Gran Prix ou World Cup 98. Pronta a jogar. Preço Apenas 120€ Tenho uma outra consola N64 mais barata, completa e perfeitamente funcional, pronta a jogar, com pequeno apontamento no aro da entrada do comando número 1, inclui transformador original, cabo de tv rcas, comando original com a comum folga no analógico mas funciona perfeitamente, inclui também cartucho de jogo original World Cup 98. Pronta a jogar. Preço Apenas 100€ Jogos para venda separadamente, Novas Novidades em breve. 007 Goldeneye Label desgastada 14€ 007 Goldeneye Label Impecável 20€ International Superstar Soccer 64 VENDIDO NBA Hangtime VENDIDO Madden Football 64 VENDIDO Chameleon Twist VENDIDO Diddy Kong Racing VENDIDO Fifa 98 15€ Fifa 64 VENDIDO F1 World Gran Prix 12€ Hexen 30€ Mario Kart 64 VENDIDO Pokemon Stadium Espanhol 25€ Super Mario 64 25€ Mario Party 1 35€ Yoshi's Story VENDIDO World Cup 98 10€ Pode vir testar antes de comprar Veja os meus outros anúncios, poderei ter disponível outras consolas retro e jogos, PlayStation 1, PlayStation 2, Jogos Ps1, Jogos Ps2, Nintendo Nes, Super Nintendo, Nintendo Famicom, jogos Nintendo 64, Gameboy e Gameboy Advance, Nintendo Wii, Gamecube, Dreamcast, Sega Saturn, Master System,Mega Drive, Xbox etc Entrego em mãos perto da fábrica Volkswagen Autoeuropa, perto da Quinta Do Anjo, exatamente entre Lisboa e Setúbal ou envio pelos ctt. Compre com segurança, sou vendedor activo no OLX á mais de 19 anos como poderá verificar.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bky8oio5rj1x2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bky8oio5rj1x2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/69pvoj11zo9k-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4aott7uef4lh-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/donrudhcfi9o3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l1n6w665vydg-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/p1gp3nkc2jbk1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/69pvoj11zo9k-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo 64",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo 64 Controller Grey",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo 64 Power Supply",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo 64 AV Cable",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.92,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "F-1 World Grand Prix",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario 64",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 98: Road to World Cup",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Hexen",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "007: GoldenEye",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pokemon Stadium",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario Party",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo 64 N64 Completa. Jogos N64 Mario Kart Consola retro coleção",
+          "advertisedPlatform": "N64",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "N64",
+      "identifiedTarget": "N64",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "N64",
+          "query": "jogos nintendo 64",
+          "overlapTerms": [
+            "64"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 90,
+      "effectivePrice": 120,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 120,
+        "effectivePrice": 120,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "gamecube consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "playstation 1 consola jogos"
+        },
+        {
+          "label": "Console Lead",
+          "query": "super nintendo consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo nes consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola"
+        },
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube"
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo"
+        },
+        {
+          "label": "Sega",
+          "query": "consola sega"
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega drive"
+        },
+        {
+          "label": "Sega",
+          "query": "jogos master system"
+        },
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "Sega",
+          "query": "jogos dreamcast"
+        },
+        {
+          "label": "NES",
+          "query": "jogos nes"
+        },
+        {
+          "label": "N64",
+          "query": "jogos nintendo 64"
+        },
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance"
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii"
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2"
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "functional",
+        "headlinePriceEur": 120,
+        "headlineVariantStatus": "functional",
+        "effectivePriceEur": 120,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 120,
+            "status": "functional",
+            "evidence": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador origin"
+          },
+          {
+            "priceEur": 100,
+            "status": "functional",
+            "evidence": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador origin"
+          },
+          {
+            "priceEur": 14,
+            "status": "functional",
+            "evidence": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador origin"
+          },
+          {
+            "priceEur": 20,
+            "status": "functional",
+            "evidence": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador origin"
+          },
+          {
+            "priceEur": 15,
+            "status": "functional",
+            "evidence": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador origin"
+          },
+          {
+            "priceEur": 12,
+            "status": "functional",
+            "evidence": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador origin"
+          },
+          {
+            "priceEur": 30,
+            "status": "functional",
+            "evidence": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador origin"
+          },
+          {
+            "priceEur": 25,
+            "status": "functional",
+            "evidence": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador origin"
+          },
+          {
+            "priceEur": 25,
+            "status": "functional",
+            "evidence": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador origin"
+          },
+          {
+            "priceEur": 35,
+            "status": "functional",
+            "evidence": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador origin"
+          },
+          {
+            "priceEur": 10,
+            "status": "functional",
+            "evidence": "Veja os meus outros anúncios para mais retro gaming Confira a lista/descrição, as fotos podem não estar atualizadas. Consola Nintendo 64 N64 completa e perfeitamente funcional, pronta a jogar, inclui transformador origin"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-09-08T21:28:28.632Z",
+        "detailSelectedAt": "2026-12-06T17:30:07.661Z",
+        "detailFetchedAt": "2026-12-07T02:30:10.390Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 374
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIFdbU",
+      "url": "https://www.olx.pt/d/anuncio/coleo-jogos-gameboy-advance-color-IDIFdbU.html",
+      "title": "Coleção Jogos Gameboy Advance/Color",
+      "description": "Vendo em conjunto e em separado: - Eragon (10€) - Beyblade V Force (10€) - Lilo & Stitch 2 + Peter Pan (7€) - Restantes a 5€/unidade - Entrega em mão (Belas/Queluz/Massamá) - Envio por correio (CTT - acresce valor portes)",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zj4lrya92m4m3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zj4lrya92m4m3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zj4lrya92m4m3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-07T02:30:29.329Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Coleção Jogos Gameboy Advance/Color",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Vendo em conjunto e em separado: - Eragon (10€) - Beyblade V Force (10€) - Lilo & Stitch 2 + Peter Pan (7€) - Restantes a 5€/unidade - Entrega em mão (Belas/Queluz/Massamá) - Envio por correio (CTT - acresce valor portes)",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zj4lrya92m4m3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zj4lrya92m4m3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Disney's Lilo & Stitch 2 / Peter Pan Return to Never Land",
+            "platform": "GBA",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Princess Natasha",
+            "platform": "GBA",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Oui-Oui Une journée au Pays des Jouets",
+            "platform": "GBA",
+            "edition": null,
+            "region": "FRA",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Hugo 2 in 1",
+            "platform": "GBA",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Finding Nemo",
+            "platform": "GBA",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Beyblade VForce",
+            "platform": "GBA",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Eragon",
+            "platform": "GBA",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "GBA game cartridges",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 7,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Coleção Jogos Gameboy Advance/Color",
+          "advertisedPlatform": "GBA",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 55,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance",
+          "overlapTerms": [
+            "gameboy",
+            "advance"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 75,
+      "effectivePrice": 5,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 5,
+        "effectivePrice": 5,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 5,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 5,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo em conjunto e em separado: - Eragon (10€) - Beyblade V Force (10€) - Lilo & Stitch 2 + Peter Pan (7€) - Restantes a 5€/unidade - Entrega em mão (Belas/Queluz/Massamá) - Envio por correio (CTT - acresce valor portes"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo em conjunto e em separado: - Eragon (10€) - Beyblade V Force (10€) - Lilo & Stitch 2 + Peter Pan (7€) - Restantes a 5€/unidade - Entrega em mão (Belas/Queluz/Massamá) - Envio por correio (CTT - acresce valor portes"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Vendo em conjunto e em separado: - Eragon (10€) - Beyblade V Force (10€) - Lilo & Stitch 2 + Peter Pan (7€) - Restantes a 5€/unidade - Entrega em mão (Belas/Queluz/Massamá) - Envio por correio (CTT - acresce valor portes"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Vendo em conjunto e em separado: - Eragon (10€) - Beyblade V Force (10€) - Lilo & Stitch 2 + Peter Pan (7€) - Restantes a 5€/unidade - Entrega em mão (Belas/Queluz/Massamá) - Envio por correio (CTT - acresce valor portes"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-06T14:25:40.220Z",
+        "detailSelectedAt": "2026-12-06T14:31:16.032Z",
+        "detailFetchedAt": "2026-12-07T02:30:29.329Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJ5EZW",
+      "url": "https://www.olx.pt/d/anuncio/jogos-de-ps2-e-ps3-para-coleo-IDJ5EZW.html",
+      "title": "Jogos de ps2 e ps3 para coleção",
+      "description": "Jogos a partir de 3 euros e envie-me mensagem para escolher um jogo eu eu informo o preço do jogo escolhido",
+      "price": 3,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gzuyvg4wblqf-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gzuyvg4wblqf-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d724b3wlgd642-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/la1596h8qbcg3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/o94r9cy4m4ci2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/t4ztmhuytkn7-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gzuyvg4wblqf-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-07T02:30:42.549Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos de ps2 e ps3 para coleção",
+        "advertisedPlatform": "PS3",
+        "advertisedPrice": 3,
+        "currency": "EUR",
+        "description": "Jogos a partir de 3 euros e envie-me mensagem para escolher um jogo eu eu informo o preço do jogo escolhido",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gzuyvg4wblqf-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d724b3wlgd642-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/la1596h8qbcg3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/o94r9cy4m4ci2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/t4ztmhuytkn7-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gzuyvg4wblqf-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -746,13 +1479,28 @@
         },
         "visualEvidence": [
           {
-            "type": "game",
-            "label": "The Legend of Zelda: Ocarina of Time 3D",
-            "platform": "3DS",
-            "edition": "Nintendo Selects",
-            "region": "PAL",
-            "confidence": 0.99,
+            "type": "item-count",
+            "label": "PS2 and PS3 games collection",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
+            "count": 18,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "WWE SmackDown vs. Raw 2007",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -762,12 +1510,42 @@
           },
           {
             "type": "game",
-            "label": "The Legend of Zelda: Ocarina of Time 3D",
-            "platform": "3DS",
-            "edition": "Nintendo Selects",
+            "label": "Pro Evolution Soccer 5",
+            "platform": "PS2",
+            "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "confidence": 0.98,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "WWE SmackDown vs. Raw 2007",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Medal of Honor Frontline",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 4,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -776,62 +1554,62 @@
             "packagingOnly": false
           }
         ],
-        "visualTitle": "The Legend of Zelda: Ocarina of Time 3D",
-        "visualPlatform": "3DS",
-        "visualEdition": "Nintendo Selects",
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "zelda ocarina of time 3d nintendo 3ds -portes envio grátis",
-          "advertisedPlatform": "3DS",
-          "visualTitle": "The Legend of Zelda: Ocarina of Time 3D",
-          "visualPlatform": "3DS",
-          "visualEdition": "Nintendo Selects",
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
+          "advertisedTitle": "Jogos de ps2 e ps3 para coleção",
+          "advertisedPlatform": "PS3",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
           "reasons": []
         },
         "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "3DS",
-      "identifiedTarget": "3DS",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 105,
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes",
+          "label": "PS2",
+          "query": "jogos ps2",
           "overlapTerms": [
-            "zelda"
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Single",
-      "priority": 105,
+      "priority": 125,
       "dealScore": 10,
-      "effectivePrice": 45,
-      "priceNote": null,
+      "effectivePrice": 3,
+      "priceNote": "Descrição indica preços desde 3 EUR",
       "priceInterpretation": {
-        "advertisedPrice": 45,
-        "effectivePrice": 45,
+        "advertisedPrice": 3,
+        "effectivePrice": 3,
         "saleMode": "advertised",
-        "note": null
+        "note": "Descrição indica preços desde 3 EUR"
       },
       "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes"
+          "label": "PS2",
+          "query": "jogos ps2"
         }
       ],
       "verdict": "REVIEW",
@@ -844,9 +1622,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 45,
+        "headlinePriceEur": 3,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 45,
+        "effectivePriceEur": 3,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -856,9 +1634,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-05T11:26:10.202Z",
-        "detailSelectedAt": "2026-12-05T11:31:22.188Z",
-        "detailFetchedAt": "2026-12-06T23:30:55.905Z",
+        "firstDirectObservedAt": "2026-12-07T02:23:58.361Z",
+        "detailSelectedAt": "2026-12-07T02:29:08.234Z",
+        "detailFetchedAt": "2026-12-07T02:30:42.549Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -868,5 +1646,5 @@
       }
     }
   ],
-  "generationId": "62c7d523-4863-4155-8399-fdf070280e84"
+  "generationId": "f9c10bc1-6543-4666-8d6a-f7aa8f38073a"
 }
