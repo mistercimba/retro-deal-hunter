@@ -1,6 +1,48 @@
 {
   "version": 1,
   "entries": {
+    "6304045bb2a8298a730be51f61a6f4d15900fc955219be9322afb9647916f5be": {
+      "createdAt": "2026-12-07T17:23:46.023Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo GameCube Console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "8123b9d091b7e6c43cefded955edd13c4de9611e17118b156a17286279009e08": {
+      "createdAt": "2026-12-07T17:23:28.295Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "The Legend of Zelda Wired Controller",
+          "platform": "Nintendo Switch",
+          "edition": "Zelda Edition",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "63e6e6e84d15015dc1a4dc611bb5316a18c38d0c5e6049a27e60f7b984d20ada": {
       "createdAt": "2026-12-07T16:23:29.948Z",
       "model": "gemini-3.5-flash-lite",
@@ -55056,5 +55098,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-07T16:23:29.948Z"
+  "updatedAt": "2026-12-07T17:23:46.023Z"
 }
