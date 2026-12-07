@@ -1,28 +1,28 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T09:23:48.898Z",
-    "sourceReviewGeneratedAt": "2026-12-07T09:22:28.889Z",
-    "sourceCandidatesGeneratedAt": "2026-12-07T09:21:25.496Z",
+    "generatedAt": "2026-12-07T10:23:53.558Z",
+    "sourceReviewGeneratedAt": "2026-12-07T10:23:04.946Z",
+    "sourceCandidatesGeneratedAt": "2026-12-07T10:21:31.371Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 42,
-    "visualInputCount": 43,
+    "freshCandidateInputCount": 98,
+    "visualInputCount": 99,
     "enabled": true,
-    "eligibleCount": 43,
+    "eligibleCount": 99,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 3,
-      "zelda-other": 0,
-      "gamecube": 2,
-      "ps1-ps2": 32,
-      "bundle": 5,
-      "other": 1
+      "zelda-nes": 2,
+      "zelda-other": 1,
+      "gamecube": 32,
+      "ps1-ps2": 57,
+      "bundle": 3,
+      "other": 4
     },
     "selectedByBucket": {
-      "zelda-nes": 3,
-      "zelda-other": 0,
+      "zelda-nes": 2,
+      "zelda-other": 1,
       "gamecube": 1,
       "ps1-ps2": 1,
       "bundle": 1,
@@ -31,52 +31,131 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 31,
-      "bundle": 4,
-      "other": 1
+      "gamecube": 31,
+      "ps1-ps2": 56,
+      "bundle": 2,
+      "other": 4
     },
-    "completedCount": 0,
-    "failedCount": 0,
-    "deferredCount": 6,
+    "completedCount": 1,
+    "failedCount": 4,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 37,
+    "deferredByBudget": 93,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
       "cachePath": "D:\\a\\retro-deal-hunter\\retro-deal-hunter\\data\\vinted-visual-cache.json",
       "minRequestIntervalMs": 7000,
-      "circuitBreakerOpen": false,
+      "circuitBreakerOpen": true,
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.7-flash",
-      "primaryApiRequests": 7,
-      "fallbackApiRequests": 0,
-      "primaryTransientRetries": 4,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 4,
+      "activeModel": "gemini-3.5-flash-lite",
+      "primaryApiRequests": 3,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 2,
+      "fallbackTransientRetries": 3,
+      "transientRetries": 5,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": false,
-      "fallbackActivations": 0,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
       "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
-      "circuitBreakerReason": null,
-      "resilienceCircuitBreakerOpen": false,
-      "resilienceCircuitBreakerReason": null,
+      "circuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "resilienceCircuitBreakerOpen": true,
+      "resilienceCircuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 3
+      "listingTimeouts": 1
     },
-    "itemCount": 0,
-    "promotedVisualOnlyReviewCount": 0
+    "itemCount": 1,
+    "promotedVisualOnlyReviewCount": 1
   },
-  "items": []
+  "items": [
+    {
+      "source": "vinted",
+      "listingId": "11121709087",
+      "title": "Pierres ancestrales Zelda ocarina of time switch 2 bonus de précommande neuf sous blister",
+      "price": "69.00",
+      "currency": "EUR",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11121709087-pierres-ancestrales-zelda-ocarina-of-time-switch-2-bonus-de-precommande-neuf-sous-blister",
+      "components": [
+        {
+          "label": "The Legend of Zelda Ocarina of Time Pre-order Bonus",
+          "type": "accessory",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda Ocarina of Time Pre-order Bonus",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 69,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 69,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0145
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 69,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "fd36ea3c6fa7cb609b2314b84adb821fcc102ec793e7cf26e9f59af630cbb3b2"
+    }
+  ]
 }

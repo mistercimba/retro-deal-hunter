@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T09:22:28.889Z
+Generated: 2026-12-07T10:23:04.946Z
 Detail provider: direct-browser
-New candidates received: 59
+New candidates received: 126
 Carried from previous queue: 299
-Review queue considered: 358
-Uncached candidates before retention: 358
+Review queue considered: 425
+Uncached candidates before retention: 425
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 58 (0 stale + 58 over capacity)
+Evicted by queue retention: 125 (0 stale + 125 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita | 45.00 EUR | — | NES confirmed | Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita - COMPLETO, TESTATO, PAL A ITA, ORIGINALE | — | [Open on Vinted](https://www.vinted.pt/items/11108625639-top-gun-second-mission-nintendo-mario-zelda-nes-pal-a-ita) |
+| Zelda NES | The Legend of Zelda Nintendo NES | 50.00 EUR | — | NES confirmed | The Legend of Zelda Nintendo NES - Cartouche + Fourreau Nintendo | — | [Open on Vinted](https://www.vinted.pt/items/10857057544-the-legend-of-zelda-nintendo-nes) |
 
 ## Deferred
 
 - Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda super nes + street fighter super nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -161,6 +160,7 @@ Terminal detail failures evicted: 0
 - The legend of zelda 2 Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES Pal ita — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo nes entertainment system the adventure of link Zelda en boite — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo NES - Zelda II: The Adventure of Link (Cartouche Dorée + Fourreau) - PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo Nes -The Legend of Zelda PAL Fr — remains in bounded persistent queue; detail budget exhausted for this run
 - The leyend of zelda,primera versión de esta saga para la Nintendo nes(precio a convenir) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -297,12 +297,14 @@ Terminal detail failures evicted: 0
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +325,3 @@ Terminal detail failures evicted: 0
 - Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Pas de Locker. Jeu Metal gear solid pour console gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot van 13 Nintendo GameCube spellen — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Game cube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Game Cube et Jeu Dragon Ball. — remains in bounded persistent queue; detail budget exhausted for this run
