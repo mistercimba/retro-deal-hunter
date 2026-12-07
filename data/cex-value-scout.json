@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T01:48:54.725Z",
+    "generatedAt": "2026-12-07T02:58:33.559Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
-    "cexPagesFetched": 374,
+    "cexPagesFetched": 376,
     "cexExpectedHits": 16611,
     "cexFetchedHits": 16611,
     "cexUniqueHits": 16611,
     "cexDuplicateHits": 0,
-    "cexTotalRequests": 374,
-    "cexPartitionRequests": 252,
+    "cexTotalRequests": 376,
+    "cexPartitionRequests": 254,
     "cexPartitionCount": 27,
     "cexPartitionedCategoryCount": 8,
     "cexMaxPartitionDepth": 3,
@@ -48,9 +48,9 @@
         "uniqueHits": 1690,
         "duplicateHits": 0,
         "firstPageHits": 100,
-        "pagesFetched": 38,
-        "totalRequests": 38,
-        "partitionRequests": 28,
+        "pagesFetched": 39,
+        "totalRequests": 39,
+        "partitionRequests": 29,
         "partitionCount": 3,
         "maxPartitionDepth": 2,
         "partitionStrategy": "numeric-range:sellPrice",
@@ -86,13 +86,13 @@
         "uniqueHits": 1600,
         "duplicateHits": 0,
         "firstPageHits": 100,
-        "pagesFetched": 37,
-        "totalRequests": 37,
-        "partitionRequests": 27,
+        "pagesFetched": 38,
+        "totalRequests": 38,
+        "partitionRequests": 28,
         "partitionCount": 3,
         "maxPartitionDepth": 2,
         "partitionStrategy": "numeric-range:sellPrice",
-        "observedNbHitsMin": 182,
+        "observedNbHitsMin": 203,
         "observedNbHitsMax": 1600,
         "complete": true,
         "incompleteReason": null
@@ -346,39 +346,75 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-07T01:48:54.725Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-07T02:58:33.559Z",
     "cexLocalCatalogGameCount": 16530,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-06T21:48:53.349Z",
+      "previousGeneratedAt": "2026-12-07T01:48:54.725Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 3,
+      "removedOnlineCount": 0,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 12,
-      "changedProductCount": 12,
+      "availabilityChangedCount": 52,
+      "changedProductCount": 52,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [
-        "DS|45496740481",
-        "PS2|5030917061097",
-        "PS2|5060125481943"
-      ],
+      "removedOnlineKeys": [],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
         "DS|45496740481",
-        "PS2|3307210175243",
-        "PS2|4012927023938",
-        "PS2|5026555303019",
-        "PS2|5030917061097",
-        "PS2|5030944047880",
-        "PS2|5032921020275",
-        "PS2|5060125481943",
-        "PS2|711719110453",
-        "Switch|3499550370386",
-        "Switch|5061005352780",
-        "Wii|8154030100390"
+        "DS|5030944092293",
+        "PS1|SPS1G1108AB",
+        "PS1|SPS1G346AB",
+        "PS2|3307210165626",
+        "PS2|3307210250032",
+        "PS2|3348542176447",
+        "PS2|3348542188914",
+        "PS2|3348542220928",
+        "PS2|4005209030441",
+        "PS2|4005209050340",
+        "PS2|4005209095716",
+        "PS2|4005209121439",
+        "PS2|4012927121757",
+        "PS2|5026555300896",
+        "PS2|5026555301022",
+        "PS2|5026555301503",
+        "PS2|5026555301855",
+        "PS2|5026555302364",
+        "PS2|5030917019791",
+        "PS2|5030917026164",
+        "PS2|5030917029257",
+        "PS2|5030917044908",
+        "PS2|5030917049071",
+        "PS2|5030917061929",
+        "PS2|5030917065842",
+        "PS2|5030930037017",
+        "PS2|5030930042875",
+        "PS2|5030930059040",
+        "PS2|5030944024577",
+        "PS2|5030944029435",
+        "PS2|5030944032619",
+        "PS2|5030944058749",
+        "PS2|5037930071799",
+        "PS2|5037930073052",
+        "PS2|5055060920749",
+        "PS2|5055060920954",
+        "PS2|5055060921234",
+        "PS2|5055060922774",
+        "PS2|5055060980019",
+        "PS2|5055060980040",
+        "PS2|5060004764266",
+        "PS2|5060125480434",
+        "PS2|5060138437289",
+        "PS2|5060138440296",
+        "PS2|5603625240445",
+        "PS2|711719671466",
+        "PS2|711719907121",
+        "PS2|8717418057596",
+        "Switch|045496429751",
+        "Wii U|045496333355",
+        "Wii U|5601988244018"
       ]
     },
     "pricechartingLookups": 5259,
@@ -393,7 +429,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.92584,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-07T01:41:01.187Z",
+    "fxFetchedAt": "2026-12-07T02:50:38.233Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -401,7 +437,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 589,
+      "observationCount": 615,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -414,7 +450,7 @@
         "2026-12-06T23:25:01.532Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-06T23:24:44.230Z"
+        "2026-12-07T02:23:58.361Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -436,9 +472,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Barra Shopping",
+        "Barreiro B Planet",
         "Forum Algarve",
-        "Barreiro B Planet"
+        "Barra Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -628,9 +664,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Algarve",
+        "Vila Real Nosso",
         "Torres Vedras Arena Shopping",
-        "Vila Real Nosso"
+        "Forum Algarve"
       ],
       "online": true,
       "inStore": true,
@@ -1205,8 +1241,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Vila Real Nosso",
-        "Aveiro"
+        "Aveiro",
+        "Vila Real Nosso"
       ],
       "online": true,
       "inStore": true,
@@ -1398,9 +1434,9 @@
       ],
       "stores": [
         "Braga Parque",
+        "Forum Viseu",
         "Torres Vedras Arena Shopping",
-        "Glicínias Plaza",
-        "Forum Viseu"
+        "Glicínias Plaza"
       ],
       "online": true,
       "inStore": true,
@@ -1464,10 +1500,10 @@
         "Disponível online"
       ],
       "stores": [
+        "Ubbo",
         "Glicínias Plaza",
         "Aqua Portimao Shopping Centre",
-        "Forum Castelo Branco",
-        "Ubbo"
+        "Forum Castelo Branco"
       ],
       "online": true,
       "inStore": true,
@@ -1531,10 +1567,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Serra Shopping",
+        "Olhao Algarve Outlet",
         "Ubbo",
-        "Olhao Algarve Outlet"
+        "Serra Shopping",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -1726,8 +1762,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Barra Shopping",
-        "Braga Parque"
+        "Braga Parque",
+        "Barra Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -1917,10 +1953,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Algarve",
+        "Guimaraes Shopping",
         "Oeiras Parque",
-        "Avenida Sao Joao Da Madeira",
-        "Guimaraes Shopping"
+        "Forum Algarve",
+        "Avenida Sao Joao Da Madeira"
       ],
       "online": true,
       "inStore": true,
@@ -2050,9 +2086,9 @@
       ],
       "stores": [
         "Avenida Sao Joao Da Madeira",
-        "Ubbo",
+        "Lisboa Almirante",
         "Estacao Viana",
-        "Lisboa Almirante"
+        "Ubbo"
       ],
       "online": true,
       "inStore": true,
@@ -2244,8 +2280,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Forum Montijo"
+        "Forum Montijo",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -2563,8 +2599,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Algarve",
-        "Ubbo"
+        "Ubbo",
+        "Forum Algarve"
       ],
       "online": true,
       "inStore": true,
@@ -2627,8 +2663,7 @@
         "Disponível online"
       ],
       "stores": [
-        "Glicínias Plaza",
-        "Torres Vedras Arena Shopping"
+        "Glicínias Plaza"
       ],
       "online": true,
       "inStore": true,
@@ -2757,8 +2792,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Centro Vasco Da Gama",
-        "Aveiro"
+        "Aveiro",
+        "Centro Vasco Da Gama"
       ],
       "online": true,
       "inStore": true,
@@ -3205,8 +3240,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Ubbo",
-        "Vila Nova de Gaia Republica"
+        "Vila Nova de Gaia Republica",
+        "Ubbo"
       ],
       "online": true,
       "inStore": true,
@@ -3399,9 +3434,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Rio Sul Shopping",
         "Vila Real Nosso",
-        "Braga Avenida Central"
+        "Braga Avenida Central",
+        "Rio Sul Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -3593,14 +3628,14 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
-        "Oeiras Parque",
-        "Braga Parque",
-        "Avenida Sao Joao Da Madeira",
+        "Olhao Algarve Outlet",
         "Rio Sul Shopping",
         "Forum Montijo",
+        "Alegro Sintra",
         "Vila Nova de Gaia Republica",
-        "Olhao Algarve Outlet"
+        "Avenida Sao Joao Da Madeira",
+        "Braga Parque",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -3664,8 +3699,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Centro Vasco Da Gama",
-        "Porto Santa Catarina"
+        "Porto Santa Catarina",
+        "Centro Vasco Da Gama"
       ],
       "online": true,
       "inStore": true,
@@ -3793,10 +3828,10 @@
         "Disponível online"
       ],
       "stores": [
+        "Porto Santa Catarina",
         "Braga Parque",
         "La Vie Funchal",
-        "Vila Real Nosso",
-        "Porto Santa Catarina"
+        "Vila Real Nosso"
       ],
       "online": true,
       "inStore": true,
@@ -3924,8 +3959,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Centro Vasco Da Gama",
         "Guimaraes Shopping",
+        "Centro Vasco Da Gama",
         "Porto Alameda"
       ],
       "online": true,
@@ -4310,10 +4345,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Algarve",
-        "Serra Shopping",
+        "Olhao Algarve Outlet",
         "Lisboa Chiado",
-        "Olhao Algarve Outlet"
+        "Serra Shopping",
+        "Forum Algarve"
       ],
       "online": true,
       "inStore": true,
@@ -4575,9 +4610,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Leiria Shopping",
+        "Almada Forum",
         "Rio Sul Shopping",
-        "Almada Forum"
+        "Leiria Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -4705,9 +4740,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Castelo Branco",
+        "Porto Santa Catarina",
         "Ubbo",
-        "Porto Santa Catarina"
+        "Forum Castelo Branco"
       ],
       "online": true,
       "inStore": true,
@@ -4773,8 +4808,8 @@
       "stores": [
         "Parque Nascente",
         "Guimaraes Shopping",
-        "Alegro Sintra",
-        "Vila Real Nosso"
+        "Vila Real Nosso",
+        "Alegro Sintra"
       ],
       "online": true,
       "inStore": true,
@@ -4840,19 +4875,19 @@
       ],
       "stores": [
         "Leiria Shopping",
-        "Vila Real Nosso",
+        "Madeira Shopping",
         "Porto Alameda",
         "LA Vie Guarda",
-        "Alegro Sintra",
-        "Forum Montijo",
-        "Forum Viseu",
-        "La Vie Funchal",
-        "Lisboa Chiado",
-        "Madeira Shopping",
+        "Barra Shopping",
         "Aqua Portimao Shopping Centre",
+        "Lisboa Chiado",
+        "La Vie Funchal",
         "Forum Coimbra",
         "Centro Vasco Da Gama",
-        "Barra Shopping"
+        "Vila Real Nosso",
+        "Alegro Sintra",
+        "Forum Montijo",
+        "Forum Viseu"
       ],
       "online": true,
       "inStore": true,
@@ -4917,10 +4952,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Loures Shopping",
         "Almada Forum",
-        "LA Vie Guarda"
+        "LA Vie Guarda",
+        "Loures Shopping",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -5560,12 +5595,12 @@
         "Disponível online"
       ],
       "stores": [
-        "Almada Forum",
-        "Telheiras",
-        "Estacao Viana",
         "Forum Coimbra",
+        "Telheiras",
         "Torres Vedras Arena Shopping",
-        "Avenida Sao Joao Da Madeira"
+        "Avenida Sao Joao Da Madeira",
+        "Almada Forum",
+        "Estacao Viana"
       ],
       "online": true,
       "inStore": true,
@@ -5693,8 +5728,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Algarve",
-        "Forum Viseu"
+        "Forum Viseu",
+        "Forum Algarve"
       ],
       "online": true,
       "inStore": true,
@@ -5888,9 +5923,9 @@
       ],
       "stores": [
         "Coimbra",
-        "Forum Montijo",
+        "Oeiras Parque",
         "Torres Vedras Arena Shopping",
-        "Oeiras Parque"
+        "Forum Montijo"
       ],
       "online": true,
       "inStore": true,
@@ -5954,9 +5989,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Rio Sul Shopping",
+        "Vila Nova de Gaia Republica",
         "Porto Alameda",
-        "Vila Nova de Gaia Republica"
+        "Rio Sul Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -6340,8 +6375,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Braga Parque",
-        "Avenida Sao Joao Da Madeira"
+        "Avenida Sao Joao Da Madeira",
+        "Braga Parque"
       ],
       "online": true,
       "inStore": true,
@@ -6598,14 +6633,14 @@
         "Disponível online"
       ],
       "stores": [
-        "Guimaraes Shopping",
+        "Forum Castelo Branco",
+        "Avenida Sao Joao Da Madeira",
+        "La Vie Funchal",
         "Vila Nova de Gaia Republica",
         "Coimbra",
         "Vila Real Nosso",
-        "Ubbo",
-        "La Vie Funchal",
-        "Avenida Sao Joao Da Madeira",
-        "Forum Castelo Branco"
+        "Guimaraes Shopping",
+        "Ubbo"
       ],
       "online": true,
       "inStore": true,
@@ -6669,9 +6704,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Centro Vasco Da Gama",
+        "Estacao Viana",
         "Braga Parque",
-        "Estacao Viana"
+        "Centro Vasco Da Gama"
       ],
       "online": true,
       "inStore": true,
@@ -7055,11 +7090,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "3563650077503",
-      "boxName": "Master Rallye",
-      "platform": "PS2"
-    },
-    {
       "boxId": "711719616757",
       "boxName": "Singstar (Sem Microfones)",
       "platform": "PS2"
@@ -7160,56 +7190,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5060048318555M",
-      "boxName": "Monster Trux Arena Special Ed.",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "8717249597568",
-      "boxName": "Downhil Slalon (3)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "4005209083959",
-      "boxName": "Balburdia Na Quinta",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5603625188839",
-      "boxName": "Escola de Sustos do Casper",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "3307210321862",
-      "boxName": "Horsez - Ranch Rescue",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "8717249597315",
-      "boxName": "G-Force (Phoenix)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5036675001405",
-      "boxName": "Centre Court HardHitter 2",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "3307210181831",
-      "boxName": "Disney Move (without eyetoy)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "790561525523",
-      "boxName": "Major League Baseball 2003",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "503091707PS2GS",
-      "boxName": "DJ Hero (So Jogo)",
-      "platform": "PS2"
-    },
-    {
       "boxId": "711719174554",
       "boxName": "Singstar: Take That (Sem Microfones)",
       "platform": "PS2"
@@ -7237,6 +7217,11 @@
     {
       "boxId": "5017783014419",
       "boxName": "Mashed (12)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "3307210248916",
+      "boxName": "Top Trumps: Dogs & Dinosaurs",
       "platform": "PS2"
     },
     {
@@ -7272,6 +7257,11 @@
     {
       "boxId": "711719681045",
       "boxName": "DJ - Decks and FX - House Edition",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5603625228641",
+      "boxName": "Jumper",
       "platform": "PS2"
     },
     {
@@ -7325,28 +7315,18 @@
       "platform": "PS2"
     },
     {
-      "boxId": "3348542180710",
-      "boxName": "Barbie Horse Adventures",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719619949",
-      "boxName": "Isto E Futebol 2004",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5030930057244",
-      "boxName": "Tiger Woods PGA Tour 08",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5021290027787",
-      "boxName": "Who Wants To Be A Millionaire? Party Ed.",
-      "platform": "PS2"
-    },
-    {
       "boxId": "8717418185299",
       "boxName": "Disney Sing It: High School Musical 3 (Sem Microfones)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "8717249597568",
+      "boxName": "Downhil Slalon (3)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "8717249597315",
+      "boxName": "G-Force (Phoenix)",
       "platform": "PS2"
     },
     {
@@ -7362,6 +7342,11 @@
     {
       "boxId": "5026555305822",
       "boxName": "NHL 2k07",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "4005209083959",
+      "boxName": "Balburdia Na Quinta",
       "platform": "PS2"
     },
     {
@@ -7385,8 +7370,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "3307210248916",
-      "boxName": "Top Trumps: Dogs & Dinosaurs",
+      "boxId": "3348542180710",
+      "boxName": "Barbie Horse Adventures",
       "platform": "PS2"
     },
     {
@@ -7440,6 +7425,16 @@
       "platform": "PS2"
     },
     {
+      "boxId": "790561525523",
+      "boxName": "Major League Baseball 2003",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719619949",
+      "boxName": "Isto E Futebol 2004",
+      "platform": "PS2"
+    },
+    {
       "boxId": "711719613855",
       "boxName": "DJ Decks & FX Live Session",
       "platform": "PS2"
@@ -7470,8 +7465,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5603625228641",
-      "boxName": "Jumper",
+      "boxId": "5603625188839",
+      "boxName": "Escola de Sustos do Casper",
       "platform": "PS2"
     },
     {
@@ -7487,6 +7482,11 @@
     {
       "boxId": "5060057020432",
       "boxName": "Play it Chess Challeneger",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5060048318555M",
+      "boxName": "Monster Trux Arena Special Ed.",
       "platform": "PS2"
     },
     {
@@ -7540,6 +7540,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5036675001405",
+      "boxName": "Centre Court HardHitter 2",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5036675000606",
       "boxName": "Air Ranger Rescue",
       "platform": "PS2"
@@ -7565,6 +7570,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5030930057244",
+      "boxName": "Tiger Woods PGA Tour 08",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5030930051228",
       "boxName": "Tiger Woods PGA Tour 07",
       "platform": "PS2"
@@ -7580,6 +7590,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "503091707PS2GS",
+      "boxName": "DJ Hero (So Jogo)",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5030917053344",
       "boxName": "Battle For The Pacific",
       "platform": "PS2"
@@ -7592,6 +7607,11 @@
     {
       "boxId": "5024866323009",
       "boxName": "Pop Idol Official Game",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5021290027787",
+      "boxName": "Who Wants To Be A Millionaire? Party Ed.",
       "platform": "PS2"
     },
     {
@@ -7630,6 +7650,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "3563650077503",
+      "boxName": "Master Rallye",
+      "platform": "PS2"
+    },
+    {
       "boxId": "3563650068419",
       "boxName": "Roland Garros French Open 2002",
       "platform": "PS2"
@@ -7640,6 +7665,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "3307210321862",
+      "boxName": "Horsez - Ranch Rescue",
+      "platform": "PS2"
+    },
+    {
       "boxId": "3307210262905",
       "boxName": "Les Experts: Crime Scene Investigation",
       "platform": "PS2"
@@ -7647,6 +7677,11 @@
     {
       "boxId": "3307210188489",
       "boxName": "Winnie the Pooh's Rumbly Tumbly Adventur",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "3307210181831",
+      "boxName": "Disney Move (without eyetoy)",
       "platform": "PS2"
     },
     {
@@ -7795,21 +7830,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "8717249597834",
-      "boxName": "Robin Hood - The Siege 2",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5026555302296",
-      "boxName": "UFC - Sudden Impact (16)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5026555300254",
-      "boxName": "4x4 Evolution",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5743211850402",
       "boxName": "Strawberry Shortcake: The Sweet Dreams",
       "platform": "PS2"
@@ -7855,6 +7875,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5026555301497",
+      "boxName": "Celebrity Deathmatch (16)",
+      "platform": "PS2"
+    },
+    {
       "boxId": "4005209103190",
       "boxName": "MX VS ATV Extreme Limite",
       "platform": "PS2"
@@ -7882,11 +7907,6 @@
     {
       "boxId": "3307210192967",
       "boxName": "Tom Clancy Rainbow Six Lockdown",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5036675004673",
-      "boxName": "Project Minerva Professional",
       "platform": "PS2"
     },
     {
@@ -7927,6 +7947,11 @@
     {
       "boxId": "8717249599340",
       "boxName": "Word Wrestling Championship",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "8717249597834",
+      "boxName": "Robin Hood - The Siege 2",
       "platform": "PS2"
     },
     {
@@ -8000,6 +8025,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5036675004673",
+      "boxName": "Project Minerva Professional",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5030930051068",
       "boxName": "Madden 07",
       "platform": "PS2"
@@ -8030,8 +8060,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5026555301497",
-      "boxName": "Celebrity Deathmatch (16)",
+      "boxId": "5026555302296",
+      "boxName": "UFC - Sudden Impact (16)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5026555300254",
+      "boxName": "4x4 Evolution",
       "platform": "PS2"
     },
     {
@@ -8155,31 +8190,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "711719321323",
-      "boxName": "Ecco The Dolphin",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719124146",
-      "boxName": "Singstar: Queen (Sem Microfones)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719918455",
-      "boxName": "Buzz! Pop Quiz (Sem Campainhas)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719117957",
-      "boxName": "Ghostbuster The Video Game",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719601043",
-      "boxName": "Arc - Twilight Of The Spirits",
-      "platform": "PS2"
-    },
-    {
       "boxId": "711719736554",
       "boxName": "Singstar: Hottest Hits (Sem Microfones)",
       "platform": "PS2"
@@ -8197,6 +8207,11 @@
     {
       "boxId": "711719620198",
       "boxName": "Singstar: Rock Ballads (Sem Microfones)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719416357",
+      "boxName": "Singstar: R&B (Sem Microfones)",
       "platform": "PS2"
     },
     {
@@ -8235,8 +8250,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030917019623",
-      "boxName": "Return to Castle Wolfenstein",
+      "boxId": "711719321323",
+      "boxName": "Ecco The Dolphin",
       "platform": "PS2"
     },
     {
@@ -8265,13 +8280,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "71171975965S",
-      "boxName": "Eye Toy Play Hero (Con La Espada)",
+      "boxId": "711719124146",
+      "boxName": "Singstar: Queen (Sem Microfones)",
       "platform": "PS2"
     },
     {
-      "boxId": "711719416357",
-      "boxName": "Singstar: R&B (Sem Microfones)",
+      "boxId": "71171975965S",
+      "boxName": "Eye Toy Play Hero (Con La Espada)",
       "platform": "PS2"
     },
     {
@@ -8305,6 +8320,21 @@
       "platform": "PS2"
     },
     {
+      "boxId": "711719918455",
+      "boxName": "Buzz! Pop Quiz (Sem Campainhas)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719601043",
+      "boxName": "Arc - Twilight Of The Spirits",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719117957",
+      "boxName": "Ghostbuster The Video Game",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5603625249929",
       "boxName": "MTV Pimp My Ride: Street Racing",
       "platform": "PS2"
@@ -8332,6 +8362,11 @@
     {
       "boxId": "5030934031714",
       "boxName": "Island Xtreme Stunts",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030917019623",
+      "boxName": "Return to Castle Wolfenstein",
       "platform": "PS2"
     },
     {
@@ -8445,16 +8480,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "8430613000876",
-      "boxName": "Torrente The Protector 3",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5060048310016",
-      "boxName": "Armored Core: Another Age",
-      "platform": "PS2"
-    },
-    {
       "boxId": "711719157151",
       "boxName": "Jak and Daxter - A Fronteira Perdida",
       "platform": "PS2"
@@ -8500,6 +8525,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "3348542145191",
+      "boxName": "Half Life (15)",
+      "platform": "PS2"
+    },
+    {
       "boxId": "4012927023570",
       "boxName": "Yu-Gi-Oh - The Duellists Of The Roses",
       "platform": "PS2"
@@ -8525,28 +8555,18 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030930040260",
-      "boxName": "Timesplitters 3 Future Perfect",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5060004766840",
-      "boxName": "Outrun 2006- Coast to Coast",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5060050940829",
       "boxName": "SVC Chaos: SNK vs. Capcom",
       "platform": "PS2"
     },
     {
-      "boxId": "3348542196957",
-      "boxName": "Red Ninja End of Honour (18)",
+      "boxId": "5030930040260",
+      "boxName": "Timesplitters 3 Future Perfect",
       "platform": "PS2"
     },
     {
-      "boxId": "3348542145191",
-      "boxName": "Half Life (15)",
+      "boxId": "3348542196957",
+      "boxName": "Red Ninja End of Honour (18)",
       "platform": "PS2"
     },
     {
@@ -8562,6 +8582,11 @@
     {
       "boxId": "711719296126",
       "boxName": "Klonoa 2: Lunatea's Veil",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5060004766840",
+      "boxName": "Outrun 2006- Coast to Coast",
       "platform": "PS2"
     },
     {
@@ -8590,6 +8615,16 @@
       "platform": "PS2"
     },
     {
+      "boxId": "8430613000876",
+      "boxName": "Torrente The Protector 3",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5060048310016",
+      "boxName": "Armored Core: Another Age",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5030944054086",
       "boxName": "Harry Potter - Pedra Filosofal/Camara Dos Segredos/Prisioneiro... (3 Disc)",
       "platform": "PS2"
@@ -8615,8 +8650,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "083717150039B",
-      "boxName": "Super Probotector, Sem Manual, Caixa",
+      "boxId": "045496830168C",
+      "boxName": "Battle Clash (Scope Game), Sem Caixa",
       "platform": "SNES"
     },
     {
@@ -8625,13 +8660,13 @@
       "platform": "SNES"
     },
     {
-      "boxId": "045496830168C",
-      "boxName": "Battle Clash (Scope Game), Sem Caixa",
+      "boxId": "735009703002C",
+      "boxName": "Double Dragon 5 - The Shadow Falls, Sem Caixa",
       "platform": "SNES"
     },
     {
-      "boxId": "735009703002C",
-      "boxName": "Double Dragon 5 - The Shadow Falls, Sem Caixa",
+      "boxId": "083717150039B",
+      "boxName": "Super Probotector, Sem Manual, Caixa",
       "platform": "SNES"
     },
     {
@@ -8745,48 +8780,13 @@
       "platform": "Switch"
     },
     {
-      "boxId": "0045496421953",
-      "boxName": "Nintendo Labo Toy-Con 03: Vehicle Kit (Jogo Only)",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3701529519369",
-      "boxName": "Garfield Kart 2 - All You Can Drift",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "5060188673262",
-      "boxName": "Falconeer, The (Sem DLC)",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3760156489858",
-      "boxName": "Horse Tales: Emerald Valley Ranch",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3760156487786",
-      "boxName": "Beyond A Steel Sky",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "4020628764777",
-      "boxName": "Let's Sing 2019 (Sem Microfones)",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "5060528034685",
-      "boxName": "Spirit: La Gran Aventura de Fortu",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3760156489438",
-      "boxName": "Arkanoid: Eternal Battle",
-      "platform": "Switch"
-    },
-    {
       "boxId": "5021290083684",
       "boxName": "Final Fantasy X HD Only (Sem X-2)",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "4020628742164",
+      "boxName": "Lets Sing 2020 (Só Jogo)",
       "platform": "Switch"
     },
     {
@@ -8845,6 +8845,11 @@
       "platform": "Switch"
     },
     {
+      "boxId": "3665962014952",
+      "boxName": "Chef Life: A Restaurant Simulator",
+      "platform": "Switch"
+    },
+    {
       "boxId": "3512899120921",
       "boxName": "Spintires: MudRunner - American Wilds",
       "platform": "Switch"
@@ -8852,16 +8857,6 @@
     {
       "boxId": "2200023647925",
       "boxName": "Borderlands 1 Only (Sem DLC)",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "5060528038638",
-      "boxName": "DC Justice League: Caos Cosmico",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "4020628742164",
-      "boxName": "Lets Sing 2020 (Só Jogo)",
       "platform": "Switch"
     },
     {
@@ -8882,6 +8877,11 @@
     {
       "boxId": "3512899118935",
       "boxName": "Farming Simulator 2017",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "0045496421953",
+      "boxName": "Nintendo Labo Toy-Con 03: Vehicle Kit (Jogo Only)",
       "platform": "Switch"
     },
     {
@@ -8940,6 +8940,11 @@
       "platform": "Switch"
     },
     {
+      "boxId": "5060528038638",
+      "boxName": "DC Justice League: Caos Cosmico",
+      "platform": "Switch"
+    },
+    {
       "boxId": "5060528037273",
       "boxName": "My Little Pony",
       "platform": "Switch"
@@ -8950,6 +8955,11 @@
       "platform": "Switch"
     },
     {
+      "boxId": "5060528034685",
+      "boxName": "Spirit: La Gran Aventura de Fortu",
+      "platform": "Switch"
+    },
+    {
       "boxId": "5060264375585",
       "boxName": "Bounty Battle: The Ultimate Indie Brawler",
       "platform": "Switch"
@@ -8957,6 +8967,11 @@
     {
       "boxId": "5060201659235",
       "boxName": "Guilty Gear 20th Anniversary Edition",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "5060188673262",
+      "boxName": "Falconeer, The (Sem DLC)",
       "platform": "Switch"
     },
     {
@@ -9025,6 +9040,11 @@
       "platform": "Switch"
     },
     {
+      "boxId": "4020628764777",
+      "boxName": "Let's Sing 2019 (Sem Microfones)",
+      "platform": "Switch"
+    },
+    {
       "boxId": "4020628717131",
       "boxName": "Lets Sing 2021 (Só Jogo)",
       "platform": "Switch"
@@ -9045,6 +9065,21 @@
       "platform": "Switch"
     },
     {
+      "boxId": "3760156489858",
+      "boxName": "Horse Tales: Emerald Valley Ranch",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "3760156489438",
+      "boxName": "Arkanoid: Eternal Battle",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "3760156487786",
+      "boxName": "Beyond A Steel Sky",
+      "platform": "Switch"
+    },
+    {
       "boxId": "3760156485065",
       "boxName": "New 'n' Tasty! Oddworld: Abe's Odyssey",
       "platform": "Switch"
@@ -9052,6 +9087,11 @@
     {
       "boxId": "3760156484792",
       "boxName": "Oddworld: Stranger's Wrath",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "3701529519369",
+      "boxName": "Garfield Kart 2 - All You Can Drift",
       "platform": "Switch"
     },
     {
@@ -9092,11 +9132,6 @@
     {
       "boxId": "3665962027310",
       "boxName": "Ravenswatch",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3665962014952",
-      "boxName": "Chef Life: A Restaurant Simulator",
       "platform": "Switch"
     },
     {
@@ -9160,11 +9195,6 @@
       "platform": "Switch"
     },
     {
-      "boxId": "3701529518379",
-      "boxName": "My Universe: 2 In 1 Style Pack",
-      "platform": "Switch"
-    },
-    {
       "boxId": "5051892213592",
       "boxName": "Rocket League",
       "platform": "Switch"
@@ -9197,16 +9227,6 @@
     {
       "boxId": "3665962020342",
       "boxName": "TT Isle Of Man 3: Ride On The Edge",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "4012927087121",
-      "boxName": "Metal Gear Solid: Master Collection Vol. 2",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3665962021073",
-      "boxName": "Tiebreak: Official Game Of The ATP and WTA - Ace Edition (Sem DLC)",
       "platform": "Switch"
     },
     {
@@ -9247,11 +9267,6 @@
     {
       "boxId": "3391892031492",
       "boxName": "One Piece Odyssey",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "810100863449",
-      "boxName": "Legend of Legacy HD Remastered, The",
       "platform": "Switch"
     },
     {
@@ -9365,11 +9380,6 @@
       "platform": "Switch"
     },
     {
-      "boxId": "5056635622891",
-      "boxName": "Rayman: 30th Anniversary",
-      "platform": "Switch"
-    },
-    {
       "boxId": "810023038047",
       "boxName": "Legend of Heroes, The: Trails from Zero",
       "platform": "Switch"
@@ -9412,6 +9422,31 @@
     {
       "boxId": "9120080076090",
       "boxName": "MX vs ATV: All Out",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "8436016711234",
+      "boxName": "Yuppie Psycho",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "810100863968",
+      "boxName": "Ys X: Nordics (Sem DLC)",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "810100863449",
+      "boxName": "Legend of Legacy HD Remastered, The",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "810100862312",
+      "boxName": "Disgaea 7: Vows of the Virtueless (Sem DLC)",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "810023038917",
+      "boxName": "Yurukill: The Calumniation Games",
       "platform": "Switch"
     }
   ],
@@ -9559,9 +9594,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Algarve",
+        "Vila Real Nosso",
         "Torres Vedras Arena Shopping",
-        "Vila Real Nosso"
+        "Forum Algarve"
       ],
       "online": true,
       "inStore": true,
@@ -9750,8 +9785,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Vila Real Nosso",
-        "Aveiro"
+        "Aveiro",
+        "Vila Real Nosso"
       ],
       "online": true,
       "inStore": true,
@@ -9878,10 +9913,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Serra Shopping",
+        "Olhao Algarve Outlet",
         "Ubbo",
-        "Olhao Algarve Outlet"
+        "Serra Shopping",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -9944,8 +9979,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Barra Shopping",
-        "Braga Parque"
+        "Braga Parque",
+        "Barra Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -10261,8 +10296,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Algarve",
-        "Ubbo"
+        "Ubbo",
+        "Forum Algarve"
       ],
       "online": true,
       "inStore": true,
@@ -10704,10 +10739,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Algarve",
-        "Serra Shopping",
+        "Olhao Algarve Outlet",
         "Lisboa Chiado",
-        "Olhao Algarve Outlet"
+        "Serra Shopping",
+        "Forum Algarve"
       ],
       "online": true,
       "inStore": true,
@@ -11087,9 +11122,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Centro Vasco Da Gama",
+        "Barreiro B Planet",
         "Braga Parque",
-        "Barreiro B Planet"
+        "Centro Vasco Da Gama"
       ],
       "online": true,
       "inStore": true,
@@ -11152,21 +11187,21 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Castelo Branco",
-        "Vila Real Nosso",
-        "Forum Madeira",
-        "Braga Parque",
-        "Serra Shopping",
         "Glicínias Plaza",
-        "Telheiras",
-        "Forum Algarve",
-        "Centro Vasco Da Gama",
-        "Oeiras Parque",
+        "Serra Shopping",
+        "Braga Parque",
+        "Forum Castelo Branco",
+        "Forum Madeira",
         "Rio Sul Shopping",
         "Barreiro B Planet",
         "Ubbo",
         "Estacao Viana",
-        "Coimbra"
+        "Vila Real Nosso",
+        "Coimbra",
+        "Centro Vasco Da Gama",
+        "Forum Algarve",
+        "Oeiras Parque",
+        "Telheiras"
       ],
       "online": true,
       "inStore": true,
@@ -11296,9 +11331,9 @@
         "Avenida Sao Joao Da Madeira",
         "Guimaraes Shopping",
         "Estacao Viana",
+        "Vila Nova de Gaia Republica",
         "Vila Real Nosso",
-        "Aveiro",
-        "Vila Nova de Gaia Republica"
+        "Aveiro"
       ],
       "online": true,
       "inStore": true,
@@ -11493,10 +11528,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Forum Castelo Branco",
+        "Olhao Algarve Outlet",
         "Forum Viseu",
-        "Olhao Algarve Outlet"
+        "Forum Castelo Branco",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -11812,9 +11847,9 @@
       ],
       "stores": [
         "Madeira Shopping",
-        "Forum Viseu",
         "Ubbo",
-        "Torres Vedras Arena Shopping"
+        "Torres Vedras Arena Shopping",
+        "Forum Viseu"
       ],
       "online": true,
       "inStore": true,
@@ -11941,8 +11976,8 @@
       ],
       "stores": [
         "Forum Coimbra",
-        "Forum Madeira",
-        "La Vie Funchal"
+        "La Vie Funchal",
+        "Forum Madeira"
       ],
       "online": true,
       "inStore": true,
@@ -12005,7 +12040,7 @@
         "Disponível online"
       ],
       "stores": [
-        "Porto Alameda",
+        "Guimaraes Shopping",
         "Forum Algarve",
         "Serra Shopping",
         "Maia Shopping",
@@ -12013,9 +12048,9 @@
         "Loures Shopping",
         "Avenida Sao Joao Da Madeira",
         "Barreiro B Planet",
-        "Lisboa Chiado",
-        "Guimaraes Shopping",
-        "Alegro Sintra"
+        "Porto Alameda",
+        "Alegro Sintra",
+        "Lisboa Chiado"
       ],
       "online": true,
       "inStore": true,
@@ -12204,10 +12239,10 @@
         "Disponível online"
       ],
       "stores": [
+        "Aqua Portimao Shopping Centre",
         "Porto Santa Catarina",
         "Guimaraes Shopping",
         "Avenida Sao Joao Da Madeira",
-        "Aqua Portimao Shopping Centre",
         "Glicínias Plaza"
       ],
       "online": true,
@@ -12271,22 +12306,22 @@
         "Disponível online"
       ],
       "stores": [
-        "Barra Shopping",
-        "Forum Viseu",
-        "Centro Vasco Da Gama",
         "Forum Algarve",
-        "Telheiras",
-        "Torres Vedras Arena Shopping",
-        "Braga Parque",
-        "Madeira Shopping",
-        "Forum Castelo Branco",
         "Loures Shopping",
+        "Forum Castelo Branco",
         "Avenida Sao Joao Da Madeira",
         "La Vie Funchal",
         "Ubbo",
+        "Forum Viseu",
         "Guimaraes Shopping",
         "Alegro Sintra",
-        "Porto Santa Catarina"
+        "Porto Santa Catarina",
+        "Centro Vasco Da Gama",
+        "Barra Shopping",
+        "Telheiras",
+        "Madeira Shopping",
+        "Braga Parque",
+        "Torres Vedras Arena Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -12413,9 +12448,9 @@
       ],
       "stores": [
         "Barra Shopping",
+        "Vila Real Nosso",
         "Lisboa Chiado",
-        "Olhao Algarve Outlet",
-        "Vila Real Nosso"
+        "Olhao Algarve Outlet"
       ],
       "online": true,
       "inStore": true,
@@ -12478,8 +12513,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Coimbra",
         "Braga Parque",
+        "Forum Coimbra",
         "Loures Shopping"
       ],
       "online": true,
@@ -12543,10 +12578,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Coimbra",
         "Torres Vedras Arena Shopping",
-        "Forum Viseu",
-        "Alegro Sintra"
+        "Forum Coimbra",
+        "Alegro Sintra",
+        "Forum Viseu"
       ],
       "online": true,
       "inStore": true,
@@ -13123,9 +13158,9 @@
       ],
       "stores": [
         "Braga Parque",
+        "Forum Viseu",
         "Torres Vedras Arena Shopping",
-        "Glicínias Plaza",
-        "Forum Viseu"
+        "Glicínias Plaza"
       ],
       "online": true,
       "inStore": true,
@@ -13189,10 +13224,10 @@
         "Disponível online"
       ],
       "stores": [
+        "Ubbo",
         "Glicínias Plaza",
         "Aqua Portimao Shopping Centre",
-        "Forum Castelo Branco",
-        "Ubbo"
+        "Forum Castelo Branco"
       ],
       "online": true,
       "inStore": true,
@@ -13449,10 +13484,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Algarve",
+        "Guimaraes Shopping",
         "Oeiras Parque",
-        "Avenida Sao Joao Da Madeira",
-        "Guimaraes Shopping"
+        "Forum Algarve",
+        "Avenida Sao Joao Da Madeira"
       ],
       "online": true,
       "inStore": true,
@@ -13518,9 +13553,9 @@
       ],
       "stores": [
         "Avenida Sao Joao Da Madeira",
-        "Ubbo",
+        "Lisboa Almirante",
         "Estacao Viana",
-        "Lisboa Almirante"
+        "Ubbo"
       ],
       "online": true,
       "inStore": true,
@@ -13712,8 +13747,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Forum Montijo"
+        "Forum Montijo",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -13905,8 +13940,7 @@
         "Disponível online"
       ],
       "stores": [
-        "Glicínias Plaza",
-        "Torres Vedras Arena Shopping"
+        "Glicínias Plaza"
       ],
       "online": true,
       "inStore": true,
@@ -13970,8 +14004,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Centro Vasco Da Gama",
-        "Aveiro"
+        "Aveiro",
+        "Centro Vasco Da Gama"
       ],
       "online": true,
       "inStore": true,
@@ -14099,8 +14133,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Ubbo",
-        "Vila Nova de Gaia Republica"
+        "Vila Nova de Gaia Republica",
+        "Ubbo"
       ],
       "online": true,
       "inStore": true,
@@ -14293,9 +14327,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Rio Sul Shopping",
         "Vila Real Nosso",
-        "Braga Avenida Central"
+        "Braga Avenida Central",
+        "Rio Sul Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -14424,14 +14458,14 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
-        "Oeiras Parque",
-        "Braga Parque",
-        "Avenida Sao Joao Da Madeira",
+        "Olhao Algarve Outlet",
         "Rio Sul Shopping",
         "Forum Montijo",
+        "Alegro Sintra",
         "Vila Nova de Gaia Republica",
-        "Olhao Algarve Outlet"
+        "Avenida Sao Joao Da Madeira",
+        "Braga Parque",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -14495,8 +14529,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Centro Vasco Da Gama",
-        "Porto Santa Catarina"
+        "Porto Santa Catarina",
+        "Centro Vasco Da Gama"
       ],
       "online": true,
       "inStore": true,
@@ -14624,10 +14658,10 @@
         "Disponível online"
       ],
       "stores": [
+        "Porto Santa Catarina",
         "Braga Parque",
         "La Vie Funchal",
-        "Vila Real Nosso",
-        "Porto Santa Catarina"
+        "Vila Real Nosso"
       ],
       "online": true,
       "inStore": true,
@@ -14755,8 +14789,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Centro Vasco Da Gama",
         "Guimaraes Shopping",
+        "Centro Vasco Da Gama",
         "Porto Alameda"
       ],
       "online": true,
@@ -15149,9 +15183,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Leiria Shopping",
+        "Almada Forum",
         "Rio Sul Shopping",
-        "Almada Forum"
+        "Leiria Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -15279,9 +15313,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Castelo Branco",
+        "Porto Santa Catarina",
         "Ubbo",
-        "Porto Santa Catarina"
+        "Forum Castelo Branco"
       ],
       "online": true,
       "inStore": true,
@@ -15347,8 +15381,8 @@
       "stores": [
         "Parque Nascente",
         "Guimaraes Shopping",
-        "Alegro Sintra",
-        "Vila Real Nosso"
+        "Vila Real Nosso",
+        "Alegro Sintra"
       ],
       "online": true,
       "inStore": true,
@@ -15414,19 +15448,19 @@
       ],
       "stores": [
         "Leiria Shopping",
-        "Vila Real Nosso",
+        "Madeira Shopping",
         "Porto Alameda",
         "LA Vie Guarda",
-        "Alegro Sintra",
-        "Forum Montijo",
-        "Forum Viseu",
-        "La Vie Funchal",
-        "Lisboa Chiado",
-        "Madeira Shopping",
+        "Barra Shopping",
         "Aqua Portimao Shopping Centre",
+        "Lisboa Chiado",
+        "La Vie Funchal",
         "Forum Coimbra",
         "Centro Vasco Da Gama",
-        "Barra Shopping"
+        "Vila Real Nosso",
+        "Alegro Sintra",
+        "Forum Montijo",
+        "Forum Viseu"
       ],
       "online": true,
       "inStore": true,
@@ -15491,10 +15525,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Loures Shopping",
         "Almada Forum",
-        "LA Vie Guarda"
+        "LA Vie Guarda",
+        "Loures Shopping",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -15878,12 +15912,12 @@
         "Disponível online"
       ],
       "stores": [
-        "Almada Forum",
-        "Telheiras",
-        "Estacao Viana",
         "Forum Coimbra",
+        "Telheiras",
         "Torres Vedras Arena Shopping",
-        "Avenida Sao Joao Da Madeira"
+        "Avenida Sao Joao Da Madeira",
+        "Almada Forum",
+        "Estacao Viana"
       ],
       "online": true,
       "inStore": true,
