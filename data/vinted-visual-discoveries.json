@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T23:36:33.713Z",
-    "sourceReviewGeneratedAt": "2026-12-06T23:35:56.121Z",
-    "sourceCandidatesGeneratedAt": "2026-12-06T23:24:37.781Z",
+    "generatedAt": "2026-12-07T07:24:19.077Z",
+    "sourceReviewGeneratedAt": "2026-12-07T07:23:47.660Z",
+    "sourceCandidatesGeneratedAt": "2026-12-07T07:21:44.016Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 73,
-    "visualInputCount": 74,
+    "freshCandidateInputCount": 144,
+    "visualInputCount": 145,
     "enabled": true,
-    "eligibleCount": 74,
+    "eligibleCount": 145,
     "selectedCount": 6,
-    "cachedReuseCount": 5,
+    "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 68,
-      "bundle": 0,
-      "other": 0
+      "zelda-other": 16,
+      "gamecube": 24,
+      "ps1-ps2": 76,
+      "bundle": 9,
+      "other": 20
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 5,
-      "bundle": 0,
+      "zelda-other": 2,
+      "gamecube": 2,
+      "ps1-ps2": 1,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 63,
-      "bundle": 0,
-      "other": 0
+      "zelda-other": 14,
+      "gamecube": 22,
+      "ps1-ps2": 75,
+      "bundle": 8,
+      "other": 20
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 63,
+    "deferredByBudget": 139,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,7 +57,7 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "fallbackApiRequests": 5,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -75,103 +75,118 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 9,
-    "promotedVisualOnlyReviewCount": 8
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11106866719",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
-      "price": "34.99",
+      "listingId": "9120982127",
+      "title": "Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario",
+      "price": "35.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11106866719-the-legend-of-zelda-collection-gba-7-jeux-en-1",
-      "components": [],
-      "risks": [
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/9120982127-lot-3-manettes-filaires-wired-controller-nintendo-switch-1-et-2-power-a-zelda-pikachu-mario",
+      "components": [
         {
-          "type": "fake-risk",
-          "label": "Unofficial bootleg / reproduction multi-game compilation cartridge",
-          "platform": "GBA",
+          "label": "PowerA Wired Controller - Mario",
+          "type": "accessory",
+          "platform": "Switch",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.98,
           "sourceImageIndex": 1,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1e44de60796e8f478d58b165b7042ce847f10bfa1f27f46a85db5c534a29c110"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11118015094",
-      "title": "PS2 resident evil 4",
-      "price": "15.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11118015094-ps2-resident-evil-4",
-      "components": [
-        {
-          "label": "Resident Evil 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            0
+            1
+          ]
+        },
+        {
+          "label": "PowerA Wired Controller - Pikachu",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "PowerA Wired Controller - Zelda Link",
+          "type": "accessory",
+          "platform": "Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
           ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Resident Evil 4",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "PowerA Wired Controller - Mario",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
+            "confidence": "0.98",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
+            ]
+          },
+          {
+            "title": "PowerA Wired Controller - Pikachu",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "PowerA Wired Controller - Zelda Link",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 35,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 15,
+          "bundleUnitPrice": 11.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.0857
         },
         "evidence": {
           "positive": {
@@ -180,134 +195,91 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 35,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "762a65c4e64487df19ac5f7c2318751118a44d7e3e7893d992d7579d4032841c"
+      "visualInputFingerprint": "058bf63b3c776759840125f30430f5e80327eb51fab9e5f2a9e5ee94d986595c"
     },
     {
       "source": "vinted",
-      "listingId": "11118008033",
-      "title": "PS2 dragon quest",
-      "price": "16.00",
+      "listingId": "11079891377",
+      "title": "Lote juegos ps1.",
+      "price": "35.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11118008033-ps2-dragon-quest",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11079891377-lote-juegos-ps1",
       "components": [
         {
-          "label": "Dragon Quest: L'Odyssée du roi maudit",
+          "label": "Croc: Legend of the Gobbos",
           "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
+          "platform": "PS1",
+          "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Dragon Quest: L'Odyssée du roi maudit",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 16,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 16,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0625
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 16,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "2d9aca3bf268f064f0d4666634453f93d0649c6ed80cd250edece00d89f36311"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11118328389",
-      "title": "PS2 - Pack HDD 500Go - Plug & Play",
-      "price": "60.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11118328389-ps2-pack-hdd-500go-plug-play",
-      "components": [
-        {
-          "label": "External HDD Enclosure",
-          "type": "accessory",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "PlayStation 2 8MB Memory Card",
-          "type": "accessory",
-          "platform": "PS2",
+          "label": "Jinx",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
-          "region": null,
-          "confidence": 0.99,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "USB Cable",
-          "type": "accessory",
-          "platform": null,
+          "label": "Monopoly",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Moto Racer 2",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Qui Veut Gagner Des Millions?",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Scrabble",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -321,8 +293,283 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "External HDD Enclosure",
-            "platform": "PS2",
+            "title": "Croc: Legend of the Gobbos",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Jinx",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Monopoly",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Moto Racer 2",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Qui Veut Gagner Des Millions?",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Scrabble",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 6,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 35,
+        "signals": {
+          "totalUnits": 6,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5.83,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1714
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 35,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "5f4830d0caf26ef51f35fc2b395880efd70de122ce5f0222258bf45ab731f0c8"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11120477310",
+      "title": "Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte",
+      "price": "500.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11120477310-pack-console-nintendo-gamecube-platine-zelda-wind-waker-edition-limitee-complet-carte",
+      "components": [
+        {
+          "label": "Nintendo GameCube The Legend of Zelda The Wind Waker Limited Edition Pack",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Limited Edition",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube The Legend of Zelda The Wind Waker Limited Edition Pack",
+            "platform": "GameCube",
+            "edition": "Limited Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 500,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 500,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.002
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 500,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "4a0c6874961afee0c2a936e2f463f326a2b9730ec1e592ee19a05aec504a9960"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11115638789",
+      "title": "Pack Console Nintendo GameCube Pearl White (Blanche) Super Smash Bros Melee 3 manettes",
+      "price": "110.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11115638789-pack-console-nintendo-gamecube-pearl-white-blanche-super-smash-bros-melee-3-manettes",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller Black",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Third-party GameCube Controller Black",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Third-party GameCube Controller Purple",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console Pearl White",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Pearl White",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Smash Bros. Melee",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller Black",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -335,22 +582,51 @@
             ]
           },
           {
-            "title": "PlayStation 2 8MB Memory Card",
-            "platform": "PS2",
+            "title": "Third-party GameCube Controller Black",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.85",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "USB Cable",
-            "platform": null,
+            "title": "Third-party GameCube Controller Purple",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console Pearl White",
+            "platform": "GameCube",
+            "edition": "Pearl White",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Smash Bros. Melee",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -363,29 +639,29 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 60,
+        "effectiveListingPrice": 110,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 20,
+          "bundleUnitPrice": 22,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
+          "identifiedValueDensity": 0.0455
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
+            "listingWideAskingPrice": 110,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -393,182 +669,26 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "bdc66b151690ea28ac0c8a9bc687889117ef631ac37d165e6e6b5a58e83c4d58"
+      "visualInputFingerprint": "a2cfecb872db4c761afc9b9ed8541fe2ecb94f5d83f8d9476b02b8fd33a7f5ca"
     },
     {
       "source": "vinted",
-      "listingId": "11117289170",
-      "title": "Gran Turismo 4 – PS2 – Édition originale complète avec notice",
-      "price": "2.00",
+      "listingId": "11120203362",
+      "title": "Lot jeux game cube",
+      "price": "140.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11117289170-gran-turismo-4-ps2-edition-originale-complete-avec-notice",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11120203362-lot-jeux-game-cube",
       "components": [
         {
-          "label": "Gran Turismo 4",
+          "label": "Bad Boys II",
           "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Gran Turismo 4",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 2,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6934508a796cc81cdf86ab4b989de39d925d95e49024666c67fba2719fe13fa0"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11117324847",
-      "title": "Red faction 2 PS2",
-      "price": "3.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11117324847-red-faction-2-ps2",
-      "components": [
-        {
-          "label": "Red Faction II",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Red Faction II",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6272ef1bb1dbe2eaf5c1efdd9b2fbc8b2e5a326de10f8233e5d5021a6eed21ca"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11117350450",
-      "title": "The fast and the furious PS2",
-      "price": "3.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11117350450-the-fast-and-the-furious-ps2",
-      "components": [
-        {
-          "label": "The Fast and the Furious",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -576,79 +696,25 @@
           "sourceImageIndexes": [
             0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Fast and the Furious",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1d62954c4141c8a38246aea45cfe06450b23760ef520bf3125f3f11c43c8c68f"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11102814678",
-      "title": "Lotto ps2 giochi sigillati lotto o singolo",
-      "price": "15.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11102814678-lotto-ps2-giochi-sigillati-lotto-o-singolo",
-      "components": [
         {
-          "label": "7 Sins",
+          "label": "Godzilla: Destroy All Monsters Melee",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Sims",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -656,11 +722,11 @@
           ]
         },
         {
-          "label": "EyeToy Play: Astro Zoo",
+          "label": "Need for Speed Underground",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -668,11 +734,11 @@
           ]
         },
         {
-          "label": "WWE SmackDown vs. Raw 2007",
+          "label": "SX Superstar",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -686,8 +752,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "7 Sins",
-            "platform": "PS2",
+            "title": "Bad Boys II",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -700,8 +766,22 @@
             ]
           },
           {
-            "title": "EyeToy Play: Astro Zoo",
-            "platform": "PS2",
+            "title": "Godzilla: Destroy All Monsters Melee",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Sims",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -714,8 +794,22 @@
             ]
           },
           {
-            "title": "WWE SmackDown vs. Raw 2007",
-            "platform": "PS2",
+            "title": "Need for Speed Underground",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "SX Superstar",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -728,20 +822,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 140,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 28,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.0357
         },
         "evidence": {
           "positive": {
@@ -750,7 +844,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 140,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -758,85 +852,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5cf83c0390211b98482999660495d8367f53223516af8f410096c19b70e53f20"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11107456496",
-      "title": "Maximo – PS2",
-      "price": "17.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11107456496-maximo-ps2",
-      "components": [
-        {
-          "label": "Maximo: Ghosts to Glory",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Maximo: Ghosts to Glory",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 17,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 17,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0588
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 17,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3d4774c34516b46050a64668d0820c3655cb4f89e289277ef0fba56de77a7057"
+      "visualInputFingerprint": "0902d2957b360e83fa7fd65d0e7bccf8a0636e355800b283ca12599499810e10"
     }
   ]
 }
