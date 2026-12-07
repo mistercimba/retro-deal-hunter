@@ -1,34 +1,32 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T10:23:04.946Z
+Generated: 2026-12-07T11:22:57.929Z
 Detail provider: direct-browser
-New candidates received: 126
+New candidates received: 82
 Carried from previous queue: 299
-Review queue considered: 425
-Uncached candidates before retention: 425
+Review queue considered: 381
+Uncached candidates before retention: 380
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 125 (0 stale + 125 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 80 (0 stale + 80 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda Nintendo NES | 50.00 EUR | — | NES confirmed | The Legend of Zelda Nintendo NES - Cartouche + Fourreau Nintendo | — | [Open on Vinted](https://www.vinted.pt/items/10857057544-the-legend-of-zelda-nintendo-nes) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo NES Zelda II NOE — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda super nes + street fighter super nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -286,8 +284,8 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +323,11 @@ Terminal detail failures evicted: 0
 - Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Pas de Locker. Jeu Metal gear solid pour console gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot van 13 Nintendo GameCube spellen — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Zelda 2 Nintendo NES — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- lot 2 manettes ps one ps1 , playstation 1 fonctionne parfaitement offres ridicules ignorées — Obvious non-game/accessory/packaging listing

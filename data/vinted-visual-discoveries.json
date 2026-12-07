@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T10:23:53.558Z",
-    "sourceReviewGeneratedAt": "2026-12-07T10:23:04.946Z",
-    "sourceCandidatesGeneratedAt": "2026-12-07T10:21:31.371Z",
+    "generatedAt": "2026-12-07T11:24:02.198Z",
+    "sourceReviewGeneratedAt": "2026-12-07T11:22:57.929Z",
+    "sourceCandidatesGeneratedAt": "2026-12-07T11:21:39.334Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 98,
-    "visualInputCount": 99,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 63,
+    "visualInputCount": 63,
     "enabled": true,
-    "eligibleCount": 99,
+    "eligibleCount": 63,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 2,
+      "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 32,
-      "ps1-ps2": 57,
-      "bundle": 3,
-      "other": 4
+      "gamecube": 5,
+      "ps1-ps2": 47,
+      "bundle": 7,
+      "other": 2
     },
     "selectedByBucket": {
-      "zelda-nes": 2,
+      "zelda-nes": 1,
       "zelda-other": 1,
       "gamecube": 1,
-      "ps1-ps2": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 31,
-      "ps1-ps2": 56,
-      "bundle": 2,
-      "other": 4
+      "gamecube": 4,
+      "ps1-ps2": 45,
+      "bundle": 6,
+      "other": 2
     },
-    "completedCount": 1,
-    "failedCount": 4,
+    "completedCount": 5,
+    "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 93,
+    "deferredByBudget": 57,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -51,50 +51,82 @@
       "thinkingLevel": "low",
       "cachePath": "D:\\a\\retro-deal-hunter\\retro-deal-hunter\\data\\vinted-visual-cache.json",
       "minRequestIntervalMs": 7000,
-      "circuitBreakerOpen": true,
+      "circuitBreakerOpen": false,
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 3,
-      "transientRetries": 5,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": false,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
-      "circuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "resilienceCircuitBreakerOpen": true,
-      "resilienceCircuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "circuitBreakerReason": null,
+      "resilienceCircuitBreakerOpen": false,
+      "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
       "listingTimeouts": 1
     },
-    "itemCount": 1,
-    "promotedVisualOnlyReviewCount": 1
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11121709087",
-      "title": "Pierres ancestrales Zelda ocarina of time switch 2 bonus de précommande neuf sous blister",
-      "price": "69.00",
+      "listingId": "11122439995",
+      "title": "Lote 6 Videojuegos PlayStation 1 (PS1)",
+      "price": "40.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11121709087-pierres-ancestrales-zelda-ocarina-of-time-switch-2-bonus-de-precommande-neuf-sous-blister",
-      "components": [
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11122439995-lote-6-videojuegos-playstation-1-ps1",
+      "components": [],
+      "risks": [
         {
-          "label": "The Legend of Zelda Ocarina of Time Pre-order Bonus",
-          "type": "accessory",
+          "type": "fake-risk",
+          "label": "CD-R disc",
           "platform": null,
           "edition": null,
           "region": null,
-          "confidence": 0.85,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "5cd8cf75cef595947c9de5fa6341aa23f1de9fbbac1242a94f14ec67bae8010a"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11122086032",
+      "title": "the legend of zelda four swords adventures boite carton rare nintendo gamecube",
+      "price": "350.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11122086032-the-legend-of-zelda-four-swords-adventures-boite-carton-rare-nintendo-gamecube",
+      "components": [
+        {
+          "label": "The Legend of Zelda: Four Swords Adventures",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -107,14 +139,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda Ocarina of Time Pre-order Bonus",
-            "platform": null,
+            "title": "The Legend of Zelda: Four Swords Adventures",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.85",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -132,13 +164,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 69,
+        "effectiveListingPrice": 350,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 69,
+          "bundleUnitPrice": 350,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0145
+          "identifiedValueDensity": 0.0029
         },
         "evidence": {
           "positive": {
@@ -147,7 +179,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 69,
+            "listingWideAskingPrice": 350,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -155,7 +187,216 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "fd36ea3c6fa7cb609b2314b84adb821fcc102ec793e7cf26e9f59af630cbb3b2"
+      "visualInputFingerprint": "d37074937c479ef463cc26dabaa0852ae5e4d2e537df221d4801245c5b65e10f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11122033909",
+      "title": "Pack Nintendo Wii + Animal Crossing + Wii Play (Testée OK) 🎁",
+      "price": "60.00",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11122033909-pack-nintendo-wii-animal-crossing-wii-play-testee-ok",
+      "components": [
+        {
+          "label": "Wii AV Cable",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Remote with Jacket",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Sensor Bar",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Console",
+          "type": "console",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Animal Crossing: Let's Go to the City",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Play",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Wii AV Cable",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Remote with Jacket",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Sensor Bar",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Console",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Animal Crossing: Let's Go to the City",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Play",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 6,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 60,
+        "signals": {
+          "totalUnits": 6,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 60,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "653b276288b535ac2755caf2352946295b4ec95fa09683ba6f68d6219125da69"
     }
   ]
 }
