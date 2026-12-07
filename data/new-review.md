@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T21:22:44.699Z
+Generated: 2026-12-07T22:23:07.912Z
 Detail provider: direct-browser
-New candidates received: 74
+New candidates received: 84
 Carried from previous queue: 299
-Review queue considered: 373
-Uncached candidates before retention: 373
+Review queue considered: 383
+Uncached candidates before retention: 383
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 73 (0 stale + 73 over capacity)
+Evicted by queue retention: 83 (0 stale + 83 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda Switch | Lot zelda skywardsword switch 1 et 2 | 130.00 EUR | — | Switch explicit/inferred in search listing | Lot zelda skywardsword switch 1 et 2 - Lot comprenant. Le jeux neuf scellé. Le steelbook skywardsword officiel. Un medaillon bouclier skywardsword. Et une épée pour manette switch pour une immersion … | — | [Open on Vinted](https://www.vinted.pt/items/10853440323-lot-zelda-skywardsword-switch-1-et-2) |
+| Zelda NES | jeu nintendo nes Zelda 2"the adventure of link" | 54.99 EUR | — | NES confirmed | jeu nintendo nes Zelda 2"the adventure of link" - trés bel état VF | — | [Open on Vinted](https://www.vinted.pt/items/10849323555-jeu-nintendo-nes-zelda-2the-adventure-of-link) |
 
 ## Deferred
 
@@ -32,7 +32,6 @@ Terminal detail failures evicted: 0
 - Jeux de console super Nintendo nes zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - zelda ii the adventure of link nes fra cartouche gold nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Zelda II NOE — remains in bounded persistent queue; detail budget exhausted for this run
-- jeu nintendo nes Zelda 2"the adventure of link" — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II – The Adventure of Link – Nintendo NES – Cartouche originale — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES Zelda II The adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
 - NES - The legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -69,6 +68,7 @@ Terminal detail failures evicted: 0
 - Zelda 2 the avventure of Link gioco nintedo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo ) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -78,7 +78,6 @@ Terminal detail failures evicted: 0
 - Zelda 2 the adventure of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto Zelda 2 nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Game Cube violette - 2 manettes - 6 jeux dont Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube noire + 5 jeux dont Zelda Twilight Princess et Wind Waker — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,4 @@ Terminal detail failures evicted: 0
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 The Legend of Zelda: Oracle of Seasons – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux ps2 | lire description | — remains in bounded persistent queue; detail budget exhausted for this run
