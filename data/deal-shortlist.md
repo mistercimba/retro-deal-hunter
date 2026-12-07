@@ -1,8 +1,8 @@
 # Retro deal shortlist
 
-Generated: 2026-12-07T12:23:48.932Z
-Source valuation: 2026-12-07T12:23:48.033Z
-Opportunities: 10/99 evaluated
+Generated: 2026-12-07T13:24:02.028Z
+Source valuation: 2026-12-07T13:24:01.208Z
+Opportunities: 10/105 evaluated
 Globally notifiable this run: 0
 
 > Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
@@ -17,5 +17,5 @@ Globally notifiable this run: 0
 | 🔥 Strong Deal | 87 | no material delta | vinted | Nintendo GBA Zelda The Minish Cap | 15,00 € | Unknown | Loose — | 58,00 € | 31,00 € | 58,00 € (CeX sell) | 25.9% / 43,00 € | [Open listing](https://www.vinted.pt/items/11072532404-nintendo-gba-zelda-the-minish-cap) |
 | 🔥 GRANDA BLAST | 82 | no material delta | vinted | Lot 2 jeux Zelda GameBoyAdvance | 22,50 € | Unknown | Loose — | 110,00 € | 59,00 € | 110,00 € (CeX sell) | 20.4% / 87,50 € | [Open listing](https://www.vinted.pt/items/11100334436-lot-2-jeux-zelda-gameboyadvance) |
 | 🔥 GRANDA BLAST | 82 | no material delta | vinted | JP pack 2 zelda ocarina majora - Nintendo 64 | 22,00 € | Unknown | Loose — | 105,00 € | 53,00 € | 105,00 € (CeX sell) | 20.9% / 83,00 € | [Open listing](https://www.vinted.pt/items/10372960870-jp-pack-2-zelda-ocarina-majora-nintendo-64) |
+| 🔥 Strong Deal | 79 | no material delta | vinted | The legend of Zelda minish Cap Nintendo Game Boy advance | 23,00 € | Unknown | Loose — | 58,00 € | 31,00 € | 58,00 € (CeX sell) | 39.7% / 35,00 € | [Open listing](https://www.vinted.pt/items/11123785929-the-legend-of-zelda-minish-cap-nintendo-game-boy-advance) |
 | 🔥 Strong Deal | 77 | no material delta | vinted | Lot Jeux DS 3ds | 10,00 € | Unknown | Loose — | 37,00 € | 12,00 € | 37,00 € (CeX sell) | 27.0% / 27,00 € | [Open listing](https://www.vinted.pt/items/10556364592-lot-jeux-ds-3ds) |
-| 🔥 Strong Deal | 70 | no material delta | vinted | The Legend of Zelda Oracle of Seasons – Nintendo Game Boy Color JAP JPN | 19,90 € | Unknown | Loose — | 45,00 € | 20,00 € | 45,00 € (CeX sell) | 44.2% / 25,10 € | [Open listing](https://www.vinted.pt/items/11117176486-the-legend-of-zelda-oracle-of-seasons-nintendo-game-boy-color-jap-jpn) |

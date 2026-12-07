@@ -1,28 +1,28 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T12:23:32.786Z",
-    "sourceReviewGeneratedAt": "2026-12-07T12:22:51.895Z",
-    "sourceCandidatesGeneratedAt": "2026-12-07T12:21:30.566Z",
+    "generatedAt": "2026-12-07T13:23:57.422Z",
+    "sourceReviewGeneratedAt": "2026-12-07T13:23:00.623Z",
+    "sourceCandidatesGeneratedAt": "2026-12-07T13:21:35.338Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 135,
-    "visualInputCount": 136,
+    "freshCandidateInputCount": 85,
+    "visualInputCount": 86,
     "enabled": true,
-    "eligibleCount": 136,
+    "eligibleCount": 86,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 17,
-      "gamecube": 2,
-      "ps1-ps2": 105,
-      "bundle": 11,
-      "other": 1
+      "zelda-nes": 1,
+      "zelda-other": 2,
+      "gamecube": 4,
+      "ps1-ps2": 74,
+      "bundle": 2,
+      "other": 3
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-nes": 1,
+      "zelda-other": 1,
       "gamecube": 1,
       "ps1-ps2": 2,
       "bundle": 1,
@@ -30,22 +30,22 @@
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 15,
-      "gamecube": 1,
-      "ps1-ps2": 103,
-      "bundle": 10,
-      "other": 1
+      "zelda-other": 1,
+      "gamecube": 3,
+      "ps1-ps2": 72,
+      "bundle": 1,
+      "other": 3
     },
-    "completedCount": 4,
+    "completedCount": 2,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 4,
     "notConfiguredCount": 0,
-    "deferredByBudget": 130,
+    "deferredByBudget": 80,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,266 +56,42 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 3,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 2,
+      "primaryTransientRetries": 2,
+      "fallbackTransientRetries": 4,
+      "transientRetries": 6,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
-    "itemCount": 3,
+    "itemCount": 2,
     "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11113538805",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1 version vintage",
-      "price": "34.99",
+      "listingId": "11123785929",
+      "title": "The legend of Zelda minish Cap Nintendo Game Boy advance",
+      "price": "23.00",
       "currency": "EUR",
       "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11113538805-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "Unofficial bootleg compilation cartridge and custom box",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "888e02938f19b4e1c3e4be1d657c332831d1cdf5d431af99a87e428a76913394"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11092969948",
-      "title": "Lot 17 jeux Xbox OG",
-      "price": "85.00",
-      "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11092969948-lot-17-jeux-xbox-og",
+      "url": "https://www.vinted.pt/items/11123785929-the-legend-of-zelda-minish-cap-nintendo-game-boy-advance",
       "components": [
         {
-          "label": "Curse: The Eye of Isis",
+          "label": "The Legend of Zelda: The Minish Cap",
           "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dead or Alive 3",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dynasty Warriors 3",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Enter the Matrix",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "ESPN NBA Basketball",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA World Cup 2002",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Galleon",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Hitman: Contracts",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Judge Dredd: Dredd vs. Death",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "L'Entraineur Championship Manager Saison 2001/2002",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Les Sims 2",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NBA 2K3",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed Underground",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 5",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Simpsons Hit & Run",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Thing",
-          "type": "game",
-          "platform": "Xbox",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Top Spin",
-          "type": "game",
-          "platform": "Xbox",
+          "platform": "GBA",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -327,236 +103,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Curse: The Eye of Isis",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dead or Alive 3",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dynasty Warriors 3",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Enter the Matrix",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "ESPN NBA Basketball",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA World Cup 2002",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Galleon",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Hitman: Contracts",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Judge Dredd: Dredd vs. Death",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "L'Entraineur Championship Manager Saison 2001/2002",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Sims 2",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NBA 2K3",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed Underground",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 5",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Simpsons Hit & Run",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Thing",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Top Spin",
-            "platform": null,
+            "title": "The Legend of Zelda: The Minish Cap",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -569,20 +121,24 @@
             ]
           }
         ],
-        "parsedComponentCount": 17,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 85,
+        "effectiveListingPrice": 23,
         "signals": {
-          "totalUnits": 17,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 23,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.0435
         },
         "evidence": {
           "positive": {
@@ -591,31 +147,31 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 85,
+            "listingWideAskingPrice": 23,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "536c4e809052f1a743b3d6cae47bfd512eed858330c40bde2f21920702f1a162"
+      "visualInputFingerprint": "9e640ff482dda8e1b7684a87fe6512f8aa5e109983a91ce65f017510fbfdbe95"
     },
     {
       "source": "vinted",
-      "listingId": "11108157608",
-      "title": "GameCube argentée Platinum + FIFA 2005 -",
-      "price": "55.00",
+      "listingId": "11123708896",
+      "title": "Gamecube Nintendo",
+      "price": "65.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11108157608-gamecube-argentee-platinum-fifa-2005",
+      "url": "https://www.vinted.pt/items/11123708896-gamecube-nintendo",
       "components": [
         {
-          "label": "Nintendo GameCube Console Platinum Edition",
-          "type": "console",
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
           "platform": "GameCube",
-          "edition": "Platinum",
-          "region": "PAL",
+          "edition": null,
+          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -623,11 +179,23 @@
           ]
         },
         {
-          "label": "FIFA 2005",
-          "type": "game",
+          "label": "Nintendo GameCube Power Supply and AV Cable",
+          "type": "accessory",
           "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -641,9 +209,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Console Platinum Edition",
+            "title": "Nintendo GameCube Controller",
             "platform": "GameCube",
-            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -656,7 +223,21 @@
             ]
           },
           {
-            "title": "FIFA 2005",
+            "title": "Nintendo GameCube Power Supply and AV Cable",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -670,20 +251,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 55,
+        "effectiveListingPrice": 65,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 27.5,
+          "bundleUnitPrice": 21.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0364
+          "identifiedValueDensity": 0.0462
         },
         "evidence": {
           "positive": {
@@ -692,7 +273,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 55,
+            "listingWideAskingPrice": 65,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -705,7 +286,7 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "8dcee06ab55c2a269849c048a1e18aa54b34780690fb6cb79f19393b87fdb604"
+      "visualInputFingerprint": "ee3da079f774b7401147fbf8b6604f2f8762a1711963a0fe9f24c94307bb653a"
     }
   ]
 }

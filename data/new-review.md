@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T12:22:51.895Z
+Generated: 2026-12-07T13:23:00.623Z
 Detail provider: direct-browser
-New candidates received: 148
+New candidates received: 98
 Carried from previous queue: 299
-Review queue considered: 447
-Uncached candidates before retention: 446
+Review queue considered: 397
+Uncached candidates before retention: 396
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 146 (0 stale + 146 over capacity)
+Evicted by queue retention: 96 (0 stale + 96 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes réunies ici. Une seule cartouche. Cette compilation Zelda reste la plus complète jamais sortie sur GBA — de la NES original… | — | [Open on Vinted](https://www.vinted.pt/items/11113538805-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
+| Zelda NES | Zelda super nes + street fighter super nes | 50.00 EUR | — | NES confirmed | Zelda super nes + street fighter super nes - Sans boîte | — | [Open on Vinted](https://www.vinted.pt/items/10786252101-zelda-super-nes-street-fighter-super-nes) |
 
 ## Deferred
 
 - Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Zelda II NOE — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda super nes + street fighter super nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,8 @@ Terminal detail failures evicted: 0
 - Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Pas de Locker. Jeu Metal gear solid pour console gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot van 13 Nintendo GameCube spellen — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda minish Cap Nintendo Game Boy advance — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot 17 jeux Xbox OG — Explicit unsupported platform in title
+- 🎄Lot jeux PS3 — Explicit unsupported platform in title
