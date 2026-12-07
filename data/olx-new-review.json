@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T11:25:26.594Z",
+    "generatedAt": "2026-12-07T14:24:07.069Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83177,
-      "rotationOffset": 3,
+      "rotationSlot": 83178,
+      "rotationOffset": 22,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 205,
+    "feedbackSuppressedCount": 260,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 102,
-      "terminal-card:standalone-accessory": 96,
+      "terminal-card:unsupported-platform": 167,
+      "terminal-card:standalone-accessory": 82,
       "terminal-card:wanted-only": 3,
-      "terminal-card:per-item-catalogue": 4
+      "terminal-card:per-item-catalogue": 8
     },
-    "directLinksFound": 1497,
+    "directLinksFound": 1648,
     "candidates": 2,
-    "eligible": 93,
+    "eligible": 113,
     "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18746,
-    "reviewQueueRemaining": 18746,
+    "detailDeferred": 18777,
+    "reviewQueueRemaining": 18777,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -107,8 +107,8 @@
           "query": "lote gamecube",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 76,
-          "seenStreak": 0,
+          "uniqueIds": 78,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -119,7 +119,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -130,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -140,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -173,8 +173,8 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 39,
-          "seenStreak": 1,
+          "uniqueIds": 37,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -194,12 +194,12 @@
           "label": "Bundle",
           "query": "lote nintendo 64",
           "pageCap": 4,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 6,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
@@ -218,7 +218,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -257,8 +257,8 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "consola gamecube",
+          "label": "Sega",
+          "query": "jogos mega cd",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
@@ -268,8 +268,8 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "consola nintendo 64",
+          "label": "Sega",
+          "query": "jogos sega saturn",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
@@ -279,19 +279,8 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "super nintendo consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo nes consola",
+          "label": "Sega",
+          "query": "jogos dreamcast",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
@@ -301,30 +290,41 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy consola",
+          "label": "PS1",
+          "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 98,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy color consola",
+          "label": "PS1",
+          "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 99,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
+          "label": "PS2",
+          "query": "jogos ps2",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 101,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "NES",
+          "query": "jogos nes",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -334,19 +334,8 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance sp",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 9,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo ds consola",
+          "label": "SNES",
+          "query": "jogos snes",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -356,96 +345,30 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo 3ds consola",
+          "label": "N64",
+          "query": "jogos nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "consola sega",
+          "label": "Game Boy",
+          "query": "jogos game boy",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 43,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos mega drive",
+          "label": "GBC",
+          "query": "jogos game boy color",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -455,58 +378,135 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos master system",
+          "label": "GBA",
+          "query": "jogos gameboy advance",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 30,
+          "uniqueIds": 40,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 46,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 45,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 42,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii U",
+          "query": "jogos wii u",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 52,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
         }
       ]
     },
     "visualAnalysis": {
       "enabled": true,
       "queuedForVisual": 92,
-      "attemptedListings": 5,
-      "completedThisRun": 90,
-      "cacheHitsThisRun": 86,
+      "attemptedListings": 4,
+      "completedThisRun": 83,
+      "cacheHitsThisRun": 80,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 2,
+      "deferredThisRun": 9,
       "noImagesThisRun": 0,
-      "imagesSelected": 24,
+      "imagesSelected": 15,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 55490,
+      "elapsedMs": 90497,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 5,
-        "primaryTransientRetries": 2,
-        "fallbackTransientRetries": 1,
-        "transientRetries": 3,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
+        "primaryTransientRetries": 0,
+        "fallbackTransientRetries": 4,
+        "transientRetries": 4,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 210,
-        "deferred": 2
+        "deferred": 9,
+        "completed": 216
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 2,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
@@ -519,290 +519,33 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJ8KWk",
-      "url": "https://www.olx.pt/d/anuncio/jogos-game-boy-advance-megaman-castlevania-IDJ8KWk.html",
-      "title": "Jogos game Boy Advance Megaman & Castlevania",
-      "description": "Jogos para gameboy Advance vendo 15€ cada jogo em bom estado. aceito envios para o continente.",
-      "price": 15,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vrzqghc6dglo-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vrzqghc6dglo-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/9p0yqhih289v3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wwpfc2zye0yh-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/hy3526qa7uhl-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xhwkhfxj4pf01-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vrzqghc6dglo-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-07T08:32:35.030Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jogos game Boy Advance Megaman & Castlevania",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 15,
-        "currency": "EUR",
-        "description": "Jogos para gameboy Advance vendo 15€ cada jogo em bom estado. aceito envios para o continente.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vrzqghc6dglo-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/9p0yqhih289v3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wwpfc2zye0yh-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/hy3526qa7uhl-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xhwkhfxj4pf01-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vrzqghc6dglo-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": 15,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Mega Man & Bass",
-            "platform": "GBA",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mega Man Zero 2",
-            "platform": "GBA",
-            "edition": null,
-            "region": "UKV",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mega Man Zero",
-            "platform": "GBA",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Castlevania Double Pack",
-            "platform": "GBA",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mega Man Zero 3",
-            "platform": "GBA",
-            "edition": null,
-            "region": "UKV",
-            "confidence": 0.95,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mega Man & Bass",
-            "platform": "GBA",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.95,
-            "sourceImageIndex": 5,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos game Boy Advance Megaman & Castlevania",
-          "advertisedPlatform": "GBA",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "price-per-item",
-            "severity": "high",
-            "message": "Description states 15 EUR per item; advertised price is not a whole-lot price."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 120,
-      "identifiedTargetPriority": 60,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote gameboy advance",
-          "overlapTerms": [
-            "advance"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
-          "overlapTerms": [
-            "boy",
-            "advance"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 60,
-      "dealScore": 15,
-      "effectivePrice": 15,
-      "priceNote": "Descrição indica 15 EUR cada",
-      "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": null,
-        "saleMode": "per-item",
-        "note": "Descrição indica 15 EUR cada"
-      },
-      "skipAutomatedValuation": true,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote gameboy advance"
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance consola"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Jogos para gameboy Advance vendo 15€ cada jogo em bom estado. aceito envios para o continente."
-          }
-        ],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-09-07T17:28:19.751Z",
-        "detailSelectedAt": "2026-12-07T08:32:31.346Z",
-        "detailFetchedAt": "2026-12-07T08:32:35.030Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 389
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKxMd",
-      "url": "https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-foil-edition-IDJKxMd.html",
-      "title": "Zelda Ocarina of Time (foil edition)",
-      "description": "Venda apenas em mão na zona do Saldanha.",
+      "id": "IDJyhQl",
+      "url": "https://www.olx.pt/d/anuncio/metroid-prime-remastered-switch-IDJyhQl.html",
+      "title": "Metroid Prime Remastered [SWITCH]",
+      "description": "Jogo Metroid Prime Remastered ainda selado para a Nintendo Switch",
       "price": 55,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/pu23tps5bcv52-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/k5av8coy0q3b2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pu23tps5bcv52-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/anauan7hhksz2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/uxqci8c5kmgi1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pu23tps5bcv52-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/k5av8coy0q3b2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/a3agx007onz41-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/k5av8coy0q3b2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T11:31:41.736Z",
+      "fetchedAt": "2026-12-07T14:31:14.729Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Zelda Ocarina of Time (foil edition)",
-        "advertisedPlatform": null,
+        "advertisedTitle": "Metroid Prime Remastered [SWITCH]",
+        "advertisedPlatform": "Switch",
         "advertisedPrice": 55,
         "currency": "EUR",
-        "description": "Venda apenas em mão na zona do Saldanha.",
+        "description": "Jogo Metroid Prime Remastered ainda selado para a Nintendo Switch",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pu23tps5bcv52-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/anauan7hhksz2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/uxqci8c5kmgi1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pu23tps5bcv52-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/k5av8coy0q3b2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/a3agx007onz41-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/k5av8coy0q3b2-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -814,23 +557,7 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Ocarina of Time",
-            "platform": "Switch",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.5,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": false,
-            "fakeRisk": true,
-            "packagingOnly": false
-          }
-        ],
+        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -840,8 +567,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda Ocarina of Time (foil edition)",
-          "advertisedPlatform": null,
+          "advertisedTitle": "Metroid Prime Remastered [SWITCH]",
+          "advertisedPlatform": "Switch",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -851,28 +578,29 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 105,
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 45,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes",
+          "label": "Switch",
+          "query": "jogos nintendo switch",
           "overlapTerms": [
-            "zelda"
+            "switch"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Single",
-      "priority": 105,
-      "dealScore": 10,
+      "priority": 45,
+      "dealScore": 40,
       "effectivePrice": 55,
       "priceNote": null,
       "priceInterpretation": {
@@ -885,8 +613,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes"
+          "label": "Switch",
+          "query": "jogos nintendo switch"
         }
       ],
       "verdict": "REVIEW",
@@ -911,9 +639,146 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-06T14:25:40.220Z",
-        "detailSelectedAt": "2026-12-06T14:31:16.032Z",
-        "detailFetchedAt": "2026-12-07T11:31:41.736Z",
+        "firstDirectObservedAt": "2026-12-07T14:24:07.069Z",
+        "detailSelectedAt": "2026-12-07T14:29:45.632Z",
+        "detailFetchedAt": "2026-12-07T14:31:14.729Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDILhHz",
+      "url": "https://www.olx.pt/d/anuncio/garrafa-trmica-zelda-IDILhHz.html",
+      "title": "Garrafa térmica Zelda",
+      "description": "Entrego em mãos na zona de Benfica. Não envio por correio.",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/c4e1gf0tmrkr-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/30f9mtfzwn841-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ahkkztp396rq3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-07T14:30:13.641Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Garrafa térmica Zelda",
+        "advertisedPlatform": null,
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Entrego em mãos na zona de Benfica. Não envio por correio.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/c4e1gf0tmrkr-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/30f9mtfzwn841-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ahkkztp396rq3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Garrafa térmica Zelda",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis shared budget exhausted (8 Gemini API requests per run)"
+      },
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 150,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda NES",
+          "query": "zelda nes",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 15,
+      "effectivePrice": 10,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda NES",
+          "query": "zelda nes"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 10,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-07T14:24:07.069Z",
+        "detailSelectedAt": "2026-12-07T14:29:45.632Z",
+        "detailFetchedAt": "2026-12-07T14:30:13.641Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -923,5 +788,5 @@
       }
     }
   ],
-  "generationId": "66a1b0d4-0ee8-4f92-a872-7f11ac220a70"
+  "generationId": "6aa4caca-d694-48e1-b436-dcc1b6462daa"
 }
