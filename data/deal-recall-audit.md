@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-07T11:33:49.339Z
+Generated: 2026-12-07T12:23:48.033Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 1; selected 1; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 40
+Queue selection: eligible 2; selected 2; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -448,9 +448,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1066
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1067
 - **Known timing timelines (historical + rigorous):** 727
 - **Excluded pre-deploy timing timelines:** 64
 - **Unique post-deploy instrumented timelines:** 663
@@ -470,11 +470,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 1
-- **selected_total:** 1
+- **eligible_total:** 2
+- **selected_total:** 2
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 1
-- **fresh_unattempted_selected:** 1
+- **fresh_unattempted_total:** 2
+- **fresh_unattempted_selected:** 2
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -500,8 +500,8 @@ Reconciled: eligible true; selected true; deferred true
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 1 | 0.04 | 0.04 | 0.04 | 0.04 |
-| queue_to_first_valuation_attempt | 1 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 2 | 0 | 0 | 0 | 0 |
+| queue_to_first_valuation_attempt | 2 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 82 | 6.12 | 12.2 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 14 | 6.19 | 24.2 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 663 | 6.12 | 24.53 | 75.59 | 1752.08 |

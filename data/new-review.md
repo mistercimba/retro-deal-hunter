@@ -1,31 +1,32 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T11:22:57.929Z
+Generated: 2026-12-07T12:22:51.895Z
 Detail provider: direct-browser
-New candidates received: 82
+New candidates received: 148
 Carried from previous queue: 299
-Review queue considered: 381
-Uncached candidates before retention: 380
+Review queue considered: 447
+Uncached candidates before retention: 446
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 80 (0 stale + 80 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 146 (0 stale + 146 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes réunies ici. Une seule cartouche. Cette compilation Zelda reste la plus complète jamais sortie sur GBA — de la NES original… | — | [Open on Vinted](https://www.vinted.pt/items/11113538805-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
 
 ## Deferred
 
 - Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Zelda II NOE — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda super nes + street fighter super nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -53,6 +54,7 @@ No queued candidates have item details available yet.
 - Legend of Zelda Nintendo nes fr Classic séries — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES – Cartouche dorée originale — remains in bounded persistent queue; detail budget exhausted for this run
+- game boy color + 4 jeux mario, zelda, harry potter — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II the adventure of Link – NES Pal Fra + protège-cartouche – testée — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,10 +326,6 @@ No queued candidates have item details available yet.
 - Pas de Locker. Jeu Metal gear solid pour console gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot van 13 Nintendo GameCube spellen — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
-
-- Zelda 2 Nintendo NES — Vinted public item returned HTTP 404; removed from persistent queue
-
 ## Skipped before details
 
-- lot 2 manettes ps one ps1 , playstation 1 fonctionne parfaitement offres ridicules ignorées — Obvious non-game/accessory/packaging listing
+- Lot 17 jeux Xbox OG — Explicit unsupported platform in title
