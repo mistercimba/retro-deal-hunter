@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T18:23:58.096Z",
+    "generatedAt": "2026-12-07T20:24:24.847Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,28 +13,29 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 100,
-    "queryCount": 5,
-    "newRequestCount": 4,
-    "cacheHitCount": 1,
+    "listingCount": 102,
+    "queryCount": 18,
+    "newRequestCount": 12,
+    "cacheHitCount": 6,
     "errorCount": 0,
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 2,
-      "selectedCount": 2,
-      "currentRunPriorityEligible": 2,
-      "currentRunPrioritySelected": 2,
+      "eligibleCount": 4,
+      "selectedCount": 4,
+      "currentRunPriorityEligible": 3,
+      "currentRunPrioritySelected": 3,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 2,
+      "neverAttemptedSelected": 3,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 0,
-      "retrySelectedShare": 0,
+      "retrySelectedTotal": 1,
+      "retrySelectedShare": 0.25,
       "byRetryState": {
-        "pending": 2
+        "pending": 3,
+        "partial-bundle-coverage": 1
       },
       "bySource": {
-        "vinted": 2
+        "vinted": 4
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -45,7 +46,7 @@
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
       "cexHttpRequestsByRetryState": {
-        "pending": 4
+        "pending": 12
       },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
@@ -58,7 +59,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 5,
+      "candidateCount": 10,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -67,8 +68,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 5,
-      "cacheSkips": 5,
+      "httpAttemptsSaved": 10,
+      "cacheSkips": 10,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -67517,9 +67518,9 @@
       "cexBaselineSellTotal": 30,
       "cexDiscountPct": null,
       "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 4,
+      "valuationQueueAttempts": 1,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
         "askPrice": 29,
@@ -67802,12 +67803,2279 @@
     },
     {
       "source": "vinted",
-      "id": "10406056980",
-      "url": "https://www.vinted.pt/items/10406056980-the-legend-of-zelda-gold-nes-mattel",
-      "title": "The Legend of Zelda Gold NES Mattel",
-      "description": "The Legend of Zelda Gold NES Mattel - Le fotografie che corredano l'inserzione \nillustrano esattamente l'oggetto che riceverete.\nPer altre foto, video dove è possibile o per qualsiasi altro dettaglio e informazione non esitate a contattatemi prima dell'acquisto.\n\nNintendo NES Famicom Gamecube Wii SNES Gameboy Retrogame Videojuegos Switch Retrojuegos Super Zelda Nintendo",
+      "id": "11125447301",
+      "url": "https://www.vinted.pt/items/11125447301-jeux-pc-differents-titres-unite-ou-lot",
+      "title": "Jeux pc différents titres (unité ou lot)",
+      "description": "Lote completo confirmado por análise visual\n• Athens 2004\n• Dungeon Siege II\n• Gangland\n• Gangsters 2\n• Gothic II\n• RoboCop\n• Spider-Man\n• Wolfenstein: The New Order",
+      "platform": "Retro bundle",
+      "price": 45,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "bundle",
+        "confidence": "medium",
+        "score": 140,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "Matched bundle/lot search"
+        ],
+        "warnings": [
+          "Platform not explicit in title; inspect item details/photos"
+        ]
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Athens 2004",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Dungeon Siege II",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Gangland",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Gangsters 2",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Gothic II",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "RoboCop",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Spider-Man",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Wolfenstein: The New Order",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 8,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 45,
+        "signals": {
+          "totalUnits": 8,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5.63,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1778
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 45,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11125447301",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Athens 2004",
+          "platform": "Retro bundle",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:19.077Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "711719648048",
+              "boxName": "Athens 2004",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.3,
+              "exchangePrice": 0.6,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "Forum Viseu",
+                "Ubbo",
+                "Barreiro B Planet",
+                "Forum Madeira",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Madeira Shopping",
+                "Torres Vedras Arena Shopping",
+                "Telheiras",
+                "Forum Coimbra",
+                "Forum Algarve",
+                "Rio Sul Shopping"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2004"
+              ],
+              "resultNumbering": [
+                "2004"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719648048"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Dungeon Siege II",
+          "platform": "Retro bundle",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:20.319Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "882224008464",
+              "boxName": "Dungeon Siege 2",
+              "categoryName": "PC Jogos",
+              "sellPrice": 8,
+              "cashPrice": 1.9,
+              "exchangePrice": 3,
+              "availability": [],
+              "stores": [],
+              "score": 100,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=882224008464"
+            },
+            {
+              "boxId": "5026555051071",
+              "boxName": "Dungeon Siege 2 Deluxe Edition",
+              "categoryName": "PC Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [],
+              "stores": [],
+              "score": 85.7,
+              "titleScore": 0.857,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5026555051071"
+            },
+            {
+              "boxId": "5021290046283",
+              "boxName": "Dungeon Siege III (3)",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 8,
+              "cashPrice": 3,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Parque Nascente",
+                "Oeiras Parque",
+                "Forum Algarve",
+                "Alegro Sintra",
+                "Vila Nova de Gaia Republica"
+              ],
+              "score": 11.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "iii"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5021290046283"
+            },
+            {
+              "boxId": "5021290047501",
+              "boxName": "Dungeon Siege III (3)",
+              "categoryName": "Xbox 360 Jogos",
+              "sellPrice": 8,
+              "cashPrice": 3,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Aveiro",
+                "Coimbra"
+              ],
+              "score": 11.7,
+              "titleScore": 0.667,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "iii"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5021290047501"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Gangland",
+          "platform": "Retro bundle",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:20.737Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "8435126500035",
+              "boxName": "Gangland",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [],
+              "stores": [],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8435126500035"
+            },
+            {
+              "boxId": "5056635608161",
+              "boxName": "Rugrats: Adventures in Gameland",
+              "categoryName": "Playstation5 Jogos",
+              "sellPrice": 25,
+              "cashPrice": 12,
+              "exchangePrice": 15,
+              "availability": [],
+              "stores": [],
+              "score": 0,
+              "titleScore": 0,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5056635608161"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Gangsters 2",
+          "platform": "Retro bundle",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:21.560Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5603625132061",
+              "boxName": "Gangsters 2",
+              "categoryName": "PC Jogos",
+              "sellPrice": 0.75,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.01,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Algarve",
+                "Telheiras",
+                "Barreiro B Planet"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5603625132061"
+            },
+            {
+              "boxId": "5601023543625",
+              "boxName": "Gangsters 1 & 2",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [],
+              "stores": [],
+              "score": 40,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "1",
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5601023543625"
+            },
+            {
+              "boxId": "5050582591071",
+              "boxName": "Gangsters Americano (2007)",
+              "categoryName": "Blu-Ray Filmes",
+              "sellPrice": 5,
+              "cashPrice": 2,
+              "exchangePrice": 2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "LA Vie Guarda",
+                "Vila Real Nosso",
+                "Avenida Sao Joao Da Madeira",
+                "Madeira Shopping",
+                "Maia Shopping"
+              ],
+              "score": 40,
+              "titleScore": 0.4,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5050582591071"
+            },
+            {
+              "boxId": "5050582849578",
+              "boxName": "Ultimate Gangsters Box Set, The (2011) 5 Disc (Com Sub PT)",
+              "categoryName": "Blu-Ray Filmes",
+              "sellPrice": 20,
+              "cashPrice": 9,
+              "exchangePrice": 11,
+              "availability": [],
+              "stores": [],
+              "score": 20,
+              "titleScore": 0.2,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5050582849578"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Gothic II",
+          "platform": "Retro bundle",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:21.966Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "3546430107263",
+              "boxName": "Gothic 2",
+              "categoryName": "PC Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.3,
+              "exchangePrice": 0.6,
+              "availability": [],
+              "stores": [],
+              "score": 100,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3546430107263"
+            },
+            {
+              "boxId": "9006113133018",
+              "boxName": "Gothic 3",
+              "categoryName": "PC Jogos",
+              "sellPrice": 5,
+              "cashPrice": 1.2,
+              "exchangePrice": 1.9,
+              "availability": [],
+              "stores": [],
+              "score": 10,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "3"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=9006113133018"
+            },
+            {
+              "boxId": "9006113133612",
+              "boxName": "Gothic 3: Gold Edition",
+              "categoryName": "PC Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.3,
+              "exchangePrice": 0.6,
+              "availability": [],
+              "stores": [],
+              "score": 0,
+              "titleScore": 0.4,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "3"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=9006113133612"
+            },
+            {
+              "boxId": "9006113133100",
+              "boxName": "Gothic 3: Forsaken Gods",
+              "categoryName": "PC Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [],
+              "stores": [],
+              "score": -6.7,
+              "titleScore": 0.333,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "ii"
+              ],
+              "resultNumbering": [
+                "3"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=9006113133100"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "RoboCop",
+          "platform": "Retro bundle",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:22.796Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "8414533032964",
+              "boxName": "Robocop",
+              "categoryName": "PSP UMD Filmes",
+              "sellPrice": 6,
+              "cashPrice": 0.3,
+              "exchangePrice": 0.6,
+              "availability": [],
+              "stores": [],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8414533032964"
+            },
+            {
+              "boxId": "5039036036351",
+              "boxName": "Robocop",
+              "categoryName": "Blu-Ray Filmes",
+              "sellPrice": 28,
+              "cashPrice": 12,
+              "exchangePrice": 16,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5039036036351"
+            },
+            {
+              "boxId": "3417244064090",
+              "boxName": "Robocop",
+              "categoryName": "Xbox Jogos",
+              "sellPrice": 5,
+              "cashPrice": 1.2,
+              "exchangePrice": 1.9,
+              "availability": [],
+              "stores": [],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3417244064090"
+            },
+            {
+              "boxId": "3417243024095",
+              "boxName": "Robocop",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 25,
+              "cashPrice": 6,
+              "exchangePrice": 9,
+              "availability": [],
+              "stores": [],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=3417243024095"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Spider-Man",
+          "platform": "Retro bundle",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:23.215Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5603625149977",
+              "boxName": "Spider-Man",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Loures Shopping",
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Lisboa Almirante",
+                "Aveiro",
+                "Vila Real Nosso",
+                "Estacao Viana",
+                "LA Vie Guarda",
+                "Alegro Sintra",
+                "Almada Forum",
+                "Guimaraes Shopping",
+                "Oeiras Parque",
+                "Leiria Shopping",
+                "Barra Shopping",
+                "Forum Algarve",
+                "Forum Coimbra",
+                "Telheiras",
+                "Aqua Portimao Shopping Centre",
+                "Torres Vedras Arena Shopping",
+                "Forum Castelo Branco",
+                "Avenida Sao Joao Da Madeira",
+                "Rio Sul Shopping",
+                "Barreiro B Planet",
+                "Lisboa Chiado",
+                "La Vie Funchal",
+                "Forum Viseu",
+                "Braga Parque"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5603625149977"
+            },
+            {
+              "boxId": "SSEGGAMG147C",
+              "boxName": "Spider-Man, Sem Caixa",
+              "categoryName": "Game Gear Jogos",
+              "sellPrice": 12,
+              "cashPrice": 2,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSEGGAMG147C"
+            },
+            {
+              "boxId": "043396112933",
+              "boxName": "Spider-Man 2",
+              "categoryName": "PSP UMD Filmes",
+              "sellPrice": 5,
+              "cashPrice": 0.2,
+              "exchangePrice": 0.5,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Aqua Portimao Shopping Centre",
+                "Almada Forum",
+                "Forum Montijo",
+                "Ubbo",
+                "La Vie Funchal",
+                "Barreiro B Planet",
+                "Avenida Sao Joao Da Madeira",
+                "Forum Madeira",
+                "Madeira Shopping",
+                "Forum Coimbra",
+                "Alegro Sintra",
+                "Lisboa Almirante",
+                "Braga Avenida Central"
+              ],
+              "score": 95,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=043396112933"
+            },
+            {
+              "boxId": "5030917107818",
+              "boxName": "Amazing Spider-Man",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 30,
+              "cashPrice": 13,
+              "exchangePrice": 17,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Castelo Branco",
+                "Olhao Algarve Outlet",
+                "Guimaraes Shopping",
+                "Almada Forum",
+                "Madeira Shopping",
+                "Glicínias Plaza",
+                "Centro Vasco Da Gama"
+              ],
+              "score": 95,
+              "titleScore": 0.8,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030917107818"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Wolfenstein: The New Order",
+          "platform": "Retro bundle",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:24.161Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "023155149137",
+              "boxName": "Wolfenstein: The New Order",
+              "categoryName": "Playstation4 Jogos",
+              "sellPrice": 12,
+              "cashPrice": 5,
+              "exchangePrice": 7,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Coimbra",
+                "Vila Nova de Gaia Republica",
+                "Alegro Sintra",
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "Forum Viseu",
+                "Barreiro B Planet",
+                "Maia Shopping",
+                "Torres Vedras Arena Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Telheiras",
+                "Forum Algarve",
+                "Leiria Shopping",
+                "Oeiras Parque",
+                "Parque Nascente"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=023155149137"
+            },
+            {
+              "boxId": "093155148611",
+              "boxName": "Wolfenstein The New Order",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 15,
+              "cashPrice": 6,
+              "exchangePrice": 8,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Vila Nova de Gaia Republica",
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "Braga Avenida Central"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=093155148611"
+            },
+            {
+              "boxId": "93155149243",
+              "boxName": "Wolfenstein: The New Order",
+              "categoryName": "Xbox One Jogos",
+              "sellPrice": 12,
+              "cashPrice": 5,
+              "exchangePrice": 7,
+              "availability": [],
+              "stores": [],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=93155149243"
+            },
+            {
+              "boxId": "093155148727",
+              "boxName": "Wolfenstein The New Order",
+              "categoryName": "Xbox 360 Jogos",
+              "sellPrice": 8,
+              "cashPrice": 3,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra",
+                "Forum Algarve"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=093155148727"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 8,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 8,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 45,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.92039
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 8,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "Retro bundle",
+              "queryTitle": "Athens 2004",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "Retro bundle",
+              "queryTitle": "Dungeon Siege II",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "Retro bundle",
+              "queryTitle": "Gangland",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "Retro bundle",
+              "queryTitle": "Gangsters 2",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "Retro bundle",
+              "queryTitle": "Gothic II",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "Retro bundle",
+              "queryTitle": "RoboCop",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "Retro bundle",
+              "queryTitle": "Spider-Man",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "Retro bundle",
+              "queryTitle": "Wolfenstein: The New Order",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 8,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "other",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Athens 2004",
+              "platform": "Retro bundle",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Dungeon Siege II",
+              "platform": "Retro bundle",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Gangland",
+              "platform": "Retro bundle",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Gangsters 2",
+              "platform": "Retro bundle",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Gothic II",
+              "platform": "Retro bundle",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "RoboCop",
+              "platform": "Retro bundle",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Spider-Man",
+              "platform": "Retro bundle",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Wolfenstein: The New Order",
+              "platform": "Retro bundle",
+              "condition": "Unknown",
+              "mediaType": "other",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 8,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 4,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 0,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "other supported target priority contributes 0 points.",
+          "Identification confidence: medium.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "medium",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "other supported target",
+          "inferredCondition": "Unknown",
+          "mediaType": "other",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/8",
+          "cexIdentityMatchCoverage": "0/8",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/8",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "10843891082",
+      "url": "https://www.vinted.pt/items/10843891082-zelda-2-the-adventure-of-link-nes-en-fra",
+      "title": "Zelda 2 the adventure of link NES en FRA",
+      "description": "Zelda 2 the adventure of link NES en FRA - Vend jeux nes produit original",
       "platform": "NES",
-      "price": 50,
+      "price": 53,
       "currency": "EUR",
       "isBundle": false,
       "sourceTriage": {
@@ -67823,33 +70091,27 @@
         "warnings": []
       },
       "bundleParse": null,
-      "queueKey": "vinted:10406056980",
+      "queueKey": "vinted:10843891082",
       "availability": null,
       "lookups": [
         {
-          "query": "The Legend of Zelda Gold NES Mattel",
+          "query": "Zelda 2 the adventure of link NES en FRA",
           "platform": "NES",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-07T18:23:55.233Z",
-          "confidence": "medium",
+          "fetchedAt": "2026-12-07T20:24:19.495Z",
+          "confidence": "low",
           "match": {
-            "boxId": "045496630324C",
-            "boxName": "Legend Of Zelda, The, Sem Caixa",
-            "categoryName": "NES Jogos",
-            "sellPrice": 70,
-            "cashPrice": 38,
-            "exchangePrice": 47,
-            "availability": [
-              "Disponível em loja",
-              "Disponível online"
-            ],
-            "stores": [
-              "Aveiro",
-              "Forum Algarve"
-            ],
-            "score": 96.7,
-            "titleScore": 0.667,
+            "boxId": "039854000263C",
+            "boxName": "Super Adventure Island 2, Sem Caixa",
+            "categoryName": "Super NES Jogos",
+            "sellPrice": 45,
+            "cashPrice": 20,
+            "exchangePrice": 26,
+            "availability": [],
+            "stores": [],
+            "score": 70,
+            "titleScore": 0.4,
             "platformMatch": true,
             "productKind": "game",
             "productKindMatch": true,
@@ -67862,8 +70124,12 @@
             "cameraVariantExact": true,
             "cameraVariantReason": null,
             "numberingExact": true,
-            "wantedNumbering": [],
-            "resultNumbering": [],
+            "wantedNumbering": [
+              "2"
+            ],
+            "resultNumbering": [
+              "2"
+            ],
             "variantSignals": {
               "version": 1,
               "edition": {
@@ -67890,27 +70156,22 @@
               },
               "hardwareModel": null
             },
-            "url": "https://pt.webuy.com/product-detail?id=045496630324C"
+            "url": "https://pt.webuy.com/product-detail?id=039854000263C"
           },
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "5013156610264C",
-              "boxName": "Legend Of Prince Valiant, The, Sem Caixa",
-              "categoryName": "NES Jogos",
-              "sellPrice": 35,
-              "cashPrice": 15,
-              "exchangePrice": 20,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Leiria Shopping"
-              ],
-              "score": 58.6,
-              "titleScore": 0.286,
-              "platformMatch": true,
+              "boxId": "SNINGBAG054C",
+              "boxName": "Legend Of Zelda II: The Adventure of Link, Sem Caixa",
+              "categoryName": "GBA Jogos",
+              "sellPrice": 32,
+              "cashPrice": 14,
+              "exchangePrice": 18,
+              "availability": [],
+              "stores": [],
+              "score": 72.7,
+              "titleScore": 0.727,
+              "platformMatch": false,
               "productKind": "game",
               "productKindMatch": true,
               "hardwareModelMatch": true,
@@ -67922,8 +70183,12 @@
               "cameraVariantExact": true,
               "cameraVariantReason": null,
               "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "ii"
+              ],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -67950,29 +70215,24 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=5013156610264C"
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBAG054C"
             },
             {
-              "boxId": "045496630324AB",
-              "boxName": "Legend Of Zelda, The, + Manual, Caixa",
+              "boxId": "039854000102C",
+              "boxName": "Adventure Island Part II, The, Sem Caixa",
               "categoryName": "NES Jogos",
-              "sellPrice": 195,
-              "cashPrice": 122,
-              "exchangePrice": 142,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Ubbo"
-              ],
-              "score": 57.1,
-              "titleScore": 0.571,
+              "sellPrice": 42,
+              "cashPrice": 18,
+              "exchangePrice": 24,
+              "availability": [],
+              "stores": [],
+              "score": 70,
+              "titleScore": 0.4,
               "platformMatch": true,
               "productKind": "game",
               "productKindMatch": true,
               "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
+              "mediumIdentityCoherent": true,
               "editionExact": true,
               "baselineOnly": false,
               "missingEditionTerms": [],
@@ -67980,8 +70240,126 @@
               "cameraVariantExact": true,
               "cameraVariantReason": null,
               "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "ii"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=039854000102C"
+            },
+            {
+              "boxId": "039854000263B",
+              "boxName": "Super Adventure Island 2, Sem Manual, Caixa",
+              "categoryName": "Super NES Jogos",
+              "sellPrice": 85,
+              "cashPrice": 46,
+              "exchangePrice": 57,
+              "availability": [],
+              "stores": [],
+              "score": 66.4,
+              "titleScore": 0.364,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed-no-manual",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=039854000263B"
+            },
+            {
+              "boxId": "039854000263AB",
+              "boxName": "Super Adventure Island 2, + Manual, Caixa",
+              "categoryName": "Super NES Jogos",
+              "sellPrice": 98,
+              "cashPrice": 53,
+              "exchangePrice": 66,
+              "availability": [],
+              "stores": [],
+              "score": 66.4,
+              "titleScore": 0.364,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -68008,127 +70386,7 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=045496630324AB"
-            },
-            {
-              "boxId": "0132520021596C",
-              "boxName": "Barbie, Sem Caixa",
-              "categoryName": "NES Jogos",
-              "sellPrice": 30,
-              "cashPrice": 13,
-              "exchangePrice": 17,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Alegro Sintra"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0132520021596C"
-            },
-            {
-              "boxId": "083717110156C",
-              "boxName": "Blades of Steel, Sem Caixa",
-              "categoryName": "NES Jogos",
-              "sellPrice": 12,
-              "cashPrice": 2,
-              "exchangePrice": 4,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Leiria Shopping"
-              ],
-              "score": 30,
-              "titleScore": 0,
-              "platformMatch": true,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": false,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [
-                "steel"
-              ],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": true,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [
-                    "steel"
-                  ],
-                  "isStandard": false
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=083717110156C"
+              "url": "https://pt.webuy.com/product-detail?id=039854000263AB"
             }
           ],
           "error": null,
@@ -68136,19 +70394,19 @@
         }
       ],
       "cexTargetCount": 1,
-      "cexMatchedCount": 1,
-      "cexSellTotal": 70,
-      "cexCashTotal": 38,
-      "cexVoucherTotal": 47,
-      "cexBaselineSellTotal": 70,
-      "cexDiscountPct": 28.6,
-      "cexBaselineDiscountPct": 28.6,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 45,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": -17.8,
       "valuationQueueAttempts": 0,
       "valuationQueueState": "pending",
-      "cexHttpAttempts": 0,
+      "cexHttpAttempts": 1,
       "pricechartingNeededForDealDetection": true,
       "valuation": {
-        "askPrice": 50,
+        "askPrice": 53,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -68179,7 +70437,7 @@
           "references": [
             {
               "platform": "NES",
-              "queryTitle": "The Legend of Zelda Gold NES Mattel",
+              "queryTitle": "Zelda 2 the adventure of link NES en FRA",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -68200,18 +70458,18 @@
           ]
         },
         "cex": {
-          "sellTotal": 70,
-          "cashTotal": 38,
-          "voucherTotal": 47,
-          "identitySellTotal": 70,
-          "identityCashTotal": 38,
-          "identityVoucherTotal": 47
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
         },
         "coverage": {
           "targetCount": 1,
-          "cexIdentityExactCount": 1,
-          "cexExactCount": 1,
-          "cexConditionCompatibleCount": 1,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
           "cexConditionMismatchCount": 0,
           "cexAllHighConfidence": false,
           "pricechartingUsableCount": 0,
@@ -68224,7 +70482,7 @@
           "conditionVerificationRequired": false,
           "componentConditions": [
             {
-              "query": "The Legend of Zelda Gold NES Mattel",
+              "query": "Zelda 2 the adventure of link NES en FRA",
               "platform": "NES",
               "condition": "Unknown",
               "mediaType": "cartridge",
@@ -68237,10 +70495,10 @@
           "provisionalReferenceSource": null
         },
         "conservativeReferenceEur": null,
-        "conservativeReferenceSource": "CeX sell MEDIUM; PriceCharting validation required",
+        "conservativeReferenceSource": null,
         "marketValue": {
           "referenceEur": null,
-          "source": "CeX sell MEDIUM; PriceCharting validation required",
+          "source": null,
           "askSpreadEur": null,
           "channel": "market",
           "dealScoreReference": true
@@ -68248,16 +70506,16 @@
         "liquidationValue": {
           "source": "CeX condition-compatible buyback",
           "channel": "liquidation",
-          "status": "full-nonhigh-confidence",
+          "status": "unavailable",
           "advisoryOnly": true,
           "targetCount": 1,
-          "compatibleCount": 1,
-          "fullCompatibleCoverage": true,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
           "allHighConfidence": false,
-          "cashEur": 38,
-          "voucherEur": 47,
-          "cashSpreadEur": -12,
-          "voucherSpreadEur": -3,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
           "cashAboveAskObserved": false,
           "voucherAboveAskObserved": false,
           "cashArbitrageCandidate": false,
@@ -68273,7 +70531,7 @@
           "economics": 0,
           "identification": 8,
           "valuationCoverage": -16,
-          "cexMatchConfidence": 1,
+          "cexMatchConfidence": -3,
           "pricechartingCoverage": -1,
           "pricechartingMatchConfidence": 0,
           "liquidity": 0,
@@ -68319,8 +70577,8 @@
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "1/1",
-          "cexIdentityMatchCoverage": "1/1",
+          "cexMatchCoverage": "0/1",
+          "cexIdentityMatchCoverage": "0/1",
           "cexConditionMismatchCount": 0,
           "pricechartingCoverage": "0/1",
           "pricechartingMatchConfidence": "unknown",
@@ -68342,8 +70600,1733 @@
       "pricechartingDeferred": false,
       "pricechartingError": false,
       "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11125473664",
+      "url": "https://www.vinted.pt/items/11125473664-jeux-ps2-playstation-2-unite-ou-lot",
+      "title": "Jeux ps2 PlayStation 2 (unité ou lot)",
+      "description": "Lote completo confirmado por análise visual\n• Code Lyoko: Plongez Vers L'Infini\n• Disney-Pixar WALL-E\n• Killer7\n• Smash Court Tennis Pro Tournament 2\n• Tony Hawk's Underground",
+      "platform": "PS2",
+      "price": 75,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "bundle",
+        "confidence": "high",
+        "score": 140,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "Matched bundle/lot search",
+          "PS2 is explicit in title"
+        ],
+        "warnings": []
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Code Lyoko: Plongez Vers L'Infini",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Disney-Pixar WALL-E",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Killer7",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Smash Court Tennis Pro Tournament 2",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Tony Hawk's Underground",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 75,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 15,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 75,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11125473664",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Code Lyoko: Plongez Vers L'Infini",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:19.909Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5390102492977",
+              "boxName": "Code Lyoko - Plongez Vers L'infini",
+              "categoryName": "PSP Jogos",
+              "sellPrice": 6,
+              "cashPrice": 1.4,
+              "exchangePrice": 2,
+              "availability": [],
+              "stores": [],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5390102492977"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Disney-Pixar WALL-E",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:17.278Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "4005209107556",
+            "boxName": "Disney Pixar's Wall-e",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 4,
+            "cashPrice": 0.6,
+            "exchangePrice": 1.2,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Alegro Sintra",
+              "Aqua Portimao Shopping Centre",
+              "Barra Shopping",
+              "Barreiro B Planet",
+              "Braga Parque",
+              "Coimbra",
+              "Forum Algarve",
+              "Forum Castelo Branco",
+              "Forum Madeira",
+              "Glicínias Plaza",
+              "Guimaraes Shopping",
+              "Lisboa Almirante",
+              "Madeira Shopping",
+              "Maia Shopping",
+              "Oeiras Parque",
+              "Olhao Algarve Outlet",
+              "Porto Alameda",
+              "Rio Sul Shopping",
+              "Telheiras",
+              "Torres Vedras Arena Shopping",
+              "Ubbo",
+              "Vila Nova de Gaia Republica"
+            ],
+            "score": 130,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=4005209107556"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5603625171039",
+              "boxName": "Disney Golf",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 5,
+              "cashPrice": 1.2,
+              "exchangePrice": 1.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Avenida Sao Joao Da Madeira",
+                "Forum Montijo",
+                "Leiria Shopping"
+              ],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5603625171039"
+            },
+            {
+              "boxId": "5603625166424",
+              "boxName": "Disney's Dinosaur",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.2,
+              "exchangePrice": 0.4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Centro Vasco Da Gama",
+                "Forum Castelo Branco"
+              ],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5603625166424"
+            },
+            {
+              "boxId": "8717418216948",
+              "boxName": "Disney's G-force",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.2,
+              "exchangePrice": 0.4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra",
+                "Torres Vedras Arena Shopping"
+              ],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=8717418216948"
+            },
+            {
+              "boxId": "4005209077408",
+              "boxName": "Disney Pixar Cars",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Aqua Portimao Shopping Centre",
+                "Aveiro",
+                "Avenida Sao Joao Da Madeira",
+                "Braga Avenida Central",
+                "Braga Parque",
+                "Centro Vasco Da Gama",
+                "Coimbra",
+                "Estacao Viana",
+                "Forum Algarve",
+                "Forum Castelo Branco",
+                "Forum Coimbra",
+                "Forum Madeira",
+                "Forum Viseu",
+                "Guimaraes Shopping",
+                "La Vie Funchal",
+                "LA Vie Guarda",
+                "Leiria Shopping",
+                "Lisboa Almirante",
+                "Madeira Shopping",
+                "Maia Shopping",
+                "Oeiras Parque",
+                "Porto Santa Catarina",
+                "Rio Sul Shopping",
+                "Serra Shopping",
+                "Telheiras",
+                "Torres Vedras Arena Shopping",
+                "Ubbo",
+                "Vila Real Nosso"
+              ],
+              "score": 66.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4005209077408"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Killer7",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:21.149Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SLEGGCS140C",
+              "boxName": "Killer 7, Sem Manual, Caixa",
+              "categoryName": "GameCube Raridades",
+              "sellPrice": 50,
+              "cashPrice": 22,
+              "exchangePrice": 29,
+              "availability": [],
+              "stores": [],
+              "score": 0,
+              "titleScore": 0,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed-no-manual",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS140C"
+            },
+            {
+              "boxId": "SLEGGCS140B",
+              "boxName": "Killer 7, + Manual, Caixa",
+              "categoryName": "GameCube Raridades",
+              "sellPrice": 60,
+              "cashPrice": 27,
+              "exchangePrice": 34,
+              "availability": [],
+              "stores": [],
+              "score": 0,
+              "titleScore": 0,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS140B"
+            },
+            {
+              "boxId": "SLEGGCS140A",
+              "boxName": "Killer 7, Perfeito",
+              "categoryName": "GameCube Raridades",
+              "sellPrice": 70,
+              "cashPrice": 38,
+              "exchangePrice": 47,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra"
+              ],
+              "score": 0,
+              "titleScore": 0,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS140A"
+            },
+            {
+              "boxId": "045496830458C",
+              "boxName": "Killer Instinct, Sem Caixa",
+              "categoryName": "Super NES Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Leiria Shopping"
+              ],
+              "score": 0,
+              "titleScore": 0,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496830458C"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Smash Court Tennis Pro Tournament 2",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:17.278Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "711719642343",
+            "boxName": "Smash Court Tennis Pro Tournament 2",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 1,
+            "cashPrice": 0.01,
+            "exchangePrice": 0.1,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Aveiro",
+              "Forum Algarve",
+              "Forum Viseu",
+              "La Vie Funchal",
+              "Leiria Shopping",
+              "Madeira Shopping",
+              "Olhao Algarve Outlet",
+              "Telheiras",
+              "Ubbo"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "2"
+            ],
+            "resultNumbering": [
+              "2"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=711719642343"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "711719361527",
+              "boxName": "Smash Court Tennis Pro Tournament",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 1,
+              "cashPrice": 0.1,
+              "exchangePrice": 0.3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Alegro Sintra",
+                "Avenida Sao Joao Da Madeira",
+                "Barra Shopping",
+                "Forum Algarve",
+                "Serra Shopping",
+                "Ubbo",
+                "Vila Nova de Gaia Republica"
+              ],
+              "score": 95.9,
+              "titleScore": 0.909,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719361527"
+            },
+            {
+              "boxId": "5603625156487",
+              "boxName": "Virtual Tennis 2",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 3,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Aveiro",
+                "Forum Algarve",
+                "Lisboa Almirante",
+                "Maia Shopping",
+                "Torres Vedras Arena Shopping"
+              ],
+              "score": 74.4,
+              "titleScore": 0.444,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5603625156487"
+            },
+            {
+              "boxId": "5036675001405",
+              "boxName": "Centre Court HardHitter 2",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 2.5,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.7,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum",
+                "Forum Coimbra",
+                "Forum Madeira",
+                "Oeiras Parque"
+              ],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5036675001405"
+            },
+            {
+              "boxId": "4012927022559",
+              "boxName": "Pro Evolution Soccer 2",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.3,
+              "exchangePrice": 0.6,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum",
+                "Aqua Portimao Shopping Centre",
+                "Barra Shopping",
+                "Barreiro B Planet",
+                "Loures Shopping",
+                "Madeira Shopping",
+                "Rio Sul Shopping",
+                "Torres Vedras Arena Shopping"
+              ],
+              "score": 70,
+              "titleScore": 0.4,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2"
+              ],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927022559"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Tony Hawk's Underground",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-07T20:24:22.379Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "5030917021589",
+              "boxName": "Tony Hawk's Underground",
+              "categoryName": "GameCube Jogos",
+              "sellPrice": 2.5,
+              "cashPrice": 0.4,
+              "exchangePrice": 0.7,
+              "availability": [],
+              "stores": [],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030917021589"
+            },
+            {
+              "boxId": "5030917025983",
+              "boxName": "Tony Hawk's Underground 2",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 12,
+              "cashPrice": 2,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Vila Nova de Gaia Republica",
+                "Lisboa Almirante",
+                "Porto Alameda",
+                "Estacao Viana",
+                "Olhao Algarve Outlet",
+                "Forum Viseu",
+                "Lisboa Chiado",
+                "Guimaraes Shopping",
+                "Leiria Shopping",
+                "Forum Madeira",
+                "Barreiro B Planet",
+                "Avenida Sao Joao Da Madeira"
+              ],
+              "score": 90.7,
+              "titleScore": 0.857,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030917025983"
+            },
+            {
+              "boxId": "5030917022203",
+              "boxName": "Tony Hawks Underground",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 12,
+              "cashPrice": 2,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Vila Real Nosso",
+                "Ubbo",
+                "Forum Madeira",
+                "Madeira Shopping",
+                "Torres Vedras Arena Shopping",
+                "Centro Vasco Da Gama",
+                "Leiria Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Estacao Viana",
+                "LA Vie Guarda",
+                "Guimaraes Shopping",
+                "Forum Montijo",
+                "Forum Viseu"
+              ],
+              "score": 66.7,
+              "titleScore": 0.667,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": false,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030917022203"
+            },
+            {
+              "boxId": "5030917027758",
+              "boxName": "Tony Hawk's Underground 2: Remix",
+              "categoryName": "PSP Jogos",
+              "sellPrice": 8,
+              "cashPrice": 1.9,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Madeira",
+                "Leiria Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Braga Parque",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Avenida Sao Joao Da Madeira",
+                "Rio Sul Shopping",
+                "Forum Montijo",
+                "Guimaraes Shopping",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Vila Nova de Gaia Republica",
+                "Porto Santa Catarina"
+              ],
+              "score": 50,
+              "titleScore": 0.75,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [],
+              "resultNumbering": [
+                "2"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=5030917027758"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 5,
+      "cexMatchedCount": 2,
+      "cexSellTotal": 5,
+      "cexCashTotal": 0.61,
+      "cexVoucherTotal": 1.3,
+      "cexBaselineSellTotal": 5,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 3,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 75,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.92039
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 5,
+          "matchedCount": 2,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "PS2",
+              "queryTitle": "Code Lyoko: Plongez Vers L'Infini",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Disney Pixar's Wall-e",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Killer7",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "medium",
+              "matchedBy": "token-boundary-equivalent",
+              "localTitle": "Killer 7",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/killer-7",
+              "looseUsd": 11.14,
+              "cibUsd": 18.75,
+              "newUsd": 66.28,
+              "looseEur": 10.25,
+              "cibEur": 17.26,
+              "newEur": 61,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Smash Court Tennis Pro Tournament 2",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Smash Court Tennis Pro Tournament 2",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/smash-court-tennis-pro-tournament-2",
+              "looseUsd": 3.23,
+              "cibUsd": 5.72,
+              "newUsd": 17.37,
+              "looseEur": 2.97,
+              "cibEur": 5.26,
+              "newEur": 15.99,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Tony Hawk's Underground",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": 5,
+          "identityCashTotal": 0.61,
+          "identityVoucherTotal": 1.3
+        },
+        "coverage": {
+          "targetCount": 5,
+          "cexIdentityExactCount": 2,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 2,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
+          "componentConditions": [
+            {
+              "query": "Code Lyoko: Plongez Vers L'Infini",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Disney-Pixar WALL-E",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Killer7",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Smash Court Tennis Pro Tournament 2",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Tony Hawk's Underground",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            }
+          ],
+          "cexConditionMismatchCount": 2,
+          "cexConditionMismatches": [
+            {
+              "query": "Disney-Pixar WALL-E",
+              "boxName": "Disney Pixar's Wall-e",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            },
+            {
+              "query": "Smash Court Tennis Pro Tournament 2",
+              "boxName": "Smash Court Tennis Pro Tournament 2",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            }
+          ],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 5,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 2,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "PS1/PS2 priority contributes 2 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "2 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "PS1/PS2",
+          "inferredCondition": "Unknown",
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/5",
+          "cexIdentityMatchCoverage": "2/5",
+          "cexConditionMismatchCount": 2,
+          "pricechartingCoverage": "0/5",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
     }
   ],
   "errors": [],
-  "generationId": "cdfc47a0-54b8-4dca-9889-cb96aafb01cb"
+  "generationId": "40ea9c65-9cb4-440f-aa6f-a9edcdfe5eea"
 }
