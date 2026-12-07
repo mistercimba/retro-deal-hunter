@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-06T21:48:54.768Z",
-    "catalogGeneratedAt": "2026-12-06T21:48:53.349Z",
+    "generatedAt": "2026-12-07T01:48:56.523Z",
+    "catalogGeneratedAt": "2026-12-07T01:48:54.725Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5262,
+    "currentOnlineCount": 5259,
     "trackedProductCount": 16535,
-    "eventCount": 19,
+    "eventCount": 3,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 6,
-      "OUT_OF_STOCK": 13,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 3,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,194 +23,34 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "RESTOCK",
-      "key": "DS|045496740504",
-      "at": "2026-12-06T21:48:54.768Z",
+      "type": "OUT_OF_STOCK",
+      "key": "DS|45496740481",
+      "at": "2026-12-07T01:48:56.523Z",
       "freshnessState": "live-confirmed",
       "platform": "DS",
-      "boxId": "045496740504",
-      "boxName": "Legend of Zelda: Spirit Tracks",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496740504"
+      "boxId": "45496740481",
+      "boxName": "Style Boutique",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=45496740481"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "DS|5030930043667",
-      "at": "2026-12-06T21:48:54.768Z",
+      "key": "PS2|5030917061097",
+      "at": "2026-12-07T01:48:56.523Z",
       "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5030930043667",
-      "boxName": "Need for Speed Underground 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030930043667"
+      "platform": "PS2",
+      "boxId": "5030917061097",
+      "boxName": "Marvel Ultimate Alliance 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917061097"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1108AB",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1108AB",
-      "boxName": "Breath of Fire III, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1108AB"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS1|SPS1G1199A",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1199A",
-      "boxName": "Crash Bandicoot 3: Warped, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1199A"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS1|SPS1G1441B",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1441B",
-      "boxName": "Gran Turismo: The Real Driving Simulator, Platinum Ed., Sem Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1441B"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|3307210165626",
-      "at": "2026-12-06T21:48:54.768Z",
+      "key": "PS2|5060125481943",
+      "at": "2026-12-07T01:48:56.523Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "3307210165626",
-      "boxName": "Rainbow Six 3",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210165626"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|3348542188914",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3348542188914",
-      "boxName": "Van helsing",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3348542188914"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|3760049399042",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3760049399042",
-      "boxName": "Garfield",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3760049399042"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|4005209039680",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "4005209039680",
-      "boxName": "MX2002 Featuring Ricky Carmichael",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209039680"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|4005209095716",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "4005209095716",
-      "boxName": "Juiced 2: Hot Import Nights",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209095716"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5030917019791",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5030917019791",
-      "boxName": "X-Men 2 - Wolverines Revenge",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917019791"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5030917065842",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5030917065842",
-      "boxName": "X-Men Origins Wolverine",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917065842"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5037930071799",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5037930071799",
-      "boxName": "Area 51",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5037930071799"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5051272000774",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5051272000774",
-      "boxName": "Thomas & Friends A Day At The Races",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5051272000774"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5603625160033",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5603625160033",
-      "boxName": "America's 10 Most Wanted",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625160033"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5603625225473",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5603625225473",
-      "boxName": "Call Of Duty Trilogy (3 Disc)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625225473"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|711719907121",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "711719907121",
-      "boxName": "Ratchet & Clank Size Matters",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=711719907121"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|8717418142155",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "8717418142155",
-      "boxName": "Disney Princess Enchanted Journey",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=8717418142155"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Wii|5060073308101",
-      "at": "2026-12-06T21:48:54.768Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5060073308101",
-      "boxName": "Champion Jockey",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060073308101"
+      "boxId": "5060125481943",
+      "boxName": "Zombie Hunters 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125481943"
     }
   ]
 }
