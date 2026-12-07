@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T07:23:47.660Z
+Generated: 2026-12-07T08:22:42.521Z
 Detail provider: direct-browser
-New candidates received: 232
+New candidates received: 105
 Carried from previous queue: 299
-Review queue considered: 531
-Uncached candidates before retention: 531
+Review queue considered: 404
+Uncached candidates before retention: 404
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 231 (0 stale + 231 over capacity)
+Evicted by queue retention: 104 (0 stale + 104 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda Switch | Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario | 35.00 EUR | — | Switch explicit/inferred in search listing | Lot 3 manettes filaires wired controller Nintendo Switch 1 et 2 Power A Zelda, Pikachu, Mario - ATTENTION 1 seul câble pour les 3 manettes !! (câble avec encoche voir photos) wired controller Lot de … | — | [Open on Vinted](https://www.vinted.pt/items/9120982127-lot-3-manettes-filaires-wired-controller-nintendo-switch-1-et-2-power-a-zelda-pikachu-mario) |
+| Zelda NES | NES The Legend of Zelda handleiding | 15.00 EUR | — | NES confirmed | NES The Legend of Zelda handleiding - Mist voor- en achterkant en is gebruikt. | — | [Open on Vinted](https://www.vinted.pt/items/11106366538-nes-the-legend-of-zelda-handleiding) |
 
 ## Deferred
 
 - Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
-- NES The Legend of Zelda handleiding — remains in bounded persistent queue; detail budget exhausted for this run
 - Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -303,14 +302,15 @@ Terminal detail failures evicted: 0
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube français — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube Violette Manette & Cables officiels DBZ Budokai 2 Sonic NFS — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube + 2 jeux — remains in bounded persistent queue; detail budget exhausted for this run

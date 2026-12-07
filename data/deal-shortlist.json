@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T07:24:32.652Z",
-    "sourceGeneratedAt": "2026-12-07T07:24:31.992Z",
+    "generatedAt": "2026-12-07T08:24:39.605Z",
+    "sourceGeneratedAt": "2026-12-07T08:24:38.789Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 98,
+    "evaluatedCount": 102,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "47771021921",
+      "runId": "47779451588",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -33,11 +33,117 @@
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 0,
-      "matchedTargetCount": 0
+      "matchedItemCount": 1,
+      "matchedTargetCount": 1
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11106366538",
+      "url": "https://www.vinted.pt/items/11106366538-nes-the-legend-of-zelda-handleiding",
+      "title": "NES The Legend of Zelda handleiding",
+      "platform": "NES",
+      "askPrice": 15,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 70,
+        "cashEur": 38,
+        "voucherEur": 47
+      },
+      "conservativeReferenceEur": 70,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.2143,
+      "absoluteSpreadEur": 55,
+      "score": 89,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 21.4% of the conservative reference (55.00 EUR spread).",
+        "Zelda NES priority contributes 8 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11106366538",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-06T11:21:20.712Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      },
+      "huntTarget": {
+        "version": 1,
+        "mode": "shadow",
+        "primary": {
+          "targetId": "nes:the-legend-of-zelda",
+          "priority": "P1",
+          "state": "active",
+          "targetType": "game",
+          "rolloutPhase": "A",
+          "matchingMode": "automatic",
+          "matchConfidence": "medium",
+          "matchReasons": [
+            "platform-compatible",
+            "title-phrase",
+            "region-unverified"
+          ],
+          "matchedName": "The Legend of Zelda",
+          "region": "PAL",
+          "fulfillment": null,
+          "conditions": [
+            {
+              "label": "Loose",
+              "maxPayEur": 50,
+              "dealTargetEur": 40,
+              "basis": "PAL loose",
+              "confidence": null
+            }
+          ]
+        },
+        "matches": [
+          {
+            "targetId": "nes:the-legend-of-zelda",
+            "priority": "P1",
+            "state": "active",
+            "targetType": "game",
+            "rolloutPhase": "A",
+            "matchingMode": "automatic",
+            "matchConfidence": "medium",
+            "matchReasons": [
+              "platform-compatible",
+              "title-phrase",
+              "region-unverified"
+            ],
+            "matchedName": "The Legend of Zelda",
+            "region": "PAL",
+            "fulfillment": null,
+            "conditions": [
+              {
+                "label": "Loose",
+                "maxPayEur": 50,
+                "dealTargetEur": 40,
+                "basis": "PAL loose",
+                "confidence": null
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "source": "vinted",
       "id": "10923596984",
@@ -469,55 +575,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-06T22:21:28.449Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "olx",
-      "id": "IDBOmJy",
-      "url": "https://www.olx.pt/d/anuncio/4-jogos-nintendo-ds-IDBOmJy.html",
-      "title": "4 jogos Nintendo Ds",
-      "platform": "DS",
-      "askPrice": 20,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 62,
-        "cashEur": 21,
-        "voucherEur": 27
-      },
-      "conservativeReferenceEur": 62,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.3226,
-      "absoluteSpreadEur": 42,
-      "score": 66,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 32.3% of the conservative reference (42.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: medium.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "olx:IDBOmJy",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-10-11T02:28:26.226Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
