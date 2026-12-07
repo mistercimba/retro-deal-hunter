@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T14:24:07.069Z",
+    "generatedAt": "2026-12-07T17:25:10.417Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 260,
+    "feedbackSuppressedCount": 248,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 167,
-      "terminal-card:standalone-accessory": 82,
-      "terminal-card:wanted-only": 3,
+      "terminal-card:unsupported-platform": 150,
+      "terminal-card:standalone-accessory": 88,
+      "terminal-card:wanted-only": 2,
       "terminal-card:per-item-catalogue": 8
     },
-    "directLinksFound": 1648,
+    "directLinksFound": 1660,
     "candidates": 2,
-    "eligible": 113,
+    "eligible": 98,
     "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18777,
-    "reviewQueueRemaining": 18777,
+    "detailDeferred": 18794,
+    "reviewQueueRemaining": 18794,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -75,7 +75,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -107,8 +107,8 @@
           "query": "lote gamecube",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 78,
-          "seenStreak": 1,
+          "uniqueIds": 76,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -119,7 +119,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 6,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -130,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -173,8 +173,8 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 37,
-          "seenStreak": 3,
+          "uniqueIds": 39,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -194,12 +194,12 @@
           "label": "Bundle",
           "query": "lote nintendo 64",
           "pageCap": 4,
-          "pagesFetched": 1,
-          "uniqueIds": 39,
-          "seenStreak": 6,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -251,7 +251,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 5,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -294,7 +294,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 98,
+          "uniqueIds": 101,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -305,8 +305,8 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 99,
-          "seenStreak": 1,
+          "uniqueIds": 100,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -315,11 +315,11 @@
           "label": "PS2",
           "query": "jogos ps2",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 101,
+          "pagesFetched": 1,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
@@ -361,7 +361,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 43,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -372,7 +372,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -404,7 +404,7 @@
           "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 46,
+          "uniqueIds": 45,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -448,8 +448,8 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
-          "seenStreak": 0,
+          "uniqueIds": 51,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -460,7 +460,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 7,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -469,39 +469,40 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 92,
-      "attemptedListings": 4,
-      "completedThisRun": 83,
-      "cacheHitsThisRun": 80,
+      "queuedForVisual": 95,
+      "attemptedListings": 1,
+      "completedThisRun": 78,
+      "cacheHitsThisRun": 78,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 0,
-      "deferredThisRun": 9,
+      "failedThisRun": 1,
+      "deferredThisRun": 16,
       "noImagesThisRun": 0,
-      "imagesSelected": 15,
+      "imagesSelected": 6,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 90497,
+      "elapsedMs": 34107,
       "provider": {
-        "apiRequests": 8,
+        "apiRequests": 4,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
         "primaryApiRequests": 1,
-        "fallbackApiRequests": 7,
+        "fallbackApiRequests": 3,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 4,
-        "transientRetries": 4,
+        "fallbackTransientRetries": 2,
+        "transientRetries": 2,
         "fallbackActive": true,
         "fallbackActivations": 1,
-        "circuitBreakerOpen": false,
-        "resilienceCircuitBreakerOpen": false
+        "circuitBreakerOpen": true,
+        "resilienceCircuitBreakerOpen": true
       },
       "statusCounts": {
-        "deferred": 9,
-        "completed": 216
+        "completed": 226,
+        "deferred": 16,
+        "failed": 1
       }
     },
     "qualityFilterVersion": 5,
@@ -519,43 +520,51 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJyhQl",
-      "url": "https://www.olx.pt/d/anuncio/metroid-prime-remastered-switch-IDJyhQl.html",
-      "title": "Metroid Prime Remastered [SWITCH]",
-      "description": "Jogo Metroid Prime Remastered ainda selado para a Nintendo Switch",
-      "price": 55,
+      "id": "IDHTfUO",
+      "url": "https://www.olx.pt/d/anuncio/7-jogos-ps2-como-novos-IDHTfUO.html",
+      "title": "7 Jogos Ps2, como novos!",
+      "description": "7 Jogos Ps2, como novos muito bem estimados, têm também o selo original e as devidas instruções tudo completo, vendo o conjunto! Adicionei mais 2 que eram 5 para quem tem visto o anúncio 2 'Smack Down' e uma capa e devidas instruções do Jogo Athens 2004 este sem CD. O preço é pelos 7 Jogos, individual o preço é 10€ cada, o Black 20€. Entrego em mãos em Amora ou envio após transferência bancária portes a cargo do comprador. Aceito mbway se for da sua preferência.",
+      "price": 45,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/k5av8coy0q3b2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/fo55oidlzkpb1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/k5av8coy0q3b2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a3agx007onz41-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/k5av8coy0q3b2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fo55oidlzkpb1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/75rymdpg7bbo-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vnq3yjebwgwv-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/s9xwik6y2nu61-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lxivbst95olq3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fo55oidlzkpb1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T14:31:14.729Z",
+      "fetchedAt": "2026-12-07T17:32:09.760Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Metroid Prime Remastered [SWITCH]",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 55,
+        "advertisedTitle": "7 Jogos Ps2, como novos!",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 45,
         "currency": "EUR",
-        "description": "Jogo Metroid Prime Remastered ainda selado para a Nintendo Switch",
+        "description": "7 Jogos Ps2, como novos muito bem estimados, têm também o selo original e as devidas instruções tudo completo, vendo o conjunto! Adicionei mais 2 que eram 5 para quem tem visto o anúncio 2 'Smack Down' e uma capa e devidas instruções do Jogo Athens 2004 este sem CD. O preço é pelos 7 Jogos, individual o preço é 10€ cada, o Black 20€. Entrego em mãos em Amora ou envio após transferência bancária portes a cargo do comprador. Aceito mbway se for da sua preferência.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/k5av8coy0q3b2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a3agx007onz41-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/k5av8coy0q3b2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fo55oidlzkpb1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/75rymdpg7bbo-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vnq3yjebwgwv-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/s9xwik6y2nu61-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lxivbst95olq3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fo55oidlzkpb1-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
+          "bundle": true,
+          "perItemPrice": 10,
           "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 7,
           "soldSignal": false,
-          "exclusionSignal": false,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "cd"
+          ]
         },
         "visualEvidence": [],
         "visualTitle": null,
@@ -567,8 +576,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Metroid Prime Remastered [SWITCH]",
-          "advertisedPlatform": "Switch",
+          "advertisedTitle": "7 Jogos Ps2, como novos!",
+          "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -577,44 +586,50 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
+        "conflicts": [
+          {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 10 EUR per item; advertised price is not a whole-lot price."
+          }
+        ],
         "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "visualEvidenceStatus": "failed",
+        "visualEvidenceError": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
       },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 40,
-      "identifiedTargetPriority": 45,
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
+          "label": "PS2",
+          "query": "jogos ps2",
           "overlapTerms": [
-            "switch"
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 45,
-      "dealScore": 40,
-      "effectivePrice": 55,
-      "priceNote": null,
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 65,
+      "effectivePrice": 45,
+      "priceNote": "Descrição indica 10 EUR cada",
       "priceInterpretation": {
-        "advertisedPrice": 55,
-        "effectivePrice": 55,
-        "saleMode": "advertised",
-        "note": null
+        "advertisedPrice": 45,
+        "effectivePrice": null,
+        "saleMode": "per-item",
+        "note": "Descrição indica 10 EUR cada"
       },
-      "skipAutomatedValuation": false,
+      "skipAutomatedValuation": true,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch"
+          "label": "PS2",
+          "query": "jogos ps2"
         }
       ],
       "verdict": "REVIEW",
@@ -627,70 +642,77 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 55,
+        "headlinePriceEur": 45,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 55,
+        "effectivePriceEur": 45,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
+        "priceVariants": [
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "7 Jogos Ps2, como novos muito bem estimados, têm também o selo original e as devidas instruções tudo completo, vendo o conjunto! Adicionei mais 2 que eram 5 para quem tem visto o anúncio 2 'Smack Down' e uma capa e devid"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "7 Jogos Ps2, como novos muito bem estimados, têm também o selo original e as devidas instruções tudo completo, vendo o conjunto! Adicionei mais 2 que eram 5 para quem tem visto o anúncio 2 'Smack Down' e uma capa e devid"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
         "firstDirectObservedAt": "2026-12-07T14:24:07.069Z",
-        "detailSelectedAt": "2026-12-07T14:29:45.632Z",
-        "detailFetchedAt": "2026-12-07T14:31:14.729Z",
+        "detailSelectedAt": "2026-12-07T17:30:38.124Z",
+        "detailFetchedAt": "2026-12-07T17:32:09.760Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDILhHz",
-      "url": "https://www.olx.pt/d/anuncio/garrafa-trmica-zelda-IDILhHz.html",
-      "title": "Garrafa térmica Zelda",
-      "description": "Entrego em mãos na zona de Benfica. Não envio por correio.",
-      "price": 10,
+      "id": "IDFEkTl",
+      "url": "https://www.olx.pt/d/anuncio/pack-5-jogos-ps2-IDFEkTl.html",
+      "title": "Pack 5 jogos PS2",
+      "description": "5 jogos usados para Playstation 2 em perfeito estado (NFS Underground já vendido) Cada unidade é vendida a 10€. Caso o cliente queira todos os jogos, será feita uma redução de preço global.",
+      "price": 40,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/f8kjn6v9945h-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/c4e1gf0tmrkr-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/30f9mtfzwn841-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ahkkztp396rq3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f8kjn6v9945h-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f8kjn6v9945h-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T14:30:13.641Z",
+      "fetchedAt": "2026-12-07T17:32:09.111Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Garrafa térmica Zelda",
-        "advertisedPlatform": null,
-        "advertisedPrice": 10,
+        "advertisedTitle": "Pack 5 jogos PS2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 40,
         "currency": "EUR",
-        "description": "Entrego em mãos na zona de Benfica. Não envio por correio.",
+        "description": "5 jogos usados para Playstation 2 em perfeito estado (NFS Underground já vendido) Cada unidade é vendida a 10€. Caso o cliente queira todos os jogos, será feita uma redução de preço global.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/c4e1gf0tmrkr-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/30f9mtfzwn841-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ahkkztp396rq3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f8kjn6v9945h-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f8kjn6v9945h-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
+          "statedCount": 5,
+          "soldSignal": true,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
@@ -704,8 +726,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Garrafa térmica Zelda",
-          "advertisedPlatform": null,
+          "advertisedTitle": "Pack 5 jogos PS2",
+          "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -717,32 +739,32 @@
         "conflicts": [],
         "confidence": "text-only",
         "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis shared budget exhausted (8 Gemini API requests per run)"
+        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
       },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 105,
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes",
+          "label": "PS2",
+          "query": "jogos ps2",
           "overlapTerms": [
-            "zelda"
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 15,
-      "effectivePrice": 10,
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 40,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
         "saleMode": "advertised",
         "note": null
       },
@@ -750,8 +772,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes"
+          "label": "PS2",
+          "query": "jogos ps2"
         }
       ],
       "verdict": "REVIEW",
@@ -764,12 +786,18 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
+        "headlinePriceEur": 40,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
+        "effectivePriceEur": 40,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [],
+        "priceVariants": [
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "5 jogos usados para Playstation 2 em perfeito estado (NFS Underground já vendido) Cada unidade é vendida a 10€. Caso o cliente queira todos os jogos, será feita uma redução de preço global."
+          }
+        ],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
@@ -777,16 +805,16 @@
       "dealTiming": {
         "version": 1,
         "firstDirectObservedAt": "2026-12-07T14:24:07.069Z",
-        "detailSelectedAt": "2026-12-07T14:29:45.632Z",
-        "detailFetchedAt": "2026-12-07T14:30:13.641Z",
+        "detailSelectedAt": "2026-12-07T17:30:38.124Z",
+        "detailFetchedAt": "2026-12-07T17:32:09.111Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
       }
     }
   ],
-  "generationId": "6aa4caca-d694-48e1-b436-dcc1b6462daa"
+  "generationId": "0bfada9a-bb54-45d2-a1dc-6b0716399f30"
 }
