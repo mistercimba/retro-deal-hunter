@@ -1,13 +1,13 @@
 # New OLX retro candidates
 
-Generated: 2026-12-07T02:23:58.361Z
+Generated: 2026-12-07T05:23:56.209Z
 Candidates: 4
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed; Magic means a real bulk/collection, not tiny lots or accessories.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | DS | Vendo 2 jogos para nintendoDS | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/vendo-2-jogos-para-nintendods-IDJKAPt.html) |
-| Bundle | N64 | Nintendo 64 N64 Completa. Jogos N64 Mario Kart Consola retro coleção | 120,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/nintendo-64-n64-completa-jogos-n64-mario-kart-consola-retro-coleo-IDJjz4T.html) |
-| Bundle | GBA | Coleção Jogos Gameboy Advance/Color | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/coleo-jogos-gameboy-advance-color-IDIFdbU.html) |
-| Single | PS2 | Jogos de ps2 e ps3 para coleção | 3,00 EUR (Descrição indica preços desde 3 EUR) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-de-ps2-e-ps3-para-coleo-IDJ5EZW.html) |
+| Bundle | DS | 2 Jogos Nintendo Ds | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-IDHddAL.html) |
+| Bundle | Switch | Nintendo switch conjunto | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/nintendo-switch-conjunto-IDIvZcY.html) |
+| Bundle | PS2 | Pack SmackDown VS Raw - Playstation 2 | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/pack-smackdown-vs-raw-playstation-2-IDySNY7.html) |
+| Bundle | Switch | Lote Material Informático (Mini PC Lenovo i5, Monitor Dell, SSDs, Gráfica Quadro, Webcams, Switch) | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-material-informtico-mini-pc-lenovo-i5-monitor-dell-ssds-grfica-quadro-webcams-switch-IDJKABp.html) |
