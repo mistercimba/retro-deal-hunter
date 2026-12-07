@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T20:23:11.049Z
+Generated: 2026-12-07T21:22:44.699Z
 Detail provider: direct-browser
-New candidates received: 130
+New candidates received: 74
 Carried from previous queue: 299
-Review queue considered: 429
-Uncached candidates before retention: 428
+Review queue considered: 373
+Uncached candidates before retention: 373
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 128 (0 stale + 128 over capacity)
+Evicted by queue retention: 73 (0 stale + 73 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 the adventure of link NES en FRA | 53.00 EUR | — | NES confirmed | Zelda 2 the adventure of link NES en FRA - Vend jeux nes produit original | — | [Open on Vinted](https://www.vinted.pt/items/10843891082-zelda-2-the-adventure-of-link-nes-en-fra) |
+| Zelda Switch | Lot zelda skywardsword switch 1 et 2 | 130.00 EUR | — | Switch explicit/inferred in search listing | Lot zelda skywardsword switch 1 et 2 - Lot comprenant. Le jeux neuf scellé. Le steelbook skywardsword officiel. Un medaillon bouclier skywardsword. Et une épée pour manette switch pour une immersion … | — | [Open on Vinted](https://www.vinted.pt/items/10853440323-lot-zelda-skywardsword-switch-1-et-2) |
 
 ## Deferred
 
@@ -32,7 +32,6 @@ Terminal detail failures evicted: 0
 - Jeux de console super Nintendo nes zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - zelda ii the adventure of link nes fra cartouche gold nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Zelda II NOE — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot zelda skywardsword switch 1 et 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - jeu nintendo nes Zelda 2"the adventure of link" — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II – The Adventure of Link – Nintendo NES – Cartouche originale — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES Zelda II The adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
@@ -314,8 +313,8 @@ Terminal detail failures evicted: 0
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube Violette Manette & Cables officiels DBZ Budokai 2 Sonic NFS — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube français — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube + 2 jeux — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,4 @@ Terminal detail failures evicted: 0
 - 11 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Jeux pc différents titres (unité ou lot) — Explicit unsupported platform in title
+- 🎮 The Legend of Zelda: Oracle of Seasons – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
