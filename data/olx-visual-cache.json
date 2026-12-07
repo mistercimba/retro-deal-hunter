@@ -1,6 +1,129 @@
 {
   "version": 1,
   "entries": {
+    "2b1f30f3d314d474fe68e8861bacef6afad9cf5e39d15528dfb6886c48cda2ec": {
+      "createdAt": "2026-12-07T08:36:12.711Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "The Legend of Zelda: Phantom Hourglass Instruction Booklet",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": "UKV",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "The Legend of Zelda: Phantom Hourglass Instruction Booklet",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": "UKV",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "940ccf276b1a03efe55db40543b7f081ce5919d4b609c4880802db18d239aa85": {
+      "createdAt": "2026-12-07T08:36:05.229Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Spirit Tracks",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Spirit Tracks",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Spirit Tracks",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 2,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Spirit Tracks",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 3,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "aa1caf04b72232e1296854247b2b2bcc54ad9b4f2758753a3ad59e1604c13e7d": {
+      "createdAt": "2026-12-07T08:35:57.618Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "The Legend of Zelda: Tears of the Kingdom Gaming Mousepad",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "3e6b75ea252cc20b3ef7656025b9161274df5db1a12ced55979ca0dc4d407362": {
       "createdAt": "2026-12-07T05:32:12.720Z",
       "model": "gemini-3.5-flash-lite",
@@ -121896,71 +122019,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "be740753c73521b4e2e81084f1dab8c3be199555a900fe0d303cd0b95e1c72f6": {
-      "createdAt": "2026-09-06T09:31:08.821Z",
-      "model": "gemini-3.7-flash",
-      "findings": []
-    },
-    "7b21480df43c7584f68c7a58615684a536e71a406b06df8dd93adc0e5db4079e": {
-      "createdAt": "2026-09-06T09:31:00.173Z",
-      "model": "gemini-3.7-flash",
-      "findings": []
-    },
-    "fc146dee90d3471b4a1a760f8a6990cf104dd0b601eeb9af7e317d4983cbaa33": {
-      "createdAt": "2026-09-06T09:30:55.525Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "item-count",
-          "label": "3 Nintendo Switch games overview",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 3,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Kao the Kangaroo",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Max: The Curse of Brotherhood",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Urban Trial Tricky",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-07T05:32:12.720Z"
+  "updatedAt": "2026-12-07T08:36:12.711Z"
 }

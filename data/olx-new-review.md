@@ -1,13 +1,12 @@
 # New OLX retro candidates
 
-Generated: 2026-12-07T05:23:56.209Z
-Candidates: 4
+Generated: 2026-12-07T08:26:00.355Z
+Candidates: 3
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed; Magic means a real bulk/collection, not tiny lots or accessories.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | DS | 2 Jogos Nintendo Ds | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-IDHddAL.html) |
-| Bundle | Switch | Nintendo switch conjunto | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/nintendo-switch-conjunto-IDIvZcY.html) |
-| Bundle | PS2 | Pack SmackDown VS Raw - Playstation 2 | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/pack-smackdown-vs-raw-playstation-2-IDySNY7.html) |
-| Bundle | Switch | Lote Material Informático (Mini PC Lenovo i5, Monitor Dell, SSDs, Gráfica Quadro, Webcams, Switch) | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-material-informtico-mini-pc-lenovo-i5-monitor-dell-ssds-grfica-quadro-webcams-switch-IDJKABp.html) |
+| Single | Zelda | Tapete Gamer para rato da The Legend Of Zelda/Artigo Oficial e Novo! | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/tapete-gamer-para-rato-da-the-legend-of-zelda-artigo-oficial-e-novo-IDIWaeY.html) |
+| Single | DS | Zelda Spirit Tracks Nintendo DS | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-spirit-tracks-nintendo-ds-IDJfEfJ.html) |
+| Single | GBA | Jogos game Boy Advance Megaman & Castlevania | 15,00 EUR (Descrição indica 15 EUR cada) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-game-boy-advance-megaman-castlevania-IDJ8KWk.html) |
