@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T17:22:43.984Z
+Generated: 2026-12-07T18:23:02.238Z
 Detail provider: direct-browser
-New candidates received: 85
+New candidates received: 90
 Carried from previous queue: 299
-Review queue considered: 384
-Uncached candidates before retention: 383
+Review queue considered: 389
+Uncached candidates before retention: 389
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 83 (0 stale + 83 over capacity)
+Evicted by queue retention: 89 (0 stale + 89 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,16 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda nes | 50.00 EUR | — | NES confirmed | Zelda nes - Je vends ce jeu The Legend of Zelda sur Nintendo NES, idéal pour les collectionneurs et amateurs de jeux rétro. - Titre : The Legend of Zelda - Type de produit : Jeu vidéo - Plateforme : … | — | [Open on Vinted](https://www.vinted.pt/items/10572551465-zelda-nes) |
+| Zelda NES | The Legend of Zelda Gold NES Mattel | 50.00 EUR | — | NES confirmed | The Legend of Zelda Gold NES Mattel - Le fotografie che corredano l'inserzione illustrano esattamente l'oggetto che riceverete. Per altre foto, video dove è possibile o per qualsiasi altro dettaglio … | — | [Open on Vinted](https://www.vinted.pt/items/10406056980-the-legend-of-zelda-gold-nes-mattel) |
 
 ## Deferred
 
 - Jeu the legend of Zelda Nintendo entertainment system nes en loose — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux de console super Nintendo nes zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - zelda ii the adventure of link nes fra cartouche gold nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Zelda II NOE — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Gold NES Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of link NES en FRA — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot zelda skywardsword switch 1 et 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - jeu nintendo nes Zelda 2"the adventure of link" — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,9 +325,3 @@ Terminal detail failures evicted: 0
 - 11 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Pas de Locker. Jeu Metal gear solid pour console gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot van 13 Nintendo GameCube spellen — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot de 15 jeux ps3 — Explicit unsupported platform in title

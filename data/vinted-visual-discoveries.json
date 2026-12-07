@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T17:23:46.055Z",
-    "sourceReviewGeneratedAt": "2026-12-07T17:22:43.984Z",
-    "sourceCandidatesGeneratedAt": "2026-12-07T17:21:32.957Z",
+    "generatedAt": "2026-12-07T18:23:55.073Z",
+    "sourceReviewGeneratedAt": "2026-12-07T18:23:02.238Z",
+    "sourceCandidatesGeneratedAt": "2026-12-07T18:21:48.370Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 76,
-    "visualInputCount": 77,
+    "freshCandidateInputCount": 84,
+    "visualInputCount": 85,
     "enabled": true,
-    "eligibleCount": 77,
+    "eligibleCount": 85,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 4,
-      "zelda-other": 2,
-      "gamecube": 1,
-      "ps1-ps2": 65,
-      "bundle": 4,
-      "other": 1
+      "zelda-nes": 1,
+      "zelda-other": 3,
+      "gamecube": 2,
+      "ps1-ps2": 74,
+      "bundle": 5,
+      "other": 0
     },
     "selectedByBucket": {
-      "zelda-nes": 2,
-      "zelda-other": 1,
+      "zelda-nes": 1,
+      "zelda-other": 2,
       "gamecube": 1,
       "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
-      "zelda-nes": 2,
+      "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 64,
-      "bundle": 3,
-      "other": 1
+      "gamecube": 1,
+      "ps1-ps2": 73,
+      "bundle": 4,
+      "other": 0
     },
-    "completedCount": 2,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 4,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 71,
+    "deferredByBudget": 79,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 4,
-      "transientRetries": 6,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -76,28 +76,28 @@
       "listingTimeouts": 1
     },
     "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "promotedVisualOnlyReviewCount": 1
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11126286116",
-      "title": "Mando Nintendo Switch Zelda Edition Nuevo Precintado a estrenar .",
-      "price": "34.95",
+      "listingId": "10406056980",
+      "title": "The Legend of Zelda Gold NES Mattel",
+      "price": "50.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11126286116-mando-nintendo-switch-zelda-edition-nuevo-precintado-a-estrenar",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/10406056980-the-legend-of-zelda-gold-nes-mattel",
       "components": [
         {
-          "label": "The Legend of Zelda Wired Controller",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": "Zelda Edition",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "label": "The Legend of Zelda",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         }
       ],
@@ -107,9 +107,164 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda Wired Controller",
-            "platform": "Switch",
-            "edition": "Zelda Edition",
+            "title": "The Legend of Zelda",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "newline",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 50,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 50,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.02
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 50,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "2bb581758952380d975370941dbca19d95ef280e173d3a8bba7feb68db4d50c8"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11127568634",
+      "title": "Lot Beatmania PS1 import japonais",
+      "price": "29.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11127568634-lot-beatmania-ps1-import-japonais",
+      "components": [
+        {
+          "label": "Beatmania 2ndMix",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Beatmania Append Club Mix",
+          "type": "game",
+          "platform": "PS1",
+          "edition": "Append",
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Beatmania Best Hits",
+          "type": "game",
+          "platform": "PS1",
+          "edition": "Best Hits",
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Beatmania featuring Dreams Come True",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Beatmania 2ndMix",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Beatmania Append Club Mix",
+            "platform": "PS1",
+            "edition": "Append",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Beatmania Best Hits",
+            "platform": "PS1",
+            "edition": "Best Hits",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Beatmania featuring Dreams Come True",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -122,24 +277,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 4,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 34.95,
+        "effectiveListingPrice": 29,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 34.95,
+          "bundleUnitPrice": 7.25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0286
+          "identifiedValueDensity": 0.1379
         },
         "evidence": {
           "positive": {
@@ -148,98 +299,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 34.95,
+            "listingWideAskingPrice": 29,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "fbaf2a27876fc301e566c21dd35d33e6e18b76429f8918a95754a9096c41d13c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11127087330",
-      "title": "Nintendo Gamecube sin cables ni mando",
-      "price": "40.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11127087330-nintendo-gamecube-sin-cables-ni-mando",
-      "components": [
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 40,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 40,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "16779905db652e5d3ec9737ccecc716070a6952f1b18fc572b74a97fd56fc992"
+      "visualInputFingerprint": "741bbcb28dc35fb8e923ea3a2449cb6046d517f5b0bab703528da21a9cac62fd"
     }
   ]
 }
