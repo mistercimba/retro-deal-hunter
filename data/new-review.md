@@ -1,30 +1,32 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T14:22:26.992Z
+Generated: 2026-12-07T15:22:49.126Z
 Detail provider: direct-browser
-New candidates received: 87
+New candidates received: 86
 Carried from previous queue: 299
-Review queue considered: 386
-Uncached candidates before retention: 386
+Review queue considered: 385
+Uncached candidates before retention: 385
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 86 (0 stale + 86 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 85 (0 stale + 85 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales | 110.00 EUR | — | NES confirmed | Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales - Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales Lot comprenant deux jeux originaux Nintendo NES : - The Legend of Zelda - Z… | — | [Open on Vinted](https://www.vinted.pt/items/11117671075-lot-2-jeux-zelda-nintendo-nes-cartouches-dorees-originales) |
 
 ## Deferred
 
-- Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales — remains in bounded persistent queue; detail budget exhausted for this run
+- zelda ii the adventure of link nes fra cartouche gold nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Zelda II NOE — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -267,6 +269,7 @@ No queued candidates have item details available yet.
 - Lot 2 jeux GameCube : FIFA Football 2003 & FIFA 06 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Documents Notice GameCube Nintendo Eur — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux vidéo : FIFA 2004 (GameCube), Dr Kawashima (DS), Kinect Adventures (Xbox 360) — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Lot 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux nintendo gc gamecube game cube les sims et indestructrible — remains in bounded persistent queue; detail budget exhausted for this run
@@ -274,7 +277,6 @@ No queued candidates have item details available yet.
 - Lote retro videojuegos mando Genius juegos PSP y GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot Documents Notice GameCube Nintendo Eur — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,8 +324,4 @@ No queued candidates have item details available yet.
 - Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Pas de Locker. Jeu Metal gear solid pour console gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot van 13 Nintendo GameCube spellen — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda minish Cap Nintendo Game Boy advance — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Zelda nes — Vinted public item returned HTTP 404; removed from persistent queue
+- Jeu Nintendo Wii Zelda Skyward Sword — remains in bounded persistent queue; detail budget exhausted for this run
