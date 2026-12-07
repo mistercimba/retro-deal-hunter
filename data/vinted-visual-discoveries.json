@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T22:23:49.884Z",
-    "sourceReviewGeneratedAt": "2026-12-07T22:23:07.912Z",
-    "sourceCandidatesGeneratedAt": "2026-12-07T22:21:40.684Z",
+    "generatedAt": "2026-12-07T23:23:34.217Z",
+    "sourceReviewGeneratedAt": "2026-12-07T23:22:52.362Z",
+    "sourceCandidatesGeneratedAt": "2026-12-07T23:21:35.134Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 83,
-    "visualInputCount": 84,
+    "freshCandidateInputCount": 62,
+    "visualInputCount": 63,
     "enabled": true,
-    "eligibleCount": 84,
+    "eligibleCount": 63,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 82,
+      "gamecube": 2,
+      "ps1-ps2": 55,
       "bundle": 0,
-      "other": 1
+      "other": 5
     },
     "selectedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 5,
+      "gamecube": 1,
+      "ps1-ps2": 4,
       "bundle": 0,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 77,
+      "gamecube": 1,
+      "ps1-ps2": 51,
       "bundle": 0,
-      "other": 1
+      "other": 5
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 78,
+    "deferredByBudget": 57,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -81,19 +81,19 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "10849323555",
-      "title": "jeu nintendo nes Zelda 2\"the adventure of link\"",
-      "price": "54.99",
+      "listingId": "11117531936",
+      "title": "Zelda II – The Adventure of Link – Nintendo NES – Cartouche originale",
+      "price": "55.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/10849323555-jeu-nintendo-nes-zelda-2the-adventure-of-link",
+      "url": "https://www.vinted.pt/items/11117531936-zelda-ii-the-adventure-of-link-nintendo-nes-cartouche-originale",
       "components": [
         {
           "label": "Zelda II: The Adventure of Link",
           "type": "game",
           "platform": "NES",
           "edition": null,
-          "region": "FAH",
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
@@ -130,11 +130,11 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 54.99,
+        "effectiveListingPrice": 55,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 54.99,
+          "bundleUnitPrice": 55,
           "boxedUnitPrice": null,
           "identifiedValueDensity": 0.0182
         },
@@ -145,7 +145,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 54.99,
+            "listingWideAskingPrice": 55,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -153,47 +153,47 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "61ea9d4dac8e4ca3f937898be9f17e6de4ea9bd585753e40c9fb10ee8c2a5a4d"
+      "visualInputFingerprint": "2e3cf4d9b42676d5e2a1c2bdc9d1f4523a77af67db4be48328d0c8287e01ead8"
     },
     {
       "source": "vinted",
-      "listingId": "11130932896",
-      "title": "PlayStation 2",
-      "price": "30.00",
+      "listingId": "11131596713",
+      "title": "Lot 3 jeux ps1",
+      "price": "12.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11130932896-playstation-2",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11131596713-lot-3-jeux-ps1",
       "components": [
         {
-          "label": "PlayStation 2 Controller",
-          "type": "accessory",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PlayStation 2 Slim Console",
-          "type": "console",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Cell Damage Overdrive",
+          "label": "24 Heures du Mans",
           "type": "game",
-          "platform": "PS2",
+          "platform": "PS1",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Euro Demo (France) 44",
+          "type": "game",
+          "platform": "PS1",
+          "edition": "Demo",
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Rayman Junior: Calcul Lecture",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -207,8 +207,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 Controller",
-            "platform": "PS2",
+            "title": "24 Heures du Mans",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -221,22 +221,23 @@
             ]
           },
           {
-            "title": "PlayStation 2 Slim Console",
-            "platform": "PS2",
+            "title": "Euro Demo (France) 44",
+            "platform": "PS1",
+            "edition": "Demo",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Cell Damage Overdrive",
-            "platform": "PS2",
+            "title": "Rayman Junior: Calcul Lecture",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -256,13 +257,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 12,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 10,
+          "bundleUnitPrice": 4,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
+          "identifiedValueDensity": 0.25
         },
         "evidence": {
           "positive": {
@@ -271,68 +272,27 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 12,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "8ba79082178297cdd49eb2e85986e229d587b663c26de4c4a3d8ce944988a465"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "3b94720c97971ea51c9d9c6eb84396b99589d79141574ad3778cbc80c259ae94"
     },
     {
       "source": "vinted",
-      "listingId": "11130853461",
-      "title": "Lot jeux ps2 | lire description |",
-      "price": "1.00",
+      "listingId": "11131339636",
+      "title": "Lot 6 jeux ps2",
+      "price": "25.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11130853461-lot-jeux-ps2-lire-description",
+      "url": "https://www.vinted.pt/items/11131339636-lot-6-jeux-ps2",
       "components": [
         {
-          "label": "Catz",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Cheval & Poney",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Conflict: Desert Storm II",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Crash Twinsanity",
+          "label": "Crash Bandicoot Action Pack",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -368,70 +328,10 @@
           ]
         },
         {
-          "label": "DTM Race Driver",
+          "label": "Jak 3",
           "type": "game",
           "platform": "PS2",
           "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Gran Turismo 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Happy Feet",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Jak and Daxter: The Precursor Legacy",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "MotoGP 07",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed Underground 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
           "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -452,58 +352,10 @@
           ]
         },
         {
-          "label": "Sled Storm",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Soulcalibur III",
+          "label": "Tekken 5",
           "type": "game",
           "platform": "PS2",
           "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Test Drive",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tony Hawk's Underground 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "V-Rally 3",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
           "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -518,49 +370,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Catz",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Cheval & Poney",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Conflict: Desert Storm II",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Crash Twinsanity",
+            "title": "Crash Bandicoot Action Pack",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -602,81 +412,9 @@
             ]
           },
           {
-            "title": "DTM Race Driver",
+            "title": "Jak 3",
             "platform": "PS2",
             "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Gran Turismo 4",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Happy Feet",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Jak and Daxter: The Precursor Legacy",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "MotoGP 07",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed Underground 2",
-            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -703,21 +441,7 @@
             ]
           },
           {
-            "title": "Sled Storm",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Soulcalibur III",
+            "title": "Tekken 5",
             "platform": "PS2",
             "edition": "Platinum",
             "completeness": "Unknown",
@@ -730,64 +454,22 @@
             "sourceImageIndexes": [
               0
             ]
-          },
-          {
-            "title": "Test Drive",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tony Hawk's Underground 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "V-Rally 3",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
           }
         ],
-        "parsedComponentCount": 18,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 1,
+        "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 18,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 0.06,
+          "bundleUnitPrice": 4.17,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 18
+          "identifiedValueDensity": 0.24
         },
         "evidence": {
           "positive": {
@@ -796,7 +478,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 1,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -804,24 +486,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "39825d1986ae4b216e25a63e9d7f0ede846d5f24e2b50dff776c38639ef4df71"
+      "visualInputFingerprint": "0d40fa50c39d2900d2a9e7e6aa0a1f162ffd9c9793687bcf52265d7912f322d9"
     },
     {
       "source": "vinted",
-      "listingId": "11130510573",
-      "title": "Bob l'éponge et ses amis contre les robots jouets ps2",
-      "price": "4.00",
+      "listingId": "11131273924",
+      "title": "Pack 10 jogos para Playstation 2",
+      "price": "25.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11130510573",
+      "url": "https://www.vinted.pt/items/11131273924-pack-10-jogos-para-playstation-2",
       "components": [
         {
-          "label": "Bob l'épongé et ses amis: Contre les robots jouets",
+          "label": "The Sims 2 Castaway",
           "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -834,14 +516,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Bob l'épongé et ses amis: Contre les robots jouets",
+            "title": "The Sims 2 Castaway",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -854,51 +536,76 @@
         "confidence": "low",
         "format": null,
         "warnings": [
+          "Parsed component count is inconsistent with the declared quantity (10).",
           "Fewer than two reliable bundle components were extracted.",
           "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 4,
+        "effectiveListingPrice": 25,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.25
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
+            "titleLedLot": true,
+            "explicitQuantityInventory": 10,
+            "titleQuantityInventory": 10,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 4,
-            "componentListMatchesTitle": true,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": false,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0785a1605b9c6cdeab552faa54026ef1a1d54cbf3513d0a9287773a0d5748a7f"
+      "visualInputFingerprint": "5e7a462018a17e6b2c90d6991ffab75cd9d685e90debe9347ba37fcc1c04ccca"
     },
     {
       "source": "vinted",
-      "listingId": "10854337229",
-      "title": "Armored Core 2 PAL | PS2",
-      "price": "19.99",
+      "listingId": "11131266694",
+      "title": "nintendo gamecube japonaise silver – pack complet avec boîte et 2 joysticks",
+      "price": "145.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/10854337229-armored-core-2-pal-ps2",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11131266694-nintendo-gamecube-japonaise-silver-pack-complet-avec-boite-et-2-joysticks",
       "components": [
         {
-          "label": "Armored Core 2",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Nintendo GameCube Controller (Black)",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Controller (Silver)",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console (Silver)",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -908,12 +615,40 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Armored Core 2",
-            "platform": "PS2",
+            "title": "Nintendo GameCube Controller (Black)",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Controller (Silver)",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console (Silver)",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -926,24 +661,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 19.99,
+        "effectiveListingPrice": 145,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 19.99,
+          "bundleUnitPrice": 48.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
+          "identifiedValueDensity": 0.0207
         },
         "evidence": {
           "positive": {
@@ -952,15 +683,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19.99,
+            "listingWideAskingPrice": 145,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "db4ff8bd4a391c07cebf3d1b8ef5b9a6776b4116725d6d29874268bf8be91ae0"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "302b618bb91384eb1db50addf5df0719bf022836f6fb99bc53062d535b1551b3"
     }
   ]
 }

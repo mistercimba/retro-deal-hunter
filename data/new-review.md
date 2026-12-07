@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T22:23:07.912Z
+Generated: 2026-12-07T23:22:52.362Z
 Detail provider: direct-browser
-New candidates received: 84
+New candidates received: 72
 Carried from previous queue: 299
-Review queue considered: 383
-Uncached candidates before retention: 383
+Review queue considered: 371
+Uncached candidates before retention: 370
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 83 (0 stale + 83 over capacity)
+Evicted by queue retention: 70 (0 stale + 70 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | jeu nintendo nes Zelda 2"the adventure of link" | 54.99 EUR | — | NES confirmed | jeu nintendo nes Zelda 2"the adventure of link" - trés bel état VF | — | [Open on Vinted](https://www.vinted.pt/items/10849323555-jeu-nintendo-nes-zelda-2the-adventure-of-link) |
+| Zelda NES | Zelda II – The Adventure of Link – Nintendo NES – Cartouche originale | 55.00 EUR | — | NES confirmed | Zelda II – The Adventure of Link – Nintendo NES – Cartouche originale - Zelda II – The Adventure of Link – Nintendo NES – Cartouche originale Jeu original Zelda II: The Adventure of Link pour Nintend… | — | [Open on Vinted](https://www.vinted.pt/items/11117531936-zelda-ii-the-adventure-of-link-nintendo-nes-cartouche-originale) |
 
 ## Deferred
 
@@ -32,7 +32,6 @@ Terminal detail failures evicted: 0
 - Jeux de console super Nintendo nes zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - zelda ii the adventure of link nes fra cartouche gold nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES Zelda II NOE — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II – The Adventure of Link – Nintendo NES – Cartouche originale — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES Zelda II The adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
 - NES - The legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Zelda II: The Adventure of Link • Nes Pal • 1985 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -153,10 +152,10 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Gold Cartridge NES pal B Boxed Tested & Working — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Nintendo Nes Pal Fra avec boîte originale — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda 2 nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo nes entertainment system the adventure of link Zelda en boite — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda 2 Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES Pal ita — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo nes entertainment system the adventure of link Zelda en boite — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo NES - Zelda II: The Adventure of Link (Cartouche Dorée + Fourreau) - PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo Nes -The Legend of Zelda PAL Fr — remains in bounded persistent queue; detail budget exhausted for this run
 - The leyend of zelda,primera versión de esta saga para la Nintendo nes(precio a convenir) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -294,17 +293,17 @@ Terminal detail failures evicted: 0
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +323,9 @@ Terminal detail failures evicted: 0
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 The Legend of Zelda: Oracle of Seasons – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux ps2 | lire description | — remains in bounded persistent queue; detail budget exhausted for this run
+- nintendo gamecube japonaise silver – pack complet avec boîte et 2 joysticks — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux ps1 — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Action Replay MAX: Playable Cheats – PlayStation 2 (PS2) — Obvious non-game/accessory/packaging listing

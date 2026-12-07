@@ -58217,9 +58217,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|tekken 5": {
-      "fetchedAt": "2026-12-03T02:31:42.881Z",
+      "fetchedAt": "2026-12-07T23:23:34.447Z",
       "query": "Tekken 5",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-07T21:48:17.761Z",
+      "catalogAgeMinutesAtSeed": 95.28,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "711719637561",
@@ -58233,35 +58238,36 @@
           "Disponível online"
         ],
         "stores": [
-          "Parque Nascente",
-          "Oeiras Parque",
-          "Leiria Shopping",
-          "Barra Shopping",
-          "Centro Vasco Da Gama",
-          "Forum Algarve",
-          "Telheiras",
-          "Glicínias Plaza",
-          "Serra Shopping",
-          "Torres Vedras Arena Shopping",
-          "Braga Parque",
-          "Maia Shopping",
-          "Madeira Shopping",
-          "Forum Castelo Branco",
-          "Forum Madeira",
-          "Avenida Sao Joao Da Madeira",
-          "Rio Sul Shopping",
-          "Barreiro B Planet",
-          "Ubbo",
-          "Forum Viseu",
-          "Guimaraes Shopping",
           "Alegro Sintra",
-          "LA Vie Guarda",
-          "Olhao Algarve Outlet",
-          "Estacao Viana",
-          "Porto Alameda",
-          "Vila Real Nosso",
           "Aveiro",
-          "Vila Nova de Gaia Republica"
+          "Avenida Sao Joao Da Madeira",
+          "Barra Shopping",
+          "Barreiro B Planet",
+          "Braga Parque",
+          "Centro Vasco Da Gama",
+          "Estacao Viana",
+          "Forum Castelo Branco",
+          "Forum Coimbra",
+          "Forum Madeira",
+          "Forum Montijo",
+          "Forum Viseu",
+          "Glicínias Plaza",
+          "Guimaraes Shopping",
+          "LA Vie Guarda",
+          "Leiria Shopping",
+          "Madeira Shopping",
+          "Maia Shopping",
+          "Oeiras Parque",
+          "Olhao Algarve Outlet",
+          "Parque Nascente",
+          "Porto Alameda",
+          "Rio Sul Shopping",
+          "Serra Shopping",
+          "Telheiras",
+          "Torres Vedras Arena Shopping",
+          "Ubbo",
+          "Vila Nova de Gaia Republica",
+          "Vila Real Nosso"
         ],
         "score": 145,
         "titleScore": 1,
@@ -58314,19 +58320,32 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5055201810397",
-          "boxName": "Tekken (2010)",
-          "categoryName": "Blu-Ray Filmes",
-          "sellPrice": 10,
-          "cashPrice": 4,
-          "exchangePrice": 5,
-          "availability": [],
-          "stores": [],
-          "score": 50,
-          "titleScore": 0.5,
-          "platformMatch": false,
-          "productKind": null,
-          "productKindMatch": false,
+          "boxId": "5032921022378",
+          "boxName": "Championship Manager 5",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aqua Portimao Shopping Centre",
+            "Barra Shopping",
+            "Barreiro B Planet",
+            "Forum Viseu",
+            "La Vie Funchal",
+            "Maia Shopping",
+            "Porto Santa Catarina",
+            "Ubbo"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
           "hardwareModelMatch": true,
           "mediumIdentityCoherent": true,
           "editionExact": true,
@@ -58336,8 +58355,12 @@
           "cameraVariantExact": true,
           "cameraVariantReason": null,
           "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
+          "wantedNumbering": [
+            "5"
+          ],
+          "resultNumbering": [
+            "5"
+          ],
           "variantSignals": {
             "version": 1,
             "edition": {
@@ -58364,22 +58387,30 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5055201810397"
+          "url": "https://pt.webuy.com/product-detail?id=5032921022378"
         },
         {
-          "boxId": "0728658031800",
-          "boxName": "Mad Catz Street Fighter X Tekken Arcade FightStick V.S., B",
-          "categoryName": "Xbox 360 Comandos",
-          "sellPrice": 80,
-          "cashPrice": 36,
-          "exchangePrice": 46,
-          "availability": [],
-          "stores": [],
-          "score": 22.2,
-          "titleScore": 0.222,
-          "platformMatch": false,
-          "productKind": "accessory",
-          "productKindMatch": false,
+          "boxId": "5060073301560",
+          "boxName": "Dynasty Warrior 5",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 22,
+          "cashPrice": 5,
+          "exchangePrice": 8,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Castelo Branco",
+            "Forum Coimbra",
+            "Oeiras Parque",
+            "Rio Sul Shopping"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
           "hardwareModelMatch": true,
           "mediumIdentityCoherent": true,
           "editionExact": true,
@@ -58389,8 +58420,12 @@
           "cameraVariantExact": true,
           "cameraVariantReason": null,
           "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
+          "wantedNumbering": [
+            "5"
+          ],
+          "resultNumbering": [
+            "5"
+          ],
           "variantSignals": {
             "version": 1,
             "edition": {
@@ -58417,22 +58452,28 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=0728658031800"
+          "url": "https://pt.webuy.com/product-detail?id=5060073301560"
         },
         {
-          "boxId": "0728658031800C",
-          "boxName": "Mad Catz Street Fighter X Tekken Arcade FightStick V.S., C",
-          "categoryName": "Xbox 360 Comandos",
-          "sellPrice": 72,
-          "cashPrice": 32,
-          "exchangePrice": 41,
-          "availability": [],
-          "stores": [],
-          "score": 22.2,
-          "titleScore": 0.222,
-          "platformMatch": false,
-          "productKind": "accessory",
-          "productKindMatch": false,
+          "boxId": "5030930039219",
+          "boxName": "Madden NFL 05",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 4,
+          "cashPrice": 0.6,
+          "exchangePrice": 1.2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Castelo Branco",
+            "Serra Shopping"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
           "hardwareModelMatch": true,
           "mediumIdentityCoherent": true,
           "editionExact": true,
@@ -58442,8 +58483,12 @@
           "cameraVariantExact": true,
           "cameraVariantReason": null,
           "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
+          "wantedNumbering": [
+            "5"
+          ],
+          "resultNumbering": [
+            "05"
+          ],
           "variantSignals": {
             "version": 1,
             "edition": {
@@ -58470,22 +58515,40 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=0728658031800C"
+          "url": "https://pt.webuy.com/product-detail?id=5030930039219"
         },
         {
-          "boxId": "0728658031800A",
-          "boxName": "Mad Catz Street Fighter X Tekken Arcade FightStick V.S., A",
-          "categoryName": "Xbox 360 Comandos",
-          "sellPrice": 90,
-          "cashPrice": 40,
-          "exchangePrice": 52,
-          "availability": [],
-          "stores": [],
-          "score": 22.2,
-          "titleScore": 0.222,
-          "platformMatch": false,
-          "productKind": "accessory",
-          "productKindMatch": false,
+          "boxId": "5030917072260",
+          "boxName": "Guitar Hero 5 (So Jogo)",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aqua Portimao Shopping Centre",
+            "Avenida Sao Joao Da Madeira",
+            "Barreiro B Planet",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Forum Castelo Branco",
+            "Forum Viseu",
+            "LA Vie Guarda",
+            "Lisboa Almirante",
+            "Madeira Shopping",
+            "Oeiras Parque",
+            "Rio Sul Shopping",
+            "Telheiras"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
           "hardwareModelMatch": true,
           "mediumIdentityCoherent": true,
           "editionExact": true,
@@ -58495,8 +58558,12 @@
           "cameraVariantExact": true,
           "cameraVariantReason": null,
           "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
+          "wantedNumbering": [
+            "5"
+          ],
+          "resultNumbering": [
+            "5"
+          ],
           "variantSignals": {
             "version": 1,
             "edition": {
@@ -58523,7 +58590,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=0728658031800A"
+          "url": "https://pt.webuy.com/product-detail?id=5030917072260"
         }
       ],
       "error": null,
@@ -181611,8 +181678,8 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|accessory|nintendo gamecube controller silver": {
-      "fetchedAt": "2026-12-06T17:23:29.173Z",
-      "query": "Nintendo GameCube Controller Silver",
+      "fetchedAt": "2026-12-07T23:23:38.501Z",
+      "query": "Nintendo GameCube Controller (Silver)",
       "platform": "GameCube",
       "confidence": "none",
       "match": null,
@@ -182756,8 +182823,8 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|hardware|nintendo gamecube console silver": {
-      "fetchedAt": "2026-12-06T17:23:31.095Z",
-      "query": "Nintendo GameCube Console Silver",
+      "fetchedAt": "2026-12-07T23:23:39.308Z",
+      "query": "Nintendo GameCube Console (Silver)",
       "platform": "GameCube",
       "confidence": "none",
       "match": null,
@@ -192112,7 +192179,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|nes|game|zelda ii the adventure of link nintendo nes cartouche originale": {
-      "fetchedAt": "2026-12-06T22:23:22.700Z",
+      "fetchedAt": "2026-12-07T23:23:37.712Z",
       "query": "Zelda II – The Adventure of Link – Nintendo NES – Cartouche originale",
       "platform": "NES",
       "confidence": "none",
@@ -217482,13 +217549,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|crazy frog racer": {
-      "fetchedAt": "2026-12-07T22:23:50.110Z",
+      "fetchedAt": "2026-12-07T23:23:34.447Z",
       "query": "Crazy Frog Racer",
       "platform": "PS2",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-07T21:48:17.761Z",
-      "catalogAgeMinutesAtSeed": 35.54,
+      "catalogAgeMinutesAtSeed": 95.28,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -227313,7 +227380,1182 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|jak 3": {
+      "fetchedAt": "2026-12-07T23:23:34.447Z",
+      "query": "Jak 3",
+      "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-07T21:48:17.761Z",
+      "catalogAgeMinutesAtSeed": 95.28,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "711719696049",
+        "boxName": "Jak 3",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 10,
+        "cashPrice": 2,
+        "exchangePrice": 3,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Alegro Sintra",
+          "Avenida Sao Joao Da Madeira",
+          "Braga Avenida Central",
+          "Braga Parque",
+          "Estacao Viana",
+          "Forum Madeira",
+          "Forum Viseu",
+          "Guimaraes Shopping",
+          "La Vie Funchal",
+          "Lisboa Almirante",
+          "Loures Shopping",
+          "Madeira Shopping",
+          "Maia Shopping",
+          "Oeiras Parque",
+          "Porto Alameda",
+          "Serra Shopping",
+          "Telheiras",
+          "Vila Nova de Gaia Republica",
+          "Vila Real Nosso"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "3"
+        ],
+        "resultNumbering": [
+          "3"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=711719696049"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "8017249592679",
+          "boxName": "Dalmatians 3",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 1,
+          "cashPrice": 0.01,
+          "exchangePrice": 0.1,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Barra Shopping",
+            "Forum Algarve",
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Oeiras Parque",
+            "Olhao Algarve Outlet",
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=8017249592679"
+        },
+        {
+          "boxId": "3546430109847",
+          "boxName": "Driver 3",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Barra Shopping",
+            "Barreiro B Planet",
+            "Estacao Viana",
+            "Forum Algarve",
+            "Lisboa Chiado",
+            "Parque Nascente",
+            "Telheiras",
+            "Ubbo",
+            "Vila Real Nosso"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3546430109847"
+        },
+        {
+          "boxId": "5055060922071",
+          "boxName": "Onimusha 3",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 20,
+          "cashPrice": 4,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Avenida Sao Joao Da Madeira",
+            "Braga Parque",
+            "Forum Algarve",
+            "Porto Santa Catarina"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060922071"
+        },
+        {
+          "boxId": "5030930035297",
+          "boxName": "SSX 3",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aveiro",
+            "Avenida Sao Joao Da Madeira",
+            "Centro Vasco Da Gama",
+            "Estacao Viana",
+            "Forum Madeira",
+            "Forum Montijo",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "Leiria Shopping",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Oeiras Parque",
+            "Torres Vedras Arena Shopping",
+            "Vila Real Nosso"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030930035297"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps1|game|24 heures du mans": {
+      "fetchedAt": "2026-12-07T23:23:36.981Z",
+      "query": "24 Heures du Mans",
+      "platform": "PS1",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "3546430016121",
+          "boxName": "Le Mans 24 Hours",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 6,
+          "cashPrice": 1.4,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Montijo",
+            "Coimbra",
+            "Olhao Algarve Outlet",
+            "Loures Shopping",
+            "Glicínias Plaza",
+            "Leiria Shopping",
+            "Oeiras Parque"
+          ],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "24"
+          ],
+          "resultNumbering": [
+            "24"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3546430016121"
+        },
+        {
+          "boxId": "SGBCG197C",
+          "boxName": "Le Mans 24 Hours, Sem Caixa",
+          "categoryName": "Game Boy Color Jogos",
+          "sellPrice": 6,
+          "cashPrice": 0.9,
+          "exchangePrice": 1.8,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "24"
+          ],
+          "resultNumbering": [
+            "24"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBCG197C"
+        },
+        {
+          "boxId": "3546430025604",
+          "boxName": "Le Mans 24 Hours",
+          "categoryName": "PC Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "24"
+          ],
+          "resultNumbering": [
+            "24"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3546430025604"
+        },
+        {
+          "boxId": "SSEGDREG079B",
+          "boxName": "Le Mans 24 Hours, Sem Manual, Caixa",
+          "categoryName": "Dreamcast Jogos",
+          "sellPrice": 32,
+          "cashPrice": 14,
+          "exchangePrice": 18,
+          "availability": [],
+          "stores": [],
+          "score": 44.4,
+          "titleScore": 0.444,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "24"
+          ],
+          "resultNumbering": [
+            "24"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSEGDREG079B"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|crash bandicoot action pack": {
+      "fetchedAt": "2026-12-07T23:23:37.349Z",
+      "query": "Crash Bandicoot Action Pack",
+      "platform": "PS2",
+      "confidence": "high",
+      "match": {
+        "boxId": "3348542213272",
+        "boxName": "Crash Bandicoot Action Pack",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 32,
+        "cashPrice": 14,
+        "exchangePrice": 18,
+        "availability": [],
+        "stores": [],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=3348542213272"
+      },
+      "baseline": null,
+      "alternatives": [],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps1|game|euro demo france 44": {
+      "fetchedAt": "2026-12-07T23:23:38.144Z",
+      "query": "Euro Demo (France) 44",
+      "platform": "PS1",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5056208822949",
+          "boxName": "Classified: France '44",
+          "categoryName": "Playstation5 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 4,
+          "exchangePrice": 6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Coimbra"
+          ],
+          "score": 27.1,
+          "titleScore": 0.571,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "44"
+          ],
+          "resultNumbering": [
+            "44"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5056208822949"
+        },
+        {
+          "boxId": "SAWSBDCSAZAB44B",
+          "boxName": "Bracelete desportiva CORREIA SOMENTE, Azul Abissal, 42/44/45, B",
+          "categoryName": "Apple Watch Acessorios",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Telheiras"
+          ],
+          "score": 15.4,
+          "titleScore": 0.154,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SAWSBDCSAZAB44B"
+        },
+        {
+          "boxId": "SPORACEAN5154497B",
+          "boxName": "Acer AN515-44/Ryz 5 4600H/8GB Ram/256GB SSD/GTX1650 4GB/15\"/W11/B",
+          "categoryName": "Portáteis - Windows",
+          "sellPrice": 360,
+          "cashPrice": 162,
+          "exchangePrice": 208,
+          "availability": [],
+          "stores": [],
+          "score": 11.1,
+          "titleScore": 0.111,
+          "platformMatch": false,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPORACEAN5154497B"
+        },
+        {
+          "boxId": "SPS1G1655A",
+          "boxName": "Metal Gear Solid (W/Demo Disc), Perfeito",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 120,
+          "cashPrice": 75,
+          "exchangePrice": 87,
+          "availability": [],
+          "stores": [],
+          "score": 10,
+          "titleScore": 0.2,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "44"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G1655A"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps1|game|rayman junior calcul lecture": {
+      "fetchedAt": "2026-12-07T23:23:38.950Z",
+      "query": "Rayman Junior: Calcul Lecture",
+      "platform": "PS1",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SPS1G329AB",
+          "boxName": "Rayman, Platinum Ed., + Manual, Caixa",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 38,
+          "cashPrice": 17,
+          "exchangePrice": 22,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Madeira Shopping"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": false,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [
+            "platinum"
+          ],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": true,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [
+                "platinum"
+              ],
+              "premium": [],
+              "isStandard": false
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G329AB"
+        },
+        {
+          "boxId": "SPS1G326B",
+          "boxName": "Rayman Junior: Level 3, Sem Manual, Caixa",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 18,
+          "cashPrice": 4,
+          "exchangePrice": 6,
+          "availability": [],
+          "stores": [],
+          "score": 34.4,
+          "titleScore": 0.444,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G326B"
+        },
+        {
+          "boxId": "SPS1G326AB",
+          "boxName": "Rayman Junior: Level 3, + Manual, Caixa",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 20,
+          "cashPrice": 4,
+          "exchangePrice": 7,
+          "availability": [],
+          "stores": [],
+          "score": 34.4,
+          "titleScore": 0.444,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G326AB"
+        },
+        {
+          "boxId": "SPS1G326A",
+          "boxName": "Rayman Junior: Level 3, Perfeito",
+          "categoryName": "PS1 Jogos",
+          "sellPrice": 22,
+          "cashPrice": 9,
+          "exchangePrice": 12,
+          "availability": [],
+          "stores": [],
+          "score": 34.4,
+          "titleScore": 0.444,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS1G326A"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "b77602ae-2b21-48a3-9965-6083d6edb17e"
+  "generationId": "fc5a4306-0304-4130-a120-3dafcb5311cc"
 }
