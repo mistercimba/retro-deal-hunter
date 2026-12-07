@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T08:36:15.895Z",
+    "generatedAt": "2026-12-07T09:23:50.573Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,28 +13,28 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 97,
-    "queryCount": 2,
-    "newRequestCount": 1,
+    "listingCount": 96,
+    "queryCount": 1,
+    "newRequestCount": 0,
     "cacheHitCount": 1,
     "errorCount": 0,
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 2,
-      "selectedCount": 2,
-      "currentRunPriorityEligible": 2,
-      "currentRunPrioritySelected": 2,
+      "eligibleCount": 1,
+      "selectedCount": 1,
+      "currentRunPriorityEligible": 1,
+      "currentRunPrioritySelected": 1,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 2,
+      "neverAttemptedSelected": 1,
       "olderNeverAttemptedSelected": 0,
       "retrySelectedTotal": 0,
       "retrySelectedShare": 0,
       "byRetryState": {
-        "pending": 2
+        "pending": 1
       },
       "bySource": {
-        "olx": 2
+        "vinted": 1
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -44,9 +44,7 @@
       "pricechartingRetryOverflowSelected": 0,
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
-      "cexHttpRequestsByRetryState": {
-        "pending": 1
-      },
+      "cexHttpRequestsByRetryState": {},
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
         "retry": 0
@@ -57806,7 +57804,7 @@
       "id": "11108625639",
       "url": "https://www.vinted.pt/items/11108625639-top-gun-second-mission-nintendo-mario-zelda-nes-pal-a-ita",
       "title": "Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita",
-      "description": "",
+      "description": "Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita - COMPLETO, TESTATO, PAL A ITA, ORIGINALE",
       "platform": "NES",
       "price": 45,
       "currency": "EUR",
@@ -57818,7 +57816,8 @@
         "isBundle": false,
         "isConsoleLead": false,
         "reasons": [
-          "NES is explicit in title"
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
         ],
         "warnings": []
       },
@@ -58124,7 +58123,7 @@
       "cexBaselineDiscountPct": -350,
       "valuationQueueAttempts": 0,
       "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
+      "cexHttpAttempts": 0,
       "pricechartingNeededForDealDetection": false,
       "valuation": {
         "askPrice": 45,
@@ -65649,573 +65648,8 @@
       "pricechartingDeferred": false,
       "pricechartingError": false,
       "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "olx",
-      "id": "IDIWaeY",
-      "url": "https://www.olx.pt/d/anuncio/tapete-gamer-para-rato-da-the-legend-of-zelda-artigo-oficial-e-novo-IDIWaeY.html",
-      "title": "Tapete Gamer para rato da The Legend Of Zelda/Artigo Oficial e Novo!",
-      "description": "Para venda tapete Gamer para rato da The Legend Of Zelda - Tapete em estado novo e nunca usado - Tapete da The Legend Of Zelda - Artigo oficial da Nintendo - Dimensões: Comprimento- 35cm Altura- 25cm Ideal para si, para um gamer, fãs do jogo Zelda ou Nintendo, colecionadores de artigos Nintendo ou simplesmente para oferecer. Preço- 10 euros Veja os meus outros anúncios e faça a sua escolha entre as centenas de filmes, jogos, CDs e outros artigos que tenho para venda. Efectuo envios via CTT em correio normal, verde, registado ou cobrança! Entrego em mão na Trofa, Santo Tirso, Póvoa ou Norteshopping. Qualquer dúvida não hesite em me contactar! Obrigado",
-      "platform": "Zelda",
-      "price": 10,
-      "currency": "EUR",
-      "isBundle": false,
-      "sourceTriage": {
-        "dealType": "Single",
-        "confidence": null,
-        "score": 45,
-        "verdict": "REVIEW",
-        "reasons": [],
-        "warnings": []
-      },
-      "bundleParse": null,
-      "queueKey": "olx:IDIWaeY",
-      "availability": "https://schema.org/InStock",
-      "lookups": [
-        {
-          "query": "Tapete Gamer para rato da The Legend Of Zelda/Artigo Oficial e Novo!",
-          "platform": "Zelda",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-07T08:36:15.367Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "045496420079",
-              "boxName": "Legend of Zelda: Breath of the Wild",
-              "categoryName": "Switch Jogos",
-              "sellPrice": 55,
-              "cashPrice": 26,
-              "exchangePrice": 33,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Rio Sul Shopping",
-                "Barreiro B Planet",
-                "La Vie Funchal",
-                "Ubbo",
-                "Forum Montijo",
-                "Almada Forum",
-                "LA Vie Guarda",
-                "Olhao Algarve Outlet",
-                "Estacao Viana",
-                "Porto Alameda",
-                "Vila Real Nosso",
-                "Lisboa Almirante",
-                "Vila Nova de Gaia Republica",
-                "Braga Avenida Central",
-                "Alegro Sintra",
-                "Forum Madeira",
-                "Avenida Sao Joao Da Madeira",
-                "Oeiras Parque",
-                "Leiria Shopping",
-                "Barra Shopping",
-                "Centro Vasco Da Gama",
-                "Forum Algarve",
-                "Telheiras",
-                "Glicínias Plaza",
-                "Parque Nascente",
-                "Torres Vedras Arena Shopping",
-                "Braga Parque",
-                "Maia Shopping",
-                "Forum Castelo Branco",
-                "Loures Shopping",
-                "Aqua Portimao Shopping Centre"
-              ],
-              "score": 33.3,
-              "titleScore": 0.333,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496420079"
-            },
-            {
-              "boxId": "0045496478766",
-              "boxName": "Legend of Zelda: Tears of the Kingdom",
-              "categoryName": "Switch Jogos",
-              "sellPrice": 50,
-              "cashPrice": 24,
-              "exchangePrice": 30,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Lisboa Chiado",
-                "Vila Nova de Gaia Republica",
-                "La Vie Funchal",
-                "Forum Viseu",
-                "Forum Montijo",
-                "Almada Forum",
-                "Guimaraes Shopping",
-                "Alegro Sintra",
-                "LA Vie Guarda",
-                "Olhao Algarve Outlet",
-                "Estacao Viana",
-                "Porto Alameda",
-                "Vila Real Nosso",
-                "Coimbra",
-                "Aveiro",
-                "Lisboa Almirante",
-                "Braga Avenida Central",
-                "Porto Santa Catarina",
-                "Rio Sul Shopping",
-                "Barreiro B Planet",
-                "Oeiras Parque",
-                "Leiria Shopping",
-                "Parque Nascente",
-                "Barra Shopping",
-                "Forum Algarve",
-                "Telheiras",
-                "Glicínias Plaza",
-                "Serra Shopping",
-                "Aqua Portimao Shopping Centre",
-                "Torres Vedras Arena Shopping",
-                "Braga Parque",
-                "Maia Shopping",
-                "Madeira Shopping",
-                "Loures Shopping",
-                "Forum Madeira",
-                "Avenida Sao Joao Da Madeira"
-              ],
-              "score": 33.3,
-              "titleScore": 0.333,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0045496478766"
-            },
-            {
-              "boxId": "0045496315511",
-              "boxName": "Legend of Zelda: Ocarina of Time",
-              "categoryName": "Switch 2 Jogos",
-              "sellPrice": 68,
-              "cashPrice": 42,
-              "exchangePrice": 49,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Forum Algarve",
-                "Porto Alameda",
-                "Estacao Viana",
-                "Guimaraes Shopping",
-                "Forum Montijo",
-                "Maia Shopping",
-                "Braga Parque",
-                "Oeiras Parque",
-                "Parque Nascente"
-              ],
-              "score": 33.3,
-              "titleScore": 0.333,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=0045496315511"
-            },
-            {
-              "boxId": "045496424473",
-              "boxName": "Legend of Zelda: Link's Awakening",
-              "categoryName": "Switch Jogos",
-              "sellPrice": 50,
-              "cashPrice": 24,
-              "exchangePrice": 30,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Leiria Shopping",
-                "Oeiras Parque",
-                "Porto Santa Catarina",
-                "Vila Nova de Gaia Republica",
-                "Lisboa Almirante",
-                "Porto Alameda",
-                "Estacao Viana",
-                "Almada Forum",
-                "Lisboa Chiado",
-                "Rio Sul Shopping",
-                "Avenida Sao Joao Da Madeira",
-                "Torres Vedras Arena Shopping",
-                "Serra Shopping",
-                "Forum Algarve",
-                "Centro Vasco Da Gama",
-                "Barra Shopping"
-              ],
-              "score": 33.3,
-              "titleScore": 0.333,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496424473"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 1,
-      "cexMatchedCount": 0,
-      "cexSellTotal": null,
-      "cexCashTotal": null,
-      "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 0,
-      "valuationQueueState": "pending",
-      "cexHttpAttempts": 1,
-      "pricechartingNeededForDealDetection": true,
-      "valuation": {
-        "askPrice": 10,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 0,
-          "remoteFallbackCount": 0,
-          "references": [],
-          "fxRate": 0.92584
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 1,
-          "matchedCount": 0,
-          "usableCount": 0,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Loose",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "Zelda",
-              "queryTitle": "Tapete Gamer para rato da The Legend Of Zelda/Artigo Oficial e Novo!",
-              "identitySource": null,
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": null,
-          "cashTotal": null,
-          "voucherTotal": null,
-          "identitySellTotal": null,
-          "identityCashTotal": null,
-          "identityVoucherTotal": null
-        },
-        "coverage": {
-          "targetCount": 1,
-          "cexIdentityExactCount": 0,
-          "cexExactCount": 0,
-          "cexConditionCompatibleCount": 0,
-          "cexConditionMismatchCount": 0,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 0,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 0,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "other",
-          "conditionVerificationRequired": false,
-          "componentConditions": [
-            {
-              "query": "Tapete Gamer para rato da The Legend Of Zelda/Artigo Oficial e Novo!",
-              "platform": "Zelda",
-              "condition": "Unknown",
-              "mediaType": "other",
-              "pricechartingCondition": "Loose"
-            }
-          ],
-          "cexConditionMismatchCount": 0,
-          "cexConditionMismatches": [],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 1,
-          "compatibleCount": 0,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 4,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": -1,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": 0,
-          "targetPriority": 6,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "other Zelda priority contributes 6 points.",
-          "Identification confidence: medium.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "medium",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "other Zelda",
-          "inferredCondition": "Unknown",
-          "mediaType": "other",
-          "conditionCompatible": true,
-          "conditionVerificationRequired": false,
-          "hardConstraintBlocked": false,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/1",
-          "cexIdentityMatchCoverage": "0/1",
-          "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/1",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": false,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
     }
   ],
   "errors": [],
-  "generationId": "619a336f-6551-48ca-88ae-16049a2387d9"
+  "generationId": "ee471983-96db-4153-8ccc-dd5aa77e5fc8"
 }

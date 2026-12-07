@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-07T08:22:42.521Z
+Generated: 2026-12-07T09:22:28.889Z
 Detail provider: direct-browser
-New candidates received: 105
+New candidates received: 59
 Carried from previous queue: 299
-Review queue considered: 404
-Uncached candidates before retention: 404
+Review queue considered: 358
+Uncached candidates before retention: 358
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 104 (0 stale + 104 over capacity)
+Evicted by queue retention: 58 (0 stale + 58 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | NES The Legend of Zelda handleiding | 15.00 EUR | — | NES confirmed | NES The Legend of Zelda handleiding - Mist voor- en achterkant en is gebruikt. | — | [Open on Vinted](https://www.vinted.pt/items/11106366538-nes-the-legend-of-zelda-handleiding) |
+| Zelda NES | Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita | 45.00 EUR | — | NES confirmed | Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita - COMPLETO, TESTATO, PAL A ITA, ORIGINALE | — | [Open on Vinted](https://www.vinted.pt/items/11108625639-top-gun-second-mission-nintendo-mario-zelda-nes-pal-a-ita) |
 
 ## Deferred
 
 - Lot 2 jeux Zelda Nintendo NES – Cartouches dorées originales — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
-- Top Gun Second Mission Nintendo (Mario, Zelda) Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda super nes + street fighter super nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -70,6 +69,7 @@ Terminal detail failures evicted: 0
 - Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Link Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the avventure of Link gioco nintedo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -82,6 +82,7 @@ Terminal detail failures evicted: 0
 - Zelda 2 the adventure of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto Zelda 2 nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Game Cube violette - 2 manettes - 6 jeux dont Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube noire + 5 jeux dont Zelda Twilight Princess et Wind Waker — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube violette + 16 jeux donc Zelda Collector — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +325,3 @@ Terminal detail failures evicted: 0
 - Lot van 13 Nintendo GameCube spellen — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game cube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Game Cube et Jeu Dragon Ball. — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack Console Nintendo GameCube Pearl White (Blanche) Super Smash Bros Melee 3 manettes — remains in bounded persistent queue; detail budget exhausted for this run

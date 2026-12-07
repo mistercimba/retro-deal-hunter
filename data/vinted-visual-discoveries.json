@@ -1,28 +1,28 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T08:24:35.053Z",
-    "sourceReviewGeneratedAt": "2026-12-07T08:22:42.521Z",
-    "sourceCandidatesGeneratedAt": "2026-12-07T08:21:26.803Z",
+    "generatedAt": "2026-12-07T09:23:48.898Z",
+    "sourceReviewGeneratedAt": "2026-12-07T09:22:28.889Z",
+    "sourceCandidatesGeneratedAt": "2026-12-07T09:21:25.496Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 68,
-    "visualInputCount": 69,
+    "freshCandidateInputCount": 42,
+    "visualInputCount": 43,
     "enabled": true,
-    "eligibleCount": 69,
+    "eligibleCount": 43,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 2,
+      "zelda-nes": 3,
+      "zelda-other": 0,
       "gamecube": 2,
-      "ps1-ps2": 41,
-      "bundle": 14,
-      "other": 9
+      "ps1-ps2": 32,
+      "bundle": 5,
+      "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 2,
+      "zelda-nes": 3,
+      "zelda-other": 0,
       "gamecube": 1,
       "ps1-ps2": 1,
       "bundle": 1,
@@ -32,20 +32,20 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 40,
-      "bundle": 13,
-      "other": 9
+      "ps1-ps2": 31,
+      "bundle": 4,
+      "other": 1
     },
-    "completedCount": 3,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 63,
+    "deferredByBudget": 37,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,17 +55,17 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 3,
-      "primaryTransientRetries": 2,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 7,
+      "fallbackApiRequests": 0,
+      "primaryTransientRetries": 4,
       "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
       "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
@@ -75,197 +75,8 @@
       "listingCalls": 6,
       "listingTimeouts": 3
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11120779302",
-      "title": "Lote portadas y contraportadas",
-      "price": "5.00",
-      "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11120779302-lote-portadas-y-contraportadas",
-      "components": [],
-      "risks": [
-        {
-          "type": "packaging-only",
-          "label": "Lote portadas y contraportadas PlayStation",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "6fe298c3e3e28907598de54df14fa38c1a153e9f60bc88edaba53eefb91127f7"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11120820146",
-      "title": "The Legend Of Zelda Twilight Princess GameCube Pal ita",
-      "price": "100.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11120820146-the-legend-of-zelda-twilight-princess-gamecube-pal-ita",
-      "components": [
-        {
-          "label": "The Legend of Zelda: Twilight Princess",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: Twilight Princess",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 100,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 100,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.01
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 100,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e982e60ec84c6cf87a393abe160257d3512a527571470fcaf92be13978da20be"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11105620096",
-      "title": "Madden 98 ps1",
-      "price": "5.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11105620096-madden-98-ps1",
-      "components": [
-        {
-          "label": "Madden 98",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Madden 98",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 5,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "9aef57150aa8a1c9d440800b739be9c609877a6f9d5aaa1c0447d42a9814d5c0"
-    }
-  ]
+  "items": []
 }
