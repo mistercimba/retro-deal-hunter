@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07T05:48:51.940Z",
+    "generatedAt": "2026-12-07T09:48:49.246Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 100,
     "cexConfiguredDelayMs": 100,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5259,
+    "cexInStockCount": 5258,
     "cexReferenceCatalogCount": 16530,
     "cexCategoryStats": [
       {
@@ -346,30 +346,32 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-07T05:48:51.940Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-07T09:48:49.246Z",
     "cexLocalCatalogGameCount": 16530,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-07T02:58:33.559Z",
+      "previousGeneratedAt": "2026-12-07T05:48:51.940Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "removedOnlineCount": 1,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
       "availabilityChangedCount": 1,
       "changedProductCount": 1,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "removedOnlineKeys": [
+        "PS2|5037930073588"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
-        "PS2|5030944059357"
+        "PS2|5037930073588"
       ]
     },
-    "pricechartingLookups": 5259,
+    "pricechartingLookups": 5258,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3912,
-    "pricechartingLocalMatchCount": 3934,
+    "pricechartingUsableCount": 3911,
+    "pricechartingLocalMatchCount": 3933,
     "pricechartingLocalMissCount": 1325,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
@@ -378,7 +380,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.92584,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-07T05:41:00.587Z",
+    "fxFetchedAt": "2026-12-07T09:41:00.815Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -386,7 +388,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 627,
+      "observationCount": 609,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -395,11 +397,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-06T23:24:37.781Z",
-        "2026-12-06T23:25:01.532Z"
+        "2026-12-07T09:21:25.496Z",
+        "2026-12-07T09:21:27.162Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-07T05:23:56.209Z"
+        "2026-12-07T08:26:00.355Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -4091,69 +4093,6 @@
       "cheaperComparableListings": []
     },
     {
-      "boxId": "5037930073588",
-      "boxName": "Aqua Teen Hunger Force - Zombie Ninja Pro-Am",
-      "platform": "PS2",
-      "categoryName": "Playstation2 Jogos",
-      "sellPrice": 1,
-      "cashPrice": 0.1,
-      "exchangePrice": 0.3,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Leiria Shopping"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5037930073588",
-      "pricecharting": {
-        "platform": "PS2",
-        "queryTitle": "Aqua Teen Hunger Force - Zombie Ninja Pro-Am",
-        "lookupTitle": "Aqua Teen Hunger Force - Zombie Ninja Pro-Am",
-        "title": "Aqua Teen Hunger Force Zombie Ninja Pro-Am",
-        "url": "https://www.pricecharting.com/game/pal-playstation-2/aqua-teen-hunger-force-zombie-ninja-pro-am",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": 15.43,
-        "cibUsd": 26.89,
-        "newUsd": 39.67,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.92584,
-      "looseEur": 14.29,
-      "cibEur": 24.9,
-      "referenceEur": 24.9,
-      "referenceCondition": "CIB",
-      "gapEur": 23.9,
-      "discountPct": 96,
-      "looseGapEur": 13.29,
-      "looseDiscountPct": 93,
-      "volumeAnnual": null,
-      "verdict": "BUY",
-      "risk": [
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
-    },
-    {
       "boxId": "5003625310872",
       "boxName": "Skylanders Giants - Starter Pack",
       "platform": "Wii U",
@@ -6877,6 +6816,71 @@
       "discountPct": 40.5,
       "looseGapEur": 10.51,
       "looseDiscountPct": 29.6,
+      "volumeAnnual": null,
+      "verdict": "BUY",
+      "risk": [
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+      ],
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
+    },
+    {
+      "boxId": "5603625239197",
+      "boxName": "Barbie Horse Adventures: Riding Camp",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Jogos",
+      "sellPrice": 8,
+      "cashPrice": 1.9,
+      "exchangePrice": 3,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Barreiro B Planet",
+        "Braga Parque",
+        "Centro Vasco Da Gama"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625239197",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Barbie Horse Adventures: Riding Camp",
+        "lookupTitle": "Barbie Horse Adventures: Riding Camp",
+        "title": "Barbie Horse Adventures: Riding Camp",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/barbie-horse-adventures-riding-camp",
+        "matchConfidence": "high",
+        "matchedBy": "title",
+        "looseUsd": 25.42,
+        "cibUsd": 26.95,
+        "newUsd": 65,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.92584,
+      "looseEur": 23.53,
+      "cibEur": 24.95,
+      "referenceEur": 24.95,
+      "referenceCondition": "CIB",
+      "gapEur": 16.95,
+      "discountPct": 67.9,
+      "looseGapEur": 15.53,
+      "looseDiscountPct": 66,
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
@@ -10530,69 +10534,6 @@
       "discountPct": 56.9,
       "looseGapEur": 23.02,
       "looseDiscountPct": 53.5,
-      "volumeAnnual": null,
-      "verdict": "BUY",
-      "risk": [
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
-    },
-    {
-      "boxId": "5037930073588",
-      "boxName": "Aqua Teen Hunger Force - Zombie Ninja Pro-Am",
-      "platform": "PS2",
-      "categoryName": "Playstation2 Jogos",
-      "sellPrice": 1,
-      "cashPrice": 0.1,
-      "exchangePrice": 0.3,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Leiria Shopping"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5037930073588",
-      "pricecharting": {
-        "platform": "PS2",
-        "queryTitle": "Aqua Teen Hunger Force - Zombie Ninja Pro-Am",
-        "lookupTitle": "Aqua Teen Hunger Force - Zombie Ninja Pro-Am",
-        "title": "Aqua Teen Hunger Force Zombie Ninja Pro-Am",
-        "url": "https://www.pricecharting.com/game/pal-playstation-2/aqua-teen-hunger-force-zombie-ninja-pro-am",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": 15.43,
-        "cibUsd": 26.89,
-        "newUsd": 39.67,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.92584,
-      "looseEur": 14.29,
-      "cibEur": 24.9,
-      "referenceEur": 24.9,
-      "referenceCondition": "CIB",
-      "gapEur": 23.9,
-      "discountPct": 96,
-      "looseGapEur": 13.29,
-      "looseDiscountPct": 93,
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
@@ -15897,6 +15838,71 @@
       "discountPct": 47,
       "looseGapEur": 4.55,
       "looseDiscountPct": 17.1,
+      "volumeAnnual": null,
+      "verdict": "WATCH",
+      "risk": [
+        "gap depende de CIB; CeX não garante manual/completude total",
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+      ],
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
+    },
+    {
+      "boxId": "8023171033778",
+      "boxName": "Zumba Kids",
+      "platform": "Wii",
+      "categoryName": "Wii Jogos",
+      "sellPrice": 12,
+      "cashPrice": 4,
+      "exchangePrice": 5,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Forum Algarve",
+        "Forum Viseu"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8023171033778",
+      "pricecharting": {
+        "platform": "Wii",
+        "queryTitle": "Zumba Kids",
+        "lookupTitle": "Zumba Kids",
+        "title": "Zumba Kids",
+        "url": "https://www.pricecharting.com/game/pal-wii/zumba-kids",
+        "matchConfidence": "high",
+        "matchedBy": "title",
+        "looseUsd": 19.7,
+        "cibUsd": 33.64,
+        "newUsd": 67,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.92584,
+      "looseEur": 18.24,
+      "cibEur": 31.15,
+      "referenceEur": 31.15,
+      "referenceCondition": "CIB",
+      "gapEur": 19.15,
+      "discountPct": 61.5,
+      "looseGapEur": 6.24,
+      "looseDiscountPct": 34.2,
       "volumeAnnual": null,
       "verdict": "WATCH",
       "risk": [

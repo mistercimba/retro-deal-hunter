@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-07T05:48:53.983Z",
-    "catalogGeneratedAt": "2026-12-07T05:48:51.940Z",
+    "generatedAt": "2026-12-07T09:48:50.542Z",
+    "catalogGeneratedAt": "2026-12-07T09:48:49.246Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5259,
+    "currentOnlineCount": 5258,
     "trackedProductCount": 16535,
-    "eventCount": 0,
+    "eventCount": 1,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "OUT_OF_STOCK": 1,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,16 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5037930073588",
+      "at": "2026-12-07T09:48:50.542Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5037930073588",
+      "boxName": "Aqua Teen Hunger Force - Zombie Ninja Pro-Am",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5037930073588"
+    }
+  ]
 }
