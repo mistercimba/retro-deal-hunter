@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-08T05:57:24.708Z",
-    "catalogGeneratedAt": "2026-12-08T05:57:23.321Z",
+    "generatedAt": "2026-12-08T09:48:55.867Z",
+    "catalogGeneratedAt": "2026-12-08T09:48:54.064Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5250,
+    "currentOnlineCount": 5249,
     "trackedProductCount": 16535,
-    "eventCount": 0,
+    "eventCount": 1,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "OUT_OF_STOCK": 1,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,16 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5056635605481",
+      "at": "2026-12-08T09:48:55.867Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5056635605481",
+      "boxName": "Star Wars Heritage Pack (Sem DLC)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5056635605481"
+    }
+  ]
 }

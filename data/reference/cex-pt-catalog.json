@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T05:57:23.321Z",
+  "generatedAt": "2026-12-08T09:48:54.064Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -1085,6 +1085,7 @@
         "Coimbra",
         "Forum Coimbra",
         "Forum Montijo",
+        "La Vie Funchal",
         "LA Vie Guarda",
         "Ubbo",
         "Vila Nova de Gaia Republica"
@@ -1142,6 +1143,7 @@
         "Forum Coimbra",
         "Forum Madeira",
         "Forum Montijo",
+        "La Vie Funchal",
         "Lisboa Almirante",
         "Loures Shopping",
         "Oeiras Parque",
@@ -9097,6 +9099,7 @@
         "Barreiro B Planet",
         "Coimbra",
         "Forum Viseu",
+        "La Vie Funchal",
         "Loures Shopping",
         "Madeira Shopping",
         "Torres Vedras Arena Shopping"
@@ -18979,6 +18982,7 @@
         "Forum Castelo Branco",
         "Forum Coimbra",
         "Forum Montijo",
+        "La Vie Funchal",
         "Leiria Shopping",
         "Loures Shopping",
         "Oeiras Parque",
@@ -29213,6 +29217,7 @@
       "stores": [
         "Aqua Portimao Shopping Centre",
         "Braga Avenida Central",
+        "La Vie Funchal",
         "LA Vie Guarda",
         "Olhao Algarve Outlet",
         "Telheiras"
@@ -37124,6 +37129,7 @@
       "stores": [
         "Aqua Portimao Shopping Centre",
         "Barreiro B Planet",
+        "La Vie Funchal",
         "LA Vie Guarda"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3512289016025"
@@ -38816,6 +38822,7 @@
       ],
       "stores": [
         "Forum Viseu",
+        "La Vie Funchal",
         "Oeiras Parque",
         "Ubbo"
       ],
@@ -62749,6 +62756,7 @@
         "Disponível online"
       ],
       "stores": [
+        "La Vie Funchal",
         "LA Vie Guarda",
         "Parque Nascente",
         "Vila Nova de Gaia Republica"
@@ -67711,6 +67719,7 @@
         "Forum Algarve",
         "Forum Viseu",
         "Guimaraes Shopping",
+        "La Vie Funchal",
         "LA Vie Guarda",
         "Loures Shopping",
         "Oeiras Parque",
@@ -71458,6 +71467,7 @@
       ],
       "stores": [
         "Forum Coimbra",
+        "La Vie Funchal",
         "Leiria Shopping"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=4005209090537"
@@ -75664,6 +75674,7 @@
       "stores": [
         "Barra Shopping",
         "Braga Avenida Central",
+        "La Vie Funchal",
         "LA Vie Guarda",
         "Parque Nascente",
         "Telheiras",
@@ -445166,7 +445177,6 @@
         "Centro Vasco Da Gama",
         "Coimbra",
         "Forum Montijo",
-        "Guimaraes Shopping",
         "LA Vie Guarda",
         "Lisboa Almirante",
         "Loures Shopping",
@@ -655522,11 +655532,10 @@
       "sellPrice": 40,
       "cashPrice": 19,
       "exchangePrice": 24,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Oeiras Parque"
@@ -736034,7 +736043,6 @@
       ],
       "stores": [
         "Forum Algarve",
-        "La Vie Funchal",
         "Oeiras Parque"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5603625320666"
@@ -738496,19 +738504,36 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-08T05:48:50.474Z",
+    "previousGeneratedAt": "2026-12-08T05:57:23.321Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 1,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
+    "availabilityChangedCount": 14,
+    "changedProductCount": 14,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "Switch|5056635605481"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "availabilityChangedKeys": [
+      "3DS|0045496525453",
+      "3DS|045496526283",
+      "3DS|045496528164",
+      "3DS|45496523831",
+      "DS|045496466299",
+      "DS|045496470999",
+      "DS|3512289016025",
+      "DS|4005209090537",
+      "DS|5030936068497",
+      "DS|5060102950264",
+      "DS|5060138431980",
+      "PS2|5026555305402",
+      "Switch|5056635605481",
+      "Wii U|5603625320666"
+    ]
   }
 }
