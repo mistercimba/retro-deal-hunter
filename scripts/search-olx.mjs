@@ -703,7 +703,7 @@ export function shouldReject(item, platform, { visualBundle = false } = {}) {
   return [...new Set(reasons)];
 }
 
-function dealScore(item, platform) {
+export function dealScore(item, platform) {
   const text = contentText(item);
   const context = priceContext(item);
   const price = effectivePrice(item);
