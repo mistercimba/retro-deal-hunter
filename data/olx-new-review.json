@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T11:24:33.727Z",
+    "generatedAt": "2026-12-08T14:24:45.634Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83181,
-      "rotationOffset": 39,
+      "rotationSlot": 83182,
+      "rotationOffset": 18,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 254,
+    "feedbackSuppressedCount": 257,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 144,
-      "terminal-card:standalone-accessory": 103,
-      "terminal-card:wanted-only": 4,
-      "terminal-card:per-item-catalogue": 3
+      "terminal-card:unsupported-platform": 167,
+      "terminal-card:standalone-accessory": 79,
+      "terminal-card:per-item-catalogue": 8,
+      "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1490,
+    "directLinksFound": 1668,
     "candidates": 3,
-    "eligible": 103,
+    "eligible": 102,
     "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18815,
-    "reviewQueueRemaining": 18815,
+    "detailDeferred": 18840,
+    "reviewQueueRemaining": 18840,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 82,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -108,7 +108,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 76,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -140,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -217,7 +217,7 @@
           "query": "lote game boy color",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 78,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -257,74 +257,19 @@
           "truncated": true
         },
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 50,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
+          "label": "Sega",
+          "query": "lote jogos sega",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 4,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "consola ps2",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 86,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "playstation 1 consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 86,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola nintendo 64",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "super nintendo consola",
+          "label": "Sega",
+          "query": "consola sega",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 81,
@@ -334,8 +279,8 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo nes consola",
+          "label": "Sega",
+          "query": "jogos mega drive",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
@@ -345,52 +290,129 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy consola",
+          "label": "Sega",
+          "query": "jogos master system",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 36,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega cd",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos dreamcast",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 99,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 49,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy color consola",
+          "label": "PS2",
+          "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 3,
+          "uniqueIds": 52,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
+          "label": "NES",
+          "query": "jogos nes",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 3,
+          "uniqueIds": 41,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance sp",
+          "label": "SNES",
+          "query": "jogos snes",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 8,
+          "uniqueIds": 41,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo ds consola",
+          "label": "N64",
+          "query": "jogos nintendo 64",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 44,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBC",
+          "query": "jogos game boy color",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -400,19 +422,8 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo 3ds consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
+          "label": "GBA",
+          "query": "jogos gameboy advance",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -422,8 +433,8 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola",
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -433,33 +444,22 @@
           "truncated": true
         },
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
+          "label": "DS",
+          "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 44,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "GameCube",
-          "query": "jogos gamecube",
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 42,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,44 +469,45 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 92,
-      "attemptedListings": 5,
-      "completedThisRun": 91,
+      "queuedForVisual": 90,
+      "attemptedListings": 1,
+      "completedThisRun": 86,
       "cacheHitsThisRun": 86,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 0,
-      "deferredThisRun": 1,
+      "failedThisRun": 1,
+      "deferredThisRun": 3,
       "noImagesThisRun": 0,
-      "imagesSelected": 19,
+      "imagesSelected": 6,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 87104,
+      "elapsedMs": 23232,
       "provider": {
-        "apiRequests": 8,
+        "apiRequests": 5,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 5,
-        "primaryTransientRetries": 2,
-        "fallbackTransientRetries": 0,
-        "transientRetries": 2,
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 3,
+        "primaryTransientRetries": 1,
+        "fallbackTransientRetries": 2,
+        "transientRetries": 3,
         "fallbackActive": true,
         "fallbackActivations": 1,
-        "circuitBreakerOpen": false,
-        "resilienceCircuitBreakerOpen": false
+        "circuitBreakerOpen": true,
+        "resilienceCircuitBreakerOpen": true
       },
       "statusCounts": {
-        "completed": 244,
-        "deferred": 1
+        "completed": 231,
+        "deferred": 3,
+        "failed": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
@@ -519,52 +520,54 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDHpqgg",
-      "url": "https://www.olx.pt/d/anuncio/pack-jogos-nintendo-switch-dragon-quest-builders-minecraft-IDHpqgg.html",
-      "title": "Pack Jogos Nintendo Switch (Dragon Quest Builders/Minecraft)",
-      "description": "Bolsa Viagem Nintendo - 10€ Dragon Quest Builders - 30€ Minecraft - 20€ Lego Worlds - 15€ Super Smash Bros - [VENDIDO] Super Mario Maker 2 - [VENDIDO] Lego City Undercover - [VENDIDO] Jogos Nintendo Switch, vendidos separadamente ou como pack (desconto de preço). Negocio em mão na zona de Faro. NAO ACEITO TROCAS.",
-      "price": 25,
+      "id": "IDHddAL",
+      "url": "https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-IDHddAL.html",
+      "title": "2 Jogos Nintendo Ds",
+      "description": "Lote de 2 Jogos Nintendo Ds Testados, funcionam sem problema. Portes a cargo do comprador",
+      "price": 5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/8qnxujru8e5y2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8qnxujru8e5y2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8qnxujru8e5y2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T08:31:56.487Z",
+      "fetchedAt": "2026-12-08T14:31:20.495Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Pack Jogos Nintendo Switch (Dragon Quest Builders/Minecraft)",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 25,
+        "advertisedTitle": "2 Jogos Nintendo Ds",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 5,
         "currency": "EUR",
-        "description": "Bolsa Viagem Nintendo - 10€ Dragon Quest Builders - 30€ Minecraft - 20€ Lego Worlds - 15€ Super Smash Bros - [VENDIDO] Super Mario Maker 2 - [VENDIDO] Lego City Undercover - [VENDIDO] Jogos Nintendo Switch, vendidos separadamente ou como pack (desconto de preço). Negocio em mão na zona de Faro. NAO ACEITO TROCAS.",
+        "description": "Lote de 2 Jogos Nintendo Ds Testados, funcionam sem problema. Portes a cargo do comprador",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8qnxujru8e5y2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8qnxujru8e5y2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
+          "statedCount": 2,
+          "soldSignal": false,
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "problema"
+          ]
         },
         "visualEvidence": [
           {
-            "type": "accessory",
-            "label": "Bolsa Viagem Nintendo Switch",
-            "platform": "Switch",
+            "type": "item-count",
+            "label": "2 Nintendo DS game cartridges",
+            "platform": "DS",
             "edition": null,
             "region": null,
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
-            "count": 0,
+            "count": 2,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -573,55 +576,10 @@
           },
           {
             "type": "game",
-            "label": "Dragon Quest Builders",
-            "platform": "Switch",
+            "label": "Imagine: Fashion Model",
+            "platform": "DS",
             "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Super Smash Bros. Ultimate",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Super Mario Maker 2",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Lego Worlds",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
+            "region": "EUR",
             "confidence": 0.98,
             "sourceImageIndex": 0,
             "count": 0,
@@ -633,25 +591,10 @@
           },
           {
             "type": "game",
-            "label": "Lego City Undercover",
-            "platform": "Switch",
+            "label": "Style Boutique",
+            "platform": "DS",
             "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Minecraft",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
+            "region": "EUR",
             "confidence": 0.98,
             "sourceImageIndex": 0,
             "count": 0,
@@ -671,8 +614,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack Jogos Nintendo Switch (Dragon Quest Builders/Minecraft)",
-          "advertisedPlatform": "Switch",
+          "advertisedTitle": "2 Jogos Nintendo Ds",
+          "advertisedPlatform": "DS",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -691,18 +634,18 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
+      "platform": "DS",
+      "identifiedTarget": "DS",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 40,
+      "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
+          "label": "Bundle",
+          "query": "lote nintendo ds",
           "overlapTerms": [
-            "switch"
+            "ds"
           ],
           "confidenceBonus": 5
         }
@@ -710,11 +653,11 @@
       "dealType": "Bundle",
       "priority": 125,
       "dealScore": 105,
-      "effectivePrice": 25,
+      "effectivePrice": 5,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": 25,
+        "advertisedPrice": 5,
+        "effectivePrice": 5,
         "saleMode": "advertised",
         "note": null
       },
@@ -722,8 +665,12 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch"
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo ds"
         }
       ],
       "verdict": "REVIEW",
@@ -736,261 +683,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
+        "headlinePriceEur": 5,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Bolsa Viagem Nintendo - 10€ Dragon Quest Builders - 30€ Minecraft - 20€ Lego Worlds - 15€ Super Smash Bros - [VENDIDO] Super Mario Maker 2 - [VENDIDO] Lego City Undercover - [VENDIDO] Jogos Nintendo Switch, vendidos sepa"
-          },
-          {
-            "priceEur": 30,
-            "status": "unknown",
-            "evidence": "Bolsa Viagem Nintendo - 10€ Dragon Quest Builders - 30€ Minecraft - 20€ Lego Worlds - 15€ Super Smash Bros - [VENDIDO] Super Mario Maker 2 - [VENDIDO] Lego City Undercover - [VENDIDO] Jogos Nintendo Switch, vendidos sepa"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Bolsa Viagem Nintendo - 10€ Dragon Quest Builders - 30€ Minecraft - 20€ Lego Worlds - 15€ Super Smash Bros - [VENDIDO] Super Mario Maker 2 - [VENDIDO] Lego City Undercover - [VENDIDO] Jogos Nintendo Switch, vendidos sepa"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Bolsa Viagem Nintendo - 10€ Dragon Quest Builders - 30€ Minecraft - 20€ Lego Worlds - 15€ Super Smash Bros - [VENDIDO] Super Mario Maker 2 - [VENDIDO] Lego City Undercover - [VENDIDO] Jogos Nintendo Switch, vendidos sepa"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-08T08:25:11.535Z",
-        "detailSelectedAt": "2026-12-08T08:31:00.842Z",
-        "detailFetchedAt": "2026-12-08T08:31:56.487Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJAfxZ",
-      "url": "https://www.olx.pt/d/anuncio/5-jogos-playstation-2-ps2-disney-singstar-high-school-musical-IDJAfxZ.html",
-      "title": "5 Jogos PlayStation 2 PS2 – Disney, SingStar, High School Musical",
-      "description": "Jogos usados, em bom estado de conservação. Vendidos em conjunto. Preço do lote: 40",
-      "price": 40,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vfbnctm0c7e2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vfbnctm0c7e2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/v5kp478nr68y-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vfbnctm0c7e2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-08T11:30:52.334Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "5 Jogos PlayStation 2 PS2 – Disney, SingStar, High School Musical",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 40,
-        "currency": "EUR",
-        "description": "Jogos usados, em bom estado de conservação. Vendidos em conjunto. Preço do lote: 40",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vfbnctm0c7e2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/v5kp478nr68y-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vfbnctm0c7e2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Disney's Donald Duck PK",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SingStar",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SingStar '80s",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Disney High School Musical Sing It!",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Flintstones in Viva Rock Vegas",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "5 PS2 Games Lot",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 5,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "5 Jogos PlayStation 2 PS2 – Disney, SingStar, High School Musical",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote ps2",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 100,
-      "effectivePrice": 40,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
-        "saleMode": "whole-lot",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
+        "effectivePriceEur": 5,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1000,9 +695,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-08T08:25:11.535Z",
-        "detailSelectedAt": "2026-12-08T11:29:50.869Z",
-        "detailFetchedAt": "2026-12-08T11:30:52.334Z",
+        "firstDirectObservedAt": "2026-12-02T11:10:56.349Z",
+        "detailSelectedAt": "2026-12-02T11:37:21.141Z",
+        "detailFetchedAt": "2026-12-08T14:31:20.495Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1013,33 +708,314 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJzwLk",
-      "url": "https://www.olx.pt/d/anuncio/zelda-echoes-of-wisdom-selado-IDJzwLk.html",
-      "title": "Zelda: Echoes of Wisdom (SELADO)",
-      "description": "The Legend of Zelda: Echoes of Wisdom, novo e selado, nunca aberto. Versão europeia (PT/EN). Envio ou entrega em mão em Lisboa.",
-      "price": 40,
+      "id": "IDG9Tji",
+      "url": "https://www.olx.pt/d/anuncio/2-jogos-gameboy-advance-nintendo-IDG9Tji.html",
+      "title": "2 Jogos Gameboy Advance - Nintendo",
+      "description": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ correio registado",
+      "price": 30,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wqt73hb65fhw-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zbzwdnomkgjd1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/w2ynl0sz4zom3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T11:30:06.372Z",
+      "fetchedAt": "2026-12-08T14:31:10.345Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Zelda: Echoes of Wisdom (SELADO)",
-        "advertisedPlatform": null,
-        "advertisedPrice": 40,
+        "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 30,
         "currency": "EUR",
-        "description": "The Legend of Zelda: Echoes of Wisdom, novo e selado, nunca aberto. Versão europeia (PT/EN). Envio ou entrega em mão em Lisboa.",
+        "description": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ correio registado",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wqt73hb65fhw-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zbzwdnomkgjd1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/w2ynl0sz4zom3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": 15,
+          "materialFromPhotos": false,
+          "statedCount": 2,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "item-count",
+            "label": "2 Game Boy Advance Cartridges for Sale",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lara Croft Tomb Raider: Legend",
+            "platform": "GBA",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Teenage Mutant Ninja Turtles Tournament Fighters",
+            "platform": "GBA",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "fake-risk",
+            "label": "Counterfeit/Bootleg TMNT Tournament Fighters GBA Cartridge (Unofficial Release/Bootleg)",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": true,
+            "fakeRisk": true,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pokémon Pinball: Ruby & Sapphire",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pokémon FireRed Version",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
+          "advertisedPlatform": "GBA",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 15 EUR per item; advertised price is not a whole-lot price."
+          },
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          },
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 125,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote gameboy",
+          "overlapTerms": [
+            "gameboy"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gameboy advance",
+          "overlapTerms": [
+            "gameboy",
+            "advance"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 70,
+      "effectivePrice": 30,
+      "priceNote": "Descrição indica 15 EUR cada",
+      "priceInterpretation": {
+        "advertisedPrice": 30,
+        "effectivePrice": null,
+        "saleMode": "per-item",
+        "note": "Descrição indica 15 EUR cada"
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote gameboy"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gameboy advance"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 30,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 30,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+          },
+          {
+            "priceEur": 1.5,
+            "status": "unknown",
+            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+          },
+          {
+            "priceEur": 3.5,
+            "status": "unknown",
+            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
+        "detailSelectedAt": "2026-11-29T11:30:32.815Z",
+        "detailFetchedAt": "2026-12-08T14:31:10.345Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDH8zZg",
+      "url": "https://www.olx.pt/d/anuncio/sims2-nufragos-e-metroid-hunteres-para-nintendo-ds-IDH8zZg.html",
+      "title": "SIMS2 Náufragos e Metroid Hunteres para Nintendo DS",
+      "description": "Vendo jogos SIMS 2 Náufragos e Metroid Hunteres para Nintendo DS. Envio pelos CTT, os custos de envio são suportados pelo comprador.",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/7pz4kgovholm1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7pz4kgovholm1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yeilmuejsqjq1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7pz4kgovholm1-PT/image;s=1200x0;r=90"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-08T14:30:21.945Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "SIMS2 Náufragos e Metroid Hunteres para Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Vendo jogos SIMS 2 Náufragos e Metroid Hunteres para Nintendo DS. Envio pelos CTT, os custos de envio são suportados pelo comprador.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7pz4kgovholm1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yeilmuejsqjq1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7pz4kgovholm1-PT/image;s=1200x0;r=90"
         ],
         "textEvidence": {
           "bundle": false,
@@ -1051,100 +1027,55 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Echoes of Wisdom",
-            "platform": "Switch",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Echoes of Wisdom",
-            "platform": "Switch",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Echoes of Wisdom",
-            "platform": "Switch",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda: Echoes of Wisdom",
-        "visualPlatform": "Switch",
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
         "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda: Echoes of Wisdom (SELADO)",
-          "advertisedPlatform": null,
-          "visualTitle": "The Legend of Zelda: Echoes of Wisdom",
-          "visualPlatform": "Switch",
+          "advertisedTitle": "SIMS2 Náufragos e Metroid Hunteres para Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
           "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
       },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
+      "platform": "DS",
+      "identifiedTarget": "DS",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 105,
+      "discoveryPriority": 50,
+      "identifiedTargetPriority": 55,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes",
+          "label": "DS",
+          "query": "jogos nintendo ds",
           "overlapTerms": [
-            "zelda"
+            "ds"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Single",
-      "priority": 105,
-      "dealScore": 10,
-      "effectivePrice": 40,
+      "priority": 55,
+      "dealScore": 45,
+      "effectivePrice": 15,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
+        "advertisedPrice": 15,
+        "effectivePrice": 15,
         "saleMode": "advertised",
         "note": null
       },
@@ -1152,8 +1083,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes"
+          "label": "DS",
+          "query": "jogos nintendo ds"
         }
       ],
       "verdict": "REVIEW",
@@ -1166,9 +1097,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
+        "headlinePriceEur": 15,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
+        "effectivePriceEur": 15,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1178,9 +1109,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-05T08:26:33.819Z",
-        "detailSelectedAt": "2026-12-05T08:33:14.598Z",
-        "detailFetchedAt": "2026-12-08T11:30:06.372Z",
+        "firstDirectObservedAt": "2026-12-08T14:24:45.634Z",
+        "detailSelectedAt": "2026-12-08T14:30:17.826Z",
+        "detailFetchedAt": "2026-12-08T14:30:21.945Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1190,5 +1121,5 @@
       }
     }
   ],
-  "generationId": "39f7b7fd-c452-46da-98c8-7a2c53555b08"
+  "generationId": "78bafe62-3e9b-4c9b-8b7b-a3c88f8471a0"
 }
