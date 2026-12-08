@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { atomicWriteJson } from './atomic-write.mjs';
+import { FRESH_PLATFORM_ALIASES, OLX_NON_HARDWARE_IDENTITIES } from './targets/index.mjs';
 import {
   getDefaultPricechartingLocalCatalogIndex,
   lookupPricechartingLocal
@@ -66,7 +67,7 @@ export function normalizeFreshPlatform(value) {
     ['playstation 1', 'PS1'], ['ps1', 'PS1'], ['psx', 'PS1'],
     ['playstation 2', 'PS2'], ['ps2', 'PS2'],
     ['gamecube', 'GameCube'], ['game cube', 'GameCube'], ['ngc', 'GameCube'],
-    ['nes', 'NES'], ['zelda nes', 'NES'], ['nintendo entertainment system', 'NES'],
+    ['nes', 'NES'], ['nintendo entertainment system', 'NES'],
     ['snes', 'SNES'], ['super nintendo', 'SNES'],
     ['n64', 'N64'], ['nintendo 64', 'N64'],
     ['game boy', 'Game Boy'], ['gameboy', 'Game Boy'],
@@ -74,14 +75,16 @@ export function normalizeFreshPlatform(value) {
     ['gba', 'GBA'], ['game boy advance', 'GBA'], ['gba sp', 'GBA'], ['game boy advance sp', 'GBA'],
     ['ds', 'DS'], ['nintendo ds', 'DS'], ['3ds', '3DS'], ['nintendo 3ds', '3DS'],
     ['wii', 'Wii'], ['wii u', 'Wii U'],
-    ['switch', 'Switch'], ['nintendo switch', 'Switch']
+    ['switch', 'Switch'], ['nintendo switch', 'Switch'],
+    ...FRESH_PLATFORM_ALIASES
   ]);
   return aliases.get(normalized) ?? input;
 }
 
 export function inferFreshPlatform(title, suppliedPlatform = null) {
   const supplied = normalizeFreshPlatform(suppliedPlatform);
-  if (supplied && supplied !== 'Unconfirmed' && supplied !== 'Zelda' && supplied !== 'Magic Bulk') return supplied;
+  // Target identities that are not a console (Zelda, Magic Bulk) never count as a supplied platform.
+  if (supplied && supplied !== 'Unconfirmed' && !OLX_NON_HARDWARE_IDENTITIES.has(supplied)) return supplied;
   const value = text(title).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   if (/\bpsp\b|playstation\s+portable/.test(value)) return null;
   if (/game\s*boy\s*advance\s*sp|gameboy\s*advance\s*sp|\bgba\s*sp\b/.test(value)) return 'GBA';

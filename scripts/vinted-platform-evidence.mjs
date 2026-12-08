@@ -1,3 +1,5 @@
+import { VINTED_PLATFORM_CORRECTIONS } from './targets/index.mjs';
+
 const PLATFORM_DEFS = [
   { platform: 'GameCube', category: 'gamecube', label: 'GameCube', family: 'gamecube', signals: [[/\bgame\s*cube\b/i, 120], [/\bgamecube\b/i, 120]] },
   { platform: 'PS1', category: 'ps1', label: 'PS1', family: 'playstation-1', signals: [[/\bplaystation\s*(?:1|one)\b/i, 120], [/\bps1\b/i, 100], [/\bpsx\b/i, 90]] },
@@ -71,20 +73,15 @@ export function isNintendoVintedPlatform(platform) {
   return NINTENDO_PLATFORMS.has(String(platform ?? ''));
 }
 
-function correctedCategory(triage, def) {
-  const category = String(triage?.category ?? '');
-  if (category.startsWith('zelda-') && isNintendoVintedPlatform(def.platform)) return `zelda-${def.category}`;
-  if (category === 'bundle' || category === 'magic-bulk' || category === 'console-lead') return category;
-  return def.category;
-}
-
-function correctedLabel(triage, def) {
-  const category = String(triage?.category ?? '');
-  if (category.startsWith('zelda-') && isNintendoVintedPlatform(def.platform)) return `Zelda ${def.label}`;
-  if (category === 'bundle') return `${def.label} bundle`;
-  if (category === 'console-lead') return `${def.label} cheap console lead`;
-  if (category === 'magic-bulk') return triage?.label ?? 'Magic bulk / collection';
-  return def.label;
+// Target rules (scripts/targets/) decide which category/label survive a platform correction;
+// otherwise the listing takes the corrected platform's own category and label.
+function correctedCategoryAndLabel(triage, def) {
+  const ctx = { triage, def, category: String(triage?.category ?? ''), isNintendo: isNintendoVintedPlatform };
+  for (const rule of VINTED_PLATFORM_CORRECTIONS) {
+    const result = rule.apply(ctx);
+    if (result) return result;
+  }
+  return { category: def.category, label: def.label };
 }
 
 export function correctVintedTriagePlatform(triage, def, { source = 'title' } = {}) {
@@ -99,10 +96,11 @@ export function correctVintedTriagePlatform(triage, def, { source = 'title' } = 
     : `${after} is explicit in ${source} evidence`;
   if (!reasons.includes(reason)) reasons.push(reason);
 
+  const { category, label } = correctedCategoryAndLabel(triage, def);
   return {
     ...triage,
-    category: correctedCategory(triage, def),
-    label: correctedLabel(triage, def),
+    category,
+    label,
     platform: after,
     confidence: 'high',
     reasons,

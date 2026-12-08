@@ -1,5 +1,6 @@
 // Cheap standalone console lead target (#19). Vinted triage rule moved verbatim from triage.mjs;
-// OLX rules moved verbatim from search-olx.mjs (it computes ctx.cheapConsoleLead with these thresholds).
+// OLX rules moved verbatim from search-olx.mjs (it computes ctx.cheapConsoleLead with these thresholds);
+// Vinted queue and correction rules from vinted-review-queue.mjs and vinted-platform-evidence.mjs.
 import { numericPrice } from './vinted-text.mjs';
 import { SEGA_PLATFORMS } from './platforms.mjs';
 
@@ -45,6 +46,18 @@ export const consoleLeadTarget = {
   ],
   olxScoreBonuses: [
     (ctx) => (ctx.cheapConsoleLead ? (SEGA_PLATFORMS.includes(ctx.platform) ? 35 : 55) : 0)
+  ],
+  // A console lead without a hardware word in the title is most likely a game: push it down.
+  vintedReviewBonuses: [
+    (ctx) => (ctx.triage.isConsoleLead ? (ctx.hasHardwareSignal() ? 60 : -220) : 0)
+  ],
+  vintedPlatformCorrections: [
+    {
+      order: 30,
+      apply: (ctx) => (ctx.category === 'console-lead'
+        ? { category: 'console-lead', label: `${ctx.def.label} cheap console lead` }
+        : null)
+    }
   ],
   vintedReportSections: [
     {

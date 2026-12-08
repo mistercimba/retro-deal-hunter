@@ -58,8 +58,18 @@ const OLX_PLATFORM_PRIORITY = [
   ['GBA SP', 55], ['DS', 50], ['3DS', 50], ['Wii', 45], ['Wii U', 45], ['Switch', 40]
 ];
 
+// Vinted review-queue base priority per console, moved verbatim from vinted-review-queue.mjs.
+const VINTED_NINTENDO_REVIEW_PLATFORMS = ['NES', 'SNES', 'N64', 'Game Boy', 'GBC', 'GBA', 'GBA SP', 'DS', '3DS', 'Wii', 'Wii U', 'Switch'];
+const VINTED_REVIEW_BASE_RULES = [
+  { order: 30, apply: (ctx) => (ctx.platform === 'GameCube' ? 800 : null) },
+  { order: 40, apply: (ctx) => (ctx.platform === 'PS1' || ctx.platform === 'PS2' ? 700 : null) },
+  { order: 50, apply: (ctx) => (VINTED_NINTENDO_REVIEW_PLATFORMS.includes(ctx.platform) ? 600 : null) },
+  { order: 70, apply: (ctx) => (SEGA_PLATFORMS.includes(ctx.platform) ? 350 : null) }
+];
+
 export const platformsTarget = {
   id: 'platforms',
+  vintedReviewBaseRules: VINTED_REVIEW_BASE_RULES,
   olxTextTargets: OLX_PLATFORM_TEXT_TARGETS,
   olxIdentityPriority: OLX_PLATFORM_PRIORITY,
   vintedTriageRules: [
