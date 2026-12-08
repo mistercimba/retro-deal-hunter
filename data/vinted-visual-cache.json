@@ -1,6 +1,78 @@
 {
   "version": 1,
   "entries": {
+    "3f85e792ffe153e28b79695ba8db2364eaaa6f1b07a153527345d69d18b7e4c7": {
+      "createdAt": "2026-12-08T10:23:51.350Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "PlayStation 1 jewel cases",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "PlayStation 1 jewel cases lot",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 5,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "0e23334cc18145bf80bef6bdbff85e17e36d010d91cf036246d4a7669fa4f50c": {
+      "createdAt": "2026-12-08T10:23:31.049Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Super Jolt Gun",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Time Crisis: Project Titan",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "f7c737cce87048476b3b7653b9cfc08d659c38a052342436f0ea3428850a0a70": {
       "createdAt": "2026-12-08T09:24:10.961Z",
       "model": "gemini-3.5-flash-lite",
@@ -57903,5 +57975,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-08T09:24:10.961Z"
+  "updatedAt": "2026-12-08T10:23:51.350Z"
 }

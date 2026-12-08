@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-08T09:22:34.654Z
+Generated: 2026-12-08T10:22:41.582Z
 Detail provider: direct-browser
-New candidates received: 53
+New candidates received: 104
 Carried from previous queue: 299
-Review queue considered: 352
-Uncached candidates before retention: 352
+Review queue considered: 403
+Uncached candidates before retention: 403
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 52 (0 stale + 52 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 103 (0 stale + 103 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | NES - The legend of Zelda | 55.00 EUR | — | NES confirmed | NES - The legend of Zelda - Jeu The legend of Zelda sur NES (sous crystal box) | — | [Open on Vinted](https://www.vinted.pt/items/10839929166-nes-the-legend-of-zelda) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -31,7 +29,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de console super Nintendo nes zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - zelda ii the adventure of link nes fra cartouche gold nintendo — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Zelda II: The Adventure of Link • Nes Pal • 1985 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve — remains in bounded persistent queue; detail budget exhausted for this run
@@ -182,6 +179,7 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES avec le jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Vente mains propres - Zelda II The Adventure Of Link pal fra cib - Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda - Nintendo Nes Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda gioco nes Nintendo oro — remains in bounded persistent queue; detail budget exhausted for this run
 - Lotto 2x Zelda NES - The Legend of Zelda + Zelda II Adventure of Link - Hong Kong Version Rarissima — remains in bounded persistent queue; detail budget exhausted for this run
@@ -242,7 +240,6 @@ Terminal detail failures evicted: 0
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Vente mains propres - Zelda II The Adventure Of Link pal fra cib - Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de 3 plaques métalliques internes de dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,9 +316,14 @@ Terminal detail failures evicted: 0
 - 11 jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮 boîte custom N64 – The Legend of Zelda: Ocarina of Time — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 The Legend of Zelda: Oracle of Seasons – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - nintendo gamecube japonaise silver – pack complet avec boîte et 2 joysticks — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda breath of the wild Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda tears of the kingdom Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Tri Force Heroes - Nintendo 3DS - Pal — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda édition collectors Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Ensemble Collector Console Nintendo Switch 2 Édition Zelda 40 Ans & Ocarina Du Temps Électrique — remains in bounded persistent queue; detail budget exhausted for this run
-- Ensemble Collector Zelda 40 Ans Ocarina Of Time Nintendo Switch 2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack 2 juegos PS2 — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Nintendo Zelda II: The Adventure of Link • Nes Pal • 1985 — Vinted public item returned HTTP 404; removed from persistent queue

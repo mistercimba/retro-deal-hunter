@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T09:24:10.983Z",
-    "sourceReviewGeneratedAt": "2026-12-08T09:22:34.654Z",
-    "sourceCandidatesGeneratedAt": "2026-12-08T09:21:32.561Z",
+    "generatedAt": "2026-12-08T10:23:58.933Z",
+    "sourceReviewGeneratedAt": "2026-12-08T10:22:41.582Z",
+    "sourceCandidatesGeneratedAt": "2026-12-08T10:21:28.377Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 44,
-    "visualInputCount": 45,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 50,
+    "visualInputCount": 50,
     "enabled": true,
-    "eligibleCount": 45,
+    "eligibleCount": 50,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 0,
+      "zelda-nes": 0,
+      "zelda-other": 4,
       "gamecube": 0,
-      "ps1-ps2": 42,
-      "bundle": 2,
-      "other": 0
+      "ps1-ps2": 45,
+      "bundle": 0,
+      "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 0,
+      "zelda-nes": 0,
+      "zelda-other": 4,
       "gamecube": 0,
-      "ps1-ps2": 4,
-      "bundle": 1,
+      "ps1-ps2": 2,
+      "bundle": 0,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 38,
-      "bundle": 1,
-      "other": 0
+      "ps1-ps2": 43,
+      "bundle": 0,
+      "other": 1
     },
-    "completedCount": 3,
+    "completedCount": 2,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 4,
     "notConfiguredCount": 0,
-    "deferredByBudget": 39,
+    "deferredByBudget": 44,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 10,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,201 +57,43 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 6,
-      "fallbackApiRequests": 3,
-      "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "fallbackApiRequests": 4,
+      "primaryTransientRetries": 4,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 6,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 3
+      "listingTimeouts": 1
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 1,
+    "promotedVisualOnlyReviewCount": 1
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11134356282",
-      "title": "Ps1 crash bandicoot",
-      "price": "40.00",
+      "listingId": "11121108027",
+      "title": "NOS Sealed PS1 Super Jolt Gun + Time Crisis Project Titan – Retro Gaming Bundle",
+      "price": "80.00",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11134356282-ps1-crash-bandicoot",
+      "url": "https://www.vinted.pt/items/11121108027-nos-sealed-ps1-super-jolt-gun-time-crisis-project-titan-retro-gaming-bundle",
       "components": [
         {
-          "label": "Crash Bandicoot",
-          "type": "game",
-          "platform": "PS1",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Crash Bandicoot",
-            "platform": "PS1",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 40,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 40,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "dc5233c2c19167a042d7fccd368251af42cdd2bc8861f5755799eb52ac30738d"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11134408422",
-      "title": "Ps1 crash bandicoot",
-      "price": "45.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11134408422-ps1-crash-bandicoot",
-      "components": [
-        {
-          "label": "Crash Bandicoot",
-          "type": "game",
-          "platform": "PS1",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Crash Bandicoot",
-            "platform": "PS1",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 45,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 45,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0222
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "59bc60d4c46a0c51b23bc77ff81a038c285c810c316ce025a5a2acd778a1d939"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11131734443",
-      "title": "PlayStation 1 en boite avec 4 jeux",
-      "price": "150.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11131734443-playstation-1-en-boite-avec-4-jeux",
-      "components": [
-        {
-          "label": "PlayStation Dual Shock Console Box",
-          "type": "console",
+          "label": "Super Jolt Gun",
+          "type": "accessory",
           "platform": "PlayStation",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -259,48 +101,12 @@
           ]
         },
         {
-          "label": "Donald Duck: Goin' Quackers",
+          "label": "Time Crisis: Project Titan",
           "type": "game",
           "platform": "PlayStation",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dracula: Resurrection",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Harry Potter and the Philosopher's Stone",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Toy Story 2",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": "Value Series",
-          "region": "PAL",
-          "confidence": 0.9,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -313,7 +119,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation Dual Shock Console Box",
+            "title": "Super Jolt Gun",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -327,77 +133,34 @@
             ]
           },
           {
-            "title": "Donald Duck: Goin' Quackers",
+            "title": "Time Crisis: Project Titan",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dracula: Resurrection",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Harry Potter and the Philosopher's Stone",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Toy Story 2",
-            "platform": null,
-            "edition": "Value Series",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 150,
+        "effectiveListingPrice": 80,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 30,
+          "bundleUnitPrice": 40,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
+          "identifiedValueDensity": 0.025
         },
         "evidence": {
           "positive": {
@@ -406,7 +169,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 150,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -414,7 +177,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "163b4f41c18eb73575aa9be7a955ebb85374c8c5de225a06129935a8540407c2"
+      "visualInputFingerprint": "8674ef2d348b26cee269980fb8e48f285f95dcb6672fce5e27e1755460cbfdae"
     }
   ]
 }
