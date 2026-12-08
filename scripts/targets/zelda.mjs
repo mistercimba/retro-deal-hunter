@@ -1,5 +1,6 @@
 // Zelda target (#19): every Zelda-specific rule lives here.
 // Vinted triage rules are moved verbatim from triage.mjs; `order` keeps the original cascade.
+// OLX rules are moved verbatim from search-olx.mjs, olx-discovery-evidence.mjs and olx-quality-filter.mjs.
 
 const isZelda = (ctx) => ctx.title.includes('zelda');
 const PLATFORM_SPECIFIC_ZELDA_SEARCHES = ['Zelda NES', 'Zelda GameCube', 'Zelda Game Boy', 'Zelda GBC', 'Zelda GBA'];
@@ -75,6 +76,30 @@ export const zeldaTarget = {
         if (ctx.explicit) ctx.reasons.push(`${platform} is explicit in ${ctx.explicitSource}`);
         else ctx.warnings.push('Game Boy family platform inferred from search; confirm exact system');
         return { category: `zelda-${handheld.category}`, label: `Zelda ${handheld.label}`, platform, score: 122 };
+      }
+    }
+  ],
+  // OLX text identity (text is normalized: lowercase, no accents).
+  olxTextTargets: [
+    { order: 10, target: 'Zelda NES', matches: (text) => /\bzelda\b/.test(text) && /(\bnes\b|nintendo entertainment system)/.test(text) },
+    { order: 900, target: 'Zelda', matches: (text) => /\bzelda\b/.test(text) }
+  ],
+  olxNonHardwareIdentities: ['Zelda', 'Zelda NES'],
+  olxIdentityPriority: [['Zelda NES', 150], ['Zelda', 100]],
+  olxPriorityFloors: [
+    (ctx) => (/\bzelda\b/i.test(ctx.title || '') && ctx.identifiedTarget !== 'Zelda NES' ? 100 : 0)
+  ],
+  olxScoreBonuses: [
+    (ctx) => (ctx.platform === 'Zelda NES' ? 220 : 0)
+  ],
+  olxQualityRejectRules: [
+    {
+      order: 10,
+      apply(ctx) {
+        if (ctx.item?.platform === 'Zelda NES' && !/\bzelda\b/.test(ctx.title)) {
+          return 'False Zelda NES match: Zelda appears only in description/boilerplate';
+        }
+        return null;
       }
     }
   ],

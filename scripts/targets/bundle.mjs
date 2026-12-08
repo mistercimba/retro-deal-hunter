@@ -1,4 +1,10 @@
-// Bundle / lot target (#19). Vinted triage rule moved verbatim from triage.mjs.
+// Bundle / lot target (#19). Vinted triage rule moved verbatim from triage.mjs;
+// OLX rules moved verbatim from search-olx.mjs.
+
+// OLX lot signal on lowercase listing text (title + description).
+export function hasOlxBundleSignal(text) {
+  return /\b(lote|lot|pack|bundle|cole[cç][aã]o|conjunto|v[aá]rios jogos|varios jogos|jogos inclu[ií]dos|games included|desocupar|\d+\s*(?:jogos|jeux|games))\b/i.test(text);
+}
 
 export const bundleTarget = {
   id: 'bundle',
@@ -15,6 +21,15 @@ export const bundleTarget = {
         return { category: 'bundle', label: platform ? `${platform} bundle` : 'Retro bundle', platform, score: 140, isBundle: true };
       }
     }
+  ],
+  olxDealTypeRules: [
+    { order: 10, apply: (ctx) => (hasOlxBundleSignal(ctx.text) ? 'Bundle' : null) }
+  ],
+  olxPriorityFloors: [
+    (ctx) => (ctx.dealType === 'Bundle' ? 120 : 0)
+  ],
+  olxScoreBonuses: [
+    (ctx) => (hasOlxBundleSignal(ctx.text) ? 60 : 0)
   ],
   vintedReportSections: []
 };

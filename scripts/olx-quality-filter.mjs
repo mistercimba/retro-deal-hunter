@@ -1,4 +1,5 @@
 import { olxRegionPreferenceRejectReason } from './olx-region-preference.mjs';
+import { OLX_QUALITY_REJECT_RULES } from './targets/index.mjs';
 
 export const QUALITY_FILTER_VERSION = 5;
 
@@ -11,8 +12,6 @@ const DISC_DRIVE_SIGNAL = /\b(?:leitor(?:\s+de)?\s+discos?|disc\s+drive|optical\
 const ACCESSORY_SIGNAL = /\b(cabo|cable|comando|controlador(?:es)?|controller|joystick|adaptador|adapter|transformador|power\s*supply|memory\s*card|cartao\s+de\s+memoria|suporte|stand|expositor|display|acessorios?|accessories|volante|steering\s*wheel|carcacas?|shells?|housings?|baterias?|batter(?:y|ies)|estojos?|capas?|leitor(?:\s+de)?\s+discos?|disc\s+drive|optical\s+drive)\b/;
 const MEDIA_ACCESSORY_CONTEXT = /\b(?:adaptador|adapter|suporte|stand|estojo|case|storage)\s+(?:(?:de|para|for)\s+)?(?:cartuchos?|cartridges?|discos?|discs?)\b/;
 const GAME_PURPOSE_ACCESSORY_CONTEXT = /\b(?:cabo|cable|comando|controller|joystick|adaptador|adapter|transformador|power\s*supply|memory\s*card|cartao\s+de\s+memoria|suporte|stand|expositor|display|acessorios?|accessories|volante|steering\s*wheel)\b[^,;:+&/]{0,32}\b(?:para|for|compativel\s+com|compatible\s+with)\s+(?:o\s+|a\s+|os\s+|as\s+)?(?:jogos?|games?|jeux?)\b/;
-const MAGIC_SIGNAL = /\b(magic(?:\s*:\s*the gathering|\s+the gathering)?|mtg)\b/;
-const CARD_COLLECTION_SIGNAL = /\b(cartas|cards|cartes|lote|lot|bulk|colecao|collection|coleccion|binder|pasta|caixa|box)\b/;
 const OFFER_TITLE_SIGNAL = /\b(?:jogos?|games?|jeux?|consolas?|consoles?|lote|lot|pack|bundle|colecao|collection|cartuchos?|cartridges?|discos?|discs?)\b/;
 
 export function normalizeOlxText(value) {
@@ -72,86 +71,12 @@ function titleText(item) {
   return normalizeOlxText(item?.title);
 }
 
-function hasMagicSearch(item) {
-  return Array.isArray(item?.searchMatches) && item.searchMatches.some((match) => match?.label === 'Magic Bulk');
-}
-
-function isMagicText(text) {
-  return MAGIC_SIGNAL.test(text);
-}
-
-function titleIdentifiesMagicCards(title) {
-  if (/\b(?:mtg|magic\s*:\s*the gathering|magic\s+the gathering)\b/.test(title)) return true;
-  if (!isMagicText(title)) return false;
-  return !/\b(?:nba|basketball|basquetebol)\b/.test(title)
-    && !/\borlando\s+magic\b/.test(title);
-}
-
-function titleLooksLikeCardLot(title) {
-  return CARD_COLLECTION_SIGNAL.test(title);
-}
-
-function descriptionIdentifiesMagicCards(item) {
-  const description = normalizeOlxText(item?.description);
-  if (!description) return false;
-
-  // Description-only matches must identify the TCG explicitly. Bare "Magic"
-  // is too ambiguous here (for example NBA cards mentioning "Magic's Moment").
-  const magic = '(?:magic(?:\\s*:\\s*the gathering|\\s+the gathering)|mtg)';
-  const cards = '(?:cartas|cards|cartes|lote|lot|bulk|colecao|collection|coleccion|binder|pasta|caixa|box)';
-  return new RegExp(`\\b${magic}\\b.{0,48}\\b${cards}\\b|\\b${cards}\\b.{0,48}\\b${magic}\\b`).test(description);
-}
-
-function isCapacityQuantity(text, matchIndex) {
-  const before = text.slice(Math.max(0, matchIndex - 96), matchIndex).trimEnd();
-  return /(?:\bcapacidade(?:\s+(?:maxima|aproximada))?(?:\s+(?:para|de))?|\bcapacity(?:\s+(?:maximum|max|approximate))?(?:\s+(?:for|of))?|\b(?:serve|ideal)\s+para\s+(?:guardar|armazenar)|\b(?:guardar|armazenar|store)|\bcabe[m]?|\bholds?|\bfits?|\b(?:para|for))(?:\s+(?:ate|up\s+to|aproximadamente|approximately|cerca\s+de|around|about))?\s*[:=\-]?\s*$/.test(before);
-}
-
-function explicitCardQuantity(text) {
-  let max = 0;
-  const patterns = [
-    /\b(\d{1,5})\s*(?:cartas|cards|cartes)\b/g,
-    /\b(?:cartas|cards|cartes)\s*[:x-]?\s*(\d{1,5})\b/g
-  ];
-  for (const pattern of patterns) {
-    for (const match of text.matchAll(pattern)) {
-      if (isCapacityQuantity(text, match.index ?? 0)) continue;
-      max = Math.max(max, Number(match[1]) || 0);
-    }
-  }
-  return max;
-}
-
-function strongMagicBulkEvidence(item) {
-  const text = contentText(item);
-  if (explicitCardQuantity(text) >= 50) return true;
-  if (/\b(?:bulk|centenas|hundreds|milhares|thousands)\b/.test(text)) return true;
-  const collection = '(?:lote|lot|colecao|collection|coleccion)';
-  const cards = '(?:cartas|cards|cartes)';
-  return new RegExp(`\\b${collection}\\b.{0,48}\\b${cards}\\b|\\b${cards}\\b.{0,48}\\b${collection}\\b`).test(text);
-}
-
-function substantialMagicBulk(item) {
-  const title = titleText(item);
-  const text = contentText(item);
-  if (explicitCardQuantity(text) >= 50) return true;
-  if (/\b(bulk|binder|pasta|centenas|hundreds|milhares|thousands)\b/.test(text)) return true;
-  if (/\b(caixa|box)\b.*\b(cartas|cards|cartes|magic|mtg)\b/.test(title)) return true;
-  if (/\b(colecao|collection|coleccion)\b.*\b(cartas|cards|cartes|magic|mtg)\b/.test(title)) return true;
-  if (/\b(colecao de cartas|collection de cartes|collection of cards|edicao completa)\b/.test(text)) return true;
-  return false;
-}
-
 function cloneHardwareTitle(title) {
   return /\b(game\s*stick|gamestick|r36s|g5\s*game\s*box|magicx|anbernic|powkiddy|miyoo|everdrive|ez[ -]?flash|raspberry\s*pi|retropie|batocera|recalbox|r4(?:i|\s+(?:card|cartao))|(?:card|cartao)\s+r4)\b/.test(title)
     || /\br4\b.{0,32}\b(?:nintendo\s+)?(?:ds|3ds)\b/.test(title)
     || /\b(?:consola|console)\s+retro\b.*\b\d{3,}\s*(?:jogos|games|jeux)\b/.test(title)
     || /\bmini\s*arcade\b.*\b\d{3,}\s*(?:jogos|games|jeux)\b/.test(title)
     || /\bmini\s*nes\b.*\b\d{3,}\s*(?:jogos|games|jeux)\b/.test(title);
-}
-
-function magicAccessoryTitle(title) {
-  return /\b(organizador|organizer|deck\s*box|deckbox|caixa\s+para\s+deck|binder|pasta|folder|sleeves?|capas?\s+de\s+protecao|protetor|protector|playmat|tapete|storage)\b/.test(title);
 }
 
 function titleOffersConsoleHardware(title) {
@@ -486,21 +411,11 @@ export function qualityRejectReason(item) {
   if (serviceOrPackagingOnly(item)) return 'Packaging/service listing, not a game or console lot';
   if (merchandiseOnlyTitle(title)) return 'Merchandise/non-game listing';
 
-  if (item?.platform === 'Zelda NES' && !/\bzelda\b/.test(title)) {
-    return 'False Zelda NES match: Zelda appears only in description/boilerplate';
-  }
-
-  if (item?.platform === 'Magic Bulk') {
-    const titleHasMagic = titleIdentifiesMagicCards(title);
-    const cardLotWithMagicDetail = titleLooksLikeCardLot(title) && descriptionIdentifiesMagicCards(item);
-    if (!titleHasMagic && !cardLotWithMagicDetail) {
-      return hasMagicSearch(item)
-        ? 'False Magic match: search hit is not a Magic card lot'
-        : 'False Magic match from unrelated description text';
-    }
-    const strongBulk = strongMagicBulkEvidence(item);
-    if (magicAccessoryTitle(title) && !strongBulk) return 'Magic accessory, not a card collection';
-    if (!substantialMagicBulk(item)) return 'Magic lot is too small/unclear to count as bulk collection';
+  // Target-owned rules (#19): false Zelda NES matches, Magic lots that are not bulk, ...
+  const targetContext = { item, title, text: contentText(item), description: normalizeOlxText(item?.description) };
+  for (const rule of OLX_QUALITY_REJECT_RULES) {
+    const reason = rule.apply(targetContext);
+    if (reason) return reason;
   }
 
   if (genericAccessoryTitle(item)) return 'Standalone accessory, not a game/lot/console lead';

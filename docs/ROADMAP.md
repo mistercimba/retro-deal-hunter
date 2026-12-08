@@ -453,10 +453,10 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Refactor de alvos de pesquisa (#19) — PR 2: OLX lê o registo de alvos
+### Refactor de alvos de pesquisa (#19) — PR 3: fila de revisão Vinted lê o registo de alvos
 
 **Priority:** P2 — reduzir o acoplamento antes de retirar o Magic  
-**State:** PR 0 integrado (#20); PR 1 (registo + triage) em revisão; PR 2 a seguir
+**State:** PR 0 (#20) e PR 1 (#21) integrados; PR 2 (OLX) em revisão; PR 3 a seguir
 
 Facto medido a 03/12/2026: cada alvo está escrito à mão em várias fases (Zelda em 21 ficheiros de código, Console lead em 13, Magic e Bundle em 11, Sega em 8). Plano aprovado pelo owner na Issue #19: PR 0 teste dourado; PRs 1–4 mover as regras para `scripts/targets/` sem mudar resultados; PR 5 retirar o Magic.
 
@@ -466,7 +466,9 @@ Facto medido a 03/12/2026: cada alvo está escrito à mão em várias fases (Zel
 
 **PR 1 (registo + triage):** `scripts/targets/` tem um módulo por alvo (`zelda`, `magic`, `bundle`, `console-lead`, `platforms`) e um registo (`index.mjs`). O triage Vinted percorre `VINTED_TRIAGE_RULES` por `order` (a cascata original: Zelda 10–30, Magic 40, Zelda 50–60, Bundle 70, Console lead 80, consola isolada 90, jogo por plataforma 100); as secções do `candidates.md` vêm de `VINTED_REPORT_SECTIONS`. `triage.mjs` deixou de nomear Zelda, Magic ou limiares de consola; ficam apenas as duas frases de introdução dos relatórios, a editar no PR 5. Teste dourado sem diferenças; `candidates.json`/`.md` como script idênticos aos de `main`. `scripts/test-target-registry.mjs` garante ids e ordens únicos e que todos os módulos estão registados. `publish-basis-guard` trata `scripts/targets/` como código do runtime Vinted.
 
-**Seguinte:** PR 2 — `search-olx.mjs`, `olx-quality-filter.mjs`, `olx-discovery-evidence.mjs` e `refine-olx-output.mjs` passam a ler o registo, com teste dourado sem diferenças. Mudar resultados só é permitido no PR 5, com `UPDATE_TARGET_GOLDEN=1` e o diff explicado.
+**PR 2 (OLX):** primeiro alargou-se a rede de segurança, ainda com o código antigo: o teste dourado passou a registar também a pontuação OLX (`dealScore`, agora exportado), `looksLikeConsoleTitle` e a descoberta estratégica, e ganhou 5 anúncios OLX escritos à mão (`test/fixtures/target-golden-synthetic.json`, ids `synthetic-*`) para os ramos que a amostra real nunca atingia (falso Zelda NES, falsos Magic com e sem pesquisa Magic, rejeição «Magic não é bulk», lote Magic na descoberta estratégica); o teste falha se algum destes ramos deixar de estar coberto. Depois, cada módulo de alvo passou a declarar as suas regras OLX: identidade por texto (`olxTextTargets`, cascata por `order`: Zelda NES 10, Magic 20, consolas 100–290, Zelda 900), prioridade base e mínimos, tipo de negócio, rejeições, bónus de pontuação, regras do filtro de qualidade e exceções da descoberta estratégica. `search-olx.mjs`, `olx-quality-filter.mjs` e `olx-discovery-evidence.mjs` leem o registo e deixaram de nomear Zelda ou Magic nas regras; os limiares de consola barata passaram a existir num só sítio (`targets/console-lead.mjs`, antes duplicados). Teste dourado sem diferenças (863 Vinted + 1 410 OLX); comparação extra sobre os 1 567 anúncios de `data/olx-candidates.json` e `data/olx-detail-cache.json`, código antigo contra novo, com resultado idêntico. Ficam para depois: os pesos dos grupos de pesquisa no detalhe (`DETAIL_GROUP_WEIGHTS`, configuração de pesquisa), os textos dos relatórios OLX (PR 5) e as menções em `olx-serp-review`, `olx-visual-budget-policy` e `olx-listing-evidence` (PR 4).
+
+**Seguinte:** PR 3 — fila de revisão Vinted (`vinted-review-queue.mjs`) e evidência de plataforma passam a ler o registo, com teste dourado sem diferenças. Mudar resultados só é permitido no PR 5, com `UPDATE_TARGET_GOLDEN=1` e o diff explicado.
 
 A ação anterior (catálogo PSX #448 e R5 #443) foi concluída no repositório privado da Collection; as Issues estão fechadas.
 

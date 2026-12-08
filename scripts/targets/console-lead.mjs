@@ -1,7 +1,9 @@
-// Cheap standalone console lead target (#19). Vinted triage rule moved verbatim from triage.mjs.
+// Cheap standalone console lead target (#19). Vinted triage rule moved verbatim from triage.mjs;
+// OLX rules moved verbatim from search-olx.mjs (it computes ctx.cheapConsoleLead with these thresholds).
 import { numericPrice } from './vinted-text.mjs';
+import { SEGA_PLATFORMS } from './platforms.mjs';
 
-const CHEAP_CONSOLE_MAX = new Map([
+export const CHEAP_CONSOLE_MAX = new Map([
   ['PS1', 45], ['PS2', 35], ['NES', 70], ['SNES', 80], ['N64', 70], ['GameCube', 65],
   ['Wii', 35], ['Wii U', 80], ['Game Boy', 65], ['GBC', 75], ['GBA', 75], ['GBA SP', 100],
   ['DS', 45], ['3DS', 90], ['Mega Drive', 55], ['Master System', 55], ['Mega-CD', 130],
@@ -34,6 +36,15 @@ export const consoleLeadTarget = {
         };
       }
     }
+  ],
+  olxDealTypeRules: [
+    { order: 20, apply: (ctx) => (ctx.cheapConsoleLead ? 'Console lead' : null) }
+  ],
+  olxPriorityFloors: [
+    (ctx) => (ctx.dealType === 'Console lead' ? 100 : 0)
+  ],
+  olxScoreBonuses: [
+    (ctx) => (ctx.cheapConsoleLead ? (SEGA_PLATFORMS.includes(ctx.platform) ? 35 : 55) : 0)
   ],
   vintedReportSections: [
     {

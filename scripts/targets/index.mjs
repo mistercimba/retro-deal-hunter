@@ -21,3 +21,40 @@ export const VINTED_TRIAGE_RULES = Object.freeze(collect('vintedTriageRules'));
 
 // Target-owned sections of data/candidates.md, in display order.
 export const VINTED_REPORT_SECTIONS = Object.freeze(collect('vintedReportSections'));
+
+// ---- OLX
+const flat = (key) => TARGETS.flatMap((target) => target[key] ?? []);
+const ordered = (key) => Object.freeze(
+  TARGETS.flatMap((target) => (target[key] ?? []).map((entry) => ({ ...entry, targetId: target.id })))
+    .sort((a, b) => a.order - b.order)
+);
+
+// Text identity cascade (normalized text): the first target whose pattern matches wins.
+export const OLX_TEXT_TARGETS = ordered('olxTextTargets');
+
+export function inferOlxTargetFromNormalizedText(text) {
+  for (const rule of OLX_TEXT_TARGETS) if (rule.matches(text)) return rule.target;
+  return null;
+}
+
+// Identities that are never console hardware (a Zelda game, a Magic lot).
+export const OLX_NON_HARDWARE_IDENTITIES = Object.freeze(new Set(flat('olxNonHardwareIdentities')));
+
+// Review-priority base per identified target, plus floors that targets impose.
+export const OLX_IDENTITY_PRIORITY = Object.freeze(new Map(flat('olxIdentityPriority')));
+export const OLX_PRIORITY_FLOORS = Object.freeze(flat('olxPriorityFloors'));
+
+// Deal type: identity-owned types first, then the generic single-game guard (in search-olx),
+// then target rules in order; the default is 'Single'.
+export const OLX_IDENTITY_DEAL_TYPES = Object.freeze(flat('olxIdentityDealTypes'));
+export const OLX_DEAL_TYPE_RULES = ordered('olxDealTypeRules');
+
+// Target reasons added to shouldReject, and bonuses summed into the deal score.
+export const OLX_REJECT_RULES = Object.freeze(flat('olxRejectRules'));
+export const OLX_SCORE_BONUSES = Object.freeze(flat('olxScoreBonuses'));
+
+// Quality-filter rules: the first that returns a reason rejects the listing.
+export const OLX_QUALITY_REJECT_RULES = ordered('olxQualityRejectRules');
+
+// Strategic discovery exceptions, by target.
+export const OLX_STRATEGIC_DISCOVERY = Object.freeze(new Map(flat('olxStrategicDiscovery').map((rule) => [rule.target, rule])));
