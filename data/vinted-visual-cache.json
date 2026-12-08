@@ -1,6 +1,78 @@
 {
   "version": 1,
   "entries": {
+    "3beb5bd82479fca6bb4f8b60e39a428224ab2e8746e6b9f843bedeceed6ecab7": {
+      "createdAt": "2026-12-08T12:25:04.845Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo Wii Sword Accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo Wii Steering Wheel Accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo Wii Gun Accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "a0ef8c103e12b17e6b3a419bf5074a050b949bf9aa2e70e7c69f662f340e6a8f": {
+      "createdAt": "2026-12-08T12:24:18.051Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Biohazard",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "3f85e792ffe153e28b79695ba8db2364eaaa6f1b07a153527345d69d18b7e4c7": {
       "createdAt": "2026-12-08T10:23:51.350Z",
       "model": "gemini-3.5-flash-lite",
@@ -57975,5 +58047,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-08T10:23:51.350Z"
+  "updatedAt": "2026-12-08T12:25:04.845Z"
 }
