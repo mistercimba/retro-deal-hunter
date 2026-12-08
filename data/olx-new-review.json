@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T14:24:45.634Z",
+    "generatedAt": "2026-12-08T17:25:34.965Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 257,
+    "feedbackSuppressedCount": 258,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 167,
-      "terminal-card:standalone-accessory": 79,
-      "terminal-card:per-item-catalogue": 8,
+      "terminal-card:unsupported-platform": 172,
+      "terminal-card:standalone-accessory": 77,
+      "terminal-card:per-item-catalogue": 6,
       "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1668,
-    "candidates": 3,
-    "eligible": 102,
-    "newCandidates": 3,
+    "directLinksFound": 1671,
+    "candidates": 1,
+    "eligible": 81,
+    "newCandidates": 1,
     "detailAttempts": 90,
-    "detailSuccesses": 90,
+    "detailSuccesses": 87,
     "detailFailures": 0,
-    "detailDeferred": 18840,
-    "reviewQueueRemaining": 18840,
+    "detailDeferred": 18952,
+    "reviewQueueRemaining": 18952,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -62,9 +62,9 @@
           "label": "Bundle",
           "query": "lote jogos retro",
           "pageCap": 4,
-          "pagesFetched": 1,
-          "uniqueIds": 39,
-          "seenStreak": 0,
+          "pagesFetched": 2,
+          "uniqueIds": 79,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -74,7 +74,7 @@
           "query": "lote ps2",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 38,
+          "uniqueIds": 39,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -129,7 +129,7 @@
           "query": "lote ps1",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 37,
+          "uniqueIds": 38,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -140,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -217,7 +217,7 @@
           "query": "lote game boy color",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 78,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -238,20 +238,20 @@
           "label": "Bundle",
           "query": "lote nintendo ds",
           "pageCap": 4,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 1,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
           "query": "lote nintendo 3ds",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 3,
+          "uniqueIds": 79,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -261,8 +261,8 @@
           "query": "lote jogos sega",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
+          "uniqueIds": 79,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -283,8 +283,8 @@
           "query": "jogos mega drive",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
+          "uniqueIds": 77,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -295,7 +295,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 36,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -306,7 +306,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -317,7 +317,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -338,7 +338,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 99,
+          "uniqueIds": 98,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -349,7 +349,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 49,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -360,7 +360,7 @@
           "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 50,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -393,7 +393,7 @@
           "query": "jogos nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -416,7 +416,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -427,7 +427,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -449,7 +449,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 44,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -459,7 +459,7 @@
           "query": "jogos nintendo 3ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
+          "uniqueIds": 43,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -470,39 +470,39 @@
     "visualAnalysis": {
       "enabled": true,
       "queuedForVisual": 90,
-      "attemptedListings": 1,
-      "completedThisRun": 86,
-      "cacheHitsThisRun": 86,
+      "attemptedListings": 3,
+      "completedThisRun": 88,
+      "cacheHitsThisRun": 85,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 1,
-      "deferredThisRun": 3,
+      "failedThisRun": 0,
+      "deferredThisRun": 2,
       "noImagesThisRun": 0,
-      "imagesSelected": 6,
+      "imagesSelected": 13,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 23232,
+      "elapsedMs": 51353,
       "provider": {
-        "apiRequests": 5,
+        "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
         "primaryApiRequests": 2,
-        "fallbackApiRequests": 3,
+        "fallbackApiRequests": 6,
         "primaryTransientRetries": 1,
-        "fallbackTransientRetries": 2,
-        "transientRetries": 3,
+        "fallbackTransientRetries": 3,
+        "transientRetries": 4,
         "fallbackActive": true,
         "fallbackActivations": 1,
-        "circuitBreakerOpen": true,
-        "resilienceCircuitBreakerOpen": true
+        "circuitBreakerOpen": false,
+        "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 231,
-        "deferred": 3,
-        "failed": 1
+        "completed": 186,
+        "deferred": 2,
+        "missing": 1
       }
     },
     "qualityFilterVersion": 5,
@@ -511,7 +511,7 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 3,
+    "reviewCount": 1,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -520,514 +520,74 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDHddAL",
-      "url": "https://www.olx.pt/d/anuncio/2-jogos-nintendo-ds-IDHddAL.html",
-      "title": "2 Jogos Nintendo Ds",
-      "description": "Lote de 2 Jogos Nintendo Ds Testados, funcionam sem problema. Portes a cargo do comprador",
-      "price": 5,
+      "id": "IDJHg7y",
+      "url": "https://www.olx.pt/d/anuncio/mega-games-i-sega-mega-drive-3-jogos-num-cartucho-IDJHg7y.html",
+      "title": "Mega Games I – Sega Mega Drive | 3 Jogos num Cartucho",
+      "description": "Mega Games I – Sega Mega Drive | 3 Jogos num Cartucho Cartucho original SEGA Mega Games I para Sega Mega Drive. Inclui 3 jogos clássicos: Super Hang-On – corridas de motas. World Cup Italia '90 – futebol. Columns – jogo de puzzles. Uma excelente compilação com três jogos diferentes num único cartucho, ideal para colecionadores e fãs de videojogos retro.",
+      "price": 8,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ntg1o4hg8e1q1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ntg1o4hg8e1q1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ntg1o4hg8e1q1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T14:31:20.495Z",
+      "fetchedAt": "2026-12-08T17:33:22.223Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "2 Jogos Nintendo Ds",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": 5,
+        "advertisedTitle": "Mega Games I – Sega Mega Drive | 3 Jogos num Cartucho",
+        "advertisedPlatform": "Mega Drive",
+        "advertisedPrice": 8,
         "currency": "EUR",
-        "description": "Lote de 2 Jogos Nintendo Ds Testados, funcionam sem problema. Portes a cargo do comprador",
+        "description": "Mega Games I – Sega Mega Drive | 3 Jogos num Cartucho Cartucho original SEGA Mega Games I para Sega Mega Drive. Inclui 3 jogos clássicos: Super Hang-On – corridas de motas. World Cup Italia '90 – futebol. Columns – jogo de puzzles. Uma excelente compilação com três jogos diferentes num único cartucho, ideal para colecionadores e fãs de videojogos retro.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a9wfjzjm6t6c1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ntg1o4hg8e1q1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ntg1o4hg8e1q1-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 2,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "problema"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "2 Nintendo DS game cartridges",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Imagine: Fashion Model",
-            "platform": "DS",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Style Boutique",
-            "platform": "DS",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "2 Jogos Nintendo Ds",
-          "advertisedPlatform": "DS",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "DS",
-      "identifiedTarget": "DS",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds",
-          "overlapTerms": [
-            "ds"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 5,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 5,
-        "effectivePrice": 5,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 5,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 5,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-02T11:10:56.349Z",
-        "detailSelectedAt": "2026-12-02T11:37:21.141Z",
-        "detailFetchedAt": "2026-12-08T14:31:20.495Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDG9Tji",
-      "url": "https://www.olx.pt/d/anuncio/2-jogos-gameboy-advance-nintendo-IDG9Tji.html",
-      "title": "2 Jogos Gameboy Advance - Nintendo",
-      "description": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ correio registado",
-      "price": 30,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zbzwdnomkgjd1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/w2ynl0sz4zom3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-08T14:31:10.345Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 30,
-        "currency": "EUR",
-        "description": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ correio registado",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zbzwdnomkgjd1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/w2ynl0sz4zom3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": 15,
-          "materialFromPhotos": false,
-          "statedCount": 2,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "2 Game Boy Advance Cartridges for Sale",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Lara Croft Tomb Raider: Legend",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Teenage Mutant Ninja Turtles Tournament Fighters",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "fake-risk",
-            "label": "Counterfeit/Bootleg TMNT Tournament Fighters GBA Cartridge (Unofficial Release/Bootleg)",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": true,
-            "fakeRisk": true,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon Pinball: Ruby & Sapphire",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon FireRed Version",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
-          "advertisedPlatform": "GBA",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "price-per-item",
-            "severity": "high",
-            "message": "Description states 15 EUR per item; advertised price is not a whole-lot price."
-          },
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          },
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote gameboy",
-          "overlapTerms": [
-            "gameboy"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote gameboy advance",
-          "overlapTerms": [
-            "gameboy",
-            "advance"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 70,
-      "effectivePrice": 30,
-      "priceNote": "Descrição indica 15 EUR cada",
-      "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": null,
-        "saleMode": "per-item",
-        "note": "Descrição indica 15 EUR cada"
-      },
-      "skipAutomatedValuation": true,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote gameboy"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote gameboy advance"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 30,
-            "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
-          },
-          {
-            "priceEur": 1.5,
-            "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
-          },
-          {
-            "priceEur": 3.5,
-            "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
-        "detailSelectedAt": "2026-11-29T11:30:32.815Z",
-        "detailFetchedAt": "2026-12-08T14:31:10.345Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDH8zZg",
-      "url": "https://www.olx.pt/d/anuncio/sims2-nufragos-e-metroid-hunteres-para-nintendo-ds-IDH8zZg.html",
-      "title": "SIMS2 Náufragos e Metroid Hunteres para Nintendo DS",
-      "description": "Vendo jogos SIMS 2 Náufragos e Metroid Hunteres para Nintendo DS. Envio pelos CTT, os custos de envio são suportados pelo comprador.",
-      "price": 15,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/7pz4kgovholm1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7pz4kgovholm1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/yeilmuejsqjq1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7pz4kgovholm1-PT/image;s=1200x0;r=90"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-08T14:30:21.945Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "SIMS2 Náufragos e Metroid Hunteres para Nintendo DS",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": 15,
-        "currency": "EUR",
-        "description": "Vendo jogos SIMS 2 Náufragos e Metroid Hunteres para Nintendo DS. Envio pelos CTT, os custos de envio são suportados pelo comprador.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7pz4kgovholm1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/yeilmuejsqjq1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7pz4kgovholm1-PT/image;s=1200x0;r=90"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 3,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Mega Games I",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mega Games I",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -1037,8 +597,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "SIMS2 Náufragos e Metroid Hunteres para Nintendo DS",
-          "advertisedPlatform": "DS",
+          "advertisedTitle": "Mega Games I – Sega Mega Drive | 3 Jogos num Cartucho",
+          "advertisedPlatform": "Mega Drive",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1048,34 +608,34 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
-      "platform": "DS",
-      "identifiedTarget": "DS",
+      "platform": "Mega Drive",
+      "identifiedTarget": "Mega Drive",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 50,
-      "identifiedTargetPriority": 55,
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "DS",
-          "query": "jogos nintendo ds",
+          "label": "Sega",
+          "query": "jogos mega drive",
           "overlapTerms": [
-            "ds"
+            "mega",
+            "drive"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 55,
-      "dealScore": 45,
-      "effectivePrice": 15,
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 8,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": 15,
+        "advertisedPrice": 8,
+        "effectivePrice": 8,
         "saleMode": "advertised",
         "note": null
       },
@@ -1083,8 +643,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "DS",
-          "query": "jogos nintendo ds"
+          "label": "Sega",
+          "query": "jogos mega drive"
         }
       ],
       "verdict": "REVIEW",
@@ -1097,9 +657,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
+        "headlinePriceEur": 8,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
+        "effectivePriceEur": 8,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1109,9 +669,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-08T14:24:45.634Z",
-        "detailSelectedAt": "2026-12-08T14:30:17.826Z",
-        "detailFetchedAt": "2026-12-08T14:30:21.945Z",
+        "firstDirectObservedAt": "2026-12-08T17:25:34.965Z",
+        "detailSelectedAt": "2026-12-08T17:31:51.965Z",
+        "detailFetchedAt": "2026-12-08T17:33:22.223Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1121,5 +681,5 @@
       }
     }
   ],
-  "generationId": "78bafe62-3e9b-4c9b-8b7b-a3c88f8471a0"
+  "generationId": "4a7d63ca-3803-4069-8c3c-9b2f291a8275"
 }
