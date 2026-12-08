@@ -47,6 +47,10 @@ export const consoleLeadTarget = {
   olxScoreBonuses: [
     (ctx) => (ctx.cheapConsoleLead ? (SEGA_PLATFORMS.includes(ctx.platform) ? 35 : 55) : 0)
   ],
+  olxDetailGroupWeights: [['Console Lead', 4]],
+  olxVisualBudgetBonuses: [
+    (ctx) => (ctx.labels.has('Console Lead') ? 100 : 0)
+  ],
   // A console lead without a hardware word in the title is most likely a game: push it down.
   vintedReviewBonuses: [
     (ctx) => (ctx.triage.isConsoleLead ? (ctx.hasHardwareSignal() ? 60 : -220) : 0)

@@ -70,6 +70,15 @@ const VINTED_REVIEW_BASE_RULES = [
 export const platformsTarget = {
   id: 'platforms',
   vintedReviewBaseRules: VINTED_REVIEW_BASE_RULES,
+  // OLX detail fetches per round-robin turn for each console search group (moved from search-olx.mjs).
+  olxDetailGroupWeights: [
+    ['GameCube', 2], ['PS1', 2], ['PS2', 2], ['NES', 2], ['SNES', 2], ['N64', 2], ['Game Boy', 2],
+    ['GBC', 2], ['GBA', 2], ['GBA SP', 2], ['DS', 2], ['3DS', 2], ['Wii', 2], ['Sega', 1]
+  ],
+  olxVisualBudgetBonuses: [
+    (ctx) => (ctx.labels.has('GameCube') ? 60 : 0),
+    (ctx) => (ctx.labels.has('PS1') || ctx.labels.has('PS2') ? 45 : 0)
+  ],
   olxTextTargets: OLX_PLATFORM_TEXT_TARGETS,
   olxIdentityPriority: OLX_PLATFORM_PRIORITY,
   vintedTriageRules: [

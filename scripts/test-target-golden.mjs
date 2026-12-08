@@ -13,9 +13,11 @@ import { classify } from './triage.mjs';
 import { preDetailRejectReason, reviewPriority } from './vinted-review-queue.mjs';
 import { correctVintedCandidatePlatformFromTitle, correctVintedTriagePlatform, resolveVintedPlatformEvidence, vintedPlatformDef } from './vinted-platform-evidence.mjs';
 import { inferFreshPlatform } from './fresh-listings.mjs';
-import { dealScore, dealType, inferPlatform, looksLikeConsoleTitle, productTargetPriority, queryIdentityEvidence, shouldReject } from './search-olx.mjs';
+import { dealScore, dealType, detailGroupWeight, inferPlatform, looksLikeConsoleTitle, productTargetPriority, queryIdentityEvidence, shouldReject } from './search-olx.mjs';
 import { identifyOlxTarget, qualityRejectReason, refineOlxItem } from './olx-quality-filter.mjs';
 import { inferOlxTargetFromText, verifiedStrategicDiscoveryEvidence } from './olx-discovery-evidence.mjs';
+import { olxVisualEvidencePriority } from './olx-visual-budget-policy.mjs';
+import { olxFreshCardEvidence } from './publish-fresh-listings.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const LISTINGS = path.join(ROOT, 'test/fixtures/target-golden-listings.json');
@@ -111,6 +113,9 @@ function olxResult(item, index) {
       ? { verdict: refined.verdict ?? null, dealType: refined.dealType ?? null, dealScore: refined.dealScore ?? null, rejectReasons: refined.rejectReasons ?? [] }
       : refined,
     freshPlatform: attempt(() => inferFreshPlatform(item.title, safePlatform)),
+    detailWeights: item.searchMatches.map((match) => attempt(() => detailGroupWeight(match.label))),
+    visualPriority: attempt(() => olxVisualEvidencePriority(item, { ...item, listingEvidence: { textEvidence: {}, images: [] } })),
+    freshCard: attempt(() => olxFreshCardEvidence({ ...item, matches: item.searchMatches.map((match) => ({ ...match, priority: 100 })) })),
     vintedTriage: triageView((() => { const c = attempt(() => classify(vintedStyle, index)); return c && !c.error ? c : null; })())
   };
 }
@@ -161,6 +166,9 @@ assert.ok(vintedResults.some((r) => r.preDetailReject === 'Title explicitly nega
 for (const category of ['zelda-gba', 'bundle', 'console-lead', 'magic-bulk']) {
   assert.ok(vintedResults.some((r) => r.forcedCorrection?.[0]?.[0] === category), `golden fixture must cover the platform correction of ${category}`);
 }
+
+assert.ok(olxResults.some((r) => r.freshCard?.type === 'magic-title'), 'golden fixture must cover the OLX Fresh magic-title card');
+assert.ok(olxResults.some((r) => r.freshCard?.reason === 'quality:False Magic match: search hit is not a Magic card lot'), 'golden fixture must cover the OLX Fresh Magic search identity');
 
 // One listing per line keeps the file small and makes PR diffs show exactly which listing changed.
 const serialized = '{\n' + ['vinted', 'olx'].map((source) => `${JSON.stringify(source)}: {\n`

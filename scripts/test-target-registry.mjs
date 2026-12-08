@@ -56,4 +56,9 @@ const priorityKeys = TARGETS.flatMap((target) => (target.olxIdentityPriority ?? 
 assert.equal(new Set(priorityKeys).size, priorityKeys.length, 'each OLX identity priority is declared once');
 for (const key of priorityKeys) assert.ok(textTargets.includes(key), `OLX priority ${key} must be an identity the text cascade can produce`);
 
+const weightLabels = TARGETS.flatMap((target) => (target.olxDetailGroupWeights ?? []).map(([label]) => label));
+assert.equal(new Set(weightLabels).size, weightLabels.length, 'each OLX search group weight is declared once');
+const freshLabels = TARGETS.flatMap((target) => (target.olxFreshSearchIdentities ?? []).map((rule) => rule.label));
+assert.equal(new Set(freshLabels).size, freshLabels.length, 'each OLX Fresh search identity is declared once');
+
 console.log(`Target registry: ${TARGETS.length} targets, ${VINTED_TRIAGE_RULES.length} Vinted triage rules, ${OLX_TEXT_TARGETS.length} OLX text targets.`);

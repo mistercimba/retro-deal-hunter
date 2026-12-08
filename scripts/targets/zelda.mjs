@@ -128,6 +128,12 @@ export const zeldaTarget = {
     }
   ],
   freshPlatformAliases: [['zelda nes', 'NES']],
+  // OLX search groups and photo-review budget (moved from search-olx.mjs and olx-visual-budget-policy.mjs).
+  olxDetailGroupWeights: [['Zelda NES', 4], ['Zelda', 2]],
+  olxVisualBudgetBonuses: [
+    (ctx) => (/\bzelda\b/i.test(ctx.text) && /\bnes\b|nintendo entertainment system/i.test(ctx.text) ? 160 : 0),
+    (ctx) => (ctx.labels.has('Zelda NES') ? 130 : 0)
+  ],
   vintedReportSections: [
     {
       order: 10,

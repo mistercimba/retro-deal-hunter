@@ -159,6 +159,10 @@ export const magicTarget = {
       titleQualifies: (title) => MAGIC_SUBSTANTIAL_BULK.test(title) && !MAGIC_STORAGE_TITLE.test(title)
     }
   ],
+  olxDetailGroupWeights: [['Magic Bulk', 4]],
+  // A hit from the Magic search is checked as a Magic lot by the Fresh quality filter, and a
+  // title with no platform or lot word is still accepted as a Magic card (publish-fresh-listings).
+  olxFreshSearchIdentities: [{ label: 'Magic Bulk', platform: 'Magic Bulk', acceptType: 'magic-title' }],
   vintedReviewBaseRules: [
     { order: 60, apply: (ctx) => (ctx.platform === 'Magic' || ctx.category === 'magic-bulk' ? 450 : null) }
   ],
