@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T08:23:51.255Z",
-    "sourceReviewGeneratedAt": "2026-12-08T08:22:52.058Z",
-    "sourceCandidatesGeneratedAt": "2026-12-08T08:21:42.404Z",
+    "generatedAt": "2026-12-08T09:24:10.983Z",
+    "sourceReviewGeneratedAt": "2026-12-08T09:22:34.654Z",
+    "sourceCandidatesGeneratedAt": "2026-12-08T09:21:32.561Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 42,
-    "visualInputCount": 43,
+    "freshCandidateInputCount": 44,
+    "visualInputCount": 45,
     "enabled": true,
-    "eligibleCount": 43,
+    "eligibleCount": 45,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 13,
-      "ps1-ps2": 26,
-      "bundle": 1,
-      "other": 1
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 42,
+      "bundle": 2,
+      "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 2,
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 12,
-      "ps1-ps2": 24,
-      "bundle": 0,
-      "other": 1
+      "gamecube": 0,
+      "ps1-ps2": 38,
+      "bundle": 1,
+      "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 37,
+    "deferredByBudget": 39,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,8 +56,8 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 6,
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 3,
       "primaryTransientRetries": 2,
       "fallbackTransientRetries": 0,
       "transientRetries": 2,
@@ -66,109 +66,33 @@
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": false,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 3
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10954625052",
-      "title": "Jeu NES Zelda II The adventure of Link",
-      "price": "55.00",
+      "listingId": "11134356282",
+      "title": "Ps1 crash bandicoot",
+      "price": "40.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/10954625052-jeu-nes-zelda-ii-the-adventure-of-link",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11134356282-ps1-crash-bandicoot",
       "components": [
         {
-          "label": "Zelda II: The Adventure of Link",
+          "label": "Crash Bandicoot",
           "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Zelda II: The Adventure of Link",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 55,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 55,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0182
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 55,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "dd6f70cad065ae1b245f76045e46eb7bdab7f4cbc3bfd1fa23703498132d1abf"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11133789569",
-      "title": "Zelda édition collectors Nintendo GameCube",
-      "price": "190.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11133789569-zelda-edition-collectors-nintendo-gamecube",
-      "components": [
-        {
-          "label": "The Legend of Zelda: Collector's Edition",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": "Collector's Edition",
+          "platform": "PS1",
+          "edition": "Platinum",
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -183,9 +107,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: Collector's Edition",
-            "platform": "GameCube",
-            "edition": "Collector's Edition",
+            "title": "Crash Bandicoot",
+            "platform": "PS1",
+            "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -209,13 +133,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 190,
+        "effectiveListingPrice": 40,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 190,
+          "bundleUnitPrice": 40,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0053
+          "identifiedValueDensity": 0.025
         },
         "evidence": {
           "positive": {
@@ -224,7 +148,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 190,
+            "listingWideAskingPrice": 40,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -232,451 +156,165 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b90dc2c823710d5524fef54a79b6293320a1750e0bc6ee005947b8a44429199b"
+      "visualInputFingerprint": "dc5233c2c19167a042d7fccd368251af42cdd2bc8861f5755799eb52ac30738d"
     },
     {
       "source": "vinted",
-      "listingId": "11133773755",
-      "title": "Lot console PlayStation 1 - jeux et manettes",
-      "price": "62.00",
+      "listingId": "11134408422",
+      "title": "Ps1 crash bandicoot",
+      "price": "45.00",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11133773755-lot-console-playstation-1-jeux-et-manettes",
+      "url": "https://www.vinted.pt/items/11134408422-ps1-crash-bandicoot",
       "components": [
         {
-          "label": "Turbo Pad Controller",
-          "type": "accessory",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "label": "Crash Bandicoot",
+          "type": "game",
+          "platform": "PS1",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Crash Bandicoot",
+            "platform": "PS1",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 45,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 45,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0222
         },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 45,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "59bc60d4c46a0c51b23bc77ff81a038c285c810c316ce025a5a2acd778a1d939"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11131734443",
+      "title": "PlayStation 1 en boite avec 4 jeux",
+      "price": "150.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11131734443-playstation-1-en-boite-avec-4-jeux",
+      "components": [
         {
-          "label": "PlayStation 1 Console",
+          "label": "PlayStation Dual Shock Console Box",
           "type": "console",
           "platform": "PlayStation",
           "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Everybody's Golf",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Formula 1 97",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Turbo Pad Controller",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PlayStation 1 Console",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Everybody's Golf",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Formula 1 97",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 62,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0645
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 62,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "PS1",
-        "category": "ps1",
-        "label": "PS1",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "bd88604b63688f302ba75519c4a05c11069d78a56c010bae43fa63b47fe21b66"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11133759969",
-      "title": "Lot de 8 jeux Nintendo nes",
-      "price": "100.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11133759969-lot-de-8-jeux-nintendo-nes",
-      "components": [
-        {
-          "label": "Donkey Kong Classics",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Duck Hunt",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Hunt for Red October",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Ikari Warriors",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Konami Hyper Soccer",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "McDonaldland",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo World Cup",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Teenage Mutant Ninja Turtles II: The Arcade Game",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Donkey Kong Classics",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Duck Hunt",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Hunt for Red October",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Ikari Warriors",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Konami Hyper Soccer",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "McDonaldland",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo World Cup",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Teenage Mutant Ninja Turtles II: The Arcade Game",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 8,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 100,
-        "signals": {
-          "totalUnits": 8,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 12.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.08
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 100,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b284d8275982226a62fa60ea8c2dc3feec1b2aa0db61d21f553da5893d1d47d1"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11127398549",
-      "title": "FIFA Street – Nintendo GameCube – Sans jaquette",
-      "price": "5.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11127398549",
-      "components": [
-        {
-          "label": "FIFA Street",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
           "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
+        },
+        {
+          "label": "Donald Duck: Goin' Quackers",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Dracula: Resurrection",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Harry Potter and the Philosopher's Stone",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Toy Story 2",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": "Value Series",
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "FIFA Street",
-            "platform": "GameCube",
+            "title": "PlayStation Dual Shock Console Box",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -687,26 +325,79 @@
             "sourceImageIndexes": [
               0
             ]
+          },
+          {
+            "title": "Donald Duck: Goin' Quackers",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Dracula: Resurrection",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Harry Potter and the Philosopher's Stone",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Toy Story 2",
+            "platform": null,
+            "edition": "Value Series",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 5,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 5,
+        "effectiveListingPrice": 150,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 30,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.0333
         },
         "evidence": {
           "positive": {
@@ -715,15 +406,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
+            "listingWideAskingPrice": 150,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0772364a9a7ebc9177cba17677d06f6095c1f12cb25a1650ca6d1f36b2ed7dfa"
+      "visualInputFingerprint": "163b4f41c18eb73575aa9be7a955ebb85374c8c5de225a06129935a8540407c2"
     }
   ]
 }
