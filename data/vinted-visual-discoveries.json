@@ -1,183 +1,82 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T10:23:58.933Z",
-    "sourceReviewGeneratedAt": "2026-12-08T10:22:41.582Z",
-    "sourceCandidatesGeneratedAt": "2026-12-08T10:21:28.377Z",
+    "generatedAt": "2026-12-08T11:23:15.085Z",
+    "sourceReviewGeneratedAt": "2026-12-08T11:22:33.582Z",
+    "sourceCandidatesGeneratedAt": "2026-12-08T11:21:27.331Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 50,
-    "visualInputCount": 50,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 63,
+    "visualInputCount": 64,
     "enabled": true,
-    "eligibleCount": 50,
+    "eligibleCount": 64,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 4,
+      "zelda-nes": 1,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 45,
-      "bundle": 0,
-      "other": 1
+      "ps1-ps2": 60,
+      "bundle": 1,
+      "other": 2
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 4,
+      "zelda-nes": 1,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 2,
-      "bundle": 0,
+      "ps1-ps2": 4,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 43,
+      "ps1-ps2": 56,
       "bundle": 0,
-      "other": 1
+      "other": 2
     },
-    "completedCount": 2,
-    "failedCount": 0,
-    "deferredCount": 4,
+    "completedCount": 0,
+    "failedCount": 5,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 44,
+    "deferredByBudget": 58,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 10,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
       "cachePath": "D:\\a\\retro-deal-hunter\\retro-deal-hunter\\data\\vinted-visual-cache.json",
       "minRequestIntervalMs": 7000,
-      "circuitBreakerOpen": false,
+      "circuitBreakerOpen": true,
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 4,
-      "primaryTransientRetries": 4,
+      "primaryApiRequests": 3,
+      "fallbackApiRequests": 3,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 2,
-      "transientRetries": 6,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": false,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
-      "circuitBreakerReason": null,
-      "resilienceCircuitBreakerOpen": false,
-      "resilienceCircuitBreakerReason": null,
+      "circuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "resilienceCircuitBreakerOpen": true,
+      "resilienceCircuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "listingBudgetMs": 25000,
       "listingCalls": 6,
       "listingTimeouts": 1
     },
-    "itemCount": 1,
-    "promotedVisualOnlyReviewCount": 1
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11121108027",
-      "title": "NOS Sealed PS1 Super Jolt Gun + Time Crisis Project Titan – Retro Gaming Bundle",
-      "price": "80.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11121108027-nos-sealed-ps1-super-jolt-gun-time-crisis-project-titan-retro-gaming-bundle",
-      "components": [
-        {
-          "label": "Super Jolt Gun",
-          "type": "accessory",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Time Crisis: Project Titan",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Super Jolt Gun",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Time Crisis: Project Titan",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 80,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 40,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 80,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8674ef2d348b26cee269980fb8e48f285f95dcb6672fce5e27e1755460cbfdae"
-    }
-  ]
+  "items": []
 }

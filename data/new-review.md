@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-08T10:22:41.582Z
+Generated: 2026-12-08T11:22:33.582Z
 Detail provider: direct-browser
-New candidates received: 104
+New candidates received: 73
 Carried from previous queue: 299
-Review queue considered: 403
-Uncached candidates before retention: 403
+Review queue considered: 372
+Uncached candidates before retention: 372
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 103 (0 stale + 103 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 72 (0 stale + 72 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | zelda ii the adventure of link nes fra cartouche gold nintendo | 38.99 EUR | — | NES confirmed | zelda ii the adventure of link nes fra cartouche gold nintendo - Cartouche Zelda II: The Adventure of Link sur Nintendo NES, version FRA / PAL. Belle pièce collector avec la cartouche gold emblématiq… | — | [Open on Vinted](https://www.vinted.pt/items/11124876114-zelda-ii-the-adventure-of-link-nes-fra-cartouche-gold-nintendo) |
 
 ## Deferred
 
@@ -28,7 +30,6 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de console super Nintendo nes zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- zelda ii the adventure of link nes fra cartouche gold nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +324,4 @@ No queued candidates have item details available yet.
 - Zelda tears of the kingdom Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Tri Force Heroes - Nintendo 3DS - Pal — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda édition collectors Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Nintendo Zelda II: The Adventure of Link • Nes Pal • 1985 — Vinted public item returned HTTP 404; removed from persistent queue
+- Lote 6 Juegos PlayStation 1 (PS1) — remains in bounded persistent queue; detail budget exhausted for this run
