@@ -1,6 +1,27 @@
 {
   "version": 1,
   "entries": {
+    "ce1bc9aa788035d1a71cf577c281ba62532e11d0c24c71f728f6793d5cd04f4a": {
+      "createdAt": "2026-12-08T15:23:52.860Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda Collection 7-in-1",
+          "platform": "Game Boy Advance",
+          "edition": "Classic Edition",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
     "20de584e1e3906134c919bd44a22ea2b2096406d3f042b24fbc008f66c409b71": {
       "createdAt": "2026-12-08T13:23:51.833Z",
       "model": "gemini-3.5-flash-lite",
@@ -58185,5 +58206,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-08T13:23:51.833Z"
+  "updatedAt": "2026-12-08T15:23:52.860Z"
 }
