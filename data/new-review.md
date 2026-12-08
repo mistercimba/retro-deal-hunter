@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-08T18:22:55.970Z
+Generated: 2026-12-08T19:23:14.825Z
 Detail provider: direct-browser
 New candidates received: 138
 Carried from previous queue: 299
 Review queue considered: 437
-Uncached candidates before retention: 433
+Uncached candidates before retention: 435
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 133 (0 stale + 133 over capacity)
+Evicted by queue retention: 135 (0 stale + 135 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,14 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve | 59.99 EUR | — | NES confirmed | The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve - Original The Legend of Zelda for the Nintendo Entertainment System (NES), featuring the iconic gold cartridge. A class… | — | [Open on Vinted](https://www.vinted.pt/items/10412058725-the-legend-of-zelda-nes-gold-cartridge-original-pal-fra-with-nintendo-sleeve) |
+| Zelda NES | The Legend of Zelda – Nintendo NES – Cartouche dorée originale | 60.00 EUR | — | NES confirmed | The Legend of Zelda – Nintendo NES – Cartouche dorée originale - The Legend of Zelda – Nintendo NES – Cartouche dorée originale Jeu original The Legend of Zelda pour Nintendo Entertainment System (NE… | — | [Open on Vinted](https://www.vinted.pt/items/11117648927-the-legend-of-zelda-nintendo-nes-cartouche-doree-originale) |
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Switch The Legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda – Nintendo NES – Cartouche dorée originale — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES gold cartridge — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo The legend of zelda – Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,7 +328,5 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- custodia zelda per nintendo switch — Obvious non-game/accessory/packaging listing
-- Accessoires Wii — Obvious non-game/accessory/packaging listing
-- Custodia nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Wiimote Wii bianco con nunchuk wii remote — Obvious non-game/accessory/packaging listing
+- Console xbox + 1 jeu — Explicit unsupported platform in title
+- Wiimote Blanche pour Nintendo Wii — Obvious non-game/accessory/packaging listing
