@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-08T07:23:00.908Z
+Generated: 2026-12-08T08:22:52.058Z
 Detail provider: direct-browser
-New candidates received: 129
+New candidates received: 72
 Carried from previous queue: 299
-Review queue considered: 428
-Uncached candidates before retention: 427
+Review queue considered: 371
+Uncached candidates before retention: 371
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 127 (0 stale + 127 over capacity)
+Evicted by queue retention: 71 (0 stale + 71 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Nintendo NES Zelda II NOE | 49.00 EUR | — | NES confirmed | Nintendo NES Zelda II NOE - Zelda II : The Adventure of Link – Nintendo NES – Cartouche dorée – NOE Je vends le jeu Zelda II : The Adventure of Link sur Nintendo NES, dans sa célèbre version à cartou… | — | [Open on Vinted](https://www.vinted.pt/items/11122451315-nintendo-nes-zelda-ii-noe) |
+| Zelda NES | Jeu NES Zelda II The adventure of Link | 55.00 EUR | — | NES confirmed | Jeu NES Zelda II The adventure of Link - Jeu NES Zelda II The adventure of Link ✅ État : Très bon état ✅ Facture 📦 Envoi rapide et soigné 🤝 Remise en main propre possible dans notre boutique 📸 Pho… | — | [Open on Vinted](https://www.vinted.pt/items/10954625052-jeu-nes-zelda-ii-the-adventure-of-link) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de console super Nintendo nes zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - zelda ii the adventure of link nes fra cartouche gold nintendo — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu NES Zelda II The adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
 - NES - The legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Zelda II: The Adventure of Link • Nes Pal • 1985 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,9 +322,6 @@ Terminal detail failures evicted: 0
 - Nintendo game cube 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 The Legend of Zelda: Oracle of Seasons – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - nintendo gamecube japonaise silver – pack complet avec boîte et 2 joysticks — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda édition collectors Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Ensemble Collector Console Nintendo Switch 2 Édition Zelda 40 Ans & Ocarina Du Temps Électrique — remains in bounded persistent queue; detail budget exhausted for this run
 - Ensemble Collector Zelda 40 Ans Ocarina Of Time Nintendo Switch 2 — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lote dragon ball ps3 — Explicit unsupported platform in title
