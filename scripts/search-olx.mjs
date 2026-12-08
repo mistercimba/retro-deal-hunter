@@ -721,6 +721,11 @@ export function dealScore(item, platform) {
   return score;
 }
 
+// How many detail fetches a search group gets per round-robin turn.
+export function detailGroupWeight(label) {
+  return DETAIL_GROUP_WEIGHTS.get(label) || 1;
+}
+
 function primaryMatch(direct) {
   return [...direct.matches].sort((a, b) => b.priority - a.priority)[0];
 }
@@ -753,7 +758,7 @@ function orderForDetail(found, seen) {
   while (remaining) {
     remaining = false;
     for (const group of groups) {
-      const weight = DETAIL_GROUP_WEIGHTS.get(group.label) || 1;
+      const weight = detailGroupWeight(group.label);
       for (let i = 0; i < weight; i += 1) {
         const item = group.items.shift();
         if (!item) break;
