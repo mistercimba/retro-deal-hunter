@@ -24,10 +24,44 @@ export const PLATFORM_DEFS = [
   { platform: 'Dreamcast', category: 'dreamcast', label: 'Dreamcast', searches: [], patterns: [/\bdreamcast\b/] }
 ];
 
-const SEGA_PLATFORMS = ['Mega Drive', 'Master System', 'Mega-CD', 'Saturn', 'Dreamcast'];
+export const SEGA_PLATFORMS = ['Mega Drive', 'Master System', 'Mega-CD', 'Saturn', 'Dreamcast'];
+
+// OLX text identity, moved verbatim from olx-discovery-evidence.mjs (text is normalized).
+// The order is significant: GBA SP before GBA, Wii U before Wii, NES last among Nintendo.
+const OLX_PLATFORM_TEXT_TARGETS = [
+  { order: 100, target: 'GBA SP', matches: (text) => /game\s*boy\s*advance\s*sp|gameboy\s*advance\s*sp|\bgba\s*sp\b/.test(text) },
+  { order: 110, target: 'GameCube', matches: (text) => /game\s*cube|gamecube|\bngc\b/.test(text) },
+  { order: 120, target: 'PS1', matches: (text) => /playstation\s*(?:1|one)|\bps1\b|\bpsx\b/.test(text) },
+  { order: 130, target: 'PS2', matches: (text) => /playstation\s*2|\bps2\b/.test(text) },
+  { order: 140, target: 'SNES', matches: (text) => /\bsnes\b|super nintendo/.test(text) },
+  { order: 150, target: 'N64', matches: (text) => /nintendo\s*64|\bn64\b/.test(text) },
+  { order: 160, target: 'GBA', matches: (text) => /game\s*boy\s*advance|gameboy\s*advance|\bgba\b/.test(text) },
+  { order: 170, target: 'GBC', matches: (text) => /game\s*boy\s*colou?r|gameboy\s*colou?r|\bgbc\b/.test(text) },
+  { order: 180, target: 'Game Boy', matches: (text) => /game\s*boy|gameboy/.test(text) },
+  { order: 190, target: 'Wii U', matches: (text) => /wii\s*u/.test(text) },
+  { order: 200, target: '3DS', matches: (text) => /\b3ds\b/.test(text) },
+  { order: 210, target: 'DS', matches: (text) => /\b(?:nintendo\s*)?ds\b/.test(text) },
+  { order: 220, target: 'Wii', matches: (text) => /\bwii\b/.test(text) },
+  { order: 230, target: 'Switch', matches: (text) => /nintendo\s*switch|\bswitch\b/.test(text) },
+  { order: 240, target: 'NES', matches: (text) => /\bnes\b|nintendo entertainment system/.test(text) },
+  { order: 250, target: 'Mega Drive', matches: (text) => /\bmega\s*drive\b|\bgenesis\b/.test(text) },
+  { order: 260, target: 'Master System', matches: (text) => /\bmaster\s*system\b/.test(text) },
+  { order: 270, target: 'Mega-CD', matches: (text) => /\bmega[\s-]*cd\b|\bsega\s*cd\b/.test(text) },
+  { order: 280, target: 'Saturn', matches: (text) => /\bsega\s*saturn\b/.test(text) },
+  { order: 290, target: 'Dreamcast', matches: (text) => /\bdreamcast\b/.test(text) }
+];
+
+const OLX_PLATFORM_PRIORITY = [
+  ['GameCube', 80], ['PS1', 70], ['PS2', 70],
+  ['Mega Drive', 70], ['Master System', 70], ['Mega-CD', 70], ['Saturn', 70], ['Dreamcast', 70],
+  ['NES', 60], ['SNES', 60], ['N64', 60], ['Game Boy', 55], ['GBC', 55], ['GBA', 55],
+  ['GBA SP', 55], ['DS', 50], ['3DS', 50], ['Wii', 45], ['Wii U', 45], ['Switch', 40]
+];
 
 export const platformsTarget = {
   id: 'platforms',
+  olxTextTargets: OLX_PLATFORM_TEXT_TARGETS,
+  olxIdentityPriority: OLX_PLATFORM_PRIORITY,
   vintedTriageRules: [
     {
       // A bare console that is not a cheap lead and not a bundle is not a candidate.

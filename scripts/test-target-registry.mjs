@@ -1,7 +1,14 @@
 // Target registry contract (#19).
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { TARGETS, VINTED_REPORT_SECTIONS, VINTED_TRIAGE_RULES } from './targets/index.mjs';
+import {
+  OLX_DEAL_TYPE_RULES,
+  OLX_QUALITY_REJECT_RULES,
+  OLX_TEXT_TARGETS,
+  TARGETS,
+  VINTED_REPORT_SECTIONS,
+  VINTED_TRIAGE_RULES
+} from './targets/index.mjs';
 
 const targetIds = TARGETS.map((target) => target.id);
 assert.equal(new Set(targetIds).size, targetIds.length, 'target ids must be unique');
@@ -27,4 +34,16 @@ for (const file of moduleFiles) {
   if (match) assert.ok(targetIds.includes(match[1]), `${file} defines target ${match[1]} but it is not in TARGETS`);
 }
 
-console.log(`Target registry: ${TARGETS.length} targets, ${VINTED_TRIAGE_RULES.length} Vinted triage rules.`);
+// OLX: ordered cascades must be unambiguous, and identity priorities must not be declared twice.
+for (const [name, rules] of [['OLX text target', OLX_TEXT_TARGETS], ['OLX deal type', OLX_DEAL_TYPE_RULES], ['OLX quality reject', OLX_QUALITY_REJECT_RULES]]) {
+  const orders = rules.map((rule) => rule.order);
+  assert.equal(new Set(orders).size, orders.length, `${name} orders must be unique`);
+  for (const rule of rules) assert.ok(Number.isFinite(rule.order), `${name} rule of ${rule.targetId} needs a numeric order`);
+}
+const textTargets = OLX_TEXT_TARGETS.map((rule) => rule.target);
+assert.equal(new Set(textTargets).size, textTargets.length, 'each OLX text target is declared once');
+const priorityKeys = TARGETS.flatMap((target) => (target.olxIdentityPriority ?? []).map(([key]) => key));
+assert.equal(new Set(priorityKeys).size, priorityKeys.length, 'each OLX identity priority is declared once');
+for (const key of priorityKeys) assert.ok(textTargets.includes(key), `OLX priority ${key} must be an identity the text cascade can produce`);
+
+console.log(`Target registry: ${TARGETS.length} targets, ${VINTED_TRIAGE_RULES.length} Vinted triage rules, ${OLX_TEXT_TARGETS.length} OLX text targets.`);

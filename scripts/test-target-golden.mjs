@@ -13,12 +13,13 @@ import { classify } from './triage.mjs';
 import { preDetailRejectReason, reviewPriority } from './vinted-review-queue.mjs';
 import { correctVintedCandidatePlatformFromTitle, resolveVintedPlatformEvidence } from './vinted-platform-evidence.mjs';
 import { inferFreshPlatform } from './fresh-listings.mjs';
-import { dealType, inferPlatform, productTargetPriority, queryIdentityEvidence, shouldReject } from './search-olx.mjs';
+import { dealScore, dealType, inferPlatform, looksLikeConsoleTitle, productTargetPriority, queryIdentityEvidence, shouldReject } from './search-olx.mjs';
 import { identifyOlxTarget, qualityRejectReason, refineOlxItem } from './olx-quality-filter.mjs';
-import { inferOlxTargetFromText } from './olx-discovery-evidence.mjs';
+import { inferOlxTargetFromText, verifiedStrategicDiscoveryEvidence } from './olx-discovery-evidence.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const LISTINGS = path.join(ROOT, 'test/fixtures/target-golden-listings.json');
+const SYNTHETIC = path.join(ROOT, 'test/fixtures/target-golden-synthetic.json');
 const EXPECTED = path.join(ROOT, 'test/fixtures/target-golden-expected.json');
 
 function attempt(fn) {
@@ -81,6 +82,12 @@ function olxResult(item, index) {
     platform,
     dealType: type,
     reject: attempt(() => shouldReject(item, safePlatform)),
+    dealScore: attempt(() => dealScore(item, safePlatform)),
+    consoleTitle: attempt(() => looksLikeConsoleTitle(String(item.title || ''), safePlatform)),
+    strategicDiscovery: attempt(() => verifiedStrategicDiscoveryEvidence(
+      { ...item, searchMatches: item.searchMatches.map((match) => ({ ...match, priority: 150 })) },
+      { tier: 2, score: 100 }
+    )),
     identity,
     textTarget: attempt(() => inferOlxTargetFromText(`${item.title} ${item.description}`)),
     targetPriority: attempt(() => productTargetPriority({
@@ -97,6 +104,8 @@ function olxResult(item, index) {
 }
 
 const listings = JSON.parse(await fs.readFile(LISTINGS, 'utf8'));
+// Hand-written cases for rules the real sample never reaches; kept apart so a fixture rebuild keeps them.
+listings.olx.push(...JSON.parse(await fs.readFile(SYNTHETIC, 'utf8')).olx);
 const actual = {
   vinted: Object.fromEntries(listings.vinted.map((item, index) => [item.id, vintedResult(item, index)])),
   olx: Object.fromEntries(listings.olx.map((item, index) => [item.id, olxResult(item, index)]))
@@ -116,6 +125,21 @@ for (const target of ['Magic Bulk', 'Zelda NES', 'GameCube', 'Mega Drive']) {
 }
 for (const type of ['Single', 'Bundle', 'Console lead', 'Magic bulk']) {
   assert.ok(olxDealTypes.has(type), `golden fixture must cover OLX deal type ${type}`);
+}
+
+const olxResults = Object.values(actual.olx);
+for (const reason of [
+  'False Zelda NES match: Zelda appears only in description/boilerplate',
+  'False Magic match: search hit is not a Magic card lot',
+  'False Magic match from unrelated description text',
+  'Magic accessory, not a card collection',
+  'Magic lot is too small/unclear to count as bulk collection'
+]) {
+  assert.ok(olxResults.some((r) => r.qualityReject === reason), `golden fixture must cover OLX quality reason: ${reason}`);
+}
+assert.ok(olxResults.some((r) => Array.isArray(r.reject) && r.reject.includes('Magic listing is not clearly bulk/collection')), 'golden fixture must cover the OLX Magic bulk reject');
+for (const target of ['Magic Bulk', 'Zelda NES', 'GameCube']) {
+  assert.ok(olxResults.some((r) => r.strategicDiscovery?.target === target), `golden fixture must cover OLX strategic discovery for ${target}`);
 }
 
 // One listing per line keeps the file small and makes PR diffs show exactly which listing changed.

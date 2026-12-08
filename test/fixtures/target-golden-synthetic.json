@@ -1,0 +1,10 @@
+{
+  "description": "Hand-written OLX listings for target rules the real sample never reaches (#19). Not real ads; ids start with synthetic-.",
+  "olx": [
+    {"id":"synthetic-zelda-nes-category-only","title":"Lote jogos antigos","description":"Vendo jogos variados.","price":40,"currency":"EUR","category":"The Legend of Zelda NES","searchMatches":[{"label":"Zelda NES","query":"zelda nes"}]},
+    {"id":"synthetic-magic-false-search-hit","title":"Lote cartas Pokemon","description":"Cartas em bom estado.","price":20,"currency":"EUR","category":"Magic the Gathering lote","searchMatches":[{"label":"Magic Bulk","query":"lote cartas magic"}]},
+    {"id":"synthetic-magic-false-description","title":"Lote cartas futebol","description":"Cartas de futebol.","price":15,"currency":"EUR","category":"Magic the Gathering lote","searchMatches":[{"label":"Bundle","query":"lote jogos"}]},
+    {"id":"synthetic-magic-not-bulk-text","title":"Jogos cartas","description":"","price":10,"currency":"EUR","category":"magic lote","searchMatches":[{"label":"Magic Bulk","query":"lote cartas magic"}]},
+    {"id":"synthetic-magic-title-bulk","title":"Lote 300 cartas Magic the Gathering","description":"Centenas de cartas MTG.","price":60,"currency":"EUR","category":null,"searchMatches":[{"label":"Magic Bulk","query":"lote cartas magic"}]}
+  ]
+}

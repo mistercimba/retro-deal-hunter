@@ -7,7 +7,18 @@ import { acceptOlxResult, filterSearchesByFeedback, pruneOlxSeenState } from './
 import { fetchOlxText } from './olx-fetch-client.mjs';
 import { identifyOlxTarget } from './olx-quality-filter.mjs';
 import { selectOlxSearches } from './olx-search-rotation.mjs';
-import { inferOlxTargetFromText, isMagicBulkText, queryTermOverlap } from './olx-discovery-evidence.mjs';
+import { inferOlxTargetFromText, queryTermOverlap } from './olx-discovery-evidence.mjs';
+import {
+  OLX_DEAL_TYPE_RULES,
+  OLX_IDENTITY_DEAL_TYPES,
+  OLX_IDENTITY_PRIORITY,
+  OLX_NON_HARDWARE_IDENTITIES,
+  OLX_PRIORITY_FLOORS,
+  OLX_REJECT_RULES,
+  OLX_SCORE_BONUSES
+} from './targets/index.mjs';
+import { hasOlxBundleSignal as hasBundleSignal } from './targets/bundle.mjs';
+import { CHEAP_CONSOLE_MAX } from './targets/console-lead.mjs';
 import { analyzeOlxListingPhotos, createOlxListingEvidence, olxEvidenceFingerprint, OLX_EVIDENCE_SCHEMA_VERSION, stableOlxImageUrl, visualEvidenceImpliesBundle } from './olx-listing-evidence.mjs';
 import { applyPrioritizedOlxVisualEvidence } from './olx-visual-budget-policy.mjs';
 import {
@@ -75,13 +86,6 @@ const DETAIL_GROUP_WEIGHTS = new Map([
   ['3DS', 2],
   ['Wii', 2],
   ['Sega', 1]
-]);
-
-const CHEAP_CONSOLE_MAX = new Map([
-  ['PS1', 45], ['PS2', 35], ['NES', 70], ['SNES', 80], ['N64', 70], ['GameCube', 65],
-  ['Wii', 35], ['Wii U', 80], ['Game Boy', 65], ['GBC', 75], ['GBA', 75], ['GBA SP', 100],
-  ['DS', 45], ['3DS', 90], ['Mega Drive', 55], ['Master System', 55], ['Mega-CD', 130],
-  ['Saturn', 110], ['Dreamcast', 85]
 ]);
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -560,26 +564,14 @@ export function queryIdentityEvidence(searchMatches, title, identifiedTarget) {
   });
 }
 
-const IDENTIFIED_PLATFORM_PRIORITY = new Map([
-  ['Magic Bulk', 125], ['GameCube', 80], ['PS1', 70], ['PS2', 70],
-  ['Mega Drive', 70], ['Master System', 70], ['Mega-CD', 70], ['Saturn', 70], ['Dreamcast', 70],
-  ['NES', 60], ['SNES', 60], ['N64', 60], ['Game Boy', 55], ['GBC', 55], ['GBA', 55],
-  ['GBA SP', 55], ['DS', 50], ['3DS', 50], ['Wii', 45], ['Wii U', 45], ['Switch', 40], ['Zelda', 100]
-]);
-
 export function productTargetPriority({ identifiedTarget, identificationConfidence, dealType, title }, matchedQueryEvidence = []) {
   if (!identifiedTarget || !['high', 'medium'].includes(identificationConfidence)) return 0;
-  let priority = identifiedTarget === 'Zelda NES' ? 150 : (IDENTIFIED_PLATFORM_PRIORITY.get(identifiedTarget) ?? 0);
-  if (dealType === 'Bundle') priority = Math.max(priority, 120);
-  if (dealType === 'Console lead') priority = Math.max(priority, 100);
-  if (/\bzelda\b/i.test(title || '') && identifiedTarget !== 'Zelda NES') priority = Math.max(priority, 100);
+  let priority = OLX_IDENTITY_PRIORITY.get(identifiedTarget) ?? 0;
+  const floorContext = { identifiedTarget, dealType, title };
+  for (const floor of OLX_PRIORITY_FLOORS) priority = Math.max(priority, floor(floorContext));
   if (identificationConfidence === 'medium') priority = Math.max(0, priority - 10);
   const provenanceBonus = matchedQueryEvidence.length ? 5 : 0;
   return priority + provenanceBonus;
-}
-
-function hasBundleSignal(text) {
-  return /\b(lote|lot|pack|bundle|cole[cç][aã]o|conjunto|v[aá]rios jogos|varios jogos|jogos inclu[ií]dos|games included|desocupar|\d+\s*(?:jogos|jeux|games))\b/i.test(text);
 }
 
 function isExplicitSingularGameTitle(title) {
@@ -640,7 +632,7 @@ function priceNote(item) {
 }
 
 export function looksLikeConsoleTitle(title, platform) {
-  if (!platform || ['Magic Bulk', 'Zelda', 'Zelda NES'].includes(platform)) return false;
+  if (!platform || OLX_NON_HARDWARE_IDENTITIES.has(platform)) return false;
   if (/^\s*(?:jogo|game|jeu)\b/i.test(title)) return false;
   const model = /^(?:(?:nintendo|sega|sony)\s+)?(?:game\s*cube|gamecube|n64|nintendo\s*64|nes|snes|super\s+nintendo|wii(?:\s*u)?|3ds|ds|game\s*boy(?:\s*(?:color|advance(?:\s*sp)?))?|playstation\s*(?:1|2)|ps[12]|mega\s*drive|master\s*system|mega[\s-]*cd|sega\s*saturn|dreamcast)\b/i.exec(title.trim());
   if (model) {
@@ -660,15 +652,21 @@ function isCheapConsoleLead(item, platform) {
   return looksLikeConsoleTitle(String(item.title || ''), platform) && item.price <= threshold;
 }
 
-function isSegaPlatform(platform) {
-  return ['Mega Drive', 'Master System', 'Mega-CD', 'Saturn', 'Dreamcast'].includes(platform);
+function targetContext(item, platform) {
+  return { item, platform, text: contentText(item), cheapConsoleLead: isCheapConsoleLead(item, platform) };
 }
 
 export function dealType(item, platform) {
-  if (platform === 'Magic Bulk') return 'Magic bulk';
+  const ctx = targetContext(item, platform);
+  for (const identityType of OLX_IDENTITY_DEAL_TYPES) {
+    const type = identityType(ctx);
+    if (type) return type;
+  }
   if (isExplicitSingularGameTitle(item.title)) return 'Single';
-  if (hasBundleSignal(contentText(item))) return 'Bundle';
-  if (isCheapConsoleLead(item, platform)) return 'Console lead';
+  for (const rule of OLX_DEAL_TYPE_RULES) {
+    const type = rule.apply(ctx);
+    if (type) return type;
+  }
   return 'Single';
 }
 
@@ -684,7 +682,11 @@ export function shouldReject(item, platform, { visualBundle = false } = {}) {
   if (/repro|reproduction|r[eé]plica|replica|bootleg|multicart|multi cart|cardmod/.test(text)) reasons.push('Possible reproduction/bootleg');
   if (/caixa vazia|s[oó] caixa|apenas caixa|only box|manual only|s[oó] manual|apenas manual|livreto|notice only/.test(text)) reasons.push('Not a game listing');
 
-  if (platform === 'Magic Bulk' && !isMagicBulkText(text)) reasons.push('Magic listing is not clearly bulk/collection');
+  const ctx = targetContext(item, platform);
+  for (const rule of OLX_REJECT_RULES) {
+    const reason = rule(ctx);
+    if (reason) reasons.push(reason);
+  }
 
   const accessoryPattern = /\b(comando|controller|gamepad|joystick|cabo|cable|adaptador|adapter|sleeve|bolsa|case|carregador|charger|dock|zapper|amiibo|pin|poster|figura|figure|memory card|cart[aã]o de mem[oó]ria|transformador|power supply)\b/;
   const consolePattern = /\b(consola|console|game stick|retroid|r36s|mini nes|switch oled|switch lite|2ds|3ds xl|ds xl)\b/;
@@ -703,17 +705,15 @@ export function shouldReject(item, platform, { visualBundle = false } = {}) {
   return [...new Set(reasons)];
 }
 
-function dealScore(item, platform) {
+export function dealScore(item, platform) {
   const text = contentText(item);
   const context = priceContext(item);
   const price = effectivePrice(item);
   let score = 0;
 
-  if (platform === 'Zelda NES') score += 220;
-  if (platform === 'Magic Bulk') score += 90;
-  if (hasBundleSignal(text)) score += 60;
+  const ctx = targetContext(item, platform);
+  for (const bonus of OLX_SCORE_BONUSES) score += bonus(ctx);
   if (/\b(consola|console|playstation\s*2|\bps2\b|gamecube|nintendo|mega\s*drive|master\s*system)\b/.test(text) && /\b(jogo|jogos|jeu|jeux|game|games)\b/.test(text)) score += 30;
-  if (isCheapConsoleLead(item, platform)) score += isSegaPlatform(platform) ? 35 : 55;
   if (price != null && price <= 30) score += 15;
   else if (price != null && price <= 60) score += 10;
   if ((context.perItemPrice || context.fromPrice) && !context.bundlePrice && hasBundleSignal(text)) score -= 35;
