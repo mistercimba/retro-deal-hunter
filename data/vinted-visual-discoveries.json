@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T12:25:09.654Z",
-    "sourceReviewGeneratedAt": "2026-12-08T12:23:25.687Z",
-    "sourceCandidatesGeneratedAt": "2026-12-08T12:21:31.724Z",
+    "generatedAt": "2026-12-08T13:23:56.466Z",
+    "sourceReviewGeneratedAt": "2026-12-08T13:22:59.511Z",
+    "sourceCandidatesGeneratedAt": "2026-12-08T13:21:31.222Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 126,
-    "visualInputCount": 127,
+    "freshCandidateInputCount": 53,
+    "visualInputCount": 54,
     "enabled": true,
-    "eligibleCount": 127,
+    "eligibleCount": 54,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 2,
-      "zelda-other": 13,
-      "gamecube": 24,
-      "ps1-ps2": 61,
-      "bundle": 10,
-      "other": 17
+      "zelda-nes": 1,
+      "zelda-other": 4,
+      "gamecube": 3,
+      "ps1-ps2": 42,
+      "bundle": 2,
+      "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 1,
@@ -29,23 +29,23 @@
       "other": 0
     },
     "deferredByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 12,
-      "gamecube": 22,
-      "ps1-ps2": 60,
-      "bundle": 9,
-      "other": 17
+      "zelda-nes": 0,
+      "zelda-other": 3,
+      "gamecube": 1,
+      "ps1-ps2": 41,
+      "bundle": 1,
+      "other": 2
     },
-    "completedCount": 2,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 4,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 121,
+    "deferredByBudget": 48,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 10,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 4,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 3,
-      "transientRetries": 4,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,72 +73,96 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 3
+      "listingTimeouts": 0
     },
     "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "promotedVisualOnlyReviewCount": 1
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11123359776",
-      "title": "Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵",
-      "price": "30.00",
+      "listingId": "10794956142",
+      "title": "The Legend of Zelda - NES",
+      "price": "55.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11123359776-lot-de-2-jeux-resident-evil-biohazard-nintendo-gamecube-versions-japonaises",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/10794956142-the-legend-of-zelda-nes",
       "components": [
         {
-          "label": "Biohazard",
-          "type": "game",
-          "platform": "GameCube",
+          "label": "NES Game Cartridge Sleeve",
+          "type": "accessory",
+          "platform": "NES",
           "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 3,
           "sourceImageIndexes": [
-            0
+            3
+          ]
+        },
+        {
+          "label": "The Legend of Zelda",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": "FAH",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1,
+            2
           ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Biohazard",
-            "platform": "GameCube",
+            "title": "NES Game Cartridge Sleeve",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
+            "confidence": "0.95",
+            "sourceImageIndex": 3,
             "sourceImageIndexes": [
-              0
+              3
+            ]
+          },
+          {
+            "title": "The Legend of Zelda",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1,
+              2
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 55,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 30,
+          "bundleUnitPrice": 27.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
+          "identifiedValueDensity": 0.0364
         },
         "evidence": {
           "positive": {
@@ -147,29 +171,34 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 55,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8291c3d54e3f24d1754f874deb262974b8e88e6077ca2f8cb0cc1451484a24c2"
+      "visualPlatformCorrection": {
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "49e6512873ab81aa0c63e39ef357bc301fedf0d1b41c77e52032ee6517b3eb82"
     },
     {
       "source": "vinted",
-      "listingId": "11135757062",
-      "title": "Nintendo Wii accessoires bundle (stuur, zwaard",
-      "price": "8.00",
+      "listingId": "11137077453",
+      "title": "Lot gamecube + jeux Pokémon / Mario / need for speed",
+      "price": "160.00",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11135757062",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11137077453-lot-gamecube-jeux-pokemon-mario-need-for-speed",
       "components": [
         {
-          "label": "Nintendo Wii Gun Accessory",
+          "label": "Nintendo GameCube Controller Indigo",
           "type": "accessory",
-          "platform": "Wii",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -179,9 +208,9 @@
           ]
         },
         {
-          "label": "Nintendo Wii Steering Wheel Accessory",
+          "label": "Nintendo GameCube Controller White",
           "type": "accessory",
-          "platform": "Wii",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -191,11 +220,23 @@
           ]
         },
         {
-          "label": "Nintendo Wii Sword Accessory",
-          "type": "accessory",
-          "platform": "Wii",
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Need for Speed Underground",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -209,8 +250,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Wii Gun Accessory",
-            "platform": "Wii",
+            "title": "Nintendo GameCube Controller Indigo",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -223,8 +264,8 @@
             ]
           },
           {
-            "title": "Nintendo Wii Steering Wheel Accessory",
-            "platform": "Wii",
+            "title": "Nintendo GameCube Controller White",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -237,8 +278,22 @@
             ]
           },
           {
-            "title": "Nintendo Wii Sword Accessory",
-            "platform": "Wii",
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Need for Speed Underground",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -251,20 +306,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 8,
+        "effectiveListingPrice": 160,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.67,
+          "bundleUnitPrice": 40,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.375
+          "identifiedValueDensity": 0.025
         },
         "evidence": {
           "positive": {
@@ -273,7 +328,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8,
+            "listingWideAskingPrice": 160,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -281,12 +336,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "a2589ce24c0a1441a1306baea8c9a2f72f3d73bd9bb5a798b00c34dbb1f3f1c8"
+      "visualInputFingerprint": "f3315ae2946fb940e95725800be19273394bb384bbf186847e6b1c3fccf15136"
     }
   ]
 }

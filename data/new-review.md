@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-08T12:23:25.687Z
+Generated: 2026-12-08T13:22:59.511Z
 Detail provider: direct-browser
-New candidates received: 195
+New candidates received: 105
 Carried from previous queue: 299
-Review queue considered: 494
-Uncached candidates before retention: 488
+Review queue considered: 404
+Uncached candidates before retention: 403
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 188 (0 stale + 188 over capacity)
+Evicted by queue retention: 103 (0 stale + 103 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 6
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Jeu the legend of Zelda Nintendo entertainment system nes en loose | 50.00 EUR | — | NES confirmed | Jeu the legend of Zelda Nintendo entertainment system nes en loose - Bonjour Vends le jeu the legend of Zelda sur Nintendo entertainment system nes en loose Pour plus d'informations me contacter Bonn… | — | [Open on Vinted](https://www.vinted.pt/items/11126411685-jeu-the-legend-of-zelda-nintendo-entertainment-system-nes-en-loose) |
+| Zelda NES | The Legend of Zelda - NES | 55.00 EUR | — | NES confirmed | The Legend of Zelda - NES - Jeux sur Nintendo - The Legend of Zelda Parfait état | — | [Open on Vinted](https://www.vinted.pt/items/10794956142-the-legend-of-zelda-nes) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de console super Nintendo nes zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES – Cartouche dorée originale — remains in bounded persistent queue; detail budget exhausted for this run
@@ -157,8 +156,8 @@ Terminal detail failures evicted: 0
 - The leyend of zelda,primera versión de esta saga para la Nintendo nes(precio a convenir) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES en boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes 🚫vintedGo 🇮🇹 — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link - Nintendo NES Mattel Version ITA + Manuale — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda a link to the past super nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -181,6 +180,7 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES avec le jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Vente mains propres - Zelda II The Adventure Of Link pal fra cib - Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda - Nintendo Nes Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda gioco nes Nintendo oro — remains in bounded persistent queue; detail budget exhausted for this run
@@ -242,7 +242,6 @@ Terminal detail failures evicted: 0
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de 3 plaques métalliques internes de dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 notices de sécurité Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,12 +324,8 @@ Terminal detail failures evicted: 0
 - Lot jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Jeux GameCube enfants Super Mario Sunshine,Ratatouille,. — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube Platinum DOL-001 – 2 manettes + 2 cartes mémoire + câbles — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot Call Of Duty PlayStation 3 — Explicit unsupported platform in title
-- Lot ps4 — Explicit unsupported platform in title
-- Lot de 5 jeux ps4 — Explicit unsupported platform in title
-- Lot de 2 manettes Nintendo GameCube – Grise et noire — Obvious non-game/accessory/packaging listing
-- Lot 2 manettes rouge neuf pour gamecube — Obvious non-game/accessory/packaging listing
-- Lot silent hill PlayStation 3 — Explicit unsupported platform in title
+- Support de charge pour Nintendo switch — Obvious non-game/accessory/packaging listing
