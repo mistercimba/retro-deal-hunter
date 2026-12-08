@@ -148,6 +148,8 @@ const VINTED_ENRICH_RUNTIME_PREFIXES = [
   'scripts/enrich-cex',
   'scripts/marketplace-',
   'scripts/semantic-',
+  // Target rules read by vinted-review-queue and vinted-platform-evidence (#19).
+  'scripts/targets/',
   'scripts/valuation-',
   'scripts/vinted-'
 ];

@@ -79,6 +79,7 @@ assert.equal(isVintedFreshPublishInvalidatingPath('docs/ROADMAP.md'), false);
 assert.equal(isVintedEnrichPublishInvalidatingPath('.github/workflows/vinted-search.yml'), true);
 assert.equal(isVintedEnrichPublishInvalidatingPath('scripts/enrich-new-versioned.mjs'), true);
 assert.equal(isVintedEnrichPublishInvalidatingPath('scripts/vinted-visual-enrich.mjs'), true);
+assert.equal(isVintedEnrichPublishInvalidatingPath('scripts/targets/zelda.mjs'), true);
 assert.equal(isVintedEnrichPublishInvalidatingPath('scripts/enrich-cex-semantic.mjs'), true);
 assert.equal(isVintedEnrichPublishInvalidatingPath('scripts/cex-match.mjs'), true);
 assert.equal(isVintedEnrichPublishInvalidatingPath('config/feedback.json'), true);

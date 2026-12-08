@@ -453,10 +453,10 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Refactor de alvos de pesquisa (#19) — PR 3: fila de revisão Vinted lê o registo de alvos
+### Refactor de alvos de pesquisa (#19) — PR 4: restantes fases leem o registo de alvos
 
 **Priority:** P2 — reduzir o acoplamento antes de retirar o Magic  
-**State:** PR 0 (#20) e PR 1 (#21) integrados; PR 2 (OLX) em revisão; PR 3 a seguir
+**State:** PR 0 (#20), PR 1 (#21) e PR 2 (#22) integrados; PR 3 (fila Vinted) em revisão; PR 4 a seguir
 
 Facto medido a 03/12/2026: cada alvo está escrito à mão em várias fases (Zelda em 21 ficheiros de código, Console lead em 13, Magic e Bundle em 11, Sega em 8). Plano aprovado pelo owner na Issue #19: PR 0 teste dourado; PRs 1–4 mover as regras para `scripts/targets/` sem mudar resultados; PR 5 retirar o Magic.
 
@@ -468,7 +468,9 @@ Facto medido a 03/12/2026: cada alvo está escrito à mão em várias fases (Zel
 
 **PR 2 (OLX):** primeiro alargou-se a rede de segurança, ainda com o código antigo: o teste dourado passou a registar também a pontuação OLX (`dealScore`, agora exportado), `looksLikeConsoleTitle` e a descoberta estratégica, e ganhou 5 anúncios OLX escritos à mão (`test/fixtures/target-golden-synthetic.json`, ids `synthetic-*`) para os ramos que a amostra real nunca atingia (falso Zelda NES, falsos Magic com e sem pesquisa Magic, rejeição «Magic não é bulk», lote Magic na descoberta estratégica); o teste falha se algum destes ramos deixar de estar coberto. Depois, cada módulo de alvo passou a declarar as suas regras OLX: identidade por texto (`olxTextTargets`, cascata por `order`: Zelda NES 10, Magic 20, consolas 100–290, Zelda 900), prioridade base e mínimos, tipo de negócio, rejeições, bónus de pontuação, regras do filtro de qualidade e exceções da descoberta estratégica. `search-olx.mjs`, `olx-quality-filter.mjs` e `olx-discovery-evidence.mjs` leem o registo e deixaram de nomear Zelda ou Magic nas regras; os limiares de consola barata passaram a existir num só sítio (`targets/console-lead.mjs`, antes duplicados). Teste dourado sem diferenças (863 Vinted + 1 410 OLX); comparação extra sobre os 1 567 anúncios de `data/olx-candidates.json` e `data/olx-detail-cache.json`, código antigo contra novo, com resultado idêntico. Ficam para depois: os pesos dos grupos de pesquisa no detalhe (`DETAIL_GROUP_WEIGHTS`, configuração de pesquisa), os textos dos relatórios OLX (PR 5) e as menções em `olx-serp-review`, `olx-visual-budget-policy` e `olx-listing-evidence` (PR 4).
 
-**Seguinte:** PR 3 — fila de revisão Vinted (`vinted-review-queue.mjs`) e evidência de plataforma passam a ler o registo, com teste dourado sem diferenças. Mudar resultados só é permitido no PR 5, com `UPDATE_TARGET_GOLDEN=1` e o diff explicado.
+**PR 3 (fila Vinted, correção de plataforma, Fresh):** primeiro alargou-se a rede, com o código antigo: o teste dourado regista a categoria/rótulo depois da correção de plataforma pelo título, uma correção forçada para GBA e Mega Drive em cada anúncio Vinted (atinge o ramo de cada categoria, Nintendo e não-Nintendo) e a plataforma Fresh dos anúncios OLX; 2 anúncios Vinted escritos à mão cobrem a negação «sem Zelda» e um lote Magic. Depois, os módulos de alvo passaram a declarar: rejeições antes do detalhe (`vintedPreDetailRejectRules`), prioridade base da fila (`vintedReviewBaseRules`, cascata Zelda NES 10, Zelda 20, GameCube 30, PS1/PS2 40, Nintendo 50, Magic 60, Sega 70; 220 por omissão), bónus da fila (`vintedReviewBonuses`), categoria/rótulo mantidos na correção de plataforma (`vintedPlatformCorrections`) e aliases Fresh (`freshPlatformAliases`). `vinted-review-queue.mjs`, `vinted-platform-evidence.mjs` e `fresh-listings.mjs` deixaram de nomear Zelda, Magic, lotes ou consolas baratas nas regras. Como o enrich Vinted passa a importar `scripts/targets/`, o `publish-basis-guard` trata esta pasta também como runtime do enrich. Teste dourado sem diferenças (865 Vinted + 1 410 OLX); comparação extra código antigo/novo sobre `latest.json`, `vinted-review-queue.json`, `candidates.json`, `new-candidates.json` e `fresh-listings.json` (3 000 resultados) idêntica.
+
+**Seguinte:** PR 4 — as fases restantes que ainda nomeiam alvos (`olx-serp-review`, `olx-visual-budget-policy`, `olx-listing-evidence`, pesos `DETAIL_GROUP_WEIGHTS`, publicação/Discord) passam a ler o registo, com teste dourado sem diferenças. Mudar resultados só é permitido no PR 5, com `UPDATE_TARGET_GOLDEN=1` e o diff explicado.
 
 A ação anterior (catálogo PSX #448 e R5 #443) foi concluída no repositório privado da Collection; as Issues estão fechadas.
 

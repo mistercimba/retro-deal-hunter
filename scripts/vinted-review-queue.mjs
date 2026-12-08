@@ -1,3 +1,5 @@
+import { VINTED_PRE_DETAIL_REJECT_RULES, VINTED_REVIEW_BASE_RULES, VINTED_REVIEW_BONUSES } from './targets/index.mjs';
+
 function normalize(value) {
   return String(value ?? '')
     .normalize('NFD')
@@ -98,7 +100,10 @@ function isAccessoryOnlyTitle(title) {
 export function preDetailRejectReason(candidate) {
   const title = normalize(candidate?.title);
   if (!title) return 'Missing title';
-  if (candidate?.triage?.category?.startsWith('zelda-') && /\b(no|not|non|pas|sans|sin|sem)\s+zelda\b/.test(title)) return 'Title explicitly negates Zelda';
+  for (const rule of VINTED_PRE_DETAIL_REJECT_RULES) {
+    const reason = rule.apply({ candidate, title });
+    if (reason) return reason;
+  }
   if (isAccessoryOnlyTitle(title)) return 'Obvious non-game/accessory/packaging listing';
   if (UNSUPPORTED_PLATFORM.test(title) && !SUPPORTED_PLATFORM.test(title)) return 'Explicit unsupported platform in title';
   return null;
@@ -178,13 +183,10 @@ function numericPrice(candidate) {
 function objectiveBase(candidate) {
   const category = String(candidate?.triage?.category ?? '');
   const platform = String(candidate?.triage?.platform ?? '');
-  if (category === 'zelda-nes') return 1000;
-  if (category.startsWith('zelda-')) return 900;
-  if (platform === 'GameCube') return 800;
-  if (platform === 'PS1' || platform === 'PS2') return 700;
-  if (['NES', 'SNES', 'N64', 'Game Boy', 'GBC', 'GBA', 'GBA SP', 'DS', '3DS', 'Wii', 'Wii U', 'Switch'].includes(platform)) return 600;
-  if (platform === 'Magic' || category === 'magic-bulk') return 450;
-  if (['Mega Drive', 'Master System', 'Mega-CD', 'Saturn', 'Dreamcast'].includes(platform)) return 350;
+  for (const rule of VINTED_REVIEW_BASE_RULES) {
+    const base = rule.apply({ category, platform });
+    if (base != null) return base;
+  }
   return 220;
 }
 
@@ -213,8 +215,8 @@ function hasHardwareSignal(candidate) {
 export function reviewPriority(candidate) {
   let score = objectiveBase(candidate);
   const triage = candidate?.triage ?? {};
-  if (triage.isBundle) score += triage.platform ? 120 : 20;
-  if (triage.isConsoleLead) score += hasHardwareSignal(candidate) ? 60 : -220;
+  const ctx = { candidate, triage, hasHardwareSignal: () => hasHardwareSignal(candidate) };
+  for (const bonus of VINTED_REVIEW_BONUSES) score += bonus(ctx);
   const sourceScore = Number(triage.score ?? 0);
   if (Number.isFinite(sourceScore)) score += Math.min(Math.max(sourceScore, 0), 200) / 10;
   const price = numericPrice(candidate);

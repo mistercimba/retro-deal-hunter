@@ -159,6 +159,17 @@ export const magicTarget = {
       titleQualifies: (title) => MAGIC_SUBSTANTIAL_BULK.test(title) && !MAGIC_STORAGE_TITLE.test(title)
     }
   ],
+  vintedReviewBaseRules: [
+    { order: 60, apply: (ctx) => (ctx.platform === 'Magic' || ctx.category === 'magic-bulk' ? 450 : null) }
+  ],
+  vintedPlatformCorrections: [
+    {
+      order: 40,
+      apply: (ctx) => (ctx.category === 'magic-bulk'
+        ? { category: 'magic-bulk', label: ctx.triage?.label ?? 'Magic bulk / collection' }
+        : null)
+    }
+  ],
   vintedReportSections: [
     {
       order: 20,

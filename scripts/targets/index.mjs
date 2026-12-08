@@ -58,3 +58,15 @@ export const OLX_QUALITY_REJECT_RULES = ordered('olxQualityRejectRules');
 
 // Strategic discovery exceptions, by target.
 export const OLX_STRATEGIC_DISCOVERY = Object.freeze(new Map(flat('olxStrategicDiscovery').map((rule) => [rule.target, rule])));
+
+// ---- Vinted review queue, platform correction and Fresh
+// Pre-detail rejects owned by targets run before the generic accessory/platform checks.
+export const VINTED_PRE_DETAIL_REJECT_RULES = ordered('vintedPreDetailRejectRules');
+// Review base priority: the first rule that answers decides (default 220 in vinted-review-queue).
+export const VINTED_REVIEW_BASE_RULES = ordered('vintedReviewBaseRules');
+// Bonuses added to the review priority.
+export const VINTED_REVIEW_BONUSES = Object.freeze(flat('vintedReviewBonuses'));
+// Category/label kept when title evidence corrects the platform; default is the platform's own.
+export const VINTED_PLATFORM_CORRECTIONS = ordered('vintedPlatformCorrections');
+// Extra Fresh platform aliases owned by targets (e.g. 'zelda nes' -> NES).
+export const FRESH_PLATFORM_ALIASES = Object.freeze(flat('freshPlatformAliases'));

@@ -1,6 +1,8 @@
 // Zelda target (#19): every Zelda-specific rule lives here.
 // Vinted triage rules are moved verbatim from triage.mjs; `order` keeps the original cascade.
 // OLX rules are moved verbatim from search-olx.mjs, olx-discovery-evidence.mjs and olx-quality-filter.mjs.
+// Vinted review-queue, platform-correction and Fresh rules are moved verbatim from
+// vinted-review-queue.mjs, vinted-platform-evidence.mjs and fresh-listings.mjs.
 
 const isZelda = (ctx) => ctx.title.includes('zelda');
 const PLATFORM_SPECIFIC_ZELDA_SEARCHES = ['Zelda NES', 'Zelda GameCube', 'Zelda Game Boy', 'Zelda GBC', 'Zelda GBA'];
@@ -103,6 +105,29 @@ export const zeldaTarget = {
       }
     }
   ],
+  // Vinted review queue (title is normalized).
+  vintedPreDetailRejectRules: [
+    {
+      order: 10,
+      apply: (ctx) => (ctx.candidate?.triage?.category?.startsWith('zelda-') && /\b(no|not|non|pas|sans|sin|sem)\s+zelda\b/.test(ctx.title)
+        ? 'Title explicitly negates Zelda'
+        : null)
+    }
+  ],
+  vintedReviewBaseRules: [
+    { order: 10, apply: (ctx) => (ctx.category === 'zelda-nes' ? 1000 : null) },
+    { order: 20, apply: (ctx) => (ctx.category.startsWith('zelda-') ? 900 : null) }
+  ],
+  // When title evidence corrects the platform, a Zelda listing on a Nintendo system stays Zelda.
+  vintedPlatformCorrections: [
+    {
+      order: 10,
+      apply: (ctx) => (ctx.category.startsWith('zelda-') && ctx.isNintendo(ctx.def.platform)
+        ? { category: `zelda-${ctx.def.category}`, label: `Zelda ${ctx.def.label}` }
+        : null)
+    }
+  ],
+  freshPlatformAliases: [['zelda nes', 'NES']],
   vintedReportSections: [
     {
       order: 10,

@@ -6,6 +6,9 @@ import {
   OLX_QUALITY_REJECT_RULES,
   OLX_TEXT_TARGETS,
   TARGETS,
+  VINTED_PLATFORM_CORRECTIONS,
+  VINTED_PRE_DETAIL_REJECT_RULES,
+  VINTED_REVIEW_BASE_RULES,
   VINTED_REPORT_SECTIONS,
   VINTED_TRIAGE_RULES
 } from './targets/index.mjs';
@@ -34,8 +37,15 @@ for (const file of moduleFiles) {
   if (match) assert.ok(targetIds.includes(match[1]), `${file} defines target ${match[1]} but it is not in TARGETS`);
 }
 
-// OLX: ordered cascades must be unambiguous, and identity priorities must not be declared twice.
-for (const [name, rules] of [['OLX text target', OLX_TEXT_TARGETS], ['OLX deal type', OLX_DEAL_TYPE_RULES], ['OLX quality reject', OLX_QUALITY_REJECT_RULES]]) {
+// Ordered cascades (OLX and Vinted) must be unambiguous, and identity priorities must not be declared twice.
+for (const [name, rules] of [
+  ['OLX text target', OLX_TEXT_TARGETS],
+  ['OLX deal type', OLX_DEAL_TYPE_RULES],
+  ['OLX quality reject', OLX_QUALITY_REJECT_RULES],
+  ['Vinted pre-detail reject', VINTED_PRE_DETAIL_REJECT_RULES],
+  ['Vinted review base', VINTED_REVIEW_BASE_RULES],
+  ['Vinted platform correction', VINTED_PLATFORM_CORRECTIONS]
+]) {
   const orders = rules.map((rule) => rule.order);
   assert.equal(new Set(orders).size, orders.length, `${name} orders must be unique`);
   for (const rule of rules) assert.ok(Number.isFinite(rule.order), `${name} rule of ${rule.targetId} needs a numeric order`);
