@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T19:24:04.502Z",
-    "sourceReviewGeneratedAt": "2026-12-08T19:23:14.825Z",
-    "sourceCandidatesGeneratedAt": "2026-12-08T19:21:33.178Z",
+    "generatedAt": "2026-12-08T20:24:17.365Z",
+    "sourceReviewGeneratedAt": "2026-12-08T20:23:23.852Z",
+    "sourceCandidatesGeneratedAt": "2026-12-08T20:21:31.057Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 84,
-    "visualInputCount": 85,
+    "freshCandidateInputCount": 150,
+    "visualInputCount": 151,
     "enabled": true,
-    "eligibleCount": 85,
+    "eligibleCount": 151,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 2,
-      "zelda-other": 4,
-      "gamecube": 1,
-      "ps1-ps2": 69,
-      "bundle": 6,
-      "other": 3
+      "zelda-nes": 1,
+      "zelda-other": 5,
+      "gamecube": 2,
+      "ps1-ps2": 129,
+      "bundle": 10,
+      "other": 4
     },
     "selectedByBucket": {
-      "zelda-nes": 2,
+      "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 1,
+      "gamecube": 2,
       "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 3,
+      "zelda-other": 4,
       "gamecube": 0,
-      "ps1-ps2": 68,
-      "bundle": 5,
-      "other": 3
+      "ps1-ps2": 128,
+      "bundle": 9,
+      "other": 4
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 79,
+    "deferredByBudget": 145,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,31 +75,19 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11117648927",
-      "title": "The Legend of Zelda – Nintendo NES – Cartouche dorée originale",
+      "listingId": "10917984574",
+      "title": "The legend of Zelda - NES",
       "price": "60.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/11117648927-the-legend-of-zelda-nintendo-nes-cartouche-doree-originale",
+      "url": "https://www.vinted.pt/items/10917984574-the-legend-of-zelda-nes",
       "components": [
-        {
-          "label": "Nintendo NES Dust Cover",
-          "type": "accessory",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
         {
           "label": "The Legend of Zelda",
           "type": "game",
@@ -110,99 +98,6 @@
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo NES Dust Cover",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 60,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 30,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "NES",
-        "category": "nes",
-        "label": "NES",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "11c39a99ddd85be2d4019c85cd02d260aef10076badfce9f0e67e06876861528"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11141175394",
-      "title": "The Legend of Zelda NES gold cartridge",
-      "price": "50.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11141175394-the-legend-of-zelda-nes-gold-cartridge",
-      "components": [
-        {
-          "label": "The Legend of Zelda",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": "FAH",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
           ]
         }
       ],
@@ -219,31 +114,29 @@
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           }
         ],
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
+        "confidence": "medium",
+        "format": "newline",
         "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 60,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 50,
+          "bundleUnitPrice": 60,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
+          "identifiedValueDensity": 0.0167
         },
         "evidence": {
           "positive": {
@@ -252,7 +145,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 60,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -260,23 +153,125 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "69bdef554767cb8403cdc9a46f675e02bfdcd118c046365c1dd14a8736d8d399"
+      "visualInputFingerprint": "6892aca873d90213d99bde3faf46d111aec56267369b1b1dfb5379e7be6daba7"
     },
     {
       "source": "vinted",
-      "listingId": "11125663614",
-      "title": "Lot 15 jeux vidéos ps2",
-      "price": "35.00",
+      "listingId": "11142638966",
+      "title": "Lot de 3 jeux gamecube",
+      "price": "17.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11125663614-lot-15-jeux-videos-ps2",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11142638966-lot-de-3-jeux-gamecube",
       "components": [
         {
-          "label": "Alexandra Ledermann: La Lecon de le Selles",
+          "label": "FIFA Football 2004",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
+          "edition": "Le Choix des Joueurs",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Sims: Permis de Sortir",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": "Le Choix des Joueurs",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "FIFA Football 2004",
+            "platform": "GameCube",
+            "edition": "Le Choix des Joueurs",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Sims: Permis de Sortir",
+            "platform": "GameCube",
+            "edition": "Le Choix des Joueurs",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 17,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 8.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1176
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 17,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "67e5370d5c9919c91c0f889ca241a07f2d03541fa5ce2ea426f90fb6928d444f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11142097490",
+      "title": "Lot 7 jeux PS vita",
+      "price": "40.00",
+      "currency": "EUR",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11142097490-lot-7-jeux-ps-vita",
+      "components": [
+        {
+          "label": "Assassin's Creed III: Liberation",
+          "type": "game",
+          "platform": "Vita",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -284,48 +279,242 @@
           ]
         },
         {
-          "label": "Bust-A-Bloc",
+          "label": "FIFA 13",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Vita",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Cocoto Platform Jumper",
+          "label": "Little Deviants",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Vita",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Disney Sing It: High School Musical 2",
+          "label": "Minecraft: PlayStation Vita Edition",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Vita",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "EyeToy: Play 3",
+          "label": "ModNation Racers: Road Trip",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Vita",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation All-Stars Battle Royale",
+          "type": "game",
+          "platform": "Vita",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Rayman Origins",
+          "type": "game",
+          "platform": "Vita",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Assassin's Creed III: Liberation",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA 13",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Little Deviants",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Minecraft: PlayStation Vita Edition",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "ModNation Racers: Road Trip",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation All-Stars Battle Royale",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Rayman Origins",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 7,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 40,
+        "signals": {
+          "totalUnits": 7,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5.71,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.175
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 40,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "de8008d64f044e62e3b96aacfcb5fb964af3babe2001b8114a9e8540616daa3f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11142448848",
+      "title": "Console Nintendo GameCube noire + boîte + notice + manette + jeu",
+      "price": "130.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11142448848-console-nintendo-gamecube-noire-boite-notice-manette-jeu",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -334,7 +523,114 @@
         {
           "label": "The Incredibles",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Incredibles",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 130,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 43.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0231
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 130,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "ec4e04267a761ee0182c0ea5e421296cf1bc75a804cfa9c95a6b344774ce2839"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11142318124",
+      "title": "Gameboy advance SP 101 Nintendo Zelda Majora’s Mask",
+      "price": "159.99",
+      "currency": "EUR",
+      "platform": "GBA SP",
+      "url": "https://www.vinted.pt/items/11142318124-gameboy-advance-sp-101-nintendo-zelda-majoras-mask",
+      "components": [
+        {
+          "label": "Game Boy Advance SP Charger",
+          "type": "accessory",
+          "platform": "GBA",
           "edition": null,
           "region": null,
           "confidence": 0.9,
@@ -344,12 +640,170 @@
           ]
         },
         {
-          "label": "Les Sims: Les Sims in the City",
+          "label": "Game Boy Advance SP NES Edition / Zelda Custom",
+          "type": "console",
+          "platform": "GBA",
+          "edition": "Limited Edition",
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GBA",
           "edition": null,
           "region": null,
           "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pokemon Version Emeraude",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "FR",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Game Boy Advance SP Charger",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Game Boy Advance SP NES Edition / Zelda Custom",
+            "platform": "GBA",
+            "edition": "Limited Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pokemon Version Emeraude",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 159.99,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 40,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.025
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 159.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GBA SP",
+        "category": "gba-sp",
+        "label": "GBA SP",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "22dae77c0684540313cb255c31128c3845087bfe05d0cca0dacd91f3b1cb6d82"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11142316894",
+      "title": "Consola PlayStation 2 (PS2 Fat) + Mando + Lote de 10 Juegos",
+      "price": "35.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11142316894-consola-playstation-2-ps2-fat-mando-lote-de-10-juegos",
+      "components": [
+        {
+          "label": "PlayStation 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Fat",
+          "type": "console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -357,54 +811,6 @@
         },
         {
           "label": "MotoGP",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed Carbon",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Polar Express",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Rayman Arena",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Stolen",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -422,98 +828,28 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Alexandra Ledermann: La Lecon de le Selles",
+            "title": "PlayStation 2 Controller",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Bust-A-Bloc",
+            "title": "PlayStation 2 Fat",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Cocoto Platform Jumper",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Disney Sing It: High School Musical 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "EyeToy: Play 3",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Incredibles",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Sims: Les Sims in the City",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -532,65 +868,9 @@
             "sourceImageIndexes": [
               0
             ]
-          },
-          {
-            "title": "Need for Speed Carbon",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Polar Express",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Rayman Arena",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Stolen",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
           }
         ],
-        "parsedComponentCount": 12,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -599,11 +879,11 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 35,
         "signals": {
-          "totalUnits": 12,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.92,
+          "bundleUnitPrice": 11.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3429
+          "identifiedValueDensity": 0.0857
         },
         "evidence": {
           "positive": {
@@ -619,218 +899,13 @@
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f67e2d2e0e6caacd2fd76e9cebe9cd53eb041398e4fdfa4cba1bdd30dd28e752"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11141857148",
-      "title": "Nintendo switch V1 non patchée (unpatched / serial XAJ4) + microSD 64 go + pack complet",
-      "price": "199.90",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11141857148-nintendo-switch-v1-non-patchee-unpatched-serial-xaj4-microsd-64-go-pack-complet",
-      "components": [
-        {
-          "label": "Joy-Con Controllers",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Dock",
-          "type": "accessory",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Switch Console",
-          "type": "console",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Joy-Con Controllers",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Dock",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Switch Console",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 199.9,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 66.63,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.015
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 199.9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
       "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
         "source": "visual"
       },
-      "visualInputFingerprint": "d0703dc22de9f5de495b6ce735aa9c72ff747aeadd5647dba5c13c80aaf361e0"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11141252529",
-      "title": "Jeu Super Smash Bros. Melee Nintendo GameCube (PAL - Choix des Joueurs)",
-      "price": "27.90",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11141252529-jeu-super-smash-bros-melee-nintendo-gamecube-pal-choix-des-joueurs",
-      "components": [
-        {
-          "label": "Super Smash Bros. Melee",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": "Player's Choice",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Super Smash Bros. Melee",
-            "platform": "GameCube",
-            "edition": "Player's Choice",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 27.9,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 27.9,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0358
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 27.9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e4a7ed75529f07fe429ef73396953d04120c539c48ded2984706144b1dfdbba8"
+      "visualInputFingerprint": "5875e13de653ff1bbca97066dcc7594f3ca288d18ce4ea1057fa916c69a3a0c1"
     }
   ]
 }

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-08T19:23:14.825Z
+Generated: 2026-12-08T20:23:23.852Z
 Detail provider: direct-browser
-New candidates received: 138
+New candidates received: 198
 Carried from previous queue: 299
-Review queue considered: 437
-Uncached candidates before retention: 435
+Review queue considered: 497
+Uncached candidates before retention: 497
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 135 (0 stale + 135 over capacity)
+Evicted by queue retention: 197 (0 stale + 197 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda – Nintendo NES – Cartouche dorée originale | 60.00 EUR | — | NES confirmed | The Legend of Zelda – Nintendo NES – Cartouche dorée originale - The Legend of Zelda – Nintendo NES – Cartouche dorée originale Jeu original The Legend of Zelda pour Nintendo Entertainment System (NE… | — | [Open on Vinted](https://www.vinted.pt/items/11117648927-the-legend-of-zelda-nintendo-nes-cartouche-doree-originale) |
+| Zelda NES | The legend of Zelda - NES | 60.00 EUR | — | NES confirmed | The legend of Zelda - NES - Jeu en très bon état SANS notice et sans boîte Avec boite de protection Je vend beaucouo d'autres jeux, n'hésitez pas à regarder sur mon compte 🙂. | — | [Open on Vinted](https://www.vinted.pt/items/10917984574-the-legend-of-zelda-nes) |
 
 ## Deferred
 
@@ -30,7 +30,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Switch The Legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES gold cartridge — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu vidéo The legend of zelda – Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -280,6 +279,7 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +325,3 @@ Terminal detail failures evicted: 0
 - Console Nintendo GameCube grise câbles carte mémoire et jeu WarioWare — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Donkey Konga – Nintendo GameCube – Complet avec 2 Bongos — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Console xbox + 1 jeu — Explicit unsupported platform in title
-- Wiimote Blanche pour Nintendo Wii — Obvious non-game/accessory/packaging listing
