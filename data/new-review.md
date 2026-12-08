@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-08T15:23:48.035Z
+Generated: 2026-12-08T16:23:19.757Z
 Detail provider: direct-browser
-New candidates received: 182
+New candidates received: 138
 Carried from previous queue: 299
-Review queue considered: 481
-Uncached candidates before retention: 479
+Review queue considered: 437
+Uncached candidates before retention: 435
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 179 (0 stale + 179 over capacity)
+Evicted by queue retention: 135 (0 stale + 135 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes réunies dans cette compilation. Une cartouche à part. Cette compilation Zelda est la plus complète jamais sortie sur GBA — … | — | [Open on Vinted](https://www.vinted.pt/items/11127192675-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
+| Zelda SNES | Jeux de console super Nintendo nes zelda | 50.00 EUR | — | SNES explicit/inferred in search listing | Jeux de console super Nintendo nes zelda - Rare Jeux de console super Nintendo nes , the legend of zelda a link to the past , cartouche seul, original d'époque, version fra , en bon état. | — | [Open on Vinted](https://www.vinted.pt/items/11127185365-jeux-de-console-super-nintendo-nes-zelda) |
 
 ## Deferred
 
-- Jeux de console super Nintendo nes zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES – Cartouche dorée originale — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,9 +323,10 @@ Terminal detail failures evicted: 0
 - Lot jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Jeux GameCube enfants Super Mario Sunshine,Ratatouille,. — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 6 jeux gamecube japonais – mario, luigi, smash bros — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Nintendo Gamecube au détail ou en lot — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Custodia GTA ps2 — Obvious non-game/accessory/packaging listing
-- Accessoires switch divers — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes filaires Switch — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo Switch 1 — Obvious non-game/accessory/packaging listing

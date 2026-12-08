@@ -75110,9 +75110,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|final fantasy x 2": {
-      "fetchedAt": "2026-12-03T20:23:26.306Z",
+      "fetchedAt": "2026-12-08T16:24:18.910Z",
       "query": "Final Fantasy X-2",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-08T13:48:51.739Z",
+      "catalogAgeMinutesAtSeed": 155.45,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "5030930037017",
@@ -75126,18 +75131,16 @@
           "Disponível online"
         ],
         "stores": [
-          "Madeira Shopping",
-          "Lisboa Almirante",
+          "Braga Parque",
+          "Centro Vasco Da Gama",
           "Coimbra",
-          "LA Vie Guarda",
+          "Forum Algarve",
           "Forum Viseu",
+          "LA Vie Guarda",
+          "Lisboa Almirante",
           "Lisboa Chiado",
           "Loures Shopping",
-          "Maia Shopping",
-          "Braga Parque",
-          "Forum Algarve",
-          "Centro Vasco Da Gama",
-          "Oeiras Parque"
+          "Maia Shopping"
         ],
         "score": 145,
         "titleScore": 1,
@@ -75192,29 +75195,36 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5021290056480",
-          "boxName": "Final Fantasy X/X-2: HD",
-          "categoryName": "Playstation3 Jogos",
-          "sellPrice": 20,
-          "cashPrice": 9,
-          "exchangePrice": 11,
+          "boxId": "711719359029",
+          "boxName": "Final Fantasy X",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Vila Nova de Gaia Republica",
-            "Porto Alameda",
             "Alegro Sintra",
             "Aqua Portimao Shopping Centre",
+            "Aveiro",
+            "Avenida Sao Joao Da Madeira",
+            "Braga Parque",
             "Forum Algarve",
-            "Centro Vasco Da Gama",
+            "Forum Coimbra",
+            "Forum Montijo",
+            "Glicínias Plaza",
             "Leiria Shopping",
-            "Telheiras"
+            "Lisboa Chiado",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Oeiras Parque",
+            "Rio Sul Shopping"
           ],
-          "score": 45.7,
-          "titleScore": 0.857,
-          "platformMatch": false,
+          "score": 85,
+          "titleScore": 0.8,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -75231,9 +75241,7 @@
             "2"
           ],
           "resultNumbering": [
-            "x",
-            "x",
-            "2"
+            "x"
           ],
           "variantSignals": {
             "version": 1,
@@ -75261,34 +75269,25 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5021290056480"
+          "url": "https://pt.webuy.com/product-detail?id=711719359029"
         },
         {
-          "boxId": "5021290000032",
-          "boxName": "Final Fantasy X/X-2 HD Remastered",
-          "categoryName": "Playstation4 Jogos",
-          "sellPrice": 25,
-          "cashPrice": 12,
-          "exchangePrice": 15,
+          "boxId": "5030917029257",
+          "boxName": "X-Men Legends II (2): Rise Of Apocalypse",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 15,
+          "cashPrice": 3,
+          "exchangePrice": 5,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Leiria Shopping",
-            "Glicínias Plaza",
-            "Torres Vedras Arena Shopping",
-            "Rio Sul Shopping",
-            "Barreiro B Planet",
-            "Lisboa Chiado",
-            "Almada Forum",
-            "Olhao Algarve Outlet",
-            "Estacao Viana",
-            "Porto Alameda"
+            "Aqua Portimao Shopping Centre"
           ],
-          "score": 35,
-          "titleScore": 0.75,
-          "platformMatch": false,
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -75299,15 +75298,14 @@
           "unexpectedEditionTerms": [],
           "cameraVariantExact": true,
           "cameraVariantReason": null,
-          "numberingExact": false,
+          "numberingExact": true,
           "wantedNumbering": [
             "x",
             "2"
           ],
           "resultNumbering": [
             "x",
-            "x",
-            "2"
+            "ii"
           ],
           "variantSignals": {
             "version": 1,
@@ -75335,88 +75333,28 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5021290000032"
+          "url": "https://pt.webuy.com/product-detail?id=5030917029257"
         },
         {
-          "boxId": "5021290057852",
-          "boxName": "Final Fantasy X/X-2 HD LE",
-          "categoryName": "Playstation3 Jogos",
-          "sellPrice": 48,
-          "cashPrice": 21,
-          "exchangePrice": 27,
-          "availability": [],
-          "stores": [],
-          "score": 35,
-          "titleScore": 0.75,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": false,
-          "wantedNumbering": [
-            "x",
-            "2"
-          ],
-          "resultNumbering": [
-            "x",
-            "x",
-            "2"
-          ],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5021290057852"
-        },
-        {
-          "boxId": "5021290083684",
-          "boxName": "Final Fantasy X HD Only (Sem X-2)",
-          "categoryName": "Switch Jogos",
-          "sellPrice": 22,
-          "cashPrice": 10,
+          "boxId": "5603625187825",
+          "boxName": "Final Fantasy VII (7): Dirge Of Cerberus",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 35,
+          "cashPrice": 8,
           "exchangePrice": 13,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Porto Santa Catarina",
-            "Lisboa Chiado",
-            "Forum Castelo Branco",
-            "Lisboa Almirante"
+            "Alegro Sintra",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Algarve",
+            "Forum Viseu"
           ],
-          "score": 35,
-          "titleScore": 0.75,
-          "platformMatch": false,
+          "score": 40,
+          "titleScore": 0.5,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -75433,8 +75371,71 @@
             "2"
           ],
           "resultNumbering": [
+            "vii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5603625187825"
+        },
+        {
+          "boxId": "5021290020733",
+          "boxName": "Aqua Aqua 2",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama",
+            "Glicínias Plaza",
+            "Guimaraes Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
             "x",
-            "x",
+            "2"
+          ],
+          "resultNumbering": [
             "2"
           ],
           "variantSignals": {
@@ -75463,7 +75464,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5021290083684"
+          "url": "https://pt.webuy.com/product-detail?id=5021290020733"
         }
       ],
       "error": null,
@@ -75614,9 +75615,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|final fantasy xii": {
-      "fetchedAt": "2026-12-03T20:23:32.010Z",
+      "fetchedAt": "2026-12-08T16:24:18.910Z",
       "query": "Final Fantasy XII",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-08T13:48:51.739Z",
+      "catalogAgeMinutesAtSeed": 155.45,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "5060121824959",
@@ -75630,25 +75636,28 @@
           "Disponível online"
         ],
         "stores": [
-          "Avenida Sao Joao Da Madeira",
-          "Forum Madeira",
-          "Loures Shopping",
-          "Forum Castelo Branco",
-          "Braga Parque",
+          "Alegro Sintra",
+          "Almada Forum",
           "Aqua Portimao Shopping Centre",
-          "Telheiras",
+          "Avenida Sao Joao Da Madeira",
+          "Barreiro B Planet",
+          "Braga Avenida Central",
+          "Braga Parque",
           "Centro Vasco Da Gama",
+          "Coimbra",
+          "Estacao Viana",
+          "Forum Castelo Branco",
+          "Forum Madeira",
+          "La Vie Funchal",
+          "Lisboa Chiado",
+          "Loures Shopping",
           "Oeiras Parque",
           "Parque Nascente",
-          "Barreiro B Planet",
+          "Porto Santa Catarina",
           "Rio Sul Shopping",
-          "La Vie Funchal",
-          "Almada Forum",
-          "Alegro Sintra",
-          "Estacao Viana",
-          "Coimbra",
-          "Braga Avenida Central",
-          "Porto Santa Catarina"
+          "Telheiras",
+          "Ubbo",
+          "Vila Nova de Gaia Republica"
         ],
         "score": 145,
         "titleScore": 1,
@@ -75701,216 +75710,36 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5021290083905",
-          "boxName": "Final Fantasy XII The Zodiac Age",
-          "categoryName": "Switch Jogos",
-          "sellPrice": 35,
-          "cashPrice": 16,
-          "exchangePrice": 21,
+          "boxId": "711719359029",
+          "boxName": "Final Fantasy X",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Centro Vasco Da Gama",
-            "Lisboa Chiado",
-            "Lisboa Almirante"
-          ],
-          "score": 90,
-          "titleScore": 0.75,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [
-            "xii"
-          ],
-          "resultNumbering": [
-            "xii"
-          ],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5021290083905"
-        },
-        {
-          "boxId": "5060121822375",
-          "boxName": "Final Fantasy XII - Revenant Wings",
-          "categoryName": "DS Jogos",
-          "sellPrice": 30,
-          "cashPrice": 10,
-          "exchangePrice": 14,
-          "availability": [],
-          "stores": [],
-          "score": 90,
-          "titleScore": 0.75,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [
-            "xii"
-          ],
-          "resultNumbering": [
-            "xii"
-          ],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5060121822375"
-        },
-        {
-          "boxId": "5021290074309",
-          "boxName": "Final Fantasy XII HD: The Zodiac Age",
-          "categoryName": "Playstation4 Jogos",
-          "sellPrice": 15,
-          "cashPrice": 7,
-          "exchangePrice": 9,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Leiria Shopping",
-            "Centro Vasco Da Gama",
-            "Torres Vedras Arena Shopping",
-            "Braga Parque",
-            "Forum Castelo Branco",
-            "Forum Viseu",
-            "Forum Montijo",
-            "Braga Avenida Central"
-          ],
-          "score": 81.7,
-          "titleScore": 0.667,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [
-            "xii"
-          ],
-          "resultNumbering": [
-            "xii"
-          ],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5021290074309"
-        },
-        {
-          "boxId": "5021290057289",
-          "boxName": "Lightning Returns: Final Fantasy XIII",
-          "categoryName": "Playstation3 Jogos",
-          "sellPrice": 35,
-          "cashPrice": 15,
-          "exchangePrice": 20,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Leiria Shopping",
+            "Alegro Sintra",
             "Aqua Portimao Shopping Centre",
+            "Aveiro",
+            "Avenida Sao Joao Da Madeira",
+            "Braga Parque",
+            "Forum Algarve",
+            "Forum Coimbra",
+            "Forum Montijo",
+            "Glicínias Plaza",
+            "Leiria Shopping",
+            "Lisboa Chiado",
             "Loures Shopping",
-            "Barreiro B Planet",
-            "Lisboa Almirante"
+            "Madeira Shopping",
+            "Oeiras Parque",
+            "Rio Sul Shopping"
           ],
-          "score": 25,
-          "titleScore": 0.5,
-          "platformMatch": false,
+          "score": 85,
+          "titleScore": 0.8,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -75926,7 +75755,7 @@
             "xii"
           ],
           "resultNumbering": [
-            "xiii"
+            "x"
           ],
           "variantSignals": {
             "version": 1,
@@ -75954,7 +75783,212 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5021290057289"
+          "url": "https://pt.webuy.com/product-detail?id=711719359029"
+        },
+        {
+          "boxId": "5030944104330",
+          "boxName": "FIFA 12",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 15,
+          "cashPrice": 3,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Avenida Sao Joao Da Madeira",
+            "Barreiro B Planet",
+            "Braga Avenida Central",
+            "Forum Madeira",
+            "Forum Montijo",
+            "Forum Viseu",
+            "La Vie Funchal",
+            "Leiria Shopping",
+            "Madeira Shopping",
+            "Oeiras Parque",
+            "Serra Shopping",
+            "Torres Vedras Arena Shopping",
+            "Ubbo",
+            "Vila Nova de Gaia Republica",
+            "Vila Real Nosso"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "xii"
+          ],
+          "resultNumbering": [
+            "12"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030944104330"
+        },
+        {
+          "boxId": "5017783014419",
+          "boxName": "Mashed (12)",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 4,
+          "cashPrice": 0.6,
+          "exchangePrice": 1.2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Forum Castelo Branco",
+            "Forum Madeira",
+            "La Vie Funchal",
+            "Ubbo"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "xii"
+          ],
+          "resultNumbering": [
+            "12"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5017783014419"
+        },
+        {
+          "boxId": "8023171002583",
+          "boxName": "XII Stag",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 18,
+          "cashPrice": 4,
+          "exchangePrice": 6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Leiria Shopping"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "xii"
+          ],
+          "resultNumbering": [
+            "xii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=8023171002583"
         }
       ],
       "error": null,
@@ -97347,8 +97381,8 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|la somme de toutes les peurs": {
-      "fetchedAt": "2026-12-04T15:24:19.337Z",
-      "query": "La Somme de Toutes les Peurs",
+      "fetchedAt": "2026-12-08T16:24:22.417Z",
+      "query": "La Somme de toutes les peurs",
       "platform": "PS2",
       "confidence": "none",
       "match": null,
@@ -97366,6 +97400,7 @@
             "Disponível online"
           ],
           "stores": [
+            "Parque Nascente",
             "Madeira Shopping"
           ],
           "score": 55,
@@ -97466,59 +97501,6 @@
           "url": "https://pt.webuy.com/product-detail?id=8712823041710"
         },
         {
-          "boxId": "8436022329942",
-          "boxName": "Fuerza De La Venganza, La (1986)",
-          "categoryName": "Blu-Ray Filmes",
-          "sellPrice": 5,
-          "cashPrice": 1.2,
-          "exchangePrice": 1.9,
-          "availability": [],
-          "stores": [],
-          "score": 22.2,
-          "titleScore": 0.222,
-          "platformMatch": false,
-          "productKind": null,
-          "productKindMatch": false,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=8436022329942"
-        },
-        {
           "boxId": "5060528035705",
           "boxName": "PJ Masks: Heroes De La Night",
           "categoryName": "Switch Jogos",
@@ -97580,6 +97562,69 @@
             "hardwareModel": null
           },
           "url": "https://pt.webuy.com/product-detail?id=5060528035705"
+        },
+        {
+          "boxId": "5060528035644",
+          "boxName": "PJ Masks: Heroes De La Night",
+          "categoryName": "Playstation4 Jogos",
+          "sellPrice": 22,
+          "cashPrice": 9,
+          "exchangePrice": 12,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Parque Nascente",
+            "Leiria Shopping",
+            "Centro Vasco Da Gama",
+            "Aqua Portimao Shopping Centre",
+            "Forum Castelo Branco",
+            "Estacao Viana"
+          ],
+          "score": 20,
+          "titleScore": 0.2,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5060528035644"
         }
       ],
       "error": null,
@@ -105463,9 +105508,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|wrc world rally championship": {
-      "fetchedAt": "2026-12-04T19:24:44.489Z",
+      "fetchedAt": "2026-12-08T16:24:18.910Z",
       "query": "WRC World Rally Championship",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-08T13:48:51.739Z",
+      "catalogAgeMinutesAtSeed": 155.45,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "711719280927",
@@ -105479,17 +105529,16 @@
           "Disponível online"
         ],
         "stores": [
-          "Leiria Shopping",
-          "Porto Santa Catarina",
-          "Coimbra",
-          "LA Vie Guarda",
-          "Almada Forum",
-          "Barreiro B Planet",
-          "Forum Castelo Branco",
           "Aqua Portimao Shopping Centre",
+          "Barreiro B Planet",
+          "Coimbra",
+          "Forum Castelo Branco",
           "Forum Coimbra",
-          "Forum Algarve",
-          "Oeiras Parque"
+          "LA Vie Guarda",
+          "Leiria Shopping",
+          "Oeiras Parque",
+          "Porto Santa Catarina",
+          "Torres Vedras Arena Shopping"
         ],
         "score": 145,
         "titleScore": 1,
@@ -105538,225 +105587,24 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "8033102492260",
-          "boxName": "WRC - FIA World Rally Championship",
-          "categoryName": "Playstation3 Jogos",
-          "sellPrice": 5,
-          "cashPrice": 1.7,
-          "exchangePrice": 2,
+          "boxId": "5021290020924",
+          "boxName": "Rally Championship",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Vila Real Nosso",
-            "Vila Nova de Gaia Republica",
-            "Estacao Viana",
-            "Olhao Algarve Outlet",
-            "Guimaraes Shopping",
-            "Almada Forum",
-            "Ubbo",
-            "La Vie Funchal",
-            "Barreiro B Planet",
-            "Rio Sul Shopping",
-            "Forum Madeira",
-            "Loures Shopping",
-            "Madeira Shopping",
-            "Maia Shopping",
-            "Braga Parque",
-            "Aqua Portimao Shopping Centre",
-            "Glicínias Plaza",
-            "Telheiras",
-            "Centro Vasco Da Gama",
-            "Leiria Shopping"
-          ],
-          "score": 88.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=8033102492260"
-        },
-        {
-          "boxId": "8033102492307",
-          "boxName": "WRC - FIA World Rally Championship",
-          "categoryName": "Xbox 360 Jogos",
-          "sellPrice": 12,
-          "cashPrice": 5,
-          "exchangePrice": 6,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Oeiras Parque",
-            "Forum Montijo",
-            "Coimbra",
-            "Vila Nova de Gaia Republica"
-          ],
-          "score": 88.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=8033102492307"
-        },
-        {
-          "boxId": "5603625274501",
-          "boxName": "WRC - FIA World Rally Championship",
-          "categoryName": "PC Jogos",
-          "sellPrice": 0.75,
-          "cashPrice": 0.01,
-          "exchangePrice": 0.01,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Vila Nova de Gaia Republica"
-          ],
-          "score": 88.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5603625274501"
-        },
-        {
-          "boxId": "711719682851",
-          "boxName": "WRC - FIA World Rally Championship",
-          "categoryName": "PSP Jogos",
-          "sellPrice": 5,
-          "cashPrice": 1.2,
-          "exchangePrice": 1.9,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Loures Shopping",
-            "Oeiras Parque",
-            "Rio Sul Shopping",
-            "Guimaraes Shopping",
             "Alegro Sintra",
-            "Estacao Viana",
-            "Lisboa Almirante",
-            "Porto Santa Catarina"
+            "Forum Montijo",
+            "Torres Vedras Arena Shopping"
           ],
-          "score": 88.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
+          "score": 111.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -105796,7 +105644,186 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=711719682851"
+          "url": "https://pt.webuy.com/product-detail?id=5021290020924"
+        },
+        {
+          "boxId": "5060015535237",
+          "boxName": "PDC World Championship Darts",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 1,
+          "cashPrice": 0.01,
+          "exchangePrice": 0.1,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Aqua Portimao Shopping Centre",
+            "Barreiro B Planet",
+            "LA Vie Guarda",
+            "Madeira Shopping",
+            "Maia Shopping"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5060015535237"
+        },
+        {
+          "boxId": "3455192335817",
+          "boxName": "WCR: World Championship Rugby",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 4,
+          "cashPrice": 0.6,
+          "exchangePrice": 1.2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Ubbo"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3455192335817"
+        },
+        {
+          "boxId": "5030917059513",
+          "boxName": "World Championship Off Road Racing",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Vila Real Nosso"
+          ],
+          "score": 74.4,
+          "titleScore": 0.444,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917059513"
         }
       ],
       "error": null,
@@ -188283,9 +188310,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|final fantasy x": {
-      "fetchedAt": "2026-12-06T22:23:31.660Z",
+      "fetchedAt": "2026-12-08T16:24:18.910Z",
       "query": "Final Fantasy X",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-08T13:48:51.739Z",
+      "catalogAgeMinutesAtSeed": 155.45,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "711719359029",
@@ -188299,22 +188331,21 @@
           "Disponível online"
         ],
         "stores": [
-          "Braga Parque",
-          "Aveiro",
           "Alegro Sintra",
-          "Forum Montijo",
-          "Lisboa Chiado",
-          "Rio Sul Shopping",
+          "Aqua Portimao Shopping Centre",
+          "Aveiro",
           "Avenida Sao Joao Da Madeira",
+          "Braga Parque",
+          "Forum Algarve",
+          "Forum Coimbra",
+          "Forum Montijo",
+          "Glicínias Plaza",
+          "Leiria Shopping",
+          "Lisboa Chiado",
           "Loures Shopping",
           "Madeira Shopping",
-          "Aqua Portimao Shopping Centre",
-          "Glicínias Plaza",
-          "Forum Coimbra",
-          "Forum Algarve",
-          "Barra Shopping",
-          "Leiria Shopping",
-          "Oeiras Parque"
+          "Oeiras Parque",
+          "Rio Sul Shopping"
         ],
         "score": 145,
         "titleScore": 1,
@@ -188367,72 +188398,6 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5021290057746",
-          "boxName": "Final Fantasy X Only",
-          "categoryName": "PS Vita Jogos",
-          "sellPrice": 20,
-          "cashPrice": 7,
-          "exchangePrice": 9,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Oeiras Parque",
-            "Leiria Shopping",
-            "Barra Shopping",
-            "Centro Vasco Da Gama",
-            "Braga Parque"
-          ],
-          "score": 95,
-          "titleScore": 0.8,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [
-            "x"
-          ],
-          "resultNumbering": [
-            "x"
-          ],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5021290057746"
-        },
-        {
           "boxId": "5030930037017",
           "boxName": "Final Fantasy X-2",
           "categoryName": "Playstation2 Jogos",
@@ -188444,18 +188409,16 @@
             "Disponível online"
           ],
           "stores": [
-            "Lisboa Almirante",
+            "Braga Parque",
             "Centro Vasco Da Gama",
-            "Oeiras Parque",
             "Coimbra",
             "Forum Algarve",
-            "Braga Parque",
-            "Maia Shopping",
-            "Madeira Shopping",
-            "Loures Shopping",
-            "Lisboa Chiado",
             "Forum Viseu",
-            "LA Vie Guarda"
+            "LA Vie Guarda",
+            "Lisboa Almirante",
+            "Lisboa Chiado",
+            "Loures Shopping",
+            "Maia Shopping"
           ],
           "score": 85,
           "titleScore": 0.8,
@@ -188518,27 +188481,27 @@
             "Disponível online"
           ],
           "stores": [
-            "Avenida Sao Joao Da Madeira",
-            "Porto Santa Catarina",
             "Alegro Sintra",
             "Almada Forum",
-            "Ubbo",
+            "Aqua Portimao Shopping Centre",
+            "Avenida Sao Joao Da Madeira",
+            "Barreiro B Planet",
+            "Braga Avenida Central",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Estacao Viana",
+            "Forum Castelo Branco",
+            "Forum Madeira",
             "La Vie Funchal",
             "Lisboa Chiado",
-            "Barreiro B Planet",
-            "Rio Sul Shopping",
-            "Parque Nascente",
-            "Forum Madeira",
             "Loures Shopping",
-            "Forum Castelo Branco",
-            "Braga Parque",
-            "Aqua Portimao Shopping Centre",
-            "Telheiras",
-            "Centro Vasco Da Gama",
             "Oeiras Parque",
-            "Estacao Viana",
-            "Braga Avenida Central",
-            "Coimbra",
+            "Parque Nascente",
+            "Porto Santa Catarina",
+            "Rio Sul Shopping",
+            "Telheiras",
+            "Ubbo",
             "Vila Nova de Gaia Republica"
           ],
           "score": 85,
@@ -188590,19 +188553,27 @@
           "url": "https://pt.webuy.com/product-detail?id=5060121824959"
         },
         {
-          "boxId": "5602193413152",
-          "boxName": "Final Fantasy XV: Kingsglaive (2016)",
-          "categoryName": "Blu-Ray Filmes",
-          "sellPrice": 8,
-          "cashPrice": 3,
-          "exchangePrice": 4,
-          "availability": [],
-          "stores": [],
-          "score": 72.1,
+          "boxId": "5603625187825",
+          "boxName": "Final Fantasy VII (7): Dirge Of Cerberus",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 35,
+          "cashPrice": 8,
+          "exchangePrice": 13,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Algarve",
+            "Forum Viseu"
+          ],
+          "score": 47.1,
           "titleScore": 0.571,
-          "platformMatch": false,
-          "productKind": null,
-          "productKindMatch": false,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
           "hardwareModelMatch": true,
           "mediumIdentityCoherent": true,
           "editionExact": true,
@@ -188611,8 +188582,75 @@
           "unexpectedEditionTerms": [],
           "cameraVariantExact": true,
           "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
+          "numberingExact": false,
+          "wantedNumbering": [
+            "x"
+          ],
+          "resultNumbering": [
+            "vii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5603625187825"
+        },
+        {
+          "boxId": "8430613000890",
+          "boxName": "Final Armada",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama",
+            "Forum Montijo",
+            "Guimaraes Shopping",
+            "Leiria Shopping"
+          ],
+          "score": 40,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "x"
+          ],
           "resultNumbering": [],
           "variantSignals": {
             "version": 1,
@@ -188640,7 +188678,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5602193413152"
+          "url": "https://pt.webuy.com/product-detail?id=8430613000890"
         }
       ],
       "error": null,
@@ -190541,17 +190579,168 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|tom clancy s splinter cell": {
-      "fetchedAt": "2026-12-06T22:23:41.502Z",
+      "fetchedAt": "2026-12-08T16:24:18.910Z",
       "query": "Tom Clancy's Splinter Cell",
       "platform": "PS2",
-      "confidence": "none",
-      "match": null,
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-08T13:48:51.739Z",
+      "catalogAgeMinutesAtSeed": 155.45,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "medium",
+      "match": {
+        "boxId": "3307210126306",
+        "boxName": "Splinter Cell",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 4,
+        "cashPrice": 0.6,
+        "exchangePrice": 1.2,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Alegro Sintra",
+          "Avenida Sao Joao Da Madeira",
+          "Braga Avenida Central",
+          "Braga Parque",
+          "Centro Vasco Da Gama",
+          "Forum Algarve",
+          "Forum Castelo Branco",
+          "Forum Coimbra",
+          "Guimaraes Shopping",
+          "Maia Shopping",
+          "Oeiras Parque",
+          "Olhao Algarve Outlet",
+          "Rio Sul Shopping",
+          "Serra Shopping",
+          "Ubbo",
+          "Vila Nova de Gaia Republica",
+          "Vila Real Nosso"
+        ],
+        "score": 111.7,
+        "titleScore": 0.667,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=3307210126306"
+      },
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "3307210126290",
-          "boxName": "Tom Clancy's Splinter Cell",
-          "categoryName": "Xbox Jogos",
+          "boxId": "3307210175243",
+          "boxName": "Splinter Cell - Chaos Theory",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 6,
+          "cashPrice": 1.4,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aqua Portimao Shopping Centre",
+            "Avenida Sao Joao Da Madeira",
+            "Centro Vasco Da Gama",
+            "Estacao Viana",
+            "Forum Algarve",
+            "Forum Castelo Branco",
+            "Forum Madeira",
+            "La Vie Funchal",
+            "Leiria Shopping",
+            "Lisboa Almirante",
+            "Madeira Shopping",
+            "Oeiras Parque",
+            "Rio Sul Shopping",
+            "Telheiras",
+            "Vila Nova de Gaia Republica",
+            "Vila Real Nosso"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210175243"
+        },
+        {
+          "boxId": "3307210220240",
+          "boxName": "Splinter Cell Double Agent",
+          "categoryName": "Playstation2 Jogos",
           "sellPrice": 5,
           "cashPrice": 1.2,
           "exchangePrice": 1.9,
@@ -190560,145 +190749,15 @@
             "Disponível online"
           ],
           "stores": [
-            "Forum Castelo Branco",
-            "Loures Shopping",
-            "Forum Madeira"
-          ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=3307210126290"
-        },
-        {
-          "boxId": "3307215621790",
-          "boxName": "Tom Clancy's Splinter Cell Essentials",
-          "categoryName": "PSP Jogos",
-          "sellPrice": 2,
-          "cashPrice": 0.3,
-          "exchangePrice": 0.6,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Forum Viseu",
-            "Oeiras Parque",
-            "Leiria Shopping",
-            "Forum Algarve",
-            "Telheiras",
-            "Maia Shopping",
-            "Barreiro B Planet",
-            "Guimaraes Shopping",
-            "Porto Santa Catarina"
-          ],
-          "score": 103.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": false,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [
-            "essentials"
-          ],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": true,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [
-                "essentials"
-              ],
-              "premium": [],
-              "isStandard": false
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=3307215621790"
-        },
-        {
-          "boxId": "3307219904943",
-          "boxName": "Tom Clancy's Splinter Cell - Trilogy",
-          "categoryName": "Playstation3 Jogos",
-          "sellPrice": 28,
-          "cashPrice": 9,
-          "exchangePrice": 13,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
+            "Avenida Sao Joao Da Madeira",
             "Glicínias Plaza",
-            "Vila Nova de Gaia Republica",
-            "Ubbo",
-            "Maia Shopping",
-            "Oeiras Parque"
+            "Guimaraes Shopping",
+            "Oeiras Parque",
+            "Ubbo"
           ],
-          "score": 103.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -190738,20 +190797,38 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=3307219904943"
+          "url": "https://pt.webuy.com/product-detail?id=3307210220240"
         },
         {
-          "boxId": "3307215690130",
-          "boxName": "Tom Clancy's Splinter Cell: Blacklist (The 5th Freedom Edition) (P)",
-          "categoryName": "PC Jogos",
-          "sellPrice": 20,
-          "cashPrice": 4,
-          "exchangePrice": 7,
-          "availability": [],
-          "stores": [],
-          "score": 87.7,
-          "titleScore": 0.727,
-          "platformMatch": false,
+          "boxId": "3307210163097",
+          "boxName": "Splinter Cell - Pandora Tomorrow",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Aqua Portimao Shopping Centre",
+            "Barra Shopping",
+            "Braga Parque",
+            "Coimbra",
+            "Forum Algarve",
+            "Glicínias Plaza",
+            "Leiria Shopping",
+            "Loures Shopping",
+            "Oeiras Parque",
+            "Olhao Algarve Outlet",
+            "Rio Sul Shopping",
+            "Torres Vedras Arena Shopping",
+            "Ubbo"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -190791,7 +190868,71 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=3307215690130"
+          "url": "https://pt.webuy.com/product-detail?id=3307210163097"
+        },
+        {
+          "boxId": "3307210124470",
+          "boxName": "Tom Clancy's Ghost Recon",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 4,
+          "cashPrice": 0.6,
+          "exchangePrice": 1.2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Braga Avenida Central",
+            "Estacao Viana",
+            "Forum Castelo Branco",
+            "Lisboa Chiado",
+            "Loures Shopping",
+            "Oeiras Parque",
+            "Telheiras"
+          ],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210124470"
         }
       ],
       "error": null,
@@ -219649,9 +219790,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|conflict desert storm ii": {
-      "fetchedAt": "2026-12-08T02:32:42.046Z",
+      "fetchedAt": "2026-12-08T16:24:18.910Z",
       "query": "Conflict: Desert Storm II",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-08T13:48:51.739Z",
+      "catalogAgeMinutesAtSeed": 155.45,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "medium",
       "match": {
         "boxId": "5021290023246",
@@ -219665,12 +219811,12 @@
           "Disponível online"
         ],
         "stores": [
-          "Olhao Algarve Outlet",
           "Alegro Sintra",
-          "Forum Montijo",
-          "Forum Viseu",
           "Barreiro B Planet",
           "Forum Algarve",
+          "Forum Montijo",
+          "Forum Viseu",
+          "Olhao Algarve Outlet",
           "Ubbo"
         ],
         "score": 130,
@@ -219724,84 +219870,33 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5050740020986",
-          "boxName": "Conflict Desert Storm II",
-          "categoryName": "PC Jogos",
-          "sellPrice": 0.5,
-          "cashPrice": 0.01,
-          "exchangePrice": 0.01,
+          "boxId": "5021290022492",
+          "boxName": "Conflict Desert Storm",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3.5,
+          "cashPrice": 0.5,
+          "exchangePrice": 1,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Alegro Sintra"
-          ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [
-            "ii"
-          ],
-          "resultNumbering": [
-            "ii"
-          ],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5050740020986"
-        },
-        {
-          "boxId": "5021290023338",
-          "boxName": "Conflict: Desert Storm 2",
-          "categoryName": "Xbox Jogos",
-          "sellPrice": 3,
-          "cashPrice": 0.4,
-          "exchangePrice": 0.9,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
+            "Aqua Portimao Shopping Centre",
+            "Barreiro B Planet",
+            "Braga Avenida Central",
+            "Braga Parque",
+            "Forum Algarve",
+            "Forum Viseu",
+            "Lisboa Chiado",
+            "Madeira Shopping",
+            "Olhao Algarve Outlet",
+            "Porto Alameda",
+            "Ubbo",
             "Vila Nova de Gaia Republica"
           ],
-          "score": 100,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 90.7,
+          "titleScore": 0.857,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -219812,13 +219907,11 @@
           "unexpectedEditionTerms": [],
           "cameraVariantExact": true,
           "cameraVariantReason": null,
-          "numberingExact": true,
+          "numberingExact": false,
           "wantedNumbering": [
             "ii"
           ],
-          "resultNumbering": [
-            "2"
-          ],
+          "resultNumbering": [],
           "variantSignals": {
             "version": 1,
             "edition": {
@@ -219845,20 +219938,27 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5021290023338"
+          "url": "https://pt.webuy.com/product-detail?id=5021290022492"
         },
         {
-          "boxId": "5021290022027",
-          "boxName": "Conflict Desert Storm 2",
-          "categoryName": "GameCube Jogos",
-          "sellPrice": 5,
-          "cashPrice": 1.2,
-          "exchangePrice": 1.9,
-          "availability": [],
-          "stores": [],
-          "score": 100,
-          "titleScore": 1,
-          "platformMatch": false,
+          "boxId": "5021290020733",
+          "boxName": "Aqua Aqua 2",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama",
+            "Glicínias Plaza",
+            "Guimaraes Shopping"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -219902,20 +220002,87 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5021290022027"
+          "url": "https://pt.webuy.com/product-detail?id=5021290020733"
         },
         {
-          "boxId": "5021290021952",
-          "boxName": "Conflict Desert Storm 2",
-          "categoryName": "Xbox Jogos",
-          "sellPrice": 2,
-          "cashPrice": 0.3,
-          "exchangePrice": 0.6,
-          "availability": [],
-          "stores": [],
-          "score": 100,
-          "titleScore": 1,
-          "platformMatch": false,
+          "boxId": "5030917017711",
+          "boxName": "Blade II",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 32,
+          "cashPrice": 7,
+          "exchangePrice": 12,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Montijo"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030917017711"
+        },
+        {
+          "boxId": "5017783022742",
+          "boxName": "Flatout 2",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -219959,7 +220126,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5021290021952"
+          "url": "https://pt.webuy.com/product-detail?id=5017783022742"
         }
       ],
       "error": null,
@@ -235777,7 +235944,303 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|alexandra ledermann le defi des champions": {
+      "fetchedAt": "2026-12-08T16:24:21.998Z",
+      "query": "Alexandra Ledermann: Le Défi des Champions",
+      "platform": "PS2",
+      "confidence": "low",
+      "match": {
+        "boxId": "3307210264206",
+        "boxName": "Alexandra Ledermann - Le Haras De La Vallee",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 5,
+        "cashPrice": 1.2,
+        "exchangePrice": 1.9,
+        "availability": [],
+        "stores": [],
+        "score": 80,
+        "titleScore": 0.5,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=3307210264206"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "711719126140",
+          "boxName": "Buzz Le Plus Malin Des Francais",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 2,
+          "cashPrice": 0.3,
+          "exchangePrice": 0.6,
+          "availability": [],
+          "stores": [],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719126140"
+        },
+        {
+          "boxId": "5036675004024",
+          "boxName": "Boxing Champions",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Parque Nascente",
+            "Leiria Shopping",
+            "Serra Shopping",
+            "Loures Shopping",
+            "Avenida Sao Joao Da Madeira",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5036675004024"
+        },
+        {
+          "boxId": "3307217931385",
+          "boxName": "Alexandra Ledermann: Le Haras de la Vallee",
+          "categoryName": "PSP Jogos",
+          "sellPrice": 22,
+          "cashPrice": 9,
+          "exchangePrice": 12,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Braga Parque",
+            "Avenida Sao Joao Da Madeira",
+            "Guimaraes Shopping",
+            "Porto Alameda",
+            "Vila Real Nosso",
+            "Porto Santa Catarina"
+          ],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307217931385"
+        },
+        {
+          "boxId": "3307210449849",
+          "boxName": "Alexandra Ledermann La Colline Aux Chevaux Sauvages",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 5,
+          "cashPrice": 1.7,
+          "exchangePrice": 2,
+          "availability": [],
+          "stores": [],
+          "score": 30.8,
+          "titleScore": 0.308,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3307210449849"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "f1f15edd-d7ff-4513-883e-eac598d22323"
+  "generationId": "adf03b8f-b64f-4353-a231-6b1d9e675492"
 }
