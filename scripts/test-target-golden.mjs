@@ -11,7 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { classify } from './triage.mjs';
 import { preDetailRejectReason, reviewPriority } from './vinted-review-queue.mjs';
-import { correctVintedCandidatePlatformFromTitle, resolveVintedPlatformEvidence } from './vinted-platform-evidence.mjs';
+import { correctVintedCandidatePlatformFromTitle, correctVintedTriagePlatform, resolveVintedPlatformEvidence, vintedPlatformDef } from './vinted-platform-evidence.mjs';
 import { inferFreshPlatform } from './fresh-listings.mjs';
 import { dealScore, dealType, inferPlatform, looksLikeConsoleTitle, productTargetPriority, queryIdentityEvidence, shouldReject } from './search-olx.mjs';
 import { identifyOlxTarget, qualityRejectReason, refineOlxItem } from './olx-quality-filter.mjs';
@@ -47,6 +47,13 @@ function triageView(candidate) {
   };
 }
 
+// Forced corrections reach every category's relabel branch, Nintendo and non-Nintendo.
+function forcedCorrection(triage, platform) {
+  if (!triage) return null;
+  const corrected = attempt(() => correctVintedTriagePlatform(structuredClone(triage), vintedPlatformDef(platform), { source: 'golden' }));
+  return corrected && !corrected.error ? [corrected.category ?? null, corrected.label ?? null] : corrected;
+}
+
 function vintedResult(item, index) {
   const candidate = attempt(() => classify(item, index));
   const valid = candidate && !candidate.error ? candidate : null;
@@ -56,6 +63,10 @@ function vintedResult(item, index) {
     preDetailReject: valid ? attempt(() => preDetailRejectReason(valid)) : null,
     reviewPriority: valid ? attempt(() => reviewPriority(valid)) : null,
     correctedPlatform: corrected && !corrected.error ? corrected?.triage?.platform ?? null : corrected,
+    corrected: corrected && !corrected.error && corrected.triage
+      ? { category: corrected.triage.category ?? null, label: corrected.triage.label ?? null }
+      : null,
+    forcedCorrection: valid ? [forcedCorrection(valid.triage, 'GBA'), forcedCorrection(valid.triage, 'Mega Drive')] : null,
     platformEvidence: (() => {
       const evidence = attempt(() => resolveVintedPlatformEvidence(item.title));
       if (!evidence || evidence.error) return evidence;
@@ -99,13 +110,16 @@ function olxResult(item, index) {
     refined: refined && !refined.error
       ? { verdict: refined.verdict ?? null, dealType: refined.dealType ?? null, dealScore: refined.dealScore ?? null, rejectReasons: refined.rejectReasons ?? [] }
       : refined,
+    freshPlatform: attempt(() => inferFreshPlatform(item.title, safePlatform)),
     vintedTriage: triageView((() => { const c = attempt(() => classify(vintedStyle, index)); return c && !c.error ? c : null; })())
   };
 }
 
 const listings = JSON.parse(await fs.readFile(LISTINGS, 'utf8'));
 // Hand-written cases for rules the real sample never reaches; kept apart so a fixture rebuild keeps them.
-listings.olx.push(...JSON.parse(await fs.readFile(SYNTHETIC, 'utf8')).olx);
+const synthetic = JSON.parse(await fs.readFile(SYNTHETIC, 'utf8'));
+listings.olx.push(...synthetic.olx);
+listings.vinted.push(...(synthetic.vinted ?? []));
 const actual = {
   vinted: Object.fromEntries(listings.vinted.map((item, index) => [item.id, vintedResult(item, index)])),
   olx: Object.fromEntries(listings.olx.map((item, index) => [item.id, olxResult(item, index)]))
@@ -140,6 +154,12 @@ for (const reason of [
 assert.ok(olxResults.some((r) => Array.isArray(r.reject) && r.reject.includes('Magic listing is not clearly bulk/collection')), 'golden fixture must cover the OLX Magic bulk reject');
 for (const target of ['Magic Bulk', 'Zelda NES', 'GameCube']) {
   assert.ok(olxResults.some((r) => r.strategicDiscovery?.target === target), `golden fixture must cover OLX strategic discovery for ${target}`);
+}
+
+const vintedResults = Object.values(actual.vinted);
+assert.ok(vintedResults.some((r) => r.preDetailReject === 'Title explicitly negates Zelda'), 'golden fixture must cover the Vinted Zelda negation reject');
+for (const category of ['zelda-gba', 'bundle', 'console-lead', 'magic-bulk']) {
+  assert.ok(vintedResults.some((r) => r.forcedCorrection?.[0]?.[0] === category), `golden fixture must cover the platform correction of ${category}`);
 }
 
 // One listing per line keeps the file small and makes PR diffs show exactly which listing changed.
