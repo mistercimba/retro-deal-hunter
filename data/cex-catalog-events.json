@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-08T09:48:55.867Z",
-    "catalogGeneratedAt": "2026-12-08T09:48:54.064Z",
+    "generatedAt": "2026-12-08T13:48:53.171Z",
+    "catalogGeneratedAt": "2026-12-08T13:48:51.739Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5249,
+    "currentOnlineCount": 5252,
     "trackedProductCount": 16535,
-    "eventCount": 1,
+    "eventCount": 21,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 1,
+      "RESTOCK": 12,
+      "OUT_OF_STOCK": 9,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,14 +23,214 @@
   "dealAlerts": [],
   "events": [
     {
+      "type": "RESTOCK",
+      "key": "DS|5060102952022",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5060102952022",
+      "boxName": "Angel Cat Sugar",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060102952022"
+    },
+    {
       "type": "OUT_OF_STOCK",
+      "key": "DS|5060125482520",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5060125482520",
+      "boxName": "Shaun: The Sheep",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125482520"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "GameCube|3546430106099",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "3546430106099",
+      "boxName": "Sonic Mega Collection",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430106099"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G1644AB",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1644AB",
+      "boxName": "MediEvil, Platinum Ed., + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1644AB"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G427AB",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G427AB",
+      "boxName": "Silent Hill, Platinum Ed., + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G427AB"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|3760049399042",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "3760049399042",
+      "boxName": "Garfield",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3760049399042"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|4005209095716",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "4005209095716",
+      "boxName": "Juiced 2: Hot Import Nights",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209095716"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5026555302364",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5026555302364",
+      "boxName": "Red Dead Revolver",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555302364"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030917029257",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030917029257",
+      "boxName": "X-Men Legends II (2): Rise Of Apocalypse",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917029257"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030917061097",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030917061097",
+      "boxName": "Marvel Ultimate Alliance 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917061097"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030944029435",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030944029435",
+      "boxName": "Need For Speed: Hot Pursuit 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944029435"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5060125480434",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5060125480434",
+      "boxName": "Zombie Virus",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125480434"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "SNES|023582087016AB",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "SNES",
+      "boxId": "023582087016AB",
+      "boxName": "Spiderman X-Men, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=023582087016AB"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "SNES|083717150107AB",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "SNES",
+      "boxId": "083717150107AB",
+      "boxName": "Prince Of Persia, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=083717150107AB"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5021290094475",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5021290094475",
+      "boxName": "Nier Automata: The End of YoRHa Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5021290094475"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5030944125519",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5030944125519",
+      "boxName": "EA Sports FC 27",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944125519"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5056208818812",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5056208818812",
+      "boxName": "Dredge (Sem DLC)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5056208818812"
+    },
+    {
+      "type": "RESTOCK",
       "key": "Switch|5056635605481",
-      "at": "2026-12-08T09:48:55.867Z",
+      "at": "2026-12-08T13:48:53.171Z",
       "freshnessState": "live-confirmed",
       "platform": "Switch",
       "boxId": "5056635605481",
       "boxName": "Star Wars Heritage Pack (Sem DLC)",
       "cexUrl": "https://pt.webuy.com/product-detail?id=5056635605481"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5060201659532",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5060201659532",
+      "boxName": "Kotodama: The Seven Mysteries of Fujisawa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060201659532"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|3307210323477",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "3307210323477",
+      "boxName": "Totally Spies: Totally Party",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210323477"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|4005209100663",
+      "at": "2026-12-08T13:48:53.171Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "4005209100663",
+      "boxName": "Bratz - The Movie",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209100663"
     }
   ]
 }
