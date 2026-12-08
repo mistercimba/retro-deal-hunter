@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T08:25:11.535Z",
+    "generatedAt": "2026-12-08T11:24:33.727Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 260,
+    "feedbackSuppressedCount": 254,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 146,
-      "terminal-card:standalone-accessory": 107,
+      "terminal-card:unsupported-platform": 144,
+      "terminal-card:standalone-accessory": 103,
       "terminal-card:wanted-only": 4,
       "terminal-card:per-item-catalogue": 3
     },
-    "directLinksFound": 1500,
+    "directLinksFound": 1490,
     "candidates": 3,
-    "eligible": 83,
+    "eligible": 103,
     "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18864,
-    "reviewQueueRemaining": 18864,
+    "detailDeferred": 18815,
+    "reviewQueueRemaining": 18815,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -108,7 +108,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 76,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -141,7 +141,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 85,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -173,8 +173,8 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 38,
-          "seenStreak": 1,
+          "uniqueIds": 36,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -251,7 +251,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -261,7 +261,7 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 50,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -273,7 +273,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 6,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -283,7 +283,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 88,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -294,7 +294,7 @@
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 88,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -317,7 +317,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -349,7 +349,7 @@
           "query": "game boy consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -361,7 +361,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -372,7 +372,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 2,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -383,7 +383,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 7,
+          "seenStreak": 8,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -394,7 +394,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -404,8 +404,8 @@
           "query": "nintendo 3ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,44 +469,44 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 90,
-      "attemptedListings": 4,
-      "completedThisRun": 86,
+      "queuedForVisual": 92,
+      "attemptedListings": 5,
+      "completedThisRun": 91,
       "cacheHitsThisRun": 86,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 4,
+      "deferredThisRun": 1,
       "noImagesThisRun": 0,
-      "imagesSelected": 18,
+      "imagesSelected": 19,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 159520,
+      "elapsedMs": 87104,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 8,
-        "fallbackApiRequests": 0,
-        "primaryTransientRetries": 4,
+        "primaryApiRequests": 3,
+        "fallbackApiRequests": 5,
+        "primaryTransientRetries": 2,
         "fallbackTransientRetries": 0,
-        "transientRetries": 4,
+        "transientRetries": 2,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 188,
-        "deferred": 4
+        "completed": 244,
+        "deferred": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 3,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
@@ -517,298 +517,6 @@
     }
   },
   "items": [
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKG6x",
-      "url": "https://www.olx.pt/d/anuncio/ty-the-tasmanian-tiger-bush-rescue-bundle-nintendo-switch-IDJKG6x.html",
-      "title": "Ty The Tasmanian Tiger Bush Rescue Bundle - Nintendo Switch",
-      "description": "Jogo Ty The Tasmanian Tiger Bush Rescue Bundle para Nintendo Switch. - Edição em caixa original. - Classificação etária PEGI 7. Entrego em mãos no IMT de Esgueira ou envio pelas Entregas OLX, levantamento em loja ctt à escolha, por 4€.",
-      "price": 25,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/r653xlg6sfid-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/r653xlg6sfid-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dlamdfx5moyw-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/itqqemc6amkd3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/x211lqmlw1hl-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/rcxpfz3p0ao03-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/r653xlg6sfid-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-08T08:33:09.426Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Ty The Tasmanian Tiger Bush Rescue Bundle - Nintendo Switch",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 25,
-        "currency": "EUR",
-        "description": "Jogo Ty The Tasmanian Tiger Bush Rescue Bundle para Nintendo Switch. - Edição em caixa original. - Classificação etária PEGI 7. Entrego em mãos no IMT de Esgueira ou envio pelas Entregas OLX, levantamento em loja ctt à escolha, por 4€.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/r653xlg6sfid-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dlamdfx5moyw-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/itqqemc6amkd3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/x211lqmlw1hl-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/rcxpfz3p0ao03-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/r653xlg6sfid-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Ty The Tasmanian Tiger Bush Rescue Bundle - Nintendo Switch",
-          "advertisedPlatform": "Switch",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
-      },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 40,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "overlapTerms": [
-            "switch"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 25,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": 25,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 4,
-            "status": "unknown",
-            "evidence": "Jogo Ty The Tasmanian Tiger Bush Rescue Bundle para Nintendo Switch. - Edição em caixa original. - Classificação etária PEGI 7. Entrego em mãos no IMT de Esgueira ou envio pelas Entregas OLX, levantamento em loja ctt à e"
-          }
-        ],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-08T08:25:11.535Z",
-        "detailSelectedAt": "2026-12-08T08:31:00.842Z",
-        "detailFetchedAt": "2026-12-08T08:33:09.426Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKIhU",
-      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-zelda-breath-of-the-wild-IDJKIhU.html",
-      "title": "Nintendo Switch | Zelda: Breath of the Wild",
-      "description": "Vendo Zelda Breath of the Wild para a Nintendo Switch O jogo encontra-se em perfeito estado, pode experimentar em mãos Preferência negócio em mãos na zona de Lisboa ou Amadora",
-      "price": 40,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xpsncujm2txo3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xpsncujm2txo3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/fsaj6r7o3hv12-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/aupgkwbjzapx-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xpsncujm2txo3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-08T08:31:23.719Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Nintendo Switch | Zelda: Breath of the Wild",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 40,
-        "currency": "EUR",
-        "description": "Vendo Zelda Breath of the Wild para a Nintendo Switch O jogo encontra-se em perfeito estado, pode experimentar em mãos Preferência negócio em mãos na zona de Lisboa ou Amadora",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xpsncujm2txo3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/fsaj6r7o3hv12-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/aupgkwbjzapx-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xpsncujm2txo3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo Switch | Zelda: Breath of the Wild",
-          "advertisedPlatform": "Switch",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis shared budget exhausted (8 Gemini API requests per run)"
-      },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 100,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "overlapTerms": [
-            "switch"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 40,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch"
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-08T08:25:11.535Z",
-        "detailSelectedAt": "2026-12-08T08:31:00.842Z",
-        "detailFetchedAt": "2026-12-08T08:31:23.719Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
     {
       "detailSchemaVersion": 5,
       "id": "IDHpqgg",
@@ -847,7 +555,113 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "Bolsa Viagem Nintendo Switch",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Dragon Quest Builders",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Smash Bros. Ultimate",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario Maker 2",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego Worlds",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego City Undercover",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Minecraft",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -867,10 +681,15 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Switch",
       "identifiedTarget": "Switch",
@@ -962,7 +781,414 @@
         "firstBlastAt": null,
         "detailDeferredRunsBeforeSelection": 0
       }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJAfxZ",
+      "url": "https://www.olx.pt/d/anuncio/5-jogos-playstation-2-ps2-disney-singstar-high-school-musical-IDJAfxZ.html",
+      "title": "5 Jogos PlayStation 2 PS2 – Disney, SingStar, High School Musical",
+      "description": "Jogos usados, em bom estado de conservação. Vendidos em conjunto. Preço do lote: 40",
+      "price": 40,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vfbnctm0c7e2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vfbnctm0c7e2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v5kp478nr68y-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vfbnctm0c7e2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-08T11:30:52.334Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "5 Jogos PlayStation 2 PS2 – Disney, SingStar, High School Musical",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 40,
+        "currency": "EUR",
+        "description": "Jogos usados, em bom estado de conservação. Vendidos em conjunto. Preço do lote: 40",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vfbnctm0c7e2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v5kp478nr68y-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vfbnctm0c7e2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Disney's Donald Duck PK",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "SingStar",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "SingStar '80s",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney High School Musical Sing It!",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Flintstones in Viva Rock Vegas",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "5 PS2 Games Lot",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 5,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "5 Jogos PlayStation 2 PS2 – Disney, SingStar, High School Musical",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote ps2",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 40,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
+        "saleMode": "whole-lot",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 40,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 40,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-08T08:25:11.535Z",
+        "detailSelectedAt": "2026-12-08T11:29:50.869Z",
+        "detailFetchedAt": "2026-12-08T11:30:52.334Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJzwLk",
+      "url": "https://www.olx.pt/d/anuncio/zelda-echoes-of-wisdom-selado-IDJzwLk.html",
+      "title": "Zelda: Echoes of Wisdom (SELADO)",
+      "description": "The Legend of Zelda: Echoes of Wisdom, novo e selado, nunca aberto. Versão europeia (PT/EN). Envio ou entrega em mão em Lisboa.",
+      "price": 40,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wqt73hb65fhw-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-08T11:30:06.372Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Zelda: Echoes of Wisdom (SELADO)",
+        "advertisedPlatform": null,
+        "advertisedPrice": 40,
+        "currency": "EUR",
+        "description": "The Legend of Zelda: Echoes of Wisdom, novo e selado, nunca aberto. Versão europeia (PT/EN). Envio ou entrega em mão em Lisboa.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wqt73hb65fhw-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Echoes of Wisdom",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Echoes of Wisdom",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Echoes of Wisdom",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda: Echoes of Wisdom",
+        "visualPlatform": "Switch",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Zelda: Echoes of Wisdom (SELADO)",
+          "advertisedPlatform": null,
+          "visualTitle": "The Legend of Zelda: Echoes of Wisdom",
+          "visualPlatform": "Switch",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 150,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda NES",
+          "query": "zelda nes",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 10,
+      "effectivePrice": 40,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda NES",
+          "query": "zelda nes"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 40,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 40,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-05T08:26:33.819Z",
+        "detailSelectedAt": "2026-12-05T08:33:14.598Z",
+        "detailFetchedAt": "2026-12-08T11:30:06.372Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
     }
   ],
-  "generationId": "8a3a8491-25ff-40e7-90e7-e57b9ebd7e64"
+  "generationId": "39f7b7fd-c452-46da-98c8-7a2c53555b08"
 }
