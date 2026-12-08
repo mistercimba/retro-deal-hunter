@@ -9,6 +9,7 @@ import { fetchOlxSearchPages, inferPlatform } from './search-olx.mjs';
 import { assertOlxSearchHealthy } from './olx-source-health.mjs';
 import { publishFreshListings, readFreshListings } from './fresh-listings.mjs';
 import { observeNotification, readNotificationState, writeNotificationState } from './notification-state.mjs';
+import { OLX_FRESH_SEARCH_IDENTITIES } from './targets/index.mjs';
 
 const ROOT = process.cwd();
 const DATA_DIR = path.join(ROOT, 'data');
@@ -191,7 +192,8 @@ export function olxFreshCardEvidence(item) {
 
   const match = primaryMatch(item);
   const inferredPlatform = inferPlatform(item);
-  const qualityPlatform = inferredPlatform ?? (match?.label === 'Magic Bulk' ? 'Magic Bulk' : null);
+  const searchIdentity = OLX_FRESH_SEARCH_IDENTITIES.get(match?.label) ?? null;
+  const qualityPlatform = inferredPlatform ?? searchIdentity?.platform ?? null;
   const rejectReason = qualityRejectReason({
     ...item,
     platform: qualityPlatform,
@@ -213,8 +215,8 @@ export function olxFreshCardEvidence(item) {
     return { accepted: true, type: 'bundle-title', platform: null, confidence: 'title' };
   }
 
-  if (match?.label === 'Magic Bulk') {
-    return { accepted: true, type: 'magic-title', platform: null, confidence: 'title' };
+  if (searchIdentity) {
+    return { accepted: true, type: searchIdentity.acceptType, platform: null, confidence: 'title' };
   }
 
   const queryEvidence = distinctiveQueryTitleEvidence(item);

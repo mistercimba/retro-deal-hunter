@@ -1,6 +1,7 @@
 import { analyzeOlxListingPhotos } from './olx-listing-evidence.mjs';
 import { bundleParseIsValuable, parseBundleDescription } from './bundle-parser.mjs';
 import { bundleBudgetPriorityBonus } from './bundle-priority-signals.mjs';
+import { OLX_VISUAL_BUDGET_BONUSES } from './targets/index.mjs';
 
 const RETRYABLE_VISUAL_STATUSES = new Set(['not-configured', 'failed', 'deferred']);
 const DEFAULT_PHASE_BUDGET_MS = 180_000;
@@ -58,13 +59,9 @@ export function olxVisualEvidencePriority(entry, detail) {
 
   if (/\b(lote|lot|bundle|conjunto|cole[cç][aã]o|v[aá]rios jogos|\d+\s*(?:jogos|games|itens))\b/i.test(text)) score += 180;
   if (/\b(consola|console)\b/i.test(text) && /\b(jogos|games)\b/i.test(text)) score += 140;
-  if (/\bzelda\b/i.test(text) && /\bnes\b|nintendo entertainment system/i.test(text)) score += 160;
-
-  if (labels.has('Bundle')) score += 140;
-  if (labels.has('Zelda NES')) score += 130;
-  if (labels.has('Console Lead')) score += 100;
-  if (labels.has('GameCube')) score += 60;
-  if (labels.has('PS1') || labels.has('PS2')) score += 45;
+  // Target bonuses (scripts/targets/): Zelda NES, lots, console leads, GameCube, PS1/PS2.
+  const targetContext = { text, labels };
+  for (const bonus of OLX_VISUAL_BUDGET_BONUSES) score += bonus(targetContext);
 
   score += Math.min(80, Math.max(0, images - 1) * 12);
   if (Number.isFinite(price) && price > 0) {

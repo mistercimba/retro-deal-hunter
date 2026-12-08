@@ -70,3 +70,11 @@ export const VINTED_REVIEW_BONUSES = Object.freeze(flat('vintedReviewBonuses'));
 export const VINTED_PLATFORM_CORRECTIONS = ordered('vintedPlatformCorrections');
 // Extra Fresh platform aliases owned by targets (e.g. 'zelda nes' -> NES).
 export const FRESH_PLATFORM_ALIASES = Object.freeze(flat('freshPlatformAliases'));
+
+// ---- OLX search groups, photo budget and Fresh cards
+// Detail fetches per round-robin turn for each search group label (1 when not declared).
+export const OLX_DETAIL_GROUP_WEIGHTS = Object.freeze(new Map(flat('olxDetailGroupWeights')));
+// Bonuses added to the OLX photo-review priority (ctx: lowercase text, search labels).
+export const OLX_VISUAL_BUDGET_BONUSES = Object.freeze(flat('olxVisualBudgetBonuses'));
+// Search labels that carry an identity of their own on OLX Fresh cards.
+export const OLX_FRESH_SEARCH_IDENTITIES = Object.freeze(new Map(flat('olxFreshSearchIdentities').map((rule) => [rule.label, rule])));

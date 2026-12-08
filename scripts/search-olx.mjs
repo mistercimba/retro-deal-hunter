@@ -10,6 +10,7 @@ import { selectOlxSearches } from './olx-search-rotation.mjs';
 import { inferOlxTargetFromText, queryTermOverlap } from './olx-discovery-evidence.mjs';
 import {
   OLX_DEAL_TYPE_RULES,
+  OLX_DETAIL_GROUP_WEIGHTS,
   OLX_IDENTITY_DEAL_TYPES,
   OLX_IDENTITY_PRIORITY,
   OLX_NON_HARDWARE_IDENTITIES,
@@ -65,28 +66,6 @@ const VISUAL_PROVIDER_MODULE = process.env.OLX_VISUAL_PROVIDER_MODULE || '';
 const VISUAL_PHASE_BUDGET_MS = Number(process.env.OLX_VISUAL_PHASE_BUDGET_MS || 180000);
 const VISUAL_LISTING_BUDGET_MS = Number(process.env.OLX_VISUAL_LISTING_BUDGET_MS || 45000);
 const VISUAL_MAX_IMAGES_PER_LISTING = Number(process.env.OLX_VISUAL_MAX_IMAGES_PER_LISTING || 6);
-
-const DETAIL_GROUP_WEIGHTS = new Map([
-  ['Bundle', 5],
-  ['Magic Bulk', 4],
-  ['Console Lead', 4],
-  ['Zelda NES', 4],
-  ['Zelda', 2],
-  ['GameCube', 2],
-  ['PS1', 2],
-  ['PS2', 2],
-  ['NES', 2],
-  ['SNES', 2],
-  ['N64', 2],
-  ['Game Boy', 2],
-  ['GBC', 2],
-  ['GBA', 2],
-  ['GBA SP', 2],
-  ['DS', 2],
-  ['3DS', 2],
-  ['Wii', 2],
-  ['Sega', 1]
-]);
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -723,7 +702,7 @@ export function dealScore(item, platform) {
 
 // How many detail fetches a search group gets per round-robin turn.
 export function detailGroupWeight(label) {
-  return DETAIL_GROUP_WEIGHTS.get(label) || 1;
+  return OLX_DETAIL_GROUP_WEIGHTS.get(label) || 1;
 }
 
 function primaryMatch(direct) {

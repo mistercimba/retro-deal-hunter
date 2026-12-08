@@ -32,6 +32,10 @@ export const bundleTarget = {
   olxScoreBonuses: [
     (ctx) => (hasOlxBundleSignal(ctx.text) ? 60 : 0)
   ],
+  olxDetailGroupWeights: [['Bundle', 5]],
+  olxVisualBudgetBonuses: [
+    (ctx) => (ctx.labels.has('Bundle') ? 140 : 0)
+  ],
   vintedReviewBonuses: [
     (ctx) => (ctx.triage.isBundle ? (ctx.triage.platform ? 120 : 20) : 0)
   ],
