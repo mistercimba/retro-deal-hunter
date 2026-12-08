@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-08T05:33:25.908Z
+Generated: 2026-12-08T07:24:04.918Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 8; selected 8; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 40
+Queue selection: eligible 4; selected 4; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -426,6 +426,7 @@ Reconciled: eligible true; selected true; deferred true
 | [lote de jogos ps2](https://www.olx.pt/d/anuncio/lote-de-jogos-ps2-IDAG8eu.html) | PS1/PS2, Bundles, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Zelda breath of the wild](https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJCqs3.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Zelda " The legend of breath of the wild"](https://www.olx.pt/d/anuncio/zelda-the-legend-of-breath-of-the-wild-IDJEwWM.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
+| [Consola Master System e 6 jogos](https://www.olx.pt/d/anuncio/consola-master-system-e-6-jogos-IDJKHdx.html) | Bundles, High Priority | 2026-12-08T02:23:58.600Z | 2026-12-08T05:29:43.973Z | 3.096 | 1 | — | detail-queue-capacity |
 | [Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos](https://www.olx.pt/d/anuncio/consola-super-nintendo-classic-mini-2-comandos-21-jogos-IDJKk9A.html) | Bundles, High Priority | 2026-12-02T20:24:45.494Z | 2026-12-02T23:30:27.321Z | 3.095 | 1 | — | detail-queue-capacity |
 | [Lote Material Informático (Mini PC Lenovo i5, Monitor Dell, SSDs, Gráfica Quadro, Webcams, Switch)](https://www.olx.pt/d/anuncio/lote-material-informtico-mini-pc-lenovo-i5-monitor-dell-ssds-grfica-quadro-webcams-switch-IDJKABp.html) | Bundles, High Priority | 2026-12-07T02:23:58.361Z | 2026-12-07T05:29:15.877Z | 3.088 | 1 | — | detail-queue-capacity |
 | [Conjunto de Jogos Nintendo WII testados a 4,99 cada](https://www.olx.pt/d/anuncio/conjunto-de-jogos-nintendo-wii-testados-a-4-99-cada-IDJKmAu.html) | Bundles, High Priority | 2026-12-03T17:25:03.341Z | 2026-12-03T20:30:08.896Z | 3.085 | 1 | — | detail-queue-capacity |
@@ -448,33 +449,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1072
-- **Known timing timelines (historical + rigorous):** 730
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1074
+- **Known timing timelines (historical + rigorous):** 731
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 666
+- **Unique post-deploy instrumented timelines:** 667
 - **Complete T0 → T4 timelines:** 82 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 666 | 82 | 24.9% | 75.588 | 77.04 |
-| High Priority | 586 | 61 | 26.3% | 66.127 | 50.142 |
+| All eligible | 667 | 82 | 24.9% | 75.588 | 77.04 |
+| High Priority | 587 | 61 | 26.2% | 66.127 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 176 | 52 | 53.4% | 7.765 | 12.229 |
 | GameCube | 4 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 205 | 0 | 18.1% | 78.009 | 108.142 |
-| Bundles | 405 | 12 | 16.8% | 75.043 | 144.226 |
+| Bundles | 406 | 12 | 16.8% | 75.043 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 8
-- **selected_total:** 8
+- **eligible_total:** 4
+- **selected_total:** 4
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 2
-- **fresh_unattempted_selected:** 2
+- **fresh_unattempted_total:** 4
+- **fresh_unattempted_selected:** 4
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -488,24 +489,24 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 1
+- **bundle_deferred:** 2
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 5
+- **eligible_retry_state_partial_bundle:** 0
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 6
-- **retry_selected_share:** 0.75
+- **retry_selected_total:** 0
+- **retry_selected_share:** 0
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 5 | 2.99 | 3.04 | 3.05 | 3.05 |
-| queue_to_first_valuation_attempt | 8 | 0 | 0 | 0.01 | 0.01 |
+| discovery_to_queue | 4 | 0 | 0 | 0.01 | 0.01 |
+| queue_to_first_valuation_attempt | 4 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 82 | 6.12 | 12.2 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 14 | 6.19 | 24.2 | 42.22 | 77.04 |
-| t0_to_t1_detail_selection | 666 | 6.12 | 24.53 | 75.59 | 1752.08 |
-| t1_to_t2_detail_fetch | 666 | 0.03 | 0.05 | 0.07 | 329.99 |
+| t0_to_t1_detail_selection | 667 | 6.12 | 24.53 | 75.59 | 1752.08 |
+| t1_to_t2_detail_fetch | 667 | 0.03 | 0.05 | 0.07 | 329.99 |
 | t2_to_t3_first_reference | 82 | 0.06 | 0.09 | 0.11 | 99.04 |
 | t3_to_t4_final_decision | 82 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 276 | 6.2 | 42.18 | 77.04 | 1752.13 |
