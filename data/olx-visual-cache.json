@@ -1,6 +1,206 @@
 {
   "version": 1,
   "entries": {
+    "d4c8f3b9148bc0badbe55c27c34188ebb648ef89bb2a713ab4893202e9e14ee3": {
+      "createdAt": "2026-12-08T02:32:38.005Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "6 DVDs",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 6,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "e1c4d7206b00a60951c8eb4b3e02920ae915f75903d6416afe80aab2704f00cf": {
+      "createdAt": "2026-12-08T02:32:31.250Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "85cfc13f3a363ef8e801cece4de6bfd64cbf96bcecaa70ae8b42be653bcf14a7": {
+      "createdAt": "2026-12-08T02:32:20.192Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo DSi AC Adapter",
+          "platform": "Nintendo DSi",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Nintendo DSi AC Adapter lote",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 4,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "25eb40386507b05e79bff8cb58bfe0bfbbad8f5944fe4f43a390b95243fbfcc4": {
+      "createdAt": "2026-12-08T02:32:12.618Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Tomb Raider II",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Moto Racer World Tour",
+          "platform": "PS1",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "2 Jogos para Ps1",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "8863f92379ddbcbbda8ff44a2a83cfb5398952eb39a1de3a663d420227bb6009": {
+      "createdAt": "2026-12-08T02:32:09.423Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo DS Flashcart / SD Card",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        },
+        {
+          "type": "console",
+          "label": "Nintendo DS",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 2,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "32192e08791b9e26da84df49a803a128c4048bc1c272d9cfe2c410927a752002": {
+      "createdAt": "2026-12-08T02:31:51.835Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Teenage Mutant Ninja Turtles Smash-Up",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "X-Men Next Dimension",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "2 Jogos para Ps2",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "b0d940cb0d3cafb4b2a2d1ed460c6ae019c8b926c099bb36edd19dc1eae95737": {
       "createdAt": "2026-12-07T23:32:52.691Z",
       "model": "gemini-3.5-flash-lite",
@@ -121519,313 +121719,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "baa71b4d02a32f14cfdebc81dbe2b216e017ad226d54d8bbbef11a44e780ea6d": {
-      "createdAt": "2026-09-07T13:31:12.164Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Game Boy Advance",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "303bea4b3b24fae9c7058cc30b42468f5a9c07bcc7cb9e5061187d985c817966": {
-      "createdAt": "2026-09-07T13:31:04.185Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "SUP Retro Game Box Handheld Console",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "Gamepad",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "f512429fef75f0b5cb9a39bd66aec35c0da83e9d6172f5135cc1d71cefb9dd77": {
-      "createdAt": "2026-09-07T13:30:57.713Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "SFC Flashmaster Cartridge",
-          "platform": "Super Nintendo",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "SFC Flashmaster Cartridge",
-          "platform": "Super Nintendo",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "a314df7afee3b02a540e28e21f4e0d4bda8480b0d9f118b82c395817ab404f06": {
-      "createdAt": "2026-09-07T13:30:52.185Z",
-      "model": "gemini-3.7-flash",
-      "findings": [
-        {
-          "type": "item-count",
-          "label": "Famiclone / Famicom bootleg cartridges",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 5,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "counterfeit-risk",
-          "label": "Bootleg / Unofficial Famicom clone cartridges (Famiclone)",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "9f4fe74160bf22b6373992d3c259b115097fb4ca449ae9e7e6f1792d2f166625": {
-      "createdAt": "2026-09-07T11:41:50.760Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Nintendo DS Lite",
-          "platform": "Nintendo DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Brain Training",
-          "platform": "Nintendo DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Guitar Hero On Tour",
-          "platform": "Nintendo DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Professor Layton e o Apelo do Espetro",
-          "platform": "Nintendo DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Pokémon Diamante",
-          "platform": "Nintendo DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Mario Party DS",
-          "platform": "Nintendo DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "accessory",
-          "label": "R4 Upgrade Revolution for DS",
-          "platform": "Nintendo DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "15af0f840577e874844c78dec48b7e2030c105609d5ba6f1fb8ed1816b02f57f": {
-      "createdAt": "2026-09-07T11:41:39.833Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "F-1 World Grand Prix",
-          "platform": "Game Boy Color",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Disney's Mulan",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "F-1 World Grand Prix",
-          "platform": "Game Boy Color",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Disney's Mulan",
-          "platform": "Game Boy",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-07T23:32:52.691Z"
+  "updatedAt": "2026-12-08T02:32:38.005Z"
 }
