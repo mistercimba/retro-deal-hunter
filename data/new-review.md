@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-08T17:23:12.381Z
+Generated: 2026-12-08T18:22:55.970Z
 Detail provider: direct-browser
-New candidates received: 139
+New candidates received: 138
 Carried from previous queue: 299
-Review queue considered: 438
-Uncached candidates before retention: 438
+Review queue considered: 437
+Uncached candidates before retention: 433
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 138 (0 stale + 138 over capacity)
+Evicted by queue retention: 133 (0 stale + 133 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau | 59.90 EUR | — | NES confirmed | Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau - Je vends le jeu Zelda II: The Adventure of Link sur Nintendo NES, version dorée (Gold), accompagné de son fourreau. Une p… | — | [Open on Vinted](https://www.vinted.pt/items/10906067715-zelda-ii-the-adventure-of-link-nes-version-doree-gold-fah-fourreau) |
+| Zelda NES | The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve | 59.99 EUR | — | NES confirmed | The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve - Original The Legend of Zelda for the Nintendo Entertainment System (NES), featuring the iconic gold cartridge. A class… | — | [Open on Vinted](https://www.vinted.pt/items/10412058725-the-legend-of-zelda-nes-gold-cartridge-original-pal-fra-with-nintendo-sleeve) |
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Nintendo Switch The Legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES – Cartouche dorée originale — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -249,6 +250,7 @@ Terminal detail failures evicted: 0
 - Lot de 5 notices jeu gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Sims PC et GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
+- lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Lot de 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -293,6 +295,7 @@ Terminal detail failures evicted: 0
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,6 +325,10 @@ Terminal detail failures evicted: 0
 - Console Nintendo GameCube grise câbles carte mémoire et jeu WarioWare — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Donkey Konga – Nintendo GameCube – Complet avec 2 Bongos — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot Jeux GameCube enfants Super Mario Sunshine,Ratatouille,. — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 6 jeux gamecube japonais – mario, luigi, smash bros — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- custodia zelda per nintendo switch — Obvious non-game/accessory/packaging listing
+- Accessoires Wii — Obvious non-game/accessory/packaging listing
+- Custodia nintendo 3DS — Obvious non-game/accessory/packaging listing
+- Wiimote Wii bianco con nunchuk wii remote — Obvious non-game/accessory/packaging listing

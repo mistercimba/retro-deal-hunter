@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T17:24:28.565Z",
-    "sourceReviewGeneratedAt": "2026-12-08T17:23:12.381Z",
-    "sourceCandidatesGeneratedAt": "2026-12-08T17:21:37.656Z",
+    "generatedAt": "2026-12-08T18:23:43.874Z",
+    "sourceReviewGeneratedAt": "2026-12-08T18:22:55.970Z",
+    "sourceCandidatesGeneratedAt": "2026-12-08T18:21:27.633Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 87,
-    "visualInputCount": 88,
+    "freshCandidateInputCount": 75,
+    "visualInputCount": 76,
     "enabled": true,
-    "eligibleCount": 88,
+    "eligibleCount": 76,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 5,
-      "gamecube": 3,
-      "ps1-ps2": 64,
-      "bundle": 9,
+      "zelda-other": 8,
+      "gamecube": 4,
+      "ps1-ps2": 53,
+      "bundle": 4,
       "other": 6
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 2,
+      "zelda-other": 2,
+      "gamecube": 1,
       "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 4,
-      "gamecube": 1,
-      "ps1-ps2": 63,
-      "bundle": 8,
+      "zelda-other": 6,
+      "gamecube": 3,
+      "ps1-ps2": 52,
+      "bundle": 3,
       "other": 6
     },
-    "completedCount": 2,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 4,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 82,
+    "deferredByBudget": 70,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 3,
-      "transientRetries": 3,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,27 +73,103 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 2
+      "listingTimeouts": 0
     },
-    "itemCount": 1,
-    "promotedVisualOnlyReviewCount": 1
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11139835643",
-      "title": "Lot Resident Evil Nintendo Gamecube NEUFS",
-      "price": "420.00",
+      "listingId": "10412058725",
+      "title": "The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve",
+      "price": "59.99",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11139835643-lot-resident-evil-nintendo-gamecube-neufs",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/10412058725-the-legend-of-zelda-nes-gold-cartridge-original-pal-fra-with-nintendo-sleeve",
       "components": [
         {
-          "label": "Resident Evil 4",
+          "label": "The Legend of Zelda",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "newline",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 59.99,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 59.99,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0167
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 59.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "aa8f569a4ad4fd249d19473d6a2aaf8b113383357cfa4b65c0b76c4ff3524609"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11133482020",
+      "title": "Lot de 4 jeux Gamecube version US",
+      "price": "29.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11133482020-lot-de-4-jeux-gamecube-version-us",
+      "components": [
+        {
+          "label": "Luigi's Mansion",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": "NTSC-U",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,11 +177,35 @@
           ]
         },
         {
-          "label": "Resident Evil Code: Veronica X",
+          "label": "NBA Courtside 2002",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": "NTSC-U",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tony Hawk's Pro Skater 3",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wave Race: Blue Storm",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-U",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -119,7 +219,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Resident Evil 4",
+            "title": "Luigi's Mansion",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -133,7 +233,35 @@
             ]
           },
           {
-            "title": "Resident Evil Code: Veronica X",
+            "title": "NBA Courtside 2002",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tony Hawk's Pro Skater 3",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wave Race: Blue Storm",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -147,20 +275,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 420,
+        "effectiveListingPrice": 29,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 210,
+          "bundleUnitPrice": 7.25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0048
+          "identifiedValueDensity": 0.1379
         },
         "evidence": {
           "positive": {
@@ -169,7 +297,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 420,
+            "listingWideAskingPrice": 29,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -177,7 +305,196 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e6054141235e826d88e4c29deb54de47ab7c6b229dc6c0ee614a4f61bfe4222b"
+      "visualInputFingerprint": "958d280b90cf7cc67d6eda0a21e3fe4b23742b38ca6f5fd20dab9e91e86a70dd"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11140617692",
+      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
+      "price": "34.99",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11140617692-the-legend-of-zelda-collection-gba-7-jeux-en-1",
+      "components": [],
+      "risks": [
+        {
+          "type": "counterfeit-risk",
+          "label": "Bootleg multi-cart",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "b3cb8a18e9f38d10be9beb08c8d1313d0803a65a6690069f057e2f3bfd2d75a4"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11141025423",
+      "title": "Lot console wii + jeux",
+      "price": "70.00",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11141025423-lot-console-wii-jeux",
+      "components": [
+        {
+          "label": "Nintendo Wii Balance Board",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Console",
+          "type": "console",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Just Dance 3",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Kart Wii",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Wii Balance Board",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Console",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Just Dance 3",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Kart Wii",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 70,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 17.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0571
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 70,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "e19800a37aa6b6251a4a681bfde75b198eed51a30a64ce212c701fd5945525c8"
     }
   ]
 }
