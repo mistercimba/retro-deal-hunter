@@ -1,6 +1,207 @@
 {
   "version": 1,
   "entries": {
+    "8c8939a64bab9cec6340a773e46211e2b5c2a33ae514de5a374cee942138bb09": {
+      "createdAt": "2026-12-08T22:23:56.978Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Wii Console",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "1743dcfc5d0bcd70e1d5cad0f1f88b02b9607b428f77086cd36bfc4c01436bc2": {
+      "createdAt": "2026-12-08T22:23:47.221Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "007: Agent Under Fire",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Theme Park World",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Final Fantasy X",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "076cd6401a0b6458b1433d1d5b8eae96bedfbf2d5f885ad3088038e4d68bd063": {
+      "createdAt": "2026-12-08T22:23:42.865Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Wii Console",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "8badc63e01065799c6d47c90fa5de2c40ac39003e8be406fea6b5efc8ccfb583": {
+      "createdAt": "2026-12-08T22:23:32.060Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Sega Classics Collection",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "9ef27037d934d333049123356cc9823c6fbbc8a09b93253d0205ddcf852731bb": {
+      "createdAt": "2026-12-08T22:23:26.138Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Switch 2 The Legend of Zelda Edition",
+          "platform": "Nintendo Switch",
+          "edition": "The Legend of Zelda 40th Anniversary",
+          "region": null,
+          "confidence": 0.6,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo Switch 2 The Legend of Zelda Carrying Case",
+          "platform": "Nintendo Switch",
+          "edition": "The Legend of Zelda 40th Anniversary",
+          "region": null,
+          "confidence": 0.6,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Legend of Zelda",
+          "platform": "Nintendo Switch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.6,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        },
+        {
+          "type": "fake-risk",
+          "label": "Fictitious Nintendo Switch 2 hardware",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "54c551f030aff099c4d9c28304c45e64e1b974815c5cc1cef43f38eeb6be3431": {
+      "createdAt": "2026-12-08T22:23:22.380Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda",
+          "platform": "NES",
+          "edition": null,
+          "region": "FAH",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "e7ceb2e79464bc4fdb9426acf958ee946bc49e2d74078c2ebcb2e031e3148945": {
       "createdAt": "2026-12-08T21:23:22.482Z",
       "model": "gemini-3.5-flash-lite",
@@ -59745,5 +59946,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-08T21:23:22.482Z"
+  "updatedAt": "2026-12-08T22:23:56.978Z"
 }

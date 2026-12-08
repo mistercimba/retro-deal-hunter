@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T21:23:22.513Z",
-    "sourceReviewGeneratedAt": "2026-12-08T21:22:41.639Z",
-    "sourceCandidatesGeneratedAt": "2026-12-08T21:21:19.462Z",
+    "generatedAt": "2026-12-08T22:23:57.004Z",
+    "sourceReviewGeneratedAt": "2026-12-08T22:23:15.612Z",
+    "sourceCandidatesGeneratedAt": "2026-12-08T22:21:31.280Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 106,
-    "visualInputCount": 107,
+    "freshCandidateInputCount": 67,
+    "visualInputCount": 68,
     "enabled": true,
-    "eligibleCount": 107,
+    "eligibleCount": 68,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 9,
-      "gamecube": 4,
-      "ps1-ps2": 77,
-      "bundle": 8,
-      "other": 8
+      "zelda-other": 2,
+      "gamecube": 0,
+      "ps1-ps2": 57,
+      "bundle": 2,
+      "other": 6
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 2,
-      "ps1-ps2": 1,
+      "zelda-other": 2,
+      "gamecube": 0,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 8,
-      "gamecube": 2,
-      "ps1-ps2": 76,
-      "bundle": 7,
-      "other": 8
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 55,
+      "bundle": 1,
+      "other": 6
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 101,
+    "deferredByBudget": 62,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,25 +75,25 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10826940647",
-      "title": "Zelda nintendo nes",
+      "listingId": "10795042296",
+      "title": "Jeu vidéo The legend of zelda – Nintendo NES",
       "price": "60.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/10826940647-zelda-nintendo-nes",
+      "url": "https://www.vinted.pt/items/10795042296-jeu-video-the-legend-of-zelda-nintendo-nes",
       "components": [
         {
           "label": "The Legend of Zelda",
           "type": "game",
           "platform": "NES",
           "edition": null,
-          "region": "PAL",
+          "region": "FAH",
           "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
@@ -123,11 +123,11 @@
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "per-item",
-        "confidence": "high",
+        "saleMode": "unknown",
+        "confidence": "medium",
         "format": "newline",
         "warnings": [
-          "Seller catalogue, unavailable components, or per-item list must not be valued as one lot."
+          "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
         "effectiveListingPrice": 60,
@@ -149,30 +149,28 @@
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
-          "negative": [
-            "component-specific-price"
-          ]
+          "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7395b94c787070cd3c3071490b9fa15a7b518bfa45d84064d8e9e94038d4f982"
+      "visualInputFingerprint": "de40c1e4b272f41b32bf362d83df8951f07506aebe5bcce3a25924f20cadc31e"
     },
     {
       "source": "vinted",
-      "listingId": "11143382315",
-      "title": "Coque Nintendo Wii noire d'origine – Lot pièces détachées",
-      "price": "5.00",
+      "listingId": "11144291018",
+      "title": "Wii + jeu Zelda",
+      "price": "50.00",
       "currency": "EUR",
       "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11143382315-coque-nintendo-wii-noire-dorigine-lot-pieces-detachees",
+      "url": "https://www.vinted.pt/items/11144291018-wii-jeu-zelda",
       "components": [
         {
-          "label": "Wii Custom Console Case",
-          "type": "accessory",
+          "label": "Nintendo Wii Console",
+          "type": "console",
           "platform": "Wii",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -185,14 +183,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Wii Custom Console Case",
+            "title": "Nintendo Wii Console",
             "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -210,13 +208,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 5,
+        "effectiveListingPrice": 50,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 50,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.02
         },
         "evidence": {
           "positive": {
@@ -225,7 +223,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
+            "listingWideAskingPrice": 50,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -238,35 +236,79 @@
         "label": "Wii",
         "source": "visual"
       },
-      "visualInputFingerprint": "ef98d3b918e60affdf5e94b057c74e6ad9a5fdb67c0510e2ebdb3f7be0ea24f4"
+      "visualInputFingerprint": "e0431bb657fba6a7f3a8514d8fdd6718ef36ef27f09b32acd0f98152b2cf9c9d"
     },
     {
       "source": "vinted",
-      "listingId": "11143005901",
-      "title": "Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue)",
-      "price": "15.00",
+      "listingId": "11144104743",
+      "title": "Pack Console Nintendo Switch 2 Zelda 40e Anniversaire",
+      "price": "999.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11143005901-lot-de-2-manettes-filaires-compatibles-nintendo-gamecube-mad-catz-microcon-bleue",
-      "components": [
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11144104743-pack-console-nintendo-switch-2-zelda-40e-anniversaire",
+      "components": [],
+      "risks": [
         {
-          "label": "Blue Third-Party Controller for GameCube",
-          "type": "accessory",
-          "platform": "GameCube",
+          "type": "fake-risk",
+          "label": "Fictitious Nintendo Switch 2 hardware",
+          "platform": "Switch",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "3b7c159e5fe165c7c100ee8ab57e3f2648a7fab28ece726811ef731acc0006f2"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11144169191",
+      "title": "Jeux ps2 en lot",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11144169191-jeux-ps2-en-lot",
+      "components": [
+        {
+          "label": "007: Agent Under Fire",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Mad Catz MicroCON Controller for GameCube",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "Final Fantasy X",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Theme Park World",
+          "type": "game",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -280,22 +322,37 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Blue Third-Party Controller for GameCube",
-            "platform": "GameCube",
+            "title": "007: Agent Under Fire",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Mad Catz MicroCON Controller for GameCube",
-            "platform": "GameCube",
+            "title": "Final Fantasy X",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Theme Park World",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -308,7 +365,7 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
@@ -317,11 +374,11 @@
         "marketplace": "vinted",
         "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 7.5,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1333
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -337,30 +394,25 @@
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "79ab000f82d2842e0bf406d8ee18bae28969a382ae87b8521379e549eb76dc44"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "abc5a608a239fe464e6af60a24cd644572fa8966e4247cef27e107a2756f212f"
     },
     {
       "source": "vinted",
-      "listingId": "11143577256",
-      "title": "Lot de 2 DK Bongos Nintendo GameCube (1 avec boîte + 1 sans boîte)",
-      "price": "60.00",
+      "listingId": "11143990283",
+      "title": "Sega classics collection jeu ps2 - Complet - FR",
+      "price": "15.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11143577256-lot-de-2-dk-bongos-nintendo-gamecube-1-avec-boite-1-sans-boite",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11143990283-sega-classics-collection-jeu-ps2-complet-fr",
       "components": [
         {
-          "label": "DK Bongos",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "Sega Classics Collection",
+          "type": "game",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -373,14 +425,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "DK Bongos",
-            "platform": "GameCube",
+            "title": "Sega Classics Collection",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -398,13 +450,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 60,
+        "effectiveListingPrice": 15,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 60,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0167
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
@@ -413,7 +465,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -421,48 +473,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "71a76d9c27280cf114f3871fb0e94750c23008c19fd423e4a0eec6b35699f27a"
+      "visualInputFingerprint": "e73874ca294573b21052e795ce8d81b15050c52efac5b69c0417e811a137c32d"
     },
     {
       "source": "vinted",
-      "listingId": "11143481996",
-      "title": "super lot ZELDA consoles",
-      "price": "75.00",
+      "listingId": "11144151243",
+      "title": "Console Wii + lot de personnage Skylanders + le jeu",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11143481996-super-lot-zelda-consoles",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11144151243-console-wii-lot-de-personnage-skylanders-le-jeu",
       "components": [
         {
-          "label": "The Legend of Zelda Nintendo Switch Carrying Case",
-          "type": "accessory",
-          "platform": "Switch",
+          "label": "Nintendo Wii Console",
+          "type": "console",
+          "platform": "Wii",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Legend of Zelda",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Zelda II: The Adventure of Link",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -471,66 +499,42 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda Nintendo Switch Carrying Case",
-            "platform": "Switch",
+            "title": "Nintendo Wii Console",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Zelda II: The Adventure of Link",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 75,
+        "effectiveListingPrice": 70,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 25,
+          "bundleUnitPrice": 70,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
+          "identifiedValueDensity": 0.0143
         },
         "evidence": {
           "positive": {
@@ -539,20 +543,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 75,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Switch",
-        "category": "switch",
-        "label": "Switch",
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
         "source": "visual"
       },
-      "visualInputFingerprint": "1b90f9d76a486e659a3ec2cf3cbb1ae991187bb01e89dd72177e5e7a7e5ae125"
+      "visualInputFingerprint": "d2bec91d2912c57dbb946da11e526addc711c560013b61c593f9a346e55a0d62"
     }
   ]
 }
