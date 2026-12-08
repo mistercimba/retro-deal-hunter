@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T01:48:47.499Z",
+    "generatedAt": "2026-12-08T05:48:50.474Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 100,
     "cexConfiguredDelayMs": 100,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5251,
+    "cexInStockCount": 5250,
     "cexReferenceCatalogCount": 16530,
     "cexCategoryStats": [
       {
@@ -149,7 +149,7 @@
         "partitionCount": 4,
         "maxPartitionDepth": 3,
         "partitionStrategy": "numeric-range:sellPrice",
-        "observedNbHitsMin": 77,
+        "observedNbHitsMin": 73,
         "observedNbHitsMax": 1478,
         "complete": true,
         "incompleteReason": null
@@ -346,56 +346,34 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-08T01:48:47.499Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-08T05:48:50.474Z",
     "cexLocalCatalogGameCount": 16530,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-07T21:48:17.761Z",
+      "previousGeneratedAt": "2026-12-08T01:48:47.499Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 2,
+      "removedOnlineCount": 1,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 24,
-      "changedProductCount": 24,
+      "availabilityChangedCount": 3,
+      "changedProductCount": 3,
       "addedOnlineKeys": [],
       "removedOnlineKeys": [
-        "Switch|5601988375781",
-        "Switch|9120080076427"
+        "GBC|SGBCG447AB"
       ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
-        "3DS|4012927084120",
-        "DS|5030944092293",
-        "Game Boy|SGBOS306C",
-        "GameCube|5037930090288",
-        "PS2|5037930073045",
-        "PS2|5060138435841",
-        "PS2|5603625229211",
-        "PS2|711719379126",
-        "PS2|8717249596639",
-        "PS2|8717418057596",
-        "Switch|0045496428693",
-        "Switch|3391891995139",
-        "Switch|3499550376760",
-        "Switch|3760156481739",
-        "Switch|5026555067720",
-        "Switch|5601988375781",
-        "Switch|9120080076427",
-        "Wii|045496367596",
-        "Wii|4012927090848",
-        "Wii|45496900021",
-        "Wii|5030917060137",
-        "Wii|5030944109878",
-        "Wii|5051603226286",
-        "Wii|5055277011117"
+        "GBC|SGBCG447AB",
+        "PS2|3546430021064",
+        "PS2|5032921021333"
       ]
     },
-    "pricechartingLookups": 5251,
+    "pricechartingLookups": 5250,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3903,
-    "pricechartingLocalMatchCount": 3925,
+    "pricechartingUsableCount": 3902,
+    "pricechartingLocalMatchCount": 3924,
     "pricechartingLocalMissCount": 1326,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
@@ -404,7 +382,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.92039,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-08T01:40:58.857Z",
+    "fxFetchedAt": "2026-12-08T05:41:03.099Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -412,7 +390,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 648,
+      "observationCount": 665,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -425,7 +403,7 @@
         "2026-12-07T23:21:37.027Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-07T23:24:57.621Z"
+        "2026-12-08T05:24:02.074Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -1216,9 +1194,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Porto Santa Catarina",
+        "Avenida Sao Joao Da Madeira",
         "Almada Forum",
-        "Avenida Sao Joao Da Madeira"
+        "Porto Santa Catarina"
       ],
       "online": true,
       "inStore": true,
@@ -1477,10 +1455,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Glicínias Plaza",
-        "Aqua Portimao Shopping Centre",
+        "Ubbo",
         "Forum Castelo Branco",
-        "Ubbo"
+        "Aqua Portimao Shopping Centre",
+        "Glicínias Plaza"
       ],
       "online": true,
       "inStore": true,
@@ -1544,10 +1522,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Olhao Algarve Outlet",
-        "Ubbo",
+        "Oeiras Parque",
         "Serra Shopping",
-        "Oeiras Parque"
+        "Ubbo",
+        "Olhao Algarve Outlet"
       ],
       "online": true,
       "inStore": true,
@@ -2575,8 +2553,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Ubbo",
-        "Forum Algarve"
+        "Forum Algarve",
+        "Ubbo"
       ],
       "online": true,
       "inStore": true,
@@ -3539,14 +3517,14 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Braga Parque",
         "Avenida Sao Joao Da Madeira",
-        "Rio Sul Shopping",
-        "Forum Montijo",
-        "Alegro Sintra",
+        "Vila Nova de Gaia Republica",
         "Olhao Algarve Outlet",
-        "Vila Nova de Gaia Republica"
+        "Alegro Sintra",
+        "Forum Montijo",
+        "Rio Sul Shopping",
+        "Braga Parque",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -4259,10 +4237,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Guimaraes Shopping",
-        "Forum Montijo",
+        "Parque Nascente",
         "Forum Algarve",
-        "Parque Nascente"
+        "Forum Montijo",
+        "Guimaraes Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -5381,11 +5359,11 @@
       "stores": [
         "Estacao Viana",
         "Almada Forum",
-        "Braga Parque",
         "Avenida Sao Joao Da Madeira",
+        "Braga Parque",
         "Loures Shopping",
-        "Telheiras",
-        "Forum Coimbra"
+        "Forum Coimbra",
+        "Telheiras"
       ],
       "online": true,
       "inStore": true,
@@ -5578,10 +5556,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Coimbra",
-        "Forum Montijo",
+        "Oeiras Parque",
         "Torres Vedras Arena Shopping",
-        "Oeiras Parque"
+        "Forum Montijo",
+        "Coimbra"
       ],
       "online": true,
       "inStore": true,
@@ -6159,8 +6137,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Torres Vedras Arena Shopping",
-        "Parque Nascente"
+        "Parque Nascente",
+        "Torres Vedras Arena Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -6482,13 +6460,13 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Castelo Branco",
-        "Avenida Sao Joao Da Madeira",
-        "La Vie Funchal",
         "Vila Nova de Gaia Republica",
         "Coimbra",
         "Vila Real Nosso",
         "Guimaraes Shopping",
+        "La Vie Funchal",
+        "Avenida Sao Joao Da Madeira",
+        "Forum Castelo Branco",
         "Ubbo"
       ],
       "online": true,
@@ -6944,13 +6922,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "771719425151",
-      "boxName": "Singstar: Latino (Sem Microfones)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "0711719696278",
-      "boxName": "Buzz!: O Quiz Desportivo",
+      "boxId": "5030944051801",
+      "boxName": "Sims 2 Animais De Estimacao (Pets)",
       "platform": "PS2"
     },
     {
@@ -6959,13 +6932,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030944051801",
-      "boxName": "Sims 2 Animais De Estimacao (Pets)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5603625223769",
-      "boxName": "Bob O Construtor Festival Do Divertimento",
+      "boxId": "711719613374",
+      "boxName": "Tourist Trophy - The Real Riding Simulator",
       "platform": "PS2"
     },
     {
@@ -6979,23 +6947,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "711719613374",
-      "boxName": "Tourist Trophy - The Real Riding Simulator",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5030944058749",
-      "boxName": "Sims 2: Naufragos",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5603625188525",
-      "boxName": "Casper E O Trio Fantasmagorico",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5030930034962",
-      "boxName": "FIFA 2004",
+      "boxId": "0711719696278",
+      "boxName": "Buzz!: O Quiz Desportivo",
       "platform": "PS2"
     },
     {
@@ -7004,18 +6957,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "8437000366027",
-      "boxName": "Singstar: Rocks! (Sem Microfones)",
+      "boxId": "771719425151",
+      "boxName": "Singstar: Latino (Sem Microfones)",
       "platform": "PS2"
     },
     {
-      "boxId": "4005209051040",
-      "boxName": "Procura de Nemo",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719109617",
-      "boxName": "Eye Toy Play 3 (Juego)",
+      "boxId": "5603625188525",
+      "boxName": "Casper E O Trio Fantasmagorico",
       "platform": "PS2"
     },
     {
@@ -7029,8 +6977,58 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5603625223769",
+      "boxName": "Bob O Construtor Festival Do Divertimento",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030944058749",
+      "boxName": "Sims 2: Naufragos",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "4005209051040",
+      "boxName": "Procura de Nemo",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719109617",
+      "boxName": "Eye Toy Play 3 (Juego)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030930034962",
+      "boxName": "FIFA 2004",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "8437000366027",
+      "boxName": "Singstar: Rocks! (Sem Microfones)",
+      "platform": "PS2"
+    },
+    {
       "boxId": "711719697145",
       "boxName": "Singstar: Party (Sem Microfones)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5033211850372",
+      "boxName": "Noddy - Livro Magico",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719657743",
+      "boxName": "WRC 3 : FIA World Championship",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719688358",
+      "boxName": "Formula 1/F1 2005",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "4005209121439",
+      "boxName": "Disney Pixar Up - Altamente",
       "platform": "PS2"
     },
     {
@@ -7044,41 +7042,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "711719688358",
-      "boxName": "Formula 1/F1 2005",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5033211850372",
-      "boxName": "Noddy - Livro Magico",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719603023",
-      "boxName": "WRC - FIA World Rally Championship 4",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719657743",
-      "boxName": "WRC 3 : FIA World Championship",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5051272002679",
-      "boxName": "Teia da Carlota, A",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719674481",
-      "boxName": "Singstar: Pop (Sem Microfones)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719616757",
-      "boxName": "Singstar (Sem Microfones)",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5036675004666",
       "boxName": "Crescent Suzuki",
       "platform": "PS2"
@@ -7089,23 +7052,33 @@
       "platform": "PS2"
     },
     {
+      "boxId": "711719603023",
+      "boxName": "WRC - FIA World Rally Championship 4",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5051272002679",
+      "boxName": "Teia da Carlota, A",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719616757",
+      "boxName": "Singstar (Sem Microfones)",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5060057026502",
       "boxName": "Ferrari Challenge: Trofeo Pirelli",
       "platform": "PS2"
     },
     {
-      "boxId": "4005209121439",
-      "boxName": "Disney Pixar Up - Altamente",
+      "boxId": "5030930059040",
+      "boxName": "Mercenaries 2",
       "platform": "PS2"
     },
     {
       "boxId": "3546430025338",
       "boxName": "TD Overdrive",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719163718",
-      "boxName": "Stuart Little 3",
       "platform": "PS2"
     },
     {
@@ -7119,8 +7092,28 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5030917046711",
+      "boxName": "Pular A Cerca (Over the Edge)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "8717418185299",
+      "boxName": "Disney Sing It: High School Musical 3 (Sem Microfones)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719674481",
+      "boxName": "Singstar: Pop (Sem Microfones)",
+      "platform": "PS2"
+    },
+    {
       "boxId": "711719628880",
       "boxName": "Singstar: Legends (Sem Microfones)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5603625156487",
+      "boxName": "Virtual Tennis 2",
       "platform": "PS2"
     },
     {
@@ -7134,18 +7127,28 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030944045893",
-      "boxName": "NBA Live 06",
+      "boxId": "711719163718",
+      "boxName": "Stuart Little 3",
       "platform": "PS2"
     },
     {
-      "boxId": "5030930059040",
-      "boxName": "Mercenaries 2",
+      "boxId": "5051272000712",
+      "boxName": "Bob The Builder (Eye Toy)",
       "platform": "PS2"
     },
     {
       "boxId": "8717418191610",
       "boxName": "Disney Think Fast",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "8717418188573",
+      "boxName": "Bolt",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5743211850624",
+      "boxName": "Garfield 2",
       "platform": "PS2"
     },
     {
@@ -7159,28 +7162,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030917046711",
-      "boxName": "Pular A Cerca (Over the Edge)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5026555304764",
-      "boxName": "Dora - Journey To The Purple Planet",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5704652999907",
       "boxName": "Agente Hugo: Lemoon Twist",
       "platform": "PS2"
     },
     {
-      "boxId": "711719174554",
-      "boxName": "Singstar: Take That (Sem Microfones)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5603625156487",
-      "boxName": "Virtual Tennis 2",
+      "boxId": "5060050945718",
+      "boxName": "George De La Jungla",
       "platform": "PS2"
     },
     {
@@ -7199,6 +7187,11 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5030944045893",
+      "boxName": "NBA Live 06",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5017783014419",
       "boxName": "Mashed (12)",
       "platform": "PS2"
@@ -7206,11 +7199,6 @@
     {
       "boxId": "5060048310337",
       "boxName": "Smash Cars",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5017783019186",
-      "boxName": "Ultimate Pro Pinball: Xplosiv Range",
       "platform": "PS2"
     },
     {
@@ -7224,8 +7212,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "8717418286392",
-      "boxName": "Disney Sing It: Party Hits (Sem Microfones)",
+      "boxId": "8717418216948",
+      "boxName": "Disney's G-force",
       "platform": "PS2"
     },
     {
@@ -7239,18 +7227,23 @@
       "platform": "PS2"
     },
     {
-      "boxId": "711719759652",
-      "boxName": "Eye Toy Play Hero (Solo Juego)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719681045",
-      "boxName": "DJ - Decks and FX - House Edition",
+      "boxId": "711719613855",
+      "boxName": "DJ Decks & FX Live Session",
       "platform": "PS2"
     },
     {
       "boxId": "5603625228641",
       "boxName": "Jumper",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5603625188815",
+      "boxName": "O Caca Policias",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5060138432666",
+      "boxName": "Bussola Dourada",
       "platform": "PS2"
     },
     {
@@ -7264,13 +7257,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5060015524019",
-      "boxName": "Perfect Ace 2",
+      "boxId": "5060004761920",
+      "boxName": "Espn NBA Basketball 2K4",
       "platform": "PS2"
     },
     {
-      "boxId": "5060004761920",
-      "boxName": "Espn NBA Basketball 2K4",
+      "boxId": "5051272003997",
+      "boxName": "Cavalo d'Agua, O",
       "platform": "PS2"
     },
     {
@@ -7279,8 +7272,68 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5036675000606",
+      "boxName": "Air Ranger Rescue",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5032921015684",
       "boxName": "Salt Lake 2002",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5026555304764",
+      "boxName": "Dora - Journey To The Purple Planet",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5024866323009",
+      "boxName": "Pop Idol Official Game",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5017783029314",
+      "boxName": "Tube Mania",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "3700211502337",
+      "boxName": "Wild Water Adrenaline",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "3563650096146",
+      "boxName": "NGT - Next Generation Tennis 2003",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719174554",
+      "boxName": "Singstar: Take That (Sem Microfones)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5017783019186",
+      "boxName": "Ultimate Pro Pinball: Xplosiv Range",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "8717418286392",
+      "boxName": "Disney Sing It: Party Hits (Sem Microfones)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719759652",
+      "boxName": "Eye Toy Play Hero (Solo Juego)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719681045",
+      "boxName": "DJ - Decks and FX - House Edition",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5060015524019",
+      "boxName": "Perfect Ace 2",
       "platform": "PS2"
     },
     {
@@ -7294,18 +7347,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5017783029314",
-      "boxName": "Tube Mania",
-      "platform": "PS2"
-    },
-    {
       "boxId": "8717418224288",
       "boxName": "Disney Sing It: Pop Hits (Sem Microfones)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "8717418185299",
-      "boxName": "Disney Sing It: High School Musical 3 (Sem Microfones)",
       "platform": "PS2"
     },
     {
@@ -7316,11 +7359,6 @@
     {
       "boxId": "8717249597315",
       "boxName": "G-Force (Phoenix)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5060050945718",
-      "boxName": "George De La Jungla",
       "platform": "PS2"
     },
     {
@@ -7364,11 +7402,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5051272000712",
-      "boxName": "Bob The Builder (Eye Toy)",
-      "platform": "PS2"
-    },
-    {
       "boxId": "SPS2REALPUZ1",
       "boxName": "Realplay Puzzlesphere (No Sphere)",
       "platform": "PS2"
@@ -7376,16 +7409,6 @@
     {
       "boxId": "SPS2GETE002",
       "boxName": "Get On Da Mic (Sem Micropfone)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "8717418216948",
-      "boxName": "Disney's G-force",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "8717418188573",
-      "boxName": "Bolt",
       "platform": "PS2"
     },
     {
@@ -7424,11 +7447,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "711719613855",
-      "boxName": "DJ Decks & FX Live Session",
-      "platform": "PS2"
-    },
-    {
       "boxId": "711719338420",
       "boxName": "Peter Pan Regresso A Terra do Nunca",
       "platform": "PS2"
@@ -7439,11 +7457,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5743211850624",
-      "boxName": "Garfield 2",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5743211748518",
       "boxName": "Winter 2007",
       "platform": "PS2"
@@ -7451,16 +7464,6 @@
     {
       "boxId": "5603625188839",
       "boxName": "Escola de Sustos do Casper",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5603625188815",
-      "boxName": "O Caca Policias",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5060138432666",
-      "boxName": "Bussola Dourada",
       "platform": "PS2"
     },
     {
@@ -7494,11 +7497,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5051272003997",
-      "boxName": "Cavalo d'Agua, O",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5051272000705",
       "boxName": "An American Tail (3)",
       "platform": "PS2"
@@ -7521,11 +7519,6 @@
     {
       "boxId": "5036675001405",
       "boxName": "Centre Court HardHitter 2",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5036675000606",
-      "boxName": "Air Ranger Rescue",
       "platform": "PS2"
     },
     {
@@ -7584,11 +7577,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5024866323009",
-      "boxName": "Pop Idol Official Game",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5021290027787",
       "boxName": "Who Wants To Be A Millionaire? Party Ed.",
       "platform": "PS2"
@@ -7616,16 +7604,6 @@
     {
       "boxId": "4012927020319",
       "boxName": "International Track & Field",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "3700211502337",
-      "boxName": "Wild Water Adrenaline",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "3563650096146",
-      "boxName": "NGT - Next Generation Tennis 2003",
       "platform": "PS2"
     },
     {
@@ -7689,28 +7667,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "711719661085",
-      "boxName": "Formula One/F1 2006",
-      "platform": "PS2"
-    },
-    {
       "boxId": "711719102571",
       "boxName": "Singstar: Portugal Hits (Sem Microfones)",
       "platform": "PS2"
     },
     {
-      "boxId": "711719686866",
-      "boxName": "Buzz O Quiz Musical",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5603625228597",
-      "boxName": "Lara Croft Tomb Raider Anniversary",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719379126",
-      "boxName": "Gran Turismo Concept 2002",
+      "boxId": "711719661085",
+      "boxName": "Formula One/F1 2006",
       "platform": "PS2"
     },
     {
@@ -7719,8 +7682,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "711719920755",
-      "boxName": "Buzz Pop Music",
+      "boxId": "711719379126",
+      "boxName": "Gran Turismo Concept 2002",
       "platform": "PS2"
     },
     {
@@ -7729,8 +7692,23 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030944027288",
-      "boxName": "Fifa 2002",
+      "boxId": "5603625228597",
+      "boxName": "Lara Croft Tomb Raider Anniversary",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719920755",
+      "boxName": "Buzz Pop Music",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719686866",
+      "boxName": "Buzz O Quiz Musical",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030944078228",
+      "boxName": "FIFA 2010",
       "platform": "PS2"
     },
     {
@@ -7744,28 +7722,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5032921017374",
-      "boxName": "Hitman 2: Silent Assassin",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5030944078228",
-      "boxName": "FIFA 2010",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5030917072260",
       "boxName": "Guitar Hero 5 (So Jogo)",
       "platform": "PS2"
     },
     {
-      "boxId": "5030917030116",
-      "boxName": "Tony Hawks - American Wasteland",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "3760009392463",
-      "boxName": "Garfield: Al Rescate de Arlene",
+      "boxId": "5030944027288",
+      "boxName": "Fifa 2002",
       "platform": "PS2"
     },
     {
@@ -7774,8 +7737,33 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5032921017374",
+      "boxName": "Hitman 2: Silent Assassin",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "3760009392463",
+      "boxName": "Garfield: Al Rescate de Arlene",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "3546430117767",
+      "boxName": "Asterix & Obelix - XXL2 Mission Las Vegu",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030917030116",
+      "boxName": "Tony Hawks - American Wasteland",
+      "platform": "PS2"
+    },
+    {
       "boxId": "4005209100656",
       "boxName": "Bratz The Movie (U)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5603625240445",
+      "boxName": "Shrek's Carnival Craze",
       "platform": "PS2"
     },
     {
@@ -7789,23 +7777,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "3546430117767",
-      "boxName": "Asterix & Obelix - XXL2 Mission Las Vegu",
-      "platform": "PS2"
-    },
-    {
       "boxId": "3307210404428",
       "boxName": "Donald Duck PK",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "3307210247759",
-      "boxName": "Teenage Mutant Ninja Turtles (2007)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5743211850402",
-      "boxName": "Strawberry Shortcake: The Sweet Dreams",
       "platform": "PS2"
     },
     {
@@ -7814,13 +7787,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5021290020733",
-      "boxName": "Aqua Aqua 2",
+      "boxId": "5021290026278",
+      "boxName": "Tomb Raider - Legend **DNU** 5021290026070",
       "platform": "PS2"
     },
     {
-      "boxId": "3307210250032",
-      "boxName": "Pirates Of The Caribbean, Legend Of Jack",
+      "boxId": "5021290020733",
+      "boxName": "Aqua Aqua 2",
       "platform": "PS2"
     },
     {
@@ -7834,13 +7807,23 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5060057021774",
-      "boxName": "Intellivision Lives",
+      "boxId": "5020057020234",
+      "boxName": "Cel Damage Overdrive",
       "platform": "PS2"
     },
     {
-      "boxId": "5603625240445",
-      "boxName": "Shrek's Carnival Craze",
+      "boxId": "5030934031905",
+      "boxName": "Ty O Tigre da Tasmania",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5603625223936",
+      "boxName": "Triple Adventure Pack: Over The Hedge/ Madagascar/ Shrek 2",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5060125482131",
+      "boxName": "Puzzle Quest",
       "platform": "PS2"
     },
     {
@@ -7869,8 +7852,38 @@
       "platform": "PS2"
     },
     {
+      "boxId": "4012927023433",
+      "boxName": "Evolution Snowbarding",
+      "platform": "PS2"
+    },
+    {
       "boxId": "4005209103190",
       "boxName": "MX VS ATV Extreme Limite",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "3563650141150",
+      "boxName": "World War Zero",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "3307210247759",
+      "boxName": "Teenage Mutant Ninja Turtles (2007)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5743211850402",
+      "boxName": "Strawberry Shortcake: The Sweet Dreams",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "3307210250032",
+      "boxName": "Pirates Of The Caribbean, Legend Of Jack",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5060057021774",
+      "boxName": "Intellivision Lives",
       "platform": "PS2"
     },
     {
@@ -7896,21 +7909,6 @@
     {
       "boxId": "5030930060954",
       "boxName": "Rock Band - Solus",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5021290026278",
-      "boxName": "Tomb Raider - Legend **DNU** 5021290026070",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5020057020234",
-      "boxName": "Cel Damage Overdrive",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5030934031905",
-      "boxName": "Ty O Tigre da Tasmania",
       "platform": "PS2"
     },
     {
@@ -7964,11 +7962,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5603625223936",
-      "boxName": "Triple Adventure Pack: Over The Hedge/ Madagascar/ Shrek 2",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5450270005659",
       "boxName": "Pryzm",
       "platform": "PS2"
@@ -7976,11 +7969,6 @@
     {
       "boxId": "5060125484272",
       "boxName": "Secret Saturdays: Beast Of The 5th Sun",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5060125482131",
-      "boxName": "Puzzle Quest",
       "platform": "PS2"
     },
     {
@@ -8054,16 +8042,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "4012927023433",
-      "boxName": "Evolution Snowbarding",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "3563650141150",
-      "boxName": "World War Zero",
-      "platform": "PS2"
-    },
-    {
       "boxId": "3554540535074",
       "boxName": "Frank Herbert's Dune",
       "platform": "PS2"
@@ -8094,28 +8072,18 @@
       "platform": "PS2"
     },
     {
-      "boxId": "711719673262",
-      "boxName": "Buzz O Grande Quiz",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5603625229211",
       "boxName": "Ratatui",
       "platform": "PS2"
     },
     {
+      "boxId": "711719673262",
+      "boxName": "Buzz O Grande Quiz",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5051600222861",
       "boxName": "Lego Batman",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "3307210146533",
-      "boxName": "Prince Of Persia - Areias Do Tempo (Sands of Time)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "711719762225",
-      "boxName": "Singstar: 80s (Sem Microfones)",
       "platform": "PS2"
     },
     {
@@ -8129,13 +8097,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030917068102",
-      "boxName": "Guitar Hero Metallica (Solus)",
+      "boxId": "3307210146533",
+      "boxName": "Prince Of Persia - Areias Do Tempo (Sands of Time)",
       "platform": "PS2"
     },
     {
-      "boxId": "5707409002523",
-      "boxName": "Hugo Magia Na Floresta De Trollwoods",
+      "boxId": "711719762225",
+      "boxName": "Singstar: 80s (Sem Microfones)",
       "platform": "PS2"
     },
     {
@@ -8144,8 +8112,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030917025983",
-      "boxName": "Tony Hawk's Underground 2",
+      "boxId": "5707409002523",
+      "boxName": "Hugo Magia Na Floresta De Trollwoods",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030917068102",
+      "boxName": "Guitar Hero Metallica (Solus)",
       "platform": "PS2"
     },
     {
@@ -8154,18 +8127,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5060004766178",
-      "boxName": "SEGA Classics collection (12)",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5032921021333",
       "boxName": "Backyard Wrestling 2",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5026555300896",
-      "boxName": "Midnight Club",
       "platform": "PS2"
     },
     {
@@ -8174,18 +8137,28 @@
       "platform": "PS2"
     },
     {
-      "boxId": "711719616146",
-      "boxName": "Jet Li : Rise to Honor",
-      "platform": "PS2"
-    },
-    {
       "boxId": "711719293521",
       "boxName": "Time Crisis 2 (No Gun)",
       "platform": "PS2"
     },
     {
+      "boxId": "4005209110907",
+      "boxName": "Bratz: Girls Really Rock",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030917025983",
+      "boxName": "Tony Hawk's Underground 2",
+      "platform": "PS2"
+    },
+    {
       "boxId": "711719416357",
       "boxName": "Singstar: R&B (Sem Microfones)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5060004766178",
+      "boxName": "SEGA Classics collection (12)",
       "platform": "PS2"
     },
     {
@@ -8204,8 +8177,18 @@
       "platform": "PS2"
     },
     {
+      "boxId": "5026555300896",
+      "boxName": "Midnight Club",
+      "platform": "PS2"
+    },
+    {
       "boxId": "5017783017694",
       "boxName": "Gunbird",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719616146",
+      "boxName": "Jet Li : Rise to Honor",
       "platform": "PS2"
     },
     {
@@ -8241,11 +8224,6 @@
     {
       "boxId": "4005209111058",
       "boxName": "Spongebob Squarepants - Globs Of Doom",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "4005209110907",
-      "boxName": "Bratz: Girls Really Rock",
       "platform": "PS2"
     },
     {
@@ -8379,18 +8357,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030944034606",
-      "boxName": "Harry Potter E A Pedra Filosofal",
-      "platform": "PS2"
-    },
-    {
       "boxId": "4012927022061",
       "boxName": "Metal Gear Solid 2: Sons Of Liberty",
       "platform": "PS2"
     },
     {
-      "boxId": "5026555307079",
-      "boxName": "Canis Canem Edit (AKA Bully)",
+      "boxId": "5030944034606",
+      "boxName": "Harry Potter E A Pedra Filosofal",
       "platform": "PS2"
     },
     {
@@ -8399,23 +8372,33 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5030944046050",
-      "boxName": "Padrinho, O",
-      "platform": "PS2"
-    },
-    {
       "boxId": "711719621959",
       "boxName": "Sly 2 Bando de Espertalhoes",
       "platform": "PS2"
     },
     {
-      "boxId": "5030917049194",
-      "boxName": "Guitar Hero 3 Legends of Rock (So Jogo",
+      "boxId": "5026555307079",
+      "boxName": "Canis Canem Edit (AKA Bully)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030944046050",
+      "boxName": "Padrinho, O",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "711719176510",
+      "boxName": "Sly 3: Honor Among Thieves",
       "platform": "PS2"
     },
     {
       "boxId": "5603625184107",
       "boxName": "Dragon Quest: The Journey Of The Cursed King",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5055060920749",
+      "boxName": "Devil May Cry 2 (2 Disc)",
       "platform": "PS2"
     },
     {
@@ -8429,13 +8412,13 @@
       "platform": "PS2"
     },
     {
-      "boxId": "711719176510",
-      "boxName": "Sly 3: Honor Among Thieves",
+      "boxId": "4005209030441",
+      "boxName": "WWE Smackdown - Just Bring It!",
       "platform": "PS2"
     },
     {
-      "boxId": "5030930048921",
-      "boxName": "Namco Museum 50th Aniversary",
+      "boxId": "5030917049194",
+      "boxName": "Guitar Hero 3 Legends of Rock (So Jogo",
       "platform": "PS2"
     },
     {
@@ -8454,28 +8437,28 @@
       "platform": "PS2"
     },
     {
-      "boxId": "5055060920749",
-      "boxName": "Devil May Cry 2 (2 Disc)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5030945112167",
-      "boxName": "Fifa 14",
-      "platform": "PS2"
-    },
-    {
       "boxId": "4012927024072",
       "boxName": "Castlevania",
       "platform": "PS2"
     },
     {
-      "boxId": "4005209030441",
-      "boxName": "WWE Smackdown - Just Bring It!",
+      "boxId": "3348542145191",
+      "boxName": "Half Life (15)",
       "platform": "PS2"
     },
     {
-      "boxId": "3348542145191",
-      "boxName": "Half Life (15)",
+      "boxId": "3307210203526",
+      "boxName": "Rayman 10th Anniversary 3 Title Pack",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "093992098353",
+      "boxName": "Silent Line: Armored Core",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030930048921",
+      "boxName": "Namco Museum 50th Aniversary",
       "platform": "PS2"
     },
     {
@@ -8486,6 +8469,11 @@
     {
       "boxId": "711719228820",
       "boxName": "Ridge Racer V (5)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030945112167",
+      "boxName": "Fifa 14",
       "platform": "PS2"
     },
     {
@@ -8536,16 +8524,6 @@
     {
       "boxId": "3348542196957",
       "boxName": "Red Ninja End of Honour (18)",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "3307210203526",
-      "boxName": "Rayman 10th Anniversary 3 Title Pack",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "093992098353",
-      "boxName": "Silent Line: Armored Core",
       "platform": "PS2"
     },
     {
@@ -8694,13 +8672,13 @@
       "platform": "Switch"
     },
     {
-      "boxId": "5030944123508",
-      "boxName": "FIFA 21",
+      "boxId": "5035225124045",
+      "boxName": "FIFA 22",
       "platform": "Switch"
     },
     {
-      "boxId": "5035225124045",
-      "boxName": "FIFA 22",
+      "boxId": "5030944123508",
+      "boxName": "FIFA 21",
       "platform": "Switch"
     },
     {
@@ -8729,43 +8707,13 @@
       "platform": "Switch"
     },
     {
-      "boxId": "045496421335",
-      "boxName": "Doom (2016) Sem DLC",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "0045496427924",
-      "boxName": "Monster Hunter Stories 2",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "4020628684129",
-      "boxName": "Let's Sing 2022 (Sem Microfones)",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "045496429225",
-      "boxName": "Big Brain Academy: Batalla de Ingenio",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "5051892215206",
-      "boxName": "LEGO DC Super-Villains (Sem DLC or Minifig)",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "5021290083684",
-      "boxName": "Final Fantasy X HD Only (Sem X-2)",
-      "platform": "Switch"
-    },
-    {
       "boxId": "045496425685",
       "boxName": "Tetris 99 (No Subscription Code)",
       "platform": "Switch"
     },
     {
-      "boxId": "8059617109332",
-      "boxName": "Monster Energy Supercross 2: The Official Videogame",
+      "boxId": "045496421335",
+      "boxName": "Doom (2016) Sem DLC",
       "platform": "Switch"
     },
     {
@@ -8774,13 +8722,68 @@
       "platform": "Switch"
     },
     {
-      "boxId": "4020628639525",
-      "boxName": "Let's Sing 2023 (Solo Jogo)",
+      "boxId": "4020628684129",
+      "boxName": "Let's Sing 2022 (Sem Microfones)",
       "platform": "Switch"
     },
     {
       "boxId": "3665962027310",
       "boxName": "Ravenswatch",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "5021290083684",
+      "boxName": "Final Fantasy X HD Only (Sem X-2)",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "0045496427924",
+      "boxName": "Monster Hunter Stories 2",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "3512899118935",
+      "boxName": "Farming Simulator 2017",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "8059617109332",
+      "boxName": "Monster Energy Supercross 2: The Official Videogame",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "5060528036849",
+      "boxName": "DC Liga De Supermascotas: Aventuras De Krypto & Ace",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "4020628639525",
+      "boxName": "Let's Sing 2023 (Solo Jogo)",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "2200023647925",
+      "boxName": "Borderlands 1 Only (Sem DLC)",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "045496479251",
+      "boxName": "Disney Illusion Island",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "045496429225",
+      "boxName": "Big Brain Academy: Batalla de Ingenio",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "045496422585",
+      "boxName": "Nintendo Labo Toy-Con 04: VR (Jogo Only)",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "5051892215206",
+      "boxName": "LEGO DC Super-Villains (Sem DLC or Minifig)",
       "platform": "Switch"
     },
     {
@@ -8794,11 +8797,6 @@
       "platform": "Switch"
     },
     {
-      "boxId": "4020628640569",
-      "boxName": "Let's Sing ABBA (Solo Jogo)",
-      "platform": "Switch"
-    },
-    {
       "boxId": "8059617107673",
       "boxName": "Monster Energy Supercross - The Official Videogame",
       "platform": "Switch"
@@ -8809,8 +8807,13 @@
       "platform": "Switch"
     },
     {
-      "boxId": "3760156485904",
-      "boxName": "Bluecoats, The - North vs South",
+      "boxId": "5060201659235",
+      "boxName": "Guilty Gear 20th Anniversary Edition",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "3700664529066",
+      "boxName": "Instant Sports Winter Games",
       "platform": "Switch"
     },
     {
@@ -8819,13 +8822,13 @@
       "platform": "Switch"
     },
     {
-      "boxId": "2200023647925",
-      "boxName": "Borderlands 1 Only (Sem DLC)",
+      "boxId": "4020628640569",
+      "boxName": "Let's Sing ABBA (Solo Jogo)",
       "platform": "Switch"
     },
     {
-      "boxId": "045496479251",
-      "boxName": "Disney Illusion Island",
+      "boxId": "3760156485904",
+      "boxName": "Bluecoats, The - North vs South",
       "platform": "Switch"
     },
     {
@@ -8846,11 +8849,6 @@
     {
       "boxId": "5026555067638",
       "boxName": "Sid Meiers Civilization VI",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "3512899118935",
-      "boxName": "Farming Simulator 2017",
       "platform": "Switch"
     },
     {
@@ -8924,11 +8922,6 @@
       "platform": "Switch"
     },
     {
-      "boxId": "5060528036849",
-      "boxName": "DC Liga De Supermascotas: Aventuras De Krypto & Ace",
-      "platform": "Switch"
-    },
-    {
       "boxId": "5060528034685",
       "boxName": "Spirit: La Gran Aventura de Fortu",
       "platform": "Switch"
@@ -8936,11 +8929,6 @@
     {
       "boxId": "5060264375585",
       "boxName": "Bounty Battle: The Ultimate Indie Brawler",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "5060201659235",
-      "boxName": "Guilty Gear 20th Anniversary Edition",
       "platform": "Switch"
     },
     {
@@ -9099,18 +9087,8 @@
       "platform": "Switch"
     },
     {
-      "boxId": "3700664529066",
-      "boxName": "Instant Sports Winter Games",
-      "platform": "Switch"
-    },
-    {
       "boxId": "3391892014938",
       "boxName": "Family Trainer (w/ 2 Leg Straps)",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "045496422585",
-      "boxName": "Nintendo Labo Toy-Con 04: VR (Jogo Only)",
       "platform": "Switch"
     },
     {
@@ -9144,13 +9122,8 @@
       "platform": "Switch"
     },
     {
-      "boxId": "5902367641856",
-      "boxName": "Witcher 3: Wild Hunt",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "0045496479046",
-      "boxName": "Minecraft Legends (Sem DLC)",
+      "boxId": "5055277046577",
+      "boxName": "Demon Slayer: Kimetsu No Yaiba: The Hinokami Chronicles",
       "platform": "Switch"
     },
     {
@@ -9159,8 +9132,18 @@
       "platform": "Switch"
     },
     {
+      "boxId": "4020628554972",
+      "boxName": "Let's Sing 2026 (Game Only)",
+      "platform": "Switch"
+    },
+    {
       "boxId": "3307216114383",
       "boxName": "Assassin's Creed III/3 Remastered",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "5902367641856",
+      "boxName": "Witcher 3: Wild Hunt",
       "platform": "Switch"
     },
     {
@@ -9169,28 +9152,18 @@
       "platform": "Switch"
     },
     {
-      "boxId": "3391892010138",
-      "boxName": "Jump Force - Deluxe Edition (Offline)",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "9120080076908",
-      "boxName": "Star Wars Racer & Commando",
-      "platform": "Switch"
-    },
-    {
       "boxId": "5051893240535",
       "boxName": "Lego Marvel Super Heroes",
       "platform": "Switch"
     },
     {
-      "boxId": "4020628554972",
-      "boxName": "Let's Sing 2026 (Game Only)",
+      "boxId": "0811949032959",
+      "boxName": "Ori and The Blind Forest",
       "platform": "Switch"
     },
     {
-      "boxId": "0811949032959",
-      "boxName": "Ori and The Blind Forest",
+      "boxId": "0045496479046",
+      "boxName": "Minecraft Legends (Sem DLC)",
       "platform": "Switch"
     },
     {
@@ -9204,8 +9177,8 @@
       "platform": "Switch"
     },
     {
-      "boxId": "4012927085271",
-      "boxName": "Yu-Gi-Oh! Legacy of the Duellist: Link Evolution (No Cards)",
+      "boxId": "3391892010138",
+      "boxName": "Jump Force - Deluxe Edition (Offline)",
       "platform": "Switch"
     },
     {
@@ -9224,13 +9197,33 @@
       "platform": "Switch"
     },
     {
-      "boxId": "5055277046577",
-      "boxName": "Demon Slayer: Kimetsu No Yaiba: The Hinokami Chronicles",
+      "boxId": "9120080076908",
+      "boxName": "Star Wars Racer & Commando",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "8059617107147",
+      "boxName": "MXGP3 - The Official Motocross Videogame",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "5060264378821",
+      "boxName": "Cry Babies Magic Tears: The Big Game",
       "platform": "Switch"
     },
     {
       "boxId": "3391891994941",
       "boxName": "One Piece Unlimited World",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "4012927085271",
+      "boxName": "Yu-Gi-Oh! Legacy of the Duellist: Link Evolution (No Cards)",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "3760156482088",
+      "boxName": "Flashback Collector's Edition (With MetalCard)",
       "platform": "Switch"
     },
     {
@@ -9254,13 +9247,23 @@
       "platform": "Switch"
     },
     {
+      "boxId": "9120080076090",
+      "boxName": "MX vs ATV: All Out",
+      "platform": "Switch"
+    },
+    {
       "boxId": "5060528035705",
       "boxName": "PJ Masks: Heroes De La Night",
       "platform": "Switch"
     },
     {
-      "boxId": "5060264378821",
-      "boxName": "Cry Babies Magic Tears: The Big Game",
+      "boxId": "5056635607249",
+      "boxName": "Hellboy: Web of Wyrd",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "5056635600455",
+      "boxName": "SpongeBob SquarePants: Krusty Cook-Off",
       "platform": "Switch"
     },
     {
@@ -9379,18 +9382,8 @@
       "platform": "Switch"
     },
     {
-      "boxId": "3760156482088",
-      "boxName": "Flashback Collector's Edition (With MetalCard)",
-      "platform": "Switch"
-    },
-    {
       "boxId": "5026555067089",
       "boxName": "LA Noire",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "9120080076090",
-      "boxName": "MX vs ATV: All Out",
       "platform": "Switch"
     },
     {
@@ -9416,21 +9409,6 @@
     {
       "boxId": "810023038917",
       "boxName": "Yurukill: The Calumniation Games",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "810023036715",
-      "boxName": "Disgaea 6 - Defiance Of Destiny",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "8059617107147",
-      "boxName": "MXGP3 - The Official Motocross Videogame",
-      "platform": "Switch"
-    },
-    {
-      "boxId": "7350002937488",
-      "boxName": "House in Fata Morgana, The: Dreams of the Revenants (Sem DLC)",
       "platform": "Switch"
     }
   ],
@@ -9769,9 +9747,9 @@
         "Disponível online"
       ],
       "stores": [
-        "Porto Santa Catarina",
+        "Avenida Sao Joao Da Madeira",
         "Almada Forum",
-        "Avenida Sao Joao Da Madeira"
+        "Porto Santa Catarina"
       ],
       "online": true,
       "inStore": true,
@@ -9898,10 +9876,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Olhao Algarve Outlet",
-        "Ubbo",
+        "Oeiras Parque",
         "Serra Shopping",
-        "Oeiras Parque"
+        "Ubbo",
+        "Olhao Algarve Outlet"
       ],
       "online": true,
       "inStore": true,
@@ -10281,8 +10259,8 @@
         "Disponível online"
       ],
       "stores": [
-        "Ubbo",
-        "Forum Algarve"
+        "Forum Algarve",
+        "Ubbo"
       ],
       "online": true,
       "inStore": true,
@@ -11109,21 +11087,21 @@
         "Disponível online"
       ],
       "stores": [
-        "Serra Shopping",
-        "Oeiras Parque",
-        "Centro Vasco Da Gama",
-        "Forum Algarve",
         "Telheiras",
-        "Glicínias Plaza",
-        "Braga Parque",
-        "Forum Castelo Branco",
-        "Forum Madeira",
-        "Rio Sul Shopping",
-        "Barreiro B Planet",
-        "Ubbo",
-        "Estacao Viana",
+        "Coimbra",
         "Vila Real Nosso",
-        "Coimbra"
+        "Estacao Viana",
+        "Ubbo",
+        "Barreiro B Planet",
+        "Rio Sul Shopping",
+        "Forum Madeira",
+        "Forum Castelo Branco",
+        "Braga Parque",
+        "Serra Shopping",
+        "Glicínias Plaza",
+        "Forum Algarve",
+        "Centro Vasco Da Gama",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -11450,10 +11428,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Olhao Algarve Outlet",
         "Forum Viseu",
-        "Forum Castelo Branco",
-        "Oeiras Parque"
+        "Olhao Algarve Outlet",
+        "Oeiras Parque",
+        "Forum Castelo Branco"
       ],
       "online": true,
       "inStore": true,
@@ -11768,10 +11746,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Torres Vedras Arena Shopping",
-        "Madeira Shopping",
+        "Ubbo",
         "Forum Viseu",
-        "Ubbo"
+        "Madeira Shopping",
+        "Torres Vedras Arena Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -11962,17 +11940,17 @@
         "Disponível online"
       ],
       "stores": [
-        "Maia Shopping",
-        "Porto Alameda",
-        "Alegro Sintra",
-        "Guimaraes Shopping",
-        "Lisboa Chiado",
         "Barreiro B Planet",
-        "Avenida Sao Joao Da Madeira",
-        "Loures Shopping",
+        "Lisboa Chiado",
+        "Guimaraes Shopping",
+        "Alegro Sintra",
+        "Porto Alameda",
         "Madeira Shopping",
+        "Loures Shopping",
+        "Avenida Sao Joao Da Madeira",
         "Serra Shopping",
-        "Forum Algarve"
+        "Forum Algarve",
+        "Maia Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -12165,9 +12143,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Guimaraes Shopping",
+        "Torres Vedras Arena Shopping",
         "Porto Santa Catarina",
         "Alegro Sintra",
+        "Guimaraes Shopping",
         "Forum Viseu",
         "Ubbo",
         "La Vie Funchal",
@@ -12176,7 +12155,6 @@
         "Forum Castelo Branco",
         "Madeira Shopping",
         "Braga Parque",
-        "Torres Vedras Arena Shopping",
         "Telheiras",
         "Forum Algarve",
         "Centro Vasco Da Gama",
@@ -13083,10 +13061,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Glicínias Plaza",
-        "Aqua Portimao Shopping Centre",
+        "Ubbo",
         "Forum Castelo Branco",
-        "Ubbo"
+        "Aqua Portimao Shopping Centre",
+        "Glicínias Plaza"
       ],
       "online": true,
       "inStore": true,
@@ -14251,14 +14229,14 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
-        "Braga Parque",
         "Avenida Sao Joao Da Madeira",
-        "Rio Sul Shopping",
-        "Forum Montijo",
-        "Alegro Sintra",
+        "Vila Nova de Gaia Republica",
         "Olhao Algarve Outlet",
-        "Vila Nova de Gaia Republica"
+        "Alegro Sintra",
+        "Forum Montijo",
+        "Rio Sul Shopping",
+        "Braga Parque",
+        "Oeiras Parque"
       ],
       "online": true,
       "inStore": true,
@@ -14842,10 +14820,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Guimaraes Shopping",
-        "Forum Montijo",
+        "Parque Nascente",
         "Forum Algarve",
-        "Parque Nascente"
+        "Forum Montijo",
+        "Guimaraes Shopping"
       ],
       "online": true,
       "inStore": true,
@@ -15643,11 +15621,11 @@
       "stores": [
         "Estacao Viana",
         "Almada Forum",
-        "Braga Parque",
         "Avenida Sao Joao Da Madeira",
+        "Braga Parque",
         "Loures Shopping",
-        "Telheiras",
-        "Forum Coimbra"
+        "Forum Coimbra",
+        "Telheiras"
       ],
       "online": true,
       "inStore": true,
@@ -15840,10 +15818,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Coimbra",
-        "Forum Montijo",
+        "Oeiras Parque",
         "Torres Vedras Arena Shopping",
-        "Oeiras Parque"
+        "Forum Montijo",
+        "Coimbra"
       ],
       "online": true,
       "inStore": true,

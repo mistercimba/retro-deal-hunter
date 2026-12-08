@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T01:48:47.499Z",
+  "generatedAt": "2026-12-08T05:48:50.474Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -40,7 +40,7 @@
       "partitionCount": 4,
       "maxPartitionDepth": 3,
       "partitionStrategy": "numeric-range:sellPrice",
-      "observedNbHitsMin": 77,
+      "observedNbHitsMin": 73,
       "observedNbHitsMax": 1478,
       "complete": true,
       "incompleteReason": null
@@ -255872,11 +255872,10 @@
       "sellPrice": 18,
       "cashPrice": 4,
       "exchangePrice": 6,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Oeiras Parque"
@@ -412897,7 +412896,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Almada Forum",
         "Avenida Sao Joao Da Madeira",
         "Barreiro B Planet",
         "Lisboa Chiado"
@@ -473325,7 +473323,6 @@
       ],
       "stores": [
         "Alegro Sintra",
-        "Barra Shopping",
         "Braga Parque",
         "Forum Viseu",
         "Rio Sul Shopping",
@@ -738499,47 +738496,25 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-07T21:48:17.761Z",
+    "previousGeneratedAt": "2026-12-08T01:48:47.499Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 2,
+    "removedOnlineCount": 1,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 24,
-    "changedProductCount": 24,
+    "availabilityChangedCount": 3,
+    "changedProductCount": 3,
     "addedOnlineKeys": [],
     "removedOnlineKeys": [
-      "Switch|5601988375781",
-      "Switch|9120080076427"
+      "GBC|SGBCG447AB"
     ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "3DS|4012927084120",
-      "DS|5030944092293",
-      "Game Boy|SGBOS306C",
-      "GameCube|5037930090288",
-      "PS2|5037930073045",
-      "PS2|5060138435841",
-      "PS2|5603625229211",
-      "PS2|711719379126",
-      "PS2|8717249596639",
-      "PS2|8717418057596",
-      "Switch|0045496428693",
-      "Switch|3391891995139",
-      "Switch|3499550376760",
-      "Switch|3760156481739",
-      "Switch|5026555067720",
-      "Switch|5601988375781",
-      "Switch|9120080076427",
-      "Wii|045496367596",
-      "Wii|4012927090848",
-      "Wii|45496900021",
-      "Wii|5030917060137",
-      "Wii|5030944109878",
-      "Wii|5051603226286",
-      "Wii|5055277011117"
+      "GBC|SGBCG447AB",
+      "PS2|3546430021064",
+      "PS2|5032921021333"
     ]
   }
 }
