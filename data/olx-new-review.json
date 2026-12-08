@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T02:23:58.600Z",
+    "generatedAt": "2026-12-08T05:24:02.074Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -26,20 +26,20 @@
     "disabledByAcquiredTargetCount": 21,
     "feedbackSuppressedCount": 267,
     "feedbackSuppressedReasons": {
-      "terminal-card:wanted-only": 4,
-      "terminal-card:unsupported-platform": 170,
+      "terminal-card:unsupported-platform": 169,
       "terminal-card:standalone-accessory": 87,
-      "terminal-card:per-item-catalogue": 6
+      "terminal-card:wanted-only": 4,
+      "terminal-card:per-item-catalogue": 7
     },
     "directLinksFound": 1686,
     "candidates": 4,
-    "eligible": 101,
+    "eligible": 102,
     "newCandidates": 4,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 18815,
-    "reviewQueueRemaining": 18815,
+    "detailDeferred": 18798,
+    "reviewQueueRemaining": 18798,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -316,7 +316,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 102,
+          "uniqueIds": 100,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -327,7 +327,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 99,
+          "uniqueIds": 98,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -349,7 +349,7 @@
           "query": "jogos nes",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -361,7 +361,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -383,7 +383,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 43,
-          "seenStreak": 4,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -405,7 +405,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,20 +469,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 91,
+      "queuedForVisual": 92,
       "attemptedListings": 6,
-      "completedThisRun": 87,
-      "cacheHitsThisRun": 81,
+      "completedThisRun": 92,
+      "cacheHitsThisRun": 86,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 4,
+      "deferredThisRun": 0,
       "noImagesThisRun": 0,
       "imagesSelected": 29,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 50044,
+      "elapsedMs": 78533,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -500,13 +500,12 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 233,
-        "deferred": 4
+        "completed": 241
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 2,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
@@ -519,35 +518,31 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJKG9h",
-      "url": "https://www.olx.pt/d/anuncio/2-jogos-para-ps2-IDJKG9h.html",
-      "title": "2 Jogos para Ps2",
-      "description": "Conjunto de dois jogos para PlayStation 2: X-men Next Dimension (completo com manual) Teenage Mutant Ninja Turtles Smash-Up (sem manual) 17€ preço do conjunto dos 2 jogos. Entrego em mão em Leiria.",
-      "price": 17,
+      "id": "IDJmZxc",
+      "url": "https://www.olx.pt/d/anuncio/disney-mulan-f1-game-boy-color-lote-jogos-originais-IDJmZxc.html",
+      "title": "Disney Mulan + F1 Game Boy Color – Lote Jogos Originais",
+      "description": "Lote de 2 jogos para Game Boy Color: Disney Mulan e F1 Racing. Ambos originais, em bom estado e totalmente funcionais. Cartuchos testados e a funcionar sem problemas. Jogos clássicos da consola portatil.",
+      "price": 20,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/fkc9y2td5iug-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gmtw06p2y6gu-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/fkc9y2td5iug-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zu5jkmra5k9o2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/u0yfai10fwdn1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/fkc9y2td5iug-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gmtw06p2y6gu-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gmtw06p2y6gu-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T02:31:30.207Z",
+      "fetchedAt": "2026-12-08T05:30:31.456Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "2 Jogos para Ps2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 17,
+        "advertisedTitle": "Disney Mulan + F1 Game Boy Color – Lote Jogos Originais",
+        "advertisedPlatform": "GBC",
+        "advertisedPrice": 20,
         "currency": "EUR",
-        "description": "Conjunto de dois jogos para PlayStation 2: X-men Next Dimension (completo com manual) Teenage Mutant Ninja Turtles Smash-Up (sem manual) 17€ preço do conjunto dos 2 jogos. Entrego em mão em Leiria.",
+        "description": "Lote de 2 jogos para Game Boy Color: Disney Mulan e F1 Racing. Ambos originais, em bom estado e totalmente funcionais. Cartuchos testados e a funcionar sem problemas. Jogos clássicos da consola portatil.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/fkc9y2td5iug-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zu5jkmra5k9o2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/u0yfai10fwdn1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/fkc9y2td5iug-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gmtw06p2y6gu-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gmtw06p2y6gu-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
@@ -558,16 +553,16 @@
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
           "exclusions": [
-            "manual 17 preco do conjunto dos 2 jogos"
+            "problemas"
           ]
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Teenage Mutant Ninja Turtles Smash-Up",
-            "platform": "PS2",
+            "label": "F-1 World Grand Prix",
+            "platform": "GBC",
             "edition": null,
-            "region": "PAL",
+            "region": "EUR",
             "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
@@ -579,10 +574,10 @@
           },
           {
             "type": "game",
-            "label": "X-Men Next Dimension",
-            "platform": "PS2",
+            "label": "Disney's Mulan",
+            "platform": "Game Boy",
             "edition": null,
-            "region": "PAL",
+            "region": "EUR",
             "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
@@ -593,14 +588,29 @@
             "packagingOnly": false
           },
           {
-            "type": "item-count",
-            "label": "2 Jogos para Ps2",
-            "platform": "PS2",
+            "type": "game",
+            "label": "F-1 World Grand Prix",
+            "platform": "GBC",
             "edition": null,
-            "region": null,
+            "region": "EUR",
             "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 2,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney's Mulan",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -617,8 +627,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "2 Jogos para Ps2",
-          "advertisedPlatform": "PS2",
+          "advertisedTitle": "Disney Mulan + F1 Game Boy Color – Lote Jogos Originais",
+          "advertisedPlatform": "GBC",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -637,18 +647,28 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
+      "platform": "GBC",
+      "identifiedTarget": "GBC",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 70,
+      "discoveryPriority": 120,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Bundle",
+          "query": "lote gameboy",
           "overlapTerms": [
-            "ps2"
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote game boy color",
+          "overlapTerms": [
+            "lote",
+            "boy",
+            "color"
           ],
           "confidenceBonus": 5
         }
@@ -656,11 +676,11 @@
       "dealType": "Bundle",
       "priority": 125,
       "dealScore": 105,
-      "effectivePrice": 17,
+      "effectivePrice": 20,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 17,
-        "effectivePrice": 17,
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
         "saleMode": "advertised",
         "note": null
       },
@@ -668,8 +688,12 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "PS2",
-          "query": "jogos ps2"
+          "label": "Bundle",
+          "query": "lote gameboy"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote game boy color"
         }
       ],
       "verdict": "REVIEW",
@@ -682,106 +706,184 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 17,
+        "headlinePriceEur": 20,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 17,
+        "effectivePriceEur": 20,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 17,
-            "status": "unknown",
-            "evidence": "Conjunto de dois jogos para PlayStation 2: X-men Next Dimension (completo com manual) Teenage Mutant Ninja Turtles Smash-Up (sem manual) 17€ preço do conjunto dos 2 jogos. Entrego em mão em Leiria."
-          }
-        ],
+        "priceVariants": [],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-08T02:23:58.600Z",
-        "detailSelectedAt": "2026-12-08T02:29:35.137Z",
-        "detailFetchedAt": "2026-12-08T02:31:30.207Z",
+        "firstDirectObservedAt": "2026-11-28T05:24:25.321Z",
+        "detailSelectedAt": "2026-11-28T11:30:35.550Z",
+        "detailFetchedAt": "2026-12-08T05:30:31.456Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDHOQf8",
-      "url": "https://www.olx.pt/d/anuncio/nintendo-ds-dsi-3ds-26000-jogos-in-1-IDHOQf8.html",
-      "title": "Nintendo DS DSI 3DS +26000 Jogos in 1",
-      "description": "Cartridge com +26000 jogos! 64GB. Vários Emulatores. Compatível com DS, DSI, 3DS. Envio por correio Sem interesse em trocas.",
-      "price": 25,
+      "id": "IDJKHdx",
+      "url": "https://www.olx.pt/d/anuncio/consola-master-system-e-6-jogos-IDJKHdx.html",
+      "title": "Consola Master System e 6 jogos",
+      "description": "Vendo consola Master System 2 Com Control Stick, comando e cabos E 6 jogos: Strider 2 Indiana Jones Super Tennis Sonic 2 Desert speedtrap Simpsons",
+      "price": 100,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vmh7hgtvekdp1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/j0ysjwev8yg51-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vmh7hgtvekdp1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pof23mzq1tz32-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/p4f89ua6fwy82-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/u0lhue9ci84h-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/mjftgkakw1ws3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vmh7hgtvekdp1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j0ysjwev8yg51-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xxn8jenouoml2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u0n2p5nd4t1l1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j0ysjwev8yg51-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T02:30:57.088Z",
+      "fetchedAt": "2026-12-08T05:30:10.450Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Nintendo DS DSI 3DS +26000 Jogos in 1",
-        "advertisedPlatform": "3DS",
-        "advertisedPrice": 25,
+        "advertisedTitle": "Consola Master System e 6 jogos",
+        "advertisedPlatform": "Master System",
+        "advertisedPrice": 100,
         "currency": "EUR",
-        "description": "Cartridge com +26000 jogos! 64GB. Vários Emulatores. Compatível com DS, DSI, 3DS. Envio por correio Sem interesse em trocas.",
+        "description": "Vendo consola Master System 2 Com Control Stick, comando e cabos E 6 jogos: Strider 2 Indiana Jones Super Tennis Sonic 2 Desert speedtrap Simpsons",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vmh7hgtvekdp1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pof23mzq1tz32-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/p4f89ua6fwy82-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/u0lhue9ci84h-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/mjftgkakw1ws3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vmh7hgtvekdp1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j0ysjwev8yg51-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xxn8jenouoml2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u0n2p5nd4t1l1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j0ysjwev8yg51-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 26000,
+          "statedCount": 6,
           "soldSignal": false,
-          "exclusionSignal": true,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
-          "exclusions": [
-            "interesse em trocas"
-          ]
+          "exclusions": []
         },
         "visualEvidence": [
           {
-            "type": "accessory",
-            "label": "Nintendo DS Flashcart / SD Card",
-            "platform": "DS",
+            "type": "console",
+            "label": "Sega Master System II",
+            "platform": "Master System",
             "edition": null,
             "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
-            "blocksAutomatedValuation": true,
+            "blocksAutomatedValuation": false,
             "reproRisk": false,
-            "fakeRisk": true,
+            "fakeRisk": false,
             "packagingOnly": false
           },
           {
-            "type": "console",
-            "label": "Nintendo DS",
-            "platform": "DS",
+            "type": "accessory",
+            "label": "The Sega Control Stick",
+            "platform": "Master System",
             "edition": null,
             "region": null,
-            "confidence": 0.9,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Indiana Jones e a Última Cruzada",
+            "platform": "Master System",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Tennis",
+            "platform": "Master System",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sonic the Hedgehog 2",
+            "platform": "Master System",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Desert Speedtrap",
+            "platform": "Master System",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Strider II",
+            "platform": "Master System",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Simpsons: Bart vs. the Space Mutants",
+            "platform": "Master System",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
             "sourceImageIndex": 2,
             "count": 0,
             "excluded": false,
@@ -800,8 +902,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo DS DSI 3DS +26000 Jogos in 1",
-          "advertisedPlatform": "3DS",
+          "advertisedTitle": "Consola Master System e 6 jogos",
+          "advertisedPlatform": "Master System",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -810,36 +912,36 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          },
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
+        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "3DS",
-      "identifiedTarget": "3DS",
+      "platform": "Master System",
+      "identifiedTarget": "Master System",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 60,
-      "identifiedTargetPriority": 120,
-      "matchedQueryEvidence": [],
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Sega",
+          "query": "jogos master system",
+          "overlapTerms": [
+            "master",
+            "system"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
       "dealType": "Bundle",
-      "priority": 120,
-      "dealScore": 105,
-      "effectivePrice": 25,
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 90,
+      "effectivePrice": 100,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": 25,
+        "advertisedPrice": 100,
+        "effectivePrice": 100,
         "saleMode": "advertised",
         "note": null
       },
@@ -847,8 +949,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "N64",
-          "query": "jogos nintendo 64"
+          "label": "Sega",
+          "query": "jogos master system"
         }
       ],
       "verdict": "REVIEW",
@@ -861,9 +963,164 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
+        "headlinePriceEur": 100,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
+        "effectivePriceEur": 100,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-08T02:23:58.600Z",
+        "detailSelectedAt": "2026-12-08T05:29:43.973Z",
+        "detailFetchedAt": "2026-12-08T05:30:10.450Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIMIiU",
+      "url": "https://www.olx.pt/d/anuncio/castlevania-circle-of-the-moon-gameboy-advance-IDIMIiU.html",
+      "title": "Castlevania circle of the moon gameboy advance",
+      "description": "Cartucho original castlevania circle of the moon para nintendo gameboy advance. Tem pilha nova. Entrego em mãos na zona da cidade de Aveiro, ou posso enviar via ctt mediante pagamento antecipado do jogo + portes",
+      "price": 30,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/49t4yhyzqmzm3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/49t4yhyzqmzm3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/tscbktiz2q7w1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7hmqyvk0eows1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/kfcy43mi5hre-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0copnvvbveko1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/49t4yhyzqmzm3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-08T02:30:19.295Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Castlevania circle of the moon gameboy advance",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 30,
+        "currency": "EUR",
+        "description": "Cartucho original castlevania circle of the moon para nintendo gameboy advance. Tem pilha nova. Entrego em mãos na zona da cidade de Aveiro, ou posso enviar via ctt mediante pagamento antecipado do jogo + portes",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/49t4yhyzqmzm3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/tscbktiz2q7w1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7hmqyvk0eows1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/kfcy43mi5hre-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0copnvvbveko1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/49t4yhyzqmzm3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Castlevania: Circle of the Moon",
+            "platform": "GBA",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Castlevania: Circle of the Moon",
+        "visualPlatform": "GBA",
+        "visualEdition": null,
+        "visualRegion": "EUR",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Castlevania circle of the moon gameboy advance",
+          "advertisedPlatform": "GBA",
+          "visualTitle": "Castlevania: Circle of the Moon",
+          "visualPlatform": "GBA",
+          "visualEdition": null,
+          "visualRegion": "EUR",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 55,
+      "identifiedTargetPriority": 60,
+      "matchedQueryEvidence": [
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance",
+          "overlapTerms": [
+            "gameboy",
+            "advance"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 60,
+      "dealScore": 45,
+      "effectivePrice": 30,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 30,
+        "effectivePrice": 30,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 30,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 30,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -875,7 +1132,7 @@
         "version": 1,
         "firstDirectObservedAt": "2026-12-05T17:24:55.495Z",
         "detailSelectedAt": "2026-12-05T17:31:17.336Z",
-        "detailFetchedAt": "2026-12-08T02:30:57.088Z",
+        "detailFetchedAt": "2026-12-08T02:30:19.295Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -886,57 +1143,70 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDIRxbn",
-      "url": "https://www.olx.pt/d/anuncio/suporte-para-20-jogos-com-caixa-game-boy-gb-gbc-gba-IDIRxbn.html",
-      "title": "Suporte para 20 Jogos \"Com caixa\" Game Boy GB/GBC/GBA",
-      "description": "Suporte para 20 Jogos \"Com caixa\" Game Boy GB/GBC/GBA Uma unidade: 9€. Duas Unidades: 16€. *Jogos das fotos e caixas não incluídos. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mesmo é feito pelos correios/CTT. Não são aceites devoluções, exceto em casos pontuais.",
-      "price": 9,
+      "id": "IDJaKKn",
+      "url": "https://www.olx.pt/d/anuncio/jogo-nintendo-gameboy-metroid-IDJaKKn.html",
+      "title": "Jogo Nintendo GameBoy Metroid",
+      "description": "Jogo Nintendo Gameboy Advance. Metroid Fusion Jogo testado, 100% original e funcional. A label está ligeiramente estragada como visível nas fotos. Acompanha de caixa protetora com capa impressa. Entrega em mão na zona de Carcavelos/Oeiras Envio pelos ctt acresce o valor das despesas de envio Não envio a cobrança",
+      "price": 40,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/g4usxkh4py4a3-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/eerhicpl79213-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/g4usxkh4py4a3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/5f0p93dch7lb2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/62ezy2b2yqg82-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/udb43hj4die42-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/m0ofbwqd7y0m3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/g4usxkh4py4a3-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/eerhicpl79213-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/el2nzldd3gz02-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nqn4e1w73cdo3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ge6xpx6f2kb3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4r0ui8jup2so3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/eerhicpl79213-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T02:31:13.537Z",
+      "fetchedAt": "2026-12-08T02:30:46.381Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Suporte para 20 Jogos \"Com caixa\" Game Boy GB/GBC/GBA",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 9,
+        "advertisedTitle": "Jogo Nintendo GameBoy Metroid",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": 40,
         "currency": "EUR",
-        "description": "Suporte para 20 Jogos \"Com caixa\" Game Boy GB/GBC/GBA Uma unidade: 9€. Duas Unidades: 16€. *Jogos das fotos e caixas não incluídos. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mesmo é feito pelos correios/CTT. Não são aceites devoluções, exceto em casos pontuais.",
+        "description": "Jogo Nintendo Gameboy Advance. Metroid Fusion Jogo testado, 100% original e funcional. A label está ligeiramente estragada como visível nas fotos. Acompanha de caixa protetora com capa impressa. Entrega em mão na zona de Carcavelos/Oeiras Envio pelos ctt acresce o valor das despesas de envio Não envio a cobrança",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/g4usxkh4py4a3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/5f0p93dch7lb2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/62ezy2b2yqg82-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/udb43hj4die42-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/m0ofbwqd7y0m3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/g4usxkh4py4a3-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/eerhicpl79213-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/el2nzldd3gz02-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nqn4e1w73cdo3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ge6xpx6f2kb3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4r0ui8jup2so3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/eerhicpl79213-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 20,
+          "statedCount": null,
           "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": true,
-          "exclusions": [
-            "jogos das fotos e caixas"
-          ]
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
         },
         "visualEvidence": [
           {
-            "type": "accessory",
-            "label": "Suporte para Jogos Game Boy",
-            "platform": "Game Boy",
+            "type": "console",
+            "label": "Game Boy Advance SP",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Metroid Fusion",
+            "platform": "GBA",
             "edition": null,
             "region": null,
             "confidence": 0.95,
@@ -949,19 +1219,19 @@
             "packagingOnly": false
           },
           {
-            "type": "game",
-            "label": "Pokémon Special Pikachu Edition",
-            "platform": "Game Boy",
+            "type": "packaging-only",
+            "label": "Custom Case / Repro Box for Metroid Fusion",
+            "platform": "GBA",
             "edition": null,
             "region": null,
             "confidence": 0.9,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 2,
             "count": 0,
-            "excluded": true,
+            "excluded": false,
             "blocksAutomatedValuation": false,
-            "reproRisk": false,
+            "reproRisk": true,
             "fakeRisk": false,
-            "packagingOnly": false
+            "packagingOnly": true
           }
         ],
         "visualTitle": null,
@@ -973,8 +1243,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Suporte para 20 Jogos \"Com caixa\" Game Boy GB/GBC/GBA",
-          "advertisedPlatform": "GBA",
+          "advertisedTitle": "Jogo Nintendo GameBoy Metroid",
+          "advertisedPlatform": "Game Boy",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -985,38 +1255,38 @@
         },
         "conflicts": [
           {
-            "type": "excluded-item-visible",
+            "type": "visual-blocking-risk",
             "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
+            "message": "High-confidence visual evidence blocks automated valuation."
           }
         ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
+      "platform": "Game Boy",
+      "identifiedTarget": "Game Boy",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 55,
-      "identifiedTargetPriority": 125,
+      "identifiedTargetPriority": 60,
       "matchedQueryEvidence": [
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "GBA",
+          "query": "jogos gameboy advance",
           "overlapTerms": [
-            "boy"
+            "gameboy"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 75,
-      "effectivePrice": 9,
+      "dealType": "Single",
+      "priority": 60,
+      "dealScore": 40,
+      "effectivePrice": 40,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 9,
-        "effectivePrice": 9,
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
         "saleMode": "advertised",
         "note": null
       },
@@ -1024,8 +1294,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Game Boy",
-          "query": "jogos game boy"
+          "label": "GBA",
+          "query": "jogos gameboy advance"
         }
       ],
       "verdict": "REVIEW",
@@ -1038,240 +1308,21 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 9,
+        "headlinePriceEur": 40,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 9,
+        "effectivePriceEur": 40,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 9,
-            "status": "unknown",
-            "evidence": "Suporte para 20 Jogos \"Com caixa\" Game Boy GB/GBC/GBA Uma unidade: 9€. Duas Unidades: 16€. *Jogos das fotos e caixas não incluídos. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mes"
-          },
-          {
-            "priceEur": 16,
-            "status": "unknown",
-            "evidence": "Suporte para 20 Jogos \"Com caixa\" Game Boy GB/GBC/GBA Uma unidade: 9€. Duas Unidades: 16€. *Jogos das fotos e caixas não incluídos. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mes"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-07T02:23:58.361Z",
-        "detailSelectedAt": "2026-12-07T02:29:08.234Z",
-        "detailFetchedAt": "2026-12-08T02:31:13.537Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKI9n",
-      "url": "https://www.olx.pt/d/anuncio/2-jogos-para-ps1-IDJKI9n.html",
-      "title": "2 Jogos para Ps1",
-      "description": "Conjunto de dois jogos para PlayStation 1. Sem manuais. Caixas em mau estado. Vendido no estado em que se encontram. 12€ Entrego em mão em Leiria.",
-      "price": 12,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/4fwylijxppcr3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4fwylijxppcr3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/lmkxe6o38aze1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/och4duvzxh332-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/uumx1aeaqd5v3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vazu4s1xitp03-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4fwylijxppcr3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-08T02:31:33.406Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "2 Jogos para Ps1",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": 12,
-        "currency": "EUR",
-        "description": "Conjunto de dois jogos para PlayStation 1. Sem manuais. Caixas em mau estado. Vendido no estado em que se encontram. 12€ Entrego em mão em Leiria.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4fwylijxppcr3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/lmkxe6o38aze1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/och4duvzxh332-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/uumx1aeaqd5v3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vazu4s1xitp03-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4fwylijxppcr3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "manuais"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Tomb Raider II",
-            "platform": "PS1",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Moto Racer World Tour",
-            "platform": "PS1",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "2 Jogos para Ps1",
-            "platform": "PS1",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "2 Jogos para Ps1",
-          "advertisedPlatform": "PS1",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS1",
-      "identifiedTarget": "PS1",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "PS1",
-          "query": "jogos ps1",
-          "overlapTerms": [
-            "ps1"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 75,
-      "effectivePrice": 12,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 12,
-        "effectivePrice": 12,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "PS1",
-          "query": "jogos ps1"
-        },
-        {
-          "label": "PS1",
-          "query": "jogos playstation 1"
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 12,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 12,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 12,
-            "status": "unknown",
-            "evidence": "Conjunto de dois jogos para PlayStation 1. Sem manuais. Caixas em mau estado. Vendido no estado em que se encontram. 12€ Entrego em mão em Leiria."
-          }
-        ],
+        "priceVariants": [],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-08T02:23:58.600Z",
-        "detailSelectedAt": "2026-12-08T02:29:35.137Z",
-        "detailFetchedAt": "2026-12-08T02:31:33.406Z",
+        "firstDirectObservedAt": "2026-12-05T17:24:55.495Z",
+        "detailSelectedAt": "2026-12-05T17:31:17.336Z",
+        "detailFetchedAt": "2026-12-08T02:30:46.381Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1281,5 +1332,5 @@
       }
     }
   ],
-  "generationId": "52a3a764-9988-4f1f-8a74-38c3aa01959b"
+  "generationId": "bd8cb075-5cbf-4695-883f-5c5e77494476"
 }
