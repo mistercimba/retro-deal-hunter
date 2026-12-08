@@ -1,6 +1,63 @@
 {
   "version": 1,
   "entries": {
+    "ce0eba7be663e4e3da77a0c41a709fbc2bb872c9a265c7c49f9ec029d59dda98": {
+      "createdAt": "2026-12-08T17:24:03.523Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Resident Evil 4",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Resident Evil Code: Veronica X",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "b3f77a8f58fdbf9bd3b9745e028e9adcdf2f519ea6e372e883d4ee27d29fb079": {
+      "createdAt": "2026-12-08T17:24:01.395Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Nes Classic 150 Games",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
     "2f4438166bcc9cf7d33a450a44e634175a2e455d62ff28eff365ca11be12ab62": {
       "createdAt": "2026-12-08T16:24:18.622Z",
       "model": "gemini-3.5-flash-lite",
@@ -58440,5 +58497,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-08T16:24:18.622Z"
+  "updatedAt": "2026-12-08T17:24:03.523Z"
 }

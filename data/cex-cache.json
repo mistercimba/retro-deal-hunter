@@ -177729,7 +177729,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|resident evil 4": {
-      "fetchedAt": "2026-12-06T18:23:34.665Z",
+      "fetchedAt": "2026-12-08T17:24:30.283Z",
       "query": "Resident Evil 4",
       "platform": "GameCube",
       "confidence": "high",
@@ -177963,18 +177963,16 @@
             "Disponível online"
           ],
           "stores": [
-            "Leiria Shopping",
-            "Porto Santa Catarina",
-            "Braga Avenida Central",
-            "Vila Nova de Gaia Republica",
-            "Aveiro",
-            "Forum Montijo",
-            "Forum Viseu",
-            "Ubbo",
-            "La Vie Funchal",
+            "Serra Shopping",
             "Rio Sul Shopping",
-            "Torres Vedras Arena Shopping",
-            "Serra Shopping"
+            "La Vie Funchal",
+            "Ubbo",
+            "Forum Viseu",
+            "Forum Montijo",
+            "Aveiro",
+            "Vila Nova de Gaia Republica",
+            "Braga Avenida Central",
+            "Porto Santa Catarina"
           ],
           "score": 115,
           "titleScore": 1,
@@ -178275,7 +178273,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|game|resident evil code veronica x": {
-      "fetchedAt": "2026-12-06T18:23:35.502Z",
+      "fetchedAt": "2026-12-08T17:24:30.663Z",
       "query": "Resident Evil Code: Veronica X",
       "platform": "GameCube",
       "confidence": "none",
@@ -178453,16 +178451,15 @@
             "Disponível online"
           ],
           "stores": [
-            "Porto Santa Catarina",
-            "La Vie Funchal",
-            "Barreiro B Planet",
-            "Avenida Sao Joao Da Madeira",
-            "Forum Castelo Branco",
-            "Glicínias Plaza",
-            "Forum Algarve",
+            "Oeiras Parque",
             "Leiria Shopping",
+            "Forum Algarve",
+            "Glicínias Plaza",
             "Maia Shopping",
-            "Oeiras Parque"
+            "Avenida Sao Joao Da Madeira",
+            "Barreiro B Planet",
+            "La Vie Funchal",
+            "Porto Santa Catarina"
           ],
           "score": 115,
           "titleScore": 1,
@@ -236240,7 +236237,311 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|nes|game|zelda ii the adventure of link nes version doree gold fah fourreau": {
+      "fetchedAt": "2026-12-08T17:24:29.887Z",
+      "query": "Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau",
+      "platform": "NES",
+      "confidence": "low",
+      "match": {
+        "boxId": "045496630331C",
+        "boxName": "Zelda II: The Adventures of Link, Sem Caixa",
+        "categoryName": "NES Jogos",
+        "sellPrice": 50,
+        "cashPrice": 27,
+        "exchangePrice": 34,
+        "availability": [],
+        "stores": [],
+        "score": 76.2,
+        "titleScore": 0.462,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "ii"
+        ],
+        "resultNumbering": [
+          "ii"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "loose",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496630331C"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "045496630331B",
+          "boxName": "Zelda II: The Adventures of Link, Sem Manual, Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 95,
+          "cashPrice": 52,
+          "exchangePrice": 64,
+          "availability": [],
+          "stores": [],
+          "score": 72.9,
+          "titleScore": 0.429,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496630331B"
+        },
+        {
+          "boxId": "045496630331AB",
+          "boxName": "Zelda II: The Adventures of Link, + Manual, Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 125,
+          "cashPrice": 78,
+          "exchangePrice": 91,
+          "availability": [],
+          "stores": [],
+          "score": 72.9,
+          "titleScore": 0.429,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496630331AB"
+        },
+        {
+          "boxId": "045496630331A",
+          "boxName": "Zelda II: The Adventures of Link, Perfeito",
+          "categoryName": "NES Jogos",
+          "sellPrice": 180,
+          "cashPrice": 113,
+          "exchangePrice": 131,
+          "availability": [],
+          "stores": [],
+          "score": 72.9,
+          "titleScore": 0.429,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "ii"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496630331A"
+        },
+        {
+          "boxId": "045496630386C",
+          "boxName": "Super Mario Bros. 2, Sem Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 32,
+          "cashPrice": 14,
+          "exchangePrice": 18,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "Aveiro",
+            "Leiria Shopping",
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 45.4,
+          "titleScore": 0.154,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "ii"
+          ],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496630386C"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "adf03b8f-b64f-4353-a231-6b1d9e675492"
+  "generationId": "ab53c3c8-668f-493c-8b5a-9c7e4c08d675"
 }

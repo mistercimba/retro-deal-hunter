@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-08T16:23:19.757Z
+Generated: 2026-12-08T17:23:12.381Z
 Detail provider: direct-browser
-New candidates received: 138
+New candidates received: 139
 Carried from previous queue: 299
-Review queue considered: 437
-Uncached candidates before retention: 435
+Review queue considered: 438
+Uncached candidates before retention: 438
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 135 (0 stale + 135 over capacity)
+Evicted by queue retention: 138 (0 stale + 138 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda SNES | Jeux de console super Nintendo nes zelda | 50.00 EUR | — | SNES explicit/inferred in search listing | Jeux de console super Nintendo nes zelda - Rare Jeux de console super Nintendo nes , the legend of zelda a link to the past , cartouche seul, original d'époque, version fra , en bon état. | — | [Open on Vinted](https://www.vinted.pt/items/11127185365-jeux-de-console-super-nintendo-nes-zelda) |
+| Zelda NES | Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau | 59.90 EUR | — | NES confirmed | Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau - Je vends le jeu Zelda II: The Adventure of Link sur Nintendo NES, version dorée (Gold), accompagné de son fourreau. Une p… | — | [Open on Vinted](https://www.vinted.pt/items/10906067715-zelda-ii-the-adventure-of-link-nes-version-doree-gold-fah-fourreau) |
 
 ## Deferred
 
-- Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau — remains in bounded persistent queue; detail budget exhausted for this run
+- Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Gold Cartridge – Original PAL FRA with Nintendo Sleeve — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES – Cartouche dorée originale — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,12 +321,7 @@ Terminal detail failures evicted: 0
 - Gamecube + 2 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube grise câbles carte mémoire et jeu WarioWare — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Donkey Konga – Nintendo GameCube – Complet avec 2 Bongos — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Jeux GameCube enfants Super Mario Sunshine,Ratatouille,. — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux gamecube japonais – mario, luigi, smash bros — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeux Nintendo Gamecube au détail ou en lot — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot de 2 manettes filaires Switch — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo Switch 1 — Obvious non-game/accessory/packaging listing
