@@ -63,35 +63,13 @@ const consoleAndGames = entry({
 assert.equal(olxQueueTier(consoleAndGames), 1,
   'console-and-games evidence retains its existing urgent Tier-1 treatment rather than requiring a Tier-2 lane');
 
+// Magic is no longer a search target (#19): even a large card collection gets no strategic lane.
 const magicBulk = entry({
   id: 'magic-bulk',
   title: 'Coleção de 300 cartas Magic The Gathering',
   query: 'colecao cartas magic'
 });
-assert.equal(evidence(magicBulk)?.target, 'Magic Bulk', 'substantial Magic-card collections qualify');
-
-const magicStorage = entry({
-  id: 'magic-storage',
-  title: 'Deck box Magic para guardar cartas',
-  query: 'colecao cartas magic'
-});
-assert.equal(evidence(magicStorage), null, 'Magic storage is not a strategic bulk candidate');
-
-const magicCardBoxStorage = entry({
-  id: 'magic-card-box-storage',
-  title: 'Caixa de Cartas Magic The Gathering com Espaço para Dados',
-  query: 'colecao cartas magic'
-});
-assert.equal(evidence(magicCardBoxStorage), null,
-  'a card box with explicit storage use cannot borrow Magic-bulk lane eligibility');
-
-const magicCommanderBox = entry({
-  id: 'magic-commander-box',
-  title: 'Caixa Jogo MTG Commander Ur Dragon',
-  query: 'colecao cartas magic'
-});
-assert.equal(evidence(magicCommanderBox), null,
-  'a Magic product box without substantial-card evidence cannot enter the bulk lane');
+assert.equal(evidence(magicBulk), null, 'retired Magic target never qualifies for the strategic lane');
 
 const incompatible = entry({
   id: 'mixed-platform',

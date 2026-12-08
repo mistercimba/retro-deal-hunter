@@ -206,7 +206,7 @@ function buildReport(meta, candidates) {
     `Plausible candidates: ${candidates.length}`,
     `New plausible candidates: ${meta.newCandidateCount}`,
     '',
-    '> Candidate means worth reviewing. It does not mean the listing is a deal or authentic. Magic only enters as bulk/collection; cheap standalone consoles are leads. PSP is excluded.',
+    '> Candidate means worth reviewing. It does not mean the listing is a deal or authentic. Cheap standalone consoles are leads. PSP is excluded.',
     ''
   ];
 
@@ -241,7 +241,7 @@ function buildNewReport(meta, newCandidates) {
     `New raw listings: ${meta.newCount}`,
     `New plausible candidates: ${newCandidates.length}`,
     '',
-    '> Daily deal-hunter queue: valuable games, lots, cheap console leads and Magic bulk/collections. Sega is collected but deliberately lower-priority unless the price is exceptional.',
+    '> Daily deal-hunter queue: valuable games, lots and cheap console leads. Sega is collected but deliberately lower-priority unless the price is exceptional.',
     ''
   ];
 

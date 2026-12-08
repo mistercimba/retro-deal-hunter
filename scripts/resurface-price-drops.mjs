@@ -136,7 +136,7 @@ function buildOlxReview(generatedAt, items) {
     return `| ${escape(item.dealType)} | ${escape(item.platform)} | ${escape(item.title || '(sem título)')} | ${escape(price)} | ${escape(item.location || '—')} | ${escape(item.verdict)} | [Abrir anúncio](${item.url}) |`;
   }).join('\n');
 
-  return `# New OLX retro candidates\n\nGenerated: ${generatedAt}\nCandidates: ${items.length}\n\n> New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed; Magic means a real bulk/collection, not tiny lots or accessories.\n\n| Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |\n|---|---|---|---:|---|---|---|\n${rows || '| — | — | Sem candidatos | — | — | — | — |'}\n`;
+  return `# New OLX retro candidates\n\nGenerated: ${generatedAt}\nCandidates: ${items.length}\n\n> New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.\n\n| Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |\n|---|---|---|---:|---|---|---|\n${rows || '| — | — | Sem candidatos | — | — | — | — |'}\n`;
 }
 
 export async function resurfaceVintedPriceDrops(options = {}) {
