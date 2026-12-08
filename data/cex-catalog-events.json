@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-07T21:48:19.503Z",
-    "catalogGeneratedAt": "2026-12-07T21:48:17.761Z",
+    "generatedAt": "2026-12-08T01:48:49.051Z",
+    "catalogGeneratedAt": "2026-12-08T01:48:47.499Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5253,
+    "currentOnlineCount": 5251,
     "trackedProductCount": 16535,
-    "eventCount": 19,
+    "eventCount": 2,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 9,
-      "OUT_OF_STOCK": 10,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 2,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,194 +23,24 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "RESTOCK",
-      "key": "DS|045496465667",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "045496465667",
-      "boxName": "Naruto Ninja Council",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496465667"
-    },
-    {
       "type": "OUT_OF_STOCK",
-      "key": "DS|4005209136730",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "4005209136730",
-      "boxName": "Penguins of Madagascar",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209136730"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "DS|5030935046762",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5030935046762",
-      "boxName": "Fifa 06",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030935046762"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|5055060942178",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5055060942178",
-      "boxName": "Neopets Puzzle Adventure",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5055060942178"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Game Boy|SGBOS078C",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Game Boy",
-      "boxId": "SGBOS078C",
-      "boxName": "Chessmaster, The, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS078C"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Game Boy|SGBOS217C",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Game Boy",
-      "boxId": "SGBOS217C",
-      "boxName": "Lucky Luke, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS217C"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "GameCube|SLEGGCS167C",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "SLEGGCS167C",
-      "boxName": "Mario Kart Double Dash (Com Zelda Bonus Disc), Sem Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS167C"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "GBC|SGBCG262C",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG262C",
-      "boxName": "Mummy Returns, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG262C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "GBC|SGBCG364C",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG364C",
-      "boxName": "Spider-Man, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG364C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1442A",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1442A",
-      "boxName": "Gran Turismo: The Real Driving Simulator, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1442A"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS1|SPS1G201A",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G201A",
-      "boxName": "One Piece: Grand Battle!, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G201A"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|3348542164628",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3348542164628",
-      "boxName": "Dark Angel",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3348542164628"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|3554540520070",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3554540520070",
-      "boxName": "Atlantis III - The New World",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3554540520070"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5021290027398",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5021290027398",
-      "boxName": "Bionicle Heroes",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5021290027398"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5026555302364",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5026555302364",
-      "boxName": "Red Dead Revolver",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555302364"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5060125480434",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5060125480434",
-      "boxName": "Zombie Virus",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125480434"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|SLEGPS2S1445A",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "SLEGPS2S1445A",
-      "boxName": "Project Zero 3, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1445A"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|SLEGPS2S1668B",
-      "at": "2026-12-07T21:48:19.503Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "SLEGPS2S1668B",
-      "boxName": "Silent Hill 2 (2 Disc), + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1668B"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|3701529502170",
-      "at": "2026-12-07T21:48:19.503Z",
+      "key": "Switch|5601988375781",
+      "at": "2026-12-08T01:48:49.051Z",
       "freshnessState": "live-confirmed",
       "platform": "Switch",
-      "boxId": "3701529502170",
-      "boxName": "My Universe Pets Edition",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3701529502170"
+      "boxId": "5601988375781",
+      "boxName": "Fire Emblem: Three Houses",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5601988375781"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|9120080076427",
+      "at": "2026-12-08T01:48:49.051Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "9120080076427",
+      "boxName": "Kingdoms of Amalur: Re-Reckoning",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=9120080076427"
     }
   ]
 }
