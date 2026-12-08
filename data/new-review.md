@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-08T13:22:59.511Z
+Generated: 2026-12-08T14:23:25.949Z
 Detail provider: direct-browser
-New candidates received: 105
+New candidates received: 222
 Carried from previous queue: 299
-Review queue considered: 404
-Uncached candidates before retention: 403
+Review queue considered: 521
+Uncached candidates before retention: 520
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 103 (0 stale + 103 over capacity)
+Evicted by queue retention: 220 (0 stale + 220 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda - NES | 55.00 EUR | — | NES confirmed | The Legend of Zelda - NES - Jeux sur Nintendo - The Legend of Zelda Parfait état | — | [Open on Vinted](https://www.vinted.pt/items/10794956142-the-legend-of-zelda-nes) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées ici. Une cartouche gardée de côté. Cette compilation Zelda est la plus complète jamais sortie sur GBA — de la NES originale aux… | — | [Open on Vinted](https://www.vinted.pt/items/11127640336-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de console super Nintendo nes zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link - NES - Version Dorée (Gold) FAH + Fourreau — remains in bounded persistent queue; detail budget exhausted for this run
@@ -242,6 +241,7 @@ Terminal detail failures evicted: 0
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de 3 plaques métalliques internes de dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 notices de sécurité Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -276,6 +276,7 @@ Terminal detail failures evicted: 0
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux gamecube : need for speed underground + ssx on tour — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +325,7 @@ Terminal detail failures evicted: 0
 - Lot jeux Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Jeux GameCube enfants Super Mario Sunshine,Ratatouille,. — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda lot lampes ambiance — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube Platinum DOL-001 – 2 manettes + 2 cartes mémoire + câbles — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Support de charge pour Nintendo switch — Obvious non-game/accessory/packaging listing
+- Support pour Console Wii officiel Nintendo RVL-017 — Obvious non-game/accessory/packaging listing

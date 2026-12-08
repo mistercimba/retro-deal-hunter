@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T13:23:56.466Z",
-    "sourceReviewGeneratedAt": "2026-12-08T13:22:59.511Z",
-    "sourceCandidatesGeneratedAt": "2026-12-08T13:21:31.222Z",
+    "generatedAt": "2026-12-08T14:23:41.915Z",
+    "sourceReviewGeneratedAt": "2026-12-08T14:23:25.949Z",
+    "sourceCandidatesGeneratedAt": "2026-12-08T14:21:29.848Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 53,
-    "visualInputCount": 54,
+    "freshCandidateInputCount": 178,
+    "visualInputCount": 179,
     "enabled": true,
-    "eligibleCount": 54,
+    "eligibleCount": 179,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 4,
+      "zelda-other": 6,
       "gamecube": 3,
-      "ps1-ps2": 42,
-      "bundle": 2,
-      "other": 2
+      "ps1-ps2": 151,
+      "bundle": 6,
+      "other": 12
     },
     "selectedByBucket": {
       "zelda-nes": 1,
@@ -30,37 +30,37 @@
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 3,
+      "zelda-other": 5,
       "gamecube": 1,
-      "ps1-ps2": 41,
-      "bundle": 1,
-      "other": 2
+      "ps1-ps2": 150,
+      "bundle": 5,
+      "other": 12
     },
-    "completedCount": 3,
-    "failedCount": 0,
-    "deferredCount": 3,
+    "completedCount": 0,
+    "failedCount": 6,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 48,
+    "deferredByBudget": 173,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 4,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
       "cachePath": "D:\\a\\retro-deal-hunter\\retro-deal-hunter\\data\\vinted-visual-cache.json",
       "minRequestIntervalMs": 7000,
-      "circuitBreakerOpen": false,
+      "circuitBreakerOpen": true,
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "fallbackApiRequests": 3,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 3,
-      "transientRetries": 3,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -68,280 +68,15 @@
       "fallbackActivations": 1,
       "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
-      "circuitBreakerReason": null,
-      "resilienceCircuitBreakerOpen": false,
-      "resilienceCircuitBreakerReason": null,
+      "circuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "resilienceCircuitBreakerOpen": true,
+      "resilienceCircuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "listingBudgetMs": 25000,
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 1
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "10794956142",
-      "title": "The Legend of Zelda - NES",
-      "price": "55.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/10794956142-the-legend-of-zelda-nes",
-      "components": [
-        {
-          "label": "NES Game Cartridge Sleeve",
-          "type": "accessory",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 3,
-          "sourceImageIndexes": [
-            3
-          ]
-        },
-        {
-          "label": "The Legend of Zelda",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": "FAH",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1,
-            2
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "NES Game Cartridge Sleeve",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 3,
-            "sourceImageIndexes": [
-              3
-            ]
-          },
-          {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1,
-              2
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 55,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 27.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0364
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 55,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "NES",
-        "category": "nes",
-        "label": "NES",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "49e6512873ab81aa0c63e39ef357bc301fedf0d1b41c77e52032ee6517b3eb82"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11137077453",
-      "title": "Lot gamecube + jeux Pokémon / Mario / need for speed",
-      "price": "160.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11137077453-lot-gamecube-jeux-pokemon-mario-need-for-speed",
-      "components": [
-        {
-          "label": "Nintendo GameCube Controller Indigo",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Controller White",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed Underground",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller Indigo",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Controller White",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed Underground",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 160,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 40,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 160,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "f3315ae2946fb940e95725800be19273394bb384bbf186847e6b1c3fccf15136"
-    }
-  ]
+  "items": []
 }
