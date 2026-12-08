@@ -127,12 +127,10 @@ assert.equal(priority('Zelda Wind Waker GameCube', 'Single', [{ label: 'Zelda', 
 assert.equal(priority('Super Mario Odyssey Nintendo Switch', 'Single', [{ label: 'Zelda', query: 'zelda jogo nintendo', priority: 999 }]), 40,
   'ordinary Switch products must not inherit collector priority from a Zelda result page');
 
+// Magic is no longer a search target (#19): a Magic card lot has no supported platform.
 const magicBulkLot = listing('Lote 65 Cartas Magic The Gathering');
-assert.deepEqual(shouldReject(magicBulkLot, 'Magic Bulk'), [],
-  'Magic bulk classification must run through the OLX rejection gate without an unresolved helper reference.');
-
-const ordinaryMagicCards = listing('Magic The Gathering cards');
-assert.deepEqual(shouldReject(ordinaryMagicCards, 'Magic Bulk'), ['Magic listing is not clearly bulk/collection'],
-  'the shared Magic bulk predicate must still reject an unqualified card listing.');
+assert.equal(inferPlatform(magicBulkLot), null, 'retired Magic target is not an OLX identity');
+assert.deepEqual(shouldReject(magicBulkLot, inferPlatform(magicBulkLot)), ['Supported platform not confirmed from listing content'],
+  'a Magic card lot is rejected like any listing without a supported platform');
 
 console.log('OLX game/console classification regression tests passed.');

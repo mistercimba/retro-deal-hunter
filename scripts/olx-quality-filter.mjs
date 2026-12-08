@@ -411,7 +411,7 @@ export function qualityRejectReason(item) {
   if (serviceOrPackagingOnly(item)) return 'Packaging/service listing, not a game or console lot';
   if (merchandiseOnlyTitle(title)) return 'Merchandise/non-game listing';
 
-  // Target-owned rules (#19): false Zelda NES matches, Magic lots that are not bulk, ...
+  // Target-owned rules (#19): e.g. false Zelda NES matches.
   const targetContext = { item, title, text: contentText(item), description: normalizeOlxText(item?.description) };
   for (const rule of OLX_QUALITY_REJECT_RULES) {
     const reason = rule.apply(targetContext);

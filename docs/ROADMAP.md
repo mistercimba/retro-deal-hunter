@@ -453,10 +453,10 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Refactor de alvos de pesquisa (#19) — PR 5: retirar o alvo Magic
+### Refactor de alvos de pesquisa (#19) — confirmar em produção a retirada do Magic
 
 **Priority:** P2 — reduzir o acoplamento antes de retirar o Magic  
-**State:** PRs 0–3 integrados (#20–#23); PR 4 (pesos OLX, fotos, Fresh) em revisão; PR 5 a seguir
+**State:** PRs 0–4 integrados (#20–#24); PR 5 (retirar o Magic) em revisão; depois do merge, confirmar a primeira pesquisa Vinted e OLX e fechar #19
 
 Facto medido a 03/12/2026: cada alvo está escrito à mão em várias fases (Zelda em 21 ficheiros de código, Console lead em 13, Magic e Bundle em 11, Sega em 8). Plano aprovado pelo owner na Issue #19: PR 0 teste dourado; PRs 1–4 mover as regras para `scripts/targets/` sem mudar resultados; PR 5 retirar o Magic.
 
@@ -474,7 +474,9 @@ Facto medido a 03/12/2026: cada alvo está escrito à mão em várias fases (Zel
 
 **Facto (fora do âmbito):** as fases de valorização, auditoria e enriquecimento (`deal-score`, `deal-recall-audit*`, `vinted-visual-evidence`, `vinted-detail`, `cex-match`) ainda nomeiam Zelda/GameCube como estratos prioritários. Nenhuma nomeia Magic, por isso não bloqueiam o PR 5. O filtro `isMagicCards` do `discord-digest` fica por decisão do owner (pesquisas genéricas podem apanhar cartas).
 
-**Seguinte:** PR 5 — apagar `scripts/targets/magic.mjs` e as frases Magic dos relatórios (`triage.mjs`, `search-olx.mjs`, `refine-olx-output.mjs`) e a menção na exclusão PSP; o teste dourado é atualizado com `UPDATE_TARGET_GOLDEN=1` e o diff explicado no PR.
+**PR 5 (retirar o Magic):** apagado `scripts/targets/magic.mjs` e retirado do registo; frases Magic dos relatórios (`triage.mjs`, `search-olx.mjs`, `refine-olx-output.mjs`, `resurface-price-drops.mjs`) e a exceção `magic|mtg` da exclusão PSP removidas. Testes com casos só de Magic (`test-olx-quality-filter`, `test-olx-discovery-evidence`, `test-olx-game-console-classification`) passaram a afirmar que o Magic já não é alvo. Teste dourado atualizado com `UPDATE_TARGET_GOLDEN=1`: mudaram 68 anúncios (1 Vinted + 67 OLX) e todos têm Magic no título ou na descrição ou vieram da antiga pesquisa Magic. Comparação extra com os dados atuais: 60 diferenças no OLX e 1 no Vinted, todas em anúncios com Magic. O filtro `isMagicCards` do `discord-digest` fica, por decisão do owner.
+
+**Seguinte:** confirmar que a primeira pesquisa Vinted e a primeira OLX depois do merge do PR 5 terminam bem, e fechar a Issue #19.
 
 A ação anterior (catálogo PSX #448 e R5 #443) foi concluída no repositório privado da Collection; as Issues estão fechadas.
 

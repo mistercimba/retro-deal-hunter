@@ -656,7 +656,7 @@ export function shouldReject(item, platform, { visualBundle = false } = {}) {
   const reasons = [];
 
   if (!item.deferred && !item.detailError && !platform) reasons.push('Supported platform not confirmed from listing content');
-  if (/\bpsp\b/.test(text) && !/(ps1|ps2|gamecube|nes|snes|n64|game boy|gameboy|gba|gbc|\bds\b|3ds|wii|switch|mega drive|master system|mega.?cd|saturn|dreamcast|magic|mtg)/.test(text)) reasons.push('PSP excluded');
+  if (/\bpsp\b/.test(text) && !/(ps1|ps2|gamecube|nes|snes|n64|game boy|gameboy|gba|gbc|\bds\b|3ds|wii|switch|mega drive|master system|mega.?cd|saturn|dreamcast)/.test(text)) reasons.push('PSP excluded');
   if (/\bps3\b|playstation\s*3|\bps4\b|playstation\s*4|\bps5\b|playstation\s*5|xbox/.test(text) && !platform) reasons.push('Unsupported platform');
   if (/repro|reproduction|r[eé]plica|replica|bootleg|multicart|multi cart|cardmod/.test(text)) reasons.push('Possible reproduction/bootleg');
   if (/caixa vazia|s[oó] caixa|apenas caixa|only box|manual only|s[oó] manual|apenas manual|livreto|notice only/.test(text)) reasons.push('Not a game listing');
@@ -768,7 +768,7 @@ function money(item) {
 function toMarkdown(title, generatedAt, items, { isNew = false } = {}) {
   const rows = items.map((item) => `| ${escapeMd(item.dealType)} | ${escapeMd(item.platform)} | ${escapeMd(item.title || '(sem título)')} | ${escapeMd(money(item))} | ${escapeMd(item.location || '—')} | ${escapeMd(item.verdict)} | [Abrir anúncio](${item.url}) |`).join('\n');
   const note = isNew
-    ? '> Fila deal-hunter: jogos potencialmente valiosos, lotes, consolas baratas como lead e Magic apenas em bulk/coleções. O preço efetivo do lote prevalece quando a descrição contradiz o teaser do OLX.'
+    ? '> Fila deal-hunter: jogos potencialmente valiosos, lotes e consolas baratas como lead. O preço efetivo do lote prevalece quando a descrição contradiz o teaser do OLX.'
     : '> Candidatos atuais do OLX. PSP excluída; Sega é recolhida com prioridade baixa; acessórios isolados e consolas acima dos thresholds de lead são removidos.';
   return `# ${title}\n\nGenerated: ${generatedAt}\nCandidates: ${items.length}\n\n${note}\n\n| Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |\n|---|---|---|---:|---|---|---|\n${rows || '| — | — | Sem candidatos | — | — | — | — |'}\n`;
 }

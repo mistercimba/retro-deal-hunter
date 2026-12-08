@@ -151,13 +151,13 @@ const refineManifest = await writeGeneration({
     'OLX retro candidates',
     generatedAt,
     eligible,
-    'Deal-hunter review after quality filtering. Clone/emulation hardware, unsupported-title mismatches, accessory/merchandise/packaging-only listings, false Zelda/Magic matches and tiny Magic lots are suppressed.'
+    'Deal-hunter review after quality filtering. Clone/emulation hardware, unsupported-title mismatches, accessory/merchandise/packaging-only listings, and false Zelda matches are suppressed.'
   ) },
   { path: NEW_MD, contents: markdown(
     'New OLX retro candidates',
     generatedAt,
     refinedNew,
-    'New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed; Magic means a real bulk/collection, not tiny lots or accessories.'
+    'New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.'
   ) }
   ]
 });

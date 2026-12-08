@@ -83,7 +83,7 @@ export function normalizeFreshPlatform(value) {
 
 export function inferFreshPlatform(title, suppliedPlatform = null) {
   const supplied = normalizeFreshPlatform(suppliedPlatform);
-  // Target identities that are not a console (Zelda, Magic Bulk) never count as a supplied platform.
+  // Target identities that are not a console (e.g. Zelda) never count as a supplied platform.
   if (supplied && supplied !== 'Unconfirmed' && !OLX_NON_HARDWARE_IDENTITIES.has(supplied)) return supplied;
   const value = text(title).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   if (/\bpsp\b|playstation\s+portable/.test(value)) return null;

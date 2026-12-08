@@ -136,39 +136,32 @@ const olxCategories = new Set(Object.values(actual.olx).map((r) => r.vintedTriag
 const olxTargets = new Set(Object.values(actual.olx).map((r) => r.platform).filter((p) => typeof p === 'string'));
 const olxDealTypes = new Set(Object.values(actual.olx).map((r) => r.dealType).filter((p) => typeof p === 'string'));
 const allCategories = new Set([...vintedCategories, ...olxCategories]);
-for (const category of ['bundle', 'console-lead', 'magic-bulk', 'zelda-nes']) {
+for (const category of ['bundle', 'console-lead', 'zelda-nes']) {
   assert.ok(allCategories.has(category), `golden fixture must cover triage category ${category}`);
 }
-for (const target of ['Magic Bulk', 'Zelda NES', 'GameCube', 'Mega Drive']) {
+for (const target of ['Zelda NES', 'GameCube', 'Mega Drive']) {
   assert.ok(olxTargets.has(target), `golden fixture must cover OLX target ${target}`);
 }
-for (const type of ['Single', 'Bundle', 'Console lead', 'Magic bulk']) {
+for (const type of ['Single', 'Bundle', 'Console lead']) {
   assert.ok(olxDealTypes.has(type), `golden fixture must cover OLX deal type ${type}`);
 }
 
 const olxResults = Object.values(actual.olx);
 for (const reason of [
-  'False Zelda NES match: Zelda appears only in description/boilerplate',
-  'False Magic match: search hit is not a Magic card lot',
-  'False Magic match from unrelated description text',
-  'Magic accessory, not a card collection',
-  'Magic lot is too small/unclear to count as bulk collection'
+  'False Zelda NES match: Zelda appears only in description/boilerplate'
 ]) {
   assert.ok(olxResults.some((r) => r.qualityReject === reason), `golden fixture must cover OLX quality reason: ${reason}`);
 }
-assert.ok(olxResults.some((r) => Array.isArray(r.reject) && r.reject.includes('Magic listing is not clearly bulk/collection')), 'golden fixture must cover the OLX Magic bulk reject');
-for (const target of ['Magic Bulk', 'Zelda NES', 'GameCube']) {
+for (const target of ['Zelda NES', 'GameCube']) {
   assert.ok(olxResults.some((r) => r.strategicDiscovery?.target === target), `golden fixture must cover OLX strategic discovery for ${target}`);
 }
 
 const vintedResults = Object.values(actual.vinted);
 assert.ok(vintedResults.some((r) => r.preDetailReject === 'Title explicitly negates Zelda'), 'golden fixture must cover the Vinted Zelda negation reject');
-for (const category of ['zelda-gba', 'bundle', 'console-lead', 'magic-bulk']) {
+for (const category of ['zelda-gba', 'bundle', 'console-lead']) {
   assert.ok(vintedResults.some((r) => r.forcedCorrection?.[0]?.[0] === category), `golden fixture must cover the platform correction of ${category}`);
 }
 
-assert.ok(olxResults.some((r) => r.freshCard?.type === 'magic-title'), 'golden fixture must cover the OLX Fresh magic-title card');
-assert.ok(olxResults.some((r) => r.freshCard?.reason === 'quality:False Magic match: search hit is not a Magic card lot'), 'golden fixture must cover the OLX Fresh Magic search identity');
 
 // One listing per line keeps the file small and makes PR diffs show exactly which listing changed.
 const serialized = '{\n' + ['vinted', 'olx'].map((source) => `${JSON.stringify(source)}: {\n`
