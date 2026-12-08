@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-08T13:48:53.171Z",
-    "catalogGeneratedAt": "2026-12-08T13:48:51.739Z",
+    "generatedAt": "2026-12-08T17:49:16.587Z",
+    "catalogGeneratedAt": "2026-12-08T17:49:15.001Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5252,
+    "currentOnlineCount": 5265,
     "trackedProductCount": 16535,
-    "eventCount": 21,
+    "eventCount": 23,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 12,
-      "OUT_OF_STOCK": 9,
+      "RESTOCK": 18,
+      "OUT_OF_STOCK": 5,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,213 +24,233 @@
   "events": [
     {
       "type": "RESTOCK",
-      "key": "DS|5060102952022",
-      "at": "2026-12-08T13:48:53.171Z",
+      "key": "3DS|3391891973403",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "3391891973403",
+      "boxName": "Regular Show: Mordecai & Rigby In 8-Bit",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3391891973403"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "3DS|8717418302887",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "8717418302887",
+      "boxName": "Lego Pirates Of The Caribbean",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8717418302887"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|3546430131220",
+      "at": "2026-12-08T17:49:16.587Z",
       "freshnessState": "live-confirmed",
       "platform": "DS",
-      "boxId": "5060102952022",
-      "boxName": "Angel Cat Sugar",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060102952022"
+      "boxId": "3546430131220",
+      "boxName": "What's Cooking? Jamie Oliver",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430131220"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "DS|5060125482520",
-      "at": "2026-12-08T13:48:53.171Z",
+      "key": "DS|45496738532",
+      "at": "2026-12-08T17:49:16.587Z",
       "freshnessState": "live-confirmed",
       "platform": "DS",
-      "boxId": "5060125482520",
-      "boxName": "Shaun: The Sheep",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125482520"
+      "boxId": "45496738532",
+      "boxName": "Diddy Kong Racing",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=45496738532"
     },
     {
-      "type": "OUT_OF_STOCK",
-      "key": "GameCube|3546430106099",
-      "at": "2026-12-08T13:48:53.171Z",
+      "type": "RESTOCK",
+      "key": "DS|5030917042140",
+      "at": "2026-12-08T17:49:16.587Z",
       "freshnessState": "live-confirmed",
-      "platform": "GameCube",
-      "boxId": "3546430106099",
-      "boxName": "Sonic Mega Collection",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430106099"
+      "platform": "DS",
+      "boxId": "5030917042140",
+      "boxName": "Barbie in the 12 Dancing Princesses",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917042140"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|5030944067093",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5030944067093",
+      "boxName": "My Sims Party",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944067093"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GBC|SGBCG191AB",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GBC",
+      "boxId": "SGBCG191AB",
+      "boxName": "Konami GB Collection Vol 3, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG191AB"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1644AB",
-      "at": "2026-12-08T13:48:53.171Z",
+      "key": "N64|785138601106C",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "N64",
+      "boxId": "785138601106C",
+      "boxName": "Destruction Derby 64, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=785138601106C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS1|SPS1G1096B",
+      "at": "2026-12-08T17:49:16.587Z",
       "freshnessState": "live-confirmed",
       "platform": "PS1",
-      "boxId": "SPS1G1644AB",
-      "boxName": "MediEvil, Platinum Ed., + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1644AB"
+      "boxId": "SPS1G1096B",
+      "boxName": "Blood Lines, Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1096B"
     },
     {
-      "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G427AB",
-      "at": "2026-12-08T13:48:53.171Z",
+      "type": "RESTOCK",
+      "key": "PS1|SPS1G1602B",
+      "at": "2026-12-08T17:49:16.587Z",
       "freshnessState": "live-confirmed",
       "platform": "PS1",
-      "boxId": "SPS1G427AB",
-      "boxName": "Silent Hill, Platinum Ed., + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G427AB"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|3760049399042",
-      "at": "2026-12-08T13:48:53.171Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3760049399042",
-      "boxName": "Garfield",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3760049399042"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|4005209095716",
-      "at": "2026-12-08T13:48:53.171Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "4005209095716",
-      "boxName": "Juiced 2: Hot Import Nights",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209095716"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5026555302364",
-      "at": "2026-12-08T13:48:53.171Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5026555302364",
-      "boxName": "Red Dead Revolver",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555302364"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5030917029257",
-      "at": "2026-12-08T13:48:53.171Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5030917029257",
-      "boxName": "X-Men Legends II (2): Rise Of Apocalypse",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917029257"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5030917061097",
-      "at": "2026-12-08T13:48:53.171Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5030917061097",
-      "boxName": "Marvel Ultimate Alliance 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917061097"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5030944029435",
-      "at": "2026-12-08T13:48:53.171Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5030944029435",
-      "boxName": "Need For Speed: Hot Pursuit 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944029435"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5060125480434",
-      "at": "2026-12-08T13:48:53.171Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5060125480434",
-      "boxName": "Zombie Virus",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125480434"
+      "boxId": "SPS1G1602B",
+      "boxName": "Loaded, Platinum Ed., Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1602B"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "SNES|023582087016AB",
-      "at": "2026-12-08T13:48:53.171Z",
+      "key": "PS1|SPS1G1656A",
+      "at": "2026-12-08T17:49:16.587Z",
       "freshnessState": "live-confirmed",
-      "platform": "SNES",
-      "boxId": "023582087016AB",
-      "boxName": "Spiderman X-Men, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=023582087016AB"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "SNES|083717150107AB",
-      "at": "2026-12-08T13:48:53.171Z",
-      "freshnessState": "live-confirmed",
-      "platform": "SNES",
-      "boxId": "083717150107AB",
-      "boxName": "Prince Of Persia, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=083717150107AB"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|5021290094475",
-      "at": "2026-12-08T13:48:53.171Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5021290094475",
-      "boxName": "Nier Automata: The End of YoRHa Edition",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5021290094475"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|5030944125519",
-      "at": "2026-12-08T13:48:53.171Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5030944125519",
-      "boxName": "EA Sports FC 27",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944125519"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|5056208818812",
-      "at": "2026-12-08T13:48:53.171Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5056208818812",
-      "boxName": "Dredge (Sem DLC)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5056208818812"
+      "platform": "PS1",
+      "boxId": "SPS1G1656A",
+      "boxName": "Metal Gear Solid (2 Discos), Platinum Ed., Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1656A"
     },
     {
       "type": "RESTOCK",
-      "key": "Switch|5056635605481",
-      "at": "2026-12-08T13:48:53.171Z",
+      "key": "PS2|3307211659711",
+      "at": "2026-12-08T17:49:16.587Z",
       "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5056635605481",
-      "boxName": "Star Wars Heritage Pack (Sem DLC)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5056635605481"
+      "platform": "PS2",
+      "boxId": "3307211659711",
+      "boxName": "Brothers In Arms Double Pack",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307211659711"
     },
     {
       "type": "RESTOCK",
-      "key": "Switch|5060201659532",
-      "at": "2026-12-08T13:48:53.171Z",
+      "key": "PS2|3348542220287",
+      "at": "2026-12-08T17:49:16.587Z",
       "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5060201659532",
-      "boxName": "Kotodama: The Seven Mysteries of Fujisawa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060201659532"
+      "platform": "PS2",
+      "boxId": "3348542220287",
+      "boxName": "Legend Of Spyro - Dawn Of The Dragon",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3348542220287"
     },
     {
       "type": "RESTOCK",
-      "key": "Wii|3307210323477",
-      "at": "2026-12-08T13:48:53.171Z",
+      "key": "PS2|4012927021583",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "4012927021583",
+      "boxName": "ESPN Winter X Games Snowboarding 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927021583"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030942049190",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030942049190",
+      "boxName": "Need For Speed Most Wanted Black Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5036749011811",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5036749011811",
+      "boxName": "Lego Racers 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5036749011811"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5060034551393",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5060034551393",
+      "boxName": "Mark Davis Pro Bass Challenge",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060034551393"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|711719671466",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "711719671466",
+      "boxName": "Ape Escape 3",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=711719671466"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|9006113144113",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "9006113144113",
+      "boxName": "Alpine Ski Racing 2007",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=9006113144113"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|3701529502170",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3701529502170",
+      "boxName": "My Universe Pets Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3701529502170"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5061078710012",
+      "at": "2026-12-08T17:49:16.587Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5061078710012",
+      "boxName": "Sugardew Island",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5061078710012"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|4012927092903",
+      "at": "2026-12-08T17:49:16.587Z",
       "freshnessState": "live-confirmed",
       "platform": "Wii",
-      "boxId": "3307210323477",
-      "boxName": "Totally Spies: Totally Party",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210323477"
+      "boxId": "4012927092903",
+      "boxName": "Dance Dance Revolution Hottest Party 3",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927092903"
     },
     {
       "type": "RESTOCK",
-      "key": "Wii|4005209100663",
-      "at": "2026-12-08T13:48:53.171Z",
+      "key": "Wii|4260153362370",
+      "at": "2026-12-08T17:49:16.587Z",
       "freshnessState": "live-confirmed",
       "platform": "Wii",
-      "boxId": "4005209100663",
-      "boxName": "Bratz - The Movie",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209100663"
+      "boxId": "4260153362370",
+      "boxName": "Top Model Academy",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4260153362370"
     }
   ]
 }
