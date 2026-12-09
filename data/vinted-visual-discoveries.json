@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T10:24:50.150Z",
-    "sourceReviewGeneratedAt": "2026-12-09T10:23:20.781Z",
-    "sourceCandidatesGeneratedAt": "2026-12-09T10:21:36.685Z",
+    "generatedAt": "2026-12-09T11:24:37.331Z",
+    "sourceReviewGeneratedAt": "2026-12-09T11:23:10.375Z",
+    "sourceCandidatesGeneratedAt": "2026-12-09T11:21:40.809Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 98,
-    "visualInputCount": 99,
+    "freshCandidateInputCount": 84,
+    "visualInputCount": 85,
     "enabled": true,
-    "eligibleCount": 99,
+    "eligibleCount": 85,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 3,
-      "zelda-other": 3,
-      "gamecube": 28,
-      "ps1-ps2": 60,
-      "bundle": 2,
-      "other": 3
+      "zelda-nes": 2,
+      "zelda-other": 4,
+      "gamecube": 7,
+      "ps1-ps2": 67,
+      "bundle": 3,
+      "other": 2
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 2,
       "zelda-other": 1,
-      "gamecube": 2,
+      "gamecube": 1,
       "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
-      "zelda-nes": 2,
-      "zelda-other": 2,
-      "gamecube": 26,
-      "ps1-ps2": 59,
-      "bundle": 1,
-      "other": 3
+      "zelda-nes": 0,
+      "zelda-other": 3,
+      "gamecube": 6,
+      "ps1-ps2": 66,
+      "bundle": 2,
+      "other": 2
     },
-    "completedCount": 2,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 4,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 93,
+    "deferredByBudget": 79,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 4,
-      "transientRetries": 4,
+      "primaryApiRequests": 4,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 1,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -81,19 +81,19 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11147711670",
-      "title": "Lot de jeux Playstation 2 ps2 goldeneye nba dragonball ratchet et clank",
-      "price": "18.00",
+      "listingId": "11148392571",
+      "title": "Lot de 8 jeux vidéo rétro – Mega Drive PS2 et Xbox Rétro gaming",
+      "price": "55.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11147711670-lot-de-jeux-playstation-2-ps2-goldeneye-nba-dragonball-ratchet-et-clank",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11148392571-lot-de-8-jeux-video-retro-mega-drive-ps2-et-xbox-retro-gaming",
       "components": [
         {
-          "label": "Dragon Ball Z: Budokai Tenkaichi 2",
+          "label": "Bilbo Le Hobbit",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -101,11 +101,11 @@
           ]
         },
         {
-          "label": "GoldenEye: Rogue Agent",
+          "label": "Butt-Ugly Martians: Zoom or Doom",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -113,11 +113,11 @@
           ]
         },
         {
-          "label": "Jak X: Combat Racing",
+          "label": "Chase: Hollywood Stunt Driver",
           "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
+          "platform": "Xbox",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -125,11 +125,11 @@
           ]
         },
         {
-          "label": "NBA Live 07",
+          "label": "Commandos 2",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -137,11 +137,47 @@
           ]
         },
         {
-          "label": "Ratchet & Clank",
+          "label": "Demon Stone",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Robin Hood: Defender of the Crown",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sonic the Hedgehog",
+          "type": "game",
+          "platform": "Mega Drive",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Star Wars Starfighter",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -155,7 +191,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Dragon Ball Z: Budokai Tenkaichi 2",
+            "title": "Bilbo Le Hobbit",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -169,7 +205,7 @@
             ]
           },
           {
-            "title": "GoldenEye: Rogue Agent",
+            "title": "Butt-Ugly Martians: Zoom or Doom",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -183,9 +219,8 @@
             ]
           },
           {
-            "title": "Jak X: Combat Racing",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "Chase: Hollywood Stunt Driver",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -198,7 +233,7 @@
             ]
           },
           {
-            "title": "NBA Live 07",
+            "title": "Commandos 2",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -212,7 +247,49 @@
             ]
           },
           {
-            "title": "Ratchet & Clank",
+            "title": "Demon Stone",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Robin Hood: Defender of the Crown",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sonic the Hedgehog",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Star Wars Starfighter",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -226,20 +303,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 8,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 18,
+        "effectiveListingPrice": 55,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 8,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.6,
+          "bundleUnitPrice": 6.88,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2778
+          "identifiedValueDensity": 0.1455
         },
         "evidence": {
           "positive": {
@@ -248,7 +325,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 18,
+            "listingWideAskingPrice": 55,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -256,43 +333,19 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "853dcc24805a02fbd19a9b44263592ec20653d028805464cf8777caebf5994fb"
+      "visualInputFingerprint": "25348be087592da7c9e17e7b3452f3a6afd46c14a2f20fc3fb34a7d30e30c33b"
     },
     {
       "source": "vinted",
-      "listingId": "11147808009",
-      "title": "🎮 Lot Nintendo GameCube noire – Console + manette + accessoires – prête à jouer",
-      "price": "90.00",
+      "listingId": "11148169834",
+      "title": "Nintendo gamecube noire seule bien la description",
+      "price": "30.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11147808009-lot-nintendo-gamecube-noire-console-manette-accessoires-prete-a-jouer",
+      "url": "https://www.vinted.pt/items/11148169834-nintendo-gamecube-noire-seule-bien-la-description",
       "components": [
         {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Power Supply and AV Cable",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
+          "label": "Nintendo GameCube Console Black",
           "type": "console",
           "platform": "GameCube",
           "edition": null,
@@ -306,39 +359,11 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Power Supply and AV Cable",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
+            "title": "Nintendo GameCube Console Black",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -352,16 +377,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 90,
+        "effectiveListingPrice": 30,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 1,
           "boxedUnits": 0,
           "bundleUnitPrice": 30,
           "boxedUnitPrice": null,
@@ -374,9 +403,9 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 90,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
@@ -387,7 +416,7 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "c44d5fe332b1696b2c2fc1730992a5e2fb3389a5e6904ef650e73c0ff4507f0e"
+      "visualInputFingerprint": "e8656c17ceaca129654e75770e870ae63b3d76af04f9bc15d328ee8f97525ccb"
     }
   ]
 }

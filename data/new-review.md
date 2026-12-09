@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T10:23:20.781Z
+Generated: 2026-12-09T11:23:10.375Z
 Detail provider: direct-browser
-New candidates received: 122
+New candidates received: 124
 Carried from previous queue: 299
-Review queue considered: 421
-Uncached candidates before retention: 421
+Review queue considered: 423
+Uncached candidates before retention: 423
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 121 (0 stale + 121 over capacity)
+Evicted by queue retention: 123 (0 stale + 123 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda Nintendo NES PAL cartouche dorée | 60.00 EUR | — | NES confirmed | The Legend of Zelda Nintendo NES PAL cartouche dorée - Cartouche dorée The Legend of Zelda pour Nintendo NES, version PAL européenne. Cartouche seule, sans boîte ni notice. Voir photos pour l'état. E… | — | [Open on Vinted](https://www.vinted.pt/items/10453216141-the-legend-of-zelda-nintendo-nes-pal-cartouche-doree) |
+| Zelda NES | Legend of Zelda Nintendo nes fr Classic séries | 60.00 EUR | — | NES confirmed | Legend of Zelda Nintendo nes fr Classic séries - Jeu Zelda nes , réduction possible sur les lots Pas d’envoi avec Vinted go | — | [Open on Vinted](https://www.vinted.pt/items/10403200794-legend-of-zelda-nintendo-nes-fr-classic-series) |
 
 ## Deferred
 
@@ -33,7 +33,7 @@ Terminal detail failures evicted: 0
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES gold cartridge — remains in bounded persistent queue; detail budget exhausted for this run
-- Legend of Zelda Nintendo nes fr Classic séries — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - game boy color + 4 jeux mario, zelda, harry potter — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II the adventure of Link – NES Pal Fra + protège-cartouche – testée — remains in bounded persistent queue; detail budget exhausted for this run
