@@ -1,33 +1,35 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T14:23:17.047Z
+Generated: 2026-12-09T15:22:53.387Z
 Detail provider: direct-browser
-New candidates received: 123
+New candidates received: 131
 Carried from previous queue: 299
-Review queue considered: 422
-Uncached candidates before retention: 420
+Review queue considered: 430
+Uncached candidates before retention: 430
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 120 (0 stale + 120 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 130 (0 stale + 130 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | The Legend of Zelda NES gold cartridge | 50.00 EUR | — | NES confirmed | The Legend of Zelda NES gold cartridge - The Legend of Zelda NES gold cartridge | — | [Open on Vinted](https://www.vinted.pt/items/11141175394-the-legend-of-zelda-nes-gold-cartridge) |
 
 ## Deferred
 
 - Nintendo NES rétro – 2 manettes + 4 jeux dont Zelda II – Fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda NES gold cartridge — remains in bounded persistent queue; detail budget exhausted for this run
+- The légende of Zelda classic séries Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - game boy color + 4 jeux mario, zelda, harry potter — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,13 +324,4 @@ No queued candidates have item details available yet.
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda minish Cap Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda: Link's Awakening — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de jeux ps2 — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot Nintendo Switch The Legend of Zelda — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Chargeur Nintendo DS — Obvious non-game/accessory/packaging listing
-- Chargeur Nintendo DS — Obvious non-game/accessory/packaging listing
+- 🎮 Nintendo GameCube violette + 3 jeux complets +2 cartes memoires+ accessoires — remains in bounded persistent queue; detail budget exhausted for this run
