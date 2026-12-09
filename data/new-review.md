@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T17:23:03.174Z
+Generated: 2026-12-09T18:23:05.778Z
 Detail provider: direct-browser
-New candidates received: 139
+New candidates received: 147
 Carried from previous queue: 299
-Review queue considered: 438
-Uncached candidates before retention: 438
+Review queue considered: 446
+Uncached candidates before retention: 446
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 138 (0 stale + 138 over capacity)
+Evicted by queue retention: 146 (0 stale + 146 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBC | game boy color + 4 jeux mario, zelda, harry potter | 140.00 EUR | — | GBC confirmed | game boy color + 4 jeux mario, zelda, harry potter - État : Bon état (fonctionne) Description : Console Game Boy Color jaune originale + 5 jeux : • Super Mario Bros Deluxe • Mario Tennis • Harry Pott… | — | [Open on Vinted](https://www.vinted.pt/items/11112809102-game-boy-color-4-jeux-mario-zelda-harry-potter) |
+| Zelda NES | Zelda II the adventure  of Link – NES Pal Fra + protège-cartouche – testée | 65.00 EUR | — | NES confirmed | Zelda II the adventure of Link – NES Pal Fra + protège-cartouche – testée - Vends Zelda II : The Adventure of Link sur Nintendo NES, version PAL française (NES-AL-FRA), Made in Japan. ✅ Cartouche tes… | — | [Open on Vinted](https://www.vinted.pt/items/11092606642-zelda-ii-the-adventure-of-link-nes-pal-fra-protege-cartouche-testee) |
 
 ## Deferred
 
@@ -30,10 +30,10 @@ Terminal detail failures evicted: 0
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Bundle Zelda 1 & 2 Game Boy Advance Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - The légende of Zelda classic séries Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II the adventure of Link – NES Pal Fra + protège-cartouche – testée — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -75,6 +75,7 @@ Terminal detail failures evicted: 0
 - Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube - Paper Mario, Zelda, Soulcalibur, Worms — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
+- 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
@@ -100,7 +101,6 @@ Terminal detail failures evicted: 0
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 Jeux Game Boy Advance - Metroid Fusion + Zelda four swords link to the past en boite version fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Consola Game Boy Advance SP edición Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link – Nintendo NES – Version Française PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
@@ -274,11 +274,11 @@ Terminal detail failures evicted: 0
 - Jeu console Nintendo gamecube nba street v 3 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu console Nintendo gamecube micro machines — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu console Nintendo gamecube micro machines — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -290,10 +290,10 @@ Terminal detail failures evicted: 0
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu console Nintendo gamecube viewtiful Joe 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu console Nintendo gamecube viewtiful Joe 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,6 +322,6 @@ Terminal detail failures evicted: 0
 - Lot jeux GameCube – Smash Bros Melee, SoulCalibur II, DBZ Budokai 2, Sega Soccer Slam, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Game Cube Nero Argentato Console testato Controller originale — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu game boy advance Zelda four swords — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda minish Cap Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Game boy loose JAP Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda: Link's Awakening — remains in bounded persistent queue; detail budget exhausted for this run
