@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T18:23:05.778Z
+Generated: 2026-12-09T19:22:48.192Z
 Detail provider: direct-browser
-New candidates received: 147
+New candidates received: 129
 Carried from previous queue: 299
-Review queue considered: 446
-Uncached candidates before retention: 446
+Review queue considered: 428
+Uncached candidates before retention: 428
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 146 (0 stale + 146 over capacity)
+Evicted by queue retention: 128 (0 stale + 128 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,13 +22,14 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda II the adventure  of Link – NES Pal Fra + protège-cartouche – testée | 65.00 EUR | — | NES confirmed | Zelda II the adventure of Link – NES Pal Fra + protège-cartouche – testée - Vends Zelda II : The Adventure of Link sur Nintendo NES, version PAL française (NES-AL-FRA), Made in Japan. ✅ Cartouche tes… | — | [Open on Vinted](https://www.vinted.pt/items/11092606642-zelda-ii-the-adventure-of-link-nes-pal-fra-protege-cartouche-testee) |
+| Zelda GameCube | Zelda collection GameCube | 45.00 EUR | — | GameCube explicit/inferred in search listing | Zelda collection GameCube - Jeu Nintendo GameCube cube compatible Wii Zelda collection GameCube cd comprenant 4 jeux emblématique de la saga une démo et vidéos inédite Plus information n'hésitez pas … | — | [Open on Vinted](https://www.vinted.pt/items/11136786670-zelda-collection-gamecube) |
 
 ## Deferred
 
 - Nintendo NES rétro – 2 manettes + 4 jeux dont Zelda II – Fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II The Adventure of Link NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - Bundle Zelda 1 & 2 Game Boy Advance Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - The légende of Zelda classic séries Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +324,4 @@ Terminal detail failures evicted: 0
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Cube Nero Argentato Console testato Controller originale — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu game boy advance Zelda four swords — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda minish Cap Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda the minish cap GBA/GBC eur — remains in bounded persistent queue; detail budget exhausted for this run
