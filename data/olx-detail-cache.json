@@ -3068,7 +3068,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:38.455Z",
+      "fetchedAt": "2026-12-09T17:33:07.249Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto nintendo wii",
@@ -8163,7 +8163,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:52.663Z",
+      "fetchedAt": "2026-12-09T17:31:22.424Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Grande Lote Retro - Gameboy, Nintendo 64, Sega MegaDrive & Saturn",
@@ -9013,7 +9013,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:30:01.060Z",
+      "fetchedAt": "2026-12-09T17:32:58.993Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote de 7 jogos originais ps2",
@@ -11832,7 +11832,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T14:31:47.307Z",
+      "fetchedAt": "2026-12-09T17:31:45.064Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote jogos Famiclone/Famicom/Family Game",
@@ -11862,11 +11862,11 @@
         "visualEvidence": [
           {
             "type": "item-count",
-            "label": "Famiclone / Famicom bootleg cartridges",
+            "label": "5 cartridges",
             "platform": null,
             "edition": null,
             "region": null,
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 5,
             "excluded": false,
@@ -11876,12 +11876,72 @@
             "packagingOnly": false
           },
           {
-            "type": "counterfeit-risk",
-            "label": "Bootleg / Unofficial Famicom clone cartridges (Famiclone)",
-            "platform": null,
+            "type": "game",
+            "label": "Tokkei Shirei Winspector",
+            "platform": "Famicom",
             "edition": null,
             "region": null,
-            "confidence": 0.98,
+            "confidence": 0.88,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mickey Mouse III",
+            "platform": "Famicom",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Rescue Robocop 3",
+            "platform": "Famicom",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Casper",
+            "platform": "Famicom",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario & Sonic 2",
+            "platform": "Famicom",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -11911,6 +11971,11 @@
           "reasons": []
         },
         "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          },
           {
             "type": "visual-blocking-risk",
             "severity": "high",
@@ -13690,7 +13755,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:10.608Z",
+      "fetchedAt": "2026-12-09T17:32:26.527Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos PS4-PS3-PS2-PSP",
@@ -15059,7 +15124,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:07.599Z",
+      "fetchedAt": "2026-12-09T17:32:20.836Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "7 Jogos Gameboy Advance Nintendon",
@@ -16873,7 +16938,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T05:30:38.419Z",
+      "fetchedAt": "2026-12-09T17:31:34.439Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Antigo Lote de jogos Nintendo Gameboy Color - unidade 12 EUR",
@@ -16904,10 +16969,10 @@
         "visualEvidence": [
           {
             "type": "item-count",
-            "label": "Game Boy Color / Game Boy games lot",
+            "label": "9 Game Boy / Game Boy Color game cartridges",
             "platform": "GBC",
             "edition": null,
-            "region": "PAL",
+            "region": null,
             "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 9,
@@ -16923,7 +16988,7 @@
             "platform": "GBC",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 4,
             "count": 0,
             "excluded": false,
@@ -16938,8 +17003,8 @@
             "platform": "GBC",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -16953,21 +17018,6 @@
             "platform": "GBC",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Incredibles",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
             "confidence": 0.95,
             "sourceImageIndex": 1,
             "count": 0,
@@ -16979,11 +17029,26 @@
           },
           {
             "type": "game",
-            "label": "Sabrina the Animated Series: Spooked!",
+            "label": "The Incredibles: Save the Day",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sabrina: The Animated Series - Zapped!",
             "platform": "GBC",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
@@ -16998,7 +17063,7 @@
             "platform": "GBC",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
@@ -17012,8 +17077,8 @@
             "label": "Disney's 102 Dalmatians: Puppies to the Rescue",
             "platform": "GBC",
             "edition": null,
-            "region": "NTSC",
-            "confidence": 0.99,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
@@ -17025,10 +17090,10 @@
           {
             "type": "game",
             "label": "Bugs Bunny & Lola Bunny: Operation Carrot Patch",
-            "platform": "Game Boy",
+            "platform": "GBC",
             "edition": null,
-            "region": null,
-            "confidence": 0.99,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 3,
             "count": 0,
             "excluded": false,
@@ -17043,7 +17108,7 @@
             "platform": "Game Boy",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 2,
             "count": 0,
             "excluded": false,
@@ -17100,7 +17165,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:31.424Z",
+      "fetchedAt": "2026-12-09T17:32:57.434Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Transfer Pack Nintendo 64",
@@ -19042,7 +19107,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:51.726Z",
+      "fetchedAt": "2026-12-09T17:31:21.223Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Gameboy - individual ou lote",
@@ -19192,7 +19257,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:56.424Z",
+      "fetchedAt": "2026-12-09T17:31:25.126Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Vídeojogos €30 por lote PlayStation Ps2 Gameboy Nintendo DS",
@@ -19435,7 +19500,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:32:00.516Z",
+      "fetchedAt": "2026-12-09T17:31:26.085Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "DragonBall Z . Lote 48 cartuchos NES",
@@ -19539,7 +19604,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:59.229Z",
+      "fetchedAt": "2026-12-09T17:31:29.335Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos Nintendo Wii",
@@ -22646,7 +22711,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:49.884Z",
+      "fetchedAt": "2026-12-09T17:31:19.991Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote - Jogos PS1, PS3 e PS5",
@@ -23265,7 +23330,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:55.624Z",
+      "fetchedAt": "2026-12-09T17:31:23.600Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos Nintendo 3DS e DS Originais (Sem Caixa)",
@@ -24985,7 +25050,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:29:52.657Z",
+      "fetchedAt": "2026-12-09T17:32:14.523Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Vendo lote de 4 jogos originais para a Sega Dreamcast",
@@ -25341,7 +25406,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:04.059Z",
+      "fetchedAt": "2026-12-09T17:32:18.992Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote jogos para computador (PC)",
@@ -25752,7 +25817,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:11.436Z",
+      "fetchedAt": "2026-12-09T17:32:28.929Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Skylanders 6",
@@ -25861,7 +25926,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:16.173Z",
+      "fetchedAt": "2026-12-09T17:32:33.857Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 9 Jogos Wii - Diversão, Dança e Desporto em Família",
@@ -26336,7 +26401,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:23.741Z",
+      "fetchedAt": "2026-12-09T17:32:42.002Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Wii U, Mario, Lego, outros",
@@ -26747,7 +26812,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:30.172Z",
+      "fetchedAt": "2026-12-09T17:32:54.971Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 5 Jogos Super Famicom SFC",
@@ -26907,7 +26972,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:13.786Z",
+      "fetchedAt": "2026-12-09T17:32:32.496Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 comandos + emuelec 4.7 (78 consolas + 48206 jogos)",
@@ -27438,7 +27503,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:29:58.204Z",
+      "fetchedAt": "2026-12-09T17:32:31.294Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "43 Jogos ps2 e psone ps1 psx varios ( novos preços )",
@@ -28285,7 +28350,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T14:29:56.764Z",
+      "fetchedAt": "2026-12-09T17:32:55.560Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo DS lite + 500 Jogos",
@@ -32200,7 +32265,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:21.672Z",
+      "fetchedAt": "2026-12-09T17:31:43.860Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote 4 jogos playstation 2",
@@ -35020,7 +35085,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:28.911Z",
+      "fetchedAt": "2026-12-09T17:32:59.794Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Mega Lote Wii: Skylanders + Disney Infinity + Portais + Figuras",
@@ -38914,7 +38979,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:16.612Z",
+      "fetchedAt": "2026-12-09T17:31:35.982Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos Sega Master System / Caixas / Manuais / Cartuchos",
@@ -39857,7 +39922,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:08.357Z",
+      "fetchedAt": "2026-12-09T17:32:26.219Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo - 143 jogos em 1 - NES",
@@ -43322,7 +43387,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:35.794Z",
+      "fetchedAt": "2026-12-09T17:33:02.520Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Coleção World of Warcraft PC | Battle Chest + 3 Expansões (Lote Colecionador)",
@@ -43596,7 +43661,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:53.532Z",
+      "fetchedAt": "2026-12-09T17:31:18.698Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos SEGA MEGA DRIVE - Pack m6",
@@ -46451,7 +46516,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T02:31:47.985Z",
+      "fetchedAt": "2026-12-09T17:33:16.413Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola R36S RetroSnap | 20.000 Jogos Retro | Nintendo, Mega Drive, Game Boy | NOVA",
@@ -46482,7 +46547,7 @@
         "visualEvidence": [
           {
             "type": "console",
-            "label": "R36S RetroSnap Handheld Console",
+            "label": "R36S RetroSnap",
             "platform": null,
             "edition": null,
             "region": null,
@@ -47638,7 +47703,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:27.832Z",
+      "fetchedAt": "2026-12-09T17:32:02.386Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda: Echoes of Wisdom (SELADO)",
@@ -47994,7 +48059,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T08:31:17.529Z",
+      "fetchedAt": "2026-12-09T17:31:55.756Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "zelda ocarina of time 3d nintendo 3ds -portes envio grátis",
@@ -50662,7 +50727,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:54.047Z",
+      "fetchedAt": "2026-12-09T17:31:46.205Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Grande Lote PlayStation 2 [PS2] - JRPG, Survival Horror, Fighting",
@@ -50688,38 +50753,7 @@
             "manual vendido champions of norrath 10 radio helicopter 2 vendido skyscraper 25 king of fighters maximum impact special artbook edition 5 tekken tag tournament 15 ps2 network access disc vendido the adventures of lupin iii lupin death zenigata love capa e manual cd do lupin the 3rd treasure of the sorcerer king 10 final fantasy vii advent children dvd qualquer duvida ou informacao adicional nao hesite em me contactar"
           ]
         },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "PlayStation 2 game collection overview",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 44,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "PlayStation 2 additional items overview",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 16,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
+        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -50740,8 +50774,9 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
       }
     },
     "IDIoBkH": {
@@ -50763,7 +50798,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:42.250Z",
+      "fetchedAt": "2026-12-09T17:31:13.726Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola de Emuladores (+ de 45000 jogos)",
@@ -51045,7 +51080,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:29:44.828Z",
+      "fetchedAt": "2026-12-09T17:32:10.176Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Mega Drive – Super Hang-On + World Cup 90 (2 Jogos Clássicos)",
@@ -51388,7 +51423,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:47.276Z",
+      "fetchedAt": "2026-12-09T17:31:16.259Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "LOTE DE JOGOS PARA PS2",
@@ -51872,7 +51907,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:48.983Z",
+      "fetchedAt": "2026-12-09T17:31:17.371Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto Jogos PS2 - Lote de Jogos PS2 - Pack Jogos PS2 - Venda avulso",
@@ -53861,7 +53896,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:29:47.208Z",
+      "fetchedAt": "2026-12-09T17:32:13.068Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto Jogos Game Boy",
@@ -54166,7 +54201,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:29:55.296Z",
+      "fetchedAt": "2026-12-09T17:32:15.708Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Super Consola X Max Plus 256GB +97000 jogos 8K HD WiFi TV Box",
@@ -54906,7 +54941,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:51.768Z",
+      "fetchedAt": "2026-12-09T17:31:37.133Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de jogos para Gameboy",
@@ -56268,7 +56303,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-09T23:33:24.346Z",
+      "fetchedAt": "2026-12-09T17:32:08.922Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo game gear pack 4 in 1",
@@ -56921,7 +56956,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-11T05:31:16.666Z",
+      "fetchedAt": "2026-12-09T17:33:11.278Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "5 Jogos PS1/PS2/PS4 (Só CD) (Disponíveis e Preços na Descrição)",
@@ -69311,7 +69346,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:32:02.887Z",
+      "fetchedAt": "2026-12-09T17:31:31.915Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Antigo Lote de jogos Nintendo Gameboy Color - unidade 12 EUR",
@@ -71395,7 +71430,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:32:01.787Z",
+      "fetchedAt": "2026-12-09T17:31:30.634Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 5 Jogos PC + Nintendo GameCube – FIFA, The Sims, Theme Park",
@@ -73509,7 +73544,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:05.408Z",
+      "fetchedAt": "2026-12-09T17:32:18.754Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos PC",
@@ -77877,7 +77912,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:21.229Z",
+      "fetchedAt": "2026-12-09T17:32:36.492Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 10 Jogos PS2 – Disney, Shrek, Cars, Noddy, Robots",
@@ -83594,7 +83629,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T17:31:47.818Z",
+      "fetchedAt": "2026-12-09T17:31:58.357Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda \" The legend of breath of the wild\"",
@@ -83980,7 +84015,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T11:31:27.351Z",
+      "fetchedAt": "2026-12-09T17:33:11.046Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Caixa jogo Nintendo 64 The Legend of Zelda Ocarina of Time",
@@ -87440,7 +87475,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-11T05:32:41.539Z",
+      "fetchedAt": "2026-12-09T17:33:14.350Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo para consola PS2",
@@ -92705,7 +92740,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:33.058Z",
+      "fetchedAt": "2026-12-09T17:32:50.249Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Colecção / Bundle de 7 Jogos Gameboy e Gameboy Colour - Mint originais",
@@ -94085,7 +94120,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-05T20:33:08.761Z",
+      "fetchedAt": "2026-12-09T17:31:54.665Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo Wii U - Disney Infinity 3.0 Star Wars Starter Pack (Como Novo)",
@@ -97348,7 +97383,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:33.852Z",
+      "fetchedAt": "2026-12-09T17:33:02.186Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 2 Puzzles Vintage \"TOI\" (Anos 70/80) – Raridade / Colecionismo",
@@ -97628,7 +97663,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:39.531Z",
+      "fetchedAt": "2026-12-09T17:33:08.514Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de Colunas Surround 5.0 Samsung PS-FP1200 (4 Colunas Altas + Central)",
@@ -99245,7 +99280,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:18.042Z",
+      "fetchedAt": "2026-12-09T17:31:38.861Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Caixa de arrumação para 6 jogos Game Boy",
@@ -110862,7 +110897,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:43.407Z",
+      "fetchedAt": "2026-12-09T17:31:33.455Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 Jogos Nintendo 3DS / 2DS - Luigi's Mansion 2 + LEGO Legends of Chima",
@@ -118082,7 +118117,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T17:31:49.164Z",
+      "fetchedAt": "2026-12-09T17:31:59.606Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda - jogo para Nintendo switch 2",
@@ -121485,7 +121520,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T17:31:50.193Z",
+      "fetchedAt": "2026-12-09T17:32:00.933Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda - Echoes of Wisdom - Nintendo Switch",
@@ -137132,7 +137167,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T17:30:58.369Z",
+      "fetchedAt": "2026-12-09T17:31:48.682Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Brinquedos e Jogos para Criança – Cerca de 18 Artigos",
@@ -137504,7 +137539,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T08:32:41.599Z",
+      "fetchedAt": "2026-12-09T17:31:49.565Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos, Puzzles (Disney/Gatos) e Tamagotchi",
@@ -139729,7 +139764,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T20:32:34.676Z",
+      "fetchedAt": "2026-12-09T17:32:03.377Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote sweat menina zara e blue kids tam 7/8; 8; 9 e 9/10",
@@ -139800,7 +139835,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T17:31:55.166Z",
+      "fetchedAt": "2026-12-09T17:32:04.777Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 5 Sweats Menino - 7 Anos",
@@ -140233,7 +140268,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T17:32:00.870Z",
+      "fetchedAt": "2026-12-09T17:31:51.764Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de calcoes de praia menino",
@@ -140875,7 +140910,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:13.091Z",
+      "fetchedAt": "2026-12-09T17:32:29.700Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Porta Chaves Lote",
@@ -141161,7 +141196,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:20.233Z",
+      "fetchedAt": "2026-12-09T17:32:38.975Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de brinquedos",
@@ -141353,7 +141388,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:22.685Z",
+      "fetchedAt": "2026-12-09T17:32:40.931Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 4 jogos antigos vintage – Majora – Sabichão, Eu Sei Tudo, Glória e Volta ao Mundo",
@@ -141547,7 +141582,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:33.609Z",
+      "fetchedAt": "2026-12-09T17:32:52.059Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de galhardetes.",
@@ -141683,7 +141718,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:35.630Z",
+      "fetchedAt": "2026-12-09T17:32:52.862Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de roupa tamanho 16 anos \\ S",
@@ -141751,7 +141786,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T02:30:04.909Z",
+      "fetchedAt": "2026-12-09T17:33:04.523Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Roupa de criança - 2 anos",
@@ -142431,7 +142466,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:36.679Z",
+      "fetchedAt": "2026-12-09T17:33:05.883Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos",
@@ -144871,7 +144906,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:29.951Z",
+      "fetchedAt": "2026-12-09T17:32:46.504Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Super Mario Galaxy 1 e 2 Nintendo Wii completos; cartões VIP por raspar.",
@@ -144976,7 +145011,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:27.197Z",
+      "fetchedAt": "2026-12-09T17:32:44.682Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Várias Ferramentas",
@@ -145180,7 +145215,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:30:00.583Z",
+      "fetchedAt": "2026-12-09T17:32:38.629Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote mais 12 jogos quase novos",
@@ -145985,7 +146020,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T17:31:43.120Z",
+      "fetchedAt": "2026-12-09T17:31:57.108Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda - A Link Between Worlds OST (Banda Sonora) - NOVO",
@@ -147316,7 +147351,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T23:31:22.525Z",
+      "fetchedAt": "2026-12-09T17:32:06.048Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Camisas menino.",
@@ -147940,7 +147975,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:31:43.739Z",
+      "fetchedAt": "2026-12-09T17:31:14.718Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola SUP M3 900 jogos Nes Mega Drive GBA Mame SFC",
@@ -147968,28 +148003,13 @@
         "visualEvidence": [
           {
             "type": "console",
-            "label": "Game Box Power M3 Handheld Console",
+            "label": "SUP M3 Handheld Game Console",
             "platform": null,
             "edition": null,
             "region": null,
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Game Box Power M3 Handheld Console with Box and Cables",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 1,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -148016,15 +148036,7 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "text-visual-count",
-            "severity": "high",
-            "textCount": 900,
-            "visibleCount": 1,
-            "message": "Photos and listing text disagree on the advertised item count."
-          }
-        ],
+        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       }
@@ -150070,7 +150082,7 @@
       "url": "https://www.olx.pt/d/anuncio/nintendo-switch-v1-2017-unpatched-dock-zelda-just-dance-IDJKuMl.html",
       "title": "Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance",
       "description": "Vendo Nintendo Switch V1 de 2017, versão Unpatched, com dock e dois jogos incluídos: Zelda e Just Dance. A consola pode ser usada em modo portátil ou ligada à televisão através da dock. O conjunto inclui - Consola Nintendo Switch V1 (2017) - Dock para ligação à TV - Jogo The Legend of Zelda - Breath of the Wild - Jogo Just Dance 2017 Estado da consola · Muito bom Preço do conjunto · 240 EUR Entrega · Albufeira (mas possibilidade de entregar em Lisboa)",
-      "price": 240,
+      "price": 200,
       "currency": "EUR",
       "image": "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image",
       "images": [
@@ -150081,12 +150093,12 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T11:31:08.973Z",
+      "fetchedAt": "2026-12-09T17:32:47.239Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance",
         "advertisedPlatform": "Switch",
-        "advertisedPrice": 240,
+        "advertisedPrice": 200,
         "currency": "EUR",
         "description": "Vendo Nintendo Switch V1 de 2017, versão Unpatched, com dock e dois jogos incluídos: Zelda e Just Dance. A consola pode ser usada em modo portátil ou ligada à televisão através da dock. O conjunto inclui - Consola Nintendo Switch V1 (2017) - Dock para ligação à TV - Jogo The Legend of Zelda - Breath of the Wild - Jogo Just Dance 2017 Estado da consola · Muito bom Preço do conjunto · 240 EUR Entrega · Albufeira (mas possibilidade de entregar em Lisboa)",
         "images": [
@@ -151106,7 +151118,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:30.700Z",
+      "fetchedAt": "2026-12-09T17:32:49.025Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos Ps2",
@@ -151350,7 +151362,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T23:31:52.527Z",
+      "fetchedAt": "2026-12-09T17:32:22.900Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 13 Quebra-Cabeças e Jogos de Lógica em madeira",
@@ -156344,7 +156356,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:26.407Z",
+      "fetchedAt": "2026-12-09T17:32:43.496Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 3 peças brancas Tamanho S (Devernois, Massimo dutty e Globe)",
@@ -157385,7 +157397,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:32:04.197Z",
+      "fetchedAt": "2026-12-09T17:33:13.654Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Coleção / Lote de 6 Jogos Just Dance - Nintendo Switch (2017 a 2022)",
@@ -158870,7 +158882,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:29:46.326Z",
+      "fetchedAt": "2026-12-09T17:32:11.465Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Master System e 6 jogos",
@@ -159747,7 +159759,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:31:16.796Z",
+      "fetchedAt": "2026-12-09T17:32:35.360Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "5 Jogos PlayStation 2 PS2 – Disney, SingStar, High School Musical",
@@ -162591,7 +162603,555 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       }
+    },
+    "IDIXHP9": {
+      "detailSchemaVersion": 5,
+      "id": "IDIXHP9",
+      "url": "https://www.olx.pt/d/anuncio/coleo-de-jogos-singstar-para-ps2-e-ps3-vrios-ttulos-IDIXHP9.html",
+      "title": "Coleção de Jogos SingStar para PS2 e PS3 – Vários Títulos",
+      "description": "Vendo conjunto de jogos SingStar originais para PlayStation 2 e PlayStation 3, todos em bom estado. SingStar Party (PS2) – 7€ SingStar ABBA (PS2) – 7€ SingStar Portugal Hits (PS2) – 7€ SingStar (PS3) – 10€ Entrego em mãos na zona de Ovar ou envio por correio (portes a cargo do comprador).",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/bxdrygwq6unc3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bxdrygwq6unc3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bxdrygwq6unc3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T17:31:27.671Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Coleção de Jogos SingStar para PS2 e PS3 – Vários Títulos",
+        "advertisedPlatform": "PS3",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Vendo conjunto de jogos SingStar originais para PlayStation 2 e PlayStation 3, todos em bom estado. SingStar Party (PS2) – 7€ SingStar ABBA (PS2) – 7€ SingStar Portugal Hits (PS2) – 7€ SingStar (PS3) – 10€ Entrego em mãos na zona de Ovar ou envio por correio (portes a cargo do comprador).",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bxdrygwq6unc3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bxdrygwq6unc3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Coleção de Jogos SingStar para PS2 e PS3 – Vários Títulos",
+          "advertisedPlatform": "PS3",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDA48F7": {
+      "detailSchemaVersion": 5,
+      "id": "IDA48F7",
+      "url": "https://www.olx.pt/d/anuncio/sensores-estacionamento-lote-25-unid-revenda-IDA48F7.html",
+      "title": "Sensores Estacionamento lote 25 unid. revenda",
+      "description": "Vendo lote de 25 unidades de sensores de estacionamento. Fácil de montar. Livro de instruções em português e broca incluída. Preço do lote 200€. Não vendo 1 unidade. Quantidade mínima de venda 25 unidades.",
+      "price": 8,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ibbr5qe16hz93-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ibbr5qe16hz93-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ibbr5qe16hz93-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T17:31:39.687Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Sensores Estacionamento lote 25 unid. revenda",
+        "advertisedPlatform": null,
+        "advertisedPrice": 8,
+        "currency": "EUR",
+        "description": "Vendo lote de 25 unidades de sensores de estacionamento. Fácil de montar. Livro de instruções em português e broca incluída. Preço do lote 200€. Não vendo 1 unidade. Quantidade mínima de venda 25 unidades.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ibbr5qe16hz93-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ibbr5qe16hz93-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Sensores Estacionamento lote 25 unid. revenda",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDBjwPH": {
+      "detailSchemaVersion": 5,
+      "id": "IDBjwPH",
+      "url": "https://www.olx.pt/d/anuncio/lote-40-dvds-originais-IDBjwPH.html",
+      "title": "Lote 40 dvd's originais",
+      "description": "dvds vários todos originais lote 40 dvd 20€ Unidade 0,50€ O colecionador de olhos Da Rússia com amor Final cut Wasabi Os miúdos estão bem Bill Guerra Hitman Vulcão Crank Estranhos Na sombra do assassino Os nove Modesty Blaise Comando de resgate Marcado para matar Verdade inquietante O olho Wolf creek Knock off Ride Stay Básico Saw Saw ll Jogo de traições Polícia em fúria Acerto final Caos Local hero Justiceiro incorruptível O combóio das 3e10 Colisão Hannibal Jackie brown Autópsia de um crime Espião acidental Entrega em mão em Algueirão ou por correio mais portes após TB",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ef6bxmh4ygyl-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ef6bxmh4ygyl-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/tbn7i632r1fu1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j98qhzbappol3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hocry9a3k8652-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ppw94kufu58i3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ef6bxmh4ygyl-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T17:31:41.322Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote 40 dvd's originais",
+        "advertisedPlatform": null,
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "dvds vários todos originais lote 40 dvd 20€ Unidade 0,50€ O colecionador de olhos Da Rússia com amor Final cut Wasabi Os miúdos estão bem Bill Guerra Hitman Vulcão Crank Estranhos Na sombra do assassino Os nove Modesty Blaise Comando de resgate Marcado para matar Verdade inquietante O olho Wolf creek Knock off Ride Stay Básico Saw Saw ll Jogo de traições Polícia em fúria Acerto final Caos Local hero Justiceiro incorruptível O combóio das 3e10 Colisão Hannibal Jackie brown Autópsia de um crime Espião acidental Entrega em mão em Algueirão ou por correio mais portes após TB",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ef6bxmh4ygyl-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/tbn7i632r1fu1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j98qhzbappol3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hocry9a3k8652-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ppw94kufu58i3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ef6bxmh4ygyl-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote 40 dvd's originais",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHRUzy": {
+      "detailSchemaVersion": 5,
+      "id": "IDHRUzy",
+      "url": "https://www.olx.pt/d/anuncio/lote-playmobil-geobra-vintage-IDHRUzy.html",
+      "title": "Lote Playmobil/ Geobra Vintage",
+      "description": "Lote Playmobil/ Geobra Vintage 20€ Envio pelo correio com portes a cargo do comprador ou entrego em mão em local a combinar",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/yp786mv8wmnf2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yp786mv8wmnf2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xv4vtwfsq91l-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9n7zw6wlujrk1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zb2g6og5wco7-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/tmetiquiqjw73-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yp786mv8wmnf2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T17:31:42.395Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote Playmobil/ Geobra Vintage",
+        "advertisedPlatform": null,
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "Lote Playmobil/ Geobra Vintage 20€ Envio pelo correio com portes a cargo do comprador ou entrego em mão em local a combinar",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yp786mv8wmnf2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xv4vtwfsq91l-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9n7zw6wlujrk1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zb2g6og5wco7-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/tmetiquiqjw73-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yp786mv8wmnf2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote Playmobil/ Geobra Vintage",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDIL576": {
+      "detailSchemaVersion": 5,
+      "id": "IDIL576",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-37-totos-IDIL576.html",
+      "title": "Lote de 37 totos",
+      "description": "Lote de 37 totos. Novos. Entrego em mão no centro do Porto",
+      "price": 4,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/pqoujvt3ieeb2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pqoujvt3ieeb2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pqoujvt3ieeb2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T17:31:47.324Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote de 37 totos",
+        "advertisedPlatform": null,
+        "advertisedPrice": 4,
+        "currency": "EUR",
+        "description": "Lote de 37 totos. Novos. Entrego em mão no centro do Porto",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pqoujvt3ieeb2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pqoujvt3ieeb2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote de 37 totos",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDJKTbe": {
+      "detailSchemaVersion": 5,
+      "id": "IDJKTbe",
+      "url": "https://www.olx.pt/d/anuncio/lote-militar-avio-de-carga-helicptero-jipe-soldados-invincible-heroes-IDJKTbe.html",
+      "title": "Lote Militar: Avião de Carga + Helicóptero + Jipe + Soldados (Invincible Heroes)",
+      "description": "Vendo conjunto completo de brinquedos militares (linha Invincible Heroes / Chap Mei), em bom estado geral e com vários acessórios. O lote inclui: • 1 Avião de carga militar grande (com pega de transporte) e luz funciona • 1 Helicóptero de transporte (tipo Chinook) com duas hélices • 1 Jipe militar • 1 Moto-quatro militar • 4 figuras de soldados articulados • Vários acessórios (paraquedas, armas, rádio, bidão, etc.) Custo novo 70€",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/jxtvcncq87t61-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/jxtvcncq87t61-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/amaoa7nrau0g1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xyqkqnov47cn-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7ir5i1w3xali1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d28k0lr71f9k3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/jxtvcncq87t61-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T17:31:52.058Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote Militar: Avião de Carga + Helicóptero + Jipe + Soldados (Invincible Heroes)",
+        "advertisedPlatform": null,
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Vendo conjunto completo de brinquedos militares (linha Invincible Heroes / Chap Mei), em bom estado geral e com vários acessórios. O lote inclui: • 1 Avião de carga militar grande (com pega de transporte) e luz funciona • 1 Helicóptero de transporte (tipo Chinook) com duas hélices • 1 Jipe militar • 1 Moto-quatro militar • 4 figuras de soldados articulados • Vários acessórios (paraquedas, armas, rádio, bidão, etc.) Custo novo 70€",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/jxtvcncq87t61-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/amaoa7nrau0g1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xyqkqnov47cn-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7ir5i1w3xali1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d28k0lr71f9k3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/jxtvcncq87t61-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote Militar: Avião de Carga + Helicóptero + Jipe + Soldados (Invincible Heroes)",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHHFeC": {
+      "detailSchemaVersion": 5,
+      "id": "IDHHFeC",
+      "url": "https://www.olx.pt/d/anuncio/coleo-completa-expresso-essencial-de-camilo-castelo-branco-IDHHFeC.html",
+      "title": "Coleção Completa Expresso - Essencial de Camilo Castelo Branco",
+      "description": "(((Por favor, leia a descrição até ao final. Obrigado))) Todos os Artigos usados de audiovisual (CDs, Jogos PC, Playstation, Xbox, DVDs, BlueRay, Etc) e electricos são devidamente testados antes da colocação online do anuncio. Garante-se assim a qualidade e garantia dos artigos em exposição. Coleção Expresso completa - Obra Essencial de Camilo Castelo Branco (8 Obras) Inclui: - A Queda dum Anjo - Amor de Perdição - Vinte Horas de Liteira - O Retrato de Ricardina - O que Fazem as Mulheres - A Brasileira de Prazins - Eusébio Macário Volumes como novos. Nunca manuseados. Caixa arquivadora cartonada. FAQs: Preço mínimo? O Valor anunciado. É negociável? Não. Aceita trocas? Não. Envia à cobrança? Não. Como se procede ao pagamento? - Se envio CTT apenas por transferência Bancária. - Se entrega, apenas em numerário. Onde entrega? - Lisboa, apenas na Gare do Oriente e CC Vasco da Gama. - Barreiro, apenas no terminal Fluvial. - Montijo, apenas no CC Alegro. - Bplanet Coina/Barreiro Entrega noutros locais? Não. Envia em que formatos? - Correio normal (Prévia liquidação do valor total) - Correio registado (Prévia liquidação do valor total) - Correio editorial simples ou registado (exclusivo para Livros) NOTA: Ao valor anunciado, acresce o valor de portes numa das modalidades referidas. O valor depende do peso do artigo e é calculado com base no preçário dos CTT à data. Quais os prazos de entrega? - Todos os artigos estão imediatamente disponiveis. - Eu asseguro a colocação nos CTT em um dia util após o sucesso da liquidação. - Para correio normal, o prazo de entrega indicativo dos CTT é de 5 dias uteis após envio (normalmente é 3). - Para correio registado, o prazo de entrega indicativo dos CTT é de 3 dias uteis após envio (normalmente é 1). Mais oportunidades unicas em: www.olx.pt/ads/user/1Oi8P/1Oi8P/ CP: Literatura / Clássicos / Camões / Eça / Camilo /",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xc2jye3043eg-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xc2jye3043eg-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2ou7vjt8fu2z2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zxnxupasafkb-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xc2jye3043eg-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T17:32:07.512Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Coleção Completa Expresso - Essencial de Camilo Castelo Branco",
+        "advertisedPlatform": null,
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "(((Por favor, leia a descrição até ao final. Obrigado))) Todos os Artigos usados de audiovisual (CDs, Jogos PC, Playstation, Xbox, DVDs, BlueRay, Etc) e electricos são devidamente testados antes da colocação online do anuncio. Garante-se assim a qualidade e garantia dos artigos em exposição. Coleção Expresso completa - Obra Essencial de Camilo Castelo Branco (8 Obras) Inclui: - A Queda dum Anjo - Amor de Perdição - Vinte Horas de Liteira - O Retrato de Ricardina - O que Fazem as Mulheres - A Brasileira de Prazins - Eusébio Macário Volumes como novos. Nunca manuseados. Caixa arquivadora cartonada. FAQs: Preço mínimo? O Valor anunciado. É negociável? Não. Aceita trocas? Não. Envia à cobrança? Não. Como se procede ao pagamento? - Se envio CTT apenas por transferência Bancária. - Se entrega, apenas em numerário. Onde entrega? - Lisboa, apenas na Gare do Oriente e CC Vasco da Gama. - Barreiro, apenas no terminal Fluvial. - Montijo, apenas no CC Alegro. - Bplanet Coina/Barreiro Entrega noutros locais? Não. Envia em que formatos? - Correio normal (Prévia liquidação do valor total) - Correio registado (Prévia liquidação do valor total) - Correio editorial simples ou registado (exclusivo para Livros) NOTA: Ao valor anunciado, acresce o valor de portes numa das modalidades referidas. O valor depende do peso do artigo e é calculado com base no preçário dos CTT à data. Quais os prazos de entrega? - Todos os artigos estão imediatamente disponiveis. - Eu asseguro a colocação nos CTT em um dia util após o sucesso da liquidação. - Para correio normal, o prazo de entrega indicativo dos CTT é de 5 dias uteis após envio (normalmente é 3). - Para correio registado, o prazo de entrega indicativo dos CTT é de 3 dias uteis após envio (normalmente é 1). Mais oportunidades unicas em: www.olx.pt/ads/user/1Oi8P/1Oi8P/ CP: Literatura / Clássicos / Camões / Eça / Camilo /",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xc2jye3043eg-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2ou7vjt8fu2z2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zxnxupasafkb-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xc2jye3043eg-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Coleção Completa Expresso - Essencial de Camilo Castelo Branco",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDHhill": {
+      "detailSchemaVersion": 5,
+      "id": "IDHhill",
+      "url": "https://www.olx.pt/d/anuncio/ps2-the-legend-of-spyro-the-eternal-night-a-new-beginning-pack-IDHhill.html",
+      "title": "PS2 - The Legend Of Spyro (The Eternal Night + A New Beginning) (Pack)",
+      "description": "Pack de 2 Jogos do Spyro + Spyro em miniatura - The Legend Of Spyro: The Eternal Night - The Legend Of Spyro: A New Begining Ambos os CDs estão em óptimo estado, completos com manual. Não desejo trocar por jogos da PS1, PS2, PS3, PSP ou PC. Para mais informações, envie uma mensagem.",
+      "price": 45,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/nxz9bgde4iyf-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nxz9bgde4iyf-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zzwfskfa3o252-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ivater3fvxbd-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nbfzurlsvf5w-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4zv4h8h5wbdf-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nxz9bgde4iyf-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T17:32:24.032Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "PS2 - The Legend Of Spyro (The Eternal Night + A New Beginning) (Pack)",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 45,
+        "currency": "EUR",
+        "description": "Pack de 2 Jogos do Spyro + Spyro em miniatura - The Legend Of Spyro: The Eternal Night - The Legend Of Spyro: A New Begining Ambos os CDs estão em óptimo estado, completos com manual. Não desejo trocar por jogos da PS1, PS2, PS3, PSP ou PC. Para mais informações, envie uma mensagem.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nxz9bgde4iyf-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zzwfskfa3o252-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ivater3fvxbd-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nbfzurlsvf5w-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4zv4h8h5wbdf-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nxz9bgde4iyf-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 2,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "PS2 - The Legend Of Spyro (The Eternal Night + A New Beginning) (Pack)",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis shared budget exhausted (8 Gemini API requests per run)"
+      }
     }
   },
-  "generationId": "d2ab18fd-018c-4232-bfc9-bd0eeda564d0"
+  "generationId": "ce443018-3390-42a7-896d-796e681aee96"
 }

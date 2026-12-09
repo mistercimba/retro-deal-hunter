@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T14:26:24.041Z",
+    "generatedAt": "2026-12-09T17:25:39.213Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 228,
+    "feedbackSuppressedCount": 223,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 133,
-      "terminal-card:standalone-accessory": 79,
+      "terminal-card:unsupported-platform": 135,
+      "terminal-card:standalone-accessory": 71,
       "terminal-card:per-item-catalogue": 14,
-      "terminal-card:wanted-only": 2
+      "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1583,
+    "directLinksFound": 1566,
     "candidates": 3,
-    "eligible": 75,
+    "eligible": 98,
     "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19053,
-    "reviewQueueRemaining": 19053,
+    "detailDeferred": 19042,
+    "reviewQueueRemaining": 19042,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 5,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -74,7 +74,7 @@
           "query": "lote ps2",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 39,
+          "uniqueIds": 38,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -107,7 +107,7 @@
           "query": "lote gamecube",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 75,
+          "uniqueIds": 76,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -140,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -173,7 +173,7 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 37,
+          "uniqueIds": 38,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -183,12 +183,12 @@
           "label": "Bundle",
           "query": "lote snes",
           "pageCap": 4,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
@@ -207,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -217,11 +217,11 @@
           "query": "lote game boy color",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 2,
+          "uniqueIds": 80,
+          "seenStreak": 5,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -229,7 +229,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -239,18 +239,18 @@
           "query": "lote nintendo ds",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
           "query": "lote nintendo 3ds",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 5,
           "errors": [],
           "stopReason": "request-budget",
@@ -260,19 +260,19 @@
           "label": "Console Lead",
           "query": "nintendo wii u consola",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Zelda",
           "query": "zelda jogo nintendo",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -283,8 +283,8 @@
           "query": "jogos gamecube",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 0,
+          "uniqueIds": 80,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -295,7 +295,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -326,11 +326,11 @@
           "label": "Sega",
           "query": "jogos mega drive",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
+          "pagesFetched": 2,
+          "uniqueIds": 81,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
@@ -348,11 +348,11 @@
           "label": "Sega",
           "query": "jogos mega cd",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
@@ -372,7 +372,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -382,7 +382,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 49,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -393,8 +393,8 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 0,
+          "uniqueIds": 52,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -404,7 +404,7 @@
           "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 49,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -416,7 +416,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -438,7 +438,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -449,7 +449,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,45 +469,46 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 90,
-      "attemptedListings": 5,
-      "completedThisRun": 86,
-      "cacheHitsThisRun": 82,
+      "queuedForVisual": 93,
+      "attemptedListings": 4,
+      "completedThisRun": 79,
+      "cacheHitsThisRun": 77,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 4,
-      "noImagesThisRun": 0,
-      "imagesSelected": 20,
+      "deferredThisRun": 13,
+      "noImagesThisRun": 1,
+      "imagesSelected": 21,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 51804,
+      "elapsedMs": 78717,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 5,
-        "primaryTransientRetries": 2,
-        "fallbackTransientRetries": 1,
-        "transientRetries": 3,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
+        "primaryTransientRetries": 0,
+        "fallbackTransientRetries": 4,
+        "transientRetries": 4,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 195,
-        "deferred": 4
+        "deferred": 13,
+        "completed": 197,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
     "qualityRefresh": 0,
-    "qualityRejected": 1,
+    "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
     "reviewCount": 3,
@@ -519,97 +520,48 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDFk3j6",
-      "url": "https://www.olx.pt/d/anuncio/jogos-consola-nintendo-ds-3ds-IDFk3j6.html",
-      "title": "Jogos Consola Nintendo ds/ 3ds",
-      "description": "Jogos como novos para consola nintendo! Preço individual - 15€ 2 jogos ou mais- preço a negociar",
-      "price": 15,
+      "id": "IDIkxZ2",
+      "url": "https://www.olx.pt/d/anuncio/grande-lote-playstation-2-ps2-jrpg-survival-horror-fighting-IDIkxZ2.html",
+      "title": "Grande Lote PlayStation 2 [PS2] - JRPG, Survival Horror, Fighting",
+      "description": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shinobi [+ Poster] [40€] Demon Chaos [20€] 7 Blades [28€] Red Ninja End of Honour [VENDIDO] Maken Shao Demon Sword [25€] Mystic Heroes [25€] Samurai Shodown V [20€] Spectral vs Generation [25€] Tenchu - Fatal Shadows [Sem Manual] [60€] Suikoden IV [60€] Suikoden V [60€] Stella Deus - The Gate of Eternity [35€] Drakengard [35€] Crimson Tears [35€] Ghost In The Shell Stand Alone Complex [VENDIDO] God Hand [35€] Phantom Brave [+ OST Soundtrack] [VENDIDO] MagnaCarta [Versão Inglesa] [20€] Valkyrie Profile 2: Silmeria [Versão Inglesa] [20€] Trapt [25€] Graffiti Kingdom [Selado] [VENDIDO] Assault Suit Valken [VENDIDO] Armored Core 2 Another Age [60€] Armored Core 3 [50€] Armored Core Nexus [25€] Odin Sphere [VENDIDO] Atelier Iris 2: The Azoth of Destiny [60€] Galerians Ash [Selado] [45€] Galerians Ash [30€] Project Zero [150€] Gigawing Generations [25€] Everblue 2 [55€] The Powerpuff Girls: Relish Rampage [28€] SOS Final Escape [45€] Rumble Rose [Selado] [VENDIDO] Evil Dead: A Fistful of Boomstick [75€] Evil Dead Regeneration [20€] Final Fantasy X [DVD Bonus Disc Edition] [35€] Zombie Attack [20€] Realm of the Dead [20€] Earache: Extreme Metal Racing [22€] Firefighter D.F. 18 [15€] King Arthur [VENDIDO] OutRun 2006: Coast 2 Coast [25€] Taxi Rider [VENDIDO] Black Buccaneer [30€] Secret Agent Clank [20€] Resident Evil Outbreak [VENDIDO] Resident Evil Code: Veronica X [VENDIDO] Biker Mice from Mars [20€] Ruff Trigger: The Vanocore Consipiracy [Sem Manual] [VENDIDO] Champions of Norrath [10€] Radio Helicopter 2 [VENDIDO] Skyscraper [25€] King of Fighters: Maximum Impact [Special Artbook Edition] [5€] Tekken Tag Tournament [15€] PS2 Network Access Disc [VENDIDO] The Adventures of Lupin III: Lupin Death, Zenigata Love [Capa e Manual, CD do Lupin the 3rd: Treasure of the Sorcerer King] [10€] Final Fantasy VII: Advent Children [DVD] Qualquer dúvida ou informação adicional, não hesite em me contactar. Posso enviar para todo o país, tanto em correio normal, como em registado, ficando os portes ao cargo do comprador.8",
+      "price": 5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/6njq1fi923y93-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/q3s65detlnm4-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/6njq1fi923y93-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/5taxqgelllot2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/5swt7bs2k5pm-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/yvzts8dbjyfe-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/iayos8w8aghp-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/6njq1fi923y93-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/q3s65detlnm4-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i84do5nb65pv-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/q3s65detlnm4-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T14:33:41.525Z",
+      "fetchedAt": "2026-12-09T17:31:46.205Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos Consola Nintendo ds/ 3ds",
-        "advertisedPlatform": "3DS",
-        "advertisedPrice": 15,
+        "advertisedTitle": "Grande Lote PlayStation 2 [PS2] - JRPG, Survival Horror, Fighting",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 5,
         "currency": "EUR",
-        "description": "Jogos como novos para consola nintendo! Preço individual - 15€ 2 jogos ou mais- preço a negociar",
+        "description": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shinobi [+ Poster] [40€] Demon Chaos [20€] 7 Blades [28€] Red Ninja End of Honour [VENDIDO] Maken Shao Demon Sword [25€] Mystic Heroes [25€] Samurai Shodown V [20€] Spectral vs Generation [25€] Tenchu - Fatal Shadows [Sem Manual] [60€] Suikoden IV [60€] Suikoden V [60€] Stella Deus - The Gate of Eternity [35€] Drakengard [35€] Crimson Tears [35€] Ghost In The Shell Stand Alone Complex [VENDIDO] God Hand [35€] Phantom Brave [+ OST Soundtrack] [VENDIDO] MagnaCarta [Versão Inglesa] [20€] Valkyrie Profile 2: Silmeria [Versão Inglesa] [20€] Trapt [25€] Graffiti Kingdom [Selado] [VENDIDO] Assault Suit Valken [VENDIDO] Armored Core 2 Another Age [60€] Armored Core 3 [50€] Armored Core Nexus [25€] Odin Sphere [VENDIDO] Atelier Iris 2: The Azoth of Destiny [60€] Galerians Ash [Selado] [45€] Galerians Ash [30€] Project Zero [150€] Gigawing Generations [25€] Everblue 2 [55€] The Powerpuff Girls: Relish Rampage [28€] SOS Final Escape [45€] Rumble Rose [Selado] [VENDIDO] Evil Dead: A Fistful of Boomstick [75€] Evil Dead Regeneration [20€] Final Fantasy X [DVD Bonus Disc Edition] [35€] Zombie Attack [20€] Realm of the Dead [20€] Earache: Extreme Metal Racing [22€] Firefighter D.F. 18 [15€] King Arthur [VENDIDO] OutRun 2006: Coast 2 Coast [25€] Taxi Rider [VENDIDO] Black Buccaneer [30€] Secret Agent Clank [20€] Resident Evil Outbreak [VENDIDO] Resident Evil Code: Veronica X [VENDIDO] Biker Mice from Mars [20€] Ruff Trigger: The Vanocore Consipiracy [Sem Manual] [VENDIDO] Champions of Norrath [10€] Radio Helicopter 2 [VENDIDO] Skyscraper [25€] King of Fighters: Maximum Impact [Special Artbook Edition] [5€] Tekken Tag Tournament [15€] PS2 Network Access Disc [VENDIDO] The Adventures of Lupin III: Lupin Death, Zenigata Love [Capa e Manual, CD do Lupin the 3rd: Treasure of the Sorcerer King] [10€] Final Fantasy VII: Advent Children [DVD] Qualquer dúvida ou informação adicional, não hesite em me contactar. Posso enviar para todo o país, tanto em correio normal, como em registado, ficando os portes ao cargo do comprador.8",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/6njq1fi923y93-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/5taxqgelllot2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/5swt7bs2k5pm-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/yvzts8dbjyfe-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/iayos8w8aghp-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/6njq1fi923y93-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/q3s65detlnm4-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i84do5nb65pv-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/q3s65detlnm4-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 2,
-          "soldSignal": false,
-          "exclusionSignal": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "manual 60 suikoden iv 60 suikoden v 60 stella deus the gate of eternity 35 drakengard 35 crimson tears 35 ghost in the shell stand alone complex vendido god hand 35 phantom brave ost soundtrack vendido magnacarta versao inglesa 20 valkyrie profile 2 silmeria versao inglesa 20 trapt 25 graffiti kingdom selado vendido assault suit valken vendido armored core 2 another age 60 armored core 3 50 armored core nexus 25 odin sphere vendido atelier iris 2 the azoth of destiny 60 galerians ash selado 45 galerians ash 30 project zero 150 gigawing generations 25 everblue 2 55 the powerpuff girls relish rampage 28 sos final escape 45 rumble rose selado vendido evil dead a fistful of boomstick 75 evil dead regeneration 20 final fantasy x dvd bonus disc edition 35 zombie attack 20 realm of the dead 20 earache extreme metal racing 22 firefighter d",
+            "manual vendido champions of norrath 10 radio helicopter 2 vendido skyscraper 25 king of fighters maximum impact special artbook edition 5 tekken tag tournament 15 ps2 network access disc vendido the adventures of lupin iii lupin death zenigata love capa e manual cd do lupin the 3rd treasure of the sorcerer king 10 final fantasy vii advent children dvd qualquer duvida ou informacao adicional nao hesite em me contactar"
+          ]
         },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Mario & Luigi: Dream Team Bros.",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Littlest Pet Shop 3: Grandes Estrelas",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "My Baby 3 & Friends",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
+        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -619,8 +571,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos Consola Nintendo ds/ 3ds",
-          "advertisedPlatform": "3DS",
+          "advertisedTitle": "Grande Lote PlayStation 2 [PS2] - JRPG, Survival Horror, Fighting",
+          "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -630,58 +582,34 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
       },
-      "platform": "3DS",
-      "identifiedTarget": "3DS",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "DS",
-          "query": "jogos nintendo ds",
+          "label": "Bundle",
+          "query": "lote ps1",
           "overlapTerms": [
-            "ds"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "overlapTerms": [
-            "3ds"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo ds consola",
-          "overlapTerms": [
-            "ds"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo 3ds consola",
-          "overlapTerms": [
-            "3ds"
+            "lote"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 160,
-      "effectivePrice": 15,
+      "dealScore": 105,
+      "effectivePrice": 5,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": 15,
+        "advertisedPrice": 5,
+        "effectivePrice": 5,
         "saleMode": "advertised",
         "note": null
       },
@@ -690,23 +618,7 @@
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "consola nintendo jogos"
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds"
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds"
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo ds consola"
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo 3ds consola"
+          "query": "lote ps1"
         }
       ],
       "verdict": "REVIEW",
@@ -719,27 +631,547 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
+        "headlinePriceEur": 5,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
+        "effectivePriceEur": 5,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [
           {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 40,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 28,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 60,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 60,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 60,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 60,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 50,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 60,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 45,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 150,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 55,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 28,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 45,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 75,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 22,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
             "priceEur": 15,
             "status": "unknown",
-            "evidence": "Jogos como novos para consola nintendo! Preço individual - 15€ 2 jogos ou mais- preço a negociar"
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
           }
         ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-06T11:24:27.510Z",
+        "detailSelectedAt": "2026-12-06T11:29:30.086Z",
+        "detailFetchedAt": "2026-12-09T17:31:46.205Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJwAFo",
+      "url": "https://www.olx.pt/d/anuncio/antigo-lote-de-jogos-nintendo-gameboy-color-unidade-12-eur-IDJwAFo.html",
+      "title": "Antigo Lote de jogos Nintendo Gameboy Color - unidade 12 EUR",
+      "description": "Antigo Lote de jogos Nintendo Gameboy Color - unidade 12 EUR NOTA: Sem caixa e manual Portes correio registado devidamente protegido 5,40",
+      "price": 12,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/3uhtvf9m5kg63-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3uhtvf9m5kg63-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vigc83irrfvm1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xvm31suntytw-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rx62dm8pa9kq3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6q4kvy6s4xyu3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3uhtvf9m5kg63-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T17:31:34.439Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Antigo Lote de jogos Nintendo Gameboy Color - unidade 12 EUR",
+        "advertisedPlatform": "GBC",
+        "advertisedPrice": 12,
+        "currency": "EUR",
+        "description": "Antigo Lote de jogos Nintendo Gameboy Color - unidade 12 EUR NOTA: Sem caixa e manual Portes correio registado devidamente protegido 5,40",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3uhtvf9m5kg63-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vigc83irrfvm1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xvm31suntytw-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rx62dm8pa9kq3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6q4kvy6s4xyu3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3uhtvf9m5kg63-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "caixa e manual portes correio registado devidamente protegido 5 40"
+          ]
+        },
+        "visualEvidence": [
+          {
+            "type": "item-count",
+            "label": "9 Game Boy / Game Boy Color game cartridges",
+            "platform": "GBC",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 9,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Harry Potter and the Philosopher's Stone",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney's Alice in Wonderland",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego Stunt Rally",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Incredibles: Save the Day",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sabrina: The Animated Series - Zapped!",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Antz World Sportz",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney's 102 Dalmatians: Puppies to the Rescue",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Bugs Bunny & Lola Bunny: Operation Carrot Patch",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tintin: Le Temple du Soleil",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Antigo Lote de jogos Nintendo Gameboy Color - unidade 12 EUR",
+          "advertisedPlatform": "GBC",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "GBC",
+      "identifiedTarget": "GBC",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 120,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote gameboy",
+          "overlapTerms": [
+            "lote",
+            "gameboy"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 12,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 12,
+        "effectivePrice": 12,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote gameboy"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 12,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 12,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-09T11:25:53.994Z",
-        "detailSelectedAt": "2026-12-09T14:32:03.391Z",
-        "detailFetchedAt": "2026-12-09T14:33:41.525Z",
+        "firstDirectObservedAt": "2026-12-09T14:26:24.041Z",
+        "detailSelectedAt": "2026-12-09T17:31:10.184Z",
+        "detailFetchedAt": "2026-12-09T17:31:34.439Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -750,34 +1182,36 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJKNE1",
-      "url": "https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-novo-selado-nintendo-switch-2-IDJKNE1.html",
-      "title": "Zelda Tears of The Kingdom Novo Selado - Nintendo Switch 2",
-      "description": "Jogo Nintendo Switch 2 The Legend of Zelda: Tears of the Kingdom Novo. Selado Entrega em Alhandra , Envio por correio",
-      "price": 55,
+      "id": "IDJKuMl",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-v1-2017-unpatched-dock-zelda-just-dance-IDJKuMl.html",
+      "title": "Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance",
+      "description": "Vendo Nintendo Switch V1 de 2017, versão Unpatched, com dock e dois jogos incluídos: Zelda e Just Dance. A consola pode ser usada em modo portátil ou ligada à televisão através da dock. O conjunto inclui - Consola Nintendo Switch V1 (2017) - Dock para ligação à TV - Jogo The Legend of Zelda - Breath of the Wild - Jogo Just Dance 2017 Estado da consola · Muito bom Preço do conjunto · 240 EUR Entrega · Albufeira (mas possibilidade de entregar em Lisboa)",
+      "price": 200,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/0fsmt35l4acu-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0fsmt35l4acu-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0fsmt35l4acu-PT/image;s=1200x0;r=90"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l6c5y2dx5xes1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T14:33:26.095Z",
+      "fetchedAt": "2026-12-09T17:32:47.239Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Zelda Tears of The Kingdom Novo Selado - Nintendo Switch 2",
+        "advertisedTitle": "Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance",
         "advertisedPlatform": "Switch",
-        "advertisedPrice": 55,
+        "advertisedPrice": 200,
         "currency": "EUR",
-        "description": "Jogo Nintendo Switch 2 The Legend of Zelda: Tears of the Kingdom Novo. Selado Entrega em Alhandra , Envio por correio",
+        "description": "Vendo Nintendo Switch V1 de 2017, versão Unpatched, com dock e dois jogos incluídos: Zelda e Just Dance. A consola pode ser usada em modo portátil ou ligada à televisão através da dock. O conjunto inclui - Consola Nintendo Switch V1 (2017) - Dock para ligação à TV - Jogo The Legend of Zelda - Breath of the Wild - Jogo Just Dance 2017 Estado da consola · Muito bom Preço do conjunto · 240 EUR Entrega · Albufeira (mas possibilidade de entregar em Lisboa)",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0fsmt35l4acu-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0fsmt35l4acu-PT/image;s=1200x0;r=90"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l6c5y2dx5xes1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/m4vqggpkhap43-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -786,7 +1220,98 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Nintendo Switch",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Just Dance 2017",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Nintendo Switch Dock",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Joy-Con Grip",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Joy-Con Straps",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -796,7 +1321,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda Tears of The Kingdom Novo Selado - Nintendo Switch 2",
+          "advertisedTitle": "Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance",
           "advertisedPlatform": "Switch",
           "visualTitle": null,
           "visualPlatform": null,
@@ -807,16 +1332,15 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Switch",
       "identifiedTarget": "Switch",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 100,
-      "identifiedTargetPriority": 105,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "Zelda",
@@ -827,14 +1351,15 @@
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 55,
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 90,
+      "effectivePrice": 200,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 55,
-        "effectivePrice": 55,
+        "advertisedPrice": 200,
+        "effectivePrice": 200,
         "saleMode": "advertised",
         "note": null
       },
@@ -856,9 +1381,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 55,
+        "headlinePriceEur": 200,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 55,
+        "effectivePriceEur": 200,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -868,169 +1393,17 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-08T20:25:35.852Z",
-        "detailSelectedAt": "2026-12-08T20:30:35.276Z",
-        "detailFetchedAt": "2026-12-09T14:33:26.095Z",
+        "firstDirectObservedAt": "2026-12-05T14:26:37.257Z",
+        "detailSelectedAt": "2026-12-05T17:31:17.336Z",
+        "detailFetchedAt": "2026-12-09T17:32:47.239Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDILhHz",
-      "url": "https://www.olx.pt/d/anuncio/garrafa-trmica-zelda-IDILhHz.html",
-      "title": "Garrafa térmica Zelda",
-      "description": "Entrego em mãos na zona de Benfica. Não envio por correio.",
-      "price": 10,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/c4e1gf0tmrkr-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/30f9mtfzwn841-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ahkkztp396rq3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-09T14:32:11.695Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Garrafa térmica Zelda",
-        "advertisedPlatform": null,
-        "advertisedPrice": 10,
-        "currency": "EUR",
-        "description": "Entrego em mãos na zona de Benfica. Não envio por correio.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/c4e1gf0tmrkr-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/30f9mtfzwn841-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ahkkztp396rq3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xfs6uvdgjnha-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "accessory",
-            "label": "The Legend of Zelda Thermos / Travel Mug",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Garrafa térmica Zelda",
-          "advertisedPlatform": null,
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda NES",
-          "query": "zelda nes",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 15,
-      "effectivePrice": 10,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Zelda NES",
-          "query": "zelda nes"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-07T14:24:07.069Z",
-        "detailSelectedAt": "2026-12-07T14:29:45.632Z",
-        "detailFetchedAt": "2026-12-09T14:32:11.695Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
       }
     }
   ],
-  "generationId": "3db38688-fd46-4608-ad17-2c5769cd199e"
+  "generationId": "50eccc9f-9f51-4ea0-97ed-f5ad2805cdfc"
 }

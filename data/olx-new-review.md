@@ -1,12 +1,12 @@
 # New OLX retro candidates
 
-Generated: 2026-12-09T14:26:24.041Z
+Generated: 2026-12-09T17:25:39.213Z
 Candidates: 3
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | 3DS | Jogos Consola Nintendo ds/ 3ds | 15,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-consola-nintendo-ds-3ds-IDFk3j6.html) |
-| Single | Switch | Zelda Tears of The Kingdom Novo Selado - Nintendo Switch 2 | 55,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-tears-of-the-kingdom-novo-selado-nintendo-switch-2-IDJKNE1.html) |
-| Single | Zelda | Garrafa térmica Zelda | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/garrafa-trmica-zelda-IDILhHz.html) |
+| Bundle | PS2 | Grande Lote PlayStation 2 [PS2] - JRPG, Survival Horror, Fighting | 5,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/grande-lote-playstation-2-ps2-jrpg-survival-horror-fighting-IDIkxZ2.html) |
+| Bundle | GBC | Antigo Lote de jogos Nintendo Gameboy Color - unidade 12 EUR | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/antigo-lote-de-jogos-nintendo-gameboy-color-unidade-12-eur-IDJwAFo.html) |
+| Bundle | Switch | Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance | 200,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/nintendo-switch-v1-2017-unpatched-dock-zelda-just-dance-IDJKuMl.html) |
