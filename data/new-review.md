@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T22:22:45.729Z
+Generated: 2026-12-09T23:22:42.368Z
 Detail provider: direct-browser
-New candidates received: 127
+New candidates received: 80
 Carried from previous queue: 299
-Review queue considered: 426
-Uncached candidates before retention: 426
+Review queue considered: 379
+Uncached candidates before retention: 379
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 126 (0 stale + 126 over capacity)
+Evicted by queue retention: 79 (0 stale + 79 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda N64 | Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice | 56.00 EUR | — | N64 explicit/inferred in search listing | Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice - The Legend of Zelda: Majora's Mask sur Nintendo 64, version japonaise originale de 2000. Variante issue du coffret japonais … | — | [Open on Vinted](https://www.vinted.pt/items/11147148377-zelda-majoras-mask-nintendo-64-jap-edition-bundle-boite-et-notice) |
+| Zelda NES | Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan | 54.00 EUR | — | NES confirmed | Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan - Release Date: January 14, 1987. Language: Japanese. ID: FMC-LNK. Region lock: Japanese disk. Requires … | — | [Open on Vinted](https://www.vinted.pt/items/11102929114-zelda-ii-the-adventure-of-link-family-computer-disk-system-de-link-no-boken-famicom-nes-japan) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - Bundle Zelda 1 & 2 Game Boy Advance Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - The légende of Zelda classic séries Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,4 @@ Terminal detail failures evicted: 0
 - Zelda the minish cap GBA/GBC eur — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Violette en Boîte + Pikmin 2 + 2 Manettes + Carte Mémoire — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Tekken sur Playstation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote de cajas y manuales ps2 — remains in bounded persistent queue; detail budget exhausted for this run

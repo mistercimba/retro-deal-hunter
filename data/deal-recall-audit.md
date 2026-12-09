@@ -1,6 +1,6 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-09T22:23:31.650Z
+Generated: 2026-12-09T23:23:28.516Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
 Queue selection: eligible 10; selected 10; deferred 0
@@ -450,8 +450,8 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 1
+- **Current post-deploy instrumented rows:** 1
 - **Persisted snapshot/history rows considered:** 1088
 - **Known timing timelines (historical + rigorous):** 741
 - **Excluded pre-deploy timing timelines:** 64
@@ -490,7 +490,7 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 9
+- **bundle_deferred:** 4
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
 - **eligible_retry_state_partial_bundle:** 5
@@ -502,7 +502,7 @@ Reconciled: eligible true; selected true; deferred true
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 10 | 0 | 0 | 0.01 | 0.01 |
+| discovery_to_queue | 10 | 0 | 0 | 0 | 0.03 |
 | queue_to_first_valuation_attempt | 10 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 85 | 5.01 | 12.17 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 15 | 6.19 | 24.2 | 42.22 | 77.04 |

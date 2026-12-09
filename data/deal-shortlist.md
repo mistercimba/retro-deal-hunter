@@ -1,9 +1,9 @@
 # Retro deal shortlist
 
-Generated: 2026-12-09T22:23:32.421Z
-Source valuation: 2026-12-09T22:23:31.650Z
-Opportunities: 10/118 evaluated
-Globally notifiable this run: 1
+Generated: 2026-12-09T23:23:29.403Z
+Source valuation: 2026-12-09T23:23:28.516Z
+Opportunities: 10/119 evaluated
+Globally notifiable this run: 0
 
 > Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
 
@@ -11,7 +11,7 @@ Globally notifiable this run: 1
 |---|---:|---|---|---|---:|---|---:|---:|---:|---:|---|---|
 | 🔥 GRANDA BLAST | 89 | no material delta | vinted | NES The Legend of Zelda handleiding | 15,00 € | Unknown | Loose — | 70,00 € | 38,00 € | 70,00 € (CeX sell) | 21.4% / 55,00 € | [Open listing](https://www.vinted.pt/items/11106366538-nes-the-legend-of-zelda-handleiding) |
 | 🔥 GRANDA BLAST | 88 | no material delta | vinted | Pack Zelda Oracle seasons/ages GBC. Funda expositora | 13,00 € | Unknown | Loose — | 83,00 € | 37,00 € | 83,00 € (CeX sell) | 15.7% / 70,00 € | [Open listing](https://www.vinted.pt/items/10923596984-pack-zelda-oracle-seasonsages-gbc-funda-expositora) |
-| 🔥 GRANDA BLAST | 88 | YES: bundle-components-changed | vinted | Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice | 56,00 € | Unknown | Loose — | 325,00 € | 192,00 € | 325,00 € (CeX sell) | 17.2% / 269,00 € | [Open listing](https://www.vinted.pt/items/11147148377-zelda-majoras-mask-nintendo-64-jap-edition-bundle-boite-et-notice) |
+| 🔥 GRANDA BLAST | 88 | no material delta | vinted | Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice | 56,00 € | Unknown | Loose — | 325,00 € | 192,00 € | 325,00 € (CeX sell) | 17.2% / 269,00 € | [Open listing](https://www.vinted.pt/items/11147148377-zelda-majoras-mask-nintendo-64-jap-edition-bundle-boite-et-notice) |
 | 🔥 GRANDA BLAST | 88 | no material delta | vinted | Pack 2 juegos zelda the minish cap + zelda a link tho the past & four swords gba game voy advance | 19,98 € | Unknown | Loose — | 110,00 € | 59,00 € | 110,00 € (CeX sell) | 18.2% / 90,02 € | [Open listing](https://www.vinted.pt/items/10436131776-pack-2-juegos-zelda-the-minish-cap-zelda-a-link-tho-the-past-four-swords-gba-game-voy-advance) |
 | 🔥 GRANDA BLAST | 88 | no material delta | vinted | Pack 2 juegos gba zelda the minish cap + zelda a link tho the past and four swords game boy advance | 19,98 € | Unknown | Loose — | 110,00 € | 59,00 € | 110,00 € (CeX sell) | 18.2% / 90,02 € | [Open listing](https://www.vinted.pt/items/10487535181-pack-2-juegos-gba-zelda-the-minish-cap-zelda-a-link-tho-the-past-and-four-swords-game-boy-advance) |
 | 🔥 GRANDA BLAST | 87 | no material delta | vinted | Pack Castlevania Legends y Belmont's Revenge Game Boy | 20,00 € | Unknown | Loose — | 210,00 € | 115,00 € | 210,00 € (CeX sell) | 9.5% / 190,00 € | [Open listing](https://www.vinted.pt/items/11069634803-pack-castlevania-legends-y-belmonts-revenge-game-boy) |
