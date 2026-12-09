@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T20:25:19.867Z",
+    "generatedAt": "2026-12-09T23:24:45.144Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,34 +24,28 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 191,
+    "feedbackSuppressedCount": 198,
     "feedbackSuppressedReasons": {
+      "terminal-card:standalone-accessory": 85,
       "terminal-card:per-item-catalogue": 8,
-      "terminal-card:unsupported-platform": 104,
-      "terminal-card:standalone-accessory": 77,
-      "terminal-card:wanted-only": 2
+      "terminal-card:unsupported-platform": 101,
+      "terminal-card:wanted-only": 4
     },
-    "directLinksFound": 1399,
-    "candidates": 2,
-    "eligible": 94,
-    "newCandidates": 2,
+    "directLinksFound": 1412,
+    "candidates": 3,
+    "eligible": 92,
+    "newCandidates": 3,
     "detailAttempts": 90,
-    "detailSuccesses": 88,
-    "detailFailures": 2,
-    "detailDeferred": 19034,
-    "reviewQueueRemaining": 19034,
+    "detailSuccesses": 89,
+    "detailFailures": 1,
+    "detailDeferred": 19013,
+    "reviewQueueRemaining": 19013,
     "detailFailureDetails": [
       {
-        "id": "IDD3M26",
+        "id": "IDJvCvi",
         "status": 410,
         "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-jogos-pc-IDD3M26.html"
-      },
-      {
-        "id": "IDD853d",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-jogos-pc-IDD853d.html"
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/consola-nintendo-wii-desbloqueada-2-pen-c-33-jogos-componentes-IDJvCvi.html"
       }
     ],
     "searchErrors": [],
@@ -66,7 +60,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -77,7 +71,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -88,7 +82,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 3,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -98,7 +92,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -109,7 +103,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -143,7 +137,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -163,19 +157,19 @@
           "label": "Bundle",
           "query": "lote jogos nintendo",
           "pageCap": 4,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 3,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -186,8 +180,8 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 38,
-          "seenStreak": 0,
+          "uniqueIds": 36,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -197,7 +191,7 @@
           "query": "lote snes",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 39,
+          "uniqueIds": 38,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -219,8 +213,8 @@
           "query": "lote gameboy",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -231,7 +225,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -253,7 +247,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 4,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -264,7 +258,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -275,7 +269,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -286,7 +280,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 4,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -296,8 +290,8 @@
           "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 45,
-          "seenStreak": 1,
+          "uniqueIds": 46,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -340,7 +334,7 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 49,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -351,7 +345,7 @@
           "query": "lote nintendo wii",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -362,7 +356,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -373,7 +367,7 @@
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -395,19 +389,19 @@
           "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Console Lead",
           "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
+          "uniqueIds": 80,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -429,7 +423,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -439,8 +433,8 @@
           "query": "game boy color consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 0,
+          "uniqueIds": 80,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -451,7 +445,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -460,11 +454,11 @@
           "label": "Console Lead",
           "query": "game boy advance sp",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
@@ -482,20 +476,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 94,
-      "attemptedListings": 6,
-      "completedThisRun": 85,
-      "cacheHitsThisRun": 79,
+      "queuedForVisual": 91,
+      "attemptedListings": 7,
+      "completedThisRun": 88,
+      "cacheHitsThisRun": 81,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 9,
-      "noImagesThisRun": 0,
-      "imagesSelected": 31,
+      "deferredThisRun": 2,
+      "noImagesThisRun": 1,
+      "imagesSelected": 28,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 69298,
+      "elapsedMs": 54394,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -505,16 +499,17 @@
         "primaryApiRequests": 1,
         "fallbackApiRequests": 7,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 1,
-        "transientRetries": 1,
+        "fallbackTransientRetries": 0,
+        "transientRetries": 0,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "deferred": 9,
-        "completed": 191
+        "completed": 207,
+        "deferred": 2,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
@@ -523,7 +518,7 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -532,52 +527,47 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDIkxZ2",
-      "url": "https://www.olx.pt/d/anuncio/grande-lote-playstation-2-ps2-jrpg-survival-horror-fighting-IDIkxZ2.html",
-      "title": "Grande Lote PlayStation 2 [PS2] - JRPG, Survival Horror, Fighting",
-      "description": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shinobi [+ Poster] [40€] Demon Chaos [20€] 7 Blades [28€] Red Ninja End of Honour [VENDIDO] Maken Shao Demon Sword [25€] Mystic Heroes [25€] Samurai Shodown V [20€] Spectral vs Generation [25€] Tenchu - Fatal Shadows [Sem Manual] [60€] Suikoden IV [60€] Suikoden V [60€] Stella Deus - The Gate of Eternity [35€] Drakengard [35€] Crimson Tears [35€] Ghost In The Shell Stand Alone Complex [VENDIDO] God Hand [35€] Phantom Brave [+ OST Soundtrack] [VENDIDO] MagnaCarta [Versão Inglesa] [20€] Valkyrie Profile 2: Silmeria [Versão Inglesa] [20€] Trapt [25€] Graffiti Kingdom [Selado] [VENDIDO] Assault Suit Valken [VENDIDO] Armored Core 2 Another Age [60€] Armored Core 3 [50€] Armored Core Nexus [25€] Odin Sphere [VENDIDO] Atelier Iris 2: The Azoth of Destiny [60€] Galerians Ash [Selado] [45€] Galerians Ash [30€] Project Zero [150€] Gigawing Generations [25€] Everblue 2 [55€] The Powerpuff Girls: Relish Rampage [28€] SOS Final Escape [45€] Rumble Rose [Selado] [VENDIDO] Evil Dead: A Fistful of Boomstick [75€] Evil Dead Regeneration [20€] Final Fantasy X [DVD Bonus Disc Edition] [35€] Zombie Attack [20€] Realm of the Dead [20€] Earache: Extreme Metal Racing [22€] Firefighter D.F. 18 [15€] King Arthur [VENDIDO] OutRun 2006: Coast 2 Coast [25€] Taxi Rider [VENDIDO] Black Buccaneer [30€] Secret Agent Clank [20€] Resident Evil Outbreak [VENDIDO] Resident Evil Code: Veronica X [VENDIDO] Biker Mice from Mars [20€] Ruff Trigger: The Vanocore Consipiracy [Sem Manual] [VENDIDO] Champions of Norrath [10€] Radio Helicopter 2 [VENDIDO] Skyscraper [25€] King of Fighters: Maximum Impact [Special Artbook Edition] [5€] Tekken Tag Tournament [15€] PS2 Network Access Disc [VENDIDO] The Adventures of Lupin III: Lupin Death, Zenigata Love [Capa e Manual, CD do Lupin the 3rd: Treasure of the Sorcerer King] [10€] Final Fantasy VII: Advent Children [DVD] Qualquer dúvida ou informação adicional, não hesite em me contactar. Posso enviar para todo o país, tanto em correio normal, como em registado, ficando os portes ao cargo do comprador.8",
+      "id": "IDJKNp4",
+      "url": "https://www.olx.pt/d/anuncio/jogos-ps3-playstation-3-1-jogo-5euros-5-jogos-20euros-fao-retoma-de-jogos-ps1-e-ps2-IDJKNp4.html",
+      "title": "Jogos PS3 PlayStation 3 (1 jogo 5euros, 5 jogos 20euros) faço retoma de jogos PS1 e PS2",
+      "description": "Vendo jogos para PlayStation 3: 1 jogo: 5euros; 5 jogos: 20euros; Preço fixo para entregar em mãos em Rio Tinto e arredores mediante disponibilidade, exceto com retoma de jogos PS1 e PS2 do meu interesse bem como alguns acessórios e consolas; Envio via CTT com acréscimo de portes de envio.",
       "price": 5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/q3s65detlnm4-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/5gctf4jqjpmi3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q3s65detlnm4-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i84do5nb65pv-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q3s65detlnm4-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5gctf4jqjpmi3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5gctf4jqjpmi3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T17:31:46.205Z",
+      "fetchedAt": "2026-12-09T23:31:18.525Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Grande Lote PlayStation 2 [PS2] - JRPG, Survival Horror, Fighting",
-        "advertisedPlatform": "PS2",
+        "advertisedTitle": "Jogos PS3 PlayStation 3 (1 jogo 5euros, 5 jogos 20euros) faço retoma de jogos PS1 e PS2",
+        "advertisedPlatform": "PS3",
         "advertisedPrice": 5,
         "currency": "EUR",
-        "description": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shinobi [+ Poster] [40€] Demon Chaos [20€] 7 Blades [28€] Red Ninja End of Honour [VENDIDO] Maken Shao Demon Sword [25€] Mystic Heroes [25€] Samurai Shodown V [20€] Spectral vs Generation [25€] Tenchu - Fatal Shadows [Sem Manual] [60€] Suikoden IV [60€] Suikoden V [60€] Stella Deus - The Gate of Eternity [35€] Drakengard [35€] Crimson Tears [35€] Ghost In The Shell Stand Alone Complex [VENDIDO] God Hand [35€] Phantom Brave [+ OST Soundtrack] [VENDIDO] MagnaCarta [Versão Inglesa] [20€] Valkyrie Profile 2: Silmeria [Versão Inglesa] [20€] Trapt [25€] Graffiti Kingdom [Selado] [VENDIDO] Assault Suit Valken [VENDIDO] Armored Core 2 Another Age [60€] Armored Core 3 [50€] Armored Core Nexus [25€] Odin Sphere [VENDIDO] Atelier Iris 2: The Azoth of Destiny [60€] Galerians Ash [Selado] [45€] Galerians Ash [30€] Project Zero [150€] Gigawing Generations [25€] Everblue 2 [55€] The Powerpuff Girls: Relish Rampage [28€] SOS Final Escape [45€] Rumble Rose [Selado] [VENDIDO] Evil Dead: A Fistful of Boomstick [75€] Evil Dead Regeneration [20€] Final Fantasy X [DVD Bonus Disc Edition] [35€] Zombie Attack [20€] Realm of the Dead [20€] Earache: Extreme Metal Racing [22€] Firefighter D.F. 18 [15€] King Arthur [VENDIDO] OutRun 2006: Coast 2 Coast [25€] Taxi Rider [VENDIDO] Black Buccaneer [30€] Secret Agent Clank [20€] Resident Evil Outbreak [VENDIDO] Resident Evil Code: Veronica X [VENDIDO] Biker Mice from Mars [20€] Ruff Trigger: The Vanocore Consipiracy [Sem Manual] [VENDIDO] Champions of Norrath [10€] Radio Helicopter 2 [VENDIDO] Skyscraper [25€] King of Fighters: Maximum Impact [Special Artbook Edition] [5€] Tekken Tag Tournament [15€] PS2 Network Access Disc [VENDIDO] The Adventures of Lupin III: Lupin Death, Zenigata Love [Capa e Manual, CD do Lupin the 3rd: Treasure of the Sorcerer King] [10€] Final Fantasy VII: Advent Children [DVD] Qualquer dúvida ou informação adicional, não hesite em me contactar. Posso enviar para todo o país, tanto em correio normal, como em registado, ficando os portes ao cargo do comprador.8",
+        "description": "Vendo jogos para PlayStation 3: 1 jogo: 5euros; 5 jogos: 20euros; Preço fixo para entregar em mãos em Rio Tinto e arredores mediante disponibilidade, exceto com retoma de jogos PS1 e PS2 do meu interesse bem como alguns acessórios e consolas; Envio via CTT com acréscimo de portes de envio.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q3s65detlnm4-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i84do5nb65pv-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q3s65detlnm4-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5gctf4jqjpmi3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5gctf4jqjpmi3-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
+          "statedCount": 5,
+          "soldSignal": false,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
-          "exclusions": [
-            "manual 60 suikoden iv 60 suikoden v 60 stella deus the gate of eternity 35 drakengard 35 crimson tears 35 ghost in the shell stand alone complex vendido god hand 35 phantom brave ost soundtrack vendido magnacarta versao inglesa 20 valkyrie profile 2 silmeria versao inglesa 20 trapt 25 graffiti kingdom selado vendido assault suit valken vendido armored core 2 another age 60 armored core 3 50 armored core nexus 25 odin sphere vendido atelier iris 2 the azoth of destiny 60 galerians ash selado 45 galerians ash 30 project zero 150 gigawing generations 25 everblue 2 55 the powerpuff girls relish rampage 28 sos final escape 45 rumble rose selado vendido evil dead a fistful of boomstick 75 evil dead regeneration 20 final fantasy x dvd bonus disc edition 35 zombie attack 20 realm of the dead 20 earache extreme metal racing 22 firefighter d",
-            "manual vendido champions of norrath 10 radio helicopter 2 vendido skyscraper 25 king of fighters maximum impact special artbook edition 5 tekken tag tournament 15 ps2 network access disc vendido the adventures of lupin iii lupin death zenigata love capa e manual cd do lupin the 3rd treasure of the sorcerer king 10 final fantasy vii advent children dvd qualquer duvida ou informacao adicional nao hesite em me contactar"
-          ]
+          "exclusions": []
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Manhunt",
-            "platform": "PS2",
+            "label": "Soulcalibur V",
+            "platform": "PS3",
             "edition": null,
             "region": null,
             "confidence": 0.95,
@@ -591,13 +581,433 @@
           },
           {
             "type": "game",
-            "label": "Manhunt 2",
-            "platform": "PS2",
+            "label": "Virtua Fighter 5",
+            "platform": "PS3",
+            "edition": "Essentials",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Street Fighter IV",
+            "platform": "PS3",
             "edition": null,
             "region": null,
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tekken 6",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Call of Duty: World at War",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Call of Duty: Modern Warfare 2",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Call of Duty: Ghosts",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Call of Duty: Black Ops II",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Call of Duty: Black Ops III",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Battlefield: Bad Company 2",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Battlefield 3",
+            "platform": "PS3",
+            "edition": "Limited Edition",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Medal of Honor: Warfighter",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Uncharted: Drake's Fortune",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tomb Raider",
+            "platform": "PS3",
+            "edition": "Essentials",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Grand Theft Auto IV",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "BioShock 2",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Thief",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Far Cry 4",
+            "platform": "PS3",
+            "edition": "Limited Edition",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Metal Gear Solid 4: Guns of the Patriots",
+            "platform": "PS3",
+            "edition": "Platinum",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Resistance 3",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Assassin's Creed IV: Black Flag",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Saints Row 2",
+            "platform": "PS3",
+            "edition": "Platinum",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Call of Juarez: Bound in Blood",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Fallout 3",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gran Turismo 6",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Colin McRae: DiRT 2",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "DiRT 3",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Need for Speed: Undercover",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Need for Speed: Hot Pursuit",
+            "platform": "PS3",
+            "edition": "Essentials",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "PS3 games lot overview",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 29,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -614,8 +1024,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Grande Lote PlayStation 2 [PS2] - JRPG, Survival Horror, Fighting",
-          "advertisedPlatform": "PS2",
+          "advertisedTitle": "Jogos PS3 PlayStation 3 (1 jogo 5euros, 5 jogos 20euros) faço retoma de jogos PS1 e PS2",
+          "advertisedPlatform": "PS3",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -626,26 +1036,60 @@
         },
         "conflicts": [
           {
-            "type": "excluded-item-visible",
+            "type": "text-visual-count",
             "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
+            "textCount": 5,
+            "visibleCount": 29,
+            "message": "Photos and listing text disagree on the advertised item count."
           }
         ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
+      "discoveryPriority": 130,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "Bundle",
-          "query": "lote ps1",
+          "query": "ps2 consola jogos",
           "overlapTerms": [
-            "lote"
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "playstation 1 consola jogos",
+          "overlapTerms": [
+            "playstation"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
+          "overlapTerms": [
+            "playstation"
           ],
           "confidenceBonus": 5
         }
@@ -661,17 +1105,34 @@
         "saleMode": "advertised",
         "note": null
       },
-      "skipAutomatedValuation": false,
+      "skipAutomatedValuation": true,
       "triageVersion": 4,
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote ps1"
+          "query": "ps2 consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "playstation 1 consola jogos"
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2"
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola"
         }
       ],
       "verdict": "REVIEW",
       "rejectReasons": [],
       "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
       "observedQualityVersion": 6,
       "detailStatus": "available",
       "evaluationConfidence": "description-aware",
@@ -684,301 +1145,538 @@
         "effectivePriceEur": 5,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 30,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 40,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 28,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 60,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 60,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 60,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 35,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 35,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 35,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 35,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 60,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 50,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 60,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 45,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 30,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 150,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 55,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 28,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 45,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 75,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 35,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 22,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 30,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Vendo os seguintes jogos para a PlayStation 1, alguns apresentam algumas imperfeições, para fotografias detalhadas, basta enviar uma mensagem privada: [VENDIDO] Manhunt Bundle [1 + 2] [VENDIDO] Spawn Armageddon [30€] Shi"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
+        "priceVariants": [],
+        "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-06T11:24:27.510Z",
-        "detailSelectedAt": "2026-12-06T11:29:30.086Z",
-        "detailFetchedAt": "2026-12-09T17:31:46.205Z",
+        "firstDirectObservedAt": "2026-12-08T20:25:35.852Z",
+        "detailSelectedAt": "2026-12-08T23:29:59.205Z",
+        "detailFetchedAt": "2026-12-09T23:31:18.525Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDG9Tji",
-      "url": "https://www.olx.pt/d/anuncio/2-jogos-gameboy-advance-nintendo-IDG9Tji.html",
-      "title": "2 Jogos Gameboy Advance - Nintendo",
-      "description": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ correio registado",
-      "price": 30,
+      "id": "IDGD0yo",
+      "url": "https://www.olx.pt/d/anuncio/jogos-consola-sony-playstation-ps1-e-ps2-originais-IDGD0yo.html",
+      "title": "Jogos consola Sony playstation Ps1 e Ps2 originais",
+      "description": "Ps1 - 3,5eur/unidade; Ps2 - 2,5eur/unidade. Nota: Somente vendo 2 unidades no mínimo. Possibilidade de entrega em mãos no Porto ou arredores, conforme disponibilidade.",
+      "price": 2.5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ngzoqzqvnr3d3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zbzwdnomkgjd1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/w2ynl0sz4zom3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ngzoqzqvnr3d3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9mk8cey3in2s3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ngzoqzqvnr3d3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T20:31:08.143Z",
+      "fetchedAt": "2026-12-09T23:31:49.570Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 30,
+        "advertisedTitle": "Jogos consola Sony playstation Ps1 e Ps2 originais",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 2.5,
         "currency": "EUR",
-        "description": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ correio registado",
+        "description": "Ps1 - 3,5eur/unidade; Ps2 - 2,5eur/unidade. Nota: Somente vendo 2 unidades no mínimo. Possibilidade de entrega em mãos no Porto ou arredores, conforme disponibilidade.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zbzwdnomkgjd1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/w2ynl0sz4zom3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ngzoqzqvnr3d3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9mk8cey3in2s3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ngzoqzqvnr3d3-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
-          "perItemPrice": 15,
+          "bundle": false,
+          "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 2,
-          "soldSignal": true,
-          "exclusionSignal": true,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Lara Croft Tomb Raider: Legend",
-            "platform": "GBA",
+            "label": "Tony Hawk's Underground",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA Football 2004",
+            "platform": "PS2",
             "edition": null,
-            "region": "USA",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sonic Heroes",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Racing Simulation 3",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Monster Jam Maximum Destruction",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Roland Garros 2003",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Sims",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Getaway",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Midnight Club II",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "WWE SmackDown! Here Comes the Pain",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Crash Twinsanity",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Viva Football",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Rugrats",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Spider-Man",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Beyblade",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "V-Rally 2",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Anastasia",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Big Strike Bowling",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney's Tarzan",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos consola Sony playstation Ps1 e Ps2 originais",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "playstation 1 consola jogos",
+          "overlapTerms": [
+            "playstation"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
+          "overlapTerms": [
+            "playstation"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 2.5,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 2.5,
+        "effectivePrice": 2.5,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "playstation 1 consola jogos"
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2"
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 2.5,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 2.5,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-09T20:25:19.867Z",
+        "detailSelectedAt": "2026-12-09T23:31:01.457Z",
+        "detailFetchedAt": "2026-12-09T23:31:49.570Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDBkDA9",
+      "url": "https://www.olx.pt/d/anuncio/jogos-consola-wii-IDBkDA9.html",
+      "title": "Jogos Consola WII",
+      "description": "Jogos Consola WII Fifa 13 e Zumba fitness 2. Jogos em muito bom estado Preço unitário. Vendo em separado.",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/4ot8ii6951fs1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4ot8ii6951fs1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/e3e0fkr3x9g92-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4ot8ii6951fs1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T23:32:57.827Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Consola WII",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Jogos Consola WII Fifa 13 e Zumba fitness 2. Jogos em muito bom estado Preço unitário. Vendo em separado.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4ot8ii6951fs1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/e3e0fkr3x9g92-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4ot8ii6951fs1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "FIFA 13",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
             "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
@@ -990,42 +1688,12 @@
           },
           {
             "type": "game",
-            "label": "Pokémon Pinball: Ruby & Sapphire",
-            "platform": "GBA",
+            "label": "Zumba Fitness 2",
+            "platform": "Wii",
             "edition": null,
-            "region": "EUR",
+            "region": null,
             "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon FireRed Version",
-            "platform": "GBA",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Teenage Mutant Ninja Turtles: Tournament Fighters",
-            "platform": "GBA",
-            "edition": null,
-            "region": "USA",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -1043,8 +1711,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
-          "advertisedPlatform": "GBA",
+          "advertisedTitle": "Jogos Consola WII",
+          "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1053,76 +1721,50 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "price-per-item",
-            "severity": "high",
-            "message": "Description states 15 EUR per item; advertised price is not a whole-lot price."
-          },
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
+        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
+      "discoveryPriority": 45,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote gameboy",
+          "label": "Wii U",
+          "query": "jogos wii u",
           "overlapTerms": [
-            "gameboy"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote gameboy advance",
-          "overlapTerms": [
-            "gameboy",
-            "advance"
+            "wii"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 70,
-      "effectivePrice": 30,
-      "priceNote": "Descrição indica 15 EUR cada",
+      "dealScore": 100,
+      "effectivePrice": 10,
+      "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": null,
-        "saleMode": "per-item",
-        "note": "Descrição indica 15 EUR cada"
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
       },
       "skipAutomatedValuation": true,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "lote gameboy"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote gameboy advance"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
+          "label": "Wii U",
+          "query": "jogos wii u"
         }
       ],
       "verdict": "REVIEW",
       "rejectReasons": [],
       "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
       "observedQualityVersion": 6,
       "detailStatus": "available",
       "evaluationConfidence": "description-aware",
@@ -1130,44 +1772,21 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
+        "headlinePriceEur": 10,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
+        "effectivePriceEur": 10,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 30,
-            "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
-          },
-          {
-            "priceEur": 1.5,
-            "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
-          },
-          {
-            "priceEur": 3.5,
-            "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
+        "priceVariants": [],
+        "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
-        "detailSelectedAt": "2026-11-29T11:30:32.815Z",
-        "detailFetchedAt": "2026-12-09T20:31:08.143Z",
+        "firstDirectObservedAt": "2026-12-09T11:25:53.994Z",
+        "detailSelectedAt": "2026-12-09T14:32:03.391Z",
+        "detailFetchedAt": "2026-12-09T23:32:57.827Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1177,5 +1796,5 @@
       }
     }
   ],
-  "generationId": "07a8d1ae-a5b6-41e8-b4f5-fa44a0e782ba"
+  "generationId": "da464f3b-b7c7-4960-9777-e92d6b737586"
 }
