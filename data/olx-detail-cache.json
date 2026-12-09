@@ -1264,7 +1264,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:48.699Z",
+      "fetchedAt": "2026-12-09T11:32:14.966Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de +100 Jogos Retro e Modernos (PS2/PS3/PS4/PSP/DS/3DS)",
@@ -1581,7 +1581,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:52.315Z",
+      "fetchedAt": "2026-12-09T11:32:18.858Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de jogos antigos para PC",
@@ -13200,7 +13200,38 @@
             "problema"
           ]
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Imagine Fashion Model",
+            "platform": "DS",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Style Boutique",
+            "platform": "DS",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -13220,10 +13251,15 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       }
     },
     "IDISr0A": {
@@ -16102,7 +16138,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:51.277Z",
+      "fetchedAt": "2026-12-09T11:32:17.367Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 - jogos novos para PC (também vendidos separadamente)",
@@ -17574,7 +17610,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:49.366Z",
+      "fetchedAt": "2026-12-09T11:32:16.174Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Electronica - Circuitos Integrados Digitais",
@@ -17950,7 +17986,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:37.210Z",
+      "fetchedAt": "2026-12-09T11:32:57.616Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 26 jogos PlayStation diversos",
@@ -22945,7 +22981,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:24.103Z",
+      "fetchedAt": "2026-12-09T11:31:05.710Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Pack Jogos - GameBoy Advance",
@@ -23107,7 +23143,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:10.620Z",
+      "fetchedAt": "2026-12-09T11:31:06.866Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Comandos gamepad lote",
@@ -23447,7 +23483,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:40.973Z",
+      "fetchedAt": "2026-12-09T11:31:34.397Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Suporte nintendo 64 jogos",
@@ -23541,7 +23577,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:55.174Z",
+      "fetchedAt": "2026-12-09T11:31:51.673Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 3 Cabos S-Video (Mini-DIN 4 Pinos) para Vídeo / Retro Gaming",
@@ -24191,7 +24227,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:34.761Z",
+      "fetchedAt": "2026-12-09T11:32:48.585Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola portátil com jogos retro",
@@ -25487,7 +25523,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:34.812Z",
+      "fetchedAt": "2026-12-09T11:32:52.527Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos Playstation PS1",
@@ -28679,7 +28715,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:34.279Z",
+      "fetchedAt": "2026-12-09T11:31:13.858Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 4 jogos Spectrum",
@@ -37593,7 +37629,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-30T11:31:37.809Z",
+      "fetchedAt": "2026-12-09T11:32:46.035Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola de jogos retro",
@@ -42072,7 +42108,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:33.264Z",
+      "fetchedAt": "2026-12-09T11:32:51.629Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos consola Nintendo 3DS DS",
@@ -43421,7 +43457,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:46.637Z",
+      "fetchedAt": "2026-12-09T11:32:12.071Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 4 Jogos PC Originais Clássicos (Dirt Track, Total Immersion)",
@@ -43449,27 +43485,12 @@
         },
         "visualEvidence": [
           {
-            "type": "item-count",
-            "label": "4 PC games lot",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 4,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
             "type": "game",
             "label": "Dirt Track Racing",
-            "platform": "PC",
+            "platform": "PC CD-ROM",
             "edition": null,
             "region": null,
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -43481,10 +43502,10 @@
           {
             "type": "game",
             "label": "Space Rebellion",
-            "platform": "PC",
+            "platform": "PC CD-ROM",
             "edition": null,
             "region": null,
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -43496,10 +43517,10 @@
           {
             "type": "game",
             "label": "Total Immersion Racing",
-            "platform": "PC",
+            "platform": "PC CD-ROM",
             "edition": null,
             "region": null,
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -43511,10 +43532,10 @@
           {
             "type": "game",
             "label": "1942 Wing Baron",
-            "platform": "PC",
+            "platform": "PC CD-ROM",
             "edition": "Classic Games Collection",
             "region": null,
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -44328,7 +44349,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:32.233Z",
+      "fetchedAt": "2026-12-09T11:32:47.005Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola de jogos",
@@ -45768,7 +45789,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:37.479Z",
+      "fetchedAt": "2026-12-09T11:32:49.973Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Nintendo Wii Desbloqueada + 2 Pen c/33 Jogos + Componentes",
@@ -49556,7 +49577,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:28.309Z",
+      "fetchedAt": "2026-12-09T11:32:41.586Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos vários para a consola GAMECUBE",
@@ -51299,7 +51320,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:14.231Z",
+      "fetchedAt": "2026-12-09T11:31:44.729Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Equipamentos Cisco Usados – Lote ou Unidades (Best Offer)",
@@ -51874,74 +51895,6 @@
             "cd 0 99 cd demos jogaveis 50 revista oficial portugal cd nao funciona na minha ps2 1 99 cel damage overdrive cd 3 99 chicken little 2 99 chicken little ace in action cd 4 99 cid the dummy 3 49 cid the dummy cd manual 1 00 codemasters games booklet manual 4 99 comando marca branca ps2 12 99 comando dualshock sony ps2 39 99 consola sony ps2 com cabos 5 49 crash nitro kart 5 49 crash twinsanity 2 99 crescent suzuki racing 4 49 csi crime scene investigation 3 dimensions of murder 2 99 dalmatians 3 2 99 disney move 2 99 disney pixar up altamente cd 0 99 disney pixar wall e batalhao de limpeza manual 3 49 disney tarzan freeride 4 99 dodgeball 4 99 dora the explorer journey to the purple planet dora a exploradora 3 49 dr"
           ]
         },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Conjunto Jogos PS2 - Lote de Jogos PS2 - Pack Jogos PS2 - Venda avulso",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
-      }
-    },
-    "IDIgVcW": {
-      "detailSchemaVersion": 5,
-      "id": "IDIgVcW",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-ps2-pack-jogos-ps2-manuais-ps2-venda-avulso-IDIgVcW.html",
-      "title": "Lote de Jogos PS2 - Pack Jogos PS2 - Manuais PS2 - Venda avulso",
-      "description": "Descrição A- Descrição + B- Preço: Lista de Jogos ainda disponíveis: (Lista Atualizada de artigos disponíveis: 15/outubro/2026) Preço - Nome do Jogo 3,99 - 10 Pin: Champions Alley 2,99 - 10 Pin: Champions Alley (CD) 2,49 - Alan Hansen Sports Challenge (CD) 3,99 - Alpine Skiing 2005 4,99 - Aqua Teen Hunger Force Zombie Ninja Pro-Am (CD + Manual) 89,99 - Ar Tonelico 2 Melody of Metafalica (Selado) 2,99 - A Teia da Carlota (Charlotte´s Web) 2,99 - Atenas 2004 (Athens 2004) 4,99 - Bakugan Battle Brawlers 0,99 - Battlefield Vietnam (Manual) 0,99 - Bee Movie - A história de uma abelha (Manual) 6,49 - Big Mutha Truckers 2 4,99 - BRATZ The Movie 1,99 - Brothers in arms Road to Hill 30 (CD) 4,99 - Brian Lara International Cricket 2005 4,49 - Buzz! Junior Corridas Loucas 1,25 - Buzz! Pop Music (Manual) 9,99 - Buzz! Campainhas Buzz PS2 / Comandos Buzz PS2 - Testadas 4,99 - Cabo de Aúdio e Vídeo Sony Playstation 2 5,99 - Cartão de Memória PS2 - 8MB - Sony 3,99 - Casper e o Trio Fantasmagórico 0,99 - CD Demos Jogáveis 42 - Revista Oficial Portugal (sem CD) 0,99 - CD Demos Jogáveis 50 - Revista Oficial Portugal (CD não funciona na minha PS2) 1,99 - Cel Damage Overdrive (CD) 2,99 - Chicken Little Ace in Action (CD) 4,99 - CID The Dummy 3,49 - CID The Dummy (CD + Manual) 4,99 - Comando PS2 Marca Branca 9,99 - Comando PS2 Dualshock Sony 29,99 - Consola PS2 com cabos 5,99 - Crash Twinsanity 2,99 - Crescent Suzuki Racing 4,49 - CSI: Crime Scene Investigation - 3 Dimensions of Murder 2,99 - Disney Pixar UP Altamente (CD) 0,99 - Disney Pixar Wall E Batalhão de Limpeza (Manual) 3,49 - Disney Tarzan Freeride 4,99 - Dodgeball 4,99 - Dora The Explorer Journey to the Purple Planet (Dora a Exploradora) 3,49 - Dr. Dolittle 2,49 - Dr. Dolittle (CD + Manual) 3,99 - EA Sports Rugby 08 2,99 - Extreme Sprint 3010 (CD) 3,99 - EyeToy: Kinetic Combat 3,99 - EyeToy: Kinetic Total Combat 2,99 - EyeToy: Play 2,99 - EyeToy: Play 2 2,99 - EyeToy: Play 3 2,99 - EyeToy: Play Hero 2,99 - EyeToy: Play Sports 1,49 - Fifa Football 2003 (CD) 1,99 - Fifa 06 (CD + Manual) 1,99 - Fifa 07 (CD) 2,49 - Flushed Away (só caixa e capa) 2,99 - Future Tactics The Uprising (CD) 2,49 - Gallop Racer 2 (CD + Manual) 2,99 - G-Force (CD + Manual) 7,99 - GoDai Elemental Force 4,49 - Go Diego Go Safari Rescue 3,49 - Go Go Golf 2,49 - Grand Prix Challenge F1 (CD) 4,99 - Habitrail Hamster Ball 2,99 - Habitrail Hamster Ball (CD) 4,99 - Hannah Montana: Spotligh World Tour 2,99 - Happy Feet 3,49 - Hawk Kawasaki Racing 0,99 - Hawk Kawasaki Racing (Manual) 3,49 - High School Musical 3: Senior Year DANCE 2,99 - High School Musical Sing It! 1,99 - Ice Age 2 The Meltdown (CD) 1,99 - International Golf Pro (CD) 1,49 - International Pool Championship (CD) 3,99 - International Tennis Pro 1,49 - Jak 2 Renegade (Manual) 0,99 - Junior Board Games (Manual) 4,99 - Junior Sports Basketball 1,50 - Konami 04 / 05 (Booklet/ Manual / Catálogo de Jogos) 1,99 - Leaderboard Golf (CD) 1,99 - LMA Manager 2004 (CD) 4,99 - Mace Griffin Bounty Hunter 2,49 - Madagascar Escape 2 Africa (CD) 4,99- Marvel Super Hero Squad 3,99 - Mighty Mulan 5,99 - Motorsiege - Warriors of Primetime (Capa Rara) 3,49 - Motorsiege - Warriors of Primetime 2,49 - Motorsiege Warriors of Primetime (CD) 4,99 - Mouse Police 4,99 - MTV Music Generator 3 0,99 - MUD Fim Motocross World Championship (Manual) 14,99 - MultiTap (MultiPlayer 4 jogadores) (Selado) 3,49 - Music Maker Rockstar (CD) 3,49 - MX World Tour 3,49 - Myth Makers Super Kart 2,49 - Myth Makers Super Kart (CD) 3,49 - NBA Live 09 1,99 - NBA Live 09 (CD) 1,99 - Need For Speed Most Wanted (CD) (não se encontra funcional) 0,99 - NHL 06 (NHL 2006) (Manual) 3,49 - Offroad Extreme 4,49 - Operation Air Assault 2 29,99 - O Senhor dos Anéis - The Lord of the Rings Aragorn´s Quest 2,49 - Outlaw Tennis (CD) 2,49 - PDC World Championship Darts (CD) 3,49 - Perfect Ace - Pro Tournament Tennis 3,99 - Powershot Pinball 1,49 - Pro Evolution Soccer 2 (PES 2) (CD) 1,49 - Pro Evolution Soccer 3 (PES 3) (CD) 1,99 - Pro Evolution Soccer 4 (PES 4) (CD + Manual) 1,99 - ProStroke Golf: World Tour 2007 (CD + Manual) 1,49 - Ratchet and Clank 3 (Manual) 1,49 - Ratchet Gladiator (Manual) 19,99 - RealPlay Golf (Selado) 2,49 - Realplay Puzzlesphere (CD) 2,49 - Realplay Puzzlesphere (CD + Manual) 2,49 - Road Rage 3 (CD) 1,99 - Road Trip Adventure (CD) 10,99 - Sea Monsters: A prehistoric Adventure 1,49 - Seek and Destroy (CD) 2,99 - Shrek The Third (Shrek 3) 1,49 - Shrek The Third (Shrek 3) (CD) 4,49 - Singstar Abba 1,49 - Singstar Canções Disney (Manual) 0,99 - Singstar Latino (Manual) 1,49 - Singstar Portugal Hits (Manual) 0,99 - SingStar Summer Party (Manual) 4,49 - Skateboard Madness \"Xtreme Edition\" 2,99 - Skateboard Madness \"Xtreme Edition\" (CD) 3,99 - Snowboard Racer 2 2,49 - SOCOM: U.S. Navy Seals Edição Platina (CD + Manual) 0,99 - Sonic Heroes (Manual) 3,49 - Spider Man (Homem Aranha) 3,49 - SpinDrive Ping Pong 2,49 - SpinDrive Ping Pong (CD) 1,80 - Spyro Enter The Dragonfly (Manual) 3,49 - Spy Toy (SpyToy) 4,49 - Stuart Little 3 - Uma Grande Aventura Fotográfica 2,49 - Stuart Little 3 - Uma Grande Aventura Fotográfica (CD) 3,49 - The Chronicles of Narnia - The Lion, The Witch and The Wardrobe (As Crónicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa) 2,99 - The Sims (Os Sims) 1,99 - The Sims Bustin Out - (CD) 3,99 - The Sims 2 (Os Sims 2) 4,49 - The Sims 2 Castaway (Os Sims 2 Náufragos) 3,99 - The Sims 2 Pets (Os Sims 2 Animais de Estimação) 2,49- The Sims 2 Pets (Os Sims 2 Animais de Estimação) (CD) 1,49 - This is Football 2002 (Isto é Futebol 2002) - Platina (CD) 2,49 - This is Football 2003 (Isto é Futebol 2003) (CD + Manual) 0,99 - This is Football 2003 (Isto é Futebol 2003) (Manual) 2,99 - Tiger Woods PGA Tour 2004 4,49 - Toca Race Driver 3,99 - Tom Clancy´s Ghost Recon Advanced Warfighter 3,49 - Tony Hawk´s Underground 1,99 - Top Spin (CD) 24,99 - Top Trumps: Horror & Predators 2,99 - Total Club Manager 2004 3,49 - Toy Golf Extreme (CD) 3,99 - Transworld Surf 2,49 - True Crime Streets of LA (CD) 2,49 - Tube mania (CD + Manual) 2,49 - UEFA Euro 2004 (CD + Manual) 2,49 - UEFA Euro 2008 (CD) 3,99 - Ultimate Pro Pinball 1,99 - Um Porquinho Chamado Babe (CD) 2,49 - WWE Smackdown! Vs. Raw (CD) 3,49 - WWE Smackdown! Vs. Raw 2006 2,99 - WWE Smackdown! Vs. Raw 2006 (CD + Manual + Folheto) 0,99 - WWE Smackdown Vs. Raw 2007 (Manual) 2,99 - Whirl Tour (CD) 2,99 - WWII: Battle Over the Pacific (CD) 3,99 - X Squad C- Métodos de Pagamento: Dinheiro. Transferência Bancária. MbWay. D- Métodos de Entrega: Em mão em Barcelos (Centro ou Freguesias do Concelho próximas da minha residência). Via CTT. E- Em caso de envio pelos CTT, o comprador ficará encarregue dos portes inerentes: Correio Normal Até 20 Gramas : 1,58 € 20 Gramas a 50 Gramas : 1,58 € 50 Gramas a 100 Gramas : 1,58 € 100 Gramas a 500 Gramas : 2,34€ 500 Gramas a 2 Quilos : 5,55€ Correio Registado Até 20 Gramas : 4,60 € 20 Gramas a 50 Gramas : 4,60 € 50 Gramas a 100 Gramas : 4,60 € 100 Gramas a 500 Gramas : 5,40€ 500 Gramas a 2 Quilos : 8,93€ F- Faço envio da maneira mais adequada a proteger a encomenda e reforço se necessário! G- Não me responsabilizo por eventual extravio dos CTT em correio normal ou azul. H- O envio será efetuado mediante confirmação do pagamento. Veja os meus outros negócios e qualquer dúvida disponha.",
-      "price": 0.99,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/uhayexkd5lo22-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/uhayexkd5lo22-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vs1w15r91lgj3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/uhayexkd5lo22-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-13T11:32:23.305Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote de Jogos PS2 - Pack Jogos PS2 - Manuais PS2 - Venda avulso",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 0.99,
-        "currency": "EUR",
-        "description": "Descrição A- Descrição + B- Preço: Lista de Jogos ainda disponíveis: (Lista Atualizada de artigos disponíveis: 15/outubro/2026) Preço - Nome do Jogo 3,99 - 10 Pin: Champions Alley 2,99 - 10 Pin: Champions Alley (CD) 2,49 - Alan Hansen Sports Challenge (CD) 3,99 - Alpine Skiing 2005 4,99 - Aqua Teen Hunger Force Zombie Ninja Pro-Am (CD + Manual) 89,99 - Ar Tonelico 2 Melody of Metafalica (Selado) 2,99 - A Teia da Carlota (Charlotte´s Web) 2,99 - Atenas 2004 (Athens 2004) 4,99 - Bakugan Battle Brawlers 0,99 - Battlefield Vietnam (Manual) 0,99 - Bee Movie - A história de uma abelha (Manual) 6,49 - Big Mutha Truckers 2 4,99 - BRATZ The Movie 1,99 - Brothers in arms Road to Hill 30 (CD) 4,99 - Brian Lara International Cricket 2005 4,49 - Buzz! Junior Corridas Loucas 1,25 - Buzz! Pop Music (Manual) 9,99 - Buzz! Campainhas Buzz PS2 / Comandos Buzz PS2 - Testadas 4,99 - Cabo de Aúdio e Vídeo Sony Playstation 2 5,99 - Cartão de Memória PS2 - 8MB - Sony 3,99 - Casper e o Trio Fantasmagórico 0,99 - CD Demos Jogáveis 42 - Revista Oficial Portugal (sem CD) 0,99 - CD Demos Jogáveis 50 - Revista Oficial Portugal (CD não funciona na minha PS2) 1,99 - Cel Damage Overdrive (CD) 2,99 - Chicken Little Ace in Action (CD) 4,99 - CID The Dummy 3,49 - CID The Dummy (CD + Manual) 4,99 - Comando PS2 Marca Branca 9,99 - Comando PS2 Dualshock Sony 29,99 - Consola PS2 com cabos 5,99 - Crash Twinsanity 2,99 - Crescent Suzuki Racing 4,49 - CSI: Crime Scene Investigation - 3 Dimensions of Murder 2,99 - Disney Pixar UP Altamente (CD) 0,99 - Disney Pixar Wall E Batalhão de Limpeza (Manual) 3,49 - Disney Tarzan Freeride 4,99 - Dodgeball 4,99 - Dora The Explorer Journey to the Purple Planet (Dora a Exploradora) 3,49 - Dr. Dolittle 2,49 - Dr. Dolittle (CD + Manual) 3,99 - EA Sports Rugby 08 2,99 - Extreme Sprint 3010 (CD) 3,99 - EyeToy: Kinetic Combat 3,99 - EyeToy: Kinetic Total Combat 2,99 - EyeToy: Play 2,99 - EyeToy: Play 2 2,99 - EyeToy: Play 3 2,99 - EyeToy: Play Hero 2,99 - EyeToy: Play Sports 1,49 - Fifa Football 2003 (CD) 1,99 - Fifa 06 (CD + Manual) 1,99 - Fifa 07 (CD) 2,49 - Flushed Away (só caixa e capa) 2,99 - Future Tactics The Uprising (CD) 2,49 - Gallop Racer 2 (CD + Manual) 2,99 - G-Force (CD + Manual) 7,99 - GoDai Elemental Force 4,49 - Go Diego Go Safari Rescue 3,49 - Go Go Golf 2,49 - Grand Prix Challenge F1 (CD) 4,99 - Habitrail Hamster Ball 2,99 - Habitrail Hamster Ball (CD) 4,99 - Hannah Montana: Spotligh World Tour 2,99 - Happy Feet 3,49 - Hawk Kawasaki Racing 0,99 - Hawk Kawasaki Racing (Manual) 3,49 - High School Musical 3: Senior Year DANCE 2,99 - High School Musical Sing It! 1,99 - Ice Age 2 The Meltdown (CD) 1,99 - International Golf Pro (CD) 1,49 - International Pool Championship (CD) 3,99 - International Tennis Pro 1,49 - Jak 2 Renegade (Manual) 0,99 - Junior Board Games (Manual) 4,99 - Junior Sports Basketball 1,50 - Konami 04 / 05 (Booklet/ Manual / Catálogo de Jogos) 1,99 - Leaderboard Golf (CD) 1,99 - LMA Manager 2004 (CD) 4,99 - Mace Griffin Bounty Hunter 2,49 - Madagascar Escape 2 Africa (CD) 4,99- Marvel Super Hero Squad 3,99 - Mighty Mulan 5,99 - Motorsiege - Warriors of Primetime (Capa Rara) 3,49 - Motorsiege - Warriors of Primetime 2,49 - Motorsiege Warriors of Primetime (CD) 4,99 - Mouse Police 4,99 - MTV Music Generator 3 0,99 - MUD Fim Motocross World Championship (Manual) 14,99 - MultiTap (MultiPlayer 4 jogadores) (Selado) 3,49 - Music Maker Rockstar (CD) 3,49 - MX World Tour 3,49 - Myth Makers Super Kart 2,49 - Myth Makers Super Kart (CD) 3,49 - NBA Live 09 1,99 - NBA Live 09 (CD) 1,99 - Need For Speed Most Wanted (CD) (não se encontra funcional) 0,99 - NHL 06 (NHL 2006) (Manual) 3,49 - Offroad Extreme 4,49 - Operation Air Assault 2 29,99 - O Senhor dos Anéis - The Lord of the Rings Aragorn´s Quest 2,49 - Outlaw Tennis (CD) 2,49 - PDC World Championship Darts (CD) 3,49 - Perfect Ace - Pro Tournament Tennis 3,99 - Powershot Pinball 1,49 - Pro Evolution Soccer 2 (PES 2) (CD) 1,49 - Pro Evolution Soccer 3 (PES 3) (CD) 1,99 - Pro Evolution Soccer 4 (PES 4) (CD + Manual) 1,99 - ProStroke Golf: World Tour 2007 (CD + Manual) 1,49 - Ratchet and Clank 3 (Manual) 1,49 - Ratchet Gladiator (Manual) 19,99 - RealPlay Golf (Selado) 2,49 - Realplay Puzzlesphere (CD) 2,49 - Realplay Puzzlesphere (CD + Manual) 2,49 - Road Rage 3 (CD) 1,99 - Road Trip Adventure (CD) 10,99 - Sea Monsters: A prehistoric Adventure 1,49 - Seek and Destroy (CD) 2,99 - Shrek The Third (Shrek 3) 1,49 - Shrek The Third (Shrek 3) (CD) 4,49 - Singstar Abba 1,49 - Singstar Canções Disney (Manual) 0,99 - Singstar Latino (Manual) 1,49 - Singstar Portugal Hits (Manual) 0,99 - SingStar Summer Party (Manual) 4,49 - Skateboard Madness \"Xtreme Edition\" 2,99 - Skateboard Madness \"Xtreme Edition\" (CD) 3,99 - Snowboard Racer 2 2,49 - SOCOM: U.S. Navy Seals Edição Platina (CD + Manual) 0,99 - Sonic Heroes (Manual) 3,49 - Spider Man (Homem Aranha) 3,49 - SpinDrive Ping Pong 2,49 - SpinDrive Ping Pong (CD) 1,80 - Spyro Enter The Dragonfly (Manual) 3,49 - Spy Toy (SpyToy) 4,49 - Stuart Little 3 - Uma Grande Aventura Fotográfica 2,49 - Stuart Little 3 - Uma Grande Aventura Fotográfica (CD) 3,49 - The Chronicles of Narnia - The Lion, The Witch and The Wardrobe (As Crónicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa) 2,99 - The Sims (Os Sims) 1,99 - The Sims Bustin Out - (CD) 3,99 - The Sims 2 (Os Sims 2) 4,49 - The Sims 2 Castaway (Os Sims 2 Náufragos) 3,99 - The Sims 2 Pets (Os Sims 2 Animais de Estimação) 2,49- The Sims 2 Pets (Os Sims 2 Animais de Estimação) (CD) 1,49 - This is Football 2002 (Isto é Futebol 2002) - Platina (CD) 2,49 - This is Football 2003 (Isto é Futebol 2003) (CD + Manual) 0,99 - This is Football 2003 (Isto é Futebol 2003) (Manual) 2,99 - Tiger Woods PGA Tour 2004 4,49 - Toca Race Driver 3,99 - Tom Clancy´s Ghost Recon Advanced Warfighter 3,49 - Tony Hawk´s Underground 1,99 - Top Spin (CD) 24,99 - Top Trumps: Horror & Predators 2,99 - Total Club Manager 2004 3,49 - Toy Golf Extreme (CD) 3,99 - Transworld Surf 2,49 - True Crime Streets of LA (CD) 2,49 - Tube mania (CD + Manual) 2,49 - UEFA Euro 2004 (CD + Manual) 2,49 - UEFA Euro 2008 (CD) 3,99 - Ultimate Pro Pinball 1,99 - Um Porquinho Chamado Babe (CD) 2,49 - WWE Smackdown! Vs. Raw (CD) 3,49 - WWE Smackdown! Vs. Raw 2006 2,99 - WWE Smackdown! Vs. Raw 2006 (CD + Manual + Folheto) 0,99 - WWE Smackdown Vs. Raw 2007 (Manual) 2,99 - Whirl Tour (CD) 2,99 - WWII: Battle Over the Pacific (CD) 3,99 - X Squad C- Métodos de Pagamento: Dinheiro. Transferência Bancária. MbWay. D- Métodos de Entrega: Em mão em Barcelos (Centro ou Freguesias do Concelho próximas da minha residência). Via CTT. E- Em caso de envio pelos CTT, o comprador ficará encarregue dos portes inerentes: Correio Normal Até 20 Gramas : 1,58 € 20 Gramas a 50 Gramas : 1,58 € 50 Gramas a 100 Gramas : 1,58 € 100 Gramas a 500 Gramas : 2,34€ 500 Gramas a 2 Quilos : 5,55€ Correio Registado Até 20 Gramas : 4,60 € 20 Gramas a 50 Gramas : 4,60 € 50 Gramas a 100 Gramas : 4,60 € 100 Gramas a 500 Gramas : 5,40€ 500 Gramas a 2 Quilos : 8,93€ F- Faço envio da maneira mais adequada a proteger a encomenda e reforço se necessário! G- Não me responsabilizo por eventual extravio dos CTT em correio normal ou azul. H- O envio será efetuado mediante confirmação do pagamento. Veja os meus outros negócios e qualquer dúvida disponha.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/uhayexkd5lo22-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vs1w15r91lgj3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/uhayexkd5lo22-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "cd 0 99 cd demos jogaveis 50 revista oficial portugal cd nao funciona na minha ps2 1 99 cel damage overdrive cd 2 99 chicken little ace in action cd 4 99 cid the dummy 3 49 cid the dummy cd manual 4 99 comando ps2 marca branca 9 99 comando ps2 dualshock sony 29 99 consola ps2 com cabos 5 99 crash twinsanity 2 99 crescent suzuki racing 4 49 csi crime scene investigation 3 dimensions of murder 2 99 disney pixar up altamente cd 0 99 disney pixar wall e batalhao de limpeza manual 3 49 disney tarzan freeride 4 99 dodgeball 4 99 dora the explorer journey to the purple planet dora a exploradora 3 49 dr"
-          ]
-        },
         "visualEvidence": [
           {
             "type": "game",
@@ -51975,7 +51928,7 @@
           },
           {
             "type": "game",
-            "label": "A Teia da Carlota",
+            "label": "Burnout Revenge",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
@@ -51990,12 +51943,12 @@
           },
           {
             "type": "game",
-            "label": "Athens 2004",
+            "label": "Gran Turismo 4",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
             "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 3,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -52005,12 +51958,12 @@
           },
           {
             "type": "game",
-            "label": "Bakugan Battle Brawlers",
+            "label": "Killzone",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
             "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 3,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -52020,12 +51973,101 @@
           },
           {
             "type": "game",
-            "label": "BRATZ The Movie",
+            "label": "Final Fantasy X",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
             "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Conjunto Jogos PS2 - Lote de Jogos PS2 - Pack Jogos PS2 - Venda avulso",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      }
+    },
+    "IDIgVcW": {
+      "detailSchemaVersion": 5,
+      "id": "IDIgVcW",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-ps2-pack-jogos-ps2-manuais-ps2-venda-avulso-IDIgVcW.html",
+      "title": "Lote de Jogos PS2 - Pack Jogos PS2 - Manuais PS2 - Venda avulso",
+      "description": "Descrição A- Descrição + B- Preço: Lista de Jogos ainda disponíveis: (Lista Atualizada de artigos disponíveis: 8/dezembro/2026) Preço - Nome do Jogo 3,99 - 10 Pin: Champions Alley 2,99 - 10 Pin: Champions Alley (CD) 3,49 - AirBlade 2,49 - Alan Hansen Sports Challenge (CD) 3,99 - Alpine Skiing 2005 4,99 - Aqua Teen Hunger Force Zombie Ninja Pro-Am (CD + Manual) 89,99 - Ar Tonelico 2 Melody of Metafalica (Selado) 2,99 - A Teia da Carlota (Charlotte´s Web) 2,99 - Atenas 2004 (Athens 2004) 4,99 - Bakugan Battle Brawlers 0,99 - Battlefield Vietnam (Manual) 0,99 - Bee Movie - A história de uma abelha (Manual) 6,49 - Big Mutha Truckers 2 3,49 - Bob o Construtor Festival do Divertimento 4,99 - BRATZ The Movie 1,99 - Brothers in arms Road to Hill 30 (CD) 4,99 - Brian Lara International Cricket 2005 4,49 - Burnout 3: Takedown 4,49 - Buzz! Junior Corridas Loucas 4,49 - Buzz! O Grande Quiz 1,25 - Buzz! Pop Music (Manual) 4,49 - Buzz! Quiz Musical 4,49 - Buzz! The Music Quiz 11,99 - Buzz! Campainhas Buzz PS2 / Comandos Buzz PS2 - Testadas 3,99 - Cabo de alimentação Playstation 2 4,99 - Cabo de Aúdio e Vídeo Sony Playstation 2 5,49 - Cartão de Memória PS2 - 8MB - Sony 6,99 - Cartão de Memória PS2 - 16MB 3,99 - Casper e o Trio Fantasmagórico 0,99 - CD Demos Jogáveis 42 - Revista Oficial Portugal (sem CD) 0,99 - CD Demos Jogáveis 50 - Revista Oficial Portugal (CD não funciona na minha PS2) 1,99 - Cel Damage Overdrive (CD) 3,99 - Chicken Little 2,99 - Chicken Little Ace in Action (CD) 4,99 - CID The Dummy 3,49 - CID The Dummy (CD + Manual) 1,00 - Codemasters Games (Booklet / Manual) 4,99 - Comando Marca Branca PS2 12,99 - Comando Dualshock Sony PS2 39,99 - Consola Sony PS2 com cabos 5,49 - Crash Nitro Kart 5,49 - Crash Twinsanity 2,99 - Crescent Suzuki Racing 4,49 - CSI: Crime Scene Investigation - 3 Dimensions of Murder 2,99 - Dalmatians 3 2,99 - Disney Move 2,99 - Disney Pixar UP Altamente (CD) 0,99 - Disney Pixar Wall E Batalhão de Limpeza (Manual) 3,49 - Disney Tarzan Freeride 4,99 - Dodgeball 4,99 - Dora The Explorer Journey to the Purple Planet (Dora a Exploradora) 3,49 - Dr. Dolittle 2,49 - Dr. Dolittle (CD + Manual) 3,99 - EA Sports Rugby 08 2,99 - Extreme Sprint 3010 (CD) 4,99 - Eye Toy (Câmara PS2) 3,99 - EyeToy: Kinetic Combat 3,99 - EyeToy: Kinetic Total Combat 2,99 - EyeToy: Play 2,99 - EyeToy: Play 2 2,99 - EyeToy: Play 3 2,99 - EyeToy: Play Hero 2,99 - Eye Toy Play: PomPom Party 2,99 - EyeToy: Play Sports 1,49 - Fifa Football 2003 (CD) 1,99 - Fifa 06 (CD + Manual) 1,99 - Fifa 07 (CD) 3,99 - Fifa Street 3,99 - Fifa Street 2 2,49 - Flushed Away (só caixa e capa) 3,49 - Football Generation 2,99 - Future Tactics The Uprising (CD) 2,49 - Gallop Racer 2 (CD + Manual) 2,99 - G-Force (CD + Manual) 7,99 - GoDai Elemental Force 19,99 - God of War 2 4,49 - Go Diego Go Safari Rescue 3,49 - Go Go Golf 2,49 - Grand Prix Challenge F1 (CD) 14,99 - GTA San Andreas (Grand Theft Auto San Andreas) 3,49 - GT-R 400 13,99 - Guitar Hero Metallica 4,99 - Habitrail Hamster Ball 2,99 - Habitrail Hamster Ball (CD) 4,99 - Hannah Montana: Spotligh World Tour 2,99 - Happy Feet 3,49 - Hawk Kawasaki Racing 0,99 - Hawk Kawasaki Racing (Manual) 3,49 - High School Musical 3: Senior Year DANCE 2,99 - High School Musical Sing It! 1,99 - Ice Age 2 The Meltdown (CD) 1,99 - International Golf Pro (CD) 1,49 - International Pool Championship (CD) 3,99 - International Tennis Pro 1,49 - Jak 2 Renegade (Manual) 3,49 - James Pond Codename Robocod (CD) 0,99 - Junior Board Games (Manual) 4,99 - Junior Sports Basketball 1,50 - Konami 04 / 05 (Booklet/ Manual / Catálogo de Jogos) 1,99 - Leaderboard Golf (CD) 1,99 - LMA Manager 2004 (CD) 4,99 - Mace Griffin Bounty Hunter 2,49 - Madagascar Escape 2 Africa (CD) 4,99- Marvel Super Hero Squad 3,49 - Medal of Honor Frontline 1,49 - Midnight Club 2 (Manual) 3,99 - Mighty Mulan 3,49 - Monsters vs. Aliens 5,99 - Motorsiege - Warriors of Primetime (Capa Rara) 3,49 - Motorsiege - Warriors of Primetime 2,49 - Motorsiege Warriors of Primetime (CD) 4,99 - Mouse Police 4,99 - MTV Music Generator 3 0,99 - MUD Fim Motocross World Championship (Manual) 14,99 - MultiTap (MultiPlayer 4 jogadores) (Selado) 3,49 - Music Maker Rockstar (CD) 3,49 - MX World Tour 3,49 - Myth Makers Super Kart 2,49 - Myth Makers Super Kart (CD) 3,49 - NBA Live 09 1,99 - NBA Live 09 (CD) 1,99 - Need For Speed Most Wanted (CD) (não se encontra funcional) 0,99 - NHL 06 (NHL 2006) (Manual) 2,99 - NHL 2K9 3,49 - Offroad Extreme 4,49 - Operation Air Assault 2 29,99 - O Senhor dos Anéis - The Lord of the Rings Aragorn´s Quest 2,49 - Outlaw Tennis (CD) 3,49 - Outlaw Golf 2 2,49 - PDC World Championship Darts (CD) 3,49 - Perfect Ace - Pro Tournament Tennis 4,99 - Peter Jackson´s King Kong The Official Game of The Movie 3,99 - Powershot Pinball 1,49 - Pro Evolution Soccer 2 (PES 2) (CD) 1,49 - Pro Evolution Soccer 3 (PES 3) (CD) 1,99 - Pro Evolution Soccer 4 (PES 4) (CD + Manual) 3,99 - Pro Evolution Soccer 6 (PES 6) 3,49 - Pro Evolution Soccer 2008 (PES 2008) 3,49 - Pro Evolution Soccer 2009 (PES 2009) 1,99 - ProStroke Golf: World Tour 2007 (CD + Manual) 5,49 - Ratchet and Clank 3 1,49 - Ratchet and Clank 3 (Manual) 1,49 - Ratchet Gladiator (Manual) 19,99 - RealPlay Golf (Selado) 2,49 - Realplay Puzzlesphere (CD) 2,49 - Realplay Puzzlesphere (CD + Manual) 2,99 - Realplay Racing 2,49 - Road Rage 3 (CD) 1,99 - Road Trip Adventure (CD) 12,99 - Rocky Balboa 6,99 - Rygar \"The Legendary Adventure\" 10,99 - Sea Monsters: A prehistoric Adventure 3,49 - Seek and Destroy 1,49 - Seek and Destroy (CD) 3,99 - Sensible Soccer 2006 2,99 - Shrek The Third (Shrek 3) 1,49 - Shrek The Third (Shrek 3) (CD) 9,99 - Singstar (2 Microfones) 2,99 - Singstar (1 Microfone) 3,99 - Singstar 4,49 - Singstar Abba 1,49 - Singstar Canções Disney (Manual) 0,99 - Singstar Latino (Manual) 3,99 - Singstar Party 3,99 - Singstar Pop 1,49 - Singstar Portugal Hits (Manual) 0,99 - SingStar Summer Party (Manual) 4,49 - Skateboard Madness \"Xtreme Edition\" 2,99 - Skateboard Madness \"Xtreme Edition\" (CD) 3,99 - Snowboard Racer 2 2,49 - SOCOM: U.S. Navy Seals Edição Platina (CD + Manual) 0,99 - Sonic Heroes (Manual) 5,49 - Spartan Total Warrior 3,49 - Speedboat GP 3,49 - Spider Man (Homem Aranha) 3,49 - SpinDrive Ping Pong 2,49 - SpinDrive Ping Pong (CD) 1,80 - Spyro Enter The Dragonfly (Manual) 3,49 - Spy Toy (SpyToy) 2,49 - SSX 3 (CD) 4,49 - Stuart Little 3 - Uma Grande Aventura Fotográfica 2,49 - Stuart Little 3 - Uma Grande Aventura Fotográfica (CD) 2,99 - Tartarugas Ninja - TMNT Teenage Mutant Ninja Turtle (CD) 3,49 - The Chronicles of Narnia - The Lion, The Witch and The Wardrobe (As Crónicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa) 2,99 - The Sims (Os Sims) 1,99 - The Sims Bustin Out - (CD) 3,99 - The Sims 2 (Os Sims 2) 4,49 - The Sims 2 Castaway (Os Sims 2 Náufragos) 3,99 - The Sims 2 Pets (Os Sims 2 Animais de Estimação) 2,49- The Sims 2 Pets (Os Sims 2 Animais de Estimação) (CD) 1,49 - This is Football 2002 (Isto é Futebol 2002) - Platina (CD) 2,49 - This is Football 2003 (Isto é Futebol 2003) (CD + Manual) 0,99 - This is Football 2003 (Isto é Futebol 2003) (Manual) 2,99 - Tiger Woods PGA Tour 2004 4,49 - Toca Race Driver 3,99 - Tom Clancy´s Ghost Recon Advanced Warfighter 3,49 - Tony Hawk´s Underground 1,99 - Top Spin (CD) 24,99 - Top Trumps: Horror & Predators 2,99 - Total Club Manager 2004 2,99 - Toy Golf Extreme (CD) 3,99 - Transworld Surf 2,49 - True Crime Streets of LA (CD) 2,49 - Tube mania (CD + Manual) 2,49 - UEFA Euro 2004 (CD + Manual) 2,49 - UEFA Euro 2008 (CD) 3,99 - Ultimate Pro Pinball 1,99 - Um Porquinho Chamado Babe (CD) 4,49 - Underworld: The Eternal War 2,49 - WWE Smackdown! Vs. Raw (CD) 3,49 - WWE Smackdown! Vs. Raw 2006 2,99 - WWE Smackdown! Vs. Raw 2006 (CD + Manual + Folheto) 0,99 - WWE Smackdown Vs. Raw 2007 (Manual) 2,99 - Whirl Tour (CD) 2,99 - WWII: Battle Over the Pacific (CD) 3,99 - X Squad C- Métodos de Pagamento: Dinheiro. Transferência Bancária. MbWay. D- Métodos de Entrega: Em mão em Barcelos (Centro ou Freguesias do Concelho próximas da minha residência). Via CTT. E- Em caso de envio pelos CTT, o comprador ficará encarregue dos portes inerentes: Correio Normal Até 20 Gramas : 1,58 € 20 Gramas a 50 Gramas : 1,58 € 50 Gramas a 100 Gramas : 1,58 € 100 Gramas a 500 Gramas : 2,34€ 500 Gramas a 2 Quilos : 5,55€ Correio Registado Até 20 Gramas : 4,60 € 20 Gramas a 50 Gramas : 4,60 € 50 Gramas a 100 Gramas : 4,60 € 100 Gramas a 500 Gramas : 5,40€ 500 Gramas a 2 Quilos : 8,93€ F- Faço envio da maneira mais adequada a proteger a encomenda e reforço se necessário! G- Não me responsabilizo por eventual extravio dos CTT em correio normal ou azul. H- O envio será efetuado mediante confirmação do pagamento. Veja os meus outros negócios e qualquer dúvida disponha.",
+      "price": 0.99,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/uhayexkd5lo22-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uhayexkd5lo22-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vs1w15r91lgj3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uhayexkd5lo22-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T11:33:01.682Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote de Jogos PS2 - Pack Jogos PS2 - Manuais PS2 - Venda avulso",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 0.99,
+        "currency": "EUR",
+        "description": "Descrição A- Descrição + B- Preço: Lista de Jogos ainda disponíveis: (Lista Atualizada de artigos disponíveis: 8/dezembro/2026) Preço - Nome do Jogo 3,99 - 10 Pin: Champions Alley 2,99 - 10 Pin: Champions Alley (CD) 3,49 - AirBlade 2,49 - Alan Hansen Sports Challenge (CD) 3,99 - Alpine Skiing 2005 4,99 - Aqua Teen Hunger Force Zombie Ninja Pro-Am (CD + Manual) 89,99 - Ar Tonelico 2 Melody of Metafalica (Selado) 2,99 - A Teia da Carlota (Charlotte´s Web) 2,99 - Atenas 2004 (Athens 2004) 4,99 - Bakugan Battle Brawlers 0,99 - Battlefield Vietnam (Manual) 0,99 - Bee Movie - A história de uma abelha (Manual) 6,49 - Big Mutha Truckers 2 3,49 - Bob o Construtor Festival do Divertimento 4,99 - BRATZ The Movie 1,99 - Brothers in arms Road to Hill 30 (CD) 4,99 - Brian Lara International Cricket 2005 4,49 - Burnout 3: Takedown 4,49 - Buzz! Junior Corridas Loucas 4,49 - Buzz! O Grande Quiz 1,25 - Buzz! Pop Music (Manual) 4,49 - Buzz! Quiz Musical 4,49 - Buzz! The Music Quiz 11,99 - Buzz! Campainhas Buzz PS2 / Comandos Buzz PS2 - Testadas 3,99 - Cabo de alimentação Playstation 2 4,99 - Cabo de Aúdio e Vídeo Sony Playstation 2 5,49 - Cartão de Memória PS2 - 8MB - Sony 6,99 - Cartão de Memória PS2 - 16MB 3,99 - Casper e o Trio Fantasmagórico 0,99 - CD Demos Jogáveis 42 - Revista Oficial Portugal (sem CD) 0,99 - CD Demos Jogáveis 50 - Revista Oficial Portugal (CD não funciona na minha PS2) 1,99 - Cel Damage Overdrive (CD) 3,99 - Chicken Little 2,99 - Chicken Little Ace in Action (CD) 4,99 - CID The Dummy 3,49 - CID The Dummy (CD + Manual) 1,00 - Codemasters Games (Booklet / Manual) 4,99 - Comando Marca Branca PS2 12,99 - Comando Dualshock Sony PS2 39,99 - Consola Sony PS2 com cabos 5,49 - Crash Nitro Kart 5,49 - Crash Twinsanity 2,99 - Crescent Suzuki Racing 4,49 - CSI: Crime Scene Investigation - 3 Dimensions of Murder 2,99 - Dalmatians 3 2,99 - Disney Move 2,99 - Disney Pixar UP Altamente (CD) 0,99 - Disney Pixar Wall E Batalhão de Limpeza (Manual) 3,49 - Disney Tarzan Freeride 4,99 - Dodgeball 4,99 - Dora The Explorer Journey to the Purple Planet (Dora a Exploradora) 3,49 - Dr. Dolittle 2,49 - Dr. Dolittle (CD + Manual) 3,99 - EA Sports Rugby 08 2,99 - Extreme Sprint 3010 (CD) 4,99 - Eye Toy (Câmara PS2) 3,99 - EyeToy: Kinetic Combat 3,99 - EyeToy: Kinetic Total Combat 2,99 - EyeToy: Play 2,99 - EyeToy: Play 2 2,99 - EyeToy: Play 3 2,99 - EyeToy: Play Hero 2,99 - Eye Toy Play: PomPom Party 2,99 - EyeToy: Play Sports 1,49 - Fifa Football 2003 (CD) 1,99 - Fifa 06 (CD + Manual) 1,99 - Fifa 07 (CD) 3,99 - Fifa Street 3,99 - Fifa Street 2 2,49 - Flushed Away (só caixa e capa) 3,49 - Football Generation 2,99 - Future Tactics The Uprising (CD) 2,49 - Gallop Racer 2 (CD + Manual) 2,99 - G-Force (CD + Manual) 7,99 - GoDai Elemental Force 19,99 - God of War 2 4,49 - Go Diego Go Safari Rescue 3,49 - Go Go Golf 2,49 - Grand Prix Challenge F1 (CD) 14,99 - GTA San Andreas (Grand Theft Auto San Andreas) 3,49 - GT-R 400 13,99 - Guitar Hero Metallica 4,99 - Habitrail Hamster Ball 2,99 - Habitrail Hamster Ball (CD) 4,99 - Hannah Montana: Spotligh World Tour 2,99 - Happy Feet 3,49 - Hawk Kawasaki Racing 0,99 - Hawk Kawasaki Racing (Manual) 3,49 - High School Musical 3: Senior Year DANCE 2,99 - High School Musical Sing It! 1,99 - Ice Age 2 The Meltdown (CD) 1,99 - International Golf Pro (CD) 1,49 - International Pool Championship (CD) 3,99 - International Tennis Pro 1,49 - Jak 2 Renegade (Manual) 3,49 - James Pond Codename Robocod (CD) 0,99 - Junior Board Games (Manual) 4,99 - Junior Sports Basketball 1,50 - Konami 04 / 05 (Booklet/ Manual / Catálogo de Jogos) 1,99 - Leaderboard Golf (CD) 1,99 - LMA Manager 2004 (CD) 4,99 - Mace Griffin Bounty Hunter 2,49 - Madagascar Escape 2 Africa (CD) 4,99- Marvel Super Hero Squad 3,49 - Medal of Honor Frontline 1,49 - Midnight Club 2 (Manual) 3,99 - Mighty Mulan 3,49 - Monsters vs. Aliens 5,99 - Motorsiege - Warriors of Primetime (Capa Rara) 3,49 - Motorsiege - Warriors of Primetime 2,49 - Motorsiege Warriors of Primetime (CD) 4,99 - Mouse Police 4,99 - MTV Music Generator 3 0,99 - MUD Fim Motocross World Championship (Manual) 14,99 - MultiTap (MultiPlayer 4 jogadores) (Selado) 3,49 - Music Maker Rockstar (CD) 3,49 - MX World Tour 3,49 - Myth Makers Super Kart 2,49 - Myth Makers Super Kart (CD) 3,49 - NBA Live 09 1,99 - NBA Live 09 (CD) 1,99 - Need For Speed Most Wanted (CD) (não se encontra funcional) 0,99 - NHL 06 (NHL 2006) (Manual) 2,99 - NHL 2K9 3,49 - Offroad Extreme 4,49 - Operation Air Assault 2 29,99 - O Senhor dos Anéis - The Lord of the Rings Aragorn´s Quest 2,49 - Outlaw Tennis (CD) 3,49 - Outlaw Golf 2 2,49 - PDC World Championship Darts (CD) 3,49 - Perfect Ace - Pro Tournament Tennis 4,99 - Peter Jackson´s King Kong The Official Game of The Movie 3,99 - Powershot Pinball 1,49 - Pro Evolution Soccer 2 (PES 2) (CD) 1,49 - Pro Evolution Soccer 3 (PES 3) (CD) 1,99 - Pro Evolution Soccer 4 (PES 4) (CD + Manual) 3,99 - Pro Evolution Soccer 6 (PES 6) 3,49 - Pro Evolution Soccer 2008 (PES 2008) 3,49 - Pro Evolution Soccer 2009 (PES 2009) 1,99 - ProStroke Golf: World Tour 2007 (CD + Manual) 5,49 - Ratchet and Clank 3 1,49 - Ratchet and Clank 3 (Manual) 1,49 - Ratchet Gladiator (Manual) 19,99 - RealPlay Golf (Selado) 2,49 - Realplay Puzzlesphere (CD) 2,49 - Realplay Puzzlesphere (CD + Manual) 2,99 - Realplay Racing 2,49 - Road Rage 3 (CD) 1,99 - Road Trip Adventure (CD) 12,99 - Rocky Balboa 6,99 - Rygar \"The Legendary Adventure\" 10,99 - Sea Monsters: A prehistoric Adventure 3,49 - Seek and Destroy 1,49 - Seek and Destroy (CD) 3,99 - Sensible Soccer 2006 2,99 - Shrek The Third (Shrek 3) 1,49 - Shrek The Third (Shrek 3) (CD) 9,99 - Singstar (2 Microfones) 2,99 - Singstar (1 Microfone) 3,99 - Singstar 4,49 - Singstar Abba 1,49 - Singstar Canções Disney (Manual) 0,99 - Singstar Latino (Manual) 3,99 - Singstar Party 3,99 - Singstar Pop 1,49 - Singstar Portugal Hits (Manual) 0,99 - SingStar Summer Party (Manual) 4,49 - Skateboard Madness \"Xtreme Edition\" 2,99 - Skateboard Madness \"Xtreme Edition\" (CD) 3,99 - Snowboard Racer 2 2,49 - SOCOM: U.S. Navy Seals Edição Platina (CD + Manual) 0,99 - Sonic Heroes (Manual) 5,49 - Spartan Total Warrior 3,49 - Speedboat GP 3,49 - Spider Man (Homem Aranha) 3,49 - SpinDrive Ping Pong 2,49 - SpinDrive Ping Pong (CD) 1,80 - Spyro Enter The Dragonfly (Manual) 3,49 - Spy Toy (SpyToy) 2,49 - SSX 3 (CD) 4,49 - Stuart Little 3 - Uma Grande Aventura Fotográfica 2,49 - Stuart Little 3 - Uma Grande Aventura Fotográfica (CD) 2,99 - Tartarugas Ninja - TMNT Teenage Mutant Ninja Turtle (CD) 3,49 - The Chronicles of Narnia - The Lion, The Witch and The Wardrobe (As Crónicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa) 2,99 - The Sims (Os Sims) 1,99 - The Sims Bustin Out - (CD) 3,99 - The Sims 2 (Os Sims 2) 4,49 - The Sims 2 Castaway (Os Sims 2 Náufragos) 3,99 - The Sims 2 Pets (Os Sims 2 Animais de Estimação) 2,49- The Sims 2 Pets (Os Sims 2 Animais de Estimação) (CD) 1,49 - This is Football 2002 (Isto é Futebol 2002) - Platina (CD) 2,49 - This is Football 2003 (Isto é Futebol 2003) (CD + Manual) 0,99 - This is Football 2003 (Isto é Futebol 2003) (Manual) 2,99 - Tiger Woods PGA Tour 2004 4,49 - Toca Race Driver 3,99 - Tom Clancy´s Ghost Recon Advanced Warfighter 3,49 - Tony Hawk´s Underground 1,99 - Top Spin (CD) 24,99 - Top Trumps: Horror & Predators 2,99 - Total Club Manager 2004 2,99 - Toy Golf Extreme (CD) 3,99 - Transworld Surf 2,49 - True Crime Streets of LA (CD) 2,49 - Tube mania (CD + Manual) 2,49 - UEFA Euro 2004 (CD + Manual) 2,49 - UEFA Euro 2008 (CD) 3,99 - Ultimate Pro Pinball 1,99 - Um Porquinho Chamado Babe (CD) 4,49 - Underworld: The Eternal War 2,49 - WWE Smackdown! Vs. Raw (CD) 3,49 - WWE Smackdown! Vs. Raw 2006 2,99 - WWE Smackdown! Vs. Raw 2006 (CD + Manual + Folheto) 0,99 - WWE Smackdown Vs. Raw 2007 (Manual) 2,99 - Whirl Tour (CD) 2,99 - WWII: Battle Over the Pacific (CD) 3,99 - X Squad C- Métodos de Pagamento: Dinheiro. Transferência Bancária. MbWay. D- Métodos de Entrega: Em mão em Barcelos (Centro ou Freguesias do Concelho próximas da minha residência). Via CTT. E- Em caso de envio pelos CTT, o comprador ficará encarregue dos portes inerentes: Correio Normal Até 20 Gramas : 1,58 € 20 Gramas a 50 Gramas : 1,58 € 50 Gramas a 100 Gramas : 1,58 € 100 Gramas a 500 Gramas : 2,34€ 500 Gramas a 2 Quilos : 5,55€ Correio Registado Até 20 Gramas : 4,60 € 20 Gramas a 50 Gramas : 4,60 € 50 Gramas a 100 Gramas : 4,60 € 100 Gramas a 500 Gramas : 5,40€ 500 Gramas a 2 Quilos : 8,93€ F- Faço envio da maneira mais adequada a proteger a encomenda e reforço se necessário! G- Não me responsabilizo por eventual extravio dos CTT em correio normal ou azul. H- O envio será efetuado mediante confirmação do pagamento. Veja os meus outros negócios e qualquer dúvida disponha.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uhayexkd5lo22-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vs1w15r91lgj3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uhayexkd5lo22-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "cd 0 99 cd demos jogaveis 50 revista oficial portugal cd nao funciona na minha ps2 1 99 cel damage overdrive cd 3 99 chicken little 2 99 chicken little ace in action cd 4 99 cid the dummy 3 49 cid the dummy cd manual 1 00 codemasters games booklet manual 4 99 comando marca branca ps2 12 99 comando dualshock sony ps2 39 99 consola sony ps2 com cabos 5 49 crash nitro kart 5 49 crash twinsanity 2 99 crescent suzuki racing 4 49 csi crime scene investigation 3 dimensions of murder 2 99 dalmatians 3 2 99 disney move 2 99 disney pixar up altamente cd 0 99 disney pixar wall e batalhao de limpeza manual 3 49 disney tarzan freeride 4 99 dodgeball 4 99 dora the explorer journey to the purple planet dora a exploradora 3 49 dr"
+          ]
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "10 Pin: Champions Alley",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -52035,162 +52077,12 @@
           },
           {
             "type": "game",
-            "label": "Brian Lara International Cricket 2005",
+            "label": "Alpine Skiing 2005",
             "platform": "PS2",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mace Griffin Bounty Hunter",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Marvel Super Hero Squad",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Men in Black II: Alien Escape",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mouse Police",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "MTV Music Generator 3",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mighty Mulan",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Os Sims 2",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pro Evolution Soccer 4",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SingStar",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Top Trumps: Horror & Predators",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -53701,7 +53593,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:29.966Z",
+      "fetchedAt": "2026-12-09T11:32:42.773Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola e jogos Nintendo Game Boy Advance",
@@ -55439,7 +55331,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:18.629Z",
+      "fetchedAt": "2026-12-09T11:31:55.313Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de 5 pósteres Nintendo Game Boy, Mario Kart, Splatoon e Kirby",
@@ -55921,7 +55813,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:38.365Z",
+      "fetchedAt": "2026-12-09T11:32:55.030Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de jogos Nintendo ds",
@@ -70886,7 +70778,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:30.638Z",
+      "fetchedAt": "2026-12-09T11:31:17.396Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 jogos gameboy color / 1 jogo gameboy advance",
@@ -72846,7 +72738,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:30.810Z",
+      "fetchedAt": "2026-12-09T11:32:44.601Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos consola Gameboy",
@@ -75633,7 +75525,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:39.111Z",
+      "fetchedAt": "2026-12-09T11:32:56.644Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "369 JOGOS Game Boy Advance e SP",
@@ -77184,7 +77076,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:55.592Z",
+      "fetchedAt": "2026-12-09T11:32:21.464Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "3 Jogos Game Boy Advance",
@@ -77911,7 +77803,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T11:38:14.977Z",
+      "fetchedAt": "2026-12-09T11:33:02.812Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 3 Jogos Originais PS2 – Devil May Cry, Sonic Gems e NYR",
@@ -83581,7 +83473,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-07T05:31:26.452Z",
+      "fetchedAt": "2026-12-09T11:33:04.425Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola de jogos Nintendo DS",
@@ -89071,7 +88963,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:16.803Z",
+      "fetchedAt": "2026-12-09T11:31:54.079Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de amiibos Nintendo",
@@ -89353,7 +89245,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:32.119Z",
+      "fetchedAt": "2026-12-09T11:32:22.821Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de amiibos partidos mas a funcionar",
@@ -89470,7 +89362,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:40.520Z",
+      "fetchedAt": "2026-12-09T11:32:58.972Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de amiibos Pokémon",
@@ -96404,7 +96296,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:57.640Z",
+      "fetchedAt": "2026-12-09T11:31:56.565Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos para Computador - Lote",
@@ -96700,7 +96592,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:37.466Z",
+      "fetchedAt": "2026-12-09T11:31:25.047Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote jogos PSP + Ps2",
@@ -98177,7 +98069,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:21.974Z",
+      "fetchedAt": "2026-12-09T11:32:00.205Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Suporte de exposição para 9 jogos Game Boy",
@@ -98620,7 +98512,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:19.441Z",
+      "fetchedAt": "2026-12-09T11:31:57.782Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Suporte de exposição para 15 jogos compatível com Game Boy",
@@ -119637,7 +119529,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:25.060Z",
+      "fetchedAt": "2026-12-09T11:32:04.493Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos wii , vendo lote ou seprarado 5 cada",
@@ -136555,7 +136447,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:25.540Z",
+      "fetchedAt": "2026-12-09T11:31:08.023Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote DVDS Infantis vários",
@@ -136634,7 +136526,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:26.292Z",
+      "fetchedAt": "2026-12-09T11:31:09.733Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote DVDS Natureza Selvagem Originais",
@@ -136713,7 +136605,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:28.253Z",
+      "fetchedAt": "2026-12-09T11:31:10.564Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 5 DVDS Saw Originaus valor Lote",
@@ -136862,7 +136754,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:29.126Z",
+      "fetchedAt": "2026-12-09T11:31:16.594Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 Camisas Dormir Menina, 8-10A",
@@ -137003,7 +136895,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:32.001Z",
+      "fetchedAt": "2026-12-09T11:31:19.323Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de rodas e casquilhos",
@@ -137073,7 +136965,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:33.316Z",
+      "fetchedAt": "2026-12-09T11:31:20.297Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de carregadores",
@@ -137229,7 +137121,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:34.746Z",
+      "fetchedAt": "2026-12-09T11:31:22.055Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote roupa criança - 5/6 anos",
@@ -137383,7 +137275,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:36.688Z",
+      "fetchedAt": "2026-12-09T11:31:27.834Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote bonecos retro",
@@ -137472,7 +137364,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:38.949Z",
+      "fetchedAt": "2026-12-09T11:31:28.858Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de peças para bijuteria",
@@ -137543,7 +137435,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:40.006Z",
+      "fetchedAt": "2026-12-09T11:31:30.535Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 13 revistas Selecções do Mundo de Aventuras",
@@ -137626,7 +137518,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:38.620Z",
+      "fetchedAt": "2026-12-09T11:31:31.174Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 5 cinzeirs antigos.",
@@ -137693,7 +137585,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:38.948Z",
+      "fetchedAt": "2026-12-09T11:31:32.845Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de brinquedos - Comboios",
@@ -137760,7 +137652,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:42.089Z",
+      "fetchedAt": "2026-12-09T11:31:35.875Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 6 pares de calçado N.40 - tudo 5€",
@@ -137823,7 +137715,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:43.600Z",
+      "fetchedAt": "2026-12-09T11:31:38.313Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de jogos e puzzles antigos",
@@ -137912,7 +137804,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:45.048Z",
+      "fetchedAt": "2026-12-09T11:31:39.689Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de teclados",
@@ -138096,7 +137988,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:48.913Z",
+      "fetchedAt": "2026-12-09T11:31:44.066Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de calcas de ganga",
@@ -138159,7 +138051,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:49.893Z",
+      "fetchedAt": "2026-12-09T11:31:46.463Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote cassetes VHS desenhos animados",
@@ -138239,7 +138131,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:51.542Z",
+      "fetchedAt": "2026-12-09T11:31:47.465Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote de peças decorativas",
@@ -138307,7 +138199,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:54.113Z",
+      "fetchedAt": "2026-12-09T11:31:48.788Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de brinquedos militares em plástico com veículos e figuras",
@@ -138527,7 +138419,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:56.710Z",
+      "fetchedAt": "2026-12-09T11:31:52.901Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote madeiras variadas - tudo 4€",
@@ -138810,7 +138702,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:21.461Z",
+      "fetchedAt": "2026-12-09T11:31:59.149Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote roupa menina 9 / 10 Anos",
@@ -139028,7 +138920,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:23.782Z",
+      "fetchedAt": "2026-12-09T11:32:02.860Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote sandálias e havaianas menina",
@@ -139910,7 +139802,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T20:30:58.937Z",
+      "fetchedAt": "2026-12-09T11:32:13.820Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Moedas Mundo",
@@ -140474,7 +140366,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:58.152Z",
+      "fetchedAt": "2026-12-09T11:32:26.927Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 3 Sweats Menino - 5 Anos",
@@ -140539,7 +140431,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:59.583Z",
+      "fetchedAt": "2026-12-09T11:32:28.063Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 Sweat's Menino - 3 Anos",
@@ -140772,7 +140664,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:32:01.255Z",
+      "fetchedAt": "2026-12-09T11:32:29.459Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 Sweats Menino - 7 Anos",
@@ -140847,7 +140739,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:33.503Z",
+      "fetchedAt": "2026-12-09T11:32:30.843Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 4 calções menino 2/3 anos",
@@ -140987,7 +140879,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:32:02.402Z",
+      "fetchedAt": "2026-12-09T11:32:31.880Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Menino 3 anos",
@@ -141332,7 +141224,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:23.188Z",
+      "fetchedAt": "2026-12-09T11:32:34.731Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote roupa menino 9 anos inverno (9 peças)",
@@ -141471,7 +141363,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:24.364Z",
+      "fetchedAt": "2026-12-09T11:32:37.421Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de 6 Peluches",
@@ -141557,7 +141449,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:25.590Z",
+      "fetchedAt": "2026-12-09T11:32:38.822Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Coleçao Todos os Fados de A a Z (NOVA-Selada)",
@@ -141704,7 +141596,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:26.965Z",
+      "fetchedAt": "2026-12-09T11:32:40.432Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Moedas de coleção",
@@ -145557,7 +145449,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:27.857Z",
+      "fetchedAt": "2026-12-09T11:32:06.759Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de Jogos Nintendo WII testados a 4,99 cada",
@@ -146977,7 +146869,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:35.732Z",
+      "fetchedAt": "2026-12-09T11:31:25.999Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de bonecos retro",
@@ -147040,7 +146932,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:13.178Z",
+      "fetchedAt": "2026-12-09T11:31:36.924Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote selos Açores",
@@ -147105,7 +146997,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:46.256Z",
+      "fetchedAt": "2026-12-09T11:31:41.127Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 5 cabides criança",
@@ -147168,7 +147060,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:30:47.438Z",
+      "fetchedAt": "2026-12-09T11:31:42.024Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote madeiras - tudo 5€",
@@ -151940,7 +151832,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:56.457Z",
+      "fetchedAt": "2026-12-09T11:32:24.002Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Relógios Antigos",
@@ -153230,7 +153122,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:11.690Z",
+      "fetchedAt": "2026-12-09T11:31:14.167Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 17 x K7 video 8 mm 60 e 90 mn + OFERTA",
@@ -153328,7 +153220,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:35.984Z",
+      "fetchedAt": "2026-12-09T11:31:23.270Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote - 25 livros",
@@ -153477,7 +153369,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:29:40.657Z",
+      "fetchedAt": "2026-12-09T11:32:25.453Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda Ocarina of Time (foil edition)",
@@ -156153,7 +156045,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:54.125Z",
+      "fetchedAt": "2026-12-09T11:32:20.261Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote DVDS originais",
@@ -157721,7 +157613,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:16.005Z",
+      "fetchedAt": "2026-12-09T11:31:50.363Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 Brinquedos Educativos DJECO + GOULA - Madeira e Cubos",
@@ -157855,7 +157747,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:30.522Z",
+      "fetchedAt": "2026-12-09T11:32:10.774Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote guarda jóias porcelana",
@@ -158453,7 +158345,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:43.970Z",
+      "fetchedAt": "2026-12-09T11:32:05.323Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote material bricolage",
@@ -160947,7 +160839,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:42.627Z",
+      "fetchedAt": "2026-12-09T11:32:01.490Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote vasos plantas",
@@ -161010,7 +160902,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:21.696Z",
+      "fetchedAt": "2026-12-09T11:32:33.293Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote calças rapaz 12 anos.",
@@ -161698,7 +161590,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T05:29:43.200Z",
+      "fetchedAt": "2026-12-09T11:32:36.418Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda Tears of Kingdom - Nintendo Switch",
@@ -161873,7 +161765,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:30:29.059Z",
+      "fetchedAt": "2026-12-09T11:32:08.000Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos PS3 PlayStation 3 (1 jogo 5euros, 5 jogos 20euros) faço retoma de jogos PS1 e PS2",
@@ -162536,7 +162428,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:31:45.148Z",
+      "fetchedAt": "2026-12-09T11:32:09.426Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo Switch – Conjunto de 2 Volantes para Joy-Con",
@@ -162639,7 +162531,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T02:29:35.769Z",
+      "fetchedAt": "2026-12-09T11:32:53.970Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 4 Jogos Nintendo 3DS - Pokémon Sun, Pokémon Moon, Super Mario Maker e Bros 2",
@@ -162962,7 +162854,218 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       }
+    },
+    "IDIC6u3": {
+      "detailSchemaVersion": 5,
+      "id": "IDIC6u3",
+      "url": "https://www.olx.pt/d/anuncio/4-jogos-nintendo-ds-IDIC6u3.html",
+      "title": "4 jogos Nintendo DS",
+      "description": "Para venda 4 jogos Nintendo DS Envio por correio se for necessário.",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/v7feibz3wets3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v7feibz3wets3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v7feibz3wets3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T11:33:00.188Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "4 jogos Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Para venda 4 jogos Nintendo DS Envio por correio se for necessário.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v7feibz3wets3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v7feibz3wets3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 4,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "CSI: Crime Scene Investigation - Dark Motives",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Who Wants to Be a Millionaire",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "e=m6 Défi Cérébral",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "La Culture Générale pour les Nuls",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "4 jogos Nintendo DS",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 1,
+            "sourceImageIndex": 0,
+            "count": 4,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "4 jogos Nintendo DS",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      }
+    },
+    "IDHDS6C": {
+      "detailSchemaVersion": 5,
+      "id": "IDHDS6C",
+      "url": "https://www.olx.pt/d/anuncio/carregador-stand-consola-nintendo-ds-dsi-novo-spiderman-mario-IDHDS6C.html",
+      "title": "Carregador stand consola nintendo ds dsi novo spiderman mario",
+      "description": "Estação de carregamento nova selada do homem aranha compatível com a consola nintendo ds lite, nintendo dsi e nintendo dsi xl. Não inclui o cabo de carregamento. Serve de stand para guardar e proteger a sua consola enquanto carrega. Caixa puzzle do super mario de colecionador",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ahzsum4v0xhp2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ahzsum4v0xhp2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2p155l9b4uwc2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/b7xrgvpppvt13-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yzbkoayskv572-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ahzsum4v0xhp2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-09T11:33:05.408Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Carregador stand consola nintendo ds dsi novo spiderman mario",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Estação de carregamento nova selada do homem aranha compatível com a consola nintendo ds lite, nintendo dsi e nintendo dsi xl. Não inclui o cabo de carregamento. Serve de stand para guardar e proteger a sua consola enquanto carrega. Caixa puzzle do super mario de colecionador",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ahzsum4v0xhp2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2p155l9b4uwc2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/b7xrgvpppvt13-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yzbkoayskv572-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ahzsum4v0xhp2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "cabo de carregamento"
+          ]
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Carregador stand consola nintendo ds dsi novo spiderman mario",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
     }
   },
-  "generationId": "79bad330-6890-4744-a431-74930eb63c0c"
+  "generationId": "a4e40722-f233-4232-ae5b-072b469adeb1"
 }
