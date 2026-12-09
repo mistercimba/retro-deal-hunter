@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T08:24:29.025Z",
-    "sourceReviewGeneratedAt": "2026-12-09T08:22:28.067Z",
-    "sourceCandidatesGeneratedAt": "2026-12-09T08:21:30.367Z",
+    "generatedAt": "2026-12-09T09:24:34.349Z",
+    "sourceReviewGeneratedAt": "2026-12-09T09:22:53.629Z",
+    "sourceCandidatesGeneratedAt": "2026-12-09T09:21:32.894Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 29,
-    "visualInputCount": 29,
+    "freshCandidateInputCount": 58,
+    "visualInputCount": 58,
     "enabled": true,
-    "eligibleCount": 29,
+    "eligibleCount": 58,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 3,
-      "gamecube": 5,
-      "ps1-ps2": 19,
-      "bundle": 1,
-      "other": 0
+      "gamecube": 11,
+      "ps1-ps2": 43,
+      "bundle": 0,
+      "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 1,
       "gamecube": 1,
-      "ps1-ps2": 2,
-      "bundle": 1,
+      "ps1-ps2": 4,
+      "bundle": 0,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 2,
-      "gamecube": 4,
-      "ps1-ps2": 17,
+      "gamecube": 10,
+      "ps1-ps2": 39,
       "bundle": 0,
-      "other": 0
+      "other": 1
     },
-    "completedCount": 1,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 5,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 23,
+    "deferredByBudget": 52,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -58,9 +58,9 @@
       "activeModel": "gemini-3.7-flash",
       "primaryApiRequests": 6,
       "fallbackApiRequests": 0,
-      "primaryTransientRetries": 1,
+      "primaryTransientRetries": 2,
       "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,87 +75,8 @@
       "listingCalls": 6,
       "listingTimeouts": 4
     },
-    "itemCount": 1,
-    "promotedVisualOnlyReviewCount": 1
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11146914223",
-      "title": "Mario Kart Double Dash GameCube + Zelda collectors edition",
-      "price": "80.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11146914223-mario-kart-double-dash-gamecube-zelda-collectors-edition",
-      "components": [
-        {
-          "label": "Mario Kart: Double Dash!!",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Mario Kart: Double Dash!!",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 80,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 80,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0125
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 80,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5f616303daf70216ddf08478fa8452f943acf8b49a613bec1b2d9a1609c0121d"
-    }
-  ]
+  "items": []
 }

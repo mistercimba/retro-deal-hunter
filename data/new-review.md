@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T08:22:28.067Z
+Generated: 2026-12-09T09:22:53.629Z
 Detail provider: direct-browser
-New candidates received: 29
+New candidates received: 82
 Carried from previous queue: 299
-Review queue considered: 328
-Uncached candidates before retention: 327
+Review queue considered: 381
+Uncached candidates before retention: 379
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 27 (0 stale + 27 over capacity)
+Evicted by queue retention: 79 (0 stale + 79 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -28,8 +28,8 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Switch The Legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES gold cartridge — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu NES Zelda - Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nintendo NES PAL cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo nes fr Classic séries — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -174,6 +174,7 @@ No queued candidates have item details available yet.
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES avec le jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Vente mains propres - Zelda II The Adventure Of Link pal fra cib - Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda - Nintendo Nes Mattel — remains in bounded persistent queue; detail budget exhausted for this run
@@ -236,7 +237,6 @@ No queued candidates have item details available yet.
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de 3 plaques métalliques internes de dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 notices de sécurité Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -272,8 +272,8 @@ No queued candidates have item details available yet.
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux gamecube : need for speed underground + ssx on tour — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube nba street v 3 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,8 +326,9 @@ No queued candidates have item details available yet.
 
 ## Detail errors
 
-- The Legend of Zelda NES — Vinted public item returned HTTP 404; removed from persistent queue
+- Jeu NES Zelda - Nintendo — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot de 11 jeu PC / Play 2 — Explicit unsupported platform in title
+- lot 3 manette ps2 considérée pour hs — Obvious non-game/accessory/packaging listing
+- Support d'affichage pour Nintendo Gamecube — Obvious non-game/accessory/packaging listing
