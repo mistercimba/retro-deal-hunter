@@ -1,6 +1,144 @@
 {
   "version": 1,
   "entries": {
+    "ed6d3d55247e0c4e58a8aa85f257dfd5e3d3034977f51678fa3686fe3cee21ae": {
+      "createdAt": "2026-12-09T17:24:43.674Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "PlayStation 2 Slim Console Bundle",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "2e1e2c061479543b1147a6b47216bea48ba1ca52e196bfe702770476fd5fa598": {
+      "createdAt": "2026-12-09T17:24:38.973Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Game Boy Color Yellow",
+          "platform": "Game Boy Color",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Super Mario Bros. Deluxe",
+          "platform": "Game Boy Color",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Mario Tennis",
+          "platform": "Game Boy Color",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Harry Potter and the Philosopher's Stone",
+          "platform": "Game Boy Color",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Oracle of Seasons",
+          "platform": "Game Boy Color",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Total bundle items",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": 5,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "e46593b8f6d13c7563f0bee800d75ccc3fa8d9701ebec997b8b2c56ac5c134b6": {
+      "createdAt": "2026-12-09T17:24:26.000Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Pokemon Red & Green Game Music Collection with Game Boy-Style Player",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "0ee0de1fb6104ee54d15e968c8662c152d2c7fe49f1fb1c44cd4d478c927a3a8": {
       "createdAt": "2026-12-09T16:23:26.781Z",
       "model": "gemini-3.5-flash-lite",
@@ -62727,5 +62865,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-09T16:23:26.781Z"
+  "updatedAt": "2026-12-09T17:24:43.674Z"
 }

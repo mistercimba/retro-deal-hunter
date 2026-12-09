@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T16:22:42.124Z
+Generated: 2026-12-09T17:23:03.174Z
 Detail provider: direct-browser
-New candidates received: 137
+New candidates received: 139
 Carried from previous queue: 299
-Review queue considered: 436
-Uncached candidates before retention: 435
+Review queue considered: 438
+Uncached candidates before retention: 438
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 135 (0 stale + 135 over capacity)
+Evicted by queue retention: 138 (0 stale + 138 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,16 +22,17 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda II : The Adventure of Link Nintendo NES | 60.00 EUR | — | NES confirmed | The Legend of Zelda II : The Adventure of Link Nintendo NES - Bonjour à vendre le jeu The Legend of Zelda II : The Adventure of Link sur Nintendo NES. La boîte est une reproduction maison de très bon… | — | [Open on Vinted](https://www.vinted.pt/items/10387006374-the-legend-of-zelda-ii-the-adventure-of-link-nintendo-nes) |
+| Zelda GBC | game boy color + 4 jeux mario, zelda, harry potter | 140.00 EUR | — | GBC confirmed | game boy color + 4 jeux mario, zelda, harry potter - État : Bon état (fonctionne) Description : Console Game Boy Color jaune originale + 5 jeux : • Super Mario Bros Deluxe • Mario Tennis • Harry Pott… | — | [Open on Vinted](https://www.vinted.pt/items/11112809102-game-boy-color-4-jeux-mario-zelda-harry-potter) |
 
 ## Deferred
 
 - Nintendo NES rétro – 2 manettes + 4 jeux dont Zelda II – Fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice — remains in bounded persistent queue; detail budget exhausted for this run
+- Bundle Zelda 1 & 2 Game Boy Advance Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The légende of Zelda classic séries Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
-- game boy color + 4 jeux mario, zelda, harry potter — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II the adventure of Link – NES Pal Fra + protège-cartouche – testée — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -74,6 +75,7 @@ Terminal detail failures evicted: 0
 - Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube - Paper Mario, Zelda, Soulcalibur, Worms — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot zelda gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
@@ -98,7 +100,6 @@ Terminal detail failures evicted: 0
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 Jeux Game Boy Advance - Metroid Fusion + Zelda four swords link to the past en boite version fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Consola Game Boy Advance SP edición Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +325,3 @@ Terminal detail failures evicted: 0
 - The legend of Zelda minish Cap Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Game boy loose JAP Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda: Link's Awakening — remains in bounded persistent queue; detail budget exhausted for this run
-- 🎮 Nintendo GameCube violette + 3 jeux complets +2 cartes memoires+ accessoires — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- GTA Vice City Stories – PS2 – Version Platinum – Boîte seule — Obvious non-game/accessory/packaging listing
