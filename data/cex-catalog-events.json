@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-09T06:12:46.027Z",
-    "catalogGeneratedAt": "2026-12-09T06:12:44.572Z",
+    "generatedAt": "2026-12-09T09:48:51.470Z",
+    "catalogGeneratedAt": "2026-12-09T09:48:50.271Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5257,
+    "currentOnlineCount": 5253,
     "trackedProductCount": 16535,
-    "eventCount": 0,
+    "eventCount": 4,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "OUT_OF_STOCK": 4,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,46 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G201A",
+      "at": "2026-12-09T09:48:51.470Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G201A",
+      "boxName": "One Piece: Grand Battle!, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G201A"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|3554540535074",
+      "at": "2026-12-09T09:48:51.470Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "3554540535074",
+      "boxName": "Frank Herbert's Dune",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3554540535074"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5030944054086",
+      "at": "2026-12-09T09:48:51.470Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030944054086",
+      "boxName": "Harry Potter - Pedra Filosofal/Camara Dos Segredos/Prisioneiro... (3 Disc)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944054086"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|8430613000876",
+      "at": "2026-12-09T09:48:51.470Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "8430613000876",
+      "boxName": "Torrente The Protector 3",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8430613000876"
+    }
+  ]
 }

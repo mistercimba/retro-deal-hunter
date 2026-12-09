@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T06:12:44.572Z",
+  "generatedAt": "2026-12-09T09:48:50.271Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -376128,11 +376128,10 @@
       "sellPrice": 45,
       "cashPrice": 20,
       "exchangePrice": 26,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Guimaraes Shopping"
@@ -440365,11 +440364,10 @@
       "sellPrice": 6,
       "cashPrice": 0.9,
       "exchangePrice": 1.8,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Oeiras Parque"
@@ -448949,11 +448947,10 @@
       "sellPrice": 42,
       "cashPrice": 18,
       "exchangePrice": 24,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Oeiras Parque"
@@ -509344,11 +509341,10 @@
       "sellPrice": 20,
       "cashPrice": 4,
       "exchangePrice": 7,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Forum Madeira",
@@ -738464,19 +738460,29 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-09T05:48:51.895Z",
+    "previousGeneratedAt": "2026-12-09T06:12:44.572Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 4,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
+    "availabilityChangedCount": 4,
+    "changedProductCount": 4,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "PS1|SPS1G201A",
+      "PS2|3554540535074",
+      "PS2|5030944054086",
+      "PS2|8430613000876"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "availabilityChangedKeys": [
+      "PS1|SPS1G201A",
+      "PS2|3554540535074",
+      "PS2|5030944054086",
+      "PS2|8430613000876"
+    ]
   }
 }

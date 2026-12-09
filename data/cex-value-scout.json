@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T06:12:44.572Z",
+    "generatedAt": "2026-12-09T09:48:50.271Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
@@ -18,7 +18,7 @@
     "cexConfiguredHitsPerPage": 100,
     "cexConfiguredDelayMs": 100,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5257,
+    "cexInStockCount": 5253,
     "cexReferenceCatalogCount": 16530,
     "cexCategoryStats": [
       {
@@ -346,29 +346,39 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-09T06:12:44.572Z",
+    "cexLocalCatalogGeneratedAt": "2026-12-09T09:48:50.271Z",
     "cexLocalCatalogGameCount": 16530,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-09T05:48:51.895Z",
+      "previousGeneratedAt": "2026-12-09T06:12:44.572Z",
       "addedOnlineCount": 0,
-      "removedOnlineCount": 0,
+      "removedOnlineCount": 4,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 0,
-      "changedProductCount": 0,
+      "availabilityChangedCount": 4,
+      "changedProductCount": 4,
       "addedOnlineKeys": [],
-      "removedOnlineKeys": [],
+      "removedOnlineKeys": [
+        "PS1|SPS1G201A",
+        "PS2|3554540535074",
+        "PS2|5030944054086",
+        "PS2|8430613000876"
+      ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
-      "availabilityChangedKeys": []
+      "availabilityChangedKeys": [
+        "PS1|SPS1G201A",
+        "PS2|3554540535074",
+        "PS2|5030944054086",
+        "PS2|8430613000876"
+      ]
     },
-    "pricechartingLookups": 5257,
+    "pricechartingLookups": 5253,
     "pricechartingHttpRequests": 0,
     "pricechartingUsableCount": 3908,
     "pricechartingLocalMatchCount": 3931,
-    "pricechartingLocalMissCount": 1326,
+    "pricechartingLocalMissCount": 1322,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -376,7 +386,7 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.922,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-09T06:04:44.476Z",
+    "fxFetchedAt": "2026-12-09T09:41:05.589Z",
     "buyCount": 0,
     "watchCount": 0,
     "alertCount": 0,
@@ -384,7 +394,7 @@
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 650,
+      "observationCount": 658,
       "suppressionCount": 100,
       "suppressedCount": 100,
       "suppressedNoComparableCount": 100,
@@ -393,11 +403,11 @@
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-08T23:21:25.486Z",
-        "2026-12-08T23:21:26.802Z"
+        "2026-12-09T09:21:32.894Z",
+        "2026-12-09T09:21:34.771Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-09T05:24:03.105Z"
+        "2026-12-09T08:25:43.644Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
@@ -1445,11 +1455,11 @@
         "Disponível online"
       ],
       "stores": [
-        "Glicínias Plaza",
-        "Torres Vedras Arena Shopping",
-        "Braga Parque",
         "Ubbo",
-        "Forum Viseu"
+        "Forum Viseu",
+        "Braga Parque",
+        "Torres Vedras Arena Shopping",
+        "Glicínias Plaza"
       ],
       "online": true,
       "inStore": true,
@@ -5606,14 +5616,14 @@
       ],
       "stores": [
         "Forum Coimbra",
-        "Loures Shopping",
+        "Telheiras",
         "Braga Parque",
-        "Estacao Viana",
-        "Alegro Sintra",
-        "Almada Forum",
-        "Avenida Sao Joao Da Madeira",
+        "Loures Shopping",
         "Forum Madeira",
-        "Telheiras"
+        "Avenida Sao Joao Da Madeira",
+        "Almada Forum",
+        "Alegro Sintra",
+        "Estacao Viana"
       ],
       "online": true,
       "inStore": true,
@@ -8033,11 +8043,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "3554540535074",
-      "boxName": "Frank Herbert's Dune",
-      "platform": "PS2"
-    },
-    {
       "boxId": "3546430104699",
       "boxName": "Risk Dominio Total",
       "platform": "PS2"
@@ -8558,18 +8563,8 @@
       "platform": "PS2"
     },
     {
-      "boxId": "8430613000876",
-      "boxName": "Torrente The Protector 3",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5060048310016",
       "boxName": "Armored Core: Another Age",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5030944054086",
-      "boxName": "Harry Potter - Pedra Filosofal/Camara Dos Segredos/Prisioneiro... (3 Disc)",
       "platform": "PS2"
     },
     {
@@ -9395,6 +9390,21 @@
     {
       "boxId": "810100863449",
       "boxName": "Legend of Legacy HD Remastered, The",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "810100862312",
+      "boxName": "Disgaea 7: Vows of the Virtueless (Sem DLC)",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "810023038917",
+      "boxName": "Yurukill: The Calumniation Games",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "810023036715",
+      "boxName": "Disgaea 6 - Defiance Of Destiny",
       "platform": "Switch"
     }
   ],
@@ -13167,11 +13177,11 @@
         "Disponível online"
       ],
       "stores": [
-        "Glicínias Plaza",
-        "Torres Vedras Arena Shopping",
-        "Braga Parque",
         "Ubbo",
-        "Forum Viseu"
+        "Forum Viseu",
+        "Braga Parque",
+        "Torres Vedras Arena Shopping",
+        "Glicínias Plaza"
       ],
       "online": true,
       "inStore": true,
