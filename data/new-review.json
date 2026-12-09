@@ -1,19 +1,19 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T19:22:48.192Z",
+    "generatedAt": "2026-12-09T20:23:00.881Z",
     "country": "PT",
     "detailProvider": "direct-browser",
-    "inputCount": 129,
+    "inputCount": 143,
     "carriedInputCount": 299,
-    "queueInputCount": 428,
+    "queueInputCount": 442,
     "feedbackSuppressedCount": 0,
-    "eligibleCount": 428,
-    "queueBeforeRetentionCount": 428,
+    "eligibleCount": 442,
+    "queueBeforeRetentionCount": 442,
     "retainedForDetailCount": 300,
     "queueRetentionMaxItems": 300,
-    "queueEvictedCount": 128,
+    "queueEvictedCount": 142,
     "queueStaleEvictedCount": 0,
-    "queueCapEvictedCount": 128,
+    "queueCapEvictedCount": 142,
     "selectedCount": 1,
     "reviewedCount": 1,
     "enrichedNowCount": 1,
@@ -28,51 +28,51 @@
     "detailAttemptsUsed": 1,
     "reviewVersion": 1,
     "visualAnalysis": {
-      "generatedAt": "2026-12-09T19:23:42.999Z",
+      "generatedAt": "2026-12-09T20:23:58.018Z",
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 25000,
-      "sourceCandidatesGeneratedAt": "2026-12-09T19:21:26.634Z",
+      "sourceCandidatesGeneratedAt": "2026-12-09T20:21:31.456Z",
       "detailBackedInputCount": 1,
-      "freshCandidateInputCount": 73,
-      "visualInputCount": 74,
+      "freshCandidateInputCount": 79,
+      "visualInputCount": 80,
       "enabled": true,
-      "eligibleCount": 74,
+      "eligibleCount": 80,
       "selectedCount": 6,
       "cachedReuseCount": 0,
       "rankedByBucket": {
-        "zelda-nes": 2,
-        "zelda-other": 3,
-        "gamecube": 4,
-        "ps1-ps2": 57,
-        "bundle": 5,
+        "zelda-nes": 1,
+        "zelda-other": 1,
+        "gamecube": 1,
+        "ps1-ps2": 72,
+        "bundle": 2,
         "other": 3
       },
       "selectedByBucket": {
-        "zelda-nes": 2,
+        "zelda-nes": 1,
         "zelda-other": 1,
         "gamecube": 1,
-        "ps1-ps2": 1,
+        "ps1-ps2": 2,
         "bundle": 1,
         "other": 0
       },
       "deferredByBucket": {
         "zelda-nes": 0,
-        "zelda-other": 2,
-        "gamecube": 3,
-        "ps1-ps2": 56,
-        "bundle": 4,
+        "zelda-other": 0,
+        "gamecube": 0,
+        "ps1-ps2": 70,
+        "bundle": 1,
         "other": 3
       },
-      "completedCount": 6,
+      "completedCount": 5,
       "failedCount": 0,
-      "deferredCount": 0,
+      "deferredCount": 1,
       "notConfiguredCount": 0,
-      "deferredByBudget": 68,
+      "deferredByBudget": 74,
       "maxListings": 6,
       "maxImages": 6,
       "provider": "gemini-vinted-visual-resilient",
       "providerStats": {
-        "apiRequests": 8,
+        "apiRequests": 7,
         "maxListings": 6,
         "model": "gemini-3.7-flash",
         "thinkingLevel": "low",
@@ -83,10 +83,10 @@
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 2,
+        "primaryApiRequests": 1,
         "fallbackApiRequests": 6,
-        "primaryTransientRetries": 1,
-        "fallbackTransientRetries": 0,
+        "primaryTransientRetries": 0,
+        "fallbackTransientRetries": 1,
         "transientRetries": 1,
         "maxTransientRetries": 2,
         "retryBaseMs": 1500,
@@ -102,57 +102,58 @@
         "listingCalls": 6,
         "listingTimeouts": 0
       },
-      "discoveryCount": 6,
-      "promotedVisualOnlyReviewCount": 5
+      "discoveryCount": 4,
+      "promotedVisualOnlyReviewCount": 3
     }
   },
   "items": [
     {
       "candidate": {
-        "id": "11136786670",
-        "title": "Zelda collection GameCube",
-        "price": "45.00",
+        "id": "11030795064",
+        "title": "The Legend of Zelda NES",
+        "price": "65.00",
         "currency": "EUR",
         "brand": null,
         "size": null,
-        "condition": "Muito bom",
+        "condition": "Bom",
         "sourcePlatform": null,
         "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/06_020fa_2HGrT3KGHSNaBP9yKWdaNg5r/310x430/cf9177dc.webp?s=4efed7c5a36f683d52ada2522f18dd0331ac1ef5",
-        "url": "https://www.vinted.pt/items/11136786670-zelda-collection-gamecube",
+        "photoUrl": "https://images1.vinted.net/t/01_0034b_srZxwZe262GYsGLSfYUFJfSX/310x430/6c7cb195.webp?s=346c667440fca6a526d0b92976399fbb7991f7bb",
+        "url": "https://www.vinted.pt/items/11030795064-the-legend-of-zelda-nes",
         "seller": {
           "username": null,
           "rating": null,
           "feedbackCount": null
         },
         "searchMatches": [
-          "Zelda GameCube"
+          "Zelda NES"
         ],
         "triage": {
-          "category": "zelda-gamecube",
-          "label": "Zelda GameCube",
-          "platform": "GameCube",
-          "isBundle": true,
+          "category": "zelda-nes",
+          "label": "Zelda NES",
+          "platform": "NES",
+          "isBundle": false,
           "isConsoleLead": false,
-          "score": 125,
+          "score": 170,
           "confidence": "high",
           "reasons": [
-            "GameCube is explicit in title",
-            "GameCube is explicit in title evidence"
+            "NES is explicit in title",
+            "NES is explicit in title evidence",
+            "NES is explicit in visual evidence"
           ],
           "warnings": [],
-          "sourceIndex": 10
+          "sourceIndex": 23
         },
         "_reviewQueue": {
-          "deferredRuns": 12
+          "deferredRuns": 135
         }
       },
       "detail": {
-        "id": "11136786670",
-        "enrichedAt": "2026-12-09T19:22:48.177Z",
-        "title": "Zelda collection GameCube",
-        "description": "Zelda collection GameCube - Jeu Nintendo GameCube cube compatible Wii \n\nZelda collection GameCube cd comprenant 4 jeux emblématique de la saga une démo et vidéos inédite \n\nPlus information n'hésitez pas \n\nCd fonctionne parfaitement tester avant la mise en ligne de l'annonce \n\nC'est un cd bonyil n'y a pas de boîte sera envoyé dans une boîte game cube abîmé pour protéger de l'envoi",
-        "price": "45.00",
+        "id": "11030795064",
+        "enrichedAt": "2026-12-09T20:23:00.877Z",
+        "title": "The Legend of Zelda NES",
+        "description": "The Legend of Zelda NES - Bon état fonctionne parfaitement.\nSeul defaut un bout de plastique se balade dans la cartouche et on l'entend quand on la manipule.",
+        "price": "65.00",
         "currency": "EUR",
         "totalItemPrice": null,
         "shippingPrice": null,
@@ -160,23 +161,23 @@
         "brand": null,
         "category": null,
         "size": null,
-        "condition": "Muito bom",
+        "condition": "Bom",
         "availability": null,
-        "url": "https://www.vinted.pt/items/11136786670-zelda-collection-gamecube",
-        "imageUrl": "https://images1.vinted.net/t/06_020fa_2HGrT3KGHSNaBP9yKWdaNg5r/f800/cf9177dc.webp?s=a2b2176ed35372d0b760bac47cc493e9e7a49c26",
+        "url": "https://www.vinted.pt/items/11030795064-the-legend-of-zelda-nes",
+        "imageUrl": "https://images1.vinted.net/t/01_0034b_srZxwZe262GYsGLSfYUFJfSX/f800/6c7cb195.webp?s=9cfb0ff6ab9c740011a6b79694a053651e821d89",
         "photoUrls": [
           "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
-          "https://images1.vinted.net/t/06_020fa_2HGrT3KGHSNaBP9yKWdaNg5r/f800/cf9177dc.webp?s=a2b2176ed35372d0b760bac47cc493e9e7a49c26",
-          "https://images1.vinted.net/t/04_0262c_6zeE5bmTFYUXVQ4nvssqd1Yf/f800/9a48d5b7.webp?s=cb55ed3049c2eda296670c4e4353121b7253d3b0",
-          "https://images1.vinted.net/t/04_00612_8qHzi3qiKzU2p9GzFVt9uLsr/f800/63e2377d.webp?s=a1da0bcdcad41af33995c1379ac827cffe04625b",
-          "https://images1.vinted.net/t/01_02350_BoDkkQ7Wknae7sQAydYYFupR/f800/19739646.webp?s=0c5b9dde177ba1100a786bb1aa5d26324f3e14c9",
+          "https://images1.vinted.net/t/01_0034b_srZxwZe262GYsGLSfYUFJfSX/f800/6c7cb195.webp?s=9cfb0ff6ab9c740011a6b79694a053651e821d89",
+          "https://images1.vinted.net/t/03_01284_YpZ1suVA8UARmyBiWuvkjk8s/f800/92f6f3df.webp?s=dc2d901bc8f6d59b91caefaee6e704fc31176d51",
+          "https://images1.vinted.net/t/06_01bcb_eRYhEDHka1qHCKMXaMt1jKCt/f800/ba33907d.webp?s=587d054cd3790dec39557122d4caf55ce5a2d1e4",
+          "https://images1.vinted.net/t/05_0218e_ops5VP1T1k5mfwgXJ8E522Ye/f800/37e056a9.webp?s=e9f1ab5b6b81f5c27b7993247d4944632aa964e9",
+          "https://images1.vinted.net/t/05_01d2f_xPefJnHhqzDELU62qkaPTxJW/f800/36c0ad0a.webp?s=e1f3e4ff537d6ba47c5b74846318961054d280fc",
           "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
-          "https://images1.vinted.net/t/06_00d4a_2Ax8M2oMQnuxxuwYRPkHy8C5/f800/77365e32.webp?s=dfaa3fd78be22fec7f97510a9ba36ed292255a25",
+          "https://images1.vinted.net/t/01_011a2_aadjGku7ppWesxTpLawPNJtF/f800/b7be9123.webp?s=74bddda7928da32bb660f75a09ed8ff4813fe9f6",
           "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.0b9c25uc5513t.svg"
+          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg"
         ],
         "seller": {
           "id": null,
@@ -187,34 +188,34 @@
         "favouriteCount": null,
         "viewCount": null
       },
-      "platformCheck": "GameCube explicit/inferred in search listing",
+      "platformCheck": "NES confirmed",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Zelda collection GameCube",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": "45.00",
+        "advertisedTitle": "The Legend of Zelda NES",
+        "advertisedPlatform": "NES",
+        "advertisedPrice": "65.00",
         "currency": "EUR",
-        "description": "Zelda collection GameCube - Jeu Nintendo GameCube cube compatible Wii \n\nZelda collection GameCube cd comprenant 4 jeux emblématique de la saga une démo et vidéos inédite \n\nPlus information n'hésitez pas \n\nCd fonctionne parfaitement tester avant la mise en ligne de l'annonce \n\nC'est un cd bonyil n'y a pas de boîte sera envoyé dans une boîte game cube abîmé pour protéger de l'envoi",
+        "description": "The Legend of Zelda NES - Bon état fonctionne parfaitement.\nSeul defaut un bout de plastique se balade dans la cartouche et on l'entend quand on la manipule.",
         "images": [
           "https://marketplace-web-assets.vinted.com/_next/static/media/logo.3issu8lydfi_-.svg",
-          "https://images1.vinted.net/t/06_020fa_2HGrT3KGHSNaBP9yKWdaNg5r/f800/cf9177dc.webp?s=a2b2176ed35372d0b760bac47cc493e9e7a49c26",
-          "https://images1.vinted.net/t/04_0262c_6zeE5bmTFYUXVQ4nvssqd1Yf/f800/9a48d5b7.webp?s=cb55ed3049c2eda296670c4e4353121b7253d3b0",
-          "https://images1.vinted.net/t/04_00612_8qHzi3qiKzU2p9GzFVt9uLsr/f800/63e2377d.webp?s=a1da0bcdcad41af33995c1379ac827cffe04625b",
-          "https://images1.vinted.net/t/01_02350_BoDkkQ7Wknae7sQAydYYFupR/f800/19739646.webp?s=0c5b9dde177ba1100a786bb1aa5d26324f3e14c9",
+          "https://images1.vinted.net/t/01_0034b_srZxwZe262GYsGLSfYUFJfSX/f800/6c7cb195.webp?s=9cfb0ff6ab9c740011a6b79694a053651e821d89",
+          "https://images1.vinted.net/t/03_01284_YpZ1suVA8UARmyBiWuvkjk8s/f800/92f6f3df.webp?s=dc2d901bc8f6d59b91caefaee6e704fc31176d51",
+          "https://images1.vinted.net/t/06_01bcb_eRYhEDHka1qHCKMXaMt1jKCt/f800/ba33907d.webp?s=587d054cd3790dec39557122d4caf55ce5a2d1e4",
+          "https://images1.vinted.net/t/05_0218e_ops5VP1T1k5mfwgXJ8E522Ye/f800/37e056a9.webp?s=e9f1ab5b6b81f5c27b7993247d4944632aa964e9",
+          "https://images1.vinted.net/t/05_01d2f_xPefJnHhqzDELU62qkaPTxJW/f800/36c0ad0a.webp?s=e1f3e4ff537d6ba47c5b74846318961054d280fc",
           "https://marketplace-web-assets.vinted.com/_next/static/media/buyer-protection-shield.13mwwgtfen5oj.svg",
-          "https://images1.vinted.net/t/06_00d4a_2Ax8M2oMQnuxxuwYRPkHy8C5/f800/77365e32.webp?s=dfaa3fd78be22fec7f97510a9ba36ed292255a25",
+          "https://images1.vinted.net/t/01_011a2_aadjGku7ppWesxTpLawPNJtF/f800/b7be9123.webp?s=74bddda7928da32bb660f75a09ed8ff4813fe9f6",
           "https://marketplace-web-assets.vinted.com/_next/static/media/facebook.3y9_b_veobx4e.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/media/linkedin.3lzhve_m8rujt.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/media/instagram.1xa1-xs5e184p.svg",
           "https://marketplace-web-assets.vinted.com/_next/static/media/pt.20-tvfo1f72cd.svg",
-          "https://marketplace-web-assets.vinted.com/_next/static/media/pt.0b9c25uc5513t.svg",
-          "https://images1.vinted.net/t/06_020fa_2HGrT3KGHSNaBP9yKWdaNg5r/310x430/cf9177dc.webp?s=4efed7c5a36f683d52ada2522f18dd0331ac1ef5"
+          "https://images1.vinted.net/t/01_0034b_srZxwZe262GYsGLSfYUFJfSX/310x430/6c7cb195.webp?s=346c667440fca6a526d0b92976399fbb7991f7bb"
         ],
         "textEvidence": {
           "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 4,
+          "statedCount": null,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -223,11 +224,26 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "The Legend of Zelda: Collector's Edition",
-            "platform": "GameCube",
-            "edition": "Collector's Edition",
-            "region": "PAL",
+            "label": "The Legend of Zelda",
+            "platform": "NES",
+            "edition": null,
+            "region": "FAH",
             "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "NES Dust Sleeve",
+            "platform": "NES",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
             "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
@@ -237,21 +253,21 @@
             "packagingOnly": false
           }
         ],
-        "visualTitle": "The Legend of Zelda: Collector's Edition",
-        "visualPlatform": "GameCube",
-        "visualEdition": "Collector's Edition",
-        "visualRegion": "PAL",
+        "visualTitle": "The Legend of Zelda",
+        "visualPlatform": "NES",
+        "visualEdition": null,
+        "visualRegion": "FAH",
         "visualConfidence": 0.99,
         "identityStatus": "confirmed",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda collection GameCube",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": "The Legend of Zelda: Collector's Edition",
-          "visualPlatform": "GameCube",
-          "visualEdition": "Collector's Edition",
-          "visualRegion": "PAL",
+          "advertisedTitle": "The Legend of Zelda NES",
+          "advertisedPlatform": "NES",
+          "visualTitle": "The Legend of Zelda",
+          "visualPlatform": "NES",
+          "visualEdition": null,
+          "visualRegion": "FAH",
           "visualConfidence": 0.99,
           "status": "confirmed",
           "reasons": []
@@ -263,9 +279,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: Collector's Edition",
-            "platform": "GameCube",
-            "edition": "Collector's Edition",
+            "title": "NES Dust Sleeve",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "The Legend of Zelda",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -278,22 +307,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
+        "saleMode": "whole-lot",
+        "confidence": "high",
         "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 45,
+        "effectiveListingPrice": 65,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 45,
+          "bundleUnitPrice": 32.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0222
+          "identifiedValueDensity": 0.0308
         },
         "evidence": {
           "positive": {
@@ -302,63 +329,66 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
+            "listingWideAskingPrice": 65,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "skipAutomatedValuation": false,
-      "visualPlatformCorrection": null
+      "visualPlatformCorrection": {
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
+        "source": "visual"
+      }
     },
     {
       "candidate": {
-        "id": "11154189862",
-        "title": "Zelda II The Adventure of Link NES Game Case (Read Description!)",
-        "price": "7.50",
+        "id": "11154780546",
+        "title": "The Legend of Zelda A Link to the Past + Four Swords – GBA – Complet",
+        "price": "130.00",
         "currency": "EUR",
         "brand": null,
         "size": null,
         "condition": "Muito bom",
         "sourcePlatform": null,
         "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/06_01ad7_yBRzFQNSr343pNXu2V5g1wua/310x430/03828e01.webp?s=d5e8f6932e71877e3f8604d65c3345526e1701ed",
-        "url": "https://www.vinted.pt/items/11154189862-zelda-ii-the-adventure-of-link-nes-game-case-read-description",
+        "photoUrl": "https://images1.vinted.net/t/01_017dc_4Nef69Kt8eX3EWm1SebKV2c6/310x430/debd2ad9.webp?s=cf65583b33e682416ea4d886375f335ae62935b4",
+        "url": "https://www.vinted.pt/items/11154780546-the-legend-of-zelda-a-link-to-the-past-four-swords-gba-complet",
         "seller": {
           "username": null,
           "rating": null,
           "feedbackCount": null
         },
         "searchMatches": [
-          "Zelda NES"
+          "Zelda Game Boy"
         ],
         "triage": {
-          "category": "zelda-nes",
-          "label": "Zelda NES",
-          "platform": "NES",
+          "category": "zelda-gba",
+          "label": "Zelda GBA",
+          "platform": "GBA",
           "isBundle": false,
           "isConsoleLead": false,
-          "score": 170,
+          "score": 122,
           "confidence": "high",
           "reasons": [
-            "NES is explicit in title"
+            "GBA is explicit in title"
           ],
-          "warnings": [
-            "Very low price: verify that this is the full game/lot"
-          ],
-          "sourceIndex": 0
+          "warnings": [],
+          "sourceIndex": 10
         }
       },
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Zelda II The Adventure of Link NES Game Case (Read Description!)",
-        "advertisedPlatform": "NES",
-        "advertisedPrice": "7.50",
+        "advertisedTitle": "The Legend of Zelda A Link to the Past + Four Swords – GBA – Complet",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": "130.00",
         "currency": "EUR",
         "description": "",
         "images": [
-          "https://images1.vinted.net/t/06_01ad7_yBRzFQNSr343pNXu2V5g1wua/310x430/03828e01.webp?s=d5e8f6932e71877e3f8604d65c3345526e1701ed"
+          "https://images1.vinted.net/t/01_017dc_4Nef69Kt8eX3EWm1SebKV2c6/310x430/debd2ad9.webp?s=cf65583b33e682416ea4d886375f335ae62935b4"
         ],
         "textEvidence": {
           "bundle": false,
@@ -372,229 +402,12 @@
         },
         "visualEvidence": [
           {
-            "type": "packaging-only",
-            "label": "Zelda II The Adventure of Link NES Case",
-            "platform": "NES",
+            "type": "game",
+            "label": "The Legend of Zelda: A Link to the Past & Four Swords",
+            "platform": "GBA",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": true
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda II The Adventure of Link NES Game Case (Read Description!)",
-          "advertisedPlatform": "NES",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": null,
-      "skipAutomatedValuation": true,
-      "visualPlatformCorrection": null
-    },
-    {
-      "candidate": {
-        "id": "11154168363",
-        "title": "The Legend of Zelda NES Game Case (Read Description!)",
-        "price": "7.50",
-        "currency": "EUR",
-        "brand": null,
-        "size": null,
-        "condition": "Muito bom",
-        "sourcePlatform": null,
-        "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/02_01ac8_RD7iue8Z6zSpSJNPPqAaerD3/310x430/4e269f8e.webp?s=b1bd5d0b9af6ba5324a6b9a16631cfc1009e5299",
-        "url": "https://www.vinted.pt/items/11154168363-the-legend-of-zelda-nes-game-case-read-description",
-        "seller": {
-          "username": null,
-          "rating": null,
-          "feedbackCount": null
-        },
-        "searchMatches": [
-          "Zelda NES"
-        ],
-        "triage": {
-          "category": "zelda-nes",
-          "label": "Zelda NES",
-          "platform": "NES",
-          "isBundle": false,
-          "isConsoleLead": false,
-          "score": 170,
-          "confidence": "high",
-          "reasons": [
-            "NES is explicit in title"
-          ],
-          "warnings": [
-            "Very low price: verify that this is the full game/lot"
-          ],
-          "sourceIndex": 1
-        }
-      },
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda NES Game Case (Read Description!)",
-        "advertisedPlatform": "NES",
-        "advertisedPrice": "7.50",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/02_01ac8_RD7iue8Z6zSpSJNPPqAaerD3/310x430/4e269f8e.webp?s=b1bd5d0b9af6ba5324a6b9a16631cfc1009e5299"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "packaging-only",
-            "label": "The Legend of Zelda NES Game Case",
-            "platform": "NES",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": true
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda NES Game Case (Read Description!)",
-          "advertisedPlatform": "NES",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "visualBundleParse": null,
-      "skipAutomatedValuation": true,
-      "visualPlatformCorrection": null
-    },
-    {
-      "candidate": {
-        "id": "11154565751",
-        "title": "Console Nintendo Gamecube envoi rapide et suivi",
-        "price": "47.00",
-        "currency": "EUR",
-        "brand": "Nintendo",
-        "size": null,
-        "condition": "Bom",
-        "sourcePlatform": null,
-        "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/04_01989_9zKYcgxheii3sSuciFu5xMYb/310x430/058d398d.webp?s=1f34d336d1fe83297dda41fdc126538ebb652cf6",
-        "url": "https://www.vinted.pt/items/11154565751-console-nintendo-gamecube-envoi-rapide-et-suivi",
-        "seller": {
-          "username": null,
-          "rating": null,
-          "feedbackCount": null
-        },
-        "searchMatches": [
-          "Console GameCube"
-        ],
-        "triage": {
-          "category": "console-lead",
-          "label": "GameCube cheap console lead",
-          "platform": "GameCube",
-          "isBundle": false,
-          "isConsoleLead": true,
-          "score": 118,
-          "confidence": "high",
-          "reasons": [
-            "Standalone GameCube is below the lead threshold",
-            "GameCube is explicit in visual evidence"
-          ],
-          "warnings": [
-            "Console lead: ask whether the seller has games, accessories or old card collections"
-          ],
-          "sourceIndex": 11
-        }
-      },
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Console Nintendo Gamecube envoi rapide et suivi",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": "47.00",
-        "currency": "EUR",
-        "description": "",
-        "images": [
-          "https://images1.vinted.net/t/04_01989_9zKYcgxheii3sSuciFu5xMYb/310x430/058d398d.webp?s=1f34d336d1fe83297dda41fdc126538ebb652cf6"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -604,22 +417,22 @@
             "packagingOnly": false
           }
         ],
-        "visualTitle": "Nintendo GameCube Console",
-        "visualPlatform": "GameCube",
+        "visualTitle": "The Legend of Zelda: A Link to the Past & Four Swords",
+        "visualPlatform": "GBA",
         "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": 0.99,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.95,
         "identityStatus": "confirmed",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Console Nintendo Gamecube envoi rapide et suivi",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": "Nintendo GameCube Console",
-          "visualPlatform": "GameCube",
+          "advertisedTitle": "The Legend of Zelda A Link to the Past + Four Swords – GBA – Complet",
+          "advertisedPlatform": "GBA",
+          "visualTitle": "The Legend of Zelda: A Link to the Past & Four Swords",
+          "visualPlatform": "GBA",
           "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": 0.99,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.95,
           "status": "confirmed",
           "reasons": []
         },
@@ -630,14 +443,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
+            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -655,13 +468,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 47,
+        "effectiveListingPrice": 130,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 47,
+          "bundleUnitPrice": 130,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0213
+          "identifiedValueDensity": 0.0077
         },
         "evidence": {
           "positive": {
@@ -670,7 +483,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 47,
+            "listingWideAskingPrice": 130,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -678,62 +491,59 @@
         }
       },
       "skipAutomatedValuation": false,
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      }
+      "visualPlatformCorrection": null
     },
     {
       "candidate": {
-        "id": "11154258918",
-        "title": "Lot Nintendo Game Boy Color + Game Boy Advance + 3 jeux originaux (Pokémon Rubis, Argent)",
-        "price": "160.00",
+        "id": "11155402704",
+        "title": "3 Jeux PS2",
+        "price": "2.00",
         "currency": "EUR",
-        "brand": "Nintendo",
+        "brand": null,
         "size": null,
-        "condition": "Satisfatório",
+        "condition": "Bom",
         "sourcePlatform": null,
         "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/05_011f6_GfFgjJQwz6EDEJET1bwqB8pu/310x430/352c6a7a.webp?s=bbd9a94e4e9f816ccda9b252fd2deafe4a3a04d5",
-        "url": "https://www.vinted.pt/items/11154258918-lot-nintendo-game-boy-color-game-boy-advance-3-jeux-originaux-pokemon-rubis-argent",
+        "photoUrl": "https://images1.vinted.net/t/03_01ff4_EqS2fc8HSHMQzjuHVR6F8oqU/310x430/f620d21d.webp?s=5cb2421b75a8bd52d829bc57458b57c9db1347e9",
+        "url": "https://www.vinted.pt/items/11155402704-3-jeux-ps2",
         "seller": {
           "username": null,
           "rating": null,
           "feedbackCount": null
         },
         "searchMatches": [
-          "Game Boy"
+          "PS2"
         ],
         "triage": {
-          "category": "gba",
-          "label": "GBA bundle",
-          "platform": "GBA",
+          "category": "ps2",
+          "label": "PS2 bundle",
+          "platform": "PS2",
           "isBundle": true,
           "isConsoleLead": false,
           "score": 108,
           "confidence": "high",
           "reasons": [
-            "GBA is explicit in title",
+            "PS2 is explicit in title",
             "Bundle/lot signal in title"
           ],
-          "warnings": [],
-          "sourceIndex": 193
+          "warnings": [
+            "Very low price: verify that this is the full game/lot"
+          ],
+          "sourceIndex": 78
         }
       },
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lot Nintendo Game Boy Color + Game Boy Advance + 3 jeux originaux (Pokémon Rubis, Argent)",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": "160.00",
+        "advertisedTitle": "3 Jeux PS2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": "2.00",
         "currency": "EUR",
         "description": "",
         "images": [
-          "https://images1.vinted.net/t/05_011f6_GfFgjJQwz6EDEJET1bwqB8pu/310x430/352c6a7a.webp?s=bbd9a94e4e9f816ccda9b252fd2deafe4a3a04d5"
+          "https://images1.vinted.net/t/03_01ff4_EqS2fc8HSHMQzjuHVR6F8oqU/310x430/f620d21d.webp?s=5cb2421b75a8bd52d829bc57458b57c9db1347e9"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -744,57 +554,12 @@
         },
         "visualEvidence": [
           {
-            "type": "console",
-            "label": "Nintendo Game Boy Color",
-            "platform": "GBC",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "console",
-            "label": "Nintendo Game Boy Advance",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
             "type": "game",
-            "label": "Pokémon Ruby Version",
-            "platform": "GBA",
+            "label": "WWE SmackDown! Here Comes the Pain",
+            "platform": "PS2",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Donald Duck Advance",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -804,23 +569,23 @@
             "packagingOnly": false
           }
         ],
-        "visualTitle": null,
-        "visualPlatform": null,
+        "visualTitle": "WWE SmackDown! Here Comes the Pain",
+        "visualPlatform": "PS2",
         "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
+        "visualRegion": "PAL",
+        "visualConfidence": 0.9,
+        "identityStatus": "confirmed",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot Nintendo Game Boy Color + Game Boy Advance + 3 jeux originaux (Pokémon Rubis, Argent)",
-          "advertisedPlatform": "GBA",
-          "visualTitle": null,
-          "visualPlatform": null,
+          "advertisedTitle": "3 Jeux PS2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": "WWE SmackDown! Here Comes the Pain",
+          "visualPlatform": "PS2",
           "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
+          "visualRegion": "PAL",
+          "visualConfidence": 0.9,
+          "status": "confirmed",
           "reasons": []
         },
         "conflicts": [],
@@ -830,50 +595,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Game Boy Advance",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Game Boy Color",
-            "platform": "GBC",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Donald Duck Advance",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pokémon Ruby Version",
-            "platform": "GBA",
+            "title": "WWE SmackDown! Here Comes the Pain",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -886,20 +609,24 @@
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 160,
+        "effectiveListingPrice": 2,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 40,
+          "bundleUnitPrice": 2,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
+          "identifiedValueDensity": 0.5
         },
         "evidence": {
           "positive": {
@@ -908,9 +635,9 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 160,
+            "listingWideAskingPrice": 2,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
@@ -920,54 +647,53 @@
     },
     {
       "candidate": {
-        "id": "11154437743",
-        "title": "Lot silent hill 2,3, 4 The room et Origins + PS2 grise",
-        "price": "400.00",
+        "id": "11155137488",
+        "title": "Batman: Dark Tomorrow sur Nintendo GameCube",
+        "price": "24.99",
         "currency": "EUR",
         "brand": null,
         "size": null,
         "condition": "Muito bom",
         "sourcePlatform": null,
         "sourceCategory": null,
-        "photoUrl": "https://images1.vinted.net/t/05_01959_2hqbS3eKn8LhC4bRXkiUnLnN/310x430/8eb0bd34.webp?s=ecb2d12e316655c0fcf84f63ee50564faa18b27b",
-        "url": "https://www.vinted.pt/items/11154437743-lot-silent-hill-23-4-the-room-et-origins-ps2-grise",
+        "photoUrl": "https://images1.vinted.net/t/05_000d7_LBcf6x3kvB5YhZzyVzkCkhSe/310x430/b84d933b.webp?s=b6c2be108c2a42c282cf9efce164bf398e18890d",
+        "url": "https://www.vinted.pt/items/11155137488-batman-dark-tomorrow-sur-nintendo-gamecube",
         "seller": {
           "username": null,
           "rating": null,
           "feedbackCount": null
         },
         "searchMatches": [
-          "PS2"
+          "Game Boy"
         ],
         "triage": {
-          "category": "ps2",
-          "label": "PS2",
-          "platform": "PS2",
-          "isBundle": true,
+          "category": "gameboy",
+          "label": "Game Boy",
+          "platform": "Game Boy",
+          "isBundle": false,
           "isConsoleLead": false,
-          "score": 108,
+          "score": 70,
           "confidence": "high",
           "reasons": [
-            "PS2 is explicit in title",
-            "Bundle/lot signal in title",
-            "PS2 is explicit in visual evidence"
+            "GameCube is explicit in title",
+            "Platform corrected from GameCube to Game Boy using visual evidence"
           ],
           "warnings": [],
-          "sourceIndex": 109
+          "sourceIndex": 203
         }
       },
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lot silent hill 2,3, 4 The room et Origins + PS2 grise",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": "400.00",
+        "advertisedTitle": "Batman: Dark Tomorrow sur Nintendo GameCube",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": "24.99",
         "currency": "EUR",
         "description": "",
         "images": [
-          "https://images1.vinted.net/t/05_01959_2hqbS3eKn8LhC4bRXkiUnLnN/310x430/8eb0bd34.webp?s=ecb2d12e316655c0fcf84f63ee50564faa18b27b"
+          "https://images1.vinted.net/t/05_000d7_LBcf6x3kvB5YhZzyVzkCkhSe/310x430/b84d933b.webp?s=b6c2be108c2a42c282cf9efce164bf398e18890d"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -978,72 +704,27 @@
         },
         "visualEvidence": [
           {
+            "type": "game",
+            "label": "Batman: Dark Tomorrow",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
             "type": "console",
-            "label": "PlayStation 2 console",
-            "platform": "PS2",
+            "label": "Nintendo Game Boy",
+            "platform": "Game Boy",
             "edition": null,
             "region": null,
             "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Silent Hill 2",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Silent Hill 3",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Silent Hill 4 The Room",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Silent Hill Origins",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -1062,8 +743,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot silent hill 2,3, 4 The room et Origins + PS2 grise",
-          "advertisedPlatform": "PS2",
+          "advertisedTitle": "Batman: Dark Tomorrow sur Nintendo GameCube",
+          "advertisedPlatform": "GameCube",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1079,8 +760,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 console",
-            "platform": "PS2",
+            "title": "Nintendo Game Boy",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -1093,76 +774,34 @@
             ]
           },
           {
-            "title": "Silent Hill 2",
-            "platform": "PS2",
+            "title": "Batman: Dark Tomorrow",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Silent Hill 3",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Silent Hill 4 The Room",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Silent Hill Origins",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 400,
+        "effectiveListingPrice": 24.99,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 80,
+          "bundleUnitPrice": 12.49,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0125
+          "identifiedValueDensity": 0.08
         },
         "evidence": {
           "positive": {
@@ -1171,7 +810,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 400,
+            "listingWideAskingPrice": 24.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -1180,9 +819,9 @@
       },
       "skipAutomatedValuation": false,
       "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
+        "platform": "Game Boy",
+        "category": "gameboy",
+        "label": "Game Boy",
         "source": "visual"
       }
     }
@@ -1225,7 +864,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 9
+        "deferredRuns": 10
       }
     },
     {
@@ -1266,7 +905,7 @@
         "sourceIndex": 99
       },
       "_reviewQueue": {
-        "deferredRuns": 10
+        "deferredRuns": 11
       }
     },
     {
@@ -1305,6 +944,9 @@
           "Very low price: verify that this is the full game/lot"
         ],
         "sourceIndex": 0
+      },
+      "_reviewQueue": {
+        "deferredRuns": 1
       }
     },
     {
@@ -1343,6 +985,9 @@
           "Very low price: verify that this is the full game/lot"
         ],
         "sourceIndex": 1
+      },
+      "_reviewQueue": {
+        "deferredRuns": 1
       }
     },
     {
@@ -1382,7 +1027,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 2
+        "deferredRuns": 3
       }
     },
     {
@@ -1421,7 +1066,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -1460,7 +1105,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 4
+        "deferredRuns": 5
       }
     },
     {
@@ -1505,7 +1150,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 8
+        "deferredRuns": 9
       }
     },
     {
@@ -1544,46 +1189,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 2
-      }
-    },
-    {
-      "id": "11030795064",
-      "title": "The Legend of Zelda NES",
-      "price": "65.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_0034b_srZxwZe262GYsGLSfYUFJfSX/310x430/6c7cb195.webp?s=346c667440fca6a526d0b92976399fbb7991f7bb",
-      "url": "https://www.vinted.pt/items/11030795064-the-legend-of-zelda-nes",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES"
-      ],
-      "triage": {
-        "category": "zelda-nes",
-        "label": "Zelda NES",
-        "platform": "NES",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 170,
-        "confidence": "high",
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 23
-      },
-      "_reviewQueue": {
-        "deferredRuns": 134
+        "deferredRuns": 3
       }
     },
     {
@@ -1622,7 +1228,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 141
+        "deferredRuns": 142
       }
     },
     {
@@ -1661,7 +1267,7 @@
         "sourceIndex": 34
       },
       "_reviewQueue": {
-        "deferredRuns": 162
+        "deferredRuns": 163
       }
     },
     {
@@ -1700,7 +1306,7 @@
         "sourceIndex": 17
       },
       "_reviewQueue": {
-        "deferredRuns": 170
+        "deferredRuns": 171
       }
     },
     {
@@ -1739,7 +1345,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 172
+        "deferredRuns": 173
       }
     },
     {
@@ -1778,7 +1384,7 @@
         "sourceIndex": 59
       },
       "_reviewQueue": {
-        "deferredRuns": 178
+        "deferredRuns": 179
       }
     },
     {
@@ -1817,7 +1423,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 180
+        "deferredRuns": 181
       }
     },
     {
@@ -1858,7 +1464,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 186
+        "deferredRuns": 187
       }
     },
     {
@@ -1899,7 +1505,7 @@
         "sourceIndex": 20
       },
       "_reviewQueue": {
-        "deferredRuns": 190
+        "deferredRuns": 191
       }
     },
     {
@@ -1938,7 +1544,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 197
+        "deferredRuns": 198
       }
     },
     {
@@ -1977,7 +1583,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 199
+        "deferredRuns": 200
       }
     },
     {
@@ -2016,7 +1622,7 @@
         "sourceIndex": 36
       },
       "_reviewQueue": {
-        "deferredRuns": 212
+        "deferredRuns": 213
       }
     },
     {
@@ -2055,7 +1661,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 43
+        "deferredRuns": 44
       }
     },
     {
@@ -2094,7 +1700,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 68
+        "deferredRuns": 69
       }
     },
     {
@@ -2133,7 +1739,7 @@
         "sourceIndex": 251
       },
       "_reviewQueue": {
-        "deferredRuns": 171
+        "deferredRuns": 172
       }
     },
     {
@@ -2172,397 +1778,7 @@
         "sourceIndex": 93
       },
       "_reviewQueue": {
-        "deferredRuns": 206
-      }
-    },
-    {
-      "id": "11121132750",
-      "title": "Zelda 2 Nes",
-      "price": "70.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_00565_v4zcNYFZrghraL4g8W4sXULh/310x430/8a172aa7.webp?s=3a1e46d1631462e724c81c1b5f63dba59ccddeac",
-      "url": "https://www.vinted.pt/items/11121132750-zelda-2-nes",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES"
-      ],
-      "triage": {
-        "category": "zelda-nes",
-        "label": "Zelda NES",
-        "platform": "NES",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 170,
-        "confidence": "high",
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 3
-      },
-      "_reviewQueue": {
-        "deferredRuns": 43
-      }
-    },
-    {
-      "id": "11011008868",
-      "title": "Zelda 1 Nintendo NES",
-      "price": "70.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_015e2_9sznXANSsu2sXN9Pr3nE5SsJ/310x430/35d93a19.webp?s=f62a2e1fbfaf1ecac85c8b084b6bc04e1706a907",
-      "url": "https://www.vinted.pt/items/11011008868-zelda-1-nintendo-nes",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES"
-      ],
-      "triage": {
-        "category": "zelda-nes",
-        "label": "Zelda NES",
-        "platform": "NES",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 170,
-        "confidence": "high",
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 1
-      },
-      "_reviewQueue": {
-        "deferredRuns": 137
-      }
-    },
-    {
-      "id": "10966541791",
-      "title": "Zelda 2 the adventure of Link Nintendo NES",
-      "price": "70.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_008c7_hvJM69gbL1St4aXS9wpxq1dJ/310x430/40c21b2d.webp?s=849f3c683365c09eb73a05720e03197987e67baf",
-      "url": "https://www.vinted.pt/items/10966541791-zelda-2-the-adventure-of-link-nintendo-nes",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES"
-      ],
-      "triage": {
-        "category": "zelda-nes",
-        "label": "Zelda NES",
-        "platform": "NES",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 170,
-        "confidence": "high",
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 23
-      },
-      "_reviewQueue": {
-        "deferredRuns": 144
-      }
-    },
-    {
-      "id": "10775316249",
-      "title": "The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo )",
-      "price": "70.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_024cb_tz9qxXH6ARSfrfTyZiiyW1LK/310x430/d83d9970.webp?s=2a544cdeade9784f9df7b1b7e8c498246e5a8542",
-      "url": "https://www.vinted.pt/items/10775316249-the-legend-of-zelda-nintendo-nes-cartouche-doree-officielle-fra-fourreau-officiel-nintendo",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES"
-      ],
-      "triage": {
-        "category": "zelda-nes",
-        "label": "Zelda NES",
-        "platform": "NES",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 170,
-        "confidence": "high",
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 30
-      },
-      "_reviewQueue": {
-        "deferredRuns": 170
-      }
-    },
-    {
-      "id": "10760454387",
-      "title": "The Legend of Zelda (NES)",
-      "price": "70.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_006cd_iaXLohu9Q5cUtEkdcMzbLyjo/310x430/bcdc42ae.webp?s=e7df46f7e402db98157e11833be5a236cad984a9",
-      "url": "https://www.vinted.pt/items/10760454387-the-legend-of-zelda-nes",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES"
-      ],
-      "triage": {
-        "category": "zelda-nes",
-        "label": "Zelda NES",
-        "platform": "NES",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 170,
-        "confidence": "high",
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 31
-      },
-      "_reviewQueue": {
-        "deferredRuns": 172
-      }
-    },
-    {
-      "id": "10750494423",
-      "title": "Zelda NES",
-      "price": "70.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_02344_zKLQei5wBqpZEgdsPhrVeZa6/310x430/8b0f5f7a.webp?s=12b21c99c50135f925799e9184909fd6c7272dc2",
-      "url": "https://www.vinted.pt/items/10750494423-zelda-nes",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES"
-      ],
-      "triage": {
-        "category": "zelda-nes",
-        "label": "Zelda NES",
-        "platform": "NES",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 170,
-        "confidence": "high",
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 2
-      },
-      "_reviewQueue": {
-        "deferredRuns": 174
-      }
-    },
-    {
-      "id": "10648927993",
-      "title": "The legend of Zelda NES",
-      "price": "70.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_01234_Z7AFEM5YWybx1gMVLX2gqTjW/310x430/238d5480.webp?s=0effad2f7cb6984ebd3b486cc4b4a83339347c2c",
-      "url": "https://www.vinted.pt/items/10648927993-the-legend-of-zelda-nes",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES"
-      ],
-      "triage": {
-        "category": "zelda-nes",
-        "label": "Zelda NES",
-        "platform": "NES",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 170,
-        "confidence": "high",
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 39
-      },
-      "_reviewQueue": {
-        "deferredRuns": 188
-      }
-    },
-    {
-      "id": "10648963542",
-      "title": "Zelda 2 the adventure of Link NES",
-      "price": "70.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_023a5_F86tnFK9WczJxeMQ8njQjeya/310x430/5540bc30.webp?s=a863fdc7519ff7aa8b82ba25387af73cbbe29c1b",
-      "url": "https://www.vinted.pt/items/10648963542-zelda-2-the-adventure-of-link-nes",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES"
-      ],
-      "triage": {
-        "category": "zelda-nes",
-        "label": "Zelda NES",
-        "platform": "NES",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 170,
-        "confidence": "high",
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 40
-      },
-      "_reviewQueue": {
-        "deferredRuns": 188
-      }
-    },
-    {
-      "id": "10417053207",
-      "title": "Libretto Zelda 2 nes ita",
-      "price": "70.00",
-      "currency": "EUR",
-      "brand": "Nintendo",
-      "size": null,
-      "condition": "Satisfatório",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_010dc_S1ordGcRTUHXJ4JLY28FLVp3/310x430/6b3ce77d.webp?s=2f7785aabd3bad0e6f60a0b79f3651a1f4ce31a6",
-      "url": "https://www.vinted.pt/items/10417053207-libretto-zelda-2-nes-ita",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES"
-      ],
-      "triage": {
-        "category": "zelda-nes",
-        "label": "Zelda NES",
-        "platform": "NES",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 170,
-        "confidence": "high",
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 6
-      },
-      "_reviewQueue": {
-        "deferredRuns": 216
-      }
-    },
-    {
-      "id": "10408054979",
-      "title": "The Legend of Zelda (NES)",
-      "price": "70.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_015bf_KFvxouqtjjsLNAR5T3r33EkU/310x430/9b81f0ea.webp?s=beef62359e36aa69a73a6dd9069e6bc437983506",
-      "url": "https://www.vinted.pt/items/10408054979-the-legend-of-zelda-nes",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES"
-      ],
-      "triage": {
-        "category": "zelda-nes",
-        "label": "Zelda NES",
-        "platform": "NES",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 170,
-        "confidence": "high",
-        "reasons": [
-          "NES is explicit in title",
-          "NES is explicit in title evidence"
-        ],
-        "warnings": [],
-        "sourceIndex": 59
-      },
-      "_reviewQueue": {
-        "deferredRuns": 216
+        "deferredRuns": 207
       }
     },
     {
@@ -2601,7 +1817,397 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 11
+        "deferredRuns": 12
+      }
+    },
+    {
+      "id": "11121132750",
+      "title": "Zelda 2 Nes",
+      "price": "70.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00565_v4zcNYFZrghraL4g8W4sXULh/310x430/8a172aa7.webp?s=3a1e46d1631462e724c81c1b5f63dba59ccddeac",
+      "url": "https://www.vinted.pt/items/11121132750-zelda-2-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES"
+      ],
+      "triage": {
+        "category": "zelda-nes",
+        "label": "Zelda NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 170,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 3
+      },
+      "_reviewQueue": {
+        "deferredRuns": 44
+      }
+    },
+    {
+      "id": "11011008868",
+      "title": "Zelda 1 Nintendo NES",
+      "price": "70.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_015e2_9sznXANSsu2sXN9Pr3nE5SsJ/310x430/35d93a19.webp?s=f62a2e1fbfaf1ecac85c8b084b6bc04e1706a907",
+      "url": "https://www.vinted.pt/items/11011008868-zelda-1-nintendo-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES"
+      ],
+      "triage": {
+        "category": "zelda-nes",
+        "label": "Zelda NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 170,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 1
+      },
+      "_reviewQueue": {
+        "deferredRuns": 138
+      }
+    },
+    {
+      "id": "10966541791",
+      "title": "Zelda 2 the adventure of Link Nintendo NES",
+      "price": "70.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_008c7_hvJM69gbL1St4aXS9wpxq1dJ/310x430/40c21b2d.webp?s=849f3c683365c09eb73a05720e03197987e67baf",
+      "url": "https://www.vinted.pt/items/10966541791-zelda-2-the-adventure-of-link-nintendo-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES"
+      ],
+      "triage": {
+        "category": "zelda-nes",
+        "label": "Zelda NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 170,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 23
+      },
+      "_reviewQueue": {
+        "deferredRuns": 145
+      }
+    },
+    {
+      "id": "10775316249",
+      "title": "The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo )",
+      "price": "70.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_024cb_tz9qxXH6ARSfrfTyZiiyW1LK/310x430/d83d9970.webp?s=2a544cdeade9784f9df7b1b7e8c498246e5a8542",
+      "url": "https://www.vinted.pt/items/10775316249-the-legend-of-zelda-nintendo-nes-cartouche-doree-officielle-fra-fourreau-officiel-nintendo",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES"
+      ],
+      "triage": {
+        "category": "zelda-nes",
+        "label": "Zelda NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 170,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 30
+      },
+      "_reviewQueue": {
+        "deferredRuns": 171
+      }
+    },
+    {
+      "id": "10760454387",
+      "title": "The Legend of Zelda (NES)",
+      "price": "70.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_006cd_iaXLohu9Q5cUtEkdcMzbLyjo/310x430/bcdc42ae.webp?s=e7df46f7e402db98157e11833be5a236cad984a9",
+      "url": "https://www.vinted.pt/items/10760454387-the-legend-of-zelda-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES"
+      ],
+      "triage": {
+        "category": "zelda-nes",
+        "label": "Zelda NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 170,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 31
+      },
+      "_reviewQueue": {
+        "deferredRuns": 173
+      }
+    },
+    {
+      "id": "10750494423",
+      "title": "Zelda NES",
+      "price": "70.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_02344_zKLQei5wBqpZEgdsPhrVeZa6/310x430/8b0f5f7a.webp?s=12b21c99c50135f925799e9184909fd6c7272dc2",
+      "url": "https://www.vinted.pt/items/10750494423-zelda-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES"
+      ],
+      "triage": {
+        "category": "zelda-nes",
+        "label": "Zelda NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 170,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 2
+      },
+      "_reviewQueue": {
+        "deferredRuns": 175
+      }
+    },
+    {
+      "id": "10648927993",
+      "title": "The legend of Zelda NES",
+      "price": "70.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_01234_Z7AFEM5YWybx1gMVLX2gqTjW/310x430/238d5480.webp?s=0effad2f7cb6984ebd3b486cc4b4a83339347c2c",
+      "url": "https://www.vinted.pt/items/10648927993-the-legend-of-zelda-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES"
+      ],
+      "triage": {
+        "category": "zelda-nes",
+        "label": "Zelda NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 170,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 39
+      },
+      "_reviewQueue": {
+        "deferredRuns": 189
+      }
+    },
+    {
+      "id": "10648963542",
+      "title": "Zelda 2 the adventure of Link NES",
+      "price": "70.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_023a5_F86tnFK9WczJxeMQ8njQjeya/310x430/5540bc30.webp?s=a863fdc7519ff7aa8b82ba25387af73cbbe29c1b",
+      "url": "https://www.vinted.pt/items/10648963542-zelda-2-the-adventure-of-link-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES"
+      ],
+      "triage": {
+        "category": "zelda-nes",
+        "label": "Zelda NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 170,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 40
+      },
+      "_reviewQueue": {
+        "deferredRuns": 189
+      }
+    },
+    {
+      "id": "10417053207",
+      "title": "Libretto Zelda 2 nes ita",
+      "price": "70.00",
+      "currency": "EUR",
+      "brand": "Nintendo",
+      "size": null,
+      "condition": "Satisfatório",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_010dc_S1ordGcRTUHXJ4JLY28FLVp3/310x430/6b3ce77d.webp?s=2f7785aabd3bad0e6f60a0b79f3651a1f4ce31a6",
+      "url": "https://www.vinted.pt/items/10417053207-libretto-zelda-2-nes-ita",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES"
+      ],
+      "triage": {
+        "category": "zelda-nes",
+        "label": "Zelda NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 170,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 6
+      },
+      "_reviewQueue": {
+        "deferredRuns": 217
+      }
+    },
+    {
+      "id": "10408054979",
+      "title": "The Legend of Zelda (NES)",
+      "price": "70.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_015bf_KFvxouqtjjsLNAR5T3r33EkU/310x430/9b81f0ea.webp?s=beef62359e36aa69a73a6dd9069e6bc437983506",
+      "url": "https://www.vinted.pt/items/10408054979-the-legend-of-zelda-nes",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda NES"
+      ],
+      "triage": {
+        "category": "zelda-nes",
+        "label": "Zelda NES",
+        "platform": "NES",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 170,
+        "confidence": "high",
+        "reasons": [
+          "NES is explicit in title",
+          "NES is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 59
+      },
+      "_reviewQueue": {
+        "deferredRuns": 217
       }
     },
     {
@@ -2640,7 +2246,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -2680,7 +2286,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 45
+        "deferredRuns": 46
       }
     },
     {
@@ -2719,7 +2325,7 @@
         "sourceIndex": 140
       },
       "_reviewQueue": {
-        "deferredRuns": 140
+        "deferredRuns": 141
       }
     },
     {
@@ -2758,7 +2364,7 @@
         "sourceIndex": 136
       },
       "_reviewQueue": {
-        "deferredRuns": 172
+        "deferredRuns": 173
       }
     },
     {
@@ -2797,7 +2403,7 @@
         "sourceIndex": 130
       },
       "_reviewQueue": {
-        "deferredRuns": 172
+        "deferredRuns": 173
       }
     },
     {
@@ -2837,7 +2443,7 @@
         "sourceIndex": 61
       },
       "_reviewQueue": {
-        "deferredRuns": 181
+        "deferredRuns": 182
       }
     },
     {
@@ -2876,7 +2482,7 @@
         "sourceIndex": 109
       },
       "_reviewQueue": {
-        "deferredRuns": 184
+        "deferredRuns": 185
       }
     },
     {
@@ -2915,7 +2521,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 187
+        "deferredRuns": 188
       }
     },
     {
@@ -2956,7 +2562,7 @@
         "sourceIndex": 26
       },
       "_reviewQueue": {
-        "deferredRuns": 190
+        "deferredRuns": 191
       }
     },
     {
@@ -2995,7 +2601,7 @@
         "sourceIndex": 108
       },
       "_reviewQueue": {
-        "deferredRuns": 200
+        "deferredRuns": 201
       }
     },
     {
@@ -3036,7 +2642,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 208
+        "deferredRuns": 209
       }
     },
     {
@@ -3076,7 +2682,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 213
+        "deferredRuns": 214
       }
     },
     {
@@ -3115,7 +2721,7 @@
         "sourceIndex": 171
       },
       "_reviewQueue": {
-        "deferredRuns": 214
+        "deferredRuns": 215
       }
     },
     {
@@ -3154,7 +2760,7 @@
         "sourceIndex": 147
       },
       "_reviewQueue": {
-        "deferredRuns": 218
+        "deferredRuns": 219
       }
     },
     {
@@ -3193,7 +2799,7 @@
         "sourceIndex": 138
       },
       "_reviewQueue": {
-        "deferredRuns": 13
+        "deferredRuns": 14
       }
     },
     {
@@ -3232,7 +2838,7 @@
         "sourceIndex": 208
       },
       "_reviewQueue": {
-        "deferredRuns": 14
+        "deferredRuns": 15
       }
     },
     {
@@ -3271,7 +2877,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 73
+        "deferredRuns": 74
       }
     },
     {
@@ -3310,7 +2916,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 73
+        "deferredRuns": 74
       }
     },
     {
@@ -3350,7 +2956,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -3389,7 +2995,7 @@
         "sourceIndex": 51
       },
       "_reviewQueue": {
-        "deferredRuns": 142
+        "deferredRuns": 143
       }
     },
     {
@@ -3428,7 +3034,7 @@
         "sourceIndex": 80
       },
       "_reviewQueue": {
-        "deferredRuns": 142
+        "deferredRuns": 143
       }
     },
     {
@@ -3467,7 +3073,7 @@
         "sourceIndex": 104
       },
       "_reviewQueue": {
-        "deferredRuns": 152
+        "deferredRuns": 153
       }
     },
     {
@@ -3507,7 +3113,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 165
+        "deferredRuns": 166
       }
     },
     {
@@ -3546,7 +3152,7 @@
         "sourceIndex": 72
       },
       "_reviewQueue": {
-        "deferredRuns": 172
+        "deferredRuns": 173
       }
     },
     {
@@ -3585,7 +3191,7 @@
         "sourceIndex": 192
       },
       "_reviewQueue": {
-        "deferredRuns": 174
+        "deferredRuns": 175
       }
     },
     {
@@ -3624,7 +3230,7 @@
         "sourceIndex": 75
       },
       "_reviewQueue": {
-        "deferredRuns": 176
+        "deferredRuns": 177
       }
     },
     {
@@ -3663,7 +3269,7 @@
         "sourceIndex": 115
       },
       "_reviewQueue": {
-        "deferredRuns": 180
+        "deferredRuns": 181
       }
     },
     {
@@ -3702,7 +3308,7 @@
         "sourceIndex": 118
       },
       "_reviewQueue": {
-        "deferredRuns": 180
+        "deferredRuns": 181
       }
     },
     {
@@ -3741,7 +3347,7 @@
         "sourceIndex": 113
       },
       "_reviewQueue": {
-        "deferredRuns": 180
+        "deferredRuns": 181
       }
     },
     {
@@ -3782,7 +3388,7 @@
         "sourceIndex": 54
       },
       "_reviewQueue": {
-        "deferredRuns": 185
+        "deferredRuns": 186
       }
     },
     {
@@ -3821,7 +3427,7 @@
         "sourceIndex": 75
       },
       "_reviewQueue": {
-        "deferredRuns": 196
+        "deferredRuns": 197
       }
     },
     {
@@ -3861,7 +3467,7 @@
         "sourceIndex": 59
       },
       "_reviewQueue": {
-        "deferredRuns": 204
+        "deferredRuns": 205
       }
     },
     {
@@ -3901,7 +3507,7 @@
         "sourceIndex": 55
       },
       "_reviewQueue": {
-        "deferredRuns": 206
+        "deferredRuns": 207
       }
     },
     {
@@ -3940,7 +3546,7 @@
         "sourceIndex": 104
       },
       "_reviewQueue": {
-        "deferredRuns": 208
+        "deferredRuns": 209
       }
     },
     {
@@ -3979,7 +3585,7 @@
         "sourceIndex": 95
       },
       "_reviewQueue": {
-        "deferredRuns": 208
+        "deferredRuns": 209
       }
     },
     {
@@ -4018,7 +3624,7 @@
         "sourceIndex": 94
       },
       "_reviewQueue": {
-        "deferredRuns": 208
+        "deferredRuns": 209
       }
     },
     {
@@ -4057,7 +3663,7 @@
         "sourceIndex": 150
       },
       "_reviewQueue": {
-        "deferredRuns": 216
+        "deferredRuns": 217
       }
     },
     {
@@ -4096,7 +3702,7 @@
         "sourceIndex": 143
       },
       "_reviewQueue": {
-        "deferredRuns": 216
+        "deferredRuns": 217
       }
     },
     {
@@ -4135,7 +3741,7 @@
         "sourceIndex": 88
       },
       "_reviewQueue": {
-        "deferredRuns": 218
+        "deferredRuns": 219
       }
     },
     {
@@ -4174,7 +3780,7 @@
         "sourceIndex": 121
       },
       "_reviewQueue": {
-        "deferredRuns": 218
+        "deferredRuns": 219
       }
     },
     {
@@ -4213,7 +3819,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 88
+        "deferredRuns": 89
       }
     },
     {
@@ -4252,7 +3858,7 @@
         "sourceIndex": 39
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -4291,7 +3897,7 @@
         "sourceIndex": 45
       },
       "_reviewQueue": {
-        "deferredRuns": 150
+        "deferredRuns": 151
       }
     },
     {
@@ -4330,7 +3936,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 171
+        "deferredRuns": 172
       }
     },
     {
@@ -4369,7 +3975,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 187
+        "deferredRuns": 188
       }
     },
     {
@@ -4408,7 +4014,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 212
+        "deferredRuns": 213
       }
     },
     {
@@ -4447,7 +4053,7 @@
         "sourceIndex": 38
       },
       "_reviewQueue": {
-        "deferredRuns": 212
+        "deferredRuns": 213
       }
     },
     {
@@ -4486,7 +4092,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 188
+        "deferredRuns": 189
       }
     },
     {
@@ -4525,7 +4131,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 168
+        "deferredRuns": 169
       }
     },
     {
@@ -4564,7 +4170,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -4603,7 +4209,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 155
+        "deferredRuns": 156
       }
     },
     {
@@ -4642,7 +4248,7 @@
         "sourceIndex": 46
       },
       "_reviewQueue": {
-        "deferredRuns": 166
+        "deferredRuns": 167
       }
     },
     {
@@ -4681,7 +4287,7 @@
         "sourceIndex": 38
       },
       "_reviewQueue": {
-        "deferredRuns": 178
+        "deferredRuns": 179
       }
     },
     {
@@ -4720,7 +4326,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 202
+        "deferredRuns": 203
       }
     },
     {
@@ -4760,7 +4366,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 210
+        "deferredRuns": 211
       }
     },
     {
@@ -4799,7 +4405,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 212
+        "deferredRuns": 213
       }
     },
     {
@@ -4838,7 +4444,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 216
+        "deferredRuns": 217
       }
     },
     {
@@ -4877,7 +4483,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 221
+        "deferredRuns": 222
       }
     },
     {
@@ -4916,7 +4522,7 @@
         "sourceIndex": 39
       },
       "_reviewQueue": {
-        "deferredRuns": 150
+        "deferredRuns": 151
       }
     },
     {
@@ -4956,7 +4562,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 154
+        "deferredRuns": 155
       }
     },
     {
@@ -4996,7 +4602,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 154
+        "deferredRuns": 155
       }
     },
     {
@@ -5035,7 +4641,7 @@
         "sourceIndex": 138
       },
       "_reviewQueue": {
-        "deferredRuns": 215
+        "deferredRuns": 216
       }
     },
     {
@@ -5074,7 +4680,7 @@
         "sourceIndex": 23
       },
       "_reviewQueue": {
-        "deferredRuns": 184
+        "deferredRuns": 185
       }
     },
     {
@@ -5113,7 +4719,7 @@
         "sourceIndex": 51
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -5152,7 +4758,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 143
+        "deferredRuns": 144
       }
     },
     {
@@ -5191,7 +4797,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 132
+        "deferredRuns": 133
       }
     },
     {
@@ -5230,7 +4836,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 190
+        "deferredRuns": 191
       }
     },
     {
@@ -5269,7 +4875,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 195
+        "deferredRuns": 196
       }
     },
     {
@@ -5308,7 +4914,7 @@
         "sourceIndex": 238
       },
       "_reviewQueue": {
-        "deferredRuns": 196
+        "deferredRuns": 197
       }
     },
     {
@@ -5347,7 +4953,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 200
+        "deferredRuns": 201
       }
     },
     {
@@ -5386,7 +4992,7 @@
         "sourceIndex": 19
       },
       "_reviewQueue": {
-        "deferredRuns": 204
+        "deferredRuns": 205
       }
     },
     {
@@ -5425,7 +5031,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 200
+        "deferredRuns": 201
       }
     },
     {
@@ -5464,7 +5070,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 142
+        "deferredRuns": 143
       }
     },
     {
@@ -5503,7 +5109,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 142
+        "deferredRuns": 143
       }
     },
     {
@@ -5542,7 +5148,7 @@
         "sourceIndex": 49
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -5581,7 +5187,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 183
+        "deferredRuns": 184
       }
     },
     {
@@ -5620,7 +5226,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 209
+        "deferredRuns": 210
       }
     },
     {
@@ -5659,7 +5265,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 98
+        "deferredRuns": 99
       }
     },
     {
@@ -5698,7 +5304,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 136
+        "deferredRuns": 137
       }
     },
     {
@@ -5737,7 +5343,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 42
+        "deferredRuns": 43
       }
     },
     {
@@ -5776,7 +5382,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 140
+        "deferredRuns": 141
       }
     },
     {
@@ -5815,7 +5421,7 @@
         "sourceIndex": 24
       },
       "_reviewQueue": {
-        "deferredRuns": 192
+        "deferredRuns": 193
       }
     },
     {
@@ -5854,7 +5460,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 216
+        "deferredRuns": 217
       }
     },
     {
@@ -5893,7 +5499,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 171
+        "deferredRuns": 172
       }
     },
     {
@@ -5932,7 +5538,7 @@
         "sourceIndex": 45
       },
       "_reviewQueue": {
-        "deferredRuns": 178
+        "deferredRuns": 179
       }
     },
     {
@@ -5971,7 +5577,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 198
+        "deferredRuns": 199
       }
     },
     {
@@ -6010,7 +5616,7 @@
         "sourceIndex": 81
       },
       "_reviewQueue": {
-        "deferredRuns": 210
+        "deferredRuns": 211
       }
     },
     {
@@ -6051,7 +5657,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 156
+        "deferredRuns": 157
       }
     },
     {
@@ -6090,7 +5696,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 35
+        "deferredRuns": 36
       }
     },
     {
@@ -6129,7 +5735,7 @@
         "sourceIndex": 34
       },
       "_reviewQueue": {
-        "deferredRuns": 136
+        "deferredRuns": 137
       }
     },
     {
@@ -6168,7 +5774,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 135
+        "deferredRuns": 136
       }
     },
     {
@@ -6207,7 +5813,7 @@
         "sourceIndex": 37
       },
       "_reviewQueue": {
-        "deferredRuns": 150
+        "deferredRuns": 151
       }
     },
     {
@@ -6246,7 +5852,7 @@
         "sourceIndex": 54
       },
       "_reviewQueue": {
-        "deferredRuns": 162
+        "deferredRuns": 163
       }
     },
     {
@@ -6285,7 +5891,7 @@
         "sourceIndex": 40
       },
       "_reviewQueue": {
-        "deferredRuns": 172
+        "deferredRuns": 173
       }
     },
     {
@@ -6324,7 +5930,7 @@
         "sourceIndex": 174
       },
       "_reviewQueue": {
-        "deferredRuns": 215
+        "deferredRuns": 216
       }
     },
     {
@@ -6364,7 +5970,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 217
+        "deferredRuns": 218
       }
     },
     {
@@ -6403,7 +6009,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 218
+        "deferredRuns": 219
       }
     },
     {
@@ -6442,7 +6048,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 103
+        "deferredRuns": 104
       }
     },
     {
@@ -6481,7 +6087,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 144
+        "deferredRuns": 145
       }
     },
     {
@@ -6520,7 +6126,7 @@
         "sourceIndex": 17
       },
       "_reviewQueue": {
-        "deferredRuns": 161
+        "deferredRuns": 162
       }
     },
     {
@@ -6559,7 +6165,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 170
+        "deferredRuns": 171
       }
     },
     {
@@ -6599,7 +6205,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 183
+        "deferredRuns": 184
       }
     },
     {
@@ -6638,7 +6244,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 144
+        "deferredRuns": 145
       }
     },
     {
@@ -6677,7 +6283,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 176
+        "deferredRuns": 177
       }
     },
     {
@@ -6716,7 +6322,7 @@
         "sourceIndex": 48
       },
       "_reviewQueue": {
-        "deferredRuns": 206
+        "deferredRuns": 207
       }
     },
     {
@@ -6755,7 +6361,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -6794,7 +6400,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 160
+        "deferredRuns": 161
       }
     },
     {
@@ -6833,7 +6439,7 @@
         "sourceIndex": 23
       },
       "_reviewQueue": {
-        "deferredRuns": 206
+        "deferredRuns": 207
       }
     },
     {
@@ -6872,7 +6478,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 188
+        "deferredRuns": 189
       }
     },
     {
@@ -6911,7 +6517,7 @@
         "sourceIndex": 4
       },
       "_reviewQueue": {
-        "deferredRuns": 208
+        "deferredRuns": 209
       }
     },
     {
@@ -6950,7 +6556,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 128
+        "deferredRuns": 129
       }
     },
     {
@@ -6989,7 +6595,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 179
+        "deferredRuns": 180
       }
     },
     {
@@ -7028,7 +6634,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 22
+        "deferredRuns": 23
       }
     },
     {
@@ -7067,7 +6673,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 35
+        "deferredRuns": 36
       }
     },
     {
@@ -7106,7 +6712,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 38
+        "deferredRuns": 39
       }
     },
     {
@@ -7145,7 +6751,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 83
+        "deferredRuns": 84
       }
     },
     {
@@ -7184,7 +6790,7 @@
         "sourceIndex": 37
       },
       "_reviewQueue": {
-        "deferredRuns": 132
+        "deferredRuns": 133
       }
     },
     {
@@ -7223,7 +6829,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 137
+        "deferredRuns": 138
       }
     },
     {
@@ -7262,7 +6868,7 @@
         "sourceIndex": 37
       },
       "_reviewQueue": {
-        "deferredRuns": 140
+        "deferredRuns": 141
       }
     },
     {
@@ -7303,7 +6909,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 140
+        "deferredRuns": 141
       }
     },
     {
@@ -7342,7 +6948,7 @@
         "sourceIndex": 13
       },
       "_reviewQueue": {
-        "deferredRuns": 140
+        "deferredRuns": 141
       }
     },
     {
@@ -7381,7 +6987,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 141
+        "deferredRuns": 142
       }
     },
     {
@@ -7420,7 +7026,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 144
+        "deferredRuns": 145
       }
     },
     {
@@ -7460,7 +7066,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 144
+        "deferredRuns": 145
       }
     },
     {
@@ -7499,7 +7105,7 @@
         "sourceIndex": 22
       },
       "_reviewQueue": {
-        "deferredRuns": 144
+        "deferredRuns": 145
       }
     },
     {
@@ -7538,7 +7144,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 147
+        "deferredRuns": 148
       }
     },
     {
@@ -7577,7 +7183,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 148
+        "deferredRuns": 149
       }
     },
     {
@@ -7616,7 +7222,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 148
+        "deferredRuns": 149
       }
     },
     {
@@ -7655,7 +7261,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 149
+        "deferredRuns": 150
       }
     },
     {
@@ -7694,7 +7300,7 @@
         "sourceIndex": 48
       },
       "_reviewQueue": {
-        "deferredRuns": 150
+        "deferredRuns": 151
       }
     },
     {
@@ -7733,7 +7339,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 150
+        "deferredRuns": 151
       }
     },
     {
@@ -7772,7 +7378,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 152
+        "deferredRuns": 153
       }
     },
     {
@@ -7811,7 +7417,7 @@
         "sourceIndex": 37
       },
       "_reviewQueue": {
-        "deferredRuns": 154
+        "deferredRuns": 155
       }
     },
     {
@@ -7850,7 +7456,7 @@
         "sourceIndex": 50
       },
       "_reviewQueue": {
-        "deferredRuns": 154
+        "deferredRuns": 155
       }
     },
     {
@@ -7889,7 +7495,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 159
+        "deferredRuns": 160
       }
     },
     {
@@ -7928,7 +7534,7 @@
         "sourceIndex": 24
       },
       "_reviewQueue": {
-        "deferredRuns": 160
+        "deferredRuns": 161
       }
     },
     {
@@ -7967,7 +7573,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 160
+        "deferredRuns": 161
       }
     },
     {
@@ -8006,7 +7612,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 160
+        "deferredRuns": 161
       }
     },
     {
@@ -8045,7 +7651,7 @@
         "sourceIndex": 16
       },
       "_reviewQueue": {
-        "deferredRuns": 162
+        "deferredRuns": 163
       }
     },
     {
@@ -8084,7 +7690,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 162
+        "deferredRuns": 163
       }
     },
     {
@@ -8123,7 +7729,7 @@
         "sourceIndex": 74
       },
       "_reviewQueue": {
-        "deferredRuns": 162
+        "deferredRuns": 163
       }
     },
     {
@@ -8162,7 +7768,7 @@
         "sourceIndex": 44
       },
       "_reviewQueue": {
-        "deferredRuns": 164
+        "deferredRuns": 165
       }
     },
     {
@@ -8201,7 +7807,7 @@
         "sourceIndex": 58
       },
       "_reviewQueue": {
-        "deferredRuns": 164
+        "deferredRuns": 165
       }
     },
     {
@@ -8240,7 +7846,7 @@
         "sourceIndex": 19
       },
       "_reviewQueue": {
-        "deferredRuns": 164
+        "deferredRuns": 165
       }
     },
     {
@@ -8279,7 +7885,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 167
+        "deferredRuns": 168
       }
     },
     {
@@ -8318,7 +7924,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 167
+        "deferredRuns": 168
       }
     },
     {
@@ -8357,7 +7963,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 170
+        "deferredRuns": 171
       }
     },
     {
@@ -8396,7 +8002,7 @@
         "sourceIndex": 27
       },
       "_reviewQueue": {
-        "deferredRuns": 170
+        "deferredRuns": 171
       }
     },
     {
@@ -8435,7 +8041,7 @@
         "sourceIndex": 20
       },
       "_reviewQueue": {
-        "deferredRuns": 170
+        "deferredRuns": 171
       }
     },
     {
@@ -8474,7 +8080,7 @@
         "sourceIndex": 41
       },
       "_reviewQueue": {
-        "deferredRuns": 172
+        "deferredRuns": 173
       }
     },
     {
@@ -8513,7 +8119,7 @@
         "sourceIndex": 11
       },
       "_reviewQueue": {
-        "deferredRuns": 173
+        "deferredRuns": 174
       }
     },
     {
@@ -8552,7 +8158,7 @@
         "sourceIndex": 32
       },
       "_reviewQueue": {
-        "deferredRuns": 178
+        "deferredRuns": 179
       }
     },
     {
@@ -8591,7 +8197,7 @@
         "sourceIndex": 11
       },
       "_reviewQueue": {
-        "deferredRuns": 179
+        "deferredRuns": 180
       }
     },
     {
@@ -8630,7 +8236,7 @@
         "sourceIndex": 46
       },
       "_reviewQueue": {
-        "deferredRuns": 180
+        "deferredRuns": 181
       }
     },
     {
@@ -8669,7 +8275,7 @@
         "sourceIndex": 61
       },
       "_reviewQueue": {
-        "deferredRuns": 182
+        "deferredRuns": 183
       }
     },
     {
@@ -8708,7 +8314,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 182
+        "deferredRuns": 183
       }
     },
     {
@@ -8747,7 +8353,7 @@
         "sourceIndex": 39
       },
       "_reviewQueue": {
-        "deferredRuns": 182
+        "deferredRuns": 183
       }
     },
     {
@@ -8786,7 +8392,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 186
+        "deferredRuns": 187
       }
     },
     {
@@ -8825,7 +8431,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 186
+        "deferredRuns": 187
       }
     },
     {
@@ -8864,7 +8470,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 192
+        "deferredRuns": 193
       }
     },
     {
@@ -8903,7 +8509,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 192
+        "deferredRuns": 193
       }
     },
     {
@@ -8942,7 +8548,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 192
+        "deferredRuns": 193
       }
     },
     {
@@ -8981,7 +8587,7 @@
         "sourceIndex": 43
       },
       "_reviewQueue": {
-        "deferredRuns": 194
+        "deferredRuns": 195
       }
     },
     {
@@ -9020,7 +8626,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 200
+        "deferredRuns": 201
       }
     },
     {
@@ -9059,7 +8665,7 @@
         "sourceIndex": 33
       },
       "_reviewQueue": {
-        "deferredRuns": 200
+        "deferredRuns": 201
       }
     },
     {
@@ -9099,7 +8705,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 204
+        "deferredRuns": 205
       }
     },
     {
@@ -9138,7 +8744,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 207
+        "deferredRuns": 208
       }
     },
     {
@@ -9177,7 +8783,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 211
+        "deferredRuns": 212
       }
     },
     {
@@ -9216,7 +8822,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 212
+        "deferredRuns": 213
       }
     },
     {
@@ -9255,7 +8861,7 @@
         "sourceIndex": 62
       },
       "_reviewQueue": {
-        "deferredRuns": 214
+        "deferredRuns": 215
       }
     },
     {
@@ -9294,7 +8900,7 @@
         "sourceIndex": 43
       },
       "_reviewQueue": {
-        "deferredRuns": 214
+        "deferredRuns": 215
       }
     },
     {
@@ -9333,7 +8939,7 @@
         "sourceIndex": 64
       },
       "_reviewQueue": {
-        "deferredRuns": 214
+        "deferredRuns": 215
       }
     },
     {
@@ -9372,7 +8978,7 @@
         "sourceIndex": 30
       },
       "_reviewQueue": {
-        "deferredRuns": 216
+        "deferredRuns": 217
       }
     },
     {
@@ -9411,7 +9017,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 218
+        "deferredRuns": 219
       }
     },
     {
@@ -9450,7 +9056,7 @@
         "sourceIndex": 42
       },
       "_reviewQueue": {
-        "deferredRuns": 220
+        "deferredRuns": 221
       }
     },
     {
@@ -9489,7 +9095,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 9
+        "deferredRuns": 10
       }
     },
     {
@@ -9531,7 +9137,7 @@
         "sourceIndex": 7
       },
       "_reviewQueue": {
-        "deferredRuns": 18
+        "deferredRuns": 19
       }
     },
     {
@@ -9573,7 +9179,7 @@
         "sourceIndex": 188
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -9615,7 +9221,7 @@
         "sourceIndex": 191
       },
       "_reviewQueue": {
-        "deferredRuns": 150
+        "deferredRuns": 151
       }
     },
     {
@@ -9657,7 +9263,7 @@
         "sourceIndex": 143
       },
       "_reviewQueue": {
-        "deferredRuns": 154
+        "deferredRuns": 155
       }
     },
     {
@@ -9699,7 +9305,7 @@
         "sourceIndex": 104
       },
       "_reviewQueue": {
-        "deferredRuns": 174
+        "deferredRuns": 175
       }
     },
     {
@@ -9741,7 +9347,7 @@
         "sourceIndex": 186
       },
       "_reviewQueue": {
-        "deferredRuns": 178
+        "deferredRuns": 179
       }
     },
     {
@@ -9783,7 +9389,7 @@
         "sourceIndex": 86
       },
       "_reviewQueue": {
-        "deferredRuns": 198
+        "deferredRuns": 199
       }
     },
     {
@@ -9825,7 +9431,7 @@
         "sourceIndex": 88
       },
       "_reviewQueue": {
-        "deferredRuns": 198
+        "deferredRuns": 199
       }
     },
     {
@@ -9867,7 +9473,7 @@
         "sourceIndex": 195
       },
       "_reviewQueue": {
-        "deferredRuns": 216
+        "deferredRuns": 217
       }
     },
     {
@@ -9907,7 +9513,7 @@
         "sourceIndex": 154
       },
       "_reviewQueue": {
-        "deferredRuns": 310
+        "deferredRuns": 311
       }
     },
     {
@@ -9949,7 +9555,7 @@
         "sourceIndex": 176
       },
       "_reviewQueue": {
-        "deferredRuns": 210
+        "deferredRuns": 211
       }
     },
     {
@@ -9991,7 +9597,7 @@
         "sourceIndex": 224
       },
       "_reviewQueue": {
-        "deferredRuns": 138
+        "deferredRuns": 139
       }
     },
     {
@@ -10033,7 +9639,7 @@
         "sourceIndex": 209
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -10075,7 +9681,7 @@
         "sourceIndex": 190
       },
       "_reviewQueue": {
-        "deferredRuns": 150
+        "deferredRuns": 151
       }
     },
     {
@@ -10117,7 +9723,7 @@
         "sourceIndex": 66
       },
       "_reviewQueue": {
-        "deferredRuns": 174
+        "deferredRuns": 175
       }
     },
     {
@@ -10159,7 +9765,7 @@
         "sourceIndex": 182
       },
       "_reviewQueue": {
-        "deferredRuns": 182
+        "deferredRuns": 183
       }
     },
     {
@@ -10201,7 +9807,7 @@
         "sourceIndex": 163
       },
       "_reviewQueue": {
-        "deferredRuns": 194
+        "deferredRuns": 195
       }
     },
     {
@@ -10243,7 +9849,7 @@
         "sourceIndex": 84
       },
       "_reviewQueue": {
-        "deferredRuns": 198
+        "deferredRuns": 199
       }
     },
     {
@@ -10285,7 +9891,7 @@
         "sourceIndex": 181
       },
       "_reviewQueue": {
-        "deferredRuns": 210
+        "deferredRuns": 211
       }
     },
     {
@@ -10327,7 +9933,7 @@
         "sourceIndex": 157
       },
       "_reviewQueue": {
-        "deferredRuns": 166
+        "deferredRuns": 167
       }
     },
     {
@@ -10369,7 +9975,7 @@
         "sourceIndex": 139
       },
       "_reviewQueue": {
-        "deferredRuns": 202
+        "deferredRuns": 203
       }
     },
     {
@@ -10411,7 +10017,7 @@
         "sourceIndex": 292
       },
       "_reviewQueue": {
-        "deferredRuns": 206
+        "deferredRuns": 207
       }
     },
     {
@@ -10453,7 +10059,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 49
+        "deferredRuns": 50
       }
     },
     {
@@ -10495,7 +10101,7 @@
         "sourceIndex": 112
       },
       "_reviewQueue": {
-        "deferredRuns": 142
+        "deferredRuns": 143
       }
     },
     {
@@ -10537,7 +10143,7 @@
         "sourceIndex": 200
       },
       "_reviewQueue": {
-        "deferredRuns": 146
+        "deferredRuns": 147
       }
     },
     {
@@ -10579,7 +10185,7 @@
         "sourceIndex": 193
       },
       "_reviewQueue": {
-        "deferredRuns": 150
+        "deferredRuns": 151
       }
     },
     {
@@ -10621,7 +10227,7 @@
         "sourceIndex": 95
       },
       "_reviewQueue": {
-        "deferredRuns": 174
+        "deferredRuns": 175
       }
     },
     {
@@ -10663,7 +10269,7 @@
         "sourceIndex": 67
       },
       "_reviewQueue": {
-        "deferredRuns": 175
+        "deferredRuns": 176
       }
     },
     {
@@ -10705,7 +10311,7 @@
         "sourceIndex": 88
       },
       "_reviewQueue": {
-        "deferredRuns": 202
+        "deferredRuns": 203
       }
     },
     {
@@ -10747,7 +10353,7 @@
         "sourceIndex": 90
       },
       "_reviewQueue": {
-        "deferredRuns": 202
+        "deferredRuns": 203
       }
     },
     {
@@ -10789,7 +10395,7 @@
         "sourceIndex": 149
       },
       "_reviewQueue": {
-        "deferredRuns": 182
+        "deferredRuns": 183
       }
     },
     {
@@ -10831,7 +10437,7 @@
         "sourceIndex": 45
       },
       "_reviewQueue": {
-        "deferredRuns": 126
+        "deferredRuns": 127
       }
     },
     {
@@ -10873,7 +10479,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 50
+        "deferredRuns": 51
       }
     },
     {
@@ -10915,7 +10521,7 @@
         "sourceIndex": 84
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -10957,7 +10563,7 @@
         "sourceIndex": 1
       },
       "_reviewQueue": {
-        "deferredRuns": 13
+        "deferredRuns": 14
       }
     },
     {
@@ -11000,7 +10606,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 22
+        "deferredRuns": 23
       }
     },
     {
@@ -11042,7 +10648,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 84
+        "deferredRuns": 85
       }
     },
     {
@@ -11085,7 +10691,7 @@
         "sourceIndex": 2
       },
       "_reviewQueue": {
-        "deferredRuns": 13
+        "deferredRuns": 14
       }
     },
     {
@@ -11127,7 +10733,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 15
+        "deferredRuns": 16
       }
     },
     {
@@ -11169,7 +10775,7 @@
         "sourceIndex": 57
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -11211,7 +10817,7 @@
         "sourceIndex": 22
       },
       "_reviewQueue": {
-        "deferredRuns": 117
+        "deferredRuns": 118
       }
     },
     {
@@ -11253,7 +10859,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -11295,7 +10901,7 @@
         "sourceIndex": 14
       },
       "_reviewQueue": {
-        "deferredRuns": 16
+        "deferredRuns": 17
       }
     },
     {
@@ -11337,7 +10943,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 122
+        "deferredRuns": 123
       }
     },
     {
@@ -11379,7 +10985,7 @@
         "sourceIndex": 20
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -11421,7 +11027,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 53
+        "deferredRuns": 54
       }
     },
     {
@@ -11463,7 +11069,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 89
+        "deferredRuns": 90
       }
     },
     {
@@ -11505,7 +11111,7 @@
         "sourceIndex": 52
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -11545,7 +11151,7 @@
         "sourceIndex": 49
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -11585,7 +11191,7 @@
         "sourceIndex": 23
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -11625,7 +11231,7 @@
         "sourceIndex": 64
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -11665,7 +11271,7 @@
         "sourceIndex": 35
       },
       "_reviewQueue": {
-        "deferredRuns": 126
+        "deferredRuns": 127
       }
     },
     {
@@ -11705,7 +11311,7 @@
         "sourceIndex": 22
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -11745,7 +11351,7 @@
         "sourceIndex": 3
       },
       "_reviewQueue": {
-        "deferredRuns": 13
+        "deferredRuns": 14
       }
     },
     {
@@ -11785,7 +11391,7 @@
         "sourceIndex": 39
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -11825,7 +11431,7 @@
         "sourceIndex": 48
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -11865,7 +11471,7 @@
         "sourceIndex": 82
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -11905,7 +11511,7 @@
         "sourceIndex": 37
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -11945,7 +11551,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 18
+        "deferredRuns": 19
       }
     },
     {
@@ -11987,7 +11593,7 @@
         "sourceIndex": 61
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -12027,7 +11633,7 @@
         "sourceIndex": 10
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -12067,7 +11673,7 @@
         "sourceIndex": 13
       },
       "_reviewQueue": {
-        "deferredRuns": 86
+        "deferredRuns": 87
       }
     },
     {
@@ -12109,7 +11715,7 @@
         "sourceIndex": 8
       },
       "_reviewQueue": {
-        "deferredRuns": 11
+        "deferredRuns": 12
       }
     },
     {
@@ -12151,7 +11757,7 @@
         "sourceIndex": 48
       },
       "_reviewQueue": {
-        "deferredRuns": 42
+        "deferredRuns": 43
       }
     },
     {
@@ -12191,7 +11797,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 57
+        "deferredRuns": 58
       }
     },
     {
@@ -12231,7 +11837,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 125
+        "deferredRuns": 126
       }
     },
     {
@@ -12271,7 +11877,7 @@
         "sourceIndex": 12
       },
       "_reviewQueue": {
-        "deferredRuns": 90
+        "deferredRuns": 91
       }
     },
     {
@@ -12313,7 +11919,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 116
+        "deferredRuns": 117
       }
     },
     {
@@ -12353,7 +11959,7 @@
         "sourceIndex": 28
       },
       "_reviewQueue": {
-        "deferredRuns": 77
+        "deferredRuns": 78
       }
     },
     {
@@ -12393,7 +11999,7 @@
         "sourceIndex": 25
       },
       "_reviewQueue": {
-        "deferredRuns": 9
+        "deferredRuns": 10
       }
     },
     {
@@ -12433,7 +12039,7 @@
         "sourceIndex": 5
       },
       "_reviewQueue": {
-        "deferredRuns": 33
+        "deferredRuns": 34
       }
     },
     {
@@ -12473,7 +12079,7 @@
         "sourceIndex": 75
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -12513,7 +12119,7 @@
         "sourceIndex": 31
       },
       "_reviewQueue": {
-        "deferredRuns": 42
+        "deferredRuns": 43
       }
     },
     {
@@ -12553,7 +12159,7 @@
         "sourceIndex": 32
       },
       "_reviewQueue": {
-        "deferredRuns": 77
+        "deferredRuns": 78
       }
     },
     {
@@ -12593,7 +12199,7 @@
         "sourceIndex": 36
       },
       "_reviewQueue": {
-        "deferredRuns": 77
+        "deferredRuns": 78
       }
     },
     {
@@ -12635,7 +12241,7 @@
         "sourceIndex": 9
       },
       "_reviewQueue": {
-        "deferredRuns": 56
+        "deferredRuns": 57
       }
     },
     {
@@ -12675,7 +12281,7 @@
         "sourceIndex": 17
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -12715,7 +12321,7 @@
         "sourceIndex": 21
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -12755,7 +12361,7 @@
         "sourceIndex": 22
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -12795,7 +12401,7 @@
         "sourceIndex": 15
       },
       "_reviewQueue": {
-        "deferredRuns": 87
+        "deferredRuns": 88
       }
     },
     {
@@ -12838,7 +12444,7 @@
         "sourceIndex": 6
       },
       "_reviewQueue": {
-        "deferredRuns": 15
+        "deferredRuns": 16
       }
     },
     {
@@ -12878,7 +12484,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 58
+        "deferredRuns": 59
       }
     },
     {
@@ -12918,7 +12524,7 @@
         "sourceIndex": 51
       },
       "_reviewQueue": {
-        "deferredRuns": 24
+        "deferredRuns": 25
       }
     },
     {
@@ -12958,7 +12564,7 @@
         "sourceIndex": 18
       },
       "_reviewQueue": {
-        "deferredRuns": 52
+        "deferredRuns": 53
       }
     },
     {
@@ -12999,7 +12605,7 @@
         "sourceIndex": 0
       },
       "_reviewQueue": {
-        "deferredRuns": 44
+        "deferredRuns": 45
       }
     },
     {
@@ -13039,7 +12645,7 @@
         "sourceIndex": 17
       },
       "_reviewQueue": {
-        "deferredRuns": 1
+        "deferredRuns": 2
       }
     },
     {
@@ -13079,9 +12685,48 @@
           "Very low price: verify that this is the full game/lot"
         ],
         "sourceIndex": 6
+      },
+      "_reviewQueue": {
+        "deferredRuns": 1
+      }
+    },
+    {
+      "id": "11154780546",
+      "title": "The Legend of Zelda A Link to the Past + Four Swords – GBA – Complet",
+      "price": "130.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_017dc_4Nef69Kt8eX3EWm1SebKV2c6/310x430/debd2ad9.webp?s=cf65583b33e682416ea4d886375f335ae62935b4",
+      "url": "https://www.vinted.pt/items/11154780546-the-legend-of-zelda-a-link-to-the-past-four-swords-gba-complet",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "Zelda Game Boy"
+      ],
+      "triage": {
+        "category": "zelda-gba",
+        "label": "Zelda GBA",
+        "platform": "GBA",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 122,
+        "confidence": "high",
+        "reasons": [
+          "GBA is explicit in title",
+          "GBA is explicit in title evidence"
+        ],
+        "warnings": [],
+        "sourceIndex": 10
       }
     }
   ],
   "errors": [],
-  "generationId": "e6b1ffb5-5a44-4c4a-b7d4-afee23f869ba"
+  "generationId": "e67487ba-c80d-4e06-8ea3-ba45923950f9"
 }

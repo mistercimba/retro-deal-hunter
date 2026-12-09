@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T19:22:48.192Z
+Generated: 2026-12-09T20:23:00.881Z
 Detail provider: direct-browser
-New candidates received: 129
+New candidates received: 143
 Carried from previous queue: 299
-Review queue considered: 428
-Uncached candidates before retention: 428
+Review queue considered: 442
+Uncached candidates before retention: 442
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 128 (0 stale + 128 over capacity)
+Evicted by queue retention: 142 (0 stale + 142 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Zelda collection GameCube | 45.00 EUR | — | GameCube explicit/inferred in search listing | Zelda collection GameCube - Jeu Nintendo GameCube cube compatible Wii Zelda collection GameCube cd comprenant 4 jeux emblématique de la saga une démo et vidéos inédite Plus information n'hésitez pas … | — | [Open on Vinted](https://www.vinted.pt/items/11136786670-zelda-collection-gamecube) |
+| Zelda NES | The Legend of Zelda NES | 65.00 EUR | — | NES confirmed | The Legend of Zelda NES - Bon état fonctionne parfaitement. Seul defaut un bout de plastique se balade dans la cartouche et on l'entend quand on la manipule. | — | [Open on Vinted](https://www.vinted.pt/items/11030795064-the-legend-of-zelda-nes) |
 
 ## Deferred
 
@@ -35,7 +35,6 @@ Terminal detail failures evicted: 0
 - The légende of Zelda classic séries Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -51,6 +50,7 @@ Terminal detail failures evicted: 0
 - Zelda 2 the avventure of Link gioco nintedo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -61,7 +61,6 @@ Terminal detail failures evicted: 0
 - Zelda 2 the adventure of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto Zelda 2 nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Game Cube violette - 2 manettes - 6 jeux dont Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,4 @@ Terminal detail failures evicted: 0
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Cube Nero Argentato Console testato Controller originale — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda the minish cap GBA/GBC eur — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda A Link to the Past + Four Swords – GBA – Complet — remains in bounded persistent queue; detail budget exhausted for this run
