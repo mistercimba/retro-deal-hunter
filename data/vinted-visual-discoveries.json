@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T09:24:34.349Z",
-    "sourceReviewGeneratedAt": "2026-12-09T09:22:53.629Z",
-    "sourceCandidatesGeneratedAt": "2026-12-09T09:21:32.894Z",
+    "generatedAt": "2026-12-09T10:24:50.150Z",
+    "sourceReviewGeneratedAt": "2026-12-09T10:23:20.781Z",
+    "sourceCandidatesGeneratedAt": "2026-12-09T10:21:36.685Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 58,
-    "visualInputCount": 58,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 98,
+    "visualInputCount": 99,
     "enabled": true,
-    "eligibleCount": 58,
+    "eligibleCount": 99,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
+      "zelda-nes": 3,
       "zelda-other": 3,
-      "gamecube": 11,
-      "ps1-ps2": 43,
-      "bundle": 0,
-      "other": 1
+      "gamecube": 28,
+      "ps1-ps2": 60,
+      "bundle": 2,
+      "other": 3
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
+      "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 4,
-      "bundle": 0,
+      "gamecube": 2,
+      "ps1-ps2": 1,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
-      "zelda-nes": 0,
+      "zelda-nes": 2,
       "zelda-other": 2,
-      "gamecube": 10,
-      "ps1-ps2": 39,
-      "bundle": 0,
-      "other": 1
+      "gamecube": 26,
+      "ps1-ps2": 59,
+      "bundle": 1,
+      "other": 3
     },
-    "completedCount": 0,
+    "completedCount": 2,
     "failedCount": 0,
-    "deferredCount": 6,
+    "deferredCount": 4,
     "notConfiguredCount": 0,
-    "deferredByBudget": 52,
+    "deferredByBudget": 93,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,28 +55,339 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.7-flash",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 0,
-      "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "activeModel": "gemini-3.5-flash-lite",
+      "primaryApiRequests": 3,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 4,
+      "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": false,
-      "fallbackActivations": 0,
-      "primaryCircuitBreakerOpen": false,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 4
+      "listingTimeouts": 2
     },
-    "itemCount": 0,
-    "promotedVisualOnlyReviewCount": 0
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
-  "items": []
+  "items": [
+    {
+      "source": "vinted",
+      "listingId": "11147711670",
+      "title": "Lot de jeux Playstation 2 ps2 goldeneye nba dragonball ratchet et clank",
+      "price": "18.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11147711670-lot-de-jeux-playstation-2-ps2-goldeneye-nba-dragonball-ratchet-et-clank",
+      "components": [
+        {
+          "label": "Dragon Ball Z: Budokai Tenkaichi 2",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "GoldenEye: Rogue Agent",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Jak X: Combat Racing",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "NBA Live 07",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Ratchet & Clank",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Dragon Ball Z: Budokai Tenkaichi 2",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "GoldenEye: Rogue Agent",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Jak X: Combat Racing",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "NBA Live 07",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Ratchet & Clank",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 18,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3.6,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2778
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 18,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "853dcc24805a02fbd19a9b44263592ec20653d028805464cf8777caebf5994fb"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11147808009",
+      "title": "🎮 Lot Nintendo GameCube noire – Console + manette + accessoires – prête à jouer",
+      "price": "90.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11147808009-lot-nintendo-gamecube-noire-console-manette-accessoires-prete-a-jouer",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Power Supply and AV Cable",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Power Supply and AV Cable",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 90,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 30,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 90,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "c44d5fe332b1696b2c2fc1730992a5e2fb3389a5e6904ef650e73c0ff4507f0e"
+    }
+  ]
 }

@@ -1,36 +1,38 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T09:22:53.629Z
+Generated: 2026-12-09T10:23:20.781Z
 Detail provider: direct-browser
-New candidates received: 82
+New candidates received: 122
 Carried from previous queue: 299
-Review queue considered: 381
-Uncached candidates before retention: 379
+Review queue considered: 421
+Uncached candidates before retention: 421
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 79 (0 stale + 79 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 121 (0 stale + 121 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | The Legend of Zelda Nintendo NES PAL cartouche dorée | 60.00 EUR | — | NES confirmed | The Legend of Zelda Nintendo NES PAL cartouche dorée - Cartouche dorée The Legend of Zelda pour Nintendo NES, version PAL européenne. Cartouche seule, sans boîte ni notice. Voir photos pour l'état. E… | — | [Open on Vinted](https://www.vinted.pt/items/10453216141-the-legend-of-zelda-nintendo-nes-pal-cartouche-doree) |
 
 ## Deferred
 
+- Nintendo NES rétro – 2 manettes + 4 jeux dont Zelda II – Fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Switch The Legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES gold cartridge — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Nintendo NES PAL cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo nes fr Classic séries — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - game boy color + 4 jeux mario, zelda, harry potter — remains in bounded persistent queue; detail budget exhausted for this run
@@ -237,6 +239,7 @@ No queued candidates have item details available yet.
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend Of Zelda Nes Fah — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de 3 plaques métalliques internes de dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 notices de sécurité Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -306,6 +309,7 @@ No queued candidates have item details available yet.
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,14 +325,3 @@ No queued candidates have item details available yet.
 - Lot jeux GameCube – Smash Bros Melee, SoulCalibur II, DBZ Budokai 2, Sega Soccer Slam, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack Nintendo GameCube Violette Manette & Cables officiels DBZ Budokai 2 Sonic NFS — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Jeu NES Zelda - Nintendo — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- lot 3 manette ps2 considérée pour hs — Obvious non-game/accessory/packaging listing
-- Support d'affichage pour Nintendo Gamecube — Obvious non-game/accessory/packaging listing
