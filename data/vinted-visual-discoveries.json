@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T20:23:58.018Z",
-    "sourceReviewGeneratedAt": "2026-12-09T20:23:00.881Z",
-    "sourceCandidatesGeneratedAt": "2026-12-09T20:21:31.456Z",
+    "generatedAt": "2026-12-09T21:23:20.150Z",
+    "sourceReviewGeneratedAt": "2026-12-09T21:22:41.103Z",
+    "sourceCandidatesGeneratedAt": "2026-12-09T21:21:26.822Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 79,
-    "visualInputCount": 80,
+    "freshCandidateInputCount": 104,
+    "visualInputCount": 105,
     "enabled": true,
-    "eligibleCount": 80,
+    "eligibleCount": 105,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 72,
-      "bundle": 2,
-      "other": 3
+      "zelda-other": 2,
+      "gamecube": 3,
+      "ps1-ps2": 85,
+      "bundle": 10,
+      "other": 4
     },
     "selectedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 2,
+      "gamecube": 2,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 70,
-      "bundle": 1,
-      "other": 3
+      "zelda-other": 1,
+      "gamecube": 1,
+      "ps1-ps2": 84,
+      "bundle": 9,
+      "other": 4
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 74,
+    "deferredByBudget": 99,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,41 +75,89 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11030795064",
-      "title": "The Legend of Zelda NES",
-      "price": "65.00",
+      "listingId": "11147799030",
+      "title": "Nintendo NES rétro – 2 manettes + 4 jeux dont Zelda II – Fonctionnelle",
+      "price": "255.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/11030795064-the-legend-of-zelda-nes",
+      "url": "https://www.vinted.pt/items/11147799030-nintendo-nes-retro-2-manettes-4-jeux-dont-zelda-ii-fonctionnelle",
       "components": [
         {
-          "label": "NES Dust Sleeve",
+          "label": "Nintendo NES Controller",
           "type": "accessory",
           "platform": "NES",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
           ]
         },
         {
-          "label": "The Legend of Zelda",
-          "type": "game",
+          "label": "Nintendo NES Console",
+          "type": "console",
           "platform": "NES",
           "edition": null,
-          "region": "FAH",
+          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
             1
+          ]
+        },
+        {
+          "label": "Kung Fu",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 3,
+          "sourceImageIndexes": [
+            3
+          ]
+        },
+        {
+          "label": "Teenage Mutant Hero Turtles",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 3,
+          "sourceImageIndexes": [
+            3
+          ]
+        },
+        {
+          "label": "Wizards & Warriors",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 3,
+          "sourceImageIndexes": [
+            3
+          ]
+        },
+        {
+          "label": "Zelda II: The Adventure of Link",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 3,
+          "sourceImageIndexes": [
+            3
           ]
         }
       ],
@@ -119,21 +167,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "NES Dust Sleeve",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "The Legend of Zelda",
+            "title": "Nintendo NES Controller",
             "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -145,22 +179,92 @@
             "sourceImageIndexes": [
               1
             ]
+          },
+          {
+            "title": "Nintendo NES Console",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Kung Fu",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 3,
+            "sourceImageIndexes": [
+              3
+            ]
+          },
+          {
+            "title": "Teenage Mutant Hero Turtles",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 3,
+            "sourceImageIndexes": [
+              3
+            ]
+          },
+          {
+            "title": "Wizards & Warriors",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 3,
+            "sourceImageIndexes": [
+              3
+            ]
+          },
+          {
+            "title": "Zelda II: The Adventure of Link",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 3,
+            "sourceImageIndexes": [
+              3
+            ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "newline",
+        "format": "bullet",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 65,
+        "effectiveListingPrice": 255,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 32.5,
+          "bundleUnitPrice": 42.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0308
+          "identifiedValueDensity": 0.0235
         },
         "evidence": {
           "positive": {
@@ -169,7 +273,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
+            "listingWideAskingPrice": 255,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -182,19 +286,19 @@
         "label": "NES",
         "source": "visual"
       },
-      "visualInputFingerprint": "08ddfe76ccbb688c1e3b4eb691a0b8124687f11e8b534f310cf29c50bcee3634"
+      "visualInputFingerprint": "c9d4262cf738f01281bf4379508d010748de56c8d5f42bce497d9999364653de"
     },
     {
       "source": "vinted",
-      "listingId": "11154780546",
-      "title": "The Legend of Zelda A Link to the Past + Four Swords – GBA – Complet",
-      "price": "130.00",
+      "listingId": "11155742727",
+      "title": "The Legend of Zelda: The Minish Cap (GBA)",
+      "price": "184.95",
       "currency": "EUR",
       "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11154780546-the-legend-of-zelda-a-link-to-the-past-four-swords-gba-complet",
+      "url": "https://www.vinted.pt/items/11155742727-the-legend-of-zelda-the-minish-cap-gba",
       "components": [
         {
-          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
+          "label": "The Legend of Zelda: The Minish Cap",
           "type": "game",
           "platform": "GBA",
           "edition": null,
@@ -212,7 +316,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
+            "title": "The Legend of Zelda: The Minish Cap",
             "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -237,13 +341,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 130,
+        "effectiveListingPrice": 184.95,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 130,
+          "bundleUnitPrice": 184.95,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0077
+          "identifiedValueDensity": 0.0054
         },
         "evidence": {
           "positive": {
@@ -252,7 +356,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 130,
+            "listingWideAskingPrice": 184.95,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -260,23 +364,59 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "fddbb5dc721a44e4f40041d20b96ad31fb3e63259b8fdd042a9a34248bd9e235"
+      "visualInputFingerprint": "0924e1065caf9e64d10c5907217278cd1a750e99b7b2b417ffd6ca1468b37a1a"
     },
     {
       "source": "vinted",
-      "listingId": "11155402704",
-      "title": "3 Jeux PS2",
-      "price": "2.00",
+      "listingId": "11155855763",
+      "title": "Lote Sony PS2: HDD Network Adapter",
+      "price": "50.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11155402704-3-jeux-ps2",
+      "url": "https://www.vinted.pt/items/11155855763-lote-sony-ps2-hdd-network-adapter",
       "components": [
         {
-          "label": "WWE SmackDown! Here Comes the Pain",
-          "type": "game",
+          "label": "Pelican PlayStation 2 Memory Card",
+          "type": "accessory",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sony PlayStation 2 8MB Memory Card",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sony PlayStation 2 Network Adapter",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Seagate Barracuda Hard Drive",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -286,11 +426,53 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "WWE SmackDown! Here Comes the Pain",
+            "title": "Pelican PlayStation 2 Memory Card",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sony PlayStation 2 8MB Memory Card",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sony PlayStation 2 Network Adapter",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Seagate Barracuda Hard Drive",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -304,55 +486,56 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 4,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 2,
+        "effectiveListingPrice": 50,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2,
+          "bundleUnitPrice": 12.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.5
+          "identifiedValueDensity": 0.08
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2,
+            "listingWideAskingPrice": 50,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4ba18ed9646baf750c798630d8573de007c5d83db83a6d363a06e189afd73d2a"
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "d0f14d1959f3beae554213e3a7fd34bfc6db1b7c39241c9597f41a85694ef649"
     },
     {
       "source": "vinted",
-      "listingId": "11155137488",
-      "title": "Batman: Dark Tomorrow sur Nintendo GameCube",
-      "price": "24.99",
+      "listingId": "11156269680",
+      "title": "Nintendo game cube + 1 jeux",
+      "price": "74.50",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11155137488-batman-dark-tomorrow-sur-nintendo-gamecube",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11156269680-nintendo-game-cube-1-jeux",
       "components": [
         {
-          "label": "Nintendo Game Boy",
-          "type": "console",
-          "platform": "Game Boy",
+          "label": "Nintendo GameCube AV and Power Cables",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -362,11 +545,168 @@
           ]
         },
         {
-          "label": "Batman: Dark Tomorrow",
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Harry Potter and the Chamber of Secrets",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube AV and Power Cables",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Harry Potter and the Chamber of Secrets",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 74.5,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 18.63,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0537
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 74.5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "b968705c222b8a949bf98d3a3011aeea6bb7330b31130be066aaebb83dea6de2"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11155857356",
+      "title": "Pack Console Nintendo GameCube Violette en Boîte + Pikmin 2 + 2 Manettes + Carte Mémoire",
+      "price": "185.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11155857356-pack-console-nintendo-gamecube-violette-en-boite-pikmin-2-2-manettes-carte-memoire",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller Indigo",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console Indigo",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -380,21 +720,21 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo Game Boy",
-            "platform": "Game Boy",
+            "title": "Nintendo GameCube Controller Indigo",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Batman: Dark Tomorrow",
+            "title": "Nintendo GameCube Console Indigo",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -415,22 +755,22 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 24.99,
+        "effectiveListingPrice": 185,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 12.49,
+          "bundleUnitPrice": 92.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.08
+          "identifiedValueDensity": 0.0108
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 24.99,
+            "listingWideAskingPrice": 185,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -438,12 +778,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "860555f7684347c7f523603447fcf111ab593a0547bc1bd5feee3d897c4496d5"
+      "visualInputFingerprint": "af6cd293b8dea94c381270c41ee2557c18900765d2111ea34fc85663a16e332f"
     }
   ]
 }

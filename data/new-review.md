@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T20:23:00.881Z
+Generated: 2026-12-09T21:22:41.103Z
 Detail provider: direct-browser
-New candidates received: 143
+New candidates received: 146
 Carried from previous queue: 299
-Review queue considered: 442
-Uncached candidates before retention: 442
+Review queue considered: 445
+Uncached candidates before retention: 445
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 142 (0 stale + 142 over capacity)
+Evicted by queue retention: 145 (0 stale + 145 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda NES | 65.00 EUR | — | NES confirmed | The Legend of Zelda NES - Bon état fonctionne parfaitement. Seul defaut un bout de plastique se balade dans la cartouche et on l'entend quand on la manipule. | — | [Open on Vinted](https://www.vinted.pt/items/11030795064-the-legend-of-zelda-nes) |
+| Zelda NES | Nintendo NES rétro – 2 manettes + 4 jeux dont Zelda II – Fonctionnelle | 255.00 EUR | — | NES confirmed | Nintendo NES rétro – 2 manettes + 4 jeux dont Zelda II – Fonctionnelle - Console Nintendo NES, la mythique des années 80, fonctionnelle. Une belle idée cadeau de Noël pour un fan de rétrogaming. Vend… | — | [Open on Vinted](https://www.vinted.pt/items/11147799030-nintendo-nes-retro-2-manettes-4-jeux-dont-zelda-ii-fonctionnelle) |
 
 ## Deferred
 
-- Nintendo NES rétro – 2 manettes + 4 jeux dont Zelda II – Fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,6 +321,7 @@ Terminal detail failures evicted: 0
 - Lot jeux GameCube – Smash Bros Melee, SoulCalibur II, DBZ Budokai 2, Sega Soccer Slam, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Cube Nero Argentato Console testato Controller originale — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda the minish cap GBA/GBC eur — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda A Link to the Past + Four Swords – GBA – Complet — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack Console Nintendo GameCube Violette en Boîte + Pikmin 2 + 2 Manettes + Carte Mémoire — remains in bounded persistent queue; detail budget exhausted for this run
