@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T21:23:27.861Z",
-    "sourceGeneratedAt": "2026-12-09T21:23:27.115Z",
+    "generatedAt": "2026-12-09T22:23:32.421Z",
+    "sourceGeneratedAt": "2026-12-09T22:23:31.650Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 112,
+    "evaluatedCount": 118,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "48408000545",
+      "runId": "48419145661",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -185,6 +185,57 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-11-24T07:26:14.344Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11147148377",
+      "url": "https://www.vinted.pt/items/11147148377-zelda-majoras-mask-nintendo-64-jap-edition-bundle-boite-et-notice",
+      "title": "Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice",
+      "platform": "N64",
+      "askPrice": 56,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 325,
+        "cashEur": 192,
+        "voucherEur": 230
+      },
+      "conservativeReferenceEur": 325,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1723,
+      "absoluteSpreadEur": 269,
+      "score": 88,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 17.2% of the conservative reference (269.00 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "vinted:11147148377",
+        "deltas": [
+          "bundle-components-changed"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-09T22:23:31.650Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -526,55 +577,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-07T13:21:37.124Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "10556364592",
-      "url": "https://www.vinted.pt/items/10556364592-lot-jeux-ds-3ds",
-      "title": "Lot Jeux DS 3ds",
-      "platform": "3DS",
-      "askPrice": 10,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 37,
-        "cashEur": 12,
-        "voucherEur": 17
-      },
-      "conservativeReferenceEur": 37,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2703,
-      "absoluteSpreadEur": 27,
-      "score": 77,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 27% of the conservative reference (27.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:10556364592",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-11-02T19:26:25.821Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
