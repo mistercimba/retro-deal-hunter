@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T11:23:10.375Z
+Generated: 2026-12-09T12:23:22.150Z
 Detail provider: direct-browser
-New candidates received: 124
+New candidates received: 192
 Carried from previous queue: 299
-Review queue considered: 423
-Uncached candidates before retention: 423
+Review queue considered: 491
+Uncached candidates before retention: 491
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 123 (0 stale + 123 over capacity)
+Evicted by queue retention: 191 (0 stale + 191 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Legend of Zelda Nintendo nes fr Classic séries | 60.00 EUR | — | NES confirmed | Legend of Zelda Nintendo nes fr Classic séries - Jeu Zelda nes , réduction possible sur les lots Pas d’envoi avec Vinted go | — | [Open on Vinted](https://www.vinted.pt/items/10403200794-legend-of-zelda-nintendo-nes-fr-classic-series) |
+| Zelda GBA | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid | 29.99 EUR | — | GBA confirmed | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid - Cartouche de jeu grand format pensée pour la Game Boy Advance (GBA) — 150 jeux NES classiques sur cartouche GBA. Type : cart… | — | [Open on Vinted](https://www.vinted.pt/items/11140250806-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid) |
 
 ## Deferred
 
 - Nintendo NES rétro – 2 manettes + 4 jeux dont Zelda II – Fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
-- Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Switch The Legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,4 @@ Terminal detail failures evicted: 0
 - Lot jeux GameCube – Smash Bros Melee, SoulCalibur II, DBZ Budokai 2, Sega Soccer Slam, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda minish Cap Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
