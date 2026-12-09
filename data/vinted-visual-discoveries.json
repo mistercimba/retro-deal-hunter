@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T13:23:52.681Z",
-    "sourceReviewGeneratedAt": "2026-12-09T13:23:10.053Z",
-    "sourceCandidatesGeneratedAt": "2026-12-09T13:21:33.898Z",
+    "generatedAt": "2026-12-09T14:24:21.034Z",
+    "sourceReviewGeneratedAt": "2026-12-09T14:23:17.047Z",
+    "sourceCandidatesGeneratedAt": "2026-12-09T14:21:39.012Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 71,
-    "visualInputCount": 72,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 66,
+    "visualInputCount": 66,
     "enabled": true,
-    "eligibleCount": 72,
+    "eligibleCount": 66,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 4,
-      "gamecube": 3,
-      "ps1-ps2": 61,
-      "bundle": 4,
-      "other": 0
+      "zelda-other": 0,
+      "gamecube": 2,
+      "ps1-ps2": 53,
+      "bundle": 5,
+      "other": 6
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 3,
+      "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 1,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 2,
-      "ps1-ps2": 60,
-      "bundle": 3,
-      "other": 0
+      "zelda-other": 0,
+      "gamecube": 1,
+      "ps1-ps2": 49,
+      "bundle": 4,
+      "other": 6
     },
-    "completedCount": 4,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 66,
+    "deferredByBudget": 60,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 2,
+      "fallbackTransientRetries": 3,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,24 +73,24 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11149299561",
-      "title": "Playstation 2 kabels + singstar microfoons + eye toy",
-      "price": "17.00",
+      "listingId": "11150650805",
+      "title": "Lot de jeux ps2",
+      "price": "25.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11149299561-playstation-2-kabels-singstar-microfoons-eye-toy",
+      "url": "https://www.vinted.pt/items/11150650805-lot-de-jeux-ps2",
       "components": [
         {
-          "label": "PlayStation 2 AV and Power Cables",
-          "type": "accessory",
+          "label": "Arthur et les Minimoys",
+          "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": null,
@@ -101,8 +101,8 @@
           ]
         },
         {
-          "label": "PlayStation 2 EyeToy Camera",
-          "type": "accessory",
+          "label": "Gran Turismo 4",
+          "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": null,
@@ -113,8 +113,8 @@
           ]
         },
         {
-          "label": "PlayStation 2 Memory Card",
-          "type": "accessory",
+          "label": "The Matrix: Path of Neo",
+          "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": null,
@@ -125,8 +125,80 @@
           ]
         },
         {
-          "label": "PlayStation 2 SingStar Microphones",
-          "type": "accessory",
+          "label": "Medal of Honor Avant-Garde",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "NBA Live 2005",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "NBA Street V3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pro Evolution Soccer 2",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Scrabble Interactive",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Taxi 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "WWE SmackDown vs. Raw 2007",
+          "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": null,
@@ -143,7 +215,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 AV and Power Cables",
+            "title": "Arthur et les Minimoys",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -157,7 +229,7 @@
             ]
           },
           {
-            "title": "PlayStation 2 EyeToy Camera",
+            "title": "Gran Turismo 4",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -171,7 +243,7 @@
             ]
           },
           {
-            "title": "PlayStation 2 Memory Card",
+            "title": "The Matrix: Path of Neo",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -185,7 +257,91 @@
             ]
           },
           {
-            "title": "PlayStation 2 SingStar Microphones",
+            "title": "Medal of Honor Avant-Garde",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "NBA Live 2005",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "NBA Street V3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pro Evolution Soccer 2",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Scrabble Interactive",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Taxi 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "WWE SmackDown vs. Raw 2007",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -199,20 +355,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 10,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 17,
+        "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 10,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4.25,
+          "bundleUnitPrice": 2.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2353
+          "identifiedValueDensity": 0.4
         },
         "evidence": {
           "positive": {
@@ -221,36 +377,139 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 17,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "a2bb5ccfec7856660aab3e42ae5bc7c6f8db27c505a92ee819cc90e9fd384be8"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "e259c5d3bec75026b594d698cf43b43a029d989b2bad788721af12a1f6756173"
     },
     {
       "source": "vinted",
-      "listingId": "11149420562",
-      "title": "Nintendo gamecube",
-      "price": "50.00",
+      "listingId": "11150594004",
+      "title": "Lot de jeux ps1 aucune négociation",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11149420562-nintendo-gamecube",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11150594004-lot-de-jeux-ps1-aucune-negociation",
       "components": [
         {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
+          "label": "Croc: Legend of the Gobbos",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Die Hard Trilogy",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Disney Fais Ton Histoire, Mulan",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Final Fantasy VII",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Gran Turismo 2",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Le Monde des Bleus",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Madden NFL 2000",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Medal of Honor / Medal of Honor Underground",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Moto Racer World Tour",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Qui Veut Gagner Des Millions ?",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -260,12 +519,138 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
+            "title": "Croc: Legend of the Gobbos",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Die Hard Trilogy",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Disney Fais Ton Histoire, Mulan",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Final Fantasy VII",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Gran Turismo 2",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Le Monde des Bleus",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Madden NFL 2000",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Medal of Honor / Medal of Honor Underground",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Moto Racer World Tour",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Qui Veut Gagner Des Millions ?",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -278,24 +663,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 10,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 70,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 10,
           "boxedUnits": 0,
-          "bundleUnitPrice": 50,
+          "bundleUnitPrice": 7,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
+          "identifiedValueDensity": 0.1429
         },
         "evidence": {
           "positive": {
@@ -304,20 +685,198 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "ffb33cb5aa18c67b27c051e4782ce79726f6dea59522a2a4fbababd27e90d368"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11150298351",
+      "title": "Lot Gba SP + GTA + Wario + Harry Potter",
+      "price": "145.00",
+      "currency": "EUR",
+      "platform": "GBA SP",
+      "url": "https://www.vinted.pt/items/11150298351-lot-gba-sp-gta-wario-harry-potter",
+      "components": [
+        {
+          "label": "Game Boy Advance SP Charger",
+          "type": "accessory",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Game Boy Advance SP",
+          "type": "console",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Grand Theft Auto",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Harry Potter",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "WarioWare, Inc.: Minigame Mania",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Game Boy Advance SP Charger",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Game Boy Advance SP",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Grand Theft Auto",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Harry Potter",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "WarioWare, Inc.: Minigame Mania",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 145,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 29,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0345
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 145,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
+        "platform": "GBA SP",
+        "category": "gba-sp",
+        "label": "GBA SP",
         "source": "visual"
       },
-      "visualInputFingerprint": "55382b60200211c45395d904e138e83cfd669ffaa688f0eab6759aac87cee25b"
+      "visualInputFingerprint": "c27bd2ea692a67174fd9f63753e383f73e3a7db512f395abd3daff7e238b20f2"
     }
   ]
 }

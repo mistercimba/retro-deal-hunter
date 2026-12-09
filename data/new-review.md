@@ -1,33 +1,30 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T13:23:10.053Z
+Generated: 2026-12-09T14:23:17.047Z
 Detail provider: direct-browser
-New candidates received: 135
+New candidates received: 123
 Carried from previous queue: 299
-Review queue considered: 434
-Uncached candidates before retention: 434
+Review queue considered: 422
+Uncached candidates before retention: 420
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 134 (0 stale + 134 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 120 (0 stale + 120 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies ici. Une cartouche plutôt rare. Cette compilation Zelda est la plus complète jamais proposée sur GBA — des classiques NES aux exclu… | — | [Open on Vinted](https://www.vinted.pt/items/11140617692-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Nintendo NES rétro – 2 manettes + 4 jeux dont Zelda II – Fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot Nintendo Switch The Legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES gold cartridge — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +322,13 @@ Terminal detail failures evicted: 0
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda minish Cap Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda: Link's Awakening — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de jeux ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot Nintendo Switch The Legend of Zelda — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Chargeur Nintendo DS — Obvious non-game/accessory/packaging listing
+- Chargeur Nintendo DS — Obvious non-game/accessory/packaging listing
