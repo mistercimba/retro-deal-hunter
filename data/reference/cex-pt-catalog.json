@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T01:48:37.065Z",
+  "generatedAt": "2026-12-09T05:48:51.895Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -736491,13 +736491,9 @@
       "cashPrice": 7,
       "exchangePrice": 10,
       "online": false,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja"
-      ],
-      "stores": [
-        "Forum Montijo"
-      ],
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496332419"
     },
     {
@@ -738468,60 +738464,21 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-08T21:48:59.920Z",
+    "previousGeneratedAt": "2026-12-09T01:48:37.065Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 6,
+    "removedOnlineCount": 0,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 33,
-    "changedProductCount": 33,
+    "availabilityChangedCount": 1,
+    "changedProductCount": 1,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [
-      "3DS|3391891973403",
-      "GBC|SGBCG291C",
-      "PS1|SPS1G1199A",
-      "PS2|5030930050146",
-      "PS2|5603625198609",
-      "Wii U|045496332419"
-    ],
+    "removedOnlineKeys": [],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "3DS|3391891973403",
-      "DS|045496463106",
-      "DS|045496735517",
-      "DS|3348542202467",
-      "DS|3348542212756",
-      "DS|5030944088302",
-      "DS|5603625194830",
-      "GBC|SGBCG191AB",
-      "GBC|SGBCG291C",
-      "N64|045496870027C",
-      "PS1|SPS1G1199A",
-      "PS1|SPS1G1275AB",
-      "PS2|5026555301619",
-      "PS2|5030917033667",
-      "PS2|5030917072260",
-      "PS2|5030930039189",
-      "PS2|5030930050146",
-      "PS2|5030944058749",
-      "PS2|5036675003980",
-      "PS2|5060138437760",
-      "PS2|5603625198609",
-      "Switch|0045496425395",
-      "Switch|0045496425869",
-      "Switch|045496423803",
-      "Switch|045496479589",
-      "Switch|5026555072465",
-      "Switch|5030930124052",
-      "Switch|5030949124289",
-      "Switch|5061005354241",
-      "Wii U|045496332419",
-      "Wii U|45496331191",
-      "Wii|045496367CAR",
-      "Wii|045496900397"
+      "Wii U|045496332419"
     ]
   }
 }

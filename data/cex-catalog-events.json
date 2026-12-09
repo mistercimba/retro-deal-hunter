@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-09T01:48:38.777Z",
-    "catalogGeneratedAt": "2026-12-09T01:48:37.065Z",
+    "generatedAt": "2026-12-09T05:48:53.172Z",
+    "catalogGeneratedAt": "2026-12-09T05:48:51.895Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5257,
     "trackedProductCount": 16535,
-    "eventCount": 6,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 6,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,66 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "3DS|3391891973403",
-      "at": "2026-12-09T01:48:38.777Z",
-      "freshnessState": "live-confirmed",
-      "platform": "3DS",
-      "boxId": "3391891973403",
-      "boxName": "Regular Show: Mordecai & Rigby In 8-Bit",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3391891973403"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "GBC|SGBCG291C",
-      "at": "2026-12-09T01:48:38.777Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG291C",
-      "boxName": "Pokemon PiNBAll, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG291C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1199A",
-      "at": "2026-12-09T01:48:38.777Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1199A",
-      "boxName": "Crash Bandicoot 3: Warped, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1199A"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5030930050146",
-      "at": "2026-12-09T01:48:38.777Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5030930050146",
-      "boxName": "Superman Returns",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030930050146"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5603625198609",
-      "at": "2026-12-09T01:48:38.777Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5603625198609",
-      "boxName": "Guitar Hero: Rocks the 80s (Solo Juego)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625198609"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii U|045496332419",
-      "at": "2026-12-09T01:48:38.777Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii U",
-      "boxId": "045496332419",
-      "boxName": "Skylanders Trap Team Starter Pack",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496332419"
-    }
-  ]
+  "events": []
 }
