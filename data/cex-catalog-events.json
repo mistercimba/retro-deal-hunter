@@ -1,18 +1,18 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-09T09:48:51.470Z",
-    "catalogGeneratedAt": "2026-12-09T09:48:50.271Z",
+    "generatedAt": "2026-12-09T13:49:45.525Z",
+    "catalogGeneratedAt": "2026-12-09T13:48:50.635Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5253,
-    "trackedProductCount": 16535,
-    "eventCount": 4,
+    "currentOnlineCount": 5260,
+    "trackedProductCount": 16537,
+    "eventCount": 15,
     "dealAlertCount": 0,
     "countsByType": {
-      "NEW_ONLINE": 0,
-      "RESTOCK": 0,
+      "NEW_ONLINE": 1,
+      "RESTOCK": 10,
       "OUT_OF_STOCK": 4,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
@@ -24,43 +24,153 @@
   "events": [
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G201A",
-      "at": "2026-12-09T09:48:51.470Z",
+      "key": "3DS|3307219935251",
+      "at": "2026-12-09T13:49:45.525Z",
       "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G201A",
-      "boxName": "One Piece: Grand Battle!, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G201A"
+      "platform": "3DS",
+      "boxId": "3307219935251",
+      "boxName": "Driver Renegade",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307219935251"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|3546430123430",
+      "at": "2026-12-09T13:49:45.525Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "3546430123430",
+      "boxName": "Arthur And The Minimoysd",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430123430"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|5024866340952",
+      "at": "2026-12-09T13:49:45.525Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5024866340952",
+      "boxName": "Overlord Minions",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5024866340952"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|5030917036996",
+      "at": "2026-12-09T13:49:45.525Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5030917036996",
+      "boxName": "Over The Hedge - Hammy Goes Nuts",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917036996"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|5060138433144",
+      "at": "2026-12-09T13:49:45.525Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5060138433144",
+      "boxName": "Golden Compass",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060138433144"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|8717418236656",
+      "at": "2026-12-09T13:49:45.525Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "8717418236656",
+      "boxName": "Princess & The Frog, The",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8717418236656"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Game Boy|SGBOS113C",
+      "at": "2026-12-09T13:49:45.525Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Game Boy",
+      "boxId": "SGBOS113C",
+      "boxName": "DuckTales 2 (Disney's), Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS113C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Game Boy|SGBOS400C",
+      "at": "2026-12-09T13:49:45.525Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Game Boy",
+      "boxId": "SGBOS400C",
+      "boxName": "Teenage Mutant Hero Turtles II: Back from the Sewers, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS400C"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|3554540535074",
-      "at": "2026-12-09T09:48:51.470Z",
+      "key": "GameCube|SLEGGCS084A",
+      "at": "2026-12-09T13:49:45.525Z",
       "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3554540535074",
-      "boxName": "Frank Herbert's Dune",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3554540535074"
+      "platform": "GameCube",
+      "boxId": "SLEGGCS084A",
+      "boxName": "Eternal Darkness, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS084A"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|5030944054086",
-      "at": "2026-12-09T09:48:51.470Z",
+      "key": "GameCube|SLEGGCS255A",
+      "at": "2026-12-09T13:49:45.525Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "SLEGGCS255A",
+      "boxName": "Resident Evil 2, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS255A"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "GBA|SNINGBAG109AB",
+      "at": "2026-12-09T13:49:45.525Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GBA",
+      "boxId": "SNINGBAG109AB",
+      "boxName": "Super Mario Bros - NES Classic, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SNINGBAG109AB"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|3348542213272",
+      "at": "2026-12-09T13:49:45.525Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "5030944054086",
-      "boxName": "Harry Potter - Pedra Filosofal/Camara Dos Segredos/Prisioneiro... (3 Disc)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944054086"
+      "boxId": "3348542213272",
+      "boxName": "Crash Bandicoot Action Pack",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3348542213272"
+    },
+    {
+      "type": "NEW_ONLINE",
+      "key": "Switch|3700664530017",
+      "at": "2026-12-09T13:49:45.525Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3700664530017",
+      "boxName": "Ganryu 2: Hakuma Kojiro",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3700664530017"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|8430613000876",
-      "at": "2026-12-09T09:48:51.470Z",
+      "key": "Switch|5016488137775",
+      "at": "2026-12-09T13:49:45.525Z",
       "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "8430613000876",
-      "boxName": "Torrente The Protector 3",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=8430613000876"
+      "platform": "Switch",
+      "boxId": "5016488137775",
+      "boxName": "Power Rangers: Battle For The Grid Super Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5016488137775"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5056208819581",
+      "at": "2026-12-09T13:49:45.525Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5056208819581",
+      "boxName": "Moving Out 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5056208819581"
     }
   ]
 }
