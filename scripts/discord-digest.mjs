@@ -7,8 +7,6 @@ import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
 
 export const DISCORD_LIMIT = 2000;
-const TOP_LISTINGS = 8;
-const TOP_CEX_LINES = 12;
 
 const SOURCES = Object.freeze({
   vinted: { label: '🟣 **Vinted**', workflow: 'Vinted Retro Search' },
@@ -73,7 +71,7 @@ export function wishlistMatch(wishlist, title, platform) {
   return wishlist.find((t) => t.tokens.every((token) => words.has(token)) && !(t.platform && listingPlatform && t.platform !== listingPlatform)) ?? null;
 }
 
-const star = (wishlist, title, platform) => (wishlistMatch(wishlist, title, platform) ? '⭐ ' : '');
+const star = (wishlist, title, platform) => (wishlistMatch(wishlist, title, platform) ? '🎯 ' : '');
 
 // --- Owner decisions (Acompanhar / Ignorar in the Collection's Ofertas page) --------------
 // Read from the private Collection at run time, in memory only, like the Wishlist.
@@ -99,84 +97,193 @@ export async function readFeedbackDecisions({ token, url = 'https://retro-collec
   } catch { return { status: 'unavailable', reason: 'read-failure' }; }
 }
 
+// --- Relevance filter (#26) ---------------------------------------------------------------
+// Only what is worth a look reaches Discord; everything else is counted in one footer line.
+// Japanese releases and packaging-only listings never appear, not even as deals.
+const MAX_PRIORITY_LOTS = 4;
+const MAX_CONSOLES = 3;
+const MAX_WISHLIST = 8;
+const ZELDA_MAX_EUR = 150;
+const LOT_MAX_EUR = 200;
+const JAPANESE = /\b(?:jap|japan|japanese|japonais|japonaise|japones|japonesa|japanisch|giapponese|jpn|jp|ntsc\s?j)\b/;
+const MANUAL_WORD = /\b(?:handleiding|anleitung|notice|manual|manuale|manuel|manuais|booklet|livret|instructions?)\b/;
+const GAME_INCLUDED = /\b(?:com|with|avec|met|mit|con|completo|completa|complete|complet|cib|jogo|jogos|jeu|jeux|game|games|spel|spiel|juego|gioco|scatola)\b|\+/;
+const PACKAGING_ONLY = [
+  /\b(?:so|apenas|seulement|uniquement|solo|nur|only|alleen)\s+(?:a\s+|la\s+|le\s+|de\s+)?(?:caixas?|manual|manuais|box|boxes|boites?|notice|cajas?|anleitung|handleiding|doos|hoes)\b/,
+  /\b(?:caixas?|box|boites?|boitiers?|cajas?|doos)\s+(?:sem|sans|without|sin|ohne|zonder)\s+(?:o\s+|le\s+)?(?:jogo|jeu|game|juego|spiel|spel|cartucho|cartouche)\b/,
+  /\b(?:boites?|boitiers?)\s+(?:noires?|grises?|vides?)\b|\bcaixas?\s+vazias?\b|\bempty\s+(?:box|boxes|case|cases)\b|\b(?:box|case)\s+only\b|\blege\s+doos\b/,
+];
+const ACCESSORY = /\b(?:remote|wiimote|nunchuk|nunchuck|manettes?|controllers?|comandos?|mandos?|joy\s?cons?|volantes?|volants?|memory|memoire|memoria|cables?|cabos?|chargeurs?|chargers?|carregador|custodia|cover|capa|housse|etuis?|cases?|boitiers?|estojo|bolsa|sacoche|amiibo|figuras?|figurines?|posters?|stand|suportes?|supports?|skins?|stickers?|eyetoy|camera|camara|guitarra|guitar|microphones?|microfones?|tapete|balance board|sensor|adaptateur|adapter|alimentation)\b/;
+const CONSOLE_NOUN = /\b(?:console|consola|consolle|konsole|consoles|consolas|handheld)\b/;
+const ACCESSORY_FOR_CONSOLE = /\b(?:para|pour|for|per|de|da|do|of|fur)\s+(?:a\s+|la\s+)?(?:console|consola|consolle|konsole)\b/g;
+// Words a bare console title can carry ("Nintendo Wii blanc", "PS2 Slim fonctionne", "Gameboy color roja").
+const BARE_CONSOLE_WORDS = new Set(('nintendo sony sega playstation ps ps1 ps2 psx one wii u ds dsi lite xl ll 3ds 2ds new game boy gameboy gb color colour '
+  + 'advance sp gba gbc gamecube cube ngc nes snes super famicom n64 64 mega drive megadrive master system saturn dreamcast slim fat mini classic '
+  + 'noir noire blanc blanche black white roja rojo azul blue red rouge bleu silver argent pink rose rosa preta preto branca branco nera nero bianca bianco '
+  + 'viola purple indigo orange laranja verde green vert jaune yellow grise gris gray grey cinzenta cinzento transparente atomic platinum '
+  + 'funzionante funzionanti fonctionne fonctionnelle fonctionnel testata testato testada testado tested working funciona funcional perfect perfeito perfeita '
+  + 'retro compatible original originale pal bon etat tbe good condition used usada usado occasion seule seul only sola solo avec with com con e et and de la le '
+  + 'en em in the a o boite box caixa caja scatola cables cabos chargeur manette manettes comando comandos mando controller alimentation fonte edition limited '
+  + 'modele model version versao vintage rare raro rara top scph dol rvl ntr usg twl ctr agb cgb dmg nus hvc snsp').split(' '));
+const LOT_PLATFORM_ORDER = ['GameCube', 'PS1', 'PS2'];
+
+const plain = (text) => normalize(text);
+export function isJapanese(title) { return JAPANESE.test(plain(title)); }
+export function isPackagingOnly(title) {
+  const t = plain(title);
+  if (PACKAGING_ONLY.some((re) => re.test(t))) return true;
+  return MANUAL_WORD.test(t) && !GAME_INCLUDED.test(String(title ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase());
+}
+const isCut = (item) => isMagicCards(item) || isJapanese(item?.title ?? item?.boxName) || isPackagingOnly(item?.title ?? item?.boxName);
+
+/** A "cheap console lead" only counts when the title really names hardware, not a game or an accessory. */
+export function looksLikeConsole(title) {
+  const t = plain(title).replace(ACCESSORY_FOR_CONSOLE, ' accessory ');
+  if (CONSOLE_NOUN.test(t)) return true;
+  if (ACCESSORY.test(t) || /\baccessory\b/.test(t)) return false;
+  const rest = t.split(' ').filter((w) => w && !BARE_CONSOLE_WORDS.has(w) && !/^[a-z]*\d[\da-z-]*$/.test(w) && w.length > 1);
+  return rest.length === 0;
+}
+const isZelda = (item) => /\bzelda\b/.test(plain(item.title)) && !ACCESSORY.test(plain(item.title)) && Number(item.price) <= ZELDA_MAX_EUR;
+// A real lot names it (lot, pack, 5 jogos, + jeux…); "Jeu console Nintendo GameCube X" is a single game.
+const LOT_WORD = /\b(?:lot|lote|lotes|lotto|pack|bundle|conjunto|set|colecao|collection|jogos|jeux|games|giochi|juegos|spellen|spiele)\b|\+\s*\d/;
+const isPriorityLot = (item) => item.isBundle && item.platform && Number(item.price) <= LOT_MAX_EUR && LOT_WORD.test(plain(item.title)) && !ACCESSORY.test(plain(item.title)) && !/\b2\s+(?:jogos|jeux|games|giochi|juegos|spellen|spiele)\b/.test(plain(item.title));
+const lotRank = (item) => { const i = LOT_PLATFORM_ORDER.indexOf(item.platform); return i < 0 ? LOT_PLATFORM_ORDER.length : i; };
+const underCeiling = (match, price) => match.ceilingEur == null || (Number.isFinite(Number(price)) && Number(price) <= Number(match.ceilingEur));
+const listingLine = (mark, item, extra = '') => `${mark} [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.price)}**${extra} ${link(item.url)}`;
+
 function dealLines(shortlist, source, wishlist, feedback) {
   return (shortlist?.items ?? [])
-    .filter((item) => item?.source === source && Array.isArray(item?.notification?.deltas) && item.notification.deltas.length > 0 && !isHidden(feedback, keyOf(source, item.id)) && !isMagicCards(item))
-    .map((item) => `${isWatched(feedback, keyOf(source, item.id)) ? '👀 ' : ''}${star(wishlist, item.title, item.platform)}${item.class} — ${clip(item.title, 70)} — **${euro(item.askPrice)}** (ref. ${euro(item.conservativeReferenceEur)}) ${link(item.url)}`);
+    .filter((item) => item?.source === source && Array.isArray(item?.notification?.deltas) && item.notification.deltas.length > 0 && !isHidden(feedback, keyOf(source, item.id)) && !isCut(item))
+    .map((item) => ({ id: String(item.id ?? ''), line: `${isWatched(feedback, keyOf(source, item.id)) ? '👀 ' : ''}${star(wishlist, item.title, item.platform)}${item.class} — ${clip(item.title, 70)} — **${euro(item.askPrice)}** (ref. ${euro(item.conservativeReferenceEur)}) ${link(item.url)}` }));
+}
+
+function dropLines(priceDrops, source, runStartedAt, feedback) {
+  if (!isFresh(priceDrops?.meta?.generatedAt, runStartedAt)) return [];
+  return (priceDrops.items ?? []).filter((d) => !isHidden(feedback, keyOf(source, d.id ?? d.listingId)) && !isCut(d)).slice(0, 5)
+    .map((d) => `${isWatched(feedback, keyOf(source, d.id ?? d.listingId)) ? '👀 ' : ''}📉 ${clip(d.title, 60)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(d.price ?? d.currentPrice)}** ${link(d.url)}`);
+}
+
+/** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
+function listingDigest({ label, at, items, shortlist, priceDrops, source, runStartedAt, wishlist, feedback }) {
+  const shown = new Set();
+  const sections = [];
+  const add = (title, lines) => { if (lines.length) sections.push('', title, ...lines); return lines.length; };
+  let highlights = 0;
+
+  const watched = items.filter((item) => isWatched(feedback, keyOf(source, item.id)));
+  watched.forEach((item) => shown.add(item));
+  highlights += add('**👀 A acompanhar**', watched.map((item) => listingLine('👀', item)));
+
+  const deals = isFresh(shortlist?.meta?.generatedAt, runStartedAt) ? dealLines(shortlist, source, wishlist, feedback) : [];
+  const dealIds = new Set(deals.map((d) => d.id));
+  items.forEach((item) => { if (dealIds.has(String(item.id))) shown.add(item); });
+  highlights += add('**🔥 Negócios**', deals.map((d) => d.line));
+  highlights += add('**📉 Descidas de preço**', dropLines(priceDrops, source, runStartedAt, feedback));
+
+  const open = items.filter((item) => !shown.has(item) && !isCut(item));
+  const wished = open.map((item) => ({ item, match: wishlistMatch(wishlist, item.title, item.platform) })).filter((w) => w.match);
+  // Above the owner's ceiling the listing is not wanted at that price: it is only counted.
+  wished.forEach((w) => shown.add(w.item));
+  const wishedUnder = wished.filter((w) => underCeiling(w.match, w.item.price)).slice(0, MAX_WISHLIST);
+  highlights += add('**🎯 Da tua Wishlist**', wishedUnder.map(({ item, match }) => listingLine('🎯', item, match.ceilingEur != null ? ` · teu teto ${euro(match.ceilingEur)}` : '')));
+
+  const rest = open.filter((item) => !shown.has(item));
+  const zelda = rest.filter(isZelda);
+  const lots = rest.filter((item) => !zelda.includes(item) && isPriorityLot(item))
+    .sort((a, b) => lotRank(a) - lotRank(b) || Number(a.price) - Number(b.price)).slice(0, MAX_PRIORITY_LOTS);
+  const consoles = rest.filter((item) => item.cheapConsole && !zelda.includes(item) && !lots.includes(item) && looksLikeConsole(item.title))
+    .sort((a, b) => Number(a.price) - Number(b.price)).slice(0, MAX_CONSOLES);
+  [...zelda, ...lots, ...consoles].forEach((item) => shown.add(item));
+  highlights += add('**⭐ Alvos prioritários**', [
+    ...zelda.map((item) => listingLine('⭐ Zelda', item)),
+    ...lots.map((item) => listingLine('⭐ Lote', item)),
+    ...consoles.map((item) => listingLine('🕹️ Consola', item)),
+  ]);
+
+  const header = `${label} · ${at} — ${items.length} novos`;
+  if (!highlights) return `${header}, nada em destaque ✅`;
+  const unshown = items.filter((item) => !shown.has(item)).length;
+  const lines = [`${header} · ${highlights} em destaque`, ...sections];
+  if (unshown) lines.push('', `+${unshown} sem destaque (jogos soltos comuns) · ver tudo em Ofertas`);
+  return lines.join('\n');
 }
 
 export function buildVintedDigest({ delta, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map() }) {
   if (!isFresh(delta?.meta?.generatedAt, runStartedAt)) return null;
-  const all = (delta.items ?? []).filter((item) => item?.changeType === 'new' && !isHidden(feedback, keyOf('vinted', item.listingId)) && !isMagicCards(item));
-  const watched = all.filter((item) => isWatched(feedback, keyOf('vinted', item.listingId)));
-  const items = all.filter((item) => !watched.includes(item));
-  const lines = [`${SOURCES.vinted.label} · ${time(delta.meta.generatedAt)} — ${all.length} anúncios novos`];
-  if (watched.length) lines.push('', '**👀 A acompanhar**', ...watched.map((item) => `👀 [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.price)}** ${link(item.url)}`));
-  const deals = isFresh(shortlist?.meta?.generatedAt, runStartedAt) ? dealLines(shortlist, 'vinted', wishlist, feedback) : [];
-  if (deals.length) lines.push('', '**Negócios**', ...deals);
-  const drops = dropLines(priceDrops, 'vinted', runStartedAt, feedback);
-  if (drops.length) lines.push('', '**Descidas de preço**', ...drops);
-  const wished = items.filter((item) => wishlistMatch(wishlist, item.title, item.platform));
-  if (wished.length) lines.push('', '**⭐ Da tua Wishlist**', ...wished.slice(0, TOP_LISTINGS).map((item) => `⭐ [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.price)}** ${link(item.url)}`));
-  const top = items.filter((item) => !wished.includes(item)).sort((a, b) => (b.priority ?? 0) - (a.priority ?? 0)).slice(0, TOP_LISTINGS)
-    .map((item) => `• [${item.platform ?? item.category ?? '?'}] ${clip(item.title, 60)} — **${euro(item.price)}** ${link(item.url)}`);
-  if (top.length) lines.push('', '**Mais relevantes**', ...top);
-  return lines.join('\n');
+  const items = (delta.items ?? []).filter((item) => item?.changeType === 'new' && !isHidden(feedback, keyOf('vinted', item.listingId)) && !isMagicCards(item))
+    .map((item) => ({ id: item.listingId, title: item.title, platform: item.platform ?? null, price: item.price, url: item.url,
+      isBundle: Boolean(item.isBundle) || /\bbundle\b/i.test(item.category ?? ''), cheapConsole: /cheap console lead/i.test(item.category ?? '') }));
+  return listingDigest({ label: SOURCES.vinted.label, at: time(delta.meta.generatedAt), items, shortlist, priceDrops, source: 'vinted', runStartedAt, wishlist, feedback });
 }
 
 export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map() }) {
   if (!isFresh(candidates?.meta?.generatedAt, runStartedAt)) return null;
   // OLX has no reliable publication date; a listing detailed during this run and not rejected is "new here".
   const started = Date.parse(runStartedAt);
-  const analysed = (candidates.items ?? []).filter((item) => Date.parse(item?.fetchedAt ?? '') >= started
-    && !String(item?.verdict ?? '').startsWith('REJECT') && (item.priority ?? 0) > 0 && !isHidden(feedback, keyOf('olx', item.id)) && !isMagicCards(item));
-  const watched = analysed.filter((item) => isWatched(feedback, keyOf('olx', item.id)));
-  const fresh = analysed.filter((item) => !watched.includes(item));
-  const lines = [`${SOURCES.olx.label} · ${time(candidates.meta.generatedAt)} — ${analysed.length} anúncios analisados e não rejeitados nesta execução`];
-  if (watched.length) lines.push('', '**👀 A acompanhar**', ...watched.map((item) => `👀 [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.effectivePrice ?? item.price)}** ${link(item.url)}`));
-  const deals = isFresh(shortlist?.meta?.generatedAt, runStartedAt) ? dealLines(shortlist, 'olx', wishlist, feedback) : [];
-  if (deals.length) lines.push('', '**Negócios**', ...deals);
-  const drops = dropLines(priceDrops, 'olx', runStartedAt, feedback);
-  if (drops.length) lines.push('', '**Descidas de preço**', ...drops);
-  const wished = fresh.filter((item) => wishlistMatch(wishlist, item.title, item.platform));
-  if (wished.length) lines.push('', '**⭐ Da tua Wishlist**', ...wished.slice(0, TOP_LISTINGS).map((item) => `⭐ [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.effectivePrice ?? item.price)}** ${link(item.url)}`));
-  const top = fresh.filter((item) => !wished.includes(item)).sort((a, b) => (b.priority ?? 0) - (a.priority ?? 0)).slice(0, TOP_LISTINGS)
-    .map((item) => `• [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.effectivePrice ?? item.price)}** ${link(item.url)}`);
-  if (top.length) lines.push('', '**Mais relevantes**', ...top);
-  return lines.join('\n');
-}
-
-function dropLines(priceDrops, source, runStartedAt, feedback) {
-  if (!isFresh(priceDrops?.meta?.generatedAt, runStartedAt)) return [];
-  return (priceDrops.items ?? []).filter((d) => !isHidden(feedback, keyOf(source, d.id ?? d.listingId)) && !isMagicCards(d)).slice(0, 5)
-    .map((d) => `${isWatched(feedback, keyOf(source, d.id ?? d.listingId)) ? '👀 ' : ''}📉 ${clip(d.title, 60)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(d.price ?? d.currentPrice)}** ${link(d.url)}`);
+  const items = (candidates.items ?? []).filter((item) => Date.parse(item?.fetchedAt ?? '') >= started
+    && !String(item?.verdict ?? '').startsWith('REJECT') && (item.priority ?? 0) > 0 && !isHidden(feedback, keyOf('olx', item.id)) && !isMagicCards(item))
+    .map((item) => ({ id: item.id, title: item.title, platform: item.platform ?? null, price: item.effectivePrice ?? item.price, url: item.url,
+      isBundle: item.dealType === 'Bundle', cheapConsole: item.dealType === 'Console lead' }));
+  return listingDigest({ label: SOURCES.olx.label, at: time(candidates.meta.generatedAt), items, shortlist, priceDrops, source: 'olx', runStartedAt, wishlist, feedback });
 }
 
 const CEX_LABELS = Object.freeze({
-  NEW_ONLINE: '🆕 Entrou', RESTOCK: '🔁 Voltou ao stock', OUT_OF_STOCK: '✅ Vendido / esgotou',
+  NEW_ONLINE: '🆕 Entrou', RESTOCK: '🔁 Voltou ao stock', OUT_OF_STOCK: '💨 Esgotou',
   SELL_PRICE_DROP: '📉 Desceu', CASH_PRICE_INCREASE: '💶 Paga mais em dinheiro', VOUCHER_PRICE_INCREASE: '🎟️ Paga mais em vale',
 });
 const CEX_ORDER = ['NEW_ONLINE', 'RESTOCK', 'SELL_PRICE_DROP', 'OUT_OF_STOCK', 'CASH_PRICE_INCREASE', 'VOUCHER_PRICE_INCREASE'];
 
-export function buildCexDigest({ events, runStartedAt, wishlist = [], feedback = new Map() }) {
+/** boxId → {sell, cash, voucher, stores} from the CeX PT catalog the same run wrote. */
+export function cexPriceIndex(catalog) {
+  const index = new Map();
+  for (const g of catalog?.games ?? []) {
+    if (g?.boxId) index.set(String(g.boxId), { sell: g.sellPrice, cash: g.cashPrice, voucher: g.exchangePrice, stores: Array.isArray(g.stores) ? g.stores : [], online: g.online === true });
+  }
+  return index;
+}
+
+function cexLine(mark, e, info) {
+  const sell = e.currentPrice ?? info?.sell;
+  if (e.type === 'OUT_OF_STOCK') return `${mark}${CEX_LABELS.OUT_OF_STOCK}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}]${sell != null ? ` — último preço ${euro(sell)}` : ''} ${link(e.cexUrl)}`;
+  const price = e.type === 'SELL_PRICE_DROP' && e.previousPrice != null ? ` ${euro(e.previousPrice)} → **${euro(sell)}**` : sell != null ? ` **${euro(sell)}**` : '';
+  const trade = info && (info.cash != null || info.voucher != null) ? ` · dinheiro ${euro(info.cash)} · vale ${euro(info.voucher)}` : '';
+  const where = info?.stores?.length ? ` · ${clip(info.stores.slice(0, 2).join(', '), 40)}` : info?.online ? ' · online' : '';
+  return `${mark}${CEX_LABELS[e.type] ?? e.type}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}]${price}${trade}${where} ${link(e.cexUrl)}`;
+}
+
+export function buildCexDigest({ events, catalog = null, runStartedAt, wishlist = [], feedback = new Map() }) {
   if (!isFresh(events?.meta?.generatedAt, runStartedAt) || events.meta.status !== 'ok' || events.meta.bootstrap) return null;
-  const all = (events.events ?? []).filter((e) => !isHidden(feedback, keyOf('cex', e.boxId)));
-  const watchedCex = all.filter((e) => isWatched(feedback, keyOf('cex', e.boxId)));
-  const counts = CEX_ORDER.map((type) => [type, all.filter((e) => e.type === type).length]).filter(([, n]) => n > 0);
-  const lines = [`${SOURCES.cex.label} · ${time(events.meta.generatedAt)} — ${all.length} mudanças no catálogo`];
-  if (counts.length) lines.push(counts.map(([type, n]) => `${CEX_LABELS[type]}: ${n}`).join(' · '));
-  const alerts = (events.dealAlerts ?? []).slice(0, 5).map((a) => `🔥 ${clip(a.boxName ?? a.title, 60)} [${a.platform ?? '?'}] — **${euro(a.currentPrice ?? a.sellPrice)}** ${link(a.cexUrl ?? a.url)}`);
-  if (watchedCex.length) lines.push('', '**👀 A acompanhar**', ...watchedCex.map((e) => `👀 ${CEX_LABELS[e.type] ?? e.type}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}] **${euro(e.currentPrice ?? e.sellPrice)}** ${link(e.cexUrl)}`));
-  if (alerts.length) lines.push('', '**Alertas de preço**', ...alerts);
-  const wished = all.filter((e) => !watchedCex.includes(e) && ['NEW_ONLINE', 'RESTOCK', 'SELL_PRICE_DROP'].includes(e.type) && wishlistMatch(wishlist, e.boxName, e.platform));
-  if (wished.length) lines.push('', '**⭐ Da tua Wishlist**', ...wished.slice(0, TOP_CEX_LINES).map((e) => `⭐ ${CEX_LABELS[e.type]}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}] **${euro(e.currentPrice ?? e.sellPrice)}** ${link(e.cexUrl)}`));
-  const detail = all.filter((e) => !wished.includes(e) && !watchedCex.includes(e)).sort((a, b) => CEX_ORDER.indexOf(a.type) - CEX_ORDER.indexOf(b.type)).slice(0, TOP_CEX_LINES).map((e) => {
-    const price = e.type === 'SELL_PRICE_DROP' ? ` ${euro(e.previousPrice)} → **${euro(e.currentPrice)}**`
-      : e.currentPrice != null ? ` **${euro(e.currentPrice)}**` : '';
-    return `${CEX_LABELS[e.type] ?? e.type}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}]${price} ${link(e.cexUrl)}`;
-  });
-  if (detail.length) lines.push('', ...detail);
-  return lines.join('\n');
+  const prices = cexPriceIndex(catalog);
+  const all = (events.events ?? []).filter((e) => !isHidden(feedback, keyOf('cex', e.boxId)) && !isMagicCards(e));
+  const shown = new Set();
+  const sections = [];
+  const add = (title, lines) => { if (lines.length) sections.push('', title, ...lines); return lines.length; };
+  let highlights = 0;
+
+  const watched = all.filter((e) => isWatched(feedback, keyOf('cex', e.boxId)));
+  watched.forEach((e) => shown.add(e));
+  highlights += add('**👀 A acompanhar**', watched.map((e) => cexLine('👀 ', e, prices.get(String(e.boxId)))));
+  highlights += add('**🔥 Alertas de preço**', (events.dealAlerts ?? []).filter((a) => !isCut(a)).slice(0, 5)
+    .map((a) => `🔥 ${clip(a.boxName ?? a.title, 60)} [${a.platform ?? '?'}] — **${euro(a.currentPrice ?? a.sellPrice)}** ${link(a.cexUrl ?? a.url)}`));
+
+  const open = all.filter((e) => !shown.has(e) && !isJapanese(e.boxName));
+  const arriving = (e) => ['NEW_ONLINE', 'RESTOCK', 'SELL_PRICE_DROP'].includes(e.type);
+  const wished = open.filter((e) => (arriving(e) || e.type === 'OUT_OF_STOCK') && wishlistMatch(wishlist, e.boxName, e.platform))
+    .filter((e) => e.type === 'OUT_OF_STOCK' || underCeiling(wishlistMatch(wishlist, e.boxName, e.platform), e.currentPrice ?? prices.get(String(e.boxId))?.sell))
+    .sort((a, b) => CEX_ORDER.indexOf(a.type) - CEX_ORDER.indexOf(b.type)).slice(0, MAX_WISHLIST);
+  wished.forEach((e) => shown.add(e));
+  highlights += add('**🎯 Da tua Wishlist**', wished.map((e) => cexLine('🎯 ', e, prices.get(String(e.boxId)))));
+  const zelda = open.filter((e) => !shown.has(e) && arriving(e) && /\bzelda\b/.test(plain(e.boxName))).slice(0, MAX_PRIORITY_LOTS);
+  zelda.forEach((e) => shown.add(e));
+  highlights += add('**⭐ Alvos prioritários**', zelda.map((e) => cexLine('⭐ ', e, prices.get(String(e.boxId)))));
+
+  const header = `${SOURCES.cex.label} · ${time(events.meta.generatedAt)} — ${all.length} mudanças no catálogo`;
+  const rest = all.filter((e) => !shown.has(e));
+  const counts = CEX_ORDER.map((type) => [type, rest.filter((e) => e.type === type).length]).filter(([, n]) => n > 0);
+  const totals = counts.length ? `${highlights ? 'Resto' : 'Sem destaque'}: ${counts.map(([type, n]) => `${CEX_LABELS[type]} ${n}`).join(' · ')}` : null;
+  if (!highlights) return [`${header}, nada em destaque ✅`, ...(totals ? [totals] : [])].join('\n');
+  return [`${header} · ${highlights} em destaque`, ...sections, ...(totals ? ['', totals] : [])].join('\n');
 }
 
 export function fitDiscord(text) {
@@ -199,7 +306,10 @@ export async function buildDigest({ source, root, runStartedAt, wishlist = [], f
     return buildOlxDigest({ candidates: await readJson(root, 'data/olx-candidates.json'), shortlist: await readJson(root, 'data/deal-shortlist.json'),
       priceDrops: await readJson(root, 'data/olx-price-drops.json'), runStartedAt, wishlist, feedback });
   }
-  if (source === 'cex') return buildCexDigest({ events: await readJson(root, 'data/cex-catalog-events.json'), runStartedAt, wishlist, feedback });
+  if (source === 'cex') {
+    return buildCexDigest({ events: await readJson(root, 'data/cex-catalog-events.json'), catalog: await readJson(root, 'data/reference/cex-pt-catalog.json'),
+      runStartedAt, wishlist, feedback });
+  }
   return null;
 }
 
