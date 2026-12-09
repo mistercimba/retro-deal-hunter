@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T15:22:53.387Z
+Generated: 2026-12-09T16:22:42.124Z
 Detail provider: direct-browser
-New candidates received: 131
+New candidates received: 137
 Carried from previous queue: 299
-Review queue considered: 430
-Uncached candidates before retention: 430
+Review queue considered: 436
+Uncached candidates before retention: 435
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 130 (0 stale + 130 over capacity)
+Evicted by queue retention: 135 (0 stale + 135 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda NES gold cartridge | 50.00 EUR | — | NES confirmed | The Legend of Zelda NES gold cartridge - The Legend of Zelda NES gold cartridge | — | [Open on Vinted](https://www.vinted.pt/items/11141175394-the-legend-of-zelda-nes-gold-cartridge) |
+| Zelda NES | The Legend of Zelda II : The Adventure of Link Nintendo NES | 60.00 EUR | — | NES confirmed | The Legend of Zelda II : The Adventure of Link Nintendo NES - Bonjour à vendre le jeu The Legend of Zelda II : The Adventure of Link sur Nintendo NES. La boîte est une reproduction maison de très bon… | — | [Open on Vinted](https://www.vinted.pt/items/10387006374-the-legend-of-zelda-ii-the-adventure-of-link-nintendo-nes) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice — remains in bounded persistent queue; detail budget exhausted for this run
 - The légende of Zelda classic séries Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda II : The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - game boy color + 4 jeux mario, zelda, harry potter — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II the adventure of Link – NES Pal Fra + protège-cartouche – testée — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -274,10 +273,10 @@ Terminal detail failures evicted: 0
 - Jeu console Nintendo gamecube nba street v 3 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube micro machines — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +322,10 @@ Terminal detail failures evicted: 0
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda minish Cap Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Game boy loose JAP Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda: Link's Awakening — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 Nintendo GameCube violette + 3 jeux complets +2 cartes memoires+ accessoires — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- GTA Vice City Stories – PS2 – Version Platinum – Boîte seule — Obvious non-game/accessory/packaging listing
