@@ -1,6 +1,42 @@
 {
   "version": 1,
   "entries": {
+    "6d90ce4178b49b35e439bb7dc0d0e0a9722069d3f68e8275b4cda641ddaed291": {
+      "createdAt": "2026-12-09T08:23:13.961Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Mario Kart: Double Dash!!",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "1 game case visible",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 1,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "6122bf91a91c237aeae13d1515aa9c3969fbe4eae6530089a8e3fd18af00dfce": {
       "createdAt": "2026-12-09T07:23:55.171Z",
       "model": "gemini-3.5-flash-lite",
@@ -60942,5 +60978,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-09T07:23:55.171Z"
+  "updatedAt": "2026-12-09T08:23:13.961Z"
 }
