@@ -1,34 +1,36 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-08T23:22:35.439Z
+Generated: 2026-12-09T07:23:17.917Z
 Detail provider: direct-browser
-New candidates received: 108
+New candidates received: 183
 Carried from previous queue: 299
-Review queue considered: 407
-Uncached candidates before retention: 405
+Review queue considered: 482
+Uncached candidates before retention: 481
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 105 (0 stale + 105 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 181 (0 stale + 181 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | The legend of Zelda - NES | 60.00 EUR | — | NES confirmed | The legend of Zelda - NES - Bonjour, A vendre le jeu The legend of Zelda sur Nintendo NES en bon état avec étui Nintendo. | — | [Open on Vinted](https://www.vinted.pt/items/10692804971-the-legend-of-zelda-nes) |
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Switch The Legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda collection GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES gold cartridge — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES Zelda - Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nintendo NES PAL cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
@@ -62,6 +64,7 @@ No queued candidates have item details available yet.
 - Zelda 2 the adventure of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto Zelda 2 nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Game Cube violette - 2 manettes - 6 jeux dont Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube noire + 5 jeux dont Zelda Twilight Princess et Wind Waker — remains in bounded persistent queue; detail budget exhausted for this run
@@ -75,7 +78,6 @@ No queued candidates have item details available yet.
 - Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube - Paper Mario, Zelda, Soulcalibur, Worms — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot zelda gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
@@ -111,6 +113,7 @@ No queued candidates have item details available yet.
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
+- Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -119,7 +122,6 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche Nintendo nes dorée légend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - the legend of zelda – nintendo nes – cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda jeu NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of link jeu NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -274,31 +276,31 @@ No queued candidates have item details available yet.
 - Jeu console Nintendo gamecube nba street v 3 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube micro machines — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 9 jeux Nintendo Gc gamecube game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 9 jeux Nintendo Gc gamecube game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube viewtiful Joe 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
@@ -317,18 +319,13 @@ No queued candidates have item details available yet.
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 DK Bongos Nintendo GameCube (1 avec boîte + 1 sans boîte) — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube – Smash Bros Melee, SoulCalibur II, DBZ Budokai 2, Sega Soccer Slam, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Gamecube noir en loose + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube Violette Manette & Cables officiels DBZ Budokai 2 Sonic NFS — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube français — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
-
-- The legend of Zelda nes — Vinted public item returned HTTP 404; removed from persistent queue
-
 ## Skipped before details
 
-- Custodia Nintendo 3ds - cover protettiva Nintendo 3ds old The Legend of Zelda Twilight Princess — Obvious non-game/accessory/packaging listing
-- Support Switch — Obvious non-game/accessory/packaging listing
+- Soporte Nintendo Wii U — Obvious non-game/accessory/packaging listing
