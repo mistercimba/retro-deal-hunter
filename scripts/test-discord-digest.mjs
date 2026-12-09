@@ -24,11 +24,12 @@ const shortlist = { meta: { generatedAt: after }, items: [
   { source: 'olx', class: '🔥 Strong Deal', title: 'OLX deal', askPrice: 10, conservativeReferenceEur: 50, url: 'https://www.olx.pt/x', notification: { deltas: ['new'] } },
 ] };
 const vinted = buildVintedDigest({ delta, shortlist, priceDrops: null, runStartedAt: started });
-assert.match(vinted, /2 anúncios novos/);
-assert.ok(vinted.indexOf('High') < vinted.indexOf('Low'), 'higher priority first');
+assert.match(vinted, /^🟣 \*\*Vinted\*\* · \d\d:\d\d — 2 novos · 1 em destaque/);
 assert.match(vinted, /Zelda — \*\*30 €\*\* \(ref\. 90 €\)/);
+assert.match(vinted, /\+2 sem destaque \(jogos soltos comuns\) · ver tudo em Ofertas/, 'ordinary loose games are only counted');
+assert.doesNotMatch(vinted, /High|Low/);
 assert.doesNotMatch(vinted, /Old deal|OLX deal/, 'no re-posted or cross-source deals');
-assert.match(vinted, /<https:\/\/www\.vinted\.pt\/items\/2>/, 'links are wrapped to suppress previews');
+assert.match(vinted, /<https:\/\/www\.vinted\.pt\/items\/3>/, 'links are wrapped to suppress previews');
 assert.equal(buildVintedDigest({ delta: { ...delta, meta: { generatedAt: before } }, shortlist, runStartedAt: started }), null, 'stale output sends nothing');
 
 // OLX: detailed in this run and not rejected.
@@ -37,8 +38,8 @@ const olx = buildOlxDigest({ candidates: { meta: { generatedAt: after }, items: 
   { title: 'Rejected', price: 20, platform: 'NES', priority: 100, verdict: 'REJECT: bootleg', fetchedAt: after, url: 'https://www.olx.pt/b' },
   { title: 'Carried', price: 20, platform: 'NES', priority: 100, verdict: 'REVIEW', fetchedAt: before, url: 'https://www.olx.pt/c' },
 ] }, shortlist, priceDrops: null, runStartedAt: started });
-assert.match(olx, /1 anúncios analisados/);
-assert.match(olx, /Fresh review/);
+assert.match(olx, /— 1 novos · 1 em destaque/);
+assert.match(olx, /\+1 sem destaque/);
 assert.match(olx, /OLX deal/);
 assert.doesNotMatch(olx, /Rejected|Carried/);
 
@@ -48,9 +49,9 @@ const events = { meta: { generatedAt: after, status: 'ok', bootstrap: false }, d
   { type: 'SELL_PRICE_DROP', boxName: 'Cheaper game', platform: 'Switch', previousPrice: 18, currentPrice: 12, cexUrl: 'https://pt.webuy.com/2' },
 ] };
 const cex = buildCexDigest({ events, runStartedAt: started });
-assert.match(cex, /2 mudanças no catálogo/);
-assert.match(cex, /Desceu: 1 · ✅ Vendido \/ esgotou: 1/);
-assert.match(cex, /Cheaper game \[Switch\] 18 € → \*\*12 €\*\*/);
+assert.match(cex, /2 mudanças no catálogo, nada em destaque ✅/);
+assert.match(cex, /Sem destaque: 📉 Desceu 1 · 💨 Esgotou 1/);
+assert.doesNotMatch(cex, /Vendido|Cheaper game/, 'OUT is never called sold; games outside the Wishlist are only counted');
 assert.equal(buildCexDigest({ events: { ...events, meta: { ...events.meta, bootstrap: true } }, runStartedAt: started }), null);
 assert.equal(buildCexDigest({ events: { ...events, meta: { ...events.meta, generatedAt: before } }, runStartedAt: started }), null);
 
@@ -88,12 +89,12 @@ const wishDigest = buildVintedDigest({ delta: { meta: { generatedAt: after }, it
   { changeType: 'new', title: 'Shadow Warriors NES', price: 25, platform: 'NES', priority: 1, url: 'https://www.vinted.pt/items/9' },
   ...delta.items,
 ] }, shortlist: null, priceDrops: null, runStartedAt: started, wishlist });
-assert.ok(wishDigest.indexOf('Da tua Wishlist') < wishDigest.indexOf('Mais relevantes'));
-assert.match(wishDigest, /⭐ \[NES\] Shadow Warriors NES — \*\*25 €\*\*/);
+assert.ok(wishDigest.indexOf('Da tua Wishlist') < wishDigest.indexOf('sem destaque'));
+assert.match(wishDigest, /🎯 \[NES\] Shadow Warriors NES — \*\*25 €\*\*/);
 assert.equal((wishDigest.match(/Shadow Warriors NES/g) ?? []).length, 1, 'a Wishlist hit is not repeated in the general list');
 const cexWish = buildCexDigest({ events: { ...events, events: [...events.events,
   { type: 'RESTOCK', boxName: 'Shadow Warriors', platform: 'NES', currentPrice: 30, cexUrl: 'https://pt.webuy.com/9' }] }, runStartedAt: started, wishlist });
-assert.match(cexWish, /⭐ 🔁 Voltou ao stock: Shadow Warriors \[NES\] \*\*30 €\*\*/);
+assert.match(cexWish, /🎯 🔁 Voltou ao stock: Shadow Warriors \[NES\] \*\*30 €\*\*/);
 console.log('Discord digest Wishlist tests passed.');
 assert.match(workflow, /sparse-checkout: \|[\s\S]*vendor/, 'the digest imports the vendored target reader');
 assert.match(workflow, /RETRO_HUB_TARGETS_READ_TOKEN: \$\{\{ secrets\.RETRO_HUB_TARGETS_READ_TOKEN \}\}/);
@@ -111,16 +112,16 @@ const decided = buildVintedDigest({ delta: { meta: { generatedAt: after }, items
   { changeType: 'new', listingId: '3', title: 'Other', price: 9, platform: 'GBA', priority: 50, url: 'https://www.vinted.pt/items/3' },
 ] }, shortlist: null, priceDrops: null, runStartedAt: started, feedback });
 assert.doesNotMatch(decided, /Ignored one/);
-assert.match(decided, /2 anúncios novos/);
-assert.ok(decided.indexOf('A acompanhar') < decided.indexOf('Mais relevantes'));
+assert.match(decided, /— 2 novos · 1 em destaque/);
+assert.ok(decided.indexOf('A acompanhar') < decided.indexOf('sem destaque'));
 assert.equal((decided.match(/Watched one/g) ?? []).length, 1, 'a watched listing is not repeated');
 const olxDecided = buildOlxDigest({ candidates: { meta: { generatedAt: after }, items: [
   { id: 'a', title: 'Kept', price: 20, platform: 'NES', priority: 100, verdict: 'REVIEW', fetchedAt: after, url: 'https://www.olx.pt/a' },
   { id: 'b', title: 'Not interested', price: 20, platform: 'NES', priority: 100, verdict: 'REVIEW', fetchedAt: after, url: 'https://www.olx.pt/b' },
 ] }, shortlist: null, priceDrops: null, runStartedAt: started, feedback });
-assert.match(olxDecided, /Kept/); assert.doesNotMatch(olxDecided, /Not interested/);
+assert.match(olxDecided, /— 1 novos/, 'the not-interested listing is not even counted'); assert.doesNotMatch(olxDecided, /Not interested/);
 const cexDecided = buildCexDigest({ events: { ...events, events: [...events.events, { type: 'SELL_PRICE_DROP', boxId: '9', boxName: 'Watched box', platform: 'PS2', previousPrice: 30, currentPrice: 20, cexUrl: 'https://pt.webuy.com/9' }] }, runStartedAt: started, feedback });
-assert.match(cexDecided, /👀 📉 Desceu: Watched box \[PS2\] \*\*20 €\*\*/);
+assert.match(cexDecided, /👀 📉 Desceu: Watched box \[PS2\] 30 € → \*\*20 €\*\*/);
 assert.equal((cexDecided.match(/Watched box/g) ?? []).length, 1);
 
 const okResponse = (body) => ({ ok: true, headers: new Headers({ 'content-type': 'application/json' }), text: async () => JSON.stringify(body) });
@@ -157,3 +158,62 @@ assert.equal(isMagicCards({ title: 'Magic Pengel PS2' }), false);
 }
 console.log('Discord digest Magic filter tests passed.');
 
+
+// Relevance filter (#26): JAP and packaging-only never appear, Wishlist respects the ceiling,
+// cheap consoles only when the title names hardware, one line when nothing passes.
+{
+  const { isJapanese, isPackagingOnly, looksLikeConsole, cexPriceIndex } = await import('./discord-digest.mjs');
+  assert.equal(isJapanese('JP pack 2 zelda ocarina majora - Nintendo 64'), true);
+  assert.equal(isJapanese('Pokemon Jaune PAL'), false);
+  assert.equal(isPackagingOnly('NES The Legend of Zelda handleiding'), true);
+  assert.equal(isPackagingOnly('Lot de 3 boîtes noires ps2'), true);
+  assert.equal(isPackagingOnly('Pokemon Red met handleiding'), false);
+  assert.equal(isPackagingOnly('Super Mario 64 complet avec notice'), false);
+  assert.equal(looksLikeConsole('Ps2 Disney Sing It'), false, 'a game tagged as a console lead');
+  assert.equal(looksLikeConsole('Tarjeta de memoria para consola PlayStation 2'), false, 'an accessory');
+  assert.equal(looksLikeConsole('Nintendo wii noir'), true);
+  assert.equal(looksLikeConsole('PS2 Fat SCPH-39004'), true);
+
+  const ceilingWish = compileWishlist([{ title: 'The Legend of Zelda: Oracle of Seasons', platform: 'GBC', ceilingEur: 40 }]);
+  const v = (items, extra = {}) => buildVintedDigest({ delta: { meta: { generatedAt: after }, items: items.map((it, i) => ({ changeType: 'new', listingId: `f${i}`, url: `https://www.vinted.pt/items/f${i}`, ...it })) },
+    shortlist: null, priceDrops: null, runStartedAt: started, wishlist: ceilingWish, ...extra });
+  assert.match(v([{ title: 'Zelda Oracle of Seasons', platform: 'GBC', price: 35 }]), /🎯 \[GBC\] Zelda Oracle of Seasons — \*\*35 €\*\* · teu teto 40 €/);
+  assert.equal(v([{ title: 'Zelda Oracle of Seasons', platform: 'GBC', price: 60 }]).split('\n').length, 1, 'above the ceiling it is only counted');
+  assert.match(v([{ title: 'Sonic Colours', platform: 'Wii', price: 4.99 }]), /^🟣 \*\*Vinted\*\* · \d\d:\d\d — 1 novos, nada em destaque ✅$/);
+  assert.match(v([{ title: 'Zelda Ocarina of Time', platform: 'N64', price: 30 }]), /⭐ Zelda \[N64\] Zelda Ocarina of Time/);
+  assert.doesNotMatch(v([{ title: 'Zelda Ocarina JAP', platform: 'N64', price: 30 }]), /Ocarina/);
+  const consoles = v([
+    { title: 'Ps2 Disney Sing It', platform: 'PS2', price: 1, category: 'PS2 cheap console lead' },
+    ...['Nintendo Wii', 'Nintendo DS Lite', 'PlayStation 2 Slim', 'Nintendo 3DS'].map((title, i) => ({ title, platform: 'X', price: 20 + i, category: 'Wii cheap console lead' })),
+  ]);
+  assert.equal((consoles.match(/🕹️ Consola/g) ?? []).length, 3, 'at most 3 cheap consoles');
+  assert.doesNotMatch(consoles, /Sing It/);
+  const lots = v([
+    { title: 'Jeu console Nintendo gamecube viewtiful Joe 2', platform: 'GameCube', price: 25, isBundle: true },
+    { title: 'Lote 10 jogos PS2', platform: 'PS2', price: 30, isBundle: true },
+    { title: 'Pack collector zelda switch 2', platform: 'Switch', price: 800, isBundle: true },
+  ]);
+  assert.match(lots, /⭐ Lote \[PS2\] Lote 10 jogos PS2/);
+  assert.doesNotMatch(lots, /viewtiful|collector/, 'a single game or an 800 € pack is not a priority lot');
+
+  const badDeals = { meta: { generatedAt: after }, items: [
+    { source: 'vinted', id: 'j', class: '🔥 GRANDA BLAST', title: 'JP pack 2 zelda ocarina majora - Nintendo 64', askPrice: 20, conservativeReferenceEur: 200, url: 'https://www.vinted.pt/items/j', notification: { deltas: ['new'] } },
+    { source: 'vinted', id: 'h', class: '🔥 GRANDA BLAST', title: 'NES The Legend of Zelda handleiding', askPrice: 5, conservativeReferenceEur: 60, url: 'https://www.vinted.pt/items/h', notification: { deltas: ['new'] } },
+  ] };
+  const cut = v([{ title: 'Sonic Colours', platform: 'Wii', price: 4.99 }], { shortlist: badDeals });
+  assert.doesNotMatch(cut, /GRANDA|handleiding|JP pack/, 'JAP and manual-only listings are cut from deals too');
+
+  const catalog = { games: [{ boxId: 'Z1', sellPrice: 45, cashPrice: 22, exchangePrice: 30, stores: ['Lisboa Colombo'], online: false }] };
+  assert.equal(cexPriceIndex(catalog).get('Z1').cash, 22);
+  const cexZ = buildCexDigest({ events: { meta: { generatedAt: after, status: 'ok', bootstrap: false }, events: [
+    { type: 'RESTOCK', boxId: 'Z1', boxName: 'Legend of Zelda Minish Cap', platform: 'GBA', cexUrl: 'https://pt.webuy.com/z1' },
+    { type: 'OUT_OF_STOCK', boxId: 'S1', boxName: 'Zelda Oracle of Seasons', platform: 'GBC', cexUrl: 'https://pt.webuy.com/s1' },
+    { type: 'NEW_ONLINE', boxId: 'X1', boxName: 'FIFA 08', platform: 'PS2', cexUrl: 'https://pt.webuy.com/x1' },
+  ] }, catalog, runStartedAt: started, wishlist: ceilingWish });
+  assert.match(cexZ, /— 3 mudanças no catálogo · 2 em destaque/);
+  assert.match(cexZ, /⭐ 🔁 Voltou ao stock: Legend of Zelda Minish Cap \[GBA\] \*\*45 €\*\* · dinheiro 22 € · vale 30 € · Lisboa Colombo/);
+  assert.match(cexZ, /🎯 💨 Esgotou: Zelda Oracle of Seasons \[GBC\]/);
+  assert.match(cexZ, /Resto: 🆕 Entrou 1/);
+  assert.doesNotMatch(cexZ, /FIFA/);
+}
+console.log('Discord digest relevance filter tests passed.');
