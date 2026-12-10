@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T09:48:59.617Z",
+  "generatedAt": "2026-12-10T13:49:12.580Z",
   "catalogs": {
     "cexPortugal": {
       "source": "cex-pt-live-catalog",
-      "generatedAt": "2026-12-10T09:48:57.479Z",
-      "lastSuccessfulRefresh": "2026-12-10T09:48:57.479Z",
-      "ageHours": 0.000594,
+      "generatedAt": "2026-12-10T13:49:10.448Z",
+      "lastSuccessfulRefresh": "2026-12-10T13:49:10.448Z",
+      "ageHours": 0.000592,
       "freshnessState": "fresh",
       "freshnessLimitHours": 4,
       "productCount": 16532,
@@ -27,44 +27,44 @@
         "Wii U": 170
       },
       "changeCounts": {
-        "addedOnline": 0,
-        "removedOnline": 2,
+        "addedOnline": 3,
+        "removedOnline": 4,
         "sellPriceChanged": 0,
         "cashPriceChanged": 0,
         "voucherPriceChanged": 0,
-        "availabilityChanged": 5,
-        "changedProducts": 5
+        "availabilityChanged": 112,
+        "changedProducts": 112
       },
       "latestEventScan": {
-        "generatedAt": "2026-12-10T09:48:59.101Z",
+        "generatedAt": "2026-12-10T13:49:12.061Z",
         "freshnessState": "live-confirmed",
         "bootstrap": false,
-        "eventCount": 2,
+        "eventCount": 7,
         "dealAlertCount": 0,
         "countsByType": {
           "NEW_ONLINE": 0,
-          "RESTOCK": 0,
-          "OUT_OF_STOCK": 2,
+          "RESTOCK": 3,
+          "OUT_OF_STOCK": 4,
           "SELL_PRICE_DROP": 0,
           "CASH_PRICE_INCREASE": 0,
           "VOUCHER_PRICE_INCREASE": 0
         }
       },
       "latestMarketplaceWorkload": {
-        "generatedAt": "2026-12-10T09:23:32.278Z",
-        "queryCount": 40,
-        "liveApiRequests": 11,
-        "liveApiRequestRate": 0.275,
-        "cacheHits": 29,
-        "cacheHitRate": 0.725,
+        "generatedAt": "2026-12-10T13:24:03.543Z",
+        "queryCount": 72,
+        "liveApiRequests": 12,
+        "liveApiRequestRate": 0.1667,
+        "cacheHits": 60,
+        "cacheHitRate": 0.8333,
         "localReplay": {
           "scope": "current-catalog-vs-latest-review-queries",
-          "targetCount": 177,
-          "localHits": 127,
-          "localMisses": 50,
+          "targetCount": 211,
+          "localHits": 133,
+          "localMisses": 78,
           "staleTargets": 0,
           "unavailableTargets": 0,
-          "localHitRate": 0.7175
+          "localHitRate": 0.6303
         }
       }
     },
@@ -72,7 +72,7 @@
       "source": "pricecharting-pal-local-snapshot",
       "generatedAt": "2026-12-02T21:20:02.000Z",
       "lastSuccessfulRefresh": "2026-12-02T21:20:02.000Z",
-      "ageHours": 180.482671,
+      "ageHours": 184.486272,
       "freshnessState": "age-observed-no-expiry-policy",
       "productCount": 17034,
       "perPlatformCount": {
@@ -361,10 +361,10 @@
         }
       },
       "latestMarketplaceWorkload": {
-        "generatedAt": "2026-12-10T09:23:32.278Z",
-        "candidateCount": 38,
+        "generatedAt": "2026-12-10T13:24:03.543Z",
+        "candidateCount": 69,
         "httpAttempts": 0,
-        "httpAttemptsSaved": 38,
+        "httpAttemptsSaved": 69,
         "cacheHits": 0,
         "successfulFills": 0,
         "completedNegatives": 0,
@@ -375,46 +375,46 @@
     }
   },
   "timeToDeal": {
-    "latestMarketplaceRunGeneratedAt": "2026-12-10T09:23:32.278Z",
+    "latestMarketplaceRunGeneratedAt": "2026-12-10T13:24:03.543Z",
     "freshListingToFirstValuationAttemptHours": {
-      "count": 5,
-      "p50": 0.018114,
-      "p75": 0.053318,
-      "p90": 0.075643,
+      "count": 12,
+      "p50": 0.0018,
+      "p75": 0.00581,
+      "p90": 0.017587,
       "max": 0.075643
     },
     "valuationQueueWaitHours": {
-      "count": 6,
-      "p50": 0.001418,
+      "count": 14,
+      "p50": 0.0018,
       "p75": 0.002243,
-      "p90": 0.003706,
-      "max": 0.003706
+      "p90": 0.00581,
+      "max": 0.005818
     },
     "discoveryToQueueHours": {
-      "count": 5,
-      "p50": 0.016697,
-      "p75": 0.051466,
-      "p90": 0.071937,
+      "count": 12,
+      "p50": 0,
+      "p75": 0,
+      "p90": 0.015787,
       "max": 0.071937
     },
     "historicalTimeline": {
       "trackedListings": 30000,
       "firstObservationToReferenceHours": {
-        "count": 110,
+        "count": 112,
         "p50": 1.252484,
-        "p75": 6.015966,
+        "p75": 5.997017,
         "p90": 436.248482,
         "max": 986.032261
       },
       "firstObservationToWatchOrBetterHours": {
-        "count": 52,
+        "count": 53,
         "p50": 1.252484,
         "p75": 138.01783,
         "p90": 566.02427,
         "max": 906.023109
       },
       "firstObservationToNotificationHours": {
-        "count": 29712,
+        "count": 29707,
         "p50": 0,
         "p75": 0,
         "p90": 0,

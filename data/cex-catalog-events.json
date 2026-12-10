@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-10T09:48:59.101Z",
-    "catalogGeneratedAt": "2026-12-10T09:48:57.479Z",
+    "generatedAt": "2026-12-10T13:49:12.061Z",
+    "catalogGeneratedAt": "2026-12-10T13:49:10.448Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5258,
+    "currentOnlineCount": 5257,
     "trackedProductCount": 16537,
-    "eventCount": 2,
+    "eventCount": 7,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 2,
+      "RESTOCK": 3,
+      "OUT_OF_STOCK": 4,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,24 +23,74 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|5024866340952",
-      "at": "2026-12-10T09:48:59.101Z",
+      "type": "RESTOCK",
+      "key": "3DS|045496478070",
+      "at": "2026-12-10T13:49:12.061Z",
       "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5024866340952",
-      "boxName": "Overlord Minions",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5024866340952"
+      "platform": "3DS",
+      "boxId": "045496478070",
+      "boxName": "Luigi's Mansion",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496478070"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1272A",
-      "at": "2026-12-10T09:48:59.101Z",
+      "key": "PS2|3499550232189",
+      "at": "2026-12-10T13:49:12.061Z",
       "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1272A",
-      "boxName": "Digimon: Digital Card Battle, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1272A"
+      "platform": "PS2",
+      "boxId": "3499550232189",
+      "boxName": "Cocoto Fishing Master",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3499550232189"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030942049190",
+      "at": "2026-12-10T13:49:12.061Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030942049190",
+      "boxName": "Need For Speed Most Wanted Black Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|3701529502095",
+      "at": "2026-12-10T13:49:12.061Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3701529502095",
+      "boxName": "My Universe: Pet Clinic Cats & Dogs + Puppies & Kittens",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3701529502095"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|4260650740589",
+      "at": "2026-12-10T13:49:12.061Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4260650740589",
+      "boxName": "Xeno Crisis",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4260650740589"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5060112438721",
+      "at": "2026-12-10T13:49:12.061Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5060112438721",
+      "boxName": "Cupid Parasite",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060112438721"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|8154030102257",
+      "at": "2026-12-10T13:49:12.061Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "8154030102257",
+      "boxName": "How to Train Your Dragon 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8154030102257"
     }
   ]
 }
