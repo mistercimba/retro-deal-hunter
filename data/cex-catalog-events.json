@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-10T16:03:54.169Z",
-    "catalogGeneratedAt": "2026-12-10T16:03:52.349Z",
+    "generatedAt": "2026-12-10T17:47:45.339Z",
+    "catalogGeneratedAt": "2026-12-10T17:47:44.052Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5250,
     "trackedProductCount": 16537,
-    "eventCount": 9,
+    "eventCount": 12,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 1,
-      "OUT_OF_STOCK": 8,
+      "RESTOCK": 6,
+      "OUT_OF_STOCK": 6,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,93 +24,123 @@
   "events": [
     {
       "type": "OUT_OF_STOCK",
-      "key": "3DS|5051892132992",
-      "at": "2026-12-10T16:03:54.169Z",
+      "key": "3DS|045496523503",
+      "at": "2026-12-10T17:47:45.339Z",
       "freshnessState": "live-confirmed",
       "platform": "3DS",
-      "boxId": "5051892132992",
-      "boxName": "LEGO Marvel Super Heroes: Universe in Peril",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5051892132992"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|4012927081938",
-      "at": "2026-12-10T16:03:54.169Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "4012927081938",
-      "boxName": "Steel Horizon",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927081938"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5030942049190",
-      "at": "2026-12-10T16:03:54.169Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5030942049190",
-      "boxName": "Need For Speed Most Wanted Black Edition",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|0045496426798",
-      "at": "2026-12-10T16:03:54.169Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "0045496426798",
-      "boxName": "Pokemon Sword + Expansion Pass",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=0045496426798"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|5060968300326",
-      "at": "2026-12-10T16:03:54.169Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5060968300326",
-      "boxName": "Avatar The Last Airbender Quest for Balance",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060968300326"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii U|3307215724156",
-      "at": "2026-12-10T16:03:54.169Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii U",
-      "boxId": "3307215724156",
-      "boxName": "Smurfs 2, The",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3307215724156"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|5030917059186",
-      "at": "2026-12-10T16:03:54.169Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5030917059186",
-      "boxName": "Barbie Horse Adventures: Riding Camp",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917059186"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|5060073303595",
-      "at": "2026-12-10T16:03:54.169Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5060073303595",
-      "boxName": "G1 Jockey",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060073303595"
+      "boxId": "045496523503",
+      "boxName": "Pokemon Mystery Dungeon Gates To Infinity",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496523503"
     },
     {
       "type": "RESTOCK",
-      "key": "Wii|8154030102257",
-      "at": "2026-12-10T16:03:54.169Z",
+      "key": "DS|5060125482520",
+      "at": "2026-12-10T17:47:45.339Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5060125482520",
+      "boxName": "Shaun: The Sheep",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125482520"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Game Boy|SGBOS087C",
+      "at": "2026-12-10T17:47:45.339Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Game Boy",
+      "boxId": "SGBOS087C",
+      "boxName": "Daffy Duck, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS087C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Game Boy|SGBOS141C",
+      "at": "2026-12-10T17:47:45.339Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Game Boy",
+      "boxId": "SGBOS141C",
+      "boxName": "Gauntlet II, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS141C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Game Boy|SGBOS225C",
+      "at": "2026-12-10T17:47:45.339Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Game Boy",
+      "boxId": "SGBOS225C",
+      "boxName": "Mario's Picross, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS225C"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G628A",
+      "at": "2026-12-10T17:47:45.339Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G628A",
+      "boxName": "Tomb Raider, Platinum Ed., Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G628A"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5026555304641",
+      "at": "2026-12-10T17:47:45.339Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5026555304641",
+      "boxName": "Kids Next Door: Operation Videogame",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555304641"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|045496429980",
+      "at": "2026-12-10T17:47:45.339Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "045496429980",
+      "boxName": "Fire Emblem Warriors: Three Hopes",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496429980"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5601988375781",
+      "at": "2026-12-10T17:47:45.339Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5601988375781",
+      "boxName": "Fire Emblem: Three Houses",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5601988375781"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii U|45496331283",
+      "at": "2026-12-10T17:47:45.339Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii U",
+      "boxId": "45496331283",
+      "boxName": "Wii Fit U + Fit Meter",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=45496331283"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|3307210260697",
+      "at": "2026-12-10T17:47:45.339Z",
       "freshnessState": "live-confirmed",
       "platform": "Wii",
-      "boxId": "8154030102257",
-      "boxName": "How to Train Your Dragon 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=8154030102257"
+      "boxId": "3307210260697",
+      "boxName": "Dogz",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210260697"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|3307210321763",
+      "at": "2026-12-10T17:47:45.339Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "3307210321763",
+      "boxName": "Horsez - Ranch Rescue",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210321763"
     }
   ]
 }
