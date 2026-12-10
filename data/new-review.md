@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-10T20:23:11.276Z
+Generated: 2026-12-10T21:23:12.727Z
 Detail provider: direct-browser
-New candidates received: 128
+New candidates received: 155
 Carried from previous queue: 299
-Review queue considered: 427
-Uncached candidates before retention: 423
+Review queue considered: 454
+Uncached candidates before retention: 454
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 123 (0 stale + 123 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 154 (0 stale + 154 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | Zelda - Nes - FRA - Nintendo / Loose | 65.00 EUR | — | NES confirmed | Zelda - Nes - FRA - Nintendo / Loose - Envoie rapide et soigné | — | [Open on Vinted](https://www.vinted.pt/items/10660526777-zelda-nes-fra-nintendo-loose) |
 
 ## Deferred
 
@@ -31,7 +33,6 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy advance sp + Zelda collection 7 en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of zelda (Nes Classics) — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda - Nes - FRA - Nintendo / Loose — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo nes / fc The legend of zelda the hyrule fantasy Jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Link Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -317,20 +318,10 @@ No queued candidates have item details available yet.
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 DK Bongos Nintendo GameCube (1 avec boîte + 1 sans boîte) — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 8 jeux Nintendo GameCube sans notice (2 jeux en PAL non FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube – Smash Bros Melee, SoulCalibur II, DBZ Budokai 2, Sega Soccer Slam, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Juego The Legend of Zelda Nintendo Nes — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Lot de 3 jeux PlayStation 3 PS3 – Neufs sous blister — Explicit unsupported platform in title
-- Lot 2 manettes PDP Fight Pad Métal Chrome Mario edition collector Nintendo Wii / Wii U — Obvious non-game/accessory/packaging listing
-- Lot de 4 jeux PlayStation 3 PS3 – Neufs sous blister — Explicit unsupported platform in title
-- Chargeur Caricatore Nintendo 3ds 3dsxl new3ds n3ds xl 2ds n2ds xl dsi dsi xl — Obvious non-game/accessory/packaging listing
