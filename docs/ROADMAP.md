@@ -482,6 +482,8 @@ Facto: o Discord só mostra avaliação na secção «🔥 Negócios»; Wishlist
 
 **Passo 3 (origem do shortlist):** `scoreDeal` usa o mesmo `listingContents` da avaliação: manual, caixa ou edição japonesa → `Pass` (nunca comparados com a referência do jogo PAL); um anúncio que nomeia um acessório (bolsa, expositor…) fica no máximo `👀 Watch`. O sinal `listingContents` fica no `dealScore`. Efeito medido sobre os 123 anúncios avaliados de 10/12: mudam só os 5 falsos negócios (handleiding, duas Majora/Ocarina JAP, Oracle of Seasons JAP → `Pass`; pack com funda expositora → `👀 Watch`); os outros 118 ficam iguais. Teste com as valorizações completas desses anúncios (`test/fixtures/deal-contents-guard-cases.json`).
 
+**Facto (10/12, 12:24):** depois do merge do passo 3, o shortlist ainda mostrava os 5 falsos negócios, porque os anúncios valorizados em corridas anteriores entram no relatório com o `dealScore` guardado. **Correção:** `buildMarketplaceValuationReportView` volta a calcular o `dealScore` de cada snapshot com a política atual, sem pedidos à CeX nem à PriceCharting. Sobre a fila real de 10/12, mudam só esses 5 anúncios.
+
 
 **Concluído a 08/12 — Refactor de alvos de pesquisa (#19, fechada).** Histórico abaixo.
 

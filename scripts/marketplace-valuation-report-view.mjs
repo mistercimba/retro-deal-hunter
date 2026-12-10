@@ -1,4 +1,4 @@
-import { compareDeals } from './deal-score.mjs';
+import { compareDeals, scoreDeal } from './deal-score.mjs';
 import { shouldSuppressListing } from './feedback-state.mjs';
 import { MARKETPLACE_VALUATION_OBSERVATION_VERSION } from './marketplace-valuation-queue.mjs';
 import { VALUATION_REPORT_POLICY_VERSION } from './valuation-report-policy.mjs';
@@ -21,6 +21,18 @@ function withValueChannels(listing) {
   };
 }
 
+/** A stored listing keeps its valuation but is scored again with the current deal policy, so a
+ *  scoring fix (e.g. the listing-contents guard, #30) applies at once instead of waiting until the
+ *  listing is valued again. Scoring is pure: no CeX or PriceCharting request. */
+function rescored(listing) {
+  if (!listing?.valuation) return listing;
+  try {
+    return { ...listing, dealScore: scoreDeal({ listing, valuation: listing.valuation }) };
+  } catch {
+    return listing;
+  }
+}
+
 /** Compose the current report independently from the bounded work selection.
  * Current-run results replace durable snapshots for the same marketplace listing. */
 export function buildMarketplaceValuationReportView({
@@ -41,9 +53,8 @@ export function buildMarketplaceValuationReportView({
     const listing = snapshot.listing;
     const key = canonicalKey(listing);
     if (!key || shouldSuppressListing(feedback, listing.source, listing.id ?? listing.listingId)) continue;
-    byListing.set(key, withValueChannels(snapshot.valuation && !listing?.valuation
-      ? { ...listing, valuation: snapshot.valuation }
-      : listing));
+    const valued = snapshot.valuation && !listing?.valuation ? { ...listing, valuation: snapshot.valuation } : listing;
+    byListing.set(key, withValueChannels(rescored(valued)));
   }
 
   for (const listing of currentListings) {
