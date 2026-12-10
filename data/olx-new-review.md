@@ -1,12 +1,13 @@
 # New OLX retro candidates
 
-Generated: 2026-12-10T08:25:10.885Z
-Candidates: 3
+Generated: 2026-12-10T14:25:18.582Z
+Candidates: 4
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | Wii | Lote de Jogos Nintendo Wii | 7,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-wii-IDJ23Yx.html) |
-| Bundle | Wii | Jogos para Nintendo Wii - Cartão com 30 jogos diversos. Possibilidade de entrega em Gaia ou Avintes. | 30,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-nintendo-wii-carto-com-30-jogos-diversos-possibilidade-de-entrega-em-gaia-ou-avintes-IDJKXc8.html) |
-| Single | Zelda | Zelda: Echoes of Wisdom (SELADO) | 37,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-echoes-of-wisdom-selado-IDJzwLk.html) |
+| Bundle | Wii | Jogos de Culto para a Nintendo Wii - Lote ou individual | 10,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-de-culto-para-a-nintendo-wii-lote-ou-individual-IDJA2QM.html) |
+| Bundle | Zelda | Zelda Tears of Kigdom Edição Colecionador | 120,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-tears-of-kigdom-edio-colecionador-IDJvYyy.html) |
+| Single | Switch | Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD | 59,99 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-para-consola-nintendo-switch-zelda-skyward-sword-hd-IDJL0ZA.html) |
+| Single | GameCube | Metroid Prime Nintendo GameCube | 40,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/metroid-prime-nintendo-gamecube-IDHE330.html) |

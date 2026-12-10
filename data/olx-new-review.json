@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T08:25:10.885Z",
+    "generatedAt": "2026-12-10T14:25:18.582Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,38 +16,31 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83189,
-      "rotationOffset": 31,
+      "rotationSlot": 83190,
+      "rotationOffset": 10,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 215,
+    "feedbackSuppressedCount": 216,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 90,
-      "terminal-card:per-item-catalogue": 9,
-      "terminal-card:unsupported-platform": 112,
+      "terminal-card:per-item-catalogue": 13,
+      "terminal-card:unsupported-platform": 127,
+      "terminal-card:standalone-accessory": 72,
       "terminal-card:wanted-only": 4
     },
-    "directLinksFound": 1458,
-    "candidates": 3,
-    "eligible": 87,
-    "newCandidates": 3,
+    "directLinksFound": 1500,
+    "candidates": 4,
+    "eligible": 79,
+    "newCandidates": 4,
     "detailAttempts": 90,
-    "detailSuccesses": 89,
-    "detailFailures": 1,
-    "detailDeferred": 19121,
-    "reviewQueueRemaining": 19121,
-    "detailFailureDetails": [
-      {
-        "id": "IDJBGwU",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/comando-original-de-consola-sega-master-system-IDJBGwU.html"
-      }
-    ],
+    "detailSuccesses": 90,
+    "detailFailures": 0,
+    "detailDeferred": 19215,
+    "reviewQueueRemaining": 19215,
+    "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -60,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -81,8 +74,8 @@
           "query": "lote ps2",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 38,
-          "seenStreak": 1,
+          "uniqueIds": 39,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -92,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -103,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -114,8 +107,8 @@
           "query": "lote gamecube",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 73,
-          "seenStreak": 1,
+          "uniqueIds": 75,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -147,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -157,23 +150,23 @@
           "label": "Bundle",
           "query": "lote jogos nintendo",
           "pageCap": 4,
-          "pagesFetched": 1,
-          "uniqueIds": 39,
-          "seenStreak": 0,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
-          "seenStreak": 0,
+          "uniqueIds": 88,
+          "seenStreak": 1,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -190,19 +183,19 @@
           "label": "Bundle",
           "query": "lote snes",
           "pageCap": 4,
-          "pagesFetched": 1,
-          "uniqueIds": 38,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
           "query": "lote nintendo 64",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -224,11 +217,11 @@
           "query": "lote game boy color",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 2,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
@@ -247,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -264,151 +257,19 @@
           "truncated": true
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBC",
-          "query": "jogos game boy color",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 4,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 45,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 42,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 42,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii U",
-          "query": "jogos wii u",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 50,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
+          "label": "Console Lead",
+          "query": "game boy advance sp",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 6,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
           "label": "Console Lead",
-          "query": "consola ps2",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 89,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "playstation 1 consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 83,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 39,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola nintendo 64",
+          "query": "nintendo ds consola",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 79,
@@ -419,106 +280,237 @@
         },
         {
           "label": "Console Lead",
-          "query": "super nintendo consola",
+          "query": "nintendo 3ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 79,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo nes consola",
+          "label": "GameCube",
+          "query": "jogos gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 79,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 79,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Sega",
+          "query": "lote jogos sega",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy consola",
+          "label": "Sega",
+          "query": "consola sega",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 43,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy color consola",
+          "label": "Sega",
+          "query": "jogos mega drive",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 43,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
+          "label": "Sega",
+          "query": "jogos master system",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 3,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega cd",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos dreamcast",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 38,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 52,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 52,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 52,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "NES",
+          "query": "jogos nes",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
           "truncated": true
         }
       ]
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 89,
+      "queuedForVisual": 92,
       "attemptedListings": 4,
-      "completedThisRun": 87,
-      "cacheHitsThisRun": 85,
+      "completedThisRun": 86,
+      "cacheHitsThisRun": 83,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 2,
+      "deferredThisRun": 6,
       "noImagesThisRun": 0,
-      "imagesSelected": 10,
+      "imagesSelected": 18,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 149936,
+      "elapsedMs": 76504,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.7-flash",
-        "primaryApiRequests": 8,
-        "fallbackApiRequests": 0,
-        "primaryTransientRetries": 4,
-        "fallbackTransientRetries": 0,
+        "activeModel": "gemini-3.5-flash-lite",
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
+        "primaryTransientRetries": 0,
+        "fallbackTransientRetries": 4,
         "transientRetries": 4,
-        "fallbackActive": false,
-        "fallbackActivations": 0,
+        "fallbackActive": true,
+        "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 179,
-        "deferred": 2,
-        "missing": 1
+        "deferred": 6,
+        "completed": 153
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
+    "qualityRefresh": 2,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 3,
+    "reviewCount": 4,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -527,53 +519,61 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJ23Yx",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-wii-IDJ23Yx.html",
-      "title": "Lote de Jogos Nintendo Wii",
-      "description": "Lote de Jogos Nintendo Wii (17 títulos) Vendo conjunto de 17 jogos para Nintendo Wii, ideais para toda a família! Inclui títulos de dança, fitness, corrida, aventura e clássicos da consola. Jogos incluídos: - Game Party (€5.50) - Monster 4x4: World Circuit (€6) - Dance on Broadway (€7) - Wii Fit Plus (€8) - Wii Play (€6) - Wii Fit (€8) - Ferrari Challenge Trofeo Pirelli (€6) - FIFA 08 (€4) - Top Spin 3 (€5) - Boogie Superstar (€6) - Cocoto Magic Circus (€5) - My Fitness Coach (€6) - Cruis'n (€5) - Mini Desktop Racing (€4) - Avatar: The Last Airbender (€9) - Ultimate I Spy (€5)",
-      "price": 7,
+      "id": "IDJA2QM",
+      "url": "https://www.olx.pt/d/anuncio/jogos-de-culto-para-a-nintendo-wii-lote-ou-individual-IDJA2QM.html",
+      "title": "Jogos de Culto para a Nintendo Wii - Lote ou individual",
+      "description": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's Adventure - Vendido - Resident Evil: Wii Edition 15€ - Beyblade: Metal Fusion - Counter Leone 7€ - Legend of Zelda Twilight Princess 18€ - Monster Hunter 3 Tri 10€ Preço ajustado conforme o número de jogos comprados. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
+      "price": 10,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/pmp5ufrbxs7c-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pmp5ufrbxs7c-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pmp5ufrbxs7c-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9h97a3xbi7zv3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f5cir8g65yj9-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dutzap0y58a31-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/eyeqi7twlh003-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:32:15.690Z",
+      "fetchedAt": "2026-12-10T14:30:24.476Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lote de Jogos Nintendo Wii",
+        "advertisedTitle": "Jogos de Culto para a Nintendo Wii - Lote ou individual",
         "advertisedPlatform": "Wii",
-        "advertisedPrice": 7,
+        "advertisedPrice": 10,
         "currency": "EUR",
-        "description": "Lote de Jogos Nintendo Wii (17 títulos) Vendo conjunto de 17 jogos para Nintendo Wii, ideais para toda a família! Inclui títulos de dança, fitness, corrida, aventura e clássicos da consola. Jogos incluídos: - Game Party (€5.50) - Monster 4x4: World Circuit (€6) - Dance on Broadway (€7) - Wii Fit Plus (€8) - Wii Play (€6) - Wii Fit (€8) - Ferrari Challenge Trofeo Pirelli (€6) - FIFA 08 (€4) - Top Spin 3 (€5) - Boogie Superstar (€6) - Cocoto Magic Circus (€5) - My Fitness Coach (€6) - Cruis'n (€5) - Mini Desktop Racing (€4) - Avatar: The Last Airbender (€9) - Ultimate I Spy (€5)",
+        "description": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's Adventure - Vendido - Resident Evil: Wii Edition 15€ - Beyblade: Metal Fusion - Counter Leone 7€ - Legend of Zelda Twilight Princess 18€ - Monster Hunter 3 Tri 10€ Preço ajustado conforme o número de jogos comprados. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pmp5ufrbxs7c-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pmp5ufrbxs7c-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9h97a3xbi7zv3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f5cir8g65yj9-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dutzap0y58a31-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/eyeqi7twlh003-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 17,
-          "soldSignal": false,
-          "exclusionSignal": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
         "visualEvidence": [
           {
-            "type": "item-count",
-            "label": "Nintendo Wii Games Lot",
+            "type": "game",
+            "label": "MadWorld",
             "platform": "Wii",
             "edition": null,
-            "region": null,
-            "confidence": 0.98,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 0,
-            "count": 17,
-            "excluded": false,
+            "count": 0,
+            "excluded": true,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
@@ -581,11 +581,11 @@
           },
           {
             "type": "game",
-            "label": "Game Party",
+            "label": "Pokémon Battle Revolution",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -596,11 +596,11 @@
           },
           {
             "type": "game",
-            "label": "Monster 4x4: World Circuit",
+            "label": "Metroid: Other M",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -611,11 +611,41 @@
           },
           {
             "type": "game",
-            "label": "Dance on Broadway",
+            "label": "Okami",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "PokéPark Wii: Pikachu's Adventure",
+            "platform": "Wii",
+            "edition": "Nintendo Selects",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Resident Evil: Wii Edition",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -626,11 +656,11 @@
           },
           {
             "type": "game",
-            "label": "Wii Fit Plus",
+            "label": "Beyblade: Metal Fusion - Counter Leone",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -641,11 +671,11 @@
           },
           {
             "type": "game",
-            "label": "Wii Play",
+            "label": "The Legend of Zelda: Twilight Princess",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -656,176 +686,11 @@
           },
           {
             "type": "game",
-            "label": "Wii Fit",
+            "label": "Monster Hunter 3 Tri",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Disney G-Force",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 08",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Top Spin 3",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Dora the Explorer: Dora Saves the Snow Princess",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Boogie Superstar",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Cocoto Magic Circus",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "My Fitness Coach",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Need for Speed: Carbon",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mini Desktop Racing",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "James Cameron's Avatar: The Game",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Virtua Tennis 2009",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -844,159 +709,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de Jogos Nintendo Wii",
-          "advertisedPlatform": "Wii",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 115,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "overlapTerms": [
-            "lote",
-            "wii"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 7,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 7,
-        "effectivePrice": 7,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 7,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 7,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-01T17:24:32.055Z",
-        "detailSelectedAt": "2026-12-01T23:31:23.831Z",
-        "detailFetchedAt": "2026-12-10T08:32:15.690Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJKXc8",
-      "url": "https://www.olx.pt/d/anuncio/jogos-para-nintendo-wii-carto-com-30-jogos-diversos-possibilidade-de-entrega-em-gaia-ou-avintes-IDJKXc8.html",
-      "title": "Jogos para Nintendo Wii - Cartão com 30 jogos diversos. Possibilidade de entrega em Gaia ou Avintes.",
-      "description": "Jogos para Nintendo Wii - Cartão com 30 jogos diversos. Possibilidade de entrega em Gaia ou Avintes.",
-      "price": 30,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/62mwddbz0khq1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/62mwddbz0khq1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wf4dzr95ftrs1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bnklptrzo6q22-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/62mwddbz0khq1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:32:24.114Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jogos para Nintendo Wii - Cartão com 30 jogos diversos. Possibilidade de entrega em Gaia ou Avintes.",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 30,
-        "currency": "EUR",
-        "description": "Jogos para Nintendo Wii - Cartão com 30 jogos diversos. Possibilidade de entrega em Gaia ou Avintes.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/62mwddbz0khq1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wf4dzr95ftrs1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bnklptrzo6q22-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/62mwddbz0khq1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 30,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "repro-risk",
-            "label": "Digital games loaded via USB loader / SD card interface on screen",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": true,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos para Nintendo Wii - Cartão com 30 jogos diversos. Possibilidade de entrega em Gaia ou Avintes.",
+          "advertisedTitle": "Jogos de Culto para a Nintendo Wii - Lote ou individual",
           "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
@@ -1008,9 +721,9 @@
         },
         "conflicts": [
           {
-            "type": "visual-blocking-risk",
+            "type": "excluded-item-visible",
             "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
           }
         ],
         "confidence": "medium",
@@ -1020,9 +733,34 @@
       "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 45,
+      "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "overlapTerms": [
+            "lote",
+            "wii"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        },
         {
           "label": "Wii",
           "query": "jogos nintendo wii",
@@ -1035,11 +773,225 @@
       "dealType": "Bundle",
       "priority": 125,
       "dealScore": 105,
-      "effectivePrice": 30,
+      "effectivePrice": 10,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola"
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 10,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
+          },
+          {
+            "priceEur": 14,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
+          },
+          {
+            "priceEur": 18,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-09-13T10:34:02.471Z",
+        "detailSelectedAt": "2026-12-10T14:30:20.507Z",
+        "detailFetchedAt": "2026-12-10T14:30:24.476Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 380
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJvYyy",
+      "url": "https://www.olx.pt/d/anuncio/zelda-tears-of-kigdom-edio-colecionador-IDJvYyy.html",
+      "title": "Zelda Tears of Kigdom Edição Colecionador",
+      "description": "Vendo a Edição de Colecionador do jogo The Legend of Zelda: Tears of the Kingdom para a Nintendo Switch. Artigo de coleção, tratado com extremo rigor. A caixa exterior está intacta (sem cantos amolgados ou rasgões) e os conteúdos interiores estão completos e em estado de loja. Conteúdos da Edição (Tudo 100% Original e Completo): Jogo físico (Cartucho na caixa original) SteelBook Exclusivo da edição Livro de llustrações (Artbook) de capa dura Póster Metálico (Iconart) Conjunto de 4 Pins exclusivos Caixa de colecic original com todos os berços interiores.",
+      "price": 120,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ep8lsqp3ivvt3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ep8lsqp3ivvt3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7y88hr21mzkx2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/77m44ryz2kvm2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0ahicn5nepo12-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ep8lsqp3ivvt3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-10T14:32:07.976Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Zelda Tears of Kigdom Edição Colecionador",
+        "advertisedPlatform": null,
+        "advertisedPrice": 120,
+        "currency": "EUR",
+        "description": "Vendo a Edição de Colecionador do jogo The Legend of Zelda: Tears of the Kingdom para a Nintendo Switch. Artigo de coleção, tratado com extremo rigor. A caixa exterior está intacta (sem cantos amolgados ou rasgões) e os conteúdos interiores estão completos e em estado de loja. Conteúdos da Edição (Tudo 100% Original e Completo): Jogo físico (Cartucho na caixa original) SteelBook Exclusivo da edição Livro de llustrações (Artbook) de capa dura Póster Metálico (Iconart) Conjunto de 4 Pins exclusivos Caixa de colecic original com todos os berços interiores.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ep8lsqp3ivvt3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7y88hr21mzkx2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/77m44ryz2kvm2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0ahicn5nepo12-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ep8lsqp3ivvt3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "cantos amolgados ou rasgoes e os conteudos interiores estao completos e em estado de loja"
+          ]
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Tears of the Kingdom Collector's Edition",
+            "platform": "Switch",
+            "edition": "Collector's Edition",
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Zelda Tears of Kigdom Edição Colecionador",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 90,
+      "effectivePrice": 120,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 120,
+        "effectivePrice": 120,
         "saleMode": "advertised",
         "note": null
       },
@@ -1047,8 +999,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii"
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
         }
       ],
       "verdict": "REVIEW",
@@ -1061,9 +1013,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
+        "headlinePriceEur": 120,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
+        "effectivePriceEur": 120,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1073,9 +1025,146 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-10T08:25:10.885Z",
-        "detailSelectedAt": "2026-12-10T08:31:24.694Z",
-        "detailFetchedAt": "2026-12-10T08:32:24.114Z",
+        "firstDirectObservedAt": "2026-12-07T23:24:57.621Z",
+        "detailSelectedAt": "2026-12-08T02:29:35.137Z",
+        "detailFetchedAt": "2026-12-10T14:32:07.976Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJL0ZA",
+      "url": "https://www.olx.pt/d/anuncio/jogo-para-consola-nintendo-switch-zelda-skyward-sword-hd-IDJL0ZA.html",
+      "title": "Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD",
+      "description": "Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD. Consulte as imagens e os dados deste anúncio para confirmar todas as características do artigo.",
+      "price": 59.99,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ij4dlmeh5jvf2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ij4dlmeh5jvf2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7dn3z547801x-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ij4dlmeh5jvf2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-10T14:30:33.739Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 59.99,
+        "currency": "EUR",
+        "description": "Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD. Consulte as imagens e os dados deste anúncio para confirmar todas as características do artigo.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ij4dlmeh5jvf2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7dn3z547801x-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ij4dlmeh5jvf2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis shared budget exhausted (8 Gemini API requests per run)"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 125,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 40,
+      "effectivePrice": 59.99,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 59.99,
+        "effectivePrice": 59.99,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 59.99,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 59.99,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-10T14:25:18.582Z",
+        "detailSelectedAt": "2026-12-10T14:30:20.507Z",
+        "detailFetchedAt": "2026-12-10T14:30:33.739Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1086,33 +1175,35 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJzwLk",
-      "url": "https://www.olx.pt/d/anuncio/zelda-echoes-of-wisdom-selado-IDJzwLk.html",
-      "title": "Zelda: Echoes of Wisdom (SELADO)",
-      "description": "The Legend of Zelda: Echoes of Wisdom, novo e selado, nunca aberto. Versão europeia (PT/EN). Envio ou entrega em mão em Lisboa.",
-      "price": 37,
+      "id": "IDHE330",
+      "url": "https://www.olx.pt/d/anuncio/metroid-prime-nintendo-gamecube-IDHE330.html",
+      "title": "Metroid Prime Nintendo GameCube",
+      "description": "Jogo Metroid Prime para a clássica consola Nintendo GameCube. Jogo em bom estado. Preço negociável.",
+      "price": 40,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ayrez2jxmplp2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wqt73hb65fhw-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ayrez2jxmplp2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/x17txr0ycrtj-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0yb19rawcme41-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ayrez2jxmplp2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:31:45.752Z",
+      "fetchedAt": "2026-12-10T14:30:45.968Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Zelda: Echoes of Wisdom (SELADO)",
-        "advertisedPlatform": null,
-        "advertisedPrice": 37,
+        "advertisedTitle": "Metroid Prime Nintendo GameCube",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": 40,
         "currency": "EUR",
-        "description": "The Legend of Zelda: Echoes of Wisdom, novo e selado, nunca aberto. Versão europeia (PT/EN). Envio ou entrega em mão em Lisboa.",
+        "description": "Jogo Metroid Prime para a clássica consola Nintendo GameCube. Jogo em bom estado. Preço negociável.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wqt73hb65fhw-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i753e3jjvia03-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ayrez2jxmplp2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/x17txr0ycrtj-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0yb19rawcme41-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ayrez2jxmplp2-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -1127,8 +1218,8 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "The Legend of Zelda: Echoes of Wisdom",
-            "platform": "Switch",
+            "label": "Metroid Prime",
+            "platform": "GameCube",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
@@ -1142,8 +1233,8 @@
           },
           {
             "type": "game",
-            "label": "The Legend of Zelda: Echoes of Wisdom",
-            "platform": "Switch",
+            "label": "Metroid Prime",
+            "platform": "GameCube",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
@@ -1157,8 +1248,8 @@
           },
           {
             "type": "game",
-            "label": "The Legend of Zelda: Echoes of Wisdom",
-            "platform": "Switch",
+            "label": "Metroid Prime",
+            "platform": "GameCube",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
@@ -1169,10 +1260,25 @@
             "reproRisk": false,
             "fakeRisk": false,
             "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Metroid Prime",
+            "platform": "GameCube",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
           }
         ],
-        "visualTitle": "The Legend of Zelda: Echoes of Wisdom",
-        "visualPlatform": "Switch",
+        "visualTitle": "Metroid Prime",
+        "visualPlatform": "GameCube",
         "visualEdition": null,
         "visualRegion": "PAL",
         "visualConfidence": 0.99,
@@ -1180,10 +1286,10 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda: Echoes of Wisdom (SELADO)",
-          "advertisedPlatform": null,
-          "visualTitle": "The Legend of Zelda: Echoes of Wisdom",
-          "visualPlatform": "Switch",
+          "advertisedTitle": "Metroid Prime Nintendo GameCube",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": "Metroid Prime",
+          "visualPlatform": "GameCube",
           "visualEdition": null,
           "visualRegion": "PAL",
           "visualConfidence": 0.99,
@@ -1194,30 +1300,46 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
+      "platform": "GameCube",
+      "identifiedTarget": "GameCube",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 105,
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 85,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes",
+          "label": "Bundle",
+          "query": "gamecube consola jogos",
           "overlapTerms": [
-            "zelda"
+            "gamecube"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube",
+          "overlapTerms": [
+            "gamecube"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo",
+          "overlapTerms": [
+            "gamecube"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Single",
-      "priority": 105,
-      "dealScore": 10,
-      "effectivePrice": 37,
+      "priority": 85,
+      "dealScore": 40,
+      "effectivePrice": 40,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 37,
-        "effectivePrice": 37,
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
         "saleMode": "advertised",
         "note": null
       },
@@ -1225,8 +1347,20 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes"
+          "label": "Bundle",
+          "query": "gamecube consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube"
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo"
         }
       ],
       "verdict": "REVIEW",
@@ -1239,9 +1373,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 37,
+        "headlinePriceEur": 40,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 37,
+        "effectivePriceEur": 40,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1251,9 +1385,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-05T08:26:33.819Z",
-        "detailSelectedAt": "2026-12-05T08:33:14.598Z",
-        "detailFetchedAt": "2026-12-10T08:31:45.752Z",
+        "firstDirectObservedAt": "2026-12-10T14:25:18.582Z",
+        "detailSelectedAt": "2026-12-10T14:30:20.507Z",
+        "detailFetchedAt": "2026-12-10T14:30:45.968Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1263,5 +1397,5 @@
       }
     }
   ],
-  "generationId": "3b5c47ea-c269-49d7-b2a3-4c769e8fb060"
+  "generationId": "0451d5a9-3032-4b57-aded-9377b9a5f553"
 }
