@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T21:23:56.379Z",
-    "sourceReviewGeneratedAt": "2026-12-10T21:23:12.727Z",
-    "sourceCandidatesGeneratedAt": "2026-12-10T21:21:31.429Z",
+    "generatedAt": "2026-12-10T22:23:31.563Z",
+    "sourceReviewGeneratedAt": "2026-12-10T22:22:47.846Z",
+    "sourceCandidatesGeneratedAt": "2026-12-10T22:21:28.436Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 119,
-    "visualInputCount": 120,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 83,
+    "visualInputCount": 83,
     "enabled": true,
-    "eligibleCount": 120,
+    "eligibleCount": 83,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 4,
-      "ps1-ps2": 98,
-      "bundle": 3,
-      "other": 13
+      "zelda-nes": 0,
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 69,
+      "bundle": 12,
+      "other": 2
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 2,
+      "zelda-nes": 0,
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 5,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 3,
-      "ps1-ps2": 96,
-      "bundle": 2,
-      "other": 13
+      "gamecube": 0,
+      "ps1-ps2": 64,
+      "bundle": 11,
+      "other": 2
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 114,
+    "deferredByBudget": 77,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -76,28 +76,28 @@
       "listingTimeouts": 0
     },
     "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "promotedVisualOnlyReviewCount": 6
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10660526777",
-      "title": "Zelda - Nes - FRA - Nintendo / Loose",
-      "price": "65.00",
+      "listingId": "11168637017",
+      "title": "PlayStation 2",
+      "price": "8.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/10660526777-zelda-nes-fra-nintendo-loose",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11168637017-playstation-2",
       "components": [
         {
-          "label": "The Legend of Zelda",
-          "type": "game",
-          "platform": "NES",
+          "label": "PlayStation 2 Slim Console",
+          "type": "console",
+          "platform": "PS2",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1
+            0
           ]
         }
       ],
@@ -107,348 +107,97 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
+            "title": "PlayStation 2 Slim Console",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 8,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 8,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.125
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 8,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "3f3962727dda32484577936147ee83de26d1c726ab20bf747fa46e1d09d42111"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11168841853",
+      "title": "Ps2 grand auto theft san andreas",
+      "price": "10.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11168841853-ps2-grand-auto-theft-san-andreas",
+      "components": [
+        {
+          "label": "Grand Theft Auto: San Andreas",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Grand Theft Auto: San Andreas",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 65,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 65,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0154
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ae3c4f2f6502457e6e541b5252131a7f2b5a44661e0cd6946d492dd3d6d7d211"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11168283951",
-      "title": "Lot de 8 jeux Nintendo GameCube sans notice (2 jeux en PAL non FR)",
-      "price": "60.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11168283951-lot-de-8-jeux-nintendo-gamecube-sans-notice-2-jeux-en-pal-non-fr",
-      "components": [
-        {
-          "label": "2 Games in 1: Les Indestructibles + Le Monde de Nemo",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Animaniacs: The Great Edgar Hunt",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Cocoto Platform Jumper",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Harvest Moon: A Wonderful Life",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Les Sims: Permis de Sortir",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mat Hoffman's Pro BMX 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mystic Heroes",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SeaWorld: Shamu's Deep Sea Adventures",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "2 Games in 1: Les Indestructibles + Le Monde de Nemo",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Animaniacs: The Great Edgar Hunt",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Cocoto Platform Jumper",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Harvest Moon: A Wonderful Life",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Les Sims: Permis de Sortir",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mat Hoffman's Pro BMX 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mystic Heroes",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SeaWorld: Shamu's Deep Sea Adventures",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 8,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 60,
-        "signals": {
-          "totalUnits": 8,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 7.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7cee267d5e3b790f2a553617d09ca8335d1f9e9bf4bbdd0803cc36f2668ea628"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11168293444",
-      "title": "R4 + 500 juegos | Pokemon, Mario, Zelda..",
-      "price": "20.00",
-      "currency": "EUR",
-      "platform": "Zelda platform unconfirmed",
-      "url": "https://www.vinted.pt/items/11168293444-r4-500-juegos-pokemon-mario-zelda",
-      "components": [
-        {
-          "label": "R4 Flashcard",
-          "type": "accessory",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "R4 Flashcard",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -466,13 +215,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 20,
+        "effectiveListingPrice": 10,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 20,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
@@ -481,7 +230,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -489,23 +238,35 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "333b6d412443983b4d703711721efd9e6e0656f56e1ec7248c5492281b518542"
+      "visualInputFingerprint": "e9c1f2d27567112f7d4adf445198b3b01298beae770ee2ea4047e5105c751f1c"
     },
     {
       "source": "vinted",
-      "listingId": "11168078826",
-      "title": "Lot de 6 jeux de Nintendo ds",
-      "price": "30.00",
+      "listingId": "11156441468",
+      "title": "Lot De 21 Jeux DS / 3DS",
+      "price": "105.00",
       "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11168078826-lot-de-6-jeux-de-nintendo-ds",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11156441468-lot-de-21-jeux-ds-3ds",
       "components": [
         {
-          "label": "Astérix & Obélix XXL 2: Mission Wifix",
+          "label": "2 Jeux en 1 (Imagine / Babyz)",
           "type": "game",
           "platform": "DS",
           "edition": null,
-          "region": "EUR",
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Lapins Crétins 3D",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -513,11 +274,47 @@
           ]
         },
         {
-          "label": "Le Monde de Titeuf",
+          "label": "The Lapins Crétins La Grosse Aventure",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Lego Aventure Le Jeu Video",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mon Hotel de Luxe pour Animaux 3D",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "MySims",
           "type": "game",
           "platform": "DS",
           "edition": null,
-          "region": "EUR",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -525,11 +322,11 @@
           ]
         },
         {
-          "label": "New Super Mario Bros.",
+          "label": "Nervous Brickdown",
           "type": "game",
           "platform": "DS",
           "edition": null,
-          "region": "EUR",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -537,177 +334,9 @@
           ]
         },
         {
-          "label": "Quantum of Solace",
+          "label": "New Art Academy",
           "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Spectrobes",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Star Wars Episode III: Revenge of the Sith",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Astérix & Obélix XXL 2: Mission Wifix",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Le Monde de Titeuf",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "New Super Mario Bros.",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Quantum of Solace",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Spectrobes",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Star Wars Episode III: Revenge of the Sith",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 6,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 6,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a3544c9713948e5aa2a8182c263b1bbe8ab65ec64b07529d8c05579aea839fa1"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11156462971",
-      "title": "Lot de 10 Jeux Ps2",
-      "price": "50.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11156462971-lot-de-10-jeux-ps2",
-      "components": [
-        {
-          "label": "007: Nightfire",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "3DS",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -717,21 +346,9 @@
           ]
         },
         {
-          "label": "Cars",
+          "label": "Nintendogs + Cats",
           "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Crash Nitro Kart",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "3DS",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -741,9 +358,9 @@
           ]
         },
         {
-          "label": "GoldenEye: Rogue Agent",
+          "label": "Tomodachi Life",
           "type": "game",
-          "platform": "PS2",
+          "platform": "3DS",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -753,81 +370,9 @@
           ]
         },
         {
-          "label": "Naruto: Ultimate Ninja",
+          "label": "Zoo Resort 3D",
           "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed Most Wanted",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed Underground 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Peter Jackson's King Kong",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Stuntman",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomb Raider Legend",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tony Hawk's Proving Ground",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "3DS",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -843,8 +388,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "007: Nightfire",
-            "platform": "PS2",
+            "title": "2 Jeux en 1 (Imagine / Babyz)",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Lapins Crétins 3D",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -857,9 +416,8 @@
             ]
           },
           {
-            "title": "Cars",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "The Lapins Crétins La Grosse Aventure",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -872,8 +430,8 @@
             ]
           },
           {
-            "title": "Crash Nitro Kart",
-            "platform": "PS2",
+            "title": "Lego Aventure Le Jeu Video",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -886,8 +444,8 @@
             ]
           },
           {
-            "title": "GoldenEye: Rogue Agent",
-            "platform": "PS2",
+            "title": "Mon Hotel de Luxe pour Animaux 3D",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -900,8 +458,8 @@
             ]
           },
           {
-            "title": "Naruto: Ultimate Ninja",
-            "platform": "PS2",
+            "title": "MySims",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -914,8 +472,8 @@
             ]
           },
           {
-            "title": "Need for Speed Most Wanted",
-            "platform": "PS2",
+            "title": "Nervous Brickdown",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -928,8 +486,8 @@
             ]
           },
           {
-            "title": "Need for Speed Underground 2",
-            "platform": "PS2",
+            "title": "New Art Academy",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -942,8 +500,8 @@
             ]
           },
           {
-            "title": "Peter Jackson's King Kong",
-            "platform": "PS2",
+            "title": "Nintendogs + Cats",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -956,8 +514,8 @@
             ]
           },
           {
-            "title": "Stuntman",
-            "platform": "PS2",
+            "title": "Tomodachi Life",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -970,22 +528,8 @@
             ]
           },
           {
-            "title": "Tomb Raider Legend",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tony Hawk's Proving Ground",
-            "platform": "PS2",
+            "title": "Zoo Resort 3D",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -1005,13 +549,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 105,
         "signals": {
           "totalUnits": 11,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4.55,
+          "bundleUnitPrice": 9.55,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.22
+          "identifiedValueDensity": 0.1048
         },
         "evidence": {
           "positive": {
@@ -1020,7 +564,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 105,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -1028,20 +572,98 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "288fd8c4d1885dbbb4e61008c3424189e6a57c429c74475421e14635f857c6cc"
+      "visualInputFingerprint": "df1cdb1296e0b71ed20eec2c53b01dfd7c17f24515127a2618399a29294220e8"
     },
     {
       "source": "vinted",
-      "listingId": "11167022908",
-      "title": "Portefeuille design console Sony PlayStation 2 PS2 noir cuir Végan vintage pour collection",
-      "price": "50.00",
+      "listingId": "11168524549",
+      "title": "Herdy gerdy ps2",
+      "price": "6.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11167022908-portefeuille-design-console-sony-playstation-2-ps2-noir-cuir-vegan-vintage-pour-collection",
+      "url": "https://www.vinted.pt/items/11168524549-herdy-gerdy-ps2",
       "components": [
         {
-          "label": "PlayStation 2 Wallet",
-          "type": "accessory",
+          "label": "Herdy Gerdy",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Herdy Gerdy",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 6,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 6,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 6,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "aa60314e8c7c5272b9d93cf36e509dce783ba879de96b34792067a15a04cbe25"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11168531123",
+      "title": "🎮 mafia ps2 completo – edizione italiana 🇮🇹",
+      "price": "11.99",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11168531123-mafia-ps2-completo-edizione-italiana",
+      "components": [
+        {
+          "label": "Mafia",
+          "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": null,
@@ -1058,7 +680,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 Wallet",
+            "title": "Mafia",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -1083,13 +705,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 11.99,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 50,
+          "bundleUnitPrice": 11.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
+          "identifiedValueDensity": 0.0834
         },
         "evidence": {
           "positive": {
@@ -1098,20 +720,93 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 11.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "3feee0f6273bb66e4d31614d9e4f3aed37b0f0ce64f1d975b1e87fbd13a274c9"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11168530323",
+      "title": "Ubisoft Rainbow Six 3 Gioco PlayStation 2 Shooter Tactical",
+      "price": "12.48",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11168530323-ubisoft-rainbow-six-3-gioco-playstation-2-shooter-tactical",
+      "components": [
+        {
+          "label": "Tom Clancy's Rainbow Six 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Tom Clancy's Rainbow Six 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 12.48,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 12.48,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0801
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 12.48,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
       },
-      "visualInputFingerprint": "49ddfb7571752973b33fe0f901c54a39ee6cdfed49855d358c15020eb1826ca8"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "8fe3995c148a1cb05b61ae858cc22b58356e7f726f70125bab2fe6cbbafb2559"
     }
   ]
 }
