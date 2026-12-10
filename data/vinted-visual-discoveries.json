@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T07:23:21.175Z",
-    "sourceReviewGeneratedAt": "2026-12-10T07:22:43.610Z",
-    "sourceCandidatesGeneratedAt": "2026-12-10T07:21:31.081Z",
+    "generatedAt": "2026-12-10T08:23:52.727Z",
+    "sourceReviewGeneratedAt": "2026-12-10T08:22:53.668Z",
+    "sourceCandidatesGeneratedAt": "2026-12-10T08:21:43.200Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 54,
-    "visualInputCount": 55,
+    "freshCandidateInputCount": 36,
+    "visualInputCount": 37,
     "enabled": true,
-    "eligibleCount": 55,
+    "eligibleCount": 37,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 43,
-      "bundle": 6,
-      "other": 3
+      "gamecube": 3,
+      "ps1-ps2": 29,
+      "bundle": 0,
+      "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 3,
-      "bundle": 1,
+      "zelda-other": 2,
+      "gamecube": 1,
+      "ps1-ps2": 2,
+      "bundle": 0,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 40,
-      "bundle": 5,
-      "other": 3
+      "zelda-other": 0,
+      "gamecube": 2,
+      "ps1-ps2": 27,
+      "bundle": 0,
+      "other": 2
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 49,
+    "deferredByBudget": 31,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,17 +56,17 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 3,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "primaryTransientRetries": 2,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
@@ -81,19 +81,31 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "10984302825",
-      "title": "Jeux Nes Zelda",
+      "listingId": "10839901085",
+      "title": "The legend of Zelda NES",
       "price": "65.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/10984302825-jeux-nes-zelda",
+      "url": "https://www.vinted.pt/items/10839901085-the-legend-of-zelda-nes",
       "components": [
+        {
+          "label": "NES Game Sleeve",
+          "type": "accessory",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
         {
           "label": "The Legend of Zelda",
           "type": "game",
           "platform": "NES",
           "edition": null,
-          "region": "PAL",
+          "region": "FAH",
           "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
@@ -103,9 +115,23 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
+          {
+            "title": "NES Game Sleeve",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
           {
             "title": "The Legend of Zelda",
             "platform": "NES",
@@ -121,22 +147,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "medium",
+        "saleMode": "whole-lot",
+        "confidence": "high",
         "format": "newline",
-        "warnings": [
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "warnings": [],
         "marketplace": "vinted",
         "effectiveListingPrice": 65,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 65,
+          "bundleUnitPrice": 32.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0154
+          "identifiedValueDensity": 0.0308
         },
         "evidence": {
           "positive": {
@@ -147,142 +171,131 @@
             "quantitySignalsConflict": false,
             "listingWideAskingPrice": 65,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "753e772194a81921c0999a4c734f9ad4cb50afedaf539c6f527d8ef03a375d5c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11130552007",
-      "title": "Lote 2 juegos ps1",
-      "price": "20.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11130552007-lote-2-juegos-ps1",
-      "components": [
-        {
-          "label": "Jeremy McGrath Super Cross 98",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mike Tyson Boxing",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Jeremy McGrath Super Cross 98",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mike Tyson Boxing",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 20,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 10,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
-            "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "77258d060c8d69e5f5df1567c548dc818aada4e46b08e1f749e1d99780c1c4f2"
+      "visualPlatformCorrection": {
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "b5fadf6917027b42d5632f99d898d1186c17ab94dae0f2cea4fe992784a69d2d"
     },
     {
       "source": "vinted",
-      "listingId": "11154996633",
-      "title": "Nuevo! Steelbook Pack Silent Hill F & Townfall",
-      "price": "55.00",
+      "listingId": "11159313212",
+      "title": "Nintendo GameCube retro collectie spellen lot",
+      "price": "115.00",
       "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11154996633-nuevo-steelbook-pack-silent-hill-f-townfall",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11159313212-nintendo-gamecube-retro-collectie-spellen-lot",
       "components": [
         {
-          "label": "Silent Hill f Steelbook",
-          "type": "accessory",
-          "platform": null,
-          "edition": "Steelbook",
-          "region": null,
-          "confidence": 0.85,
+          "label": "Harry Potter and the Philosopher's Stone",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Silent Hill Townfall Steelbook",
-          "type": "accessory",
-          "platform": null,
-          "edition": "Steelbook",
-          "region": null,
-          "confidence": 0.85,
+          "label": "Harry Potter en de Gevangene van Azkaban",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Party 4",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Party 5",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Spyro: A Hero's Tail",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Spyro: Enter the Dragonfly",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario Strikers",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Monkey Ball",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "WarioWare, Inc.: Mega Party Games!",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -295,50 +308,146 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Silent Hill f Steelbook",
-            "platform": null,
-            "edition": "Steelbook",
+            "title": "Harry Potter and the Philosopher's Stone",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.85",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Silent Hill Townfall Steelbook",
-            "platform": null,
-            "edition": "Steelbook",
+            "title": "Harry Potter en de Gevangene van Azkaban",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.85",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Party 4",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Party 5",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Spyro: A Hero's Tail",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Spyro: Enter the Dragonfly",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Mario Strikers",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Monkey Ball",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "WarioWare, Inc.: Mega Party Games!",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 9,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 55,
+        "effectiveListingPrice": 115,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 9,
           "boxedUnits": 0,
-          "bundleUnitPrice": 27.5,
+          "bundleUnitPrice": 12.78,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0364
+          "identifiedValueDensity": 0.0783
         },
         "evidence": {
           "positive": {
@@ -347,7 +456,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 55,
+            "listingWideAskingPrice": 115,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -355,150 +464,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5851ba3ef43c2e464f1ccfe496e7cb77399a59b0ede44cfe1d5adb7a4e1571ce"
+      "visualInputFingerprint": "49544d042da06fb8cc24dd7e47adb8c64f86fd6c7043d13a0953444faf65be09"
     },
     {
       "source": "vinted",
-      "listingId": "11127657750",
-      "title": "Lote Castlevania Colección (Chronicles PS1 PAL, Symphony of the Night JAP, Dracula X PSP)",
-      "price": "420.00",
+      "listingId": "11159370191",
+      "title": "Jeu the légend of Zelda Classic nes pour game boy advance",
+      "price": "35.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11127657750-lote-castlevania-coleccion-chronicles-ps1-pal-symphony-of-the-night-jap-dracula-x-psp",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11159370191-jeu-the-legend-of-zelda-classic-nes-pour-game-boy-advance",
       "components": [
         {
-          "label": "Castlevania Chronicles",
+          "label": "NES Classics: The Legend of Zelda",
           "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
+          "platform": "GBA",
+          "edition": "NES Classics",
           "region": "PAL",
           "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Castlevania: Symphony of the Night",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Castlevania: The Dracula X Chronicles",
-          "type": "game",
-          "platform": "PSP",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Castlevania Chronicles",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Castlevania: Symphony of the Night",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Castlevania: The Dracula X Chronicles",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 420,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 140,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0071
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 420,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e6774b165f3a71bf2ba20443b046868fac9a729ebd2ee3b7942cc413326ed7bd"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11138842002",
-      "title": "Zelda Oracle of seasons GBC",
-      "price": "45.00",
-      "currency": "EUR",
-      "platform": "GBC",
-      "url": "https://www.vinted.pt/items/11138842002-zelda-oracle-of-seasons-gbc",
-      "components": [
-        {
-          "label": "The Legend of Zelda: Oracle of Seasons",
-          "type": "game",
-          "platform": "GBC",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -511,14 +494,98 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: Oracle of Seasons",
-            "platform": "GBC",
+            "title": "NES Classics: The Legend of Zelda",
+            "platform": "GBA",
+            "edition": "NES Classics",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 35,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 35,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0286
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 35,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "093401d25c05ebf5f382746bbf2ef0a8351cba6e5a9e642c98a15f8bfe1143ba"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11159600020",
+      "title": "Zelda Four Swords GBA",
+      "price": "45.00",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11159600020-zelda-four-swords-gba",
+      "components": [
+        {
+          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "EUR",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -559,7 +626,237 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "0edf11ad88c2f68f5a7c38df5fe23971b467e2760ee279bdb464cb317e5a40e5"
+      "visualInputFingerprint": "f77d91c827d0b198c257150ad77b7b8da177974b3b9d55ce3fc2043682e7bebc"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11159352629",
+      "title": "🎮 12 Jeux Playstation 1",
+      "price": "10.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11159352629-12-jeux-playstation-1",
+      "components": [
+        {
+          "label": "Colin McRae Rally",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Colin McRae Rally 2.0",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Firestorm - Thunderhawk 2",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Formula One",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Qui Veut Gagner Des Millions ?",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "TOCA World Touring Cars",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "UEFA Challenge",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Colin McRae Rally",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Colin McRae Rally 2.0",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Firestorm - Thunderhawk 2",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Formula One",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Qui Veut Gagner Des Millions ?",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "TOCA World Touring Cars",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "UEFA Challenge",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 7,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 10,
+        "signals": {
+          "totalUnits": 7,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 1.43,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.7
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 10,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "2958fd84a8ee09fd41f13379cb85a6341135126d9eb2aef314a99eff001285cd"
     }
   ]
 }

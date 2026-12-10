@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-10T07:22:43.610Z
+Generated: 2026-12-10T08:22:53.668Z
 Detail provider: direct-browser
-New candidates received: 91
+New candidates received: 44
 Carried from previous queue: 299
-Review queue considered: 390
-Uncached candidates before retention: 389
+Review queue considered: 343
+Uncached candidates before retention: 343
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 89 (0 stale + 89 over capacity)
+Evicted by queue retention: 43 (0 stale + 43 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Jeux Nes Zelda | 65.00 EUR | — | NES confirmed | Jeux Nes Zelda - Jeu Nintendo NES d'origine. Cartouche testée sur console NES. Le jeu démarre et fonctionne correctement. État esthétique conforme aux photos. Jeu vendu seul avec pochette de rangemen… | — | [Open on Vinted](https://www.vinted.pt/items/10984302825-jeux-nes-zelda) |
+| Zelda NES | The legend of Zelda NES | 65.00 EUR | — | NES confirmed | The legend of Zelda NES - Je vous propose le jeu The legend of Zelda sur NES en très bon état. Vendu sans la boîte, ni la notice Plusieurs jeux en vente sur mon espace | — | [Open on Vinted](https://www.vinted.pt/items/10839901085-the-legend-of-zelda-nes) |
 
 ## Deferred
 
@@ -32,7 +32,6 @@ Terminal detail failures evicted: 0
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - The légende of Zelda classic séries Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Vend carte Zelda NES FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,13 +318,10 @@ Terminal detail failures evicted: 0
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube retro collectie spellen lot — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Cube Nero Argentato Console testato Controller originale — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda the minish cap GBA/GBC eur — remains in bounded persistent queue; detail budget exhausted for this run
 - Porte feuille collector Zelda ocarina of time — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu the légend of Zelda Classic nes pour game boy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Oracle of seasons GBC — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack Console Nintendo GameCube Violette en Boîte + Pikmin 2 + 2 Manettes + Carte Mémoire — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeux Console Playstation 1 : Ps1 Qui Veut Gagner des Millions Junior — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Nuevo! Mega Man Legacy Collection PS4 — Explicit unsupported platform in title
+- Zelda Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
