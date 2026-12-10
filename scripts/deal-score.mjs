@@ -1,4 +1,5 @@
 import { MARKETPLACE_MEDIA_TYPES, marketplaceMediaType } from './valuation-safety.mjs';
+import { listingContents } from './listing-evaluation.mjs';
 import {
   BUYER_PROFILE_POLICY_VERSION,
   buyerProfileListingKind,
@@ -329,6 +330,17 @@ export function scoreDeal({ listing = {}, valuation = {}, buyerProfileEnforced =
     buyerProfile = { ...buyerProfile, reason: 'internal-games-only-evaluation' };
   }
 
+  // What is really for sale (#30): a manual, a box or a Japanese release is never priced as the
+  // PAL game; a lot that names an accessory (case, display stand…) is only worth a look.
+  const listingContentsKind = listingContents(listing.title, listing.description ?? '');
+  if (['manual', 'box', 'japanese'].includes(listingContentsKind) && classification !== 'Pass') {
+    classification = 'Pass';
+    warnings.push(`Listing contents guard: ${listingContentsKind === 'japanese' ? 'Japanese release, not comparable with PAL references' : `looks like the ${listingContentsKind} only, not the game`}.`);
+  } else if (listingContentsKind === 'with-accessory' && ['🔥 GRANDA BLAST', '🔥 Strong Deal'].includes(classification)) {
+    classification = '👀 Watch';
+    warnings.push('Listing contents guard: an accessory is named, so confirm what is included before treating it as a deal.');
+  }
+
   return {
     score,
     class: classification,
@@ -375,7 +387,8 @@ export function scoreDeal({ listing = {}, valuation = {}, buyerProfileEnforced =
       tinyAbsoluteSpread,
       gameCubeCollectorWatch,
       buyerProfileKind: buyerProfile.kind,
-      buyerProfileAllowsAlert: buyerProfile.allowAlert
+      buyerProfileAllowsAlert: buyerProfile.allowAlert,
+      listingContents: listingContentsKind
     }
   };
 }

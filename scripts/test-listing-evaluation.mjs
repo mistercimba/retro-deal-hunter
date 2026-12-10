@@ -56,3 +56,21 @@ assert.equal(evaluateListing({ title: 'Zelda Minish Cap GBA', price: 80 }, { val
 assert.equal(lotSummary({ bundleParse: { signals: { totalUnits: 1 } } }, 10), null, 'one item is not a lot');
 
 console.log(`Listing evaluation: ${items.length} real listings checked.`);
+
+// The shortlist uses the same reading (#30, step 3): the false deals of 10/12 stop being deals,
+// real deals keep their class. Full stored valuations, so scoreDeal runs as in production.
+{
+  const { scoreDeal } = await import('./deal-score.mjs');
+  const full = JSON.parse(await fs.readFile(new URL('../test/fixtures/deal-contents-guard-cases.json', import.meta.url), 'utf8')).items;
+  const fullById = Object.fromEntries(full.map((item) => [String(item.id), item]));
+  const score = (id) => scoreDeal({ listing: fullById[id], valuation: fullById[id].valuation });
+  for (const id of ['11106366538', '11147148377', '11117176486', '10372960870']) {
+    assert.equal(fullById[id].dealScore.class === 'Pass', false, `${id} was a deal before the guard`);
+    assert.equal(score(id).class, 'Pass', `${fullById[id].title} is not a deal`);
+  }
+  assert.equal(score('10923596984').class, '👀 Watch', 'a pack naming a display case is only worth a look');
+  assert.match(score('11106366538').warnings.join(' '), /manual only, not the game/);
+  assert.equal(score('11106366538').signals.listingContents, 'manual');
+  for (const id of ['11072532404', '11069634803']) assert.equal(score(id).class, fullById[id].dealScore.class, `${fullById[id].title} keeps its class`);
+}
+console.log('Shortlist contents guard tests passed.');
