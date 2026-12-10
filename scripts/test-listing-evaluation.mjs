@@ -74,3 +74,23 @@ console.log(`Listing evaluation: ${items.length} real listings checked.`);
   for (const id of ['11072532404', '11069634803']) assert.equal(score(id).class, fullById[id].dealScore.class, `${fullById[id].title} keeps its class`);
 }
 console.log('Shortlist contents guard tests passed.');
+
+// Stored listings are scored again with the current policy when the report is composed (#30):
+// a scoring fix reaches listings valued in earlier runs at once.
+{
+  const { buildMarketplaceValuationReportView } = await import('./marketplace-valuation-report-view.mjs');
+  const { MARKETPLACE_VALUATION_OBSERVATION_VERSION } = await import('./marketplace-valuation-queue.mjs');
+  const { VALUATION_REPORT_POLICY_VERSION } = await import('./valuation-report-policy.mjs');
+  const full = JSON.parse(await fs.readFile(new URL('../test/fixtures/deal-contents-guard-cases.json', import.meta.url), 'utf8')).items;
+  const snapshots = Object.fromEntries(full.map((listing) => [`${listing.source}:${listing.id}`, {
+    state: 'fully-valued', observationVersion: MARKETPLACE_VALUATION_OBSERVATION_VERSION, observationFingerprint: 'stored',
+    valuationReportPolicyVersion: VALUATION_REPORT_POLICY_VERSION, listing,
+  }]));
+  const view = buildMarketplaceValuationReportView({ currentListings: [], valuationQueue: { items: {}, snapshots }, feedback: {} });
+  const classOf = (id) => view.find((listing) => String(listing.id) === id)?.dealScore?.class;
+  assert.equal(full.find((listing) => String(listing.id) === '11106366538').dealScore.class, '🔥 GRANDA BLAST', 'stored with the old score');
+  assert.equal(classOf('11106366538'), 'Pass', 'rescored: manual only');
+  assert.equal(classOf('10923596984'), '👀 Watch', 'rescored: names a display case');
+  assert.equal(classOf('11072532404'), full.find((listing) => String(listing.id) === '11072532404').dealScore.class, 'a real deal keeps its class');
+}
+console.log('Report view rescoring tests passed.');
