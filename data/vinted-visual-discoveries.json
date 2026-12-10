@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T17:24:11.926Z",
-    "sourceReviewGeneratedAt": "2026-12-10T17:23:18.442Z",
-    "sourceCandidatesGeneratedAt": "2026-12-10T17:21:30.481Z",
+    "generatedAt": "2026-12-10T18:23:34.882Z",
+    "sourceReviewGeneratedAt": "2026-12-10T18:22:55.322Z",
+    "sourceCandidatesGeneratedAt": "2026-12-10T18:21:24.823Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 162,
-    "visualInputCount": 163,
+    "freshCandidateInputCount": 77,
+    "visualInputCount": 78,
     "enabled": true,
-    "eligibleCount": 163,
+    "eligibleCount": 78,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 2,
+      "zelda-nes": 1,
       "zelda-other": 3,
-      "gamecube": 2,
-      "ps1-ps2": 140,
-      "bundle": 12,
+      "gamecube": 5,
+      "ps1-ps2": 64,
+      "bundle": 1,
       "other": 4
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 2,
+      "zelda-other": 2,
+      "gamecube": 1,
       "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 139,
-      "bundle": 11,
+      "zelda-nes": 0,
+      "zelda-other": 1,
+      "gamecube": 4,
+      "ps1-ps2": 63,
+      "bundle": 0,
       "other": 4
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 157,
+    "deferredByBudget": 72,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,17 +56,17 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": false,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
@@ -75,41 +75,41 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11164619394",
-      "title": "Lot de 2 cartes mémoire gamecube",
-      "price": "10.00",
+      "listingId": "11152686644",
+      "title": "The Legend of Zelda Nes",
+      "price": "60.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11164619394-lot-de-2-cartes-memoire-gamecube",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11152686644-the-legend-of-zelda-nes",
       "components": [
         {
-          "label": "GameCube Memory Card Harry Potter Dumbledore",
+          "label": "NES Dust Sleeve",
           "type": "accessory",
-          "platform": "GameCube",
+          "platform": "NES",
           "edition": null,
           "region": null,
           "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         },
         {
-          "label": "GameCube Memory Card Harry Potter Potions",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "The Legend of Zelda",
+          "type": "game",
+          "platform": "NES",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1
           ]
         }
       ],
@@ -119,31 +119,31 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "GameCube Memory Card Harry Potter Dumbledore",
-            "platform": "GameCube",
+            "title": "NES Dust Sleeve",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           },
           {
-            "title": "GameCube Memory Card Harry Potter Potions",
-            "platform": "GameCube",
+            "title": "The Legend of Zelda",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1
             ]
           }
         ],
@@ -154,92 +154,9 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 10,
+        "effectiveListingPrice": 60,
         "signals": {
           "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 10,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "09e9e1f9ee425f0bc2786b9b6da7e782767d792603757b54b8dbab59b05265fc"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11164765313",
-      "title": "Lot 2 manettes orange neuf pour gamecube",
-      "price": "30.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11164765313-lot-2-manettes-orange-neuf-pour-gamecube",
-      "components": [
-        {
-          "label": "Nintendo GameCube Controller Orange",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller Orange",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 1,
           "boxedUnits": 0,
           "bundleUnitPrice": 30,
           "boxedUnitPrice": null,
@@ -252,34 +169,70 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 60,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
         "source": "visual"
       },
-      "visualInputFingerprint": "582302c002d6e14bea28a850984259ab6b57b5fd8e447a0db45269f442deedae"
+      "visualInputFingerprint": "6c0e56eb435e18e2a7418d3cd690457a3842e6dd60282f684310139199db1489"
     },
     {
       "source": "vinted",
-      "listingId": "11164585276",
-      "title": "Jeu Nintendo Switch The Legend of Zelda Skyward Sword",
-      "price": "40.00",
+      "listingId": "11165397325",
+      "title": "Lot Console Nintendo Gamecube + 2 Manettes + Carte Mémoire & 2 Jeux",
+      "price": "130.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11164585276-jeu-nintendo-switch-the-legend-of-zelda-skyward-sword",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11165397325-lot-console-nintendo-gamecube-2-manettes-carte-memoire-2-jeux",
       "components": [
         {
-          "label": "The Legend of Zelda: Skyward Sword HD",
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Smash Football",
           "type": "game",
-          "platform": "Switch",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "NBA Street Vol. 2",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
@@ -291,12 +244,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: Skyward Sword HD",
-            "platform": "Switch",
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -307,285 +260,44 @@
             "sourceImageIndexes": [
               0
             ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 40,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 40,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
           },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c8c83dd8d54c23e266899ea53fc0bb0a9980d78624da1b859ad51ffc925c8410"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11164835112",
-      "title": "Pack 3 juegos Nintendo DS para niñas: Galops, Léa Passion y Girls Life",
-      "price": "8.00",
-      "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11164835112-pack-3-juegos-nintendo-ds-para-ninas-galops-lea-passion-y-girls-life",
-      "components": [
-        {
-          "label": "Equitation Galops 1 à 4",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Girls Life Beauty Experience",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Léa Passion Mariages de rêve",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
           {
-            "title": "Equitation Galops 1 à 4",
-            "platform": "DS",
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Girls Life Beauty Experience",
-            "platform": "DS",
+            "title": "Mario Smash Football",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Léa Passion Mariages de rêve",
-            "platform": "DS",
+            "title": "NBA Street Vol. 2",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 8,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2.67,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.375
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a3c515043e6724e5ba7e9e502b7900bbc4d4c025d50f30f70d03fd6e195a290d"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11164683983",
-      "title": "Lot jeux ps2 ps4",
-      "price": "12.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11164683983-lot-jeux-ps2-ps4",
-      "components": [
-        {
-          "label": "Call of Duty: Infinite Warfare",
-          "type": "game",
-          "platform": "PS4",
-          "edition": "Legacy Edition",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dragon Ball FighterZ",
-          "type": "game",
-          "platform": "PS4",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 3",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Virtua Fighter 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Call of Duty: Infinite Warfare",
-            "platform": null,
-            "edition": "Legacy Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dragon Ball FighterZ",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 3",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Virtua Fighter 4",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -599,13 +311,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 12,
+        "effectiveListingPrice": 130,
         "signals": {
           "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3,
+          "bundleUnitPrice": 32.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
+          "identifiedValueDensity": 0.0308
         },
         "evidence": {
           "positive": {
@@ -614,7 +326,112 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12,
+            "listingWideAskingPrice": 130,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "3b867e3c9cf8a782721b1c8a84385a1c358866ebb56f55c09bd7d1bf8baf2a5c"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11165744117",
+      "title": "2 jeux Nintendo ds",
+      "price": "40.00",
+      "currency": "EUR",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11165744117-2-jeux-nintendo-ds",
+      "components": [
+        {
+          "label": "Mario Kart 7",
+          "type": "game",
+          "platform": "3DS",
+          "edition": null,
+          "region": "EUR",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Kart DS",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": "EUR",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Mario Kart 7",
+            "platform": "3DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Kart DS",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 40,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 20,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.05
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 40,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -622,7 +439,138 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "fdd28392cafeb87383297e06e2f3fb30975a692a96a1c2f9ef66e240e140aff6"
+      "visualInputFingerprint": "b059b0e60ff6b53f72e20afa50eaa4597c2eb60c4a57d14c4c7e456cac966d70"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11165625682",
+      "title": "Lot PS2 +jeux",
+      "price": "100.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11165625682-lot-ps2-jeux",
+      "components": [
+        {
+          "label": "PlayStation 2 DualShock Controller",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Memory Card",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Slim Console",
+          "type": "console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 2 DualShock Controller",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Memory Card",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Slim Console",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 100,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 33.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.03
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 100,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "8bbdaa8d06f2036a41e6a4960ac419c699ae439f070a136c0c49be016c762ea1"
     }
   ]
 }

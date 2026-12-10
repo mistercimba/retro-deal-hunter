@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-10T17:23:18.442Z
+Generated: 2026-12-10T18:22:55.322Z
 Detail provider: direct-browser
-New candidates received: 224
+New candidates received: 117
 Carried from previous queue: 299
-Review queue considered: 523
-Uncached candidates before retention: 520
+Review queue considered: 416
+Uncached candidates before retention: 416
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 220 (0 stale + 220 over capacity)
+Evicted by queue retention: 116 (0 stale + 116 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,15 +22,16 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda NES Game Case (Read Description!) | 7.50 EUR | — | NES confirmed | The Legend of Zelda NES Game Case (Read Description!) - Universal game case with high quality printed cover of The Legend of Zelda on photopaper. Message me for case with cover request or for combine… | — | [Open on Vinted](https://www.vinted.pt/items/11154168363-the-legend-of-zelda-nes-game-case-read-description) |
+| Zelda NES | The Legend of Zelda Nes | 60.00 EUR | — | NES confirmed | The Legend of Zelda Nes - Cartouche en bon état | — | [Open on Vinted](https://www.vinted.pt/items/11152686644-the-legend-of-zelda-nes) |
 
 ## Deferred
 
 - Zelda collection 7 en 1 pour gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy advance sp + Zelda collection 7 en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Juego The Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda - Nes - FRA - Nintendo / Loose — remains in bounded persistent queue; detail budget exhausted for this run
@@ -304,6 +305,7 @@ Terminal detail failures evicted: 0
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +325,3 @@ Terminal detail failures evicted: 0
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube retro collectie spellen lot — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot nintendo game cube avec câbles et jeux — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot 2 manettes orange neuf pour gamecube — Obvious non-game/accessory/packaging listing
-- Suporte para PlayStation 2 — Obvious non-game/accessory/packaging listing
-- Action replay Nintendo ds — Obvious non-game/accessory/packaging listing
