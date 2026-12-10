@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T14:25:18.582Z",
+    "generatedAt": "2026-12-10T17:25:51.627Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 216,
+    "feedbackSuppressedCount": 236,
     "feedbackSuppressedReasons": {
-      "terminal-card:per-item-catalogue": 13,
-      "terminal-card:unsupported-platform": 127,
-      "terminal-card:standalone-accessory": 72,
+      "terminal-card:standalone-accessory": 74,
+      "terminal-card:per-item-catalogue": 14,
+      "terminal-card:unsupported-platform": 144,
       "terminal-card:wanted-only": 4
     },
-    "directLinksFound": 1500,
-    "candidates": 4,
+    "directLinksFound": 1509,
+    "candidates": 3,
     "eligible": 79,
-    "newCandidates": 4,
+    "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19215,
-    "reviewQueueRemaining": 19215,
+    "detailDeferred": 19228,
+    "reviewQueueRemaining": 19228,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -61,6 +61,17 @@
         {
           "label": "Bundle",
           "query": "lote jogos retro",
+          "pageCap": 4,
+          "pagesFetched": 2,
+          "uniqueIds": 78,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Bundle",
+          "query": "lote ps2",
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
@@ -71,44 +82,33 @@
         },
         {
           "label": "Bundle",
-          "query": "lote ps2",
-          "pageCap": 4,
-          "pagesFetched": 1,
-          "uniqueIds": 39,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Bundle",
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 88,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 88,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
           "query": "lote gamecube",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 75,
-          "seenStreak": 0,
+          "uniqueIds": 74,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -119,7 +119,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -140,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -195,7 +195,7 @@
           "query": "lote nintendo 64",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -217,11 +217,11 @@
           "query": "lote game boy color",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -272,7 +272,7 @@
           "query": "nintendo ds consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 78,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -284,7 +284,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -348,11 +348,11 @@
           "label": "Sega",
           "query": "lote jogos sega",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
@@ -360,7 +360,7 @@
           "query": "consola sega",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 43,
+          "uniqueIds": 42,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -416,7 +416,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 38,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -426,7 +426,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -437,7 +437,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,48 +469,48 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 92,
+      "queuedForVisual": 93,
       "attemptedListings": 4,
       "completedThisRun": 86,
-      "cacheHitsThisRun": 83,
+      "cacheHitsThisRun": 82,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 6,
+      "deferredThisRun": 7,
       "noImagesThisRun": 0,
       "imagesSelected": 18,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 76504,
+      "elapsedMs": 64825,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 1,
-        "fallbackApiRequests": 7,
-        "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 4,
-        "transientRetries": 4,
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 6,
+        "primaryTransientRetries": 1,
+        "fallbackTransientRetries": 2,
+        "transientRetries": 3,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "deferred": 6,
-        "completed": 153
+        "completed": 166,
+        "deferred": 7
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 2,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
-    "priceDropCount": 0,
-    "notifiablePriceDropCount": 0,
-    "reviewCount": 4,
+    "priceDropCount": 1,
+    "notifiablePriceDropCount": 1,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,45 +519,41 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJA2QM",
-      "url": "https://www.olx.pt/d/anuncio/jogos-de-culto-para-a-nintendo-wii-lote-ou-individual-IDJA2QM.html",
-      "title": "Jogos de Culto para a Nintendo Wii - Lote ou individual",
-      "description": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's Adventure - Vendido - Resident Evil: Wii Edition 15€ - Beyblade: Metal Fusion - Counter Leone 7€ - Legend of Zelda Twilight Princess 18€ - Monster Hunter 3 Tri 10€ Preço ajustado conforme o número de jogos comprados. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
+      "id": "IDJA33T",
+      "url": "https://www.olx.pt/d/anuncio/jogos-infantis-para-wii-lote-ou-individual-IDJA33T.html",
+      "title": "Jogos Infantis para Wii - Lote ou Individual",
+      "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey 7€ - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
       "price": 10,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/9h97a3xbi7zv3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/f5cir8g65yj9-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dutzap0y58a31-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/eyeqi7twlh003-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i3yvv0lzujtf3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qz1rvaa74tfn3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T14:30:24.476Z",
+      "fetchedAt": "2026-12-10T17:33:54.389Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos de Culto para a Nintendo Wii - Lote ou individual",
+        "advertisedTitle": "Jogos Infantis para Wii - Lote ou Individual",
         "advertisedPlatform": "Wii",
         "advertisedPrice": 10,
         "currency": "EUR",
-        "description": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's Adventure - Vendido - Resident Evil: Wii Edition 15€ - Beyblade: Metal Fusion - Counter Leone 7€ - Legend of Zelda Twilight Princess 18€ - Monster Hunter 3 Tri 10€ Preço ajustado conforme o número de jogos comprados. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
+        "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey 7€ - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/9h97a3xbi7zv3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/f5cir8g65yj9-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dutzap0y58a31-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/eyeqi7twlh003-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i3yvv0lzujtf3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qz1rvaa74tfn3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 6,
           "soldSignal": true,
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
@@ -566,11 +562,26 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "MadWorld",
+            "label": "Asterix at the Olympic Games",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Harry Potter and the Order of the Phoenix",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": true,
@@ -581,11 +592,11 @@
           },
           {
             "type": "game",
-            "label": "Pokémon Battle Revolution",
+            "label": "Wii Party",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -596,11 +607,11 @@
           },
           {
             "type": "game",
-            "label": "Metroid: Other M",
+            "label": "Dora's Big Birthday Adventure",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -611,41 +622,11 @@
           },
           {
             "type": "game",
-            "label": "Okami",
+            "label": "Disney Princess: Enchanted Journey",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "PokéPark Wii: Pikachu's Adventure",
-            "platform": "Wii",
-            "edition": "Nintendo Selects",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Resident Evil: Wii Edition",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -656,11 +637,11 @@
           },
           {
             "type": "game",
-            "label": "Beyblade: Metal Fusion - Counter Leone",
+            "label": "Rayman Raving Rabbids: Return to the Past",
             "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -670,29 +651,14 @@
             "packagingOnly": false
           },
           {
-            "type": "game",
-            "label": "The Legend of Zelda: Twilight Princess",
+            "type": "item-count",
+            "label": "Wii games lot overview",
             "platform": "Wii",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
+            "region": null,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Monster Hunter 3 Tri",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
+            "count": 6,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -709,7 +675,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos de Culto para a Nintendo Wii - Lote ou individual",
+          "advertisedTitle": "Jogos Infantis para Wii - Lote ou Individual",
           "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
@@ -745,25 +711,8 @@
           "confidenceBonus": 5
         },
         {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "overlapTerms": [
-            "lote",
-            "wii"
-          ],
-          "confidenceBonus": 5
-        },
-        {
           "label": "Console Lead",
           "query": "nintendo wii consola",
-          "overlapTerms": [
-            "wii"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
           "overlapTerms": [
             "wii"
           ],
@@ -790,23 +739,11 @@
         },
         {
           "label": "Bundle",
-          "query": "lote nintendo wii"
+          "query": "consola nintendo jogos"
         },
         {
           "label": "Console Lead",
           "query": "nintendo wii consola"
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
-        },
-        {
-          "label": "Bundle",
-          "query": "consola nintendo jogos"
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii"
         }
       ],
       "verdict": "REVIEW",
@@ -827,34 +764,29 @@
         "missingAccessories": [],
         "priceVariants": [
           {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
-          },
-          {
-            "priceEur": 14,
-            "status": "unknown",
-            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
-          },
-          {
             "priceEur": 7,
             "status": "unknown",
-            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
+            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
           },
           {
             "priceEur": 18,
             "status": "unknown",
-            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
+            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
           },
           {
-            "priceEur": 10,
+            "priceEur": 7,
             "status": "unknown",
-            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M 14€ - Okami - Vendido - PokéPark Wii: Pikachu's A"
+            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
           }
         ],
         "conditionNotes": [
@@ -865,70 +797,135 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-09-13T10:34:02.471Z",
-        "detailSelectedAt": "2026-12-10T14:30:20.507Z",
-        "detailFetchedAt": "2026-12-10T14:30:24.476Z",
+        "firstDirectObservedAt": "2026-12-10T14:25:18.582Z",
+        "detailSelectedAt": "2026-12-10T17:32:26.446Z",
+        "detailFetchedAt": "2026-12-10T17:33:54.389Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 380
+        "detailDeferredRunsBeforeSelection": 1
+      },
+      "marketplaceEvent": {
+        "type": "PRICE_DROP",
+        "previousPrice": 30,
+        "currentPrice": 10,
+        "dropAmount": 20,
+        "dropPercent": 66.7,
+        "detectedAt": "2026-12-10T17:25:51.627Z"
+      },
+      "notification": {
+        "shouldNotify": true,
+        "key": "olx:IDJA33T",
+        "deltas": [
+          "new-listing"
+        ],
+        "surface": "olx-price-drop",
+        "reason": "price-drop",
+        "notifiedAt": "2026-12-10T17:25:51.627Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJvYyy",
-      "url": "https://www.olx.pt/d/anuncio/zelda-tears-of-kigdom-edio-colecionador-IDJvYyy.html",
-      "title": "Zelda Tears of Kigdom Edição Colecionador",
-      "description": "Vendo a Edição de Colecionador do jogo The Legend of Zelda: Tears of the Kingdom para a Nintendo Switch. Artigo de coleção, tratado com extremo rigor. A caixa exterior está intacta (sem cantos amolgados ou rasgões) e os conteúdos interiores estão completos e em estado de loja. Conteúdos da Edição (Tudo 100% Original e Completo): Jogo físico (Cartucho na caixa original) SteelBook Exclusivo da edição Livro de llustrações (Artbook) de capa dura Póster Metálico (Iconart) Conjunto de 4 Pins exclusivos Caixa de colecic original com todos os berços interiores.",
-      "price": 120,
+      "id": "IDG9Tji",
+      "url": "https://www.olx.pt/d/anuncio/2-jogos-gameboy-advance-nintendo-IDG9Tji.html",
+      "title": "2 Jogos Gameboy Advance - Nintendo",
+      "description": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ correio registado",
+      "price": 30,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ep8lsqp3ivvt3-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ep8lsqp3ivvt3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7y88hr21mzkx2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/77m44ryz2kvm2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0ahicn5nepo12-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ep8lsqp3ivvt3-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zbzwdnomkgjd1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/w2ynl0sz4zom3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T14:32:07.976Z",
+      "fetchedAt": "2026-12-10T17:32:50.157Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Zelda Tears of Kigdom Edição Colecionador",
-        "advertisedPlatform": null,
-        "advertisedPrice": 120,
+        "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 30,
         "currency": "EUR",
-        "description": "Vendo a Edição de Colecionador do jogo The Legend of Zelda: Tears of the Kingdom para a Nintendo Switch. Artigo de coleção, tratado com extremo rigor. A caixa exterior está intacta (sem cantos amolgados ou rasgões) e os conteúdos interiores estão completos e em estado de loja. Conteúdos da Edição (Tudo 100% Original e Completo): Jogo físico (Cartucho na caixa original) SteelBook Exclusivo da edição Livro de llustrações (Artbook) de capa dura Póster Metálico (Iconart) Conjunto de 4 Pins exclusivos Caixa de colecic original com todos os berços interiores.",
+        "description": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ correio registado",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ep8lsqp3ivvt3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7y88hr21mzkx2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/77m44ryz2kvm2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0ahicn5nepo12-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ep8lsqp3ivvt3-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zbzwdnomkgjd1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/w2ynl0sz4zom3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
-          "perItemPrice": null,
+          "perItemPrice": 15,
           "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
+          "statedCount": 2,
+          "soldSignal": true,
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": [
-            "cantos amolgados ou rasgoes e os conteudos interiores estao completos e em estado de loja"
-          ]
+          "exclusions": []
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "The Legend of Zelda: Tears of the Kingdom Collector's Edition",
-            "platform": "Switch",
-            "edition": "Collector's Edition",
-            "region": null,
+            "label": "Lara Croft Tomb Raider: Legend",
+            "platform": "GBA",
+            "edition": null,
+            "region": "USA",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pokémon Pinball: Ruby & Sapphire",
+            "platform": "GBA",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pokémon FireRed Version",
+            "platform": "GBA",
+            "edition": null,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+            "platform": "GBA",
+            "edition": null,
+            "region": "USA",
             "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
@@ -948,8 +945,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda Tears of Kigdom Edição Colecionador",
-          "advertisedPlatform": null,
+          "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
+          "advertisedPlatform": "GBA",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -960,6 +957,11 @@
         },
         "conflicts": [
           {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 15 EUR per item; advertised price is not a whole-lot price."
+          },
+          {
             "type": "excluded-item-visible",
             "severity": "high",
             "message": "An item visible in photos may be explicitly excluded by the listing text."
@@ -968,39 +970,56 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 100,
+      "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
+          "label": "Bundle",
+          "query": "lote gameboy",
           "overlapTerms": [
-            "zelda"
+            "gameboy"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gameboy advance",
+          "overlapTerms": [
+            "gameboy",
+            "advance"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
       "priority": 125,
-      "dealScore": 90,
-      "effectivePrice": 120,
-      "priceNote": null,
+      "dealScore": 70,
+      "effectivePrice": 30,
+      "priceNote": "Descrição indica 15 EUR cada",
       "priceInterpretation": {
-        "advertisedPrice": 120,
-        "effectivePrice": 120,
-        "saleMode": "advertised",
-        "note": null
+        "advertisedPrice": 30,
+        "effectivePrice": null,
+        "saleMode": "per-item",
+        "note": "Descrição indica 15 EUR cada"
       },
-      "skipAutomatedValuation": false,
+      "skipAutomatedValuation": true,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
+          "label": "Bundle",
+          "query": "lote gameboy"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gameboy advance"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
         }
       ],
       "verdict": "REVIEW",
@@ -1013,21 +1032,44 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 120,
+        "headlinePriceEur": 30,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 120,
+        "effectivePriceEur": 30,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
+        "priceVariants": [
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+          },
+          {
+            "priceEur": 1.5,
+            "status": "unknown",
+            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+          },
+          {
+            "priceEur": 3.5,
+            "status": "unknown",
+            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-07T23:24:57.621Z",
-        "detailSelectedAt": "2026-12-08T02:29:35.137Z",
-        "detailFetchedAt": "2026-12-10T14:32:07.976Z",
+        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
+        "detailSelectedAt": "2026-11-29T11:30:32.815Z",
+        "detailFetchedAt": "2026-12-10T17:32:50.157Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1038,45 +1080,82 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJL0ZA",
-      "url": "https://www.olx.pt/d/anuncio/jogo-para-consola-nintendo-switch-zelda-skyward-sword-hd-IDJL0ZA.html",
-      "title": "Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD",
-      "description": "Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD. Consulte as imagens e os dados deste anúncio para confirmar todas as características do artigo.",
-      "price": 59.99,
+      "id": "IDGhHvX",
+      "url": "https://www.olx.pt/d/anuncio/consolas-ps2-fat-ps2-slim-89-jogos-IDGhHvX.html",
+      "title": "Consolas PS2 fat + ps2 slim + 89 jogos",
+      "description": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The Arcade Games - com caixa e manual - 10,00€ Astérix & Obélix - XXL - com caixa e manual - 5,00€ VENDIDO Astérix & Obélix - XXL2 - com caixa e manual - 5,00€ VENDIDO Auto Modellista - RARO - com caixa e manual - 35,00€ VENDIDO Bionicle Heroes - com caixa e manual - 5,00€ Brave: The Search for Spirit Dancer - com caixa e manual - 5,00€ VENDIDO Burnout - com caixa - 5,00€ Burnout 2: Point of Impact - com caixa e manual - 5,00€ VENDIDO Burnout 3: Takedown - com caixa e manual - 5,00€ VENDIDO Burnout Dominator - com caixa e manual - 5,00€ Burnout Revenge - com caixa e manual - 5,00€ VENDIDO Buzz! Junior: Corridas Loucas - com caixa - 5,00€ VENDIDO Call of Duty 3 - com caixa e manual - 5,00€ VENDIDO Colin McRae Rally 3 - com caixa e manual - 5,00€ VENDIDO Crash Bandicoot - The Wrath of Cortex - com caixa e manual - 10,00€ VENDIDO Crash of the Titans - com caixa e manual - 10,00€ Crash Twinsanity - com caixa e manual - 10,00€ Crash Tag Team Racing - com caixa e manual - 10,00€ VENDIDO Disney - Pixar Wall-E - com caixa e manual - 5,00€ Disney's Donald Duck PK x 2 - com caixa e manual - 5,00€ cada VENDIDO Disney's Donald Duck Quack Attack - com caixa e manual - 5,00€ VENDIDO Driv3r - com caixa e manual - 5,00€ VENDIDO EyeToy: Play 3 - com caixa e manual - 3,00€ EyeToy: Play Sports - com caixa e manual - 3,00€ Fifa 09 - com caixa e manual - 5,00€ VENDIDO Fifa Street - apenas cd - 2,00€ Fifa Street 2 - com caixa e manual - 5,00€ VENDIDO Freedom Fighters - apenas cd - 2,00€ VENDIDO Gadget & Gadgetinis - com caixa e manual - 5,00€ Garfiel - com caixa e manual - 5,00€ Garfiel 2 - com caixa e manual - 5,00€ VENDIDO Garfiel - Al Rescate de Arlene - RARO - com caixa e manual - 25,00€ VENDIDO Garfiel - Lasagna World Tour - com caixa e manual - 5,00€ VENDIDO Gran Turismo 3 A-spec - com caixa e manual - 10,00€ VENDIDO Gran Turismo 4 - com caixa - 10,00€ VENDIDO Grand Theft Auto: Liberty City Stories - com caixa e manual - 10,00€ VENDIDO Grand Theft Auto: San Andreas - com caixa e manual - 15,00€ VENDIDO Harry Potter e a Ordem da Fénix - com caixa e manual - 5,00€ Jak and Daxter: The Percursor Legacy - com caixa -10,00€ VENDIDO Jak and Daxter: The Percursor Legacy platinum - com caixa - 5,00€ Jak II: Renegade - com caixa e manual - 10,00€ VENDIDO Jak 3 - com caixa e manual - 10,00€ VENDIDO Jak X - com caixa e manual - 20,00€ VENDIDO Lara Croft Tomb Raider: The Angel of Darkness - com caixa e manual - 5,00€ VENDIDO Lego Star Wars II: The Original Triology - com caixa e manual - 8,00€ VENDIDO Lego Star Wars: The Video Game - com caixa e manual - 8,00€ Malice - RARO - com caixa e manual - 15,00€ VENDIDO Mercenaries 2 World in Flames - com caixa e manual - 5,00€ Mortal Kombat: Deception - com caixa e manual - 10,00€ VENDIDO MTX: Mototrax - com caixa - 5,00€ VENDIDO Naruto Shippuden Ultimate Ninja 4 - com caixa e manual - 15,00€ VENDIDO Need for Speed Carbon - com caixa - 5,00€ VENDIDO Need for Speed ProStreet - com caixa e manual - 5,00€ VENDIDO Offroad Extreme - Special Edition - com caixa e manual - 5,00€ Os Sims 2 Animais de Estimação - com caixa e manual - 5,00€ Os Sims 2 Náufragos - com caixa - 5,00€ Over The Hedge - com caixa e manual - 5,00€ Pacific Warrios II: Dogfight! - com caixa e manual - 5,00€ Peter Jackson's King Kong The Official Game of The Movie - com caixa - 5,00€ Pinball Hall of Fame - com caixa 5,00€ Ratchet & Clank - com caixa e manual - 20,00€ VENDIDO Ratchet & Clank 2 - com caixa e manual - 20,00€ VENDIDO Ratchet & Clank 3 - com caixa e manual - 20,00€ VENDIDO Ratchet: Gladiator - com caixa e manual - 20,00€ Rayman Revolution - com caixa e manual - 10,00€ VENDIDO Rune Viking Warlord - RARO - com caixa e manual - 15,00€ SingStar Latino - com caixa e manual - 3,00€ VENDIDO SingStar Pop - com caixa e manual - 3,00€ SingStar Pop Hits - com caixa e manual - 3,00€ VENDIDO Sly 2: Bando de Espertalhões - com caixa e manual - 20,00€ VENDIDO Sly 3 - com caixa e manual - 25,00€ VENDIDO Stuntman Ignition - com caixa e manual - 5,00€ Soulcalibur II - com caixa e manual - 15,00€ VENDIDO Soulcalibur III - com caixa e manual - 15,00€ VENDIDO Stuart Little 3: Uma Grande Aventura Fotográfica - com caixa e manual - 5,00€ Street Fighter EX3 - com caixa e manual - 15,00€ VENDIDO Taito Legends - com caixa e manual - 10,00€ VENDIDO Taito Legends 2 - com caixa e manual - 10,00€ VENDIDO Tom & Jerry in War of the Whiskers - com caixa e manual - 5,00€ VENDIDO Tekken 4 - com caixa e manual - 10,00€ VENDIDO Tekken 5 - com caixa e manual - 10,00€ VENDIDO Tetris Worlds - com caixa e manual - 10,00€ The Incredibles - Os Super-Heróis - com caixa e manual - 5,00€ Tom Clay's Splinter Cell - com caixa e manual - 5,00€ V-Rally 3 - com caixa e manual - 5,00€ VENDIDO",
+      "price": 50,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ij4dlmeh5jvf2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/la6oacphschh-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ij4dlmeh5jvf2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7dn3z547801x-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ij4dlmeh5jvf2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/la6oacphschh-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mmrwwtultxo22-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/awdjhrixtdwz2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/cfybgy4vecvv2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/42ntfcnxfmxa3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/la6oacphschh-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T14:30:33.739Z",
+      "fetchedAt": "2026-12-10T17:34:53.454Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 59.99,
+        "advertisedTitle": "Consolas PS2 fat + ps2 slim + 89 jogos",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 50,
         "currency": "EUR",
-        "description": "Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD. Consulte as imagens e os dados deste anúncio para confirmar todas as características do artigo.",
+        "description": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The Arcade Games - com caixa e manual - 10,00€ Astérix & Obélix - XXL - com caixa e manual - 5,00€ VENDIDO Astérix & Obélix - XXL2 - com caixa e manual - 5,00€ VENDIDO Auto Modellista - RARO - com caixa e manual - 35,00€ VENDIDO Bionicle Heroes - com caixa e manual - 5,00€ Brave: The Search for Spirit Dancer - com caixa e manual - 5,00€ VENDIDO Burnout - com caixa - 5,00€ Burnout 2: Point of Impact - com caixa e manual - 5,00€ VENDIDO Burnout 3: Takedown - com caixa e manual - 5,00€ VENDIDO Burnout Dominator - com caixa e manual - 5,00€ Burnout Revenge - com caixa e manual - 5,00€ VENDIDO Buzz! Junior: Corridas Loucas - com caixa - 5,00€ VENDIDO Call of Duty 3 - com caixa e manual - 5,00€ VENDIDO Colin McRae Rally 3 - com caixa e manual - 5,00€ VENDIDO Crash Bandicoot - The Wrath of Cortex - com caixa e manual - 10,00€ VENDIDO Crash of the Titans - com caixa e manual - 10,00€ Crash Twinsanity - com caixa e manual - 10,00€ Crash Tag Team Racing - com caixa e manual - 10,00€ VENDIDO Disney - Pixar Wall-E - com caixa e manual - 5,00€ Disney's Donald Duck PK x 2 - com caixa e manual - 5,00€ cada VENDIDO Disney's Donald Duck Quack Attack - com caixa e manual - 5,00€ VENDIDO Driv3r - com caixa e manual - 5,00€ VENDIDO EyeToy: Play 3 - com caixa e manual - 3,00€ EyeToy: Play Sports - com caixa e manual - 3,00€ Fifa 09 - com caixa e manual - 5,00€ VENDIDO Fifa Street - apenas cd - 2,00€ Fifa Street 2 - com caixa e manual - 5,00€ VENDIDO Freedom Fighters - apenas cd - 2,00€ VENDIDO Gadget & Gadgetinis - com caixa e manual - 5,00€ Garfiel - com caixa e manual - 5,00€ Garfiel 2 - com caixa e manual - 5,00€ VENDIDO Garfiel - Al Rescate de Arlene - RARO - com caixa e manual - 25,00€ VENDIDO Garfiel - Lasagna World Tour - com caixa e manual - 5,00€ VENDIDO Gran Turismo 3 A-spec - com caixa e manual - 10,00€ VENDIDO Gran Turismo 4 - com caixa - 10,00€ VENDIDO Grand Theft Auto: Liberty City Stories - com caixa e manual - 10,00€ VENDIDO Grand Theft Auto: San Andreas - com caixa e manual - 15,00€ VENDIDO Harry Potter e a Ordem da Fénix - com caixa e manual - 5,00€ Jak and Daxter: The Percursor Legacy - com caixa -10,00€ VENDIDO Jak and Daxter: The Percursor Legacy platinum - com caixa - 5,00€ Jak II: Renegade - com caixa e manual - 10,00€ VENDIDO Jak 3 - com caixa e manual - 10,00€ VENDIDO Jak X - com caixa e manual - 20,00€ VENDIDO Lara Croft Tomb Raider: The Angel of Darkness - com caixa e manual - 5,00€ VENDIDO Lego Star Wars II: The Original Triology - com caixa e manual - 8,00€ VENDIDO Lego Star Wars: The Video Game - com caixa e manual - 8,00€ Malice - RARO - com caixa e manual - 15,00€ VENDIDO Mercenaries 2 World in Flames - com caixa e manual - 5,00€ Mortal Kombat: Deception - com caixa e manual - 10,00€ VENDIDO MTX: Mototrax - com caixa - 5,00€ VENDIDO Naruto Shippuden Ultimate Ninja 4 - com caixa e manual - 15,00€ VENDIDO Need for Speed Carbon - com caixa - 5,00€ VENDIDO Need for Speed ProStreet - com caixa e manual - 5,00€ VENDIDO Offroad Extreme - Special Edition - com caixa e manual - 5,00€ Os Sims 2 Animais de Estimação - com caixa e manual - 5,00€ Os Sims 2 Náufragos - com caixa - 5,00€ Over The Hedge - com caixa e manual - 5,00€ Pacific Warrios II: Dogfight! - com caixa e manual - 5,00€ Peter Jackson's King Kong The Official Game of The Movie - com caixa - 5,00€ Pinball Hall of Fame - com caixa 5,00€ Ratchet & Clank - com caixa e manual - 20,00€ VENDIDO Ratchet & Clank 2 - com caixa e manual - 20,00€ VENDIDO Ratchet & Clank 3 - com caixa e manual - 20,00€ VENDIDO Ratchet: Gladiator - com caixa e manual - 20,00€ Rayman Revolution - com caixa e manual - 10,00€ VENDIDO Rune Viking Warlord - RARO - com caixa e manual - 15,00€ SingStar Latino - com caixa e manual - 3,00€ VENDIDO SingStar Pop - com caixa e manual - 3,00€ SingStar Pop Hits - com caixa e manual - 3,00€ VENDIDO Sly 2: Bando de Espertalhões - com caixa e manual - 20,00€ VENDIDO Sly 3 - com caixa e manual - 25,00€ VENDIDO Stuntman Ignition - com caixa e manual - 5,00€ Soulcalibur II - com caixa e manual - 15,00€ VENDIDO Soulcalibur III - com caixa e manual - 15,00€ VENDIDO Stuart Little 3: Uma Grande Aventura Fotográfica - com caixa e manual - 5,00€ Street Fighter EX3 - com caixa e manual - 15,00€ VENDIDO Taito Legends - com caixa e manual - 10,00€ VENDIDO Taito Legends 2 - com caixa e manual - 10,00€ VENDIDO Tom & Jerry in War of the Whiskers - com caixa e manual - 5,00€ VENDIDO Tekken 4 - com caixa e manual - 10,00€ VENDIDO Tekken 5 - com caixa e manual - 10,00€ VENDIDO Tetris Worlds - com caixa e manual - 10,00€ The Incredibles - Os Super-Heróis - com caixa e manual - 5,00€ Tom Clay's Splinter Cell - com caixa e manual - 5,00€ V-Rally 3 - com caixa e manual - 5,00€ VENDIDO",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ij4dlmeh5jvf2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7dn3z547801x-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ij4dlmeh5jvf2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/la6oacphschh-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mmrwwtultxo22-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/awdjhrixtdwz2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/cfybgy4vecvv2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/42ntfcnxfmxa3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/la6oacphschh-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
+          "bundle": true,
+          "perItemPrice": 5,
           "materialFromPhotos": false,
           "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
+          "soldSignal": true,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "PlayStation 2 Fat Console Box",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "console",
+            "label": "PlayStation 2 Slim Console Box",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -1086,8 +1165,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD",
-          "advertisedPlatform": "Switch",
+          "advertisedTitle": "Consolas PS2 fat + ps2 slim + 89 jogos",
+          "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1096,271 +1175,66 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis shared budget exhausted (8 Gemini API requests per run)"
-      },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 59.99,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 59.99,
-        "effectivePrice": 59.99,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "consola nintendo jogos"
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 59.99,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 59.99,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-10T14:25:18.582Z",
-        "detailSelectedAt": "2026-12-10T14:30:20.507Z",
-        "detailFetchedAt": "2026-12-10T14:30:33.739Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDHE330",
-      "url": "https://www.olx.pt/d/anuncio/metroid-prime-nintendo-gamecube-IDHE330.html",
-      "title": "Metroid Prime Nintendo GameCube",
-      "description": "Jogo Metroid Prime para a clássica consola Nintendo GameCube. Jogo em bom estado. Preço negociável.",
-      "price": 40,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ayrez2jxmplp2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ayrez2jxmplp2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/x17txr0ycrtj-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0yb19rawcme41-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ayrez2jxmplp2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-10T14:30:45.968Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Metroid Prime Nintendo GameCube",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": 40,
-        "currency": "EUR",
-        "description": "Jogo Metroid Prime para a clássica consola Nintendo GameCube. Jogo em bom estado. Preço negociável.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ayrez2jxmplp2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/x17txr0ycrtj-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0yb19rawcme41-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ayrez2jxmplp2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
+        "conflicts": [
           {
-            "type": "game",
-            "label": "Metroid Prime",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 5 EUR per item; advertised price is not a whole-lot price."
           },
           {
-            "type": "game",
-            "label": "Metroid Prime",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Metroid Prime",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Metroid Prime",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
           }
         ],
-        "visualTitle": "Metroid Prime",
-        "visualPlatform": "GameCube",
-        "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Metroid Prime Nintendo GameCube",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": "Metroid Prime",
-          "visualPlatform": "GameCube",
-          "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "GameCube",
-      "identifiedTarget": "GameCube",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 130,
-      "identifiedTargetPriority": 85,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "Bundle",
-          "query": "gamecube consola jogos",
+          "query": "ps2 consola jogos",
           "overlapTerms": [
-            "gamecube"
+            "ps2"
           ],
           "confidenceBonus": 5
         },
         {
-          "label": "GameCube",
-          "query": "jogos gamecube",
+          "label": "Bundle",
+          "query": "consola ps2 com jogos",
           "overlapTerms": [
-            "gamecube"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo",
-          "overlapTerms": [
-            "gamecube"
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 85,
-      "dealScore": 40,
-      "effectivePrice": 40,
-      "priceNote": null,
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 65,
+      "effectivePrice": 50,
+      "priceNote": "Descrição indica 5 EUR cada",
       "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
-        "saleMode": "advertised",
-        "note": null
+        "advertisedPrice": 50,
+        "effectivePrice": null,
+        "saleMode": "per-item",
+        "note": "Descrição indica 5 EUR cada"
       },
-      "skipAutomatedValuation": false,
+      "skipAutomatedValuation": true,
       "triageVersion": 4,
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "gamecube consola jogos"
+          "query": "ps2 consola jogos"
         },
         {
           "label": "Bundle",
-          "query": "consola nintendo jogos"
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube"
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo"
+          "query": "consola ps2 com jogos"
         }
       ],
       "verdict": "REVIEW",
@@ -1373,29 +1247,467 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
+        "headlinePriceEur": 50,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
+        "effectivePriceEur": 50,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
+        "priceVariants": [
+          {
+            "priceEur": 80,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 80,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 2,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 2,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 8,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 8,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The "
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
         "firstDirectObservedAt": "2026-12-10T14:25:18.582Z",
-        "detailSelectedAt": "2026-12-10T14:30:20.507Z",
-        "detailFetchedAt": "2026-12-10T14:30:45.968Z",
+        "detailSelectedAt": "2026-12-10T17:32:26.446Z",
+        "detailFetchedAt": "2026-12-10T17:34:53.454Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
       }
     }
   ],
-  "generationId": "0451d5a9-3032-4b57-aded-9377b9a5f553"
+  "generationId": "6cacab82-dccc-4dfe-985b-0bd5558b1539"
 }

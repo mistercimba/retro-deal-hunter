@@ -3398,7 +3398,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-02T11:38:49.840Z",
+      "fetchedAt": "2026-12-10T17:34:27.936Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de jogos PC originais",
@@ -6815,7 +6815,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:48.027Z",
+      "fetchedAt": "2026-12-10T17:33:02.210Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Antigos para Spectrum Lote 7",
@@ -10899,7 +10899,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:53.754Z",
+      "fetchedAt": "2026-12-10T17:33:11.479Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos PC",
@@ -13246,7 +13246,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:45.173Z",
+      "fetchedAt": "2026-12-10T17:32:58.977Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 Jogos Nintendo Ds",
@@ -14204,7 +14204,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:38.738Z",
+      "fetchedAt": "2026-12-10T17:32:50.157Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
@@ -14230,63 +14230,18 @@
         },
         "visualEvidence": [
           {
-            "type": "item-count",
-            "label": "2 Game Boy Advance Cartridges for Sale",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
             "type": "game",
             "label": "Lara Croft Tomb Raider: Legend",
             "platform": "GBA",
             "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.95,
+            "region": "USA",
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Teenage Mutant Ninja Turtles Tournament Fighters",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "fake-risk",
-            "label": "Counterfeit/Bootleg TMNT Tournament Fighters GBA Cartridge (Unofficial Release/Bootleg)",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": true,
-            "fakeRisk": true,
             "packagingOnly": false
           },
           {
@@ -14294,9 +14249,9 @@
             "label": "Pokémon Pinball: Ruby & Sapphire",
             "platform": "GBA",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
+            "region": "EUR",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": true,
             "blocksAutomatedValuation": false,
@@ -14309,11 +14264,26 @@
             "label": "Pokémon FireRed Version",
             "platform": "GBA",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
+            "region": "EUR",
+            "confidence": 0.99,
             "sourceImageIndex": 2,
             "count": 0,
             "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+            "platform": "GBA",
+            "edition": null,
+            "region": "USA",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
@@ -14349,11 +14319,6 @@
             "type": "excluded-item-visible",
             "severity": "high",
             "message": "An item visible in photos may be explicitly excluded by the listing text."
-          },
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
           }
         ],
         "confidence": "medium",
@@ -14674,7 +14639,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:32.779Z",
+      "fetchedAt": "2026-12-10T17:32:38.149Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 7 Jogos Nintendo Wii (Need For Speed, Just Dance, Wii Sports Resort)",
@@ -15857,7 +15822,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:30.844Z",
+      "fetchedAt": "2026-12-10T17:32:37.584Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos Nintendo Wii Originais (Mario Kart / Mario Galaxy 2 / Mario Party 8)",
@@ -16208,7 +16173,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T23:32:41.539Z",
+      "fetchedAt": "2026-12-10T17:34:27.437Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 - jogos novos para PC (também vendidos separadamente)",
@@ -16538,7 +16503,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:05.395Z",
+      "fetchedAt": "2026-12-10T17:33:36.917Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 jogos Nintendo DS",
@@ -17549,7 +17514,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:02.879Z",
+      "fetchedAt": "2026-12-10T17:33:36.042Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "3 jogos Nintendo 3DS (2 Super Mario e Ridge Racer)",
@@ -18318,7 +18283,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:31:28.894Z",
+      "fetchedAt": "2026-12-10T17:32:30.690Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Coleção Nintendo DS e 3DS - Pokémon e Zelda (Completos)",
@@ -21881,7 +21846,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:36.901Z",
+      "fetchedAt": "2026-12-10T17:32:49.251Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo DS/3DS - 2 jogos",
@@ -22190,7 +22155,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:44.483Z",
+      "fetchedAt": "2026-12-10T17:32:56.510Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "3 Jogos Nintendo DS - tudo por 9€",
@@ -22521,7 +22486,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:47.649Z",
+      "fetchedAt": "2026-12-10T17:33:00.076Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de jogos 3ds e ds",
@@ -22673,7 +22638,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:50.640Z",
+      "fetchedAt": "2026-12-10T17:33:05.435Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 jogos para GameBoy Adanvce",
@@ -23613,7 +23578,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:10.541Z",
+      "fetchedAt": "2026-12-10T17:33:46.987Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Suporte nintendo 64 jogos",
@@ -23707,7 +23672,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:51.673Z",
+      "fetchedAt": "2026-12-10T17:34:05.290Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 3 Cabos S-Video (Mini-DIN 4 Pinos) para Vídeo / Retro Gaming",
@@ -25311,7 +25276,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T02:31:31.082Z",
+      "fetchedAt": "2026-12-10T17:35:02.922Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Vendo lote de 4 jogos originais para a Sega Dreamcast",
@@ -32526,7 +32491,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T02:30:37.762Z",
+      "fetchedAt": "2026-12-10T17:33:10.294Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote 4 jogos playstation 2",
@@ -38262,7 +38227,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T02:31:30.303Z",
+      "fetchedAt": "2026-12-10T17:35:00.089Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos Sega Dreamcast Originais - Classicos",
@@ -39172,7 +39137,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T02:30:33.575Z",
+      "fetchedAt": "2026-12-10T17:32:42.097Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos Sega Master System / Caixas / Manuais / Cartuchos",
@@ -41452,7 +41417,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:31:36.201Z",
+      "fetchedAt": "2026-12-10T17:32:45.653Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "The Legend of Zelda – NES Classics (Game Boy Advance) – Original",
@@ -42886,7 +42851,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:33.929Z",
+      "fetchedAt": "2026-12-10T17:32:40.730Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos Nintendo Wii",
@@ -43869,7 +43834,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T02:30:17.178Z",
+      "fetchedAt": "2026-12-10T17:33:08.334Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos SEGA MEGA DRIVE - Pack m6",
@@ -44065,7 +44030,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T02:31:28.443Z",
+      "fetchedAt": "2026-12-10T17:34:56.454Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Vendo lote de jogos para PC e SEGA.",
@@ -47693,7 +47658,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T23:32:04.773Z",
+      "fetchedAt": "2026-12-10T17:35:11.790Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Manual jogo Nintendo DS The Legend of Zelda Phantom Hourglass",
@@ -47911,7 +47876,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:31:45.752Z",
+      "fetchedAt": "2026-12-10T17:34:38.211Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda: Echoes of Wisdom (SELADO)",
@@ -51604,7 +51569,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:15.379Z",
+      "fetchedAt": "2026-12-10T17:33:57.635Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Equipamentos Cisco Usados – Lote ou Unidades (Best Offer)",
@@ -54497,7 +54462,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T02:31:27.477Z",
+      "fetchedAt": "2026-12-10T17:34:50.472Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de jogos ps2 PS3 PS4 PSP e xbox",
@@ -56517,7 +56482,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T02:31:25.547Z",
+      "fetchedAt": "2026-12-10T17:34:56.698Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo game gear pack 4 in 1",
@@ -59652,8 +59617,8 @@
       "id": "IDJA33T",
       "url": "https://www.olx.pt/d/anuncio/jogos-infantis-para-wii-lote-ou-individual-IDJA33T.html",
       "title": "Jogos Infantis para Wii - Lote ou Individual",
-      "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix 10€ - Wii Party - Vendido - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey 7€ - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
-      "price": 30,
+      "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey 7€ - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
+      "price": 10,
       "currency": "EUR",
       "image": "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
       "images": [
@@ -59665,14 +59630,14 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-28T11:32:46.000Z",
+      "fetchedAt": "2026-12-10T17:33:54.389Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Infantis para Wii - Lote ou Individual",
         "advertisedPlatform": "Wii",
-        "advertisedPrice": 30,
+        "advertisedPrice": 10,
         "currency": "EUR",
-        "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix 10€ - Wii Party - Vendido - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey 7€ - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
+        "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey 7€ - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
         "images": [
           "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
           "https://ireland.apollo.olxcdn.com:443/v1/files/i3yvv0lzujtf3-PT/image",
@@ -59714,7 +59679,7 @@
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
-            "excluded": false,
+            "excluded": true,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
@@ -59782,11 +59747,11 @@
           },
           {
             "type": "item-count",
-            "label": "6 Wii games overview",
+            "label": "Wii games lot overview",
             "platform": "Wii",
             "edition": null,
             "region": null,
-            "confidence": 0.98,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 6,
             "excluded": false,
@@ -69473,7 +69438,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:31:35.200Z",
+      "fetchedAt": "2026-12-10T17:32:34.143Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda Link Between Worlds 3DS",
@@ -70663,7 +70628,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:01.598Z",
+      "fetchedAt": "2026-12-10T17:33:27.431Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 jogos gameboy color / 1 jogo gameboy advance",
@@ -75410,7 +75375,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T23:32:01.613Z",
+      "fetchedAt": "2026-12-10T17:35:06.278Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "369 JOGOS Game Boy Advance e SP",
@@ -79872,7 +79837,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-03T20:32:19.142Z",
+      "fetchedAt": "2026-12-10T17:34:30.489Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "3 Jogos Wii U - Pokkén Tournament, Super Smash Bros e Splatoon",
@@ -95512,7 +95477,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:19.206Z",
+      "fetchedAt": "2026-12-10T17:34:08.304Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos para Computador - Lote",
@@ -97378,7 +97343,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:35.676Z",
+      "fetchedAt": "2026-12-10T17:32:43.989Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 Jogos Game Boy Advance - W.I.T.C.H. + Pro Tennis WTA Tour (Originais)",
@@ -121155,7 +121120,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:31:38.875Z",
+      "fetchedAt": "2026-12-10T17:34:31.953Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda - Echoes of Wisdom - Nintendo Switch",
@@ -127457,7 +127422,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:31:39.362Z",
+      "fetchedAt": "2026-12-10T17:34:33.999Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda Tears Of the Kingdom",
@@ -131595,7 +131560,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-08T05:32:02.222Z",
+      "fetchedAt": "2026-12-10T17:35:09.365Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 4 jogos de GBC",
@@ -133105,7 +133070,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:31:29.972Z",
+      "fetchedAt": "2026-12-10T17:32:31.656Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de 4 Quadros Super Mario e Zelda",
@@ -133696,7 +133661,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:41.600Z",
+      "fetchedAt": "2026-12-10T17:32:53.325Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos educativos Lote de 3, puzzles, ver fotos",
@@ -134268,7 +134233,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T20:31:15.618Z",
+      "fetchedAt": "2026-12-10T17:33:03.625Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de relogios",
@@ -134339,7 +134304,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:51.641Z",
+      "fetchedAt": "2026-12-10T17:33:06.887Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote brinquedos oferecer",
@@ -134615,7 +134580,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:54.824Z",
+      "fetchedAt": "2026-12-10T17:33:13.244Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de dez DVDs",
@@ -135055,7 +135020,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:56.333Z",
+      "fetchedAt": "2026-12-10T17:33:15.848Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de moedas sortido",
@@ -135123,7 +135088,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:58.166Z",
+      "fetchedAt": "2026-12-10T17:33:16.530Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 4kgs. de brinquedos para crianças de 3 a 6 anos",
@@ -135190,7 +135155,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:33:11.011Z",
+      "fetchedAt": "2026-12-10T17:33:18.668Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de cassetes",
@@ -135343,7 +135308,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:08.023Z",
+      "fetchedAt": "2026-12-10T17:33:20.811Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote DVDS Infantis vários",
@@ -135422,7 +135387,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:00.573Z",
+      "fetchedAt": "2026-12-10T17:33:21.577Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote DVDS Natureza Selvagem Originais",
@@ -135501,7 +135466,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:10.564Z",
+      "fetchedAt": "2026-12-10T17:33:23.847Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 5 DVDS Saw Originaus valor Lote",
@@ -135650,7 +135615,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:16.594Z",
+      "fetchedAt": "2026-12-10T17:33:25.556Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 Camisas Dormir Menina, 8-10A",
@@ -135791,7 +135756,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:19.323Z",
+      "fetchedAt": "2026-12-10T17:33:29.050Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de rodas e casquilhos",
@@ -135861,7 +135826,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:20.297Z",
+      "fetchedAt": "2026-12-10T17:33:30.676Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de carregadores",
@@ -136017,7 +135982,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:22.055Z",
+      "fetchedAt": "2026-12-10T17:33:33.772Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote roupa criança - 5/6 anos",
@@ -136088,7 +136053,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:05.703Z",
+      "fetchedAt": "2026-12-10T17:33:39.759Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 18 postais variados não circulados.",
@@ -136260,7 +136225,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:08.062Z",
+      "fetchedAt": "2026-12-10T17:33:40.490Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de peças para bijuteria",
@@ -136331,7 +136296,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:30.535Z",
+      "fetchedAt": "2026-12-10T17:33:42.926Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 13 revistas Selecções do Mundo de Aventuras",
@@ -136414,7 +136379,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:31.174Z",
+      "fetchedAt": "2026-12-10T17:33:44.047Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 5 cinzeirs antigos.",
@@ -136481,7 +136446,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:09.319Z",
+      "fetchedAt": "2026-12-10T17:33:46.740Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de brinquedos - Comboios",
@@ -136548,7 +136513,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:35.875Z",
+      "fetchedAt": "2026-12-10T17:33:50.110Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 6 pares de calçado N.40 - tudo 5€",
@@ -136611,7 +136576,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:13.054Z",
+      "fetchedAt": "2026-12-10T17:33:53.259Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de jogos e puzzles antigos",
@@ -136884,7 +136849,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:44.066Z",
+      "fetchedAt": "2026-12-10T17:33:56.347Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de calcas de ganga",
@@ -136947,7 +136912,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:16.206Z",
+      "fetchedAt": "2026-12-10T17:33:59.434Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote cassetes VHS desenhos animados",
@@ -137027,7 +136992,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:47.465Z",
+      "fetchedAt": "2026-12-10T17:34:01.282Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote de peças decorativas",
@@ -137095,7 +137060,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:17.965Z",
+      "fetchedAt": "2026-12-10T17:34:02.590Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de brinquedos militares em plástico com veículos e figuras",
@@ -137315,7 +137280,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:52.901Z",
+      "fetchedAt": "2026-12-10T17:34:05.702Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote madeiras variadas - tudo 4€",
@@ -137598,7 +137563,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:21.535Z",
+      "fetchedAt": "2026-12-10T17:34:09.437Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote roupa menina 9 / 10 Anos",
@@ -137816,7 +137781,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:24.725Z",
+      "fetchedAt": "2026-12-10T17:34:13.530Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote sandálias e havaianas menina",
@@ -138454,7 +138419,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T14:32:59.383Z",
+      "fetchedAt": "2026-12-10T17:34:20.942Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 5 puzzles (completos)",
@@ -138613,7 +138578,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T14:33:01.445Z",
+      "fetchedAt": "2026-12-10T17:34:21.339Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos lote. Jogos vintage",
@@ -138895,7 +138860,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T02:30:57.745Z",
+      "fetchedAt": "2026-12-10T17:34:25.083Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote de 3 jogos completos",
@@ -139705,7 +139670,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:25.329Z",
+      "fetchedAt": "2026-12-10T17:34:41.179Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 15 peças menino (6 a 12 meses)",
@@ -142984,7 +142949,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:31.709Z",
+      "fetchedAt": "2026-12-10T17:34:45.930Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de roupa menino 12 meses",
@@ -143722,7 +143687,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:42.711Z",
+      "fetchedAt": "2026-12-10T17:32:55.830Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Utensílios uteis de cozinha",
@@ -145857,7 +145822,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:12.431Z",
+      "fetchedAt": "2026-12-10T17:33:50.780Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote selos Açores",
@@ -147060,7 +147025,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:36.083Z",
+      "fetchedAt": "2026-12-10T17:34:44.837Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Camisas menino.",
@@ -150850,7 +150815,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:29:55.075Z",
+      "fetchedAt": "2026-12-10T17:35:08.766Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos Ps2",
@@ -152752,7 +152717,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:28.260Z",
+      "fetchedAt": "2026-12-10T17:34:41.622Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de roupa menino",
@@ -154848,7 +154813,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:31:44.961Z",
+      "fetchedAt": "2026-12-10T17:34:37.452Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda ocarina of time",
@@ -155920,7 +155885,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:31:31.953Z",
+      "fetchedAt": "2026-12-10T17:32:34.919Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos game Boy Advance Megaman & Castlevania",
@@ -156777,7 +156742,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:32:10.774Z",
+      "fetchedAt": "2026-12-10T17:34:14.787Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote guarda jóias porcelana",
@@ -159869,7 +159834,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:22.266Z",
+      "fetchedAt": "2026-12-10T17:34:11.171Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote vasos plantas",
@@ -160427,7 +160392,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T08:31:41.830Z",
+      "fetchedAt": "2026-12-10T17:34:35.149Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda Ocarina of Time Novo Selado - Nintendo Switch 2",
@@ -162416,7 +162381,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T17:31:39.687Z",
+      "fetchedAt": "2026-12-10T17:32:47.183Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Sensores Estacionamento lote 25 unid. revenda",
@@ -162460,8 +162425,7 @@
         },
         "conflicts": [],
         "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "visualEvidenceStatus": "completed"
       }
     },
     "IDBjwPH": {
@@ -163394,7 +163358,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:30:39.673Z",
+      "fetchedAt": "2026-12-10T17:32:52.272Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote, conjunto de roupa. (7 peças)",
@@ -165550,9 +165514,321 @@
         "conflicts": [],
         "confidence": "text-only",
         "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis shared budget exhausted (8 Gemini API requests per run)"
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDIVMyo": {
+      "detailSchemaVersion": 5,
+      "id": "IDIVMyo",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-conjuntos-macaces-xsstu-IDIVMyo.html",
+      "title": "Lote de conjuntos/macacões (XS;S;TU)",
+      "description": "- Conjuntos incriveis, desportivos como para a praia - Macacões confortáveis - Marcas como Shein, Lojas locais, Prozis...",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/d67s73a6t2v02-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d67s73a6t2v02-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dynowh422iuv2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uwpnri248inf-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bhac5fq57c4w2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/l0ju7oqum0qj2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d67s73a6t2v02-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-10T17:33:32.383Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote de conjuntos/macacões (XS;S;TU)",
+        "advertisedPlatform": null,
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "- Conjuntos incriveis, desportivos como para a praia - Macacões confortáveis - Marcas como Shein, Lojas locais, Prozis...",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d67s73a6t2v02-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dynowh422iuv2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uwpnri248inf-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bhac5fq57c4w2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/l0ju7oqum0qj2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d67s73a6t2v02-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote de conjuntos/macacões (XS;S;TU)",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "completed"
+      }
+    },
+    "IDJL2Pm": {
+      "detailSchemaVersion": 5,
+      "id": "IDJL2Pm",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-vrias-peas-antigas-IDJL2Pm.html",
+      "title": "Lote de várias peças antigas",
+      "description": "Lote de várias peças antigas com preços variados.",
+      "price": 1,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/2awkqkiadmjr1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2awkqkiadmjr1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2awkqkiadmjr1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-10T17:34:17.555Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote de várias peças antigas",
+        "advertisedPlatform": null,
+        "advertisedPrice": 1,
+        "currency": "EUR",
+        "description": "Lote de várias peças antigas com preços variados.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2awkqkiadmjr1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2awkqkiadmjr1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote de várias peças antigas",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDJL2Rk": {
+      "detailSchemaVersion": 5,
+      "id": "IDJL2Rk",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-vrias-peas-antigas-IDJL2Rk.html",
+      "title": "Lote de várias peças antigas",
+      "description": "Lote de várias peças antigas com preços variados.",
+      "price": 1,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/5nlmyp7g7ldl-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5nlmyp7g7ldl-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5nlmyp7g7ldl-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-10T17:34:18.097Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote de várias peças antigas",
+        "advertisedPlatform": null,
+        "advertisedPrice": 1,
+        "currency": "EUR",
+        "description": "Lote de várias peças antigas com preços variados.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5nlmyp7g7ldl-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5nlmyp7g7ldl-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote de várias peças antigas",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      }
+    },
+    "IDGhHvX": {
+      "detailSchemaVersion": 5,
+      "id": "IDGhHvX",
+      "url": "https://www.olx.pt/d/anuncio/consolas-ps2-fat-ps2-slim-89-jogos-IDGhHvX.html",
+      "title": "Consolas PS2 fat + ps2 slim + 89 jogos",
+      "description": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The Arcade Games - com caixa e manual - 10,00€ Astérix & Obélix - XXL - com caixa e manual - 5,00€ VENDIDO Astérix & Obélix - XXL2 - com caixa e manual - 5,00€ VENDIDO Auto Modellista - RARO - com caixa e manual - 35,00€ VENDIDO Bionicle Heroes - com caixa e manual - 5,00€ Brave: The Search for Spirit Dancer - com caixa e manual - 5,00€ VENDIDO Burnout - com caixa - 5,00€ Burnout 2: Point of Impact - com caixa e manual - 5,00€ VENDIDO Burnout 3: Takedown - com caixa e manual - 5,00€ VENDIDO Burnout Dominator - com caixa e manual - 5,00€ Burnout Revenge - com caixa e manual - 5,00€ VENDIDO Buzz! Junior: Corridas Loucas - com caixa - 5,00€ VENDIDO Call of Duty 3 - com caixa e manual - 5,00€ VENDIDO Colin McRae Rally 3 - com caixa e manual - 5,00€ VENDIDO Crash Bandicoot - The Wrath of Cortex - com caixa e manual - 10,00€ VENDIDO Crash of the Titans - com caixa e manual - 10,00€ Crash Twinsanity - com caixa e manual - 10,00€ Crash Tag Team Racing - com caixa e manual - 10,00€ VENDIDO Disney - Pixar Wall-E - com caixa e manual - 5,00€ Disney's Donald Duck PK x 2 - com caixa e manual - 5,00€ cada VENDIDO Disney's Donald Duck Quack Attack - com caixa e manual - 5,00€ VENDIDO Driv3r - com caixa e manual - 5,00€ VENDIDO EyeToy: Play 3 - com caixa e manual - 3,00€ EyeToy: Play Sports - com caixa e manual - 3,00€ Fifa 09 - com caixa e manual - 5,00€ VENDIDO Fifa Street - apenas cd - 2,00€ Fifa Street 2 - com caixa e manual - 5,00€ VENDIDO Freedom Fighters - apenas cd - 2,00€ VENDIDO Gadget & Gadgetinis - com caixa e manual - 5,00€ Garfiel - com caixa e manual - 5,00€ Garfiel 2 - com caixa e manual - 5,00€ VENDIDO Garfiel - Al Rescate de Arlene - RARO - com caixa e manual - 25,00€ VENDIDO Garfiel - Lasagna World Tour - com caixa e manual - 5,00€ VENDIDO Gran Turismo 3 A-spec - com caixa e manual - 10,00€ VENDIDO Gran Turismo 4 - com caixa - 10,00€ VENDIDO Grand Theft Auto: Liberty City Stories - com caixa e manual - 10,00€ VENDIDO Grand Theft Auto: San Andreas - com caixa e manual - 15,00€ VENDIDO Harry Potter e a Ordem da Fénix - com caixa e manual - 5,00€ Jak and Daxter: The Percursor Legacy - com caixa -10,00€ VENDIDO Jak and Daxter: The Percursor Legacy platinum - com caixa - 5,00€ Jak II: Renegade - com caixa e manual - 10,00€ VENDIDO Jak 3 - com caixa e manual - 10,00€ VENDIDO Jak X - com caixa e manual - 20,00€ VENDIDO Lara Croft Tomb Raider: The Angel of Darkness - com caixa e manual - 5,00€ VENDIDO Lego Star Wars II: The Original Triology - com caixa e manual - 8,00€ VENDIDO Lego Star Wars: The Video Game - com caixa e manual - 8,00€ Malice - RARO - com caixa e manual - 15,00€ VENDIDO Mercenaries 2 World in Flames - com caixa e manual - 5,00€ Mortal Kombat: Deception - com caixa e manual - 10,00€ VENDIDO MTX: Mototrax - com caixa - 5,00€ VENDIDO Naruto Shippuden Ultimate Ninja 4 - com caixa e manual - 15,00€ VENDIDO Need for Speed Carbon - com caixa - 5,00€ VENDIDO Need for Speed ProStreet - com caixa e manual - 5,00€ VENDIDO Offroad Extreme - Special Edition - com caixa e manual - 5,00€ Os Sims 2 Animais de Estimação - com caixa e manual - 5,00€ Os Sims 2 Náufragos - com caixa - 5,00€ Over The Hedge - com caixa e manual - 5,00€ Pacific Warrios II: Dogfight! - com caixa e manual - 5,00€ Peter Jackson's King Kong The Official Game of The Movie - com caixa - 5,00€ Pinball Hall of Fame - com caixa 5,00€ Ratchet & Clank - com caixa e manual - 20,00€ VENDIDO Ratchet & Clank 2 - com caixa e manual - 20,00€ VENDIDO Ratchet & Clank 3 - com caixa e manual - 20,00€ VENDIDO Ratchet: Gladiator - com caixa e manual - 20,00€ Rayman Revolution - com caixa e manual - 10,00€ VENDIDO Rune Viking Warlord - RARO - com caixa e manual - 15,00€ SingStar Latino - com caixa e manual - 3,00€ VENDIDO SingStar Pop - com caixa e manual - 3,00€ SingStar Pop Hits - com caixa e manual - 3,00€ VENDIDO Sly 2: Bando de Espertalhões - com caixa e manual - 20,00€ VENDIDO Sly 3 - com caixa e manual - 25,00€ VENDIDO Stuntman Ignition - com caixa e manual - 5,00€ Soulcalibur II - com caixa e manual - 15,00€ VENDIDO Soulcalibur III - com caixa e manual - 15,00€ VENDIDO Stuart Little 3: Uma Grande Aventura Fotográfica - com caixa e manual - 5,00€ Street Fighter EX3 - com caixa e manual - 15,00€ VENDIDO Taito Legends - com caixa e manual - 10,00€ VENDIDO Taito Legends 2 - com caixa e manual - 10,00€ VENDIDO Tom & Jerry in War of the Whiskers - com caixa e manual - 5,00€ VENDIDO Tekken 4 - com caixa e manual - 10,00€ VENDIDO Tekken 5 - com caixa e manual - 10,00€ VENDIDO Tetris Worlds - com caixa e manual - 10,00€ The Incredibles - Os Super-Heróis - com caixa e manual - 5,00€ Tom Clay's Splinter Cell - com caixa e manual - 5,00€ V-Rally 3 - com caixa e manual - 5,00€ VENDIDO",
+      "price": 50,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/la6oacphschh-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/la6oacphschh-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mmrwwtultxo22-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/awdjhrixtdwz2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/cfybgy4vecvv2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/42ntfcnxfmxa3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/la6oacphschh-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-10T17:34:53.454Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Consolas PS2 fat + ps2 slim + 89 jogos",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 50,
+        "currency": "EUR",
+        "description": "- Consola ps2 fat com caixa, manuais, 2 comandos, cabo de energia, cabo AV - 80,00€ VENDIDA - Consola ps2 slim com caixa, manuais, 1 comando, cabo de energia, cabo AV, base vertical - 80,00€ VENDIDA Jogos: 1945 I&II The Arcade Games - com caixa e manual - 10,00€ Astérix & Obélix - XXL - com caixa e manual - 5,00€ VENDIDO Astérix & Obélix - XXL2 - com caixa e manual - 5,00€ VENDIDO Auto Modellista - RARO - com caixa e manual - 35,00€ VENDIDO Bionicle Heroes - com caixa e manual - 5,00€ Brave: The Search for Spirit Dancer - com caixa e manual - 5,00€ VENDIDO Burnout - com caixa - 5,00€ Burnout 2: Point of Impact - com caixa e manual - 5,00€ VENDIDO Burnout 3: Takedown - com caixa e manual - 5,00€ VENDIDO Burnout Dominator - com caixa e manual - 5,00€ Burnout Revenge - com caixa e manual - 5,00€ VENDIDO Buzz! Junior: Corridas Loucas - com caixa - 5,00€ VENDIDO Call of Duty 3 - com caixa e manual - 5,00€ VENDIDO Colin McRae Rally 3 - com caixa e manual - 5,00€ VENDIDO Crash Bandicoot - The Wrath of Cortex - com caixa e manual - 10,00€ VENDIDO Crash of the Titans - com caixa e manual - 10,00€ Crash Twinsanity - com caixa e manual - 10,00€ Crash Tag Team Racing - com caixa e manual - 10,00€ VENDIDO Disney - Pixar Wall-E - com caixa e manual - 5,00€ Disney's Donald Duck PK x 2 - com caixa e manual - 5,00€ cada VENDIDO Disney's Donald Duck Quack Attack - com caixa e manual - 5,00€ VENDIDO Driv3r - com caixa e manual - 5,00€ VENDIDO EyeToy: Play 3 - com caixa e manual - 3,00€ EyeToy: Play Sports - com caixa e manual - 3,00€ Fifa 09 - com caixa e manual - 5,00€ VENDIDO Fifa Street - apenas cd - 2,00€ Fifa Street 2 - com caixa e manual - 5,00€ VENDIDO Freedom Fighters - apenas cd - 2,00€ VENDIDO Gadget & Gadgetinis - com caixa e manual - 5,00€ Garfiel - com caixa e manual - 5,00€ Garfiel 2 - com caixa e manual - 5,00€ VENDIDO Garfiel - Al Rescate de Arlene - RARO - com caixa e manual - 25,00€ VENDIDO Garfiel - Lasagna World Tour - com caixa e manual - 5,00€ VENDIDO Gran Turismo 3 A-spec - com caixa e manual - 10,00€ VENDIDO Gran Turismo 4 - com caixa - 10,00€ VENDIDO Grand Theft Auto: Liberty City Stories - com caixa e manual - 10,00€ VENDIDO Grand Theft Auto: San Andreas - com caixa e manual - 15,00€ VENDIDO Harry Potter e a Ordem da Fénix - com caixa e manual - 5,00€ Jak and Daxter: The Percursor Legacy - com caixa -10,00€ VENDIDO Jak and Daxter: The Percursor Legacy platinum - com caixa - 5,00€ Jak II: Renegade - com caixa e manual - 10,00€ VENDIDO Jak 3 - com caixa e manual - 10,00€ VENDIDO Jak X - com caixa e manual - 20,00€ VENDIDO Lara Croft Tomb Raider: The Angel of Darkness - com caixa e manual - 5,00€ VENDIDO Lego Star Wars II: The Original Triology - com caixa e manual - 8,00€ VENDIDO Lego Star Wars: The Video Game - com caixa e manual - 8,00€ Malice - RARO - com caixa e manual - 15,00€ VENDIDO Mercenaries 2 World in Flames - com caixa e manual - 5,00€ Mortal Kombat: Deception - com caixa e manual - 10,00€ VENDIDO MTX: Mototrax - com caixa - 5,00€ VENDIDO Naruto Shippuden Ultimate Ninja 4 - com caixa e manual - 15,00€ VENDIDO Need for Speed Carbon - com caixa - 5,00€ VENDIDO Need for Speed ProStreet - com caixa e manual - 5,00€ VENDIDO Offroad Extreme - Special Edition - com caixa e manual - 5,00€ Os Sims 2 Animais de Estimação - com caixa e manual - 5,00€ Os Sims 2 Náufragos - com caixa - 5,00€ Over The Hedge - com caixa e manual - 5,00€ Pacific Warrios II: Dogfight! - com caixa e manual - 5,00€ Peter Jackson's King Kong The Official Game of The Movie - com caixa - 5,00€ Pinball Hall of Fame - com caixa 5,00€ Ratchet & Clank - com caixa e manual - 20,00€ VENDIDO Ratchet & Clank 2 - com caixa e manual - 20,00€ VENDIDO Ratchet & Clank 3 - com caixa e manual - 20,00€ VENDIDO Ratchet: Gladiator - com caixa e manual - 20,00€ Rayman Revolution - com caixa e manual - 10,00€ VENDIDO Rune Viking Warlord - RARO - com caixa e manual - 15,00€ SingStar Latino - com caixa e manual - 3,00€ VENDIDO SingStar Pop - com caixa e manual - 3,00€ SingStar Pop Hits - com caixa e manual - 3,00€ VENDIDO Sly 2: Bando de Espertalhões - com caixa e manual - 20,00€ VENDIDO Sly 3 - com caixa e manual - 25,00€ VENDIDO Stuntman Ignition - com caixa e manual - 5,00€ Soulcalibur II - com caixa e manual - 15,00€ VENDIDO Soulcalibur III - com caixa e manual - 15,00€ VENDIDO Stuart Little 3: Uma Grande Aventura Fotográfica - com caixa e manual - 5,00€ Street Fighter EX3 - com caixa e manual - 15,00€ VENDIDO Taito Legends - com caixa e manual - 10,00€ VENDIDO Taito Legends 2 - com caixa e manual - 10,00€ VENDIDO Tom & Jerry in War of the Whiskers - com caixa e manual - 5,00€ VENDIDO Tekken 4 - com caixa e manual - 10,00€ VENDIDO Tekken 5 - com caixa e manual - 10,00€ VENDIDO Tetris Worlds - com caixa e manual - 10,00€ The Incredibles - Os Super-Heróis - com caixa e manual - 5,00€ Tom Clay's Splinter Cell - com caixa e manual - 5,00€ V-Rally 3 - com caixa e manual - 5,00€ VENDIDO",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/la6oacphschh-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mmrwwtultxo22-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/awdjhrixtdwz2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/cfybgy4vecvv2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/42ntfcnxfmxa3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/la6oacphschh-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": 5,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "PlayStation 2 Fat Console Box",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "console",
+            "label": "PlayStation 2 Slim Console Box",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Consolas PS2 fat + ps2 slim + 89 jogos",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 5 EUR per item; advertised price is not a whole-lot price."
+          },
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       }
     }
   },
-  "generationId": "51b4765c-9b1f-494f-97fa-24d193ecf476"
+  "generationId": "e1162650-fcfd-4598-abc8-dcbd6aeebc23"
 }
