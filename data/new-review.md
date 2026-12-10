@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-10T13:23:00.231Z
+Generated: 2026-12-10T14:23:08.580Z
 Detail provider: direct-browser
-New candidates received: 114
+New candidates received: 128
 Carried from previous queue: 299
-Review queue considered: 413
-Uncached candidates before retention: 410
+Review queue considered: 427
+Uncached candidates before retention: 427
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 110 (0 stale + 110 over capacity)
+Evicted by queue retention: 127 (0 stale + 127 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | Bundle Zelda 1 & 2 Game Boy Advance Nintendo | 110.00 EUR | — | GBA confirmed | Bundle Zelda 1 & 2 Game Boy Advance Nintendo - Bundle Zelda 1 & 2 Per Game Boy Advance Nintendo Versione Famicom Mini (JAP) Completi e in ottime condizioni Come da foto | — | [Open on Vinted](https://www.vinted.pt/items/11152758791-bundle-zelda-1-2-game-boy-advance-nintendo) |
+| Zelda NES | Légend of zelda nes fonctionnelle | 40.00 EUR | — | NES confirmed | Légend of zelda nes fonctionnelle - Jeux de légende of zelda nes fonctionnelle | — | [Open on Vinted](https://www.vinted.pt/items/11153212944-legend-of-zelda-nes-fonctionnelle) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - Zelda II The Adventure of Link NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy advance sp + Zelda collection 7 en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Juego The Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,10 +323,5 @@ Terminal detail failures evicted: 0
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube retro collectie spellen lot — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot nintendo game cube avec câbles et jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Support cartouche Zelda ocarina of Time remake — remains in bounded persistent queue; detail budget exhausted for this run
 - R4 + 50 juegos | Pokemon, Animal Crossing, Zelda.. — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Chargeur secteur pour Nintendo ds lite — Obvious non-game/accessory/packaging listing
-- Chargeur secteur pour Nintendo ds lite — Obvious non-game/accessory/packaging listing
-- Custodia Nintendo DS — Obvious non-game/accessory/packaging listing

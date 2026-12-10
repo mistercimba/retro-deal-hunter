@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T13:23:55.229Z",
-    "sourceReviewGeneratedAt": "2026-12-10T13:23:00.231Z",
-    "sourceCandidatesGeneratedAt": "2026-12-10T13:21:38.016Z",
+    "generatedAt": "2026-12-10T14:24:00.744Z",
+    "sourceReviewGeneratedAt": "2026-12-10T14:23:08.580Z",
+    "sourceCandidatesGeneratedAt": "2026-12-10T14:21:37.785Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 71,
-    "visualInputCount": 72,
+    "freshCandidateInputCount": 85,
+    "visualInputCount": 86,
     "enabled": true,
-    "eligibleCount": 72,
+    "eligibleCount": 86,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 3,
-      "ps1-ps2": 54,
-      "bundle": 8,
-      "other": 5
+      "zelda-nes": 1,
+      "zelda-other": 3,
+      "gamecube": 0,
+      "ps1-ps2": 69,
+      "bundle": 4,
+      "other": 9
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
+      "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 1,
+      "gamecube": 0,
       "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 2,
-      "ps1-ps2": 51,
-      "bundle": 7,
-      "other": 5
+      "zelda-other": 2,
+      "gamecube": 0,
+      "ps1-ps2": 66,
+      "bundle": 3,
+      "other": 9
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 66,
+    "deferredByBudget": 80,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 3,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
+      "primaryTransientRetries": 2,
       "fallbackTransientRetries": 1,
-      "transientRetries": 2,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,135 +75,30 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11152758791",
-      "title": "Bundle Zelda 1 & 2 Game Boy Advance Nintendo",
-      "price": "110.00",
+      "listingId": "11153212944",
+      "title": "Légend of zelda nes fonctionnelle",
+      "price": "40.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11152758791-bundle-zelda-1-2-game-boy-advance-nintendo",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11153212944-legend-of-zelda-nes-fonctionnelle",
       "components": [
         {
-          "label": "Famicom Mini: The Legend of Zelda",
+          "label": "The Legend of Zelda",
           "type": "game",
-          "platform": "GBA",
-          "edition": "Famicom Mini",
-          "region": "NTSC-J",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1,
-            2
-          ]
-        },
-        {
-          "label": "Famicom Mini: The Legend of Zelda 2: Link's Adventure",
-          "type": "game",
-          "platform": "GBA",
-          "edition": "Famicom Mini",
-          "region": "NTSC-J",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1,
-            2
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Famicom Mini: The Legend of Zelda",
-            "platform": "GBA",
-            "edition": "Famicom Mini",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1,
-              2
-            ]
-          },
-          {
-            "title": "Famicom Mini: The Legend of Zelda 2: Link's Adventure",
-            "platform": "GBA",
-            "edition": "Famicom Mini",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1,
-              2
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "newline",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 110,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 55,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0182
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": 2,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": 2,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 110,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "73042ee2ad2644329057b8c9110da965bab7c0bef95b7ed9e0c32deb017daf4c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11135878660",
-      "title": "Picture Puzzle Collection plus de 25 yeux jeux vidéo Nintendo ds",
-      "price": "5.00",
-      "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11135878660",
-      "components": [
-        {
-          "label": "Picture Puzzle Collection",
-          "type": "game",
-          "platform": "DS",
+          "platform": "NES",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "region": "NTSC-U",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
+            1,
+            2
           ]
         }
       ],
@@ -213,17 +108,18 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Picture Puzzle Collection",
-            "platform": "DS",
+            "title": "The Legend of Zelda",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
+              1,
+              2
             ]
           }
         ],
@@ -238,13 +134,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 5,
+        "effectiveListingPrice": 40,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5,
+          "bundleUnitPrice": 40,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
+          "identifiedValueDensity": 0.025
         },
         "evidence": {
           "positive": {
@@ -253,7 +149,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
+            "listingWideAskingPrice": 40,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -261,36 +157,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "105906f2f232545f553afa0f7a9f1e61688c24036bc15093b40ee287d631cc02"
+      "visualInputFingerprint": "bc1c1a0905aac85080f4327655f21de71c780c2d738eb92847f056a06aa673b3"
     },
     {
       "source": "vinted",
-      "listingId": "11161839851",
-      "title": "Lote Final Fantasy X y X-2 PS2 Solo Japonés",
-      "price": "23.99",
+      "listingId": "11162727485",
+      "title": "pack nintendo ds ds lite 3 ds",
+      "price": "2.25",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11161839851",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11162727485-pack-nintendo-ds-ds-lite-3-ds",
       "components": [
         {
-          "label": "Final Fantasy X",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Bigben Interactive Ladybug Accessory Pack",
+          "type": "accessory",
+          "platform": "DS",
           "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Final Fantasy X-2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -299,52 +183,41 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Final Fantasy X",
-            "platform": "PS2",
+            "title": "Bigben Interactive Ladybug Accessory Pack",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Final Fantasy X-2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 23.99,
+        "effectiveListingPrice": 2.25,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 11.99,
+          "bundleUnitPrice": 2.25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0834
+          "identifiedValueDensity": 0.4444
         },
         "evidence": {
           "positive": {
@@ -353,181 +226,29 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 23.99,
+            "listingWideAskingPrice": 2.25,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3de893bd7de82980038743e2c9a1a576d20144ac1c9779c7d2dc72c0ccc51e28"
+      "visualInputFingerprint": "7b3ba134858d0fc8474ecf5158586efe64ed9cc7d5c5812bd8a654466a71f2a9"
     },
     {
       "source": "vinted",
-      "listingId": "11161769211",
-      "title": "Lote 4 Juegos PS2 Japón Baki Genki Solo Japonés",
-      "price": "39.99",
+      "listingId": "11162642180",
+      "title": "Sega Classics Collection PS2",
+      "price": "14.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11161769211",
+      "url": "https://www.vinted.pt/items/11162642180-sega-classics-collection-ps2",
       "components": [
         {
-          "label": "Garamon Battle",
+          "label": "Sega Classics Collection",
           "type": "game",
           "platform": "PS2",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Grappler Baki: Baki Saikyou Retsuden",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Hissatsu Uragayoshi Gyou",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Kamaitachi no Yoru 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Garamon Battle",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Grappler Baki: Baki Saikyou Retsuden",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Hissatsu Uragayoshi Gyou",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Kamaitachi no Yoru 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 39.99,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 10,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 39.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b611d462a34d0dcac49a8f5e69016bfd5c6c903169158b59c8971d08c18c5680"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11162041882",
-      "title": "Tony Hawk’s American Wasteland Nintendo GameCube PAL Italiano",
-      "price": "12.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11162041882-tony-hawks-american-wasteland-nintendo-gamecube-pal-italiano",
-      "components": [
-        {
-          "label": "Tony Hawk's American Wasteland",
-          "type": "game",
-          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
@@ -543,8 +264,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Tony Hawk's American Wasteland",
-            "platform": "GameCube",
+            "title": "Sega Classics Collection",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -568,13 +289,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 12,
+        "effectiveListingPrice": 14,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 12,
+          "bundleUnitPrice": 14,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0833
+          "identifiedValueDensity": 0.0714
         },
         "evidence": {
           "positive": {
@@ -583,7 +304,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12,
+            "listingWideAskingPrice": 14,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -591,7 +312,84 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "769691c625a38fa200faed3483da5b06272abbf96df9aa880cfadf5139e72cb4"
+      "visualInputFingerprint": "a383e0a1ac8b93cba231ec8a426ed0e767f18aa02f28282d71bf4fa6a4702b74"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11162620250",
+      "title": "Bundle PlayStation 2 Controller 7 Giochi (EA Sports FC 24 incluso) Pronta all'uso",
+      "price": "180.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11162620250-bundle-playstation-2-controller-7-giochi-ea-sports-fc-24-incluso-pronta-alluso",
+      "components": [
+        {
+          "label": "PlayStation 4",
+          "type": "console",
+          "platform": "PS4",
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 4",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 180,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 180,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0056
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 180,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "9e2c34ea0036f70163b2965334032ed7bae66892bdf332e9393215b8f0c9e3e8"
     }
   ]
 }

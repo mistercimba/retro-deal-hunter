@@ -1,6 +1,126 @@
 {
   "version": 1,
   "entries": {
+    "71a760304c9608a44323ccef9a862675ff9b16ba838ae03987143351b5648e4e": {
+      "createdAt": "2026-12-10T14:24:00.709Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Sega Classics Collection",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "bbc45a2f99a1d5171f2685e5e668744b87e18b0263ed5783a3dbae0d59507e06": {
+      "createdAt": "2026-12-10T14:23:53.712Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Bigben Interactive Ladybug Accessory Pack",
+          "platform": "Nintendo DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "95731d8324250749a3754777fdfd0740df66c4dcc94f34c2983347a18a514ebf": {
+      "createdAt": "2026-12-10T14:23:47.532Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "PlayStation 4",
+          "platform": "PlayStation 4",
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "556e5a48c61980d20a89098ead217085362df355fdbd5eefa9c51ad3fbf72ebb": {
+      "createdAt": "2026-12-10T14:23:39.608Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Ocarina of Time",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.5,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "ac045febaf8633981fce74ab2b9be8ef91649326911789d981022e8800f5e995": {
+      "createdAt": "2026-12-10T14:23:32.751Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda",
+          "platform": "NES",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Legend of Zelda",
+          "platform": "NES",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.99,
+          "sourceImageIndex": 2,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "66bbd0b713f98e24297ca1b166749e3cd964d4578e95f39308322461fc59026c": {
       "createdAt": "2026-12-10T13:23:42.889Z",
       "model": "gemini-3.5-flash-lite",
@@ -66276,5 +66396,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-10T13:23:42.889Z"
+  "updatedAt": "2026-12-10T14:24:00.709Z"
 }
