@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T12:24:13.060Z",
-    "sourceGeneratedAt": "2026-12-10T12:24:12.186Z",
+    "generatedAt": "2026-12-10T13:24:04.534Z",
+    "sourceGeneratedAt": "2026-12-10T13:24:03.543Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 125,
+    "evaluatedCount": 129,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "48544557612",
+      "runId": "48555187817",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -33,117 +33,11 @@
       "mode": "shadow",
       "snapshotGeneratedAt": "2026-09-15T00:00:00.000Z",
       "source": "Mario Retro Collection OS / HUNT PRIORITIES",
-      "matchedItemCount": 1,
-      "matchedTargetCount": 1
+      "matchedItemCount": 0,
+      "matchedTargetCount": 0
     }
   },
   "items": [
-    {
-      "source": "vinted",
-      "id": "11106366538",
-      "url": "https://www.vinted.pt/items/11106366538-nes-the-legend-of-zelda-handleiding",
-      "title": "NES The Legend of Zelda handleiding",
-      "platform": "NES",
-      "askPrice": 15,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 70,
-        "cashEur": 38,
-        "voucherEur": 47
-      },
-      "conservativeReferenceEur": 70,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2143,
-      "absoluteSpreadEur": 55,
-      "score": 89,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 21.4% of the conservative reference (55.00 EUR spread).",
-        "Zelda NES priority contributes 8 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11106366538",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-06T11:21:20.712Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      },
-      "huntTarget": {
-        "version": 1,
-        "mode": "shadow",
-        "primary": {
-          "targetId": "nes:the-legend-of-zelda",
-          "priority": "P1",
-          "state": "active",
-          "targetType": "game",
-          "rolloutPhase": "A",
-          "matchingMode": "automatic",
-          "matchConfidence": "medium",
-          "matchReasons": [
-            "platform-compatible",
-            "title-phrase",
-            "region-unverified"
-          ],
-          "matchedName": "The Legend of Zelda",
-          "region": "PAL",
-          "fulfillment": null,
-          "conditions": [
-            {
-              "label": "Loose",
-              "maxPayEur": 50,
-              "dealTargetEur": 40,
-              "basis": "PAL loose",
-              "confidence": null
-            }
-          ]
-        },
-        "matches": [
-          {
-            "targetId": "nes:the-legend-of-zelda",
-            "priority": "P1",
-            "state": "active",
-            "targetType": "game",
-            "rolloutPhase": "A",
-            "matchingMode": "automatic",
-            "matchConfidence": "medium",
-            "matchReasons": [
-              "platform-compatible",
-              "title-phrase",
-              "region-unverified"
-            ],
-            "matchedName": "The Legend of Zelda",
-            "region": "PAL",
-            "fulfillment": null,
-            "conditions": [
-              {
-                "label": "Loose",
-                "maxPayEur": 50,
-                "dealTargetEur": 40,
-                "basis": "PAL loose",
-                "confidence": null
-              }
-            ]
-          }
-        ]
-      }
-    },
     {
       "source": "vinted",
       "id": "10923596984",
@@ -166,7 +60,7 @@
       "askReferenceRatio": 0.1566,
       "absoluteSpreadEur": 70,
       "score": 88,
-      "class": "🔥 GRANDA BLAST",
+      "class": "👀 Watch",
       "reasons": [
         "Ask is 15.7% of the conservative reference (70.00 EUR spread).",
         "other Zelda priority contributes 6 points.",
@@ -176,7 +70,8 @@
       ],
       "warnings": [
         "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+        "Listing contents guard: an accessory is named, so confirm what is included before treating it as a deal."
       ],
       "notification": {
         "shouldNotify": false,
@@ -185,55 +80,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-11-24T07:26:14.344Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11147148377",
-      "url": "https://www.vinted.pt/items/11147148377-zelda-majoras-mask-nintendo-64-jap-edition-bundle-boite-et-notice",
-      "title": "Zelda Majora's Mask – Nintendo 64 JAP – Édition Bundle – Boîte et notice",
-      "platform": "N64",
-      "askPrice": 56,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 325,
-        "cashEur": 192,
-        "voucherEur": 230
-      },
-      "conservativeReferenceEur": 325,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1723,
-      "absoluteSpreadEur": 269,
-      "score": 88,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 17.2% of the conservative reference (269.00 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11147148377",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-09T22:23:31.650Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -488,55 +334,6 @@
     },
     {
       "source": "vinted",
-      "id": "10372960870",
-      "url": "https://www.vinted.pt/items/10372960870-jp-pack-2-zelda-ocarina-majora-nintendo-64",
-      "title": "JP pack 2 zelda ocarina majora - Nintendo 64",
-      "platform": "N64",
-      "askPrice": 22,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 105,
-        "cashEur": 53,
-        "voucherEur": 67
-      },
-      "conservativeReferenceEur": 105,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2095,
-      "absoluteSpreadEur": 83,
-      "score": 82,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 21% of the conservative reference (83.00 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:10372960870",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-10-14T13:11:26.857Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
       "id": "11123785929",
       "url": "https://www.vinted.pt/items/11123785929-the-legend-of-zelda-minish-cap-nintendo-game-boy-advance",
       "title": "The legend of Zelda minish Cap Nintendo Game Boy advance",
@@ -575,6 +372,152 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-07T13:21:37.124Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "10556364592",
+      "url": "https://www.vinted.pt/items/10556364592-lot-jeux-ds-3ds",
+      "title": "Lot Jeux DS 3ds",
+      "platform": "3DS",
+      "askPrice": 10,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 37,
+        "cashEur": 12,
+        "voucherEur": 17
+      },
+      "conservativeReferenceEur": 37,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.2703,
+      "absoluteSpreadEur": 27,
+      "score": 77,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 27% of the conservative reference (27.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:10556364592",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-11-02T19:26:25.821Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11156289608",
+      "url": "https://www.vinted.pt/items/11156289608-zelda-the-minish-cap-rom-gba",
+      "title": "Zelda The Minish Cap ROM GBA",
+      "platform": "GBA",
+      "askPrice": 28.5,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 58,
+        "cashEur": 31,
+        "voucherEur": 39
+      },
+      "conservativeReferenceEur": 58,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.4914,
+      "absoluteSpreadEur": 29.5,
+      "score": 70,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 49.1% of the conservative reference (29.50 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11156289608",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-10T12:21:27.555Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "olx",
+      "id": "IDBOmJy",
+      "url": "https://www.olx.pt/d/anuncio/4-jogos-nintendo-ds-IDBOmJy.html",
+      "title": "4 jogos Nintendo Ds",
+      "platform": "DS",
+      "askPrice": 20,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 62,
+        "cashEur": 21,
+        "voucherEur": 27
+      },
+      "conservativeReferenceEur": 62,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.3226,
+      "absoluteSpreadEur": 42,
+      "score": 66,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 32.3% of the conservative reference (42.00 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: medium.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust.",
+        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "olx:IDBOmJy",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-10-11T02:28:26.226Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
