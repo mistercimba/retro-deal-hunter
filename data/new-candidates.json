@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T08:21:43.200Z",
+    "generatedAt": "2026-12-10T09:21:26.347Z",
     "source": "Vinted public catalog via ordinary browser",
     "discoveryProvider": "direct-browser",
     "country": "PT",
@@ -140,9 +140,9 @@
     "retryAttempts": 0,
     "estimatedCreditsUsed": 0,
     "stopAfterSeen": 5,
-    "uniqueListings": 768,
-    "newCount": 72,
-    "seenCount": 112350,
+    "uniqueListings": 778,
+    "newCount": 83,
+    "seenCount": 112433,
     "feedbackSuppressedCount": 0,
     "feedbackSuppressedReasons": {},
     "pagination": [
@@ -156,7 +156,7 @@
         "paginationPriority": 100,
         "pagesFetched": 1,
         "lastItemCount": 96,
-        "lastSeenCount": 95
+        "lastSeenCount": 96
       },
       {
         "name": "Zelda GBC",
@@ -180,7 +180,7 @@
         "paginationPriority": 72,
         "pagesFetched": 1,
         "lastItemCount": 156,
-        "lastSeenCount": 155
+        "lastSeenCount": 156
       },
       {
         "name": "PS1",
@@ -192,7 +192,7 @@
         "paginationPriority": 78,
         "pagesFetched": 1,
         "lastItemCount": 156,
-        "lastSeenCount": 100
+        "lastSeenCount": 96
       },
       {
         "name": "GBA",
@@ -204,7 +204,7 @@
         "paginationPriority": 0,
         "pagesFetched": 1,
         "lastItemCount": 96,
-        "lastSeenCount": 83
+        "lastSeenCount": 72
       },
       {
         "name": "Bundle PT",
@@ -216,107 +216,73 @@
         "paginationPriority": 68,
         "pagesFetched": 1,
         "lastItemCount": 155,
-        "lastSeenCount": 150
+        "lastSeenCount": 151
       }
     ],
     "errors": [],
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 72,
+    "reviewCount": 83,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     },
-    "triagedAt": "2026-12-10T08:21:44.842Z",
-    "candidateCount": 488,
-    "newCandidateCount": 44
+    "triagedAt": "2026-12-10T09:21:27.713Z",
+    "candidateCount": 497,
+    "newCandidateCount": 45
   },
   "items": [
     {
-      "id": "11159313212",
-      "title": "Nintendo GameCube retro collectie spellen lot",
-      "price": "115.00",
+      "id": "11159792539",
+      "title": "Lote de 12 cds para PS1 y PS2",
+      "price": "15.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Satisfatório",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_00dc5_DABW9QBdqrb6sBXDkr2ZT6qT/310x430/22dc7f3e.webp?s=528f46766d096b0ab641ef0d9fa3c8b1aa1e881b",
-      "url": "https://www.vinted.pt/items/11159313212-nintendo-gamecube-retro-collectie-spellen-lot",
+      "photoUrl": "https://images1.vinted.net/t/04_025e1_Z6kgZVBT5AboiuiZyVCDiCWv/310x430/2ee1cb12.webp?s=3dd7ee0a9e2b9fa28143ce3e040a0dfc3b4a8d4d",
+      "url": "https://www.vinted.pt/items/11159792539-lote-de-12-cds-para-ps1-y-ps2",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
+        "PS1",
         "Bundle PT"
       ],
       "triage": {
         "category": "bundle",
-        "label": "GameCube bundle",
-        "platform": "GameCube",
+        "label": "Retro bundle",
+        "platform": null,
         "isBundle": true,
         "isConsoleLead": false,
         "score": 140,
-        "confidence": "high",
+        "confidence": "medium",
         "reasons": [
-          "Matched bundle/lot search",
-          "GameCube is explicit in title"
+          "Matched bundle/lot search"
         ],
-        "warnings": [],
-        "sourceIndex": 1
+        "warnings": [
+          "Platform not explicit in title; inspect item details/photos",
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 44
       }
     },
     {
-      "id": "11159370191",
-      "title": "Jeu the légend of Zelda Classic nes pour game boy advance",
-      "price": "35.00",
+      "id": "11159716633",
+      "title": "Zelda minish cap game boy advance",
+      "price": "48.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01ea1_JxoEF2MMweZfWuwdkVFJQ7eJ/310x430/f3a1e0aa.webp?s=66787b86cbeff03f0f047ca779412480a85ac9f6",
-      "url": "https://www.vinted.pt/items/11159370191-jeu-the-legend-of-zelda-classic-nes-pour-game-boy-advance",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Zelda NES",
-        "GBA"
-      ],
-      "triage": {
-        "category": "zelda-gba",
-        "label": "Zelda GBA",
-        "platform": "GBA",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 122,
-        "confidence": "high",
-        "reasons": [
-          "GBA is explicit in title",
-          "Explicit GBA title evidence overrides Zelda NES search inference"
-        ],
-        "warnings": [],
-        "sourceIndex": 0
-      }
-    },
-    {
-      "id": "11159600020",
-      "title": "Zelda Four Swords GBA",
-      "price": "45.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00bb5_zfQCqp2LWAat9dskU4jH12E1/310x430/3ffcc9ba.webp?s=1928a8f06a615b2f83126340f983d4a357300fef",
-      "url": "https://www.vinted.pt/items/11159600020-zelda-four-swords-gba",
+      "photoUrl": "https://images1.vinted.net/t/04_00aa1_1eHphGuhcc7zXjVEYkyhijBS/310x430/4836adc2.webp?s=240efbdac737b16399d143511bba1048958fc96a",
+      "url": "https://www.vinted.pt/items/11159716633-zelda-minish-cap-game-boy-advance",
       "seller": {
         "username": null,
         "rating": null,
@@ -337,21 +303,131 @@
           "GBA is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 58
+        "sourceIndex": 78
       }
     },
     {
-      "id": "11159464066",
-      "title": "Gameboy Advance Black",
+      "id": "11159977095",
+      "title": "Super Mario Bros 3 Mattel Italia Nes Nintendo System console retrogame snes cartuccia lot",
+      "price": "40.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00ff6_rnoxF2GDe4Xqk5ytuF3BJgX7/310x430/186e4a72.webp?s=0e8d2af0ba5388e15d7afa2d6033c78ea343a4bf",
+      "url": "https://www.vinted.pt/items/11159977095-super-mario-bros-3-mattel-italia-nes-nintendo-system-console-retrogame-snes-cartuccia-lot",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "console-lead",
+        "label": "SNES cheap console lead",
+        "platform": "SNES",
+        "isBundle": true,
+        "isConsoleLead": true,
+        "score": 118,
+        "confidence": "high",
+        "reasons": [
+          "Standalone SNES is below the lead threshold"
+        ],
+        "warnings": [
+          "Console lead: ask whether the seller has games, accessories or old card collections"
+        ],
+        "sourceIndex": 4
+      }
+    },
+    {
+      "id": "11159773866",
+      "title": "Nintendo DS lite Verte",
+      "price": "40.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00caf_ZquC2q6WfqJczyP7ZqK5ergH/310x430/5cae4b61.webp?s=b29ae637704dfd8c47549496d07ffd2f8d61c0d7",
+      "url": "https://www.vinted.pt/items/11159773866-nintendo-ds-lite-verte",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GBA"
+      ],
+      "triage": {
+        "category": "console-lead",
+        "label": "DS cheap console lead",
+        "platform": "DS",
+        "isBundle": false,
+        "isConsoleLead": true,
+        "score": 118,
+        "confidence": "high",
+        "reasons": [
+          "Standalone DS is below the lead threshold"
+        ],
+        "warnings": [
+          "Console lead: ask whether the seller has games, accessories or old card collections"
+        ],
+        "sourceIndex": 74
+      }
+    },
+    {
+      "id": "11159869961",
+      "title": "Lot Lors of ring game boy advance",
+      "price": "30.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_02262_apV5u5kddqUaGbP6ihGUgoa3/310x430/6f34388c.webp?s=fb0818d51fb30ac4d09596db08097aa2879e2491",
+      "url": "https://www.vinted.pt/items/11159869961-lot-lors-of-ring-game-boy-advance",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GBA"
+      ],
+      "triage": {
+        "category": "gba",
+        "label": "GBA bundle",
+        "platform": "GBA",
+        "isBundle": true,
+        "isConsoleLead": false,
+        "score": 108,
+        "confidence": "high",
+        "reasons": [
+          "GBA is explicit in title",
+          "Bundle/lot signal in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 66
+      }
+    },
+    {
+      "id": "11159900197",
+      "title": "Pack Y2K Las Supernenas – Maletín + Juego GBA + Lupa + Cable link",
       "price": "60.00",
       "currency": "EUR",
-      "brand": "Nintendo",
+      "brand": null,
       "size": null,
-      "condition": "Bom",
+      "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_013ce_7uV1aPrJBVvwzvZkzHGogjHd/310x430/e74f5469.webp?s=d01bee1002378dadc2a4be415d4266bb2f650f95",
-      "url": "https://www.vinted.pt/items/11159464066-gameboy-advance-black",
+      "photoUrl": "https://images1.vinted.net/t/06_01564_GqsLWAnP5XiTQTXaagtnKuNd/310x430/ea0c1e37.webp?s=91727f2e373ec41c0a427bc20c15f91ff7d6a6f6",
+      "url": "https://www.vinted.pt/items/11159900197-pack-y2k-las-supernenas-maletin-juego-gba-lupa-cable-link",
       "seller": {
         "username": null,
         "rating": null,
@@ -361,109 +437,105 @@
         "GBA"
       ],
       "triage": {
-        "category": "console-lead",
-        "label": "GBA cheap console lead",
+        "category": "gba",
+        "label": "GBA bundle",
         "platform": "GBA",
-        "isBundle": false,
-        "isConsoleLead": true,
-        "score": 118,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "score": 108,
         "confidence": "high",
         "reasons": [
-          "Standalone GBA is below the lead threshold"
+          "GBA is explicit in title",
+          "Bundle/lot signal in title"
         ],
-        "warnings": [
-          "Console lead: ask whether the seller has games, accessories or old card collections"
-        ],
-        "sourceIndex": 62
-      }
-    },
-    {
-      "id": "11159453062",
-      "title": "Gameboy Advance",
-      "price": "65.00",
-      "currency": "EUR",
-      "brand": "Nintendo",
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_0126b_p6KEaN9ereHeuVCnoDpx6rfG/310x430/16013614.webp?s=e760fd4280c268969e70b620ab56fd9e402ff636",
-      "url": "https://www.vinted.pt/items/11159453062-gameboy-advance",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GBA"
-      ],
-      "triage": {
-        "category": "console-lead",
-        "label": "GBA cheap console lead",
-        "platform": "GBA",
-        "isBundle": false,
-        "isConsoleLead": true,
-        "score": 118,
-        "confidence": "high",
-        "reasons": [
-          "Standalone GBA is below the lead threshold"
-        ],
-        "warnings": [
-          "Console lead: ask whether the seller has games, accessories or old card collections"
-        ],
+        "warnings": [],
         "sourceIndex": 64
       }
     },
     {
-      "id": "11159352629",
-      "title": "🎮 12 Jeux Playstation 1",
-      "price": "10.00",
+      "id": "11159904981",
+      "title": "Lot de notice game boy,game boy colors et advance",
+      "price": "70.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_015b0_4rUaHxSjU7DJDKgpgYZcnrRC/310x430/723746d8.webp?s=92775d6e2b0f185e159e38ee42d62f276a70d685",
-      "url": "https://www.vinted.pt/items/11159352629-12-jeux-playstation-1",
+      "photoUrl": "https://images1.vinted.net/t/02_00346_jiWwpedFGsbgo6ouNP2dZnzk/310x430/cf7377d4.webp?s=c279e5afc21fd69ca9240bba8dfed8f404692c14",
+      "url": "https://www.vinted.pt/items/11159904981-lot-de-notice-game-boygame-boy-colors-et-advance",
       "seller": {
         "username": null,
         "rating": null,
         "feedbackCount": null
       },
       "searchMatches": [
-        "PS1"
+        "GBA"
       ],
       "triage": {
-        "category": "ps1",
-        "label": "PS1 bundle",
-        "platform": "PS1",
+        "category": "gameboy",
+        "label": "Game Boy bundle",
+        "platform": "Game Boy",
         "isBundle": true,
         "isConsoleLead": false,
         "score": 108,
         "confidence": "high",
         "reasons": [
-          "PS1 is explicit in title",
+          "Game Boy is explicit in title",
           "Bundle/lot signal in title"
         ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 53
+        "warnings": [],
+        "sourceIndex": 65
       }
     },
     {
-      "id": "11159501500",
-      "title": "PlayStation 1 + 2 manettes+ connexion duo+ dual choc + 2 cartes mémoire",
-      "price": "120.00",
+      "id": "11159772215",
+      "title": "Lote Game Boy y GBA: Wario Land 1 y 2, Super Mario Advance + Manuales",
+      "price": "70.00",
       "currency": "EUR",
-      "brand": "Sony",
+      "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_011cb_V4pCoRuxkudAksuJGCy6Ksrq/310x430/ba4e77ee.webp?s=b7c0de3065987c270dd5f1c20f5bcd29b5c346c4",
-      "url": "https://www.vinted.pt/items/11159501500-playstation-1-2-manettes-connexion-duo-dual-choc-2-cartes-memoire",
+      "photoUrl": "https://images1.vinted.net/t/02_00831_LwVQXV7mDJou54sdmVBYUthN/310x430/c2f876f3.webp?s=3b7f4020d799d01534f8846abe032634137dbd0d",
+      "url": "https://www.vinted.pt/items/11159772215-lote-game-boy-y-gba-wario-land-1-y-2-super-mario-advance-manuales",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GBA"
+      ],
+      "triage": {
+        "category": "gba",
+        "label": "GBA bundle",
+        "platform": "GBA",
+        "isBundle": true,
+        "isConsoleLead": false,
+        "score": 108,
+        "confidence": "high",
+        "reasons": [
+          "GBA is explicit in title",
+          "Bundle/lot signal in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 75
+      }
+    },
+    {
+      "id": "11159732346",
+      "title": "Jeux Playstation 1 au détail ou en lot PS1",
+      "price": "750.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_01571_EGHw1SRcAQmGKnQmgpfqzXSY/310x430/681da2f1.webp?s=b0e517605e0278316debe5a28e6c23df761768f1",
+      "url": "https://www.vinted.pt/items/11159732346-jeux-playstation-1-au-detail-ou-en-lot-ps1",
       "seller": {
         "username": null,
         "rating": null,
@@ -485,131 +557,21 @@
           "Bundle/lot signal in title"
         ],
         "warnings": [],
-        "sourceIndex": 20
+        "sourceIndex": 47
       }
     },
     {
-      "id": "11159323884",
-      "title": "Lot console PS1 en boîte + 5 jeux",
-      "price": "120.00",
-      "currency": "EUR",
-      "brand": "PlayStation",
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00703_Lno2pBVEFENkSsrjvnBR3hRD/310x430/388dec25.webp?s=795ebc021b2e1e2fffa7d61cf3faeab933b56451",
-      "url": "https://www.vinted.pt/items/11159323884-lot-console-ps1-en-boite-5-jeux",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1 bundle",
-        "platform": "PS1",
-        "isBundle": true,
-        "isConsoleLead": false,
-        "score": 108,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title",
-          "Bundle/lot signal in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 45
-      }
-    },
-    {
-      "id": "11159558528",
-      "title": "Lotto giochi ps1",
-      "price": "1.25",
+      "id": "11159743469",
+      "title": "Get Phat - Nintendo Game Boy Advance GBA",
+      "price": "1.50",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Bom",
+      "condition": "Satisfatório",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_002b3_7WKeVCJAraD16qU9ZD5bLX7C/310x430/5a5a3f96.webp?s=ff81ccdf7ac6cb8f217fb1b21cd41f23dbf7c866",
-      "url": "https://www.vinted.pt/items/11159558528-lotto-giochi-ps1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 10
-      }
-    },
-    {
-      "id": "11155259971",
-      "title": "All Star Tennis PS1 PlayStation 1 PAL senza manuale gioco originale",
-      "price": "4.99",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_007d9_jw22m9tosfW2SyRGHaZY9BHH/310x430/c9499c2b.webp?s=df0eb588a24b833e8f5c5dba2c54fd19d64ef91a",
-      "url": "https://www.vinted.pt/items/11155259971-all-star-tennis-ps1-playstation-1-pal-senza-manuale-gioco-originale",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 17
-      }
-    },
-    {
-      "id": "11159478076",
-      "title": "Van helsing GBA",
-      "price": "6.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01495_JYCmU2guxA1R9WtCsSLQnAoW/310x430/63419a1b.webp?s=a8eebc12a8e0e05380bd3a5ea77c0be5c95ab580",
-      "url": "https://www.vinted.pt/items/11159478076-van-helsing-gba",
+      "photoUrl": "https://images1.vinted.net/t/06_01923_nofUPsYZUGPTkrLr4krYr4Mv/310x430/95460b15.webp?s=035afe2a6e0792edd3455e57f1e5bf783051db62",
+      "url": "https://www.vinted.pt/items/11159743469-get-phat-nintendo-game-boy-advance-gba",
       "seller": {
         "username": null,
         "rating": null,
@@ -632,21 +594,21 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 63
+        "sourceIndex": 77
       }
     },
     {
-      "id": "11159435503",
-      "title": "Tennis arena jeu ps1 - Complet - Multilangues",
-      "price": "7.00",
+      "id": "11159820398",
+      "title": "Jeux d action disney presente Hercules playstation 1",
+      "price": "2.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Satisfatório",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_00269_sHew8C22dtNWKHanUyNV4ugr/310x430/d2ce4bdd.webp?s=d08f10ad0a6a9f0d33f4a43bd74ebf2eebc36fd0",
-      "url": "https://www.vinted.pt/items/11159435503-tennis-arena-jeu-ps1-complet-multilangues",
+      "photoUrl": "https://images1.vinted.net/t/05_00e77_hguKcg7e5REgJ79HHEiM8kpD/310x430/773e23fe.webp?s=30e938f26a772678b37063595cc66c93fd15edd3",
+      "url": "https://www.vinted.pt/items/11159820398-jeux-d-action-disney-presente-hercules-playstation-1",
       "seller": {
         "username": null,
         "rating": null,
@@ -669,21 +631,58 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 32
+        "sourceIndex": 38
       }
     },
     {
-      "id": "11159391268",
-      "title": "Tom Clancy's Rainbow Six Lone Wolf PS1 PAL",
-      "price": "7.99",
+      "id": "11159802029",
+      "title": "Test Drive 5 - Playstation PS1",
+      "price": "4.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_00c02_wQueCVVyyPtabQWdz2y1wojo/310x430/d6e203d3.webp?s=ce7f1b76947cbd1e2285c63bf57113226c9c2a29",
-      "url": "https://www.vinted.pt/items/11159391268-tom-clancys-rainbow-six-lone-wolf-ps1-pal",
+      "photoUrl": "https://images1.vinted.net/t/05_022ec_yrgH5sLK4SLZTVhsytkU3QQn/310x430/b75b34c0.webp?s=d8890f074026c4b609646f26e17a4888edff2d33",
+      "url": "https://www.vinted.pt/items/11159802029-test-drive-5-playstation-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 42
+      }
+    },
+    {
+      "id": "11159803539",
+      "title": "Jeux asterix playstation 1",
+      "price": "4.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_01410_pjoQ69afDAjEhkM3Xxwyvd1Y/310x430/2bb5c23f.webp?s=cefe135fc66e0b699917ac842329b8c49443fcbc",
+      "url": "https://www.vinted.pt/items/11159803539-jeux-asterix-playstation-1",
       "seller": {
         "username": null,
         "rating": null,
@@ -710,54 +709,17 @@
       }
     },
     {
-      "id": "11159541185",
-      "title": "Cool Borders 2 PS1, Pal, Euro. (Edition Platinum)",
-      "price": "10.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_02352_3hdZRgjPAqZV6LvARQHnEfGQ/310x430/b83bd011.webp?s=d8a3a5c3d0b35d9eba2ca04efafa185e588970ff",
-      "url": "https://www.vinted.pt/items/11159541185-cool-borders-2-ps1-pal-euro-edition-platinum",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 15
-      }
-    },
-    {
-      "id": "11159355347",
-      "title": "Sento Kokka Air Land Battle PS1",
-      "price": "10.00",
+      "id": "11159737391",
+      "title": "Formula One 99 - Playstation PS1",
+      "price": "5.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_0097f_DFEyUj6eVJLzBVQAkiSZkDFv/310x430/c2c935b8.webp?s=6a64b5daa7f2a0031c5435d8b6a1475b0a6e3b2d",
-      "url": "https://www.vinted.pt/items/11159355347-sento-kokka-air-land-battle-ps1",
+      "photoUrl": "https://images1.vinted.net/t/03_01bde_7yLJ3yESfYpdoHoKjq21bEv3/310x430/8b1af535.webp?s=66f8cb000d1e2df8fbd94e1ba1c841503b5a82fd",
+      "url": "https://www.vinted.pt/items/11159737391-formula-one-99-playstation-ps1",
       "seller": {
         "username": null,
         "rating": null,
@@ -780,21 +742,58 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 51
+        "sourceIndex": 46
       }
     },
     {
-      "id": "11159592766",
-      "title": "Jeu ps1 - Les Razmoket",
-      "price": "10.50",
+      "id": "11159952252",
+      "title": "Monaco Grand Prix racing simulator 2 ps1",
+      "price": "7.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_00542_4sA1VJizngAMNnRKvd9g1v7N/310x430/53a5ac99.webp?s=6e0e275d71ca5e68d3b69585630e04e4ade0a1c0",
+      "url": "https://www.vinted.pt/items/11159952252-monaco-grand-prix-racing-simulator-2-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 14
+      }
+    },
+    {
+      "id": "11159663209",
+      "title": "Jeu pour PS1 Sheep",
+      "price": "8.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/02_002b8_LRFtpbjrKj1WhbqCoxxkhrJE/310x430/9697cdd4.webp?s=10adaeb3b65d914ca6816199cf08e8740d122d1b",
-      "url": "https://www.vinted.pt/items/11159592766-jeu-ps1-les-razmoket",
+      "photoUrl": "https://images1.vinted.net/t/02_007ae_mWSEervn6WbmoXRtBBrRmCaT/310x430/20637b40.webp?s=1f7a548ef443f2e90a54c1bf6fcd80fe7990c7bc",
+      "url": "https://www.vinted.pt/items/11159663209-jeu-pour-ps1-sheep",
       "seller": {
         "username": null,
         "rating": null,
@@ -817,206 +816,21 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 3
+        "sourceIndex": 54
       }
     },
     {
-      "id": "11159497329",
-      "title": "Men in black the series crashdown jeu ps1- comme neuf",
-      "price": "12.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01249_9y5tJoZ7AiYw4ZmTpBA9vedN/310x430/1b053d91.webp?s=993c9ba912fe45184a7d5a2965f3200e249c87e9",
-      "url": "https://www.vinted.pt/items/11159497329-men-in-black-the-series-crashdown-jeu-ps1-comme-neuf",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 24
-      }
-    },
-    {
-      "id": "11159428426",
-      "title": "Jeu pour PS1 Gran Turismo Platinum",
-      "price": "12.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_01ad3_t8CcdVXQibyzJaZSoegigiiU/310x430/1c11a8e0.webp?s=7c7d7cb9906af08e059bc26f3013c92a867967e7",
-      "url": "https://www.vinted.pt/items/11159428426-jeu-pour-ps1-gran-turismo-platinum",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 33
-      }
-    },
-    {
-      "id": "11139516510",
-      "title": "Jeu PS1 PlayStation 1 Alien Trilogy Platinum Acclaim Fox SLES 00101 PAL Retro CD",
-      "price": "12.90",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00612_kJQrqwVcVY1Ebe3zX19J85Sh/310x430/cd1d3ed1.webp?s=b489ec54adb73c9992ad400f38177a3cff6eb05a",
-      "url": "https://www.vinted.pt/items/11139516510",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Bundle PT"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 70
-      }
-    },
-    {
-      "id": "11139532627",
-      "title": "Jeu PS1 PlayStation 1 Apocalypse Bruce Willis Activision SLES 00834 PAL Retro CD",
-      "price": "14.90",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_00170_2V4wffzbib7EC7qv3gnNG34R/310x430/95a458fa.webp?s=68ed828d8d1319bb0e059da57ce0c8f8c9ab2b26",
-      "url": "https://www.vinted.pt/items/11139532627",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "Bundle PT"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 71
-      }
-    },
-    {
-      "id": "11159539306",
-      "title": "Bugriders The Race of Kings - Playstation 1",
-      "price": "15.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_0232b_7JayiF6E2AbQjyqGZc3yJxRm/310x430/7d41c55e.webp?s=7543b2df54ff909c50546bab1b231123b9d8d2fa",
-      "url": "https://www.vinted.pt/items/11159539306-bugriders-the-race-of-kings-playstation-1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [
-          "Very low price: verify that this is the full game/lot"
-        ],
-        "sourceIndex": 18
-      }
-    },
-    {
-      "id": "11159351444",
-      "title": "Spawn: The Eternal - PlayStation 1 (PS1) - Versione PAL (Solo Disco)",
-      "price": "18.00",
+      "id": "11159636570",
+      "title": "Air Combat de Namco para la PlayStation 1",
+      "price": "8.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_009da_JN3qHZB6hjWN1kDhajHbjpaS/310x430/5a87e2dd.webp?s=87063fdf11423270b16dcd1ff4b56082e902a1c2",
-      "url": "https://www.vinted.pt/items/11159351444-spawn-the-eternal-playstation-1-ps1-versione-pal-solo-disco",
+      "photoUrl": "https://images1.vinted.net/t/01_016d9_brgQd3iTjb165MXErXUnZs1P/310x430/515abcc2.webp?s=8b7c7778f39559f3fc7b7cf231937de421c34c3e",
+      "url": "https://www.vinted.pt/items/11159636570-air-combat-de-namco-para-la-playstation-1",
       "seller": {
         "username": null,
         "rating": null,
@@ -1039,21 +853,21 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 52
+        "sourceIndex": 57
       }
     },
     {
-      "id": "11159374288",
-      "title": "2 Giochi sigillati della serie Medal of Honor per Nintendo GameCube pal ita",
-      "price": "19.90",
+      "id": "11147507816",
+      "title": "🇯🇵 Aubirdforce – Jeu PS1 – Version japonaise – Ref JV6769 BS",
+      "price": "9.90",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_0020d_5LVkYwG4kycL3ny4w83o7yk7/310x430/0549e0c4.webp?s=9d37507d5fa08cdfb021f4115c59dcd8d3de8264",
-      "url": "https://www.vinted.pt/items/11159374288-2-giochi-sigillati-della-serie-medal-of-honor-per-nintendo-gamecube-pal-ita",
+      "photoUrl": "https://images1.vinted.net/t/04_01c90_fmfuVTTWXfE7Q8uc9vT71HVW/310x430/2f3e1731.webp?s=6f25c66ddbb8ba2d30700f49b68f33b57f784592",
+      "url": "https://www.vinted.pt/items/11147507816-aubirdforce-jeu-ps1-version-japonaise-ref-jv6769-bs",
       "seller": {
         "username": null,
         "rating": null,
@@ -1063,34 +877,35 @@
         "PS1"
       ],
       "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "GameCube is explicit in title"
+          "PS1 is explicit in title"
         ],
         "warnings": [
-          "Very low price: verify that this is the full game/lot"
+          "Very low price: verify that this is the full game/lot",
+          "Possible Japanese/NTSC-J version"
         ],
-        "sourceIndex": 47
+        "sourceIndex": 49
       }
     },
     {
-      "id": "11159349065",
-      "title": "Yoshi's Universal Gravitation per Game Boy Advance",
-      "price": "19.90",
+      "id": "11159850032",
+      "title": "Kit Protezione Nintendo Game Boy Advance Custodia TPU + Pellicola Schermo GBA",
+      "price": "9.90",
       "currency": "EUR",
-      "brand": null,
+      "brand": "Nintendo",
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Novo sem etiquetas",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_02139_YsdG5px6UT2oy8oYsFbuRsTt/310x430/32cc44da.webp?s=77887caebe954b2c2cdd54647c421c0e54c557d0",
-      "url": "https://www.vinted.pt/items/11159349065-yoshis-universal-gravitation-per-game-boy-advance",
+      "photoUrl": "https://images1.vinted.net/t/06_020b4_sDsrzfWeRVi6F9oSsECohmRK/310x430/203eaf7c.webp?s=54cdb4c88dd8c9f964b78ec68c525a413da7b693",
+      "url": "https://www.vinted.pt/items/11159850032-kit-protezione-nintendo-game-boy-advance-custodia-tpu-pellicola-schermo-gba",
       "seller": {
         "username": null,
         "rating": null,
@@ -1117,17 +932,17 @@
       }
     },
     {
-      "id": "11159333799",
-      "title": "Pokémon Mystery Dungeon Red Rescue Team per Game Boy Advance",
-      "price": "19.90",
+      "id": "11159841656",
+      "title": "Kit Protezione Nintendo Game Boy Advance Custodia TPU + Pellicola Schermo GBA",
+      "price": "9.90",
       "currency": "EUR",
-      "brand": null,
+      "brand": "Nintendo",
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Novo sem etiquetas",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_00a06_zPb8HiECy8r9feMzjTPKGan7/310x430/e97056bc.webp?s=dabd3fc960c64ba425e443f684e98dac94d951f9",
-      "url": "https://www.vinted.pt/items/11159333799-pokemon-mystery-dungeon-red-rescue-team-per-game-boy-advance",
+      "photoUrl": "https://images1.vinted.net/t/04_0133b_UggMizhUFEMVmEcYTD5R8Vu5/310x430/c22314be.webp?s=5377095a9f1eadf44e3d3b8abb3deeec3f086a7e",
+      "url": "https://www.vinted.pt/items/11159841656-kit-protezione-nintendo-game-boy-advance-custodia-tpu-pellicola-schermo-gba",
       "seller": {
         "username": null,
         "rating": null,
@@ -1150,406 +965,21 @@
         "warnings": [
           "Very low price: verify that this is the full game/lot"
         ],
-        "sourceIndex": 68
-      }
-    },
-    {
-      "id": "11159551647",
-      "title": "Jaquette PlayStation 1 GTA 6 Custom",
-      "price": "20.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Novo sem etiquetas",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01dcd_6mg6z8B8asdQXYMipDVvuJTD/310x430/1cfaba6f.webp?s=07fb2a8446b0f8d79b675bc3942107eec6a1dff3",
-      "url": "https://www.vinted.pt/items/11159551647-jaquette-playstation-1-gta-6-custom",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 12
-      }
-    },
-    {
-      "id": "11159435578",
-      "title": "army men sarge's heroes 2 PS1",
-      "price": "20.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_002fe_KXakS2bYZLhS4xwmhHknA1e2/310x430/ca518c7a.webp?s=8ea51430f997bbfd968091a892db78e17f5c2088",
-      "url": "https://www.vinted.pt/items/11159435578-army-men-sarges-heroes-2-ps1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 34
-      }
-    },
-    {
-      "id": "11159387510",
-      "title": "Gran Turismo Ps1 PlayStation 1 Complet Real Driving Simulator",
-      "price": "20.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01f30_BjAzwjHiMwB5Vsg5GfpTqf2Y/310x430/4c659d7c.webp?s=d775e442684d07c47f2662c0a936f1b92adde6e4",
-      "url": "https://www.vinted.pt/items/11159387510-gran-turismo-ps1-playstation-1-complet-real-driving-simulator",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 44
-      }
-    },
-    {
-      "id": "11159363285",
-      "title": "Chocobo Racing PlayStation 1",
-      "price": "20.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_00440_tit4HHKXxKPx8zYxDnYzdxKu/310x430/3c2dd103.webp?s=24f18afd78d63fb9bd5a187c0eecf9e757ffdf56",
-      "url": "https://www.vinted.pt/items/11159363285-chocobo-racing-playstation-1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 49
-      }
-    },
-    {
-      "id": "11159457817",
-      "title": "Mortal kombat trilogy ps1",
-      "price": "22.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_018ac_Jeh2B4JAFxQi5dqvTfVXNmZj/310x430/34d05508.webp?s=25767389839396fab3a60c2dec1a0cca160c20d1",
-      "url": "https://www.vinted.pt/items/11159457817-mortal-kombat-trilogy-ps1",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 27
-      }
-    },
-    {
-      "id": "11159547565",
-      "title": "Need for Speed: Road Challenge - PS1 PlayStation 1 PAL ITA completo",
-      "price": "25.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_00d0f_8m9RqdJKmP25MuPNkRYNrq9s/310x430/76adc146.webp?s=169314048f95e532f7334021c65f78ecd7606d8b",
-      "url": "https://www.vinted.pt/items/11159547565-need-for-speed-road-challenge-ps1-playstation-1-pal-ita-completo",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 14
-      }
-    },
-    {
-      "id": "11159408337",
-      "title": "Jeux Playstation 1 – cool boarders 2 – version Platinum",
-      "price": "25.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01d7e_U8fFDU7KEFEFRJQPzLnsnXQ1/310x430/9b85df83.webp?s=6a2ba1f50d7d394e64d7f61e0d0d2ef4cb734a50",
-      "url": "https://www.vinted.pt/items/11159408337-jeux-playstation-1-cool-boarders-2-version-platinum",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 38
-      }
-    },
-    {
-      "id": "11159471272",
-      "title": "Spider jeu PlayStation ps1 Cd uniquement",
-      "price": "26.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01a82_jxGqsovYWsmyot3FMS5oRvgw/310x430/bfee01de.webp?s=023236ee6d29fa8b8940dce38f4374ee569b6ddd",
-      "url": "https://www.vinted.pt/items/11159471272-spider-jeu-playstation-ps1-cd-uniquement",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 28
-      }
-    },
-    {
-      "id": "11159407248",
-      "title": "Il Signore del Anelli La Terza Era Game Cube pal ita gioco in inglese",
-      "price": "29.90",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_0206a_B5qoN45VBTCZqok3mj1tKDyo/310x430/9d00f4ce.webp?s=86da78812ada3aa97adf6ab047c47cd5f66b003c",
-      "url": "https://www.vinted.pt/items/11159407248-il-signore-del-anelli-la-terza-era-game-cube-pal-ita-gioco-in-inglese",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "gamecube",
-        "label": "GameCube",
-        "platform": "GameCube",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GameCube is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 39
-      }
-    },
-    {
-      "id": "11159362620",
-      "title": "Tekken 2 big box jeu ps1 - Complet",
-      "price": "30.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_015c4_C9HMfBF463AGzXEczJPvwbDa/310x430/44af5d24.webp?s=58a1ae12c1006911abe67104bbef350f58f667d5",
-      "url": "https://www.vinted.pt/items/11159362620-tekken-2-big-box-jeu-ps1-complet",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "PS1"
-      ],
-      "triage": {
-        "category": "ps1",
-        "label": "PS1",
-        "platform": "PS1",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "PS1 is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 48
-      }
-    },
-    {
-      "id": "11159321007",
-      "title": "Pokémon Versione Verde Foglia per Game Boy Advance",
-      "price": "36.90",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_002e5_1DLEpqWFVBncfCQmQVz3JMtL/310x430/74813062.webp?s=bc50f7477a0c62536a761a1905905567b2102466",
-      "url": "https://www.vinted.pt/items/11159321007-pokemon-versione-verde-foglia-per-game-boy-advance",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GBA"
-      ],
-      "triage": {
-        "category": "gba",
-        "label": "GBA",
-        "platform": "GBA",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GBA is explicit in title"
-        ],
-        "warnings": [],
         "sourceIndex": 69
       }
     },
     {
-      "id": "11138675346",
-      "title": "Lotto giochi Game Boy Advance",
-      "price": "37.00",
+      "id": "11159829692",
+      "title": "Kit Protezione Nintendo Game Boy Advance Custodia TPU + Pellicola Schermo GBA",
+      "price": "9.90",
       "currency": "EUR",
-      "brand": null,
+      "brand": "Nintendo",
       "size": null,
-      "condition": "Bom",
+      "condition": "Novo sem etiquetas",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_01035_5ij7prxMArgyBmEXfQxttcw7/310x430/56a5634b.webp?s=5472d6708d5a1fc037664ab7654b983251880960",
-      "url": "https://www.vinted.pt/items/11138675346-lotto-giochi-game-boy-advance",
+      "photoUrl": "https://images1.vinted.net/t/03_00620_CgCrnAn7RBfx5S6Fnkuk1JCe/310x430/1b7df65e.webp?s=7e4b685dacfc3b9b031af648656f92768c9563d0",
+      "url": "https://www.vinted.pt/items/11159829692-kit-protezione-nintendo-game-boy-advance-custodia-tpu-pellicola-schermo-gba",
       "seller": {
         "username": null,
         "rating": null,
@@ -1569,22 +999,357 @@
         "reasons": [
           "GBA is explicit in title"
         ],
-        "warnings": [],
-        "sourceIndex": 60
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 70
       }
     },
     {
-      "id": "11159569287",
-      "title": "Guida Strategica Megami Ibunroku Persona 1 PS1 Giapponese Famitsu Rara 1996 sigillata",
-      "price": "40.00",
+      "id": "11159831562",
+      "title": "Supports PlayStation 1",
+      "price": "9.99",
       "currency": "EUR",
       "brand": null,
       "size": null,
-      "condition": "Novo sem etiquetas",
+      "condition": "Novo com etiquetas",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/06_01078_J98aCHuGsy64j3sSR8C9XggJ/310x430/d8c4758a.webp?s=08a54334a56d7681e9cd77d579d3ef992bf324fe",
-      "url": "https://www.vinted.pt/items/11159569287-guida-strategica-megami-ibunroku-persona-1-ps1-giapponese-famitsu-rara-1996-sigillata",
+      "photoUrl": "https://images1.vinted.net/t/06_023e3_tXKaEea5Gp1id6fxBq3Grv5j/310x430/0456e2f4.webp?s=cc7ee9662986ee67b52543ef24a8430d4d367419",
+      "url": "https://www.vinted.pt/items/11159831562-supports-playstation-1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 36
+      }
+    },
+    {
+      "id": "11159989926",
+      "title": "Crash Bandicoot 3: Warped - PS1 PlayStation 1 (PAL Platinum)",
+      "price": "12.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Satisfatório",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_001ea_kR3PSFgvSH6XbYe8xYsrjACf/310x430/09f3a1ea.webp?s=8dc2d39068fce5511c4be967076da2ec10750bb9",
+      "url": "https://www.vinted.pt/items/11159989926-crash-bandicoot-3-warped-ps1-playstation-1-pal-platinum",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 2
+      }
+    },
+    {
+      "id": "11159931523",
+      "title": "The Flintstones bedrock bowling ps1",
+      "price": "12.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_02284_QgohZH4btAhcVpvdEM6mMxtu/310x430/6220b33f.webp?s=74bd674a31135e2bd47c445e6636ed33c97ac1ea",
+      "url": "https://www.vinted.pt/items/11159931523-the-flintstones-bedrock-bowling-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 17
+      }
+    },
+    {
+      "id": "11159678493",
+      "title": "Jeu pour PS1 Tekken 2 Platinium",
+      "price": "12.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_00501_1NiFuUf2aPY3Bc5WMbDP6uzT/310x430/e6e1676b.webp?s=3de8e277bb0ac5c994e16168303515fe886c96d6",
+      "url": "https://www.vinted.pt/items/11159678493-jeu-pour-ps1-tekken-2-platinium",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 52
+      }
+    },
+    {
+      "id": "11159843672",
+      "title": "Tom and Jerry in Casa Dolce Casa PS1",
+      "price": "13.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01d5b_Ez5Nk5btRW6NNRWZHUEGZSMY/310x430/bd811177.webp?s=b530b630dce939fddd2ae3c83c250a8a6cf39d20",
+      "url": "https://www.vinted.pt/items/11159843672-tom-and-jerry-in-casa-dolce-casa-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 33
+      }
+    },
+    {
+      "id": "11159748908",
+      "title": "Gran Turismo 2 - Playstation PS1",
+      "price": "13.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_01f17_J6YrbeGkufURjxK1awaLnKZn/310x430/fe966af1.webp?s=c0cc0b0efcaf85b1d3eb0acf15e6491ce00160fc",
+      "url": "https://www.vinted.pt/items/11159748908-gran-turismo-2-playstation-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 45
+      }
+    },
+    {
+      "id": "11159691412",
+      "title": "Bugriders the race of kings PS1, Pal, Euro.",
+      "price": "17.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_008ea_cqyhEwhA3SCNKgykcPtXkiwM/310x430/96e588f4.webp?s=50fe72e1849fce0a1c16a45ee8938333ca9f3a2f",
+      "url": "https://www.vinted.pt/items/11159691412-bugriders-the-race-of-kings-ps1-pal-euro",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 50
+      }
+    },
+    {
+      "id": "11159777292",
+      "title": "F zéro game boy advance",
+      "price": "17.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_01289_4WRn5KhkvWNEFnWGzDyKV13f/310x430/61a5133f.webp?s=743b88b388b7f255ab5a642ceec1d06ca3a93a60",
+      "url": "https://www.vinted.pt/items/11159777292-f-zero-game-boy-advance",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GBA"
+      ],
+      "triage": {
+        "category": "gba",
+        "label": "GBA",
+        "platform": "GBA",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GBA is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 72
+      }
+    },
+    {
+      "id": "11159874455",
+      "title": "Beyblade let it rip Ps1",
+      "price": "18.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/04_0108a_DLPxNN1jvLFtajtbArZCCtHG/310x430/786c3e5c.webp?s=49111f4965b319ed0be3d3a9992d5363af30afbe",
+      "url": "https://www.vinted.pt/items/11159874455-beyblade-let-it-rip-ps1",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ],
+        "sourceIndex": 28
+      }
+    },
+    {
+      "id": "11159969198",
+      "title": "Spyro: Year of the Dragon - PS1 PlayStation 1 (PAL Platinum)",
+      "price": "20.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_0270c_vf3CAqSLsKWCjGW8x5GS5CAN/310x430/9d5ce964.webp?s=f8544241ecd1dd3fbf16278fe9987f1e77efcf61",
+      "url": "https://www.vinted.pt/items/11159969198-spyro-year-of-the-dragon-ps1-playstation-1-pal-platinum",
       "seller": {
         "username": null,
         "rating": null,
@@ -1609,52 +1374,17 @@
       }
     },
     {
-      "id": "11159505420",
-      "title": "Popeye Rush for Spinach Game Boy Advance - Complet boîte notice",
-      "price": "48.00",
-      "currency": "EUR",
-      "brand": null,
-      "size": null,
-      "condition": "Muito bom",
-      "sourcePlatform": null,
-      "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/01_00336_XnLiXodpqLLpjw532ytBF3nC/310x430/80cd9252.webp?s=7c88efee6de30340ceef8e6bc037c23f6941c85c",
-      "url": "https://www.vinted.pt/items/11159505420-popeye-rush-for-spinach-game-boy-advance-complet-boite-notice",
-      "seller": {
-        "username": null,
-        "rating": null,
-        "feedbackCount": null
-      },
-      "searchMatches": [
-        "GBA"
-      ],
-      "triage": {
-        "category": "gba",
-        "label": "GBA",
-        "platform": "GBA",
-        "isBundle": false,
-        "isConsoleLead": false,
-        "score": 70,
-        "confidence": "high",
-        "reasons": [
-          "GBA is explicit in title"
-        ],
-        "warnings": [],
-        "sourceIndex": 61
-      }
-    },
-    {
-      "id": "11159400236",
-      "title": "twisted metal worldtour ps1",
-      "price": "55.00",
+      "id": "11159898079",
+      "title": "Giochi di rally PlayStation Sony ps1",
+      "price": "20.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_01027_jtUmgSnUadHPxovLvu6RDmmR/310x430/533058a9.webp?s=73624f6fe342757c41dfe32e9abc9b89a74c73b8",
-      "url": "https://www.vinted.pt/items/11159400236-twisted-metal-worldtour-ps1",
+      "photoUrl": "https://images1.vinted.net/t/05_00f71_38SbgXikoidkiiw1cCBw1wbB/310x430/779909a2.webp?s=87f0ba73aaf9e936814fb0a77907069a5810ad33",
+      "url": "https://www.vinted.pt/items/11159898079-giochi-di-rally-playstation-sony-ps1",
       "seller": {
         "username": null,
         "rating": null,
@@ -1675,21 +1405,303 @@
           "PS1 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 41
+        "sourceIndex": 25
       }
     },
     {
-      "id": "11159557432",
-      "title": "heart Of darkness playstation 1",
-      "price": "79.00",
+      "id": "11159795476",
+      "title": "Wario ware game boy advance",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_01d00_1wNVgpX4u9ti8JPmSioMeZ6t/310x430/1d6cec7a.webp?s=44c2edcf1a397b61417738ece1b522e96a642910",
+      "url": "https://www.vinted.pt/items/11159795476-wario-ware-game-boy-advance",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GBA"
+      ],
+      "triage": {
+        "category": "gba",
+        "label": "GBA",
+        "platform": "GBA",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GBA is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 71
+      }
+    },
+    {
+      "id": "11159644057",
+      "title": "Kingdom hearts game boy advance",
+      "price": "25.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/02_00b3d_xyA2QLE33PSRxHNpbtmedDqL/310x430/95c9770f.webp?s=d98691b093ce0896a0cb3b4b6c2d317141962b16",
+      "url": "https://www.vinted.pt/items/11159644057-kingdom-hearts-game-boy-advance",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GBA"
+      ],
+      "triage": {
+        "category": "gba",
+        "label": "GBA",
+        "platform": "GBA",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GBA is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 81
+      }
+    },
+    {
+      "id": "11159605996",
+      "title": "Megami Ibunroku Persona 1 PS1 Completo Atlus NTSC-J Raro",
+      "price": "26.50",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/03_02239_X4XyjQFh9z49EEFbkyBVEvPY/310x430/abdb8397.webp?s=c0bc9783e69a60290d1e01fd8f302135578d8a79",
-      "url": "https://www.vinted.pt/items/11159557432-heart-of-darkness-playstation-1",
+      "photoUrl": "https://images1.vinted.net/t/05_01e44_hs7kMMC2dnBNheQ8vP3kGFZv/310x430/df5b0008.webp?s=e5f786a0b343ea14649196c940cd75ca5c360aa4",
+      "url": "https://www.vinted.pt/items/11159605996-megami-ibunroku-persona-1-ps1-completo-atlus-ntsc-j-raro",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [
+          "Possible Japanese/NTSC-J version"
+        ],
+        "sourceIndex": 59
+      }
+    },
+    {
+      "id": "11140888522",
+      "title": "Pokemon Sapphire Version GBA",
+      "price": "29.99",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_01aca_BCUdD814fgqZe1fRjheyQEuG/310x430/e6d50c01.webp?s=51375df24144a1a5714e15dc02594879dbe66eb4",
+      "url": "https://www.vinted.pt/items/11140888522-pokemon-sapphire-version-gba",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GBA"
+      ],
+      "triage": {
+        "category": "gba",
+        "label": "GBA",
+        "platform": "GBA",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GBA is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 79
+      }
+    },
+    {
+      "id": "11141016026",
+      "title": "Pokemon Silver Version GBC",
+      "price": "29.99",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_00da5_nezVEBPrz3SaESJxgQdzfwVU/310x430/ff1f0c56.webp?s=6cfde52210c44c5eb66ceffb2a322cc44476c5c6",
+      "url": "https://www.vinted.pt/items/11141016026-pokemon-silver-version-gbc",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GBA"
+      ],
+      "triage": {
+        "category": "gbc",
+        "label": "GBC",
+        "platform": "GBC",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GBC is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 80
+      }
+    },
+    {
+      "id": "11159803769",
+      "title": "Jeu PS1 Rayman",
+      "price": "40.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/06_0107e_V9v7FEc6MqP444APVDw8s5gj/310x430/c626a312.webp?s=d1e14a7314da0f735f8729a2ef0ffc485847bc5b",
+      "url": "https://www.vinted.pt/items/11159803769-jeu-ps1-rayman",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 40
+      }
+    },
+    {
+      "id": "11159683662",
+      "title": "Guida Strategica Megami Ibunroku Persona 1 PS1 Giapponese Famitsu Bros Sigillata",
+      "price": "40.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Novo sem etiquetas",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_0010a_hxz9t5a7jF1qkDU1uLjAD71A/310x430/8ba76cb9.webp?s=6890de2e9a60838bea40799a9a4194a8797d6324",
+      "url": "https://www.vinted.pt/items/11159683662-guida-strategica-megami-ibunroku-persona-1-ps1-giapponese-famitsu-bros-sigillata",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "PS1"
+      ],
+      "triage": {
+        "category": "ps1",
+        "label": "PS1",
+        "platform": "PS1",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "PS1 is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 51
+      }
+    },
+    {
+      "id": "11159922126",
+      "title": "Advanced Music Player pour Nintendo Game Boy advance",
+      "price": "40.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/03_02354_icjGwa6HH9oAwYU3n6F1wtLW/310x430/b2683416.webp?s=f21573b0eb122996f541b19da3279095cabbda56",
+      "url": "https://www.vinted.pt/items/11159922126-advanced-music-player-pour-nintendo-game-boy-advance",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GBA"
+      ],
+      "triage": {
+        "category": "gba",
+        "label": "GBA",
+        "platform": "GBA",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GBA is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 63
+      }
+    },
+    {
+      "id": "11159964337",
+      "title": "Spyro 2 - Gateway to Glimmer PS1 - Complet boite",
+      "price": "48.00",
+      "currency": "EUR",
+      "brand": null,
+      "size": null,
+      "condition": "Bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/05_01867_YQnFoTQLQ1wUZ8mAYGEobYba/310x430/3d99dc13.webp?s=5b2d9e539e5e9a1d4bb71b526299f8e5efca85b8",
+      "url": "https://www.vinted.pt/items/11159964337-spyro-2-gateway-to-glimmer-ps1-complet-boite",
       "seller": {
         "username": null,
         "rating": null,
@@ -1714,17 +1726,17 @@
       }
     },
     {
-      "id": "11109402729",
-      "title": "Mother 1+2 Game Boy Advance GBA jap Completo CIB",
-      "price": "85.00",
+      "id": "11159994609",
+      "title": "Pokémon Version Rouge Feu – Game Boy Advance",
+      "price": "60.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_0150c_ZcdsScCEVK6rpcSDRq2Kk8pS/310x430/0003c762.webp?s=7b7ddf1c56cf5a342ee456bb20cdf0e0c4c44d8c",
-      "url": "https://www.vinted.pt/items/11109402729-mother-12-game-boy-advance-gba-jap-completo-cib",
+      "photoUrl": "https://images1.vinted.net/t/02_00d94_2maLnZucAKGGP2Q7MeJAM5DY/310x430/605b9fdd.webp?s=924804789d729adb8717c93afb6a9714c2db210e",
+      "url": "https://www.vinted.pt/items/11159994609-pokemon-version-rouge-feu-game-boy-advance",
       "seller": {
         "username": null,
         "rating": null,
@@ -1744,24 +1756,22 @@
         "reasons": [
           "GBA is explicit in title"
         ],
-        "warnings": [
-          "Possible Japanese/NTSC-J version"
-        ],
-        "sourceIndex": 66
+        "warnings": [],
+        "sourceIndex": 61
       }
     },
     {
-      "id": "11159438209",
-      "title": "🇫🇷 Resident Evil Director's Cut - PS1 - Complet avec Crystal Box",
-      "price": "95.00",
+      "id": "11159814377",
+      "title": "Giochi PlayStation 1",
+      "price": "80.00",
       "currency": "EUR",
       "brand": null,
       "size": null,
       "condition": "Muito bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/04_00b1a_UELqnzuAwYNk5B2KStc8ottc/310x430/5642a054.webp?s=25ef8c519d1588fed11d5b53a8d9cd20383981a5",
-      "url": "https://www.vinted.pt/items/11159438209-resident-evil-directors-cut-ps1-complet-avec-crystal-box",
+      "photoUrl": "https://images1.vinted.net/t/06_0085f_Sf1hx5Tyj4gCZV4doHiarFbK/310x430/1b70f5d3.webp?s=329a439ae465a48ba8e27ad20f7390cc03e0379d",
+      "url": "https://www.vinted.pt/items/11159814377-giochi-playstation-1",
       "seller": {
         "username": null,
         "rating": null,
@@ -1782,21 +1792,21 @@
           "PS1 is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 26
+        "sourceIndex": 41
       }
     },
     {
-      "id": "11146420758",
-      "title": "Nintendo switch lite bleue unpatched",
-      "price": "144.99",
+      "id": "11159771741",
+      "title": "Game Boy Nintendo",
+      "price": "80.00",
       "currency": "EUR",
-      "brand": null,
+      "brand": "Nintendo",
       "size": null,
-      "condition": "Muito bom",
+      "condition": "Bom",
       "sourcePlatform": null,
       "sourceCategory": null,
-      "photoUrl": "https://images1.vinted.net/t/05_012af_Y6uN5xW6qmQpzpaEvVW73QEd/310x430/aff5ccef.webp?s=fda0d503acab42c85addb682109255942a88d843",
-      "url": "https://www.vinted.pt/items/11146420758-nintendo-switch-lite-bleue-unpatched",
+      "photoUrl": "https://images1.vinted.net/t/02_00633_RvSqNeTysDv7zQg4M5B4kZnj/310x430/d41492f9.webp?s=77cecba37f14d8e0f5fc70892292d660399cf7e7",
+      "url": "https://www.vinted.pt/items/11159771741-game-boy-nintendo",
       "seller": {
         "username": null,
         "rating": null,
@@ -1806,18 +1816,53 @@
         "GBA"
       ],
       "triage": {
-        "category": "switch",
-        "label": "Switch",
-        "platform": "Switch",
+        "category": "gameboy",
+        "label": "Game Boy",
+        "platform": "Game Boy",
         "isBundle": false,
         "isConsoleLead": false,
         "score": 70,
         "confidence": "high",
         "reasons": [
-          "Switch is explicit in title"
+          "Game Boy is explicit in title"
         ],
         "warnings": [],
-        "sourceIndex": 65
+        "sourceIndex": 76
+      }
+    },
+    {
+      "id": "11159966632",
+      "title": "Game boy advance en buen estado",
+      "price": "135.00",
+      "currency": "EUR",
+      "brand": "Nintendo",
+      "size": null,
+      "condition": "Muito bom",
+      "sourcePlatform": null,
+      "sourceCategory": null,
+      "photoUrl": "https://images1.vinted.net/t/01_00d02_LHyo4eShRG7tXuCoSdnk7iEM/310x430/a2a25462.webp?s=89ab2622c78ad43bd19e28042599a00e3a58f9f8",
+      "url": "https://www.vinted.pt/items/11159966632-game-boy-advance-en-buen-estado",
+      "seller": {
+        "username": null,
+        "rating": null,
+        "feedbackCount": null
+      },
+      "searchMatches": [
+        "GBA"
+      ],
+      "triage": {
+        "category": "gba",
+        "label": "GBA",
+        "platform": "GBA",
+        "isBundle": false,
+        "isConsoleLead": false,
+        "score": 70,
+        "confidence": "high",
+        "reasons": [
+          "GBA is explicit in title"
+        ],
+        "warnings": [],
+        "sourceIndex": 60
       }
     }
   ]

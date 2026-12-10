@@ -1,10 +1,10 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-10T08:22:53.668Z
+Generated: 2026-12-10T09:22:27.082Z
 Detail provider: direct-browser
-New candidates received: 44
+New candidates received: 45
 Carried from previous queue: 299
-Review queue considered: 343
+Review queue considered: 344
 Uncached candidates before retention: 343
 Retained for detail queue: 300/300 max
 Evicted by queue retention: 43 (0 stale + 43 over capacity)
@@ -14,7 +14,7 @@ Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The legend of Zelda NES | 65.00 EUR | — | NES confirmed | The legend of Zelda NES - Je vous propose le jeu The legend of Zelda sur NES en très bon état. Vendu sans la boîte, ni la notice Plusieurs jeux en vente sur mon espace | — | [Open on Vinted](https://www.vinted.pt/items/10839901085-the-legend-of-zelda-nes) |
+| Zelda NES | The legend of Zelda Nes | 65.00 EUR | — | NES confirmed | The legend of Zelda Nes - Te koop: The legend of Zelda voor de Nes. Lichte gebruikerssporen achterzijde. Zie foto’s | — | [Open on Vinted](https://www.vinted.pt/items/10780949235-the-legend-of-zelda-nes) |
 
 ## Deferred
 
@@ -32,7 +32,6 @@ Terminal detail failures evicted: 0
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - The légende of Zelda classic séries Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Vend carte Zelda NES FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Juego The Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,8 @@ Terminal detail failures evicted: 0
 - Jeu the légend of Zelda Classic nes pour game boy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Oracle of seasons GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda minish cap game boy advance — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Supports PlayStation 1 — Obvious non-game/accessory/packaging listing
