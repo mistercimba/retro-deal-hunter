@@ -1,33 +1,34 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-10T16:23:47.105Z
+Generated: 2026-12-10T17:23:18.442Z
 Detail provider: direct-browser
-New candidates received: 169
+New candidates received: 224
 Carried from previous queue: 299
-Review queue considered: 468
-Uncached candidates before retention: 466
+Review queue considered: 523
+Uncached candidates before retention: 520
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 166 (0 stale + 166 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 220 (0 stale + 220 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | The Legend of Zelda NES Game Case (Read Description!) | 7.50 EUR | — | NES confirmed | The Legend of Zelda NES Game Case (Read Description!) - Universal game case with high quality printed cover of The Legend of Zelda on photopaper. Message me for case with cover request or for combine… | — | [Open on Vinted](https://www.vinted.pt/items/11154168363-the-legend-of-zelda-nes-game-case-read-description) |
 
 ## Deferred
 
 - Zelda collection 7 en 1 pour gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy advance sp + Zelda collection 7 en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -99,6 +100,7 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Nes Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -264,6 +266,7 @@ No queued candidates have item details available yet.
 - Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux gamecube : need for speed underground + ssx on tour — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 cartes mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube nba street v 3 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,13 +325,9 @@ No queued candidates have item details available yet.
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube retro collectie spellen lot — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot nintendo game cube avec câbles et jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Support cartouche Zelda ocarina of Time remake — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Zelda II The Adventure of Link NES Game Case (Read Description!) — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot de 3 manettes hs Xbox 360 ps2 — Obvious non-game/accessory/packaging listing
-- Action Replay Max PS2 — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes orange neuf pour gamecube — Obvious non-game/accessory/packaging listing
+- Suporte para PlayStation 2 — Obvious non-game/accessory/packaging listing
+- Action replay Nintendo ds — Obvious non-game/accessory/packaging listing
