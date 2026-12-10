@@ -6,6 +6,9 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
 import { isJapanese, isPackagingOnly } from './listing-cut.mjs';
+import { reportUrl } from './collection-links.mjs';
+
+export { reportUrl };
 
 export { isJapanese, isPackagingOnly };
 import { evaluateListing, evaluationLine, VERDICT_HEADINGS } from './listing-evaluation.mjs';
@@ -31,7 +34,11 @@ const clip = (text, max) => {
   return clean.length > max ? `${clean.slice(0, max - 1)}…` : clean;
 };
 const time = (iso) => new Date(iso).toLocaleTimeString('pt-PT', { timeZone: 'Europe/Lisbon', hour: '2-digit', minute: '2-digit' });
-const link = (url) => `<${url}>`; // angle brackets suppress Discord link previews
+// Angle brackets suppress Discord link previews. Vinted item URLs work without the title slug,
+// which keeps each line short enough for the «reportar» link (#574).
+const link = (url) => `<${String(url ?? '').replace(/^(https:\/\/www\.vinted\.[a-z.]+\/items\/\d+)-[^/?#]*$/, '$1')}>`;
+// «reportar» opens the listing in the Collection's Ofertas with the report reasons showing (#574, part 2).
+const report = (source, id) => { const url = reportUrl(source, id); return url ? ` · [reportar](<${url}>)` : ''; };
 const isFresh = (generatedAt, runStartedAt) => {
   const g = Date.parse(generatedAt ?? ''), s = Date.parse(runStartedAt ?? '');
   return Number.isFinite(g) && Number.isFinite(s) && g >= s;
@@ -140,12 +147,12 @@ const LOT_WORD = /\b(?:lot|lote|lotes|lotto|pack|bundle|conjunto|set|colecao|col
 const isPriorityLot = (item) => item.isBundle && item.platform && Number(item.price) <= LOT_MAX_EUR && LOT_WORD.test(plain(item.title)) && !ACCESSORY.test(plain(item.title)) && !/\b2\s+(?:jogos|jeux|games|giochi|juegos|spellen|spiele)\b/.test(plain(item.title));
 const lotRank = (item) => { const i = LOT_PLATFORM_ORDER.indexOf(item.platform); return i < 0 ? LOT_PLATFORM_ORDER.length : i; };
 const underCeiling = (match, price) => match.ceilingEur == null || (Number.isFinite(Number(price)) && Number(price) <= Number(match.ceilingEur));
-const listingLine = (mark, item, extra = '') => `${mark} [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.price)}**${extra} ${link(item.url)}`;
+const listingLine = (mark, item, extra = '') => `${mark} [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.price)}**${extra} ${link(item.url)}${report(item.source, item.id)}`;
 
 function dealLines(shortlist, source, wishlist, feedback) {
   return (shortlist?.items ?? [])
     .filter((item) => item?.source === source && Array.isArray(item?.notification?.deltas) && item.notification.deltas.length > 0 && !isHidden(feedback, keyOf(source, item.id)) && !isCut(item))
-    .map((item) => ({ id: String(item.id ?? ''), deal: item, line: `${isWatched(feedback, keyOf(source, item.id)) ? '👀 ' : ''}${star(wishlist, item.title, item.platform)}${item.class} — ${clip(item.title, 70)} — **${euro(item.askPrice)}** (ref. ${euro(item.conservativeReferenceEur)}) ${link(item.url)}` }));
+    .map((item) => ({ id: String(item.id ?? ''), deal: item, line: `${isWatched(feedback, keyOf(source, item.id)) ? '👀 ' : ''}${star(wishlist, item.title, item.platform)}${item.class} — ${clip(item.title, 70)} — **${euro(item.askPrice)}** (ref. ${euro(item.conservativeReferenceEur)}) ${link(item.url)}${report(source, item.id)}` }));
 }
 
 // --- Evaluation of each highlighted listing (#30) ------------------------------------------
@@ -168,7 +175,7 @@ function evaluated(entry, source, reviews) {
 function dropLines(priceDrops, source, runStartedAt, feedback) {
   if (!isFresh(priceDrops?.meta?.generatedAt, runStartedAt)) return [];
   return (priceDrops.items ?? []).filter((d) => !isHidden(feedback, keyOf(source, d.id ?? d.listingId)) && !isCut(d)).slice(0, 5)
-    .map((d) => `${isWatched(feedback, keyOf(source, d.id ?? d.listingId)) ? '👀 ' : ''}📉 ${clip(d.title, 60)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(d.price ?? d.currentPrice)}** ${link(d.url)}`);
+    .map((d) => `${isWatched(feedback, keyOf(source, d.id ?? d.listingId)) ? '👀 ' : ''}📉 ${clip(d.title, 60)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(d.price ?? d.currentPrice)}** ${link(d.url)}${report(source, d.id ?? d.listingId)}`);
 }
 
 /** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
@@ -186,7 +193,7 @@ export function priorityHighlights(items) {
 /** The new Vinted listings of a fresh delta, as the digest sees them (before owner decisions). */
 export function vintedDeltaItems(delta) {
   return (delta?.items ?? []).filter((item) => item?.changeType === 'new' && !isMagicCards(item))
-    .map((item) => ({ id: item.listingId, title: item.title, platform: item.platform ?? null, price: item.price, url: item.url, currency: item.currency ?? 'EUR',
+    .map((item) => ({ source: 'vinted', id: item.listingId, title: item.title, platform: item.platform ?? null, price: item.price, url: item.url, currency: item.currency ?? 'EUR',
       category: item.category ?? null, confidence: item.confidence ?? null,
       isBundle: Boolean(item.isBundle) || /\bbundle\b/i.test(item.category ?? ''), cheapConsole: /cheap console lead/i.test(item.category ?? '') }));
 }
@@ -256,7 +263,7 @@ export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt
   const started = Date.parse(runStartedAt);
   const items = (candidates.items ?? []).filter((item) => Date.parse(item?.fetchedAt ?? '') >= started
     && !String(item?.verdict ?? '').startsWith('REJECT') && (item.priority ?? 0) > 0 && !isHidden(feedback, keyOf('olx', item.id)) && !isMagicCards(item))
-    .map((item) => ({ id: item.id, title: item.title, platform: item.platform ?? null, price: item.effectivePrice ?? item.price, url: item.url,
+    .map((item) => ({ source: 'olx', id: item.id, title: item.title, platform: item.platform ?? null, price: item.effectivePrice ?? item.price, url: item.url,
       isBundle: item.dealType === 'Bundle', cheapConsole: item.dealType === 'Console lead' }));
   return listingDigest({ label: SOURCES.olx.label, at: time(candidates.meta.generatedAt), items, shortlist, priceDrops, source: 'olx', runStartedAt, wishlist, feedback, reviews });
 }
@@ -282,7 +289,7 @@ function cexLine(mark, e, info) {
   const price = e.type === 'SELL_PRICE_DROP' && e.previousPrice != null ? ` ${euro(e.previousPrice)} → **${euro(sell)}**` : sell != null ? ` **${euro(sell)}**` : '';
   const trade = info && (info.cash != null || info.voucher != null) ? ` · dinheiro ${euro(info.cash)} · vale ${euro(info.voucher)}` : '';
   const where = info?.stores?.length ? ` · ${clip(info.stores.slice(0, 2).join(', '), 40)}` : info?.online ? ' · online' : '';
-  return `${mark}${CEX_LABELS[e.type] ?? e.type}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}]${price}${trade}${where} ${link(e.cexUrl)}`;
+  return `${mark}${CEX_LABELS[e.type] ?? e.type}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}]${price}${trade}${where} ${link(e.cexUrl)}${report('cex', e.boxId)}`;
 }
 
 export function buildCexDigest({ events, catalog = null, runStartedAt, wishlist = [], feedback = new Map() }) {
@@ -298,7 +305,7 @@ export function buildCexDigest({ events, catalog = null, runStartedAt, wishlist 
   watched.forEach((e) => shown.add(e));
   highlights += add('**👀 A acompanhar**', watched.map((e) => cexLine('👀 ', e, prices.get(String(e.boxId)))));
   highlights += add('**🔥 Alertas de preço**', (events.dealAlerts ?? []).filter((a) => !isCut(a)).slice(0, 5)
-    .map((a) => `🔥 ${clip(a.boxName ?? a.title, 60)} [${a.platform ?? '?'}] — **${euro(a.currentPrice ?? a.sellPrice)}** ${link(a.cexUrl ?? a.url)}`));
+    .map((a) => `🔥 ${clip(a.boxName ?? a.title, 60)} [${a.platform ?? '?'}] — **${euro(a.currentPrice ?? a.sellPrice)}** ${link(a.cexUrl ?? a.url)}${report('cex', a.boxId)}`));
 
   const open = all.filter((e) => !shown.has(e) && !isJapanese(e.boxName));
   const arriving = (e) => ['NEW_ONLINE', 'RESTOCK', 'SELL_PRICE_DROP'].includes(e.type);
@@ -357,7 +364,20 @@ export async function buildDigest({ source, root, runStartedAt, wishlist = [], f
 export const MAX_MESSAGES = 3;
 export function splitDiscord(text) {
   if (text.length <= DISCORD_LIMIT) return [text];
-  const blocks = text.split('\n\n');
+  // A section longer than one message is cut between entries (an entry keeps its «↳» line).
+  const blocks = text.split('\n\n').flatMap((block) => {
+    if (block.length <= DISCORD_LIMIT) return [block];
+    const entries = block.split('\n').reduce((list, line) => {
+      if (line.startsWith('   ↳') && list.length) list[list.length - 1] += `\n${line}`; else list.push(line);
+      return list;
+    }, []);
+    const chunks = [''];
+    for (const entry of entries) {
+      const joined = chunks[chunks.length - 1] ? `${chunks[chunks.length - 1]}\n${entry}` : entry;
+      if (joined.length <= DISCORD_LIMIT) chunks[chunks.length - 1] = joined; else chunks.push(entry);
+    }
+    return chunks;
+  });
   const messages = [];
   let current = '';
   for (const block of blocks) {

@@ -281,3 +281,38 @@ console.log('Discord digest split tests passed.');
 }
 console.log('Discord digest valuation-handoff tests passed.');
 
+
+// #574 part 2: every highlighted listing carries a «reportar» link into the Collection's Ofertas.
+{
+  const { reportUrl } = await import('./discord-digest.mjs');
+  assert.equal(reportUrl('vinted', '123'), 'https://retro-collection-psi.vercel.app/opportunities?reportar=vinted%3A123');
+  assert.equal(reportUrl('cex', 'PS1|X 1'), null, 'no link for a malformed key');
+  assert.equal(reportUrl('olx', ''), null);
+  const digest = buildVintedDigest({ delta: { meta: { generatedAt: after }, items: [
+    { changeType: 'new', listingId: '77', title: 'Zelda Ocarina of Time', platform: 'N64', price: 30, url: 'https://www.vinted.pt/items/77' },
+  ] }, shortlist: { meta: { generatedAt: after }, items: [
+    { source: 'vinted', id: '88', class: '🔥 Strong Deal', title: 'Mario Kart 64', askPrice: 20, conservativeReferenceEur: 60, url: 'https://www.vinted.pt/items/88', notification: { deltas: ['new'] } },
+  ] }, priceDrops: null, runStartedAt: started });
+  assert.match(digest, /Zelda Ocarina of Time — \*\*30 €\*\* <https:\/\/www\.vinted\.pt\/items\/77> · \[reportar\]\(<https:\/\/retro-collection-psi\.vercel\.app\/opportunities\?reportar=vinted%3A77>\)/);
+  assert.match(digest, /Mario Kart 64 .*\[reportar\]\(<[^>]*reportar=vinted%3A88>\)/);
+  const cexReport = buildCexDigest({ events: { meta: { generatedAt: after, status: 'ok', bootstrap: false }, events: [
+    { type: 'RESTOCK', boxId: 'Z9', boxName: 'Zelda Minish Cap', platform: 'GBA', cexUrl: 'https://pt.webuy.com/z9' },
+  ] }, runStartedAt: started });
+  assert.match(cexReport, /reportar=cex%3AZ9/);
+}
+console.log('Discord digest report-link tests passed.');
+{
+  const { splitDiscord } = await import('./discord-digest.mjs');
+  const entry = (i) => `⭐ Lote [PS2] jogo ${i} ${'x'.repeat(150)}\n   ↳ avaliação ${i}`;
+  const text = `header\n\n**Secção**\n${Array.from({ length: 20 }, (_, i) => entry(i)).join('\n')}`;
+  const parts = splitDiscord(text);
+  assert.ok(parts.length >= 2 && parts.every((p) => p.length <= DISCORD_LIMIT), 'a long section is spread over messages');
+  assert.ok(!parts.some((p) => p.endsWith('…')), 'nothing is cut');
+  assert.ok(parts.every((p) => !p.startsWith('   ↳')), 'an entry keeps its explanation line');
+  assert.equal(parts.join('\n').match(/avaliação \d+/g).length, 20);
+  const slug = buildVintedDigest({ delta: { meta: { generatedAt: after }, items: [
+    { changeType: 'new', listingId: '55', title: 'Zelda Ocarina of Time', platform: 'N64', price: 30, url: 'https://www.vinted.pt/items/55-zelda-ocarina-of-time-n64' },
+  ] }, shortlist: null, priceDrops: null, runStartedAt: started });
+  assert.match(slug, /<https:\/\/www\.vinted\.pt\/items\/55>/, 'Vinted links drop the title slug');
+}
+console.log('Discord digest long-section split tests passed.');
