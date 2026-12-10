@@ -275,6 +275,9 @@ const body = renderNaturalAlert(selected.candidate);
 assert.match(body.content, /Strong Deal · OLX/);
 assert.match(body.content, /https:\/\/www\.olx\.pt\//);
 assert.deepEqual(body.allowed_mentions, { parse: [] });
+// #574 part 2: a «reportar» link into the Collection's Ofertas, only for a well-formed listing key.
+assert.match(body.content, /\n\[reportar\]\(<https:\/\/retro-collection-psi\.vercel\.app\/opportunities\?reportar=olx%3Afixture-listing-id>\)$/);
+assert.doesNotMatch(renderNaturalAlert({ ...selected.candidate, listingId: undefined }).content, /reportar/);
 assert.throws(() => renderNaturalAlert({ ...selected.candidate, url: 'https://evil.example/item' }), /URL rejected/);
 const sendEnv = {
   GITHUB_EVENT_NAME: 'workflow_run', GITHUB_REF: 'refs/heads/main', GITHUB_RUN_ATTEMPT: '1',
