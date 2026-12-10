@@ -69,6 +69,7 @@ await assert.rejects(() => sendDigest({ webhookUrl: 'https://evil.example/hook',
 const workflow = await fs.readFile(new URL('../.github/workflows/discord-digest.yml', import.meta.url), 'utf8');
 for (const name of ['Vinted Retro Search', 'OLX Retro Search', 'CeX Value Scout']) assert.match(workflow, new RegExp(`- ${name}`));
 assert.match(workflow, /contents: read/);
+assert.match(workflow, /WORKFLOW_NAME: \$\{\{ github\.event\.workflow\.name \}\}/, 'the run title (run-name) is not the workflow name; OLX digests were silently skipped');
 assert.doesNotMatch(workflow, /git push|contents: write/);
 
 console.log('Discord digest tests passed.');
