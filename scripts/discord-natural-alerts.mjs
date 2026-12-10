@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { isCutListing } from './listing-cut.mjs';
 
 export const MAX_MESSAGES_PER_RUN = 1;
 export const MAX_DELIVERIES = 30_000;
@@ -177,6 +178,8 @@ export function qualifyNaturalSnapshot({ event, productionState, shortlist, retr
         !['string', 'number'].includes(typeof id) || !String(id).trim() ||
         !validDate(item?.notification?.notifiedAt) ||
         item.notification.key !== `${itemSource}:${String(id).trim()}`) continue;
+    // Japanese releases and box/manual-only listings never alert (#36), same rule as the digest.
+    if (isCutListing(item.title)) continue;
 
     const identity = JSON.stringify([itemSource, String(id).trim()]);
     if (conflicted.has(identity)) continue;

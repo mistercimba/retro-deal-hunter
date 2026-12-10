@@ -77,6 +77,11 @@ const wrongKey = baseItem({ notification: { key: 'vinted:fixture-listing-id', sh
 for (const item of [noNotify, missingDelta, wrongKey]) {
   assert.equal(qualifyNaturalSnapshot({ event: externalEvent(), productionState: productionState(), shortlist: shortlist([item]) }).eligibleCount, 0);
 }
+// #36: Japanese and box/manual-only listings never alert, even as GRANDA BLAST (real cases from 08/12).
+for (const title of ['JP pack 2 zelda ocarina majora - Nintendo 64', 'NES The Legend of Zelda handleiding']) {
+  assert.equal(qualifyNaturalSnapshot({ event: externalEvent(), productionState: productionState(), shortlist: shortlist([baseItem({ title, class: '🔥 GRANDA BLAST' })]) }).eligibleCount, 0, title);
+}
+assert.equal(qualifyNaturalSnapshot({ event: externalEvent(), productionState: productionState(), shortlist: shortlist([baseItem({ title: 'Pokemon Red met handleiding' })]) }).eligibleCount, 1, 'a game with its manual still alerts');
 
 // A producer retry is safe only when each earlier attempt is explicitly
 // attested failed by GitHub and its currently published shortlist matches
