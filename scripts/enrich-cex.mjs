@@ -14,6 +14,7 @@ import {
 } from './marketplace-pricecharting-cache.mjs';
 import { compareDeals, scoreDeal } from './deal-score.mjs';
 import { normalizeFeedbackState } from './feedback-state.mjs';
+import { vintedHighlightsToValue } from './discord-digest.mjs';
 import {
   fairCexLookupWork, listingFromQueue, mergeQueue, outcomeFor, queuedListing, queuePriority,
   recordCapacityDeferrals, recordOutcome, selectEligibleQueueWork, terminalBeforeLookup
@@ -29,6 +30,7 @@ const DATA_DIR = path.resolve('data');
 const VINTED_REVIEW_PATH = process.env.VINTED_REVIEW_PATH || path.join(DATA_DIR, 'new-review.json');
 const OLX_REVIEW_PATH = process.env.OLX_REVIEW_PATH || path.join(DATA_DIR, 'olx-new-review.json');
 const VINTED_REVIEW_MANIFEST = process.env.VINTED_REVIEW_MANIFEST_PATH || path.join(DATA_DIR, 'enrich-new-generation.json');
+const FRESH_DELTA_VINTED_PATH = process.env.FRESH_DELTA_VINTED_PATH || path.join(DATA_DIR, 'fresh-delta-vinted.json');
 const OLX_REVIEW_MANIFEST = process.env.OLX_REVIEW_MANIFEST_PATH || path.join(DATA_DIR, 'olx-review-generation.json');
 const CACHE_PATH = path.join(DATA_DIR, 'cex-cache.json');
 const VALUE_CACHE_PATH = path.join(DATA_DIR, 'cex-value-cache.json');
@@ -264,7 +266,16 @@ const feedback = normalizeFeedbackState(await readJson(FEEDBACK_PATH, { version:
 const queuePayload = await readJson(QUEUE_PATH, { version: 1, items: {}, snapshots: {} });
 const now = new Date().toISOString();
 const discoveries = [];
-for (const [source, payload] of [['olx', olxPayload], ['vinted', vintedPayload]]) {
+// Highlighted Vinted listings of this run (Zelda, priority lots, cheap consoles) are valued too, so the
+// Discord digest can show a verdict instead of «sem avaliação ainda» (#30). Text only: no detail fetch.
+const reviewedVintedIds = new Set((Array.isArray(vintedPayload.items) ? vintedPayload.items : [])
+  .map((raw) => String(raw?.candidate?.id ?? raw?.detail?.id ?? '')).filter(Boolean));
+const freshDelta = await readJson(FRESH_DELTA_VINTED_PATH, null);
+const highlightRaws = vintedHighlightsToValue(freshDelta)
+  .filter((item) => item.id && !reviewedVintedIds.has(String(item.id)))
+  .map((item) => ({ candidate: { id: String(item.id), url: item.url, title: item.title, price: item.price, currency: item.currency,
+    triage: { platform: item.platform, category: item.category, confidence: item.confidence, isBundle: item.isBundle, isConsoleLead: item.cheapConsole } } }));
+for (const [source, payload] of [['olx', olxPayload], ['vinted', vintedPayload], ['vinted', { items: highlightRaws }]]) {
   for (const raw of Array.isArray(payload.items) ? payload.items : []) {
     const listing = listingInfo(source, raw);
     if (!listing.id || !listing.url || !listing.title) continue;

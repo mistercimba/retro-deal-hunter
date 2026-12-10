@@ -265,3 +265,19 @@ console.log('Discord digest evaluation tests passed.');
 }
 console.log('Discord digest split tests passed.');
 
+// Highlights handed to the valuation step (#30): the digest's priority targets, never cut listings.
+{
+  const { vintedHighlightsToValue } = await import('./discord-digest.mjs');
+  const delta = { meta: { generatedAt: after }, items: [
+    { changeType: 'new', listingId: 'z1', title: 'Zelda Minish Cap GBA', platform: 'GBA', price: 20, url: 'https://www.vinted.pt/items/z1' },
+    { changeType: 'new', listingId: 'z2', title: 'Zelda Majora JAP', platform: 'N64', price: 20, url: 'https://www.vinted.pt/items/z2' },
+    { changeType: 'new', listingId: 'z3', title: 'Zelda Ocarina handleiding', platform: 'N64', price: 5, url: 'https://www.vinted.pt/items/z3' },
+    { changeType: 'new', listingId: 'l1', title: 'Lote 10 jogos PS2', platform: 'PS2', price: 30, isBundle: true, url: 'https://www.vinted.pt/items/l1' },
+    { changeType: 'new', listingId: 's1', title: 'Sonic Colours', platform: 'Wii', price: 5, url: 'https://www.vinted.pt/items/s1' },
+    { changeType: 'price_drop', listingId: 'z4', title: 'Zelda Four Swords', platform: 'GBA', price: 30, url: 'https://www.vinted.pt/items/z4' },
+  ] };
+  assert.deepEqual(vintedHighlightsToValue(delta).map((item) => item.id), ['z1', 'l1']);
+  assert.deepEqual(vintedHighlightsToValue(null), []);
+}
+console.log('Discord digest valuation-handoff tests passed.');
+

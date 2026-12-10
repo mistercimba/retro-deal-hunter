@@ -456,7 +456,7 @@ This repair adds no marketplace queries or source-side budget and does not alter
 ### Avaliação de cada anúncio nos alertas do Discord (#30) — passo 2 de 3
 
 **Priority:** P1 — pedido do owner (10/12)
-**State:** passo 1 integrado (#31); passo 2 (Discord) em revisão; passo 3 (origem do shortlist) a seguir
+**State:** passos 1 (#31) e 2 (#32) integrados; 2b (cobertura dos destaques) em revisão; passo 3 (origem do shortlist) a seguir
 
 Facto: o Discord só mostra avaliação na secção «🔥 Negócios»; Wishlist e alvos prioritários vão sem veredicto. No `deal-shortlist.json` de 10/12, 4 dos 10 «negócios» eram falsos (só o manual, pack com bolsa de exposição, duas edições japonesas). Decisão do owner: avaliação determinística com os dados existentes (opção 1), sem IA por agora.
 
@@ -477,6 +477,8 @@ Facto: o Discord só mostra avaliação na secção «🔥 Negócios»; Wishlist
 - resumos com mais de 2 000 caracteres são divididos por secções em até 3 mensagens (`splitDiscord`), cada uma com uma única tentativa, e uma falha pára as seguintes.
 
 **Facto (10/12):** com os dados reais, os 7 destaques Vinted e 8 de 17 OLX ficam «sem avaliação ainda», porque `cex-review.json` só cobre a fila de valorização (113 anúncios). Alargar essa cobertura aos destaques do Discord fica para depois do passo 3.
+
+**Passo 2b (cobertura dos destaques):** `enrich-cex.mjs` acrescenta às descobertas da valorização os destaques Vinted da corrida atual (`vintedHighlightsToValue`: Zelda, lotes prioritários e consolas baratas de `data/fresh-delta-vinted.json`, sem os cortados e sem os que já vêm em `new-review.json`). Só com o texto, sem pedir o detalhe, e dentro da capacidade da fila que já existe (`CEX_MAX_QUEUE_ITEMS`). Corrida isolada sobre os dados de 10/12: 10 destaques, 5 jogos soltos entram na fila; os 5 lotes ficam `deliberately-unknown`, porque sem descrição não há componentes, e continuam a aparecer «sem avaliação ainda», como deve ser. Os acertos da Wishlist ainda não entram, porque a pesquisa Vinted não lê a Wishlist (o token só existe no workflow do Discord); dar-lhe essa leitura é uma decisão do owner.
 
 
 **Concluído a 08/12 — Refactor de alvos de pesquisa (#19, fechada).** Histórico abaixo.
