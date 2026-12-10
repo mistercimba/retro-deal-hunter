@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-10T05:48:54.074Z",
-    "catalogGeneratedAt": "2026-12-10T05:48:52.195Z",
+    "generatedAt": "2026-12-10T09:48:59.101Z",
+    "catalogGeneratedAt": "2026-12-10T09:48:57.479Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5260,
+    "currentOnlineCount": 5258,
     "trackedProductCount": 16537,
-    "eventCount": 0,
+    "eventCount": 2,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "OUT_OF_STOCK": 2,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,26 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|5024866340952",
+      "at": "2026-12-10T09:48:59.101Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5024866340952",
+      "boxName": "Overlord Minions",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5024866340952"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G1272A",
+      "at": "2026-12-10T09:48:59.101Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1272A",
+      "boxName": "Digimon: Digital Card Battle, Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1272A"
+    }
+  ]
 }
