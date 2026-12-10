@@ -1,23 +1,23 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T19:23:28.223Z",
-    "sourceReviewGeneratedAt": "2026-12-10T19:22:49.654Z",
-    "sourceCandidatesGeneratedAt": "2026-12-10T19:21:24.960Z",
+    "generatedAt": "2026-12-10T20:23:54.644Z",
+    "sourceReviewGeneratedAt": "2026-12-10T20:23:11.276Z",
+    "sourceCandidatesGeneratedAt": "2026-12-10T20:21:33.278Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 92,
-    "visualInputCount": 93,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 86,
+    "visualInputCount": 86,
     "enabled": true,
-    "eligibleCount": 93,
+    "eligibleCount": 86,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 13,
-      "gamecube": 1,
-      "ps1-ps2": 65,
-      "bundle": 9,
+      "zelda-other": 1,
+      "gamecube": 3,
+      "ps1-ps2": 70,
+      "bundle": 7,
       "other": 4
     },
     "selectedByBucket": {
@@ -30,17 +30,17 @@
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 12,
-      "gamecube": 0,
-      "ps1-ps2": 63,
-      "bundle": 8,
+      "zelda-other": 0,
+      "gamecube": 2,
+      "ps1-ps2": 68,
+      "bundle": 6,
       "other": 4
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 87,
+    "deferredByBudget": 80,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,29 +75,29 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
+    "itemCount": 3,
     "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10714236857",
-      "title": "Zelda Nintendo Nes",
-      "price": "65.00",
+      "listingId": "11167158392",
+      "title": "the legend of zelda\" gba \"factory sealed\" pal ita eur sigillato \"red strip\" siae 2004",
+      "price": "790.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/10714236857-zelda-nintendo-nes",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11167158392-the-legend-of-zelda-gba-factory-sealed-pal-ita-eur-sigillato-red-strip-siae-2004",
       "components": [
         {
           "label": "The Legend of Zelda",
           "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": "FAH",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "platform": "GBA",
+          "edition": "NES Classics",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1
+            0
           ]
         }
       ],
@@ -108,35 +108,38 @@
         "components": [
           {
             "title": "The Legend of Zelda",
-            "platform": "NES",
+            "platform": "GBA",
+            "edition": "NES Classics",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              1
+              0
             ]
           }
         ],
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
+        "confidence": "low",
+        "format": null,
         "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 65,
+        "effectiveListingPrice": 790,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 65,
+          "bundleUnitPrice": 790,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0154
+          "identifiedValueDensity": 0.0013
         },
         "evidence": {
           "positive": {
@@ -145,7 +148,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
+            "listingWideAskingPrice": 790,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -153,23 +156,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "add8bac39f9da3c4e2369d2826af1574405713c0e9e3ede100182777fbda82a8"
+      "visualInputFingerprint": "3d9e6d974f20143813dfec1363dd63e73b7b7345a3735a67d90cf623bc1186e0"
     },
     {
       "source": "vinted",
-      "listingId": "11166448650",
-      "title": "Lot Nintendo Game Boy",
-      "price": "240.00",
+      "listingId": "11167429773",
+      "title": "Lot jeux playstation 2",
+      "price": "15.00",
       "currency": "EUR",
-      "platform": "Game Boy",
-      "url": "https://www.vinted.pt/items/11166448650-lot-nintendo-game-boy",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11167429773-lot-jeux-playstation-2",
       "components": [
         {
-          "label": "Light Master",
-          "type": "accessory",
-          "platform": "Game Boy",
+          "label": "NBA Live 2004",
+          "type": "game",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -177,12 +180,24 @@
           ]
         },
         {
-          "label": "Nintendo Game Boy",
-          "type": "console",
-          "platform": "Game Boy",
+          "label": "Pro Evolution Soccer 5",
+          "type": "game",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.99,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tom Clancy's Splinter Cell Chaos Theory",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -195,8 +210,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Light Master",
-            "platform": "Game Boy",
+            "title": "NBA Live 2004",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -209,34 +224,48 @@
             ]
           },
           {
-            "title": "Nintendo Game Boy",
-            "platform": "Game Boy",
+            "title": "Pro Evolution Soccer 5",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tom Clancy's Splinter Cell Chaos Theory",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 240,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 120,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0083
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -245,36 +274,31 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 240,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Game Boy",
-        "category": "gameboy",
-        "label": "Game Boy",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "8fd8c72a0a0eaaedb7acf72cc4e52337fe3cca94002e1256fa53e27f5e5c621f"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "16d356918852fbf19fe214012cdfb9b025d87464aba799c2fdbd454544ca066b"
     },
     {
       "source": "vinted",
-      "listingId": "11105193261",
-      "title": "Nintendo 3DS XL edición super smash bros pokémon y zelda modificada 56 juegos sd 64 gb",
-      "price": "249.90",
+      "listingId": "11167469635",
+      "title": "[JAP] Jeu Nintendo GameCube Mario kart Double Dash",
+      "price": "17.50",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11105193261",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11167469635-jap-jeu-nintendo-gamecube-mario-kart-double-dash",
       "components": [
         {
-          "label": "Nintendo 3DS XL Super Smash Bros. Edition",
-          "type": "console",
-          "platform": "3DS",
-          "edition": "Super Smash Bros. Edition",
-          "region": null,
+          "label": "Mario Kart: Double Dash!!",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -288,9 +312,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo 3DS XL Super Smash Bros. Edition",
-            "platform": "3DS",
-            "edition": "Super Smash Bros. Edition",
+            "title": "Mario Kart: Double Dash!!",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -314,13 +337,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 249.9,
+        "effectiveListingPrice": 17.5,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 249.9,
+          "bundleUnitPrice": 17.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.004
+          "identifiedValueDensity": 0.0571
         },
         "evidence": {
           "positive": {
@@ -329,120 +352,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 249.9,
+            "listingWideAskingPrice": 17.5,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "3DS",
-        "category": "3ds",
-        "label": "3DS",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "d960233284d523b307399a9de5fd128d8df084bbaf48cb7fc5956f810cf0df15"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11166488785",
-      "title": "Pack juegos de culto Ps2",
-      "price": "70.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11166488785-pack-juegos-de-culto-ps2",
-      "components": [
-        {
-          "label": "Beat Down: Fists of Vengeance",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Jet Li Rise to Honour",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Beat Down: Fists of Vengeance",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Jet Li Rise to Honour",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 70,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 35,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0286
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "5247077ae34ca826adbd7c52cae30c4142ca2660475ddd5941faf99cc99387be"
+      "visualInputFingerprint": "cc8017d9d682d6fc1ec204a029ca232c0cbf5acdacb108df5d5ca5b66dccad61"
     }
   ]
 }
