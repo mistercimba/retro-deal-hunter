@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T18:23:34.882Z",
-    "sourceReviewGeneratedAt": "2026-12-10T18:22:55.322Z",
-    "sourceCandidatesGeneratedAt": "2026-12-10T18:21:24.823Z",
+    "generatedAt": "2026-12-10T19:23:28.223Z",
+    "sourceReviewGeneratedAt": "2026-12-10T19:22:49.654Z",
+    "sourceCandidatesGeneratedAt": "2026-12-10T19:21:24.960Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 77,
-    "visualInputCount": 78,
+    "freshCandidateInputCount": 92,
+    "visualInputCount": 93,
     "enabled": true,
-    "eligibleCount": 78,
+    "eligibleCount": 93,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 3,
-      "gamecube": 5,
-      "ps1-ps2": 64,
-      "bundle": 1,
+      "zelda-other": 13,
+      "gamecube": 1,
+      "ps1-ps2": 65,
+      "bundle": 9,
       "other": 4
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 2,
+      "zelda-other": 1,
       "gamecube": 1,
-      "ps1-ps2": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 4,
+      "zelda-other": 12,
+      "gamecube": 0,
       "ps1-ps2": 63,
-      "bundle": 0,
+      "bundle": 8,
       "other": 4
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 72,
+    "deferredByBudget": 87,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -81,31 +81,19 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11152686644",
-      "title": "The Legend of Zelda Nes",
-      "price": "60.00",
+      "listingId": "10714236857",
+      "title": "Zelda Nintendo Nes",
+      "price": "65.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/11152686644-the-legend-of-zelda-nes",
+      "url": "https://www.vinted.pt/items/10714236857-zelda-nintendo-nes",
       "components": [
-        {
-          "label": "NES Dust Sleeve",
-          "type": "accessory",
-          "platform": "NES",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
         {
           "label": "The Legend of Zelda",
           "type": "game",
           "platform": "NES",
           "edition": null,
-          "region": "PAL",
+          "region": "FAH",
           "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
@@ -115,23 +103,9 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
-          {
-            "title": "NES Dust Sleeve",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
           {
             "title": "The Legend of Zelda",
             "platform": "NES",
@@ -147,177 +121,22 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 60,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 30,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "NES",
-        "category": "nes",
-        "label": "NES",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "6c0e56eb435e18e2a7418d3cd690457a3842e6dd60282f684310139199db1489"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11165397325",
-      "title": "Lot Console Nintendo Gamecube + 2 Manettes + Carte Mémoire & 2 Jeux",
-      "price": "130.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11165397325-lot-console-nintendo-gamecube-2-manettes-carte-memoire-2-jeux",
-      "components": [
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Smash Football",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "NBA Street Vol. 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Smash Football",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "NBA Street Vol. 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "newline",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
         ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 130,
+        "effectiveListingPrice": 65,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 32.5,
+          "bundleUnitPrice": 65,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0308
+          "identifiedValueDensity": 0.0154
         },
         "evidence": {
           "positive": {
@@ -326,146 +145,29 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 130,
+            "listingWideAskingPrice": 65,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "3b867e3c9cf8a782721b1c8a84385a1c358866ebb56f55c09bd7d1bf8baf2a5c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11165744117",
-      "title": "2 jeux Nintendo ds",
-      "price": "40.00",
-      "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11165744117-2-jeux-nintendo-ds",
-      "components": [
-        {
-          "label": "Mario Kart 7",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Kart DS",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Mario Kart 7",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Kart DS",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 40,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 20,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b059b0e60ff6b53f72e20afa50eaa4597c2eb60c4a57d14c4c7e456cac966d70"
+      "visualInputFingerprint": "add8bac39f9da3c4e2369d2826af1574405713c0e9e3ede100182777fbda82a8"
     },
     {
       "source": "vinted",
-      "listingId": "11165625682",
-      "title": "Lot PS2 +jeux",
-      "price": "100.00",
+      "listingId": "11166448650",
+      "title": "Lot Nintendo Game Boy",
+      "price": "240.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11165625682-lot-ps2-jeux",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11166448650-lot-nintendo-game-boy",
       "components": [
         {
-          "label": "PlayStation 2 DualShock Controller",
+          "label": "Light Master",
           "type": "accessory",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PlayStation 2 Memory Card",
-          "type": "accessory",
-          "platform": "PS2",
+          "platform": "Game Boy",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -475,9 +177,9 @@
           ]
         },
         {
-          "label": "PlayStation 2 Slim Console",
+          "label": "Nintendo Game Boy",
           "type": "console",
-          "platform": "PS2",
+          "platform": "Game Boy",
           "edition": null,
           "region": null,
           "confidence": 0.99,
@@ -493,8 +195,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 DualShock Controller",
-            "platform": "PS2",
+            "title": "Light Master",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Game Boy",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -505,9 +221,170 @@
             "sourceImageIndexes": [
               0
             ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 240,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 120,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0083
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 240,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
           },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Game Boy",
+        "category": "gameboy",
+        "label": "Game Boy",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "8fd8c72a0a0eaaedb7acf72cc4e52337fe3cca94002e1256fa53e27f5e5c621f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11105193261",
+      "title": "Nintendo 3DS XL edición super smash bros pokémon y zelda modificada 56 juegos sd 64 gb",
+      "price": "249.90",
+      "currency": "EUR",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11105193261",
+      "components": [
+        {
+          "label": "Nintendo 3DS XL Super Smash Bros. Edition",
+          "type": "console",
+          "platform": "3DS",
+          "edition": "Super Smash Bros. Edition",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
           {
-            "title": "PlayStation 2 Memory Card",
+            "title": "Nintendo 3DS XL Super Smash Bros. Edition",
+            "platform": "3DS",
+            "edition": "Super Smash Bros. Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 249.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 249.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.004
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 249.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "d960233284d523b307399a9de5fd128d8df084bbaf48cb7fc5956f810cf0df15"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11166488785",
+      "title": "Pack juegos de culto Ps2",
+      "price": "70.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11166488785-pack-juegos-de-culto-ps2",
+      "components": [
+        {
+          "label": "Beat Down: Fists of Vengeance",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Jet Li Rise to Honour",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Beat Down: Fists of Vengeance",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -521,56 +398,51 @@
             ]
           },
           {
-            "title": "PlayStation 2 Slim Console",
+            "title": "Jet Li Rise to Honour",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 3,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 100,
+        "effectiveListingPrice": 70,
         "signals": {
-          "totalUnits": 3,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 33.33,
+          "bundleUnitPrice": 35,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.03
+          "identifiedValueDensity": 0.0286
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 100,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "8bbdaa8d06f2036a41e6a4960ac419c699ae439f070a136c0c49be016c762ea1"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "5247077ae34ca826adbd7c52cae30c4142ca2660475ddd5941faf99cc99387be"
     }
   ]
 }

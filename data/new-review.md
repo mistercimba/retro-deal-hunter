@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-10T18:22:55.322Z
+Generated: 2026-12-10T19:22:49.654Z
 Detail provider: direct-browser
-New candidates received: 117
+New candidates received: 129
 Carried from previous queue: 299
-Review queue considered: 416
-Uncached candidates before retention: 416
+Review queue considered: 428
+Uncached candidates before retention: 428
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 116 (0 stale + 116 over capacity)
+Evicted by queue retention: 128 (0 stale + 128 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda Nes | 60.00 EUR | — | NES confirmed | The Legend of Zelda Nes - Cartouche en bon état | — | [Open on Vinted](https://www.vinted.pt/items/11152686644-the-legend-of-zelda-nes) |
+| Zelda NES | Zelda Nintendo Nes | 65.00 EUR | — | NES confirmed | Zelda Nintendo Nes - Jeu Zelda, première édition en 1985 sorti sur Nintendo Nes. Envoi rapide et emballage soigné. Préparation du colis filmé pour éviter tout litige. | — | [Open on Vinted](https://www.vinted.pt/items/10714236857-zelda-nintendo-nes) |
 
 ## Deferred
 
@@ -32,7 +32,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy advance sp + Zelda collection 7 en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Juego The Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda - Nes - FRA - Nintendo / Loose — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo nes / fc The legend of zelda the hyrule fantasy Jap — remains in bounded persistent queue; detail budget exhausted for this run
@@ -282,6 +281,7 @@ Terminal detail failures evicted: 0
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 9 jeux Nintendo Gc gamecube game cube — remains in bounded persistent queue; detail budget exhausted for this run
