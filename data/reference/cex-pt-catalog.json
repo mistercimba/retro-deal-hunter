@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T00:27:28.065Z",
+  "generatedAt": "2026-12-10T01:48:45.598Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -359743,11 +359743,10 @@
       "sellPrice": 45,
       "cashPrice": 20,
       "exchangePrice": 26,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Oeiras Parque"
@@ -738545,40 +738544,23 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-09T21:48:12.309Z",
+    "previousGeneratedAt": "2026-12-10T00:27:28.065Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 2,
+    "removedOnlineCount": 1,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 17,
-    "changedProductCount": 17,
+    "availabilityChangedCount": 1,
+    "changedProductCount": 1,
     "addedOnlineKeys": [],
     "removedOnlineKeys": [
-      "Wii|5026555043144",
-      "Wii|5030917115639"
+      "PS1|SPS1G1444AB"
     ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "GBA|SNINGBAG102C",
-      "N64|045496870027C",
-      "N64|045496870508C",
-      "PS2|3296580810895",
-      "PS2|3307210188908",
-      "PS2|5021290025240",
-      "PS2|5026555301855",
-      "PS2|5603625188532",
-      "PS2|711719636168",
-      "PS2|711719672975",
-      "Switch|3760156488875",
-      "Wii U|3391891966252",
-      "Wii|3307215647080",
-      "Wii|3512289017152",
-      "Wii|45496900045",
-      "Wii|5026555043144",
-      "Wii|5030917115639"
+      "PS1|SPS1G1444AB"
     ]
   }
 }

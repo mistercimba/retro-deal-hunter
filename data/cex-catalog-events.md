@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-10T00:27:29.911Z
+Generated: 2026-12-10T01:48:46.839Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-10T00:27:28.065Z
+Catalog: 2026-12-10T01:48:45.598Z
 Bootstrap: no
-Current online: 5261
+Current online: 5260
 Tracked products: 16537
-Events: 2
+Events: 1
 Deal alerts: 0
 
 ## Event counts
@@ -16,7 +16,7 @@ Deal alerts: 0
 |---|---:|
 | NEW_ONLINE | 0 |
 | RESTOCK | 0 |
-| OUT_OF_STOCK | 2 |
+| OUT_OF_STOCK | 1 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
 | VOUCHER_PRICE_INCREASE | 0 |
@@ -25,6 +25,5 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| OUT_OF_STOCK | NHL 2K9 | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5026555043144) |
-| OUT_OF_STOCK | Skylanders Giants - Starter Pack | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030917115639) |
+| OUT_OF_STOCK | Grand Theft Auto, Platinum Ed., + Manual, Caixa | PS1 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SPS1G1444AB) |
 
