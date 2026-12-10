@@ -90,7 +90,7 @@ const wishDigest = buildVintedDigest({ delta: { meta: { generatedAt: after }, it
   { changeType: 'new', title: 'Shadow Warriors NES', price: 25, platform: 'NES', priority: 1, url: 'https://www.vinted.pt/items/9' },
   ...delta.items,
 ] }, shortlist: null, priceDrops: null, runStartedAt: started, wishlist });
-assert.ok(wishDigest.indexOf('Da tua Wishlist') < wishDigest.indexOf('sem destaque'));
+assert.ok(wishDigest.indexOf('⚪ Sem avaliação ainda') >= 0 && wishDigest.indexOf('⚪ Sem avaliação ainda') < wishDigest.indexOf('sem destaque'), 'a Wishlist hit without a stored valuation is listed as unrated, before the count');
 assert.match(wishDigest, /🎯 \[NES\] Shadow Warriors NES — \*\*25 €\*\*/);
 assert.equal((wishDigest.match(/Shadow Warriors NES/g) ?? []).length, 1, 'a Wishlist hit is not repeated in the general list');
 const cexWish = buildCexDigest({ events: { ...events, events: [...events.events,
@@ -218,3 +218,50 @@ console.log('Discord digest Magic filter tests passed.');
   assert.doesNotMatch(cexZ, /FIFA/);
 }
 console.log('Discord digest relevance filter tests passed.');
+
+// Evaluation under each highlighted listing (#30): grouped by verdict, never a guessed verdict.
+{
+  const { reviewIndex } = await import('./discord-digest.mjs');
+  const wish = compileWishlist([{ title: 'Zelda Minish Cap', platform: 'GBA', ceilingEur: 40 }, { title: 'Paper Mario', platform: 'N64', ceilingEur: null }]);
+  const reviews = reviewIndex({ items: [
+    { source: 'vinted', id: 'm1', valuation: { cex: { identitySellTotal: 58, identityCashTotal: 31 }, pricecharting: {} } },
+    { source: 'vinted', id: 'p1', valuation: { cex: { identitySellTotal: 70, identityCashTotal: 35 }, pricecharting: {} } },
+  ] });
+  const digest = buildVintedDigest({ delta: { meta: { generatedAt: after }, items: [
+    { changeType: 'new', listingId: 'm1', title: 'Zelda Minish Cap GBA', platform: 'GBA', price: 15, url: 'https://www.vinted.pt/items/m1' },
+    { changeType: 'new', listingId: 'p1', title: 'Paper Mario N64 completo', platform: 'N64', price: 90, url: 'https://www.vinted.pt/items/p1' },
+  ] }, shortlist: null, priceDrops: null, runStartedAt: started, wishlist: wish, reviews });
+  assert.ok(digest.indexOf('**✅ Bons negócios**') < digest.indexOf('Zelda Minish Cap GBA'));
+  assert.ok(digest.indexOf('**🔴 Caro**') < digest.indexOf('Paper Mario N64'));
+  assert.ok(digest.indexOf('Zelda Minish Cap GBA') < digest.indexOf('**🔴 Caro**'), 'good deals come first');
+  assert.match(digest, /↳ Estado por confirmar · vale ~58 € \(preço de venda CeX\) · CeX paga 31 € em dinheiro · −74%/);
+  assert.match(digest, /↳ Completo \(caixa \+ manual\) · vale ~70 €/);
+  assert.match(digest, /· 2 em destaque/);
+
+  // A shortlist deal without a stored valuation falls back to the deal's own references.
+  const dealOnly = buildVintedDigest({ delta: { meta: { generatedAt: after }, items: [] }, runStartedAt: started, shortlist: { meta: { generatedAt: after }, items: [
+    { source: 'vinted', id: 'd1', class: '🔥 Strong Deal', title: 'Castlevania Legends Game Boy', askPrice: 20, conservativeReferenceEur: 140, cex: { sellEur: 140, cashEur: 77 }, url: 'https://www.vinted.pt/items/d1', notification: { deltas: ['new'] } },
+  ] } });
+  assert.match(dealOnly, /\*\*✅ Bons negócios\*\*\n🔥 Strong Deal — Castlevania Legends Game Boy — \*\*20 €\*\* \(ref\. 140 €\)/);
+  assert.match(dealOnly, /↳ Estado por confirmar · vale ~140 € \(preço de venda CeX\) · CeX paga 77 € em dinheiro · −86%/);
+}
+console.log('Discord digest evaluation tests passed.');
+
+// Long digests are split at section boundaries into at most 3 messages (#30).
+{
+  const { splitDiscord, MAX_MESSAGES } = await import('./discord-digest.mjs');
+  const section = (n) => `**Secção ${n}**\n` + Array.from({ length: 12 }, (_, i) => `linha ${n}.${i} ${'x'.repeat(60)}`).join('\n');
+  const text = Array.from({ length: 6 }, (_, n) => section(n)).join('\n\n');
+  const parts = splitDiscord(text);
+  assert.ok(parts.length > 1 && parts.length <= MAX_MESSAGES);
+  assert.ok(parts.every((part) => part.length <= DISCORD_LIMIT));
+  assert.ok(parts[1].startsWith('**Secção'), 'a new message starts at a section');
+  let posted = 0;
+  await sendDigest({ webhookUrl: 'https://discord.com/api/webhooks/1/abc', content: text, fetcher: async () => { posted += 1; return { status: 200 }; } });
+  assert.equal(posted, parts.length);
+  let stopped = 0;
+  await sendDigest({ webhookUrl: 'https://discord.com/api/webhooks/1/abc', content: text, fetcher: async () => { stopped += 1; return { status: 500 }; } });
+  assert.equal(stopped, 1, 'no further messages after a failure');
+}
+console.log('Discord digest split tests passed.');
+

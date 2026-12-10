@@ -19,7 +19,8 @@ const BOX = /\b(?:caixa|caixas|box|boite|boites|boitier|boitiers|caja|cajas|scat
 const GAME = /\b(?:jogo|jogos|jeu|jeux|game|games|spel|spiel|juego|juegos|gioco|giochi|cartucho|cartridge|cartouche|disco|disc|cd|completo|completa|complete|complet|cib|pack|lote|lot)\b/;
 const ONLY = /\b(?:so|apenas|seulement|uniquement|solo|nur|only|alleen)\b/;
 const WITHOUT_GAME = /\b(?:sem|sans|without|sin|ohne|zonder)\s+(?:o\s+|le\s+|el\s+)?(?:jogo|jeu|game|juego|spiel|spel|cartucho|cartouche|disco)\b/;
-const ACCESSORY = /\b(?:funda|fundas|expositora|expositor|display|estojo|bolsa|sacoche|housse|etui|etuis|capa|capas|custodia|cover|protector|protetor|stand|suporte|support|poster|amiibo|figura|figurine)\b/;
+const ACCESSORY = /\b(?:funda|fundas|expositora|expositor|display|estojo|bolsa|sacoche|housse|etui|etuis|capa|capas|custodia|cover|protector|protetor|stand|suporte|support|poster|posters|quadro|quadros|tela|frame|caneca|mug|t shirt|tshirt|camisola|peluche|amiibo|figura|figurine)\b/;
+const SEALED = /\b(?:selado|selada|sealed|neuf sous blister|sous blister|precintado|precintada|blister|novo selado|nuevo precintado|nuovo sigillato|sigillato|ovp)\b/;
 const COMPLETE = /\b(?:completo|completa|complete|complet|cib|boxed|com caixa e manual|caixa e manual|boite et notice|avec boite et notice|con caja y manual|caja y manual|scatola e manuale)\b/;
 const LOOSE = /\b(?:loose|sem caixa|so cartucho|so o cartucho|apenas cartucho|apenas o cartucho|cartucho solto|so o jogo|apenas o jogo|cartouche seule|sans boite|solo cartucho|solo el juego|nur modul|nur spiel|alleen cassette|solo cartuccia)\b/;
 
@@ -32,12 +33,14 @@ export function listingContents(title, description = '') {
   if (MANUAL.test(t) && !namesGame && !BOX.test(t)) return 'manual';
   if ((ONLY.test(t) && (BOX.test(t) || MANUAL.test(t)) && !GAME.test(t.replace(ONLY, ''))) || WITHOUT_GAME.test(t)) return BOX.test(t) ? 'box' : 'manual';
   if (ACCESSORY.test(t)) return 'with-accessory';
+  if (SEALED.test(t)) return 'sealed';
   if (COMPLETE.test(all)) return 'complete';
   if (LOOSE.test(all)) return 'loose';
   return 'unknown';
 }
 
 const CONTENTS_LABEL = Object.freeze({
+  sealed: 'Novo, selado',
   complete: 'Completo (caixa + manual)',
   loose: 'Só o jogo',
   unknown: 'Estado por confirmar',
@@ -54,7 +57,8 @@ const cexTitle = (name) => String(name ?? '').replace(/,\s*(?:sem|com)\s+caixa\b
 /** References already stored for this listing: PriceCharting PAL for the right condition, and CeX shelf/cash. */
 export function listingReferences(review, contents) {
   const pc = review?.valuation?.pricecharting ?? {};
-  const pcValue = contents === 'complete' ? finite(pc.cibEur) ?? finite(pc.selectedReferenceEur)
+  const pcValue = contents === 'sealed' ? finite(pc.newEur) ?? finite(pc.cibEur) ?? finite(pc.selectedReferenceEur)
+    : contents === 'complete' ? finite(pc.cibEur) ?? finite(pc.selectedReferenceEur)
     : contents === 'loose' ? finite(pc.looseEur) ?? finite(pc.selectedReferenceEur)
       : finite(pc.selectedReferenceEur);
   const cex = review?.valuation?.cex ?? {};
@@ -95,7 +99,7 @@ export function evaluateListing(listing, review = null) {
   const { pricechartingEur: pc, cexSellEur: sell, cexCashEur: cash } = refs;
   if (!pc && !sell) return { ...base, verdict: 'unrated' };
   const referenceEur = pc ?? sell;
-  const referenceLabel = pc ? (contents === 'complete' ? 'PriceCharting PAL completo' : contents === 'loose' ? 'PriceCharting PAL solto' : 'PriceCharting PAL') : 'preço de venda CeX';
+  const referenceLabel = pc ? (contents === 'sealed' ? 'PriceCharting PAL novo' : contents === 'complete' ? 'PriceCharting PAL completo' : contents === 'loose' ? 'PriceCharting PAL solto' : 'PriceCharting PAL') : 'preço de venda CeX';
   const deltaPct = Math.round((price / referenceEur - 1) * 100);
 
   const good = (cash && price <= cash) || (pc && price <= pc * 0.75);
@@ -112,7 +116,7 @@ export function evaluationLine(evaluation) {
     const { units, perGameEur, recognised } = evaluation.lot;
     parts.push(`${units} jogos${perGameEur ? ` · ${euro(perGameEur)} por jogo` : ''}`);
     if (recognised.length) parts.push(`reconhecidos: ${recognised.map((game) => `${game.title} (~${euro(game.valueEur)})`).join(', ')}`);
-  } else {
+  } else if (!(evaluation.verdict === 'unrated' && evaluation.contents === 'unknown')) {
     parts.push(evaluation.contentsLabel);
   }
   if (evaluation.verdict === 'check') {
