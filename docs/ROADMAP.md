@@ -453,10 +453,10 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Avaliação de cada anúncio nos alertas do Discord (#30) — passo 2 de 3
+### Avaliação de cada anúncio nos alertas do Discord (#30) — passo 3 de 3
 
 **Priority:** P1 — pedido do owner (10/12)
-**State:** passos 1 (#31) e 2 (#32) integrados; 2b (cobertura dos destaques) em revisão; passo 3 (origem do shortlist) a seguir
+**State:** passos 1 (#31), 2 (#32) e 2b (#33) integrados; passo 3 (origem do shortlist) em revisão
 
 Facto: o Discord só mostra avaliação na secção «🔥 Negócios»; Wishlist e alvos prioritários vão sem veredicto. No `deal-shortlist.json` de 10/12, 4 dos 10 «negócios» eram falsos (só o manual, pack com bolsa de exposição, duas edições japonesas). Decisão do owner: avaliação determinística com os dados existentes (opção 1), sem IA por agora.
 
@@ -479,6 +479,8 @@ Facto: o Discord só mostra avaliação na secção «🔥 Negócios»; Wishlist
 **Facto (10/12):** com os dados reais, os 7 destaques Vinted e 8 de 17 OLX ficam «sem avaliação ainda», porque `cex-review.json` só cobre a fila de valorização (113 anúncios). Alargar essa cobertura aos destaques do Discord fica para depois do passo 3.
 
 **Passo 2b (cobertura dos destaques):** `enrich-cex.mjs` acrescenta às descobertas da valorização os destaques Vinted da corrida atual (`vintedHighlightsToValue`: Zelda, lotes prioritários e consolas baratas de `data/fresh-delta-vinted.json`, sem os cortados e sem os que já vêm em `new-review.json`). Só com o texto, sem pedir o detalhe, e dentro da capacidade da fila que já existe (`CEX_MAX_QUEUE_ITEMS`). Corrida isolada sobre os dados de 10/12: 10 destaques, 5 jogos soltos entram na fila; os 5 lotes ficam `deliberately-unknown`, porque sem descrição não há componentes, e continuam a aparecer «sem avaliação ainda», como deve ser. Os acertos da Wishlist ainda não entram, porque a pesquisa Vinted não lê a Wishlist (o token só existe no workflow do Discord); dar-lhe essa leitura é uma decisão do owner.
+
+**Passo 3 (origem do shortlist):** `scoreDeal` usa o mesmo `listingContents` da avaliação: manual, caixa ou edição japonesa → `Pass` (nunca comparados com a referência do jogo PAL); um anúncio que nomeia um acessório (bolsa, expositor…) fica no máximo `👀 Watch`. O sinal `listingContents` fica no `dealScore`. Efeito medido sobre os 123 anúncios avaliados de 10/12: mudam só os 5 falsos negócios (handleiding, duas Majora/Ocarina JAP, Oracle of Seasons JAP → `Pass`; pack com funda expositora → `👀 Watch`); os outros 118 ficam iguais. Teste com as valorizações completas desses anúncios (`test/fixtures/deal-contents-guard-cases.json`).
 
 
 **Concluído a 08/12 — Refactor de alvos de pesquisa (#19, fechada).** Histórico abaixo.
