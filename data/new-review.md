@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-10T09:22:27.082Z
+Generated: 2026-12-10T10:23:06.597Z
 Detail provider: direct-browser
-New candidates received: 45
+New candidates received: 105
 Carried from previous queue: 299
-Review queue considered: 344
-Uncached candidates before retention: 343
+Review queue considered: 404
+Uncached candidates before retention: 403
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 43 (0 stale + 43 over capacity)
+Evicted by queue retention: 103 (0 stale + 103 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,15 +22,15 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The legend of Zelda Nes | 65.00 EUR | — | NES confirmed | The legend of Zelda Nes - Te koop: The legend of Zelda voor de Nes. Lichte gebruikerssporen achterzijde. Zie foto’s | — | [Open on Vinted](https://www.vinted.pt/items/10780949235-the-legend-of-zelda-nes) |
+| Zelda NES | The légende of Zelda classic séries Nintendo nes | 50.00 EUR | — | NES confirmed | The légende of Zelda classic séries Nintendo nes - Voir état en photo, présence de micro rayures sur les étiquettes Jeu original | — | [Open on Vinted](https://www.vinted.pt/items/11151419447-the-legende-of-zelda-classic-series-nintendo-nes) |
 
 ## Deferred
 
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Game Case (Read Description!) — remains in bounded persistent queue; detail budget exhausted for this run
 - Bundle Zelda 1 & 2 Game Boy Advance Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
-- The légende of Zelda classic séries Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Vend carte Zelda NES FAH — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,13 +319,13 @@ Terminal detail failures evicted: 0
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube retro collectie spellen lot — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Cube Nero Argentato Console testato Controller originale — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda A Link to the Past Four Swords Game Boy Advance GBA Multiidioma — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda the minish cap GBA/GBC eur — remains in bounded persistent queue; detail budget exhausted for this run
+- R4 + 80 juegos | Pokemon, Mario, Zelda.. — remains in bounded persistent queue; detail budget exhausted for this run
 - Porte feuille collector Zelda ocarina of time — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu the légend of Zelda Classic nes pour game boy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Oracle of seasons GBC — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda minish cap game boy advance — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Supports PlayStation 1 — Obvious non-game/accessory/packaging listing
+- Stand display per Gameboy — Obvious non-game/accessory/packaging listing
