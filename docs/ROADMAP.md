@@ -453,7 +453,25 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Refactor de alvos de pesquisa (#19) — confirmar em produção a retirada do Magic
+### Avaliação de cada anúncio nos alertas do Discord (#30) — passo 1 de 3
+
+**Priority:** P1 — pedido do owner (10/12)
+**State:** passo 1 em revisão; passos 2 (Discord) e 3 (origem do shortlist) a seguir
+
+Facto: o Discord só mostra avaliação na secção «🔥 Negócios»; Wishlist e alvos prioritários vão sem veredicto. No `deal-shortlist.json` de 10/12, 4 dos 10 «negócios» eram falsos (só o manual, pack com bolsa de exposição, duas edições japonesas). Decisão do owner: avaliação determinística com os dados existentes (opção 1), sem IA por agora.
+
+**Passo 1:** `scripts/listing-evaluation.mjs` (puro, ainda não ligado):
+- `listingContents`: completo, só o jogo, só manual/caixa, com acessório, japonês ou por confirmar;
+- referências: PriceCharting PAL da condição certa, ou preço de venda/dinheiro da CeX;
+- veredicto: `good` se o preço ≤ dinheiro CeX ou ≤ 75% PriceCharting; `fair` se ≤ 90% venda CeX ou ≤ 110% PriceCharting; senão `expensive`; `check` quando não é o jogo; `unrated` sem referência;
+- nos lotes: unidades, € por jogo e até 3 jogos reconhecidos com valor.
+
+`scripts/test-listing-evaluation.mjs` usa 14 anúncios reais (`test/fixtures/listing-evaluation-cases.json`); os 4 falsos de 10/12 dão `check`.
+
+**Hipótese:** os limiares (dinheiro CeX / 75% / 90% / 110%) são um ponto de partida e o owner afina-os depois de ver alertas reais.
+
+
+**Concluído a 08/12 — Refactor de alvos de pesquisa (#19, fechada).** Histórico abaixo.
 
 **Priority:** P2 — reduzir o acoplamento antes de retirar o Magic  
 **State:** PRs 0–4 integrados (#20–#24); PR 5 (retirar o Magic) em revisão; depois do merge, confirmar a primeira pesquisa Vinted e OLX e fechar #19
@@ -476,7 +494,7 @@ Facto medido a 03/12/2026: cada alvo está escrito à mão em várias fases (Zel
 
 **PR 5 (retirar o Magic):** apagado `scripts/targets/magic.mjs` e retirado do registo; frases Magic dos relatórios (`triage.mjs`, `search-olx.mjs`, `refine-olx-output.mjs`, `resurface-price-drops.mjs`) e a exceção `magic|mtg` da exclusão PSP removidas. Testes com casos só de Magic (`test-olx-quality-filter`, `test-olx-discovery-evidence`, `test-olx-game-console-classification`) passaram a afirmar que o Magic já não é alvo. Teste dourado atualizado com `UPDATE_TARGET_GOLDEN=1`: mudaram 68 anúncios (1 Vinted + 67 OLX) e todos têm Magic no título ou na descrição ou vieram da antiga pesquisa Magic. Comparação extra com os dados atuais: 60 diferenças no OLX e 1 no Vinted, todas em anúncios com Magic. O filtro `isMagicCards` do `discord-digest` fica, por decisão do owner.
 
-**Seguinte:** confirmar que a primeira pesquisa Vinted e a primeira OLX depois do merge do PR 5 terminam bem, e fechar a Issue #19.
+Primeiras pesquisas Vinted e OLX depois do PR 5 terminaram bem; Issue #19 fechada.
 
 A ação anterior (catálogo PSX #448 e R5 #443) foi concluída no repositório privado da Collection; as Issues estão fechadas.
 
