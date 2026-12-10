@@ -31,6 +31,7 @@ jobs:
           fetch-depth: 1
           sparse-checkout: |
             scripts/discord-natural-alerts.mjs
+            scripts/listing-cut.mjs
             scripts/discord-synthetic-canary.mjs
           sparse-checkout-cone-mode: false
 

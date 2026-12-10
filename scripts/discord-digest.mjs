@@ -5,6 +5,9 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
+import { isJapanese, isPackagingOnly } from './listing-cut.mjs';
+
+export { isJapanese, isPackagingOnly };
 import { evaluateListing, evaluationLine, VERDICT_HEADINGS } from './listing-evaluation.mjs';
 
 export const DISCORD_LIMIT = 2000;
@@ -106,14 +109,6 @@ const MAX_CONSOLES = 3;
 const MAX_WISHLIST = 8;
 const ZELDA_MAX_EUR = 150;
 const LOT_MAX_EUR = 200;
-const JAPANESE = /\b(?:jap|japan|japanese|japonais|japonaise|japones|japonesa|japanisch|giapponese|jpn|jp|ntsc\s?j)\b/;
-const MANUAL_WORD = /\b(?:handleiding|anleitung|notice|manual|manuale|manuel|manuais|booklet|livret|instructions?)\b/;
-const GAME_INCLUDED = /\b(?:com|with|avec|met|mit|con|completo|completa|complete|complet|cib|jogo|jogos|jeu|jeux|game|games|spel|spiel|juego|gioco|scatola)\b|\+/;
-const PACKAGING_ONLY = [
-  /\b(?:so|apenas|seulement|uniquement|solo|nur|only|alleen)\s+(?:a\s+|la\s+|le\s+|de\s+)?(?:caixas?|manual|manuais|box|boxes|boites?|notice|cajas?|anleitung|handleiding|doos|hoes)\b/,
-  /\b(?:caixas?|box|boites?|boitiers?|cajas?|doos)\s+(?:sem|sans|without|sin|ohne|zonder)\s+(?:o\s+|le\s+)?(?:jogo|jeu|game|juego|spiel|spel|cartucho|cartouche)\b/,
-  /\b(?:boites?|boitiers?)\s+(?:noires?|grises?|vides?)\b|\bcaixas?\s+vazias?\b|\bempty\s+(?:box|boxes|case|cases)\b|\b(?:box|case)\s+only\b|\blege\s+doos\b/,
-];
 const ACCESSORY = /\b(?:remote|wiimote|nunchuk|nunchuck|manettes?|controllers?|comandos?|mandos?|joy\s?cons?|volantes?|volants?|memory|memoire|memoria|cables?|cabos?|chargeurs?|chargers?|carregador|custodia|cover|capa|housse|etuis?|cases?|boitiers?|estojo|bolsa|sacoche|amiibo|figuras?|figurines?|posters?|stand|suportes?|supports?|skins?|stickers?|eyetoy|camera|camara|guitarra|guitar|microphones?|microfones?|tapete|balance board|sensor|adaptateur|adapter|alimentation)\b/;
 const CONSOLE_NOUN = /\b(?:console|consola|consolle|konsole|consoles|consolas|handheld)\b/;
 const ACCESSORY_FOR_CONSOLE = /\b(?:para|pour|for|per|de|da|do|of|fur)\s+(?:a\s+|la\s+)?(?:console|consola|consolle|konsole)\b/g;
@@ -129,12 +124,6 @@ const BARE_CONSOLE_WORDS = new Set(('nintendo sony sega playstation ps ps1 ps2 p
 const LOT_PLATFORM_ORDER = ['GameCube', 'PS1', 'PS2'];
 
 const plain = (text) => normalize(text);
-export function isJapanese(title) { return JAPANESE.test(plain(title)); }
-export function isPackagingOnly(title) {
-  const t = plain(title);
-  if (PACKAGING_ONLY.some((re) => re.test(t))) return true;
-  return MANUAL_WORD.test(t) && !GAME_INCLUDED.test(String(title ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase());
-}
 const isCut = (item) => isMagicCards(item) || isJapanese(item?.title ?? item?.boxName) || isPackagingOnly(item?.title ?? item?.boxName);
 
 /** A "cheap console lead" only counts when the title really names hardware, not a game or an accessory. */
