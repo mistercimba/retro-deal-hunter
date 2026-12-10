@@ -1,30 +1,30 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T22:23:31.563Z",
-    "sourceReviewGeneratedAt": "2026-12-10T22:22:47.846Z",
-    "sourceCandidatesGeneratedAt": "2026-12-10T22:21:28.436Z",
+    "generatedAt": "2026-12-10T23:23:53.293Z",
+    "sourceReviewGeneratedAt": "2026-12-10T23:22:48.667Z",
+    "sourceCandidatesGeneratedAt": "2026-12-10T23:21:32.914Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 83,
-    "visualInputCount": 83,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 75,
+    "visualInputCount": 76,
     "enabled": true,
-    "eligibleCount": 83,
+    "eligibleCount": 76,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 69,
-      "bundle": 12,
-      "other": 2
+      "zelda-nes": 1,
+      "zelda-other": 1,
+      "gamecube": 1,
+      "ps1-ps2": 66,
+      "bundle": 2,
+      "other": 5
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 5,
+      "zelda-nes": 1,
+      "zelda-other": 1,
+      "gamecube": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
@@ -33,19 +33,19 @@
       "zelda-other": 0,
       "gamecube": 0,
       "ps1-ps2": 64,
-      "bundle": 11,
-      "other": 2
+      "bundle": 1,
+      "other": 5
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 77,
+    "deferredByBudget": 70,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,27 +73,27 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 6
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11168637017",
-      "title": "PlayStation 2",
-      "price": "8.00",
+      "listingId": "11168942522",
+      "title": "Zelda A Link to the Past Four Swords GBA",
+      "price": "9.99",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11168637017-playstation-2",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11168942522-zelda-a-link-to-the-past-four-swords-gba",
       "components": [
         {
-          "label": "PlayStation 2 Slim Console",
-          "type": "console",
-          "platform": "PS2",
+          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
+          "type": "game",
+          "platform": "GBA",
           "edition": null,
-          "region": null,
+          "region": "EUR",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -107,8 +107,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 Slim Console",
-            "platform": "PS2",
+            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -132,13 +132,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 8,
+        "effectiveListingPrice": 9.99,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8,
+          "bundleUnitPrice": 9.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.125
+          "identifiedValueDensity": 0.1001
         },
         "evidence": {
           "positive": {
@@ -147,90 +147,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "3f3962727dda32484577936147ee83de26d1c726ab20bf747fa46e1d09d42111"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11168841853",
-      "title": "Ps2 grand auto theft san andreas",
-      "price": "10.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11168841853-ps2-grand-auto-theft-san-andreas",
-      "components": [
-        {
-          "label": "Grand Theft Auto: San Andreas",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Grand Theft Auto: San Andreas",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 10,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 10,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 10,
+            "listingWideAskingPrice": 9.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -238,67 +155,19 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e9c1f2d27567112f7d4adf445198b3b01298beae770ee2ea4047e5105c751f1c"
+      "visualInputFingerprint": "7f9d0217d1dbe604aa201880d3ad1d60f05e4e7d007e1fa305148691783c3d1d"
     },
     {
       "source": "vinted",
-      "listingId": "11156441468",
-      "title": "Lot De 21 Jeux DS / 3DS",
-      "price": "105.00",
+      "listingId": "11169063567",
+      "title": "Lot sims ds/3ds",
+      "price": "15.00",
       "currency": "EUR",
       "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11156441468-lot-de-21-jeux-ds-3ds",
+      "url": "https://www.vinted.pt/items/11169063567-lot-sims-ds3ds",
       "components": [
         {
-          "label": "2 Jeux en 1 (Imagine / Babyz)",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Lapins Crétins 3D",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Lapins Crétins La Grosse Aventure",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Lego Aventure Le Jeu Video",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mon Hotel de Luxe pour Animaux 3D",
+          "label": "Les Sims 3 Animaux & Cie",
           "type": "game",
           "platform": "3DS",
           "edition": null,
@@ -322,57 +191,9 @@
           ]
         },
         {
-          "label": "Nervous Brickdown",
+          "label": "MySims Agents",
           "type": "game",
           "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "New Art Academy",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendogs + Cats",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomodachi Life",
-          "type": "game",
-          "platform": "3DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Zoo Resort 3D",
-          "type": "game",
-          "platform": "3DS",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -388,63 +209,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "2 Jeux en 1 (Imagine / Babyz)",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Lapins Crétins 3D",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Lapins Crétins La Grosse Aventure",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Lego Aventure Le Jeu Video",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mon Hotel de Luxe pour Animaux 3D",
+            "title": "Les Sims 3 Animaux & Cie",
             "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -472,7 +237,7 @@
             ]
           },
           {
-            "title": "Nervous Brickdown",
+            "title": "MySims Agents",
             "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -484,78 +249,22 @@
             "sourceImageIndexes": [
               0
             ]
-          },
-          {
-            "title": "New Art Academy",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendogs + Cats",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomodachi Life",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Zoo Resort 3D",
-            "platform": "3DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
           }
         ],
-        "parsedComponentCount": 11,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 105,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 11,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 9.55,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1048
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -564,7 +273,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 105,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -572,19 +281,55 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "df1cdb1296e0b71ed20eec2c53b01dfd7c17f24515127a2618399a29294220e8"
+      "visualInputFingerprint": "884d79fa809292565dc8334f3ac01793ece759d05ec2fa79a8ee1b5472154145"
     },
     {
       "source": "vinted",
-      "listingId": "11168524549",
-      "title": "Herdy gerdy ps2",
-      "price": "6.00",
+      "listingId": "11168912981",
+      "title": "Lot jeux PlayStation 2",
+      "price": "20.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11168524549-herdy-gerdy-ps2",
+      "url": "https://www.vinted.pt/items/11168912981-lot-jeux-playstation-2",
       "components": [
         {
-          "label": "Herdy Gerdy",
+          "label": "Air Ranger Rescue Helicopter",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Burnout 2: Point of Impact",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Call of Duty: Finest Hour",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Gran Turismo 3: A-Spec",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -594,151 +339,7 @@
           "sourceImageIndexes": [
             0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Herdy Gerdy",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 6,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 6,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1667
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 6,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "aa60314e8c7c5272b9d93cf36e509dce783ba879de96b34792067a15a04cbe25"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11168531123",
-      "title": "🎮 mafia ps2 completo – edizione italiana 🇮🇹",
-      "price": "11.99",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11168531123-mafia-ps2-completo-edizione-italiana",
-      "components": [
-        {
-          "label": "Mafia",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Mafia",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 11.99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 11.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0834
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 11.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3feee0f6273bb66e4d31614d9e4f3aed37b0f0ce64f1d975b1e87fbd13a274c9"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11168530323",
-      "title": "Ubisoft Rainbow Six 3 Gioco PlayStation 2 Shooter Tactical",
-      "price": "12.48",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11168530323-ubisoft-rainbow-six-3-gioco-playstation-2-shooter-tactical",
-      "components": [
         {
           "label": "Tom Clancy's Rainbow Six 3",
           "type": "game",
@@ -754,12 +355,505 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Air Ranger Rescue Helicopter",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Burnout 2: Point of Impact",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Call of Duty: Finest Hour",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Gran Turismo 3: A-Spec",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tom Clancy's Rainbow Six 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.25
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "90fad35ec801af78ecbd8648fb77d46e6cf04c2955653ef8700bcf4ccbb20d57"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11168920666",
+      "title": "Lot 12 jeux ps2",
+      "price": "55.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11168920666-lot-12-jeux-ps2",
+      "components": [
+        {
+          "label": "Burnout Revenge",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Colin McRae Rally 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA Football 2003",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Full Spectrum Warrior",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Gran Turismo 3 A-Spec",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "MX World Tour Extreme Limit",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Need for Speed Undercover",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "OM Club de Football 2005",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PES 2008",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Resident Evil 4",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "RPM Tuning",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "WRC Extreme",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Burnout Revenge",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Colin McRae Rally 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA Football 2003",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Full Spectrum Warrior",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Gran Turismo 3 A-Spec",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "MX World Tour Extreme Limit",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Need for Speed Undercover",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "OM Club de Football 2005",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PES 2008",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Resident Evil 4",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "RPM Tuning",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "WRC Extreme",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 12,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 55,
+        "signals": {
+          "totalUnits": 12,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4.58,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2182
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 55,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "28f614ee5cf177c7d69b9bcbb583a143a00084bfc113bf52ec60f9452b39382f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11169202258",
+      "title": "Blood Omen 2 The Legacy of Kain Nintendo GameCube PAL",
+      "price": "15.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11169202258-blood-omen-2-the-legacy-of-kain-nintendo-gamecube-pal",
+      "components": [
+        {
+          "label": "Blood Omen 2: The Legacy of Kain",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
       "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Tom Clancy's Rainbow Six 3",
-            "platform": "PS2",
+            "title": "Blood Omen 2: The Legacy of Kain",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -783,13 +877,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 12.48,
+        "effectiveListingPrice": 15,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 12.48,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0801
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
@@ -798,7 +892,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12.48,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -806,7 +900,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8fe3995c148a1cb05b61ae858cc22b58356e7f726f70125bab2fe6cbbafb2559"
+      "visualInputFingerprint": "f5cd1646591033bc102a08979866cb3740c93fc20e754703055d69515a0041fc"
     }
   ]
 }

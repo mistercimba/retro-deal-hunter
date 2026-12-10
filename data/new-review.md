@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-10T22:22:47.846Z
+Generated: 2026-12-10T23:22:48.667Z
 Detail provider: direct-browser
-New candidates received: 117
+New candidates received: 92
 Carried from previous queue: 299
-Review queue considered: 416
-Uncached candidates before retention: 415
+Review queue considered: 391
+Uncached candidates before retention: 391
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 115 (0 stale + 115 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 91 (0 stale + 91 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | Zelda - Nintendo NES | 65.00 EUR | — | NES confirmed | Zelda - Nintendo NES - Perfect condition | — | [Open on Vinted](https://www.vinted.pt/items/10589830108-zelda-nintendo-nes) |
 
 ## Deferred
 
@@ -31,7 +33,6 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy advance sp + Zelda collection 7 en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of zelda (Nes Classics) — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Link Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,12 +323,5 @@ No queued candidates have item details available yet.
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Jeu Nintendo nes / fc The legend of zelda the hyrule fantasy Jap — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Custodia Nintendo Ds Ds Lite — Obvious non-game/accessory/packaging listing
+- Zelda A Link to the Past Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
+- SingStar - jogo musical de karaoke para a consola Playstation 2 — remains in bounded persistent queue; detail budget exhausted for this run

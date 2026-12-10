@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T22:23:48.837Z",
-    "sourceGeneratedAt": "2026-12-10T22:23:47.986Z",
+    "generatedAt": "2026-12-10T23:24:12.530Z",
+    "sourceGeneratedAt": "2026-12-10T23:24:11.753Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 132,
+    "evaluatedCount": 137,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "48661316461",
+      "runId": "48671411693",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -38,6 +38,54 @@
     }
   },
   "items": [
+    {
+      "source": "vinted",
+      "id": "11168942522",
+      "url": "https://www.vinted.pt/items/11168942522-zelda-a-link-to-the-past-four-swords-gba",
+      "title": "Zelda A Link to the Past Four Swords GBA",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11168942522",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-10T23:21:34.763Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
     {
       "source": "vinted",
       "id": "10923596984",
@@ -469,55 +517,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-10T12:21:27.555Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "olx",
-      "id": "IDBOmJy",
-      "url": "https://www.olx.pt/d/anuncio/4-jogos-nintendo-ds-IDBOmJy.html",
-      "title": "4 jogos Nintendo Ds",
-      "platform": "DS",
-      "askPrice": 20,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 62,
-        "cashEur": 21,
-        "voucherEur": 27
-      },
-      "conservativeReferenceEur": 62,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.3226,
-      "absoluteSpreadEur": 42,
-      "score": 66,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 32.3% of the conservative reference (42.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: medium.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "olx:IDBOmJy",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-10-11T02:28:26.226Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
