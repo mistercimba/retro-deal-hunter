@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T14:24:00.744Z",
-    "sourceReviewGeneratedAt": "2026-12-10T14:23:08.580Z",
-    "sourceCandidatesGeneratedAt": "2026-12-10T14:21:37.785Z",
+    "generatedAt": "2026-12-10T16:24:44.670Z",
+    "sourceReviewGeneratedAt": "2026-12-10T16:23:47.105Z",
+    "sourceCandidatesGeneratedAt": "2026-12-10T16:21:37.176Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 85,
-    "visualInputCount": 86,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 109,
+    "visualInputCount": 109,
     "enabled": true,
-    "eligibleCount": 86,
+    "eligibleCount": 109,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 3,
-      "gamecube": 0,
-      "ps1-ps2": 69,
-      "bundle": 4,
-      "other": 9
+      "zelda-nes": 0,
+      "zelda-other": 5,
+      "gamecube": 1,
+      "ps1-ps2": 86,
+      "bundle": 2,
+      "other": 15
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 0,
+      "gamecube": 1,
       "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
+      "zelda-other": 4,
       "gamecube": 0,
-      "ps1-ps2": 66,
-      "bundle": 3,
-      "other": 9
+      "ps1-ps2": 83,
+      "bundle": 1,
+      "other": 15
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 80,
+    "deferredByBudget": 103,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 2,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 1,
-      "transientRetries": 3,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,30 +75,29 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11153212944",
-      "title": "Légend of zelda nes fonctionnelle",
-      "price": "40.00",
+      "listingId": "11163841611",
+      "title": "Lot consoles et accessoires jeux video",
+      "price": "55.99",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11153212944-legend-of-zelda-nes-fonctionnelle",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11163841611-lot-consoles-et-accessoires-jeux-video",
       "components": [
         {
-          "label": "The Legend of Zelda",
-          "type": "game",
-          "platform": "NES",
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
           "edition": null,
-          "region": "NTSC-U",
+          "region": null,
           "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1,
-            2
+            0
           ]
         }
       ],
@@ -108,18 +107,17 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              1,
-              2
+              0
             ]
           }
         ],
@@ -134,13 +132,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 55.99,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 40,
+          "bundleUnitPrice": 55.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
+          "identifiedValueDensity": 0.0179
         },
         "evidence": {
           "positive": {
@@ -149,32 +147,93 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 55.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "bc1c1a0905aac85080f4327655f21de71c780c2d738eb92847f056a06aa673b3"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "d0d9f147fc8b9ba4083446febfc0a30721d3ed8225e660adc17f684a95bad8e5"
     },
     {
       "source": "vinted",
-      "listingId": "11162727485",
-      "title": "pack nintendo ds ds lite 3 ds",
-      "price": "2.25",
+      "listingId": "11163350839",
+      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
+      "price": "34.99",
       "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11162727485-pack-nintendo-ds-ds-lite-3-ds",
-      "components": [
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11163350839-the-legend-of-zelda-collection-gba-7-jeux-en-1",
+      "components": [],
+      "risks": [
         {
-          "label": "Bigben Interactive Ladybug Accessory Pack",
-          "type": "accessory",
-          "platform": "DS",
+          "type": "fake-risk",
+          "label": "The Legend of Zelda Collection Unofficial Multi-cart",
+          "platform": "GBA",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "4f49cbfe6407f72a9aee08681b97cdd197619d7a17d6238635a17420ab9a439e"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11160530887",
+      "title": "Lot de 3 manettes hs Xbox 360 ps2",
+      "price": "10.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11160530887-lot-de-3-manettes-hs-xbox-360-ps2",
+      "components": [
+        {
+          "label": "PlayStation 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Xbox 360 Wireless Controller (Black)",
+          "type": "accessory",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Xbox 360 Wireless Controller (White)",
+          "type": "accessory",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -183,70 +242,124 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Bigben Interactive Ladybug Accessory Pack",
-            "platform": "DS",
+            "title": "PlayStation 2 Controller",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Xbox 360 Wireless Controller (Black)",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Xbox 360 Wireless Controller (White)",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
-        ],
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 2.25,
+        "effectiveListingPrice": 10,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.25,
+          "bundleUnitPrice": 3.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.4444
+          "identifiedValueDensity": 0.3
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2.25,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7b3ba134858d0fc8474ecf5158586efe64ed9cc7d5c5812bd8a654466a71f2a9"
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "7e0d481ef0d96e5e3b88c7584765cb170d0270ee42120e7521cad0bcad9786d3"
     },
     {
       "source": "vinted",
-      "listingId": "11162642180",
-      "title": "Sega Classics Collection PS2",
-      "price": "14.00",
+      "listingId": "11164404598",
+      "title": "Pack juegos Ps2 (Importante leer descripción)",
+      "price": "15.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11162642180-sega-classics-collection-ps2",
+      "url": "https://www.vinted.pt/items/11164404598-pack-juegos-ps2-importante-leer-descripcion",
       "components": [
         {
-          "label": "Sega Classics Collection",
+          "label": "007: Nightfire",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "El Señor de los Anillos: Las Dos Torres",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Grand Theft Auto: Vice City",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -260,11 +373,39 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Sega Classics Collection",
+            "title": "007: Nightfire",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "El Señor de los Anillos: Las Dos Torres",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Grand Theft Auto: Vice City",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -278,101 +419,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 14,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 14,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0714
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 14,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a383e0a1ac8b93cba231ec8a426ed0e767f18aa02f28282d71bf4fa6a4702b74"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11162620250",
-      "title": "Bundle PlayStation 2 Controller 7 Giochi (EA Sports FC 24 incluso) Pronta all'uso",
-      "price": "180.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11162620250-bundle-playstation-2-controller-7-giochi-ea-sports-fc-24-incluso-pronta-alluso",
-      "components": [
-        {
-          "label": "PlayStation 4",
-          "type": "console",
-          "platform": "PS4",
-          "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "PlayStation 4",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
-        ],
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 180,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 180,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0056
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -381,15 +441,167 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 180,
+            "listingWideAskingPrice": 15,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "9e2c34ea0036f70163b2965334032ed7bae66892bdf332e9393215b8f0c9e3e8"
+      "visualInputFingerprint": "e7ef6165b494828f9b6095852365115b3a79bc36f5a69f4eff9aa00b085d38b8"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11164354770",
+      "title": "PlayStation 2 Buzz! bundle for sale",
+      "price": "40.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11164354770-playstation-2-buzz-bundle-for-sale",
+      "components": [
+        {
+          "label": "Buzz! Controllers",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Buzz! The Big Quiz",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Buzz! The Hollywood Quiz",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Buzz! The Mega Quiz",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Buzz! Controllers",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Buzz! The Big Quiz",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Buzz! The Hollywood Quiz",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Buzz! The Mega Quiz",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 40,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 40,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "9bafc652cf34543dbe55f412eac5af9452b9d2109d62c7a2afb8874ce9c9336a"
     }
   ]
 }
