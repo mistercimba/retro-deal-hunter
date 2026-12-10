@@ -453,10 +453,10 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Avaliação de cada anúncio nos alertas do Discord (#30) — passo 1 de 3
+### Avaliação de cada anúncio nos alertas do Discord (#30) — passo 2 de 3
 
 **Priority:** P1 — pedido do owner (10/12)
-**State:** passo 1 em revisão; passos 2 (Discord) e 3 (origem do shortlist) a seguir
+**State:** passo 1 integrado (#31); passo 2 (Discord) em revisão; passo 3 (origem do shortlist) a seguir
 
 Facto: o Discord só mostra avaliação na secção «🔥 Negócios»; Wishlist e alvos prioritários vão sem veredicto. No `deal-shortlist.json` de 10/12, 4 dos 10 «negócios» eram falsos (só o manual, pack com bolsa de exposição, duas edições japonesas). Decisão do owner: avaliação determinística com os dados existentes (opção 1), sem IA por agora.
 
@@ -469,6 +469,14 @@ Facto: o Discord só mostra avaliação na secção «🔥 Negócios»; Wishlist
 `scripts/test-listing-evaluation.mjs` usa 14 anúncios reais (`test/fixtures/listing-evaluation-cases.json`); os 4 falsos de 10/12 dão `check`.
 
 **Hipótese:** os limiares (dinheiro CeX / 75% / 90% / 110%) são um ponto de partida e o owner afina-os depois de ver alertas reais.
+
+**Passo 2 (Discord):**
+- negócios, acertos da Wishlist e alvos prioritários passam a ser agrupados pelo veredicto (✅ / 🟡 / 🔴 / ⚠️ / ⚪), cada um com uma linha `↳` de explicação;
+- `buildDigest` lê `data/cex-review.json` (`reviewIndex`); um negócio do shortlist sem entrada usa as suas próprias referências CeX/PriceCharting;
+- `listingContents` reconhece «novo, selado» (com referência PriceCharting novo) e decorações (quadros, posters, canecas…);
+- resumos com mais de 2 000 caracteres são divididos por secções em até 3 mensagens (`splitDiscord`), cada uma com uma única tentativa, e uma falha pára as seguintes.
+
+**Facto (10/12):** com os dados reais, os 7 destaques Vinted e 8 de 17 OLX ficam «sem avaliação ainda», porque `cex-review.json` só cobre a fila de valorização (113 anúncios). Alargar essa cobertura aos destaques do Discord fica para depois do passo 3.
 
 
 **Concluído a 08/12 — Refactor de alvos de pesquisa (#19, fechada).** Histórico abaixo.

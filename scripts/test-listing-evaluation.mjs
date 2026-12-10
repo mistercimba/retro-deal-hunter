@@ -16,6 +16,8 @@ assert.equal(listingContents('Zelda Minish Cap sem caixa'), 'loose');
 assert.equal(listingContents('Zelda Minish Cap', 'Só o cartucho, testado.'), 'loose');
 assert.equal(listingContents('Jogo Zelda Twilight Princess com manual'), 'unknown');
 assert.equal(listingContents('Nintendo GBA Zelda The Minish Cap'), 'unknown');
+assert.equal(listingContents('Zelda Tears of The Kingdom Novo Selado - Nintendo Switch 2'), 'sealed');
+assert.equal(listingContents('Conjunto de 4 Quadros Super Mario e Zelda'), 'with-accessory');
 
 // Real listings (data/cex-review.json, 10/12/2026).
 const { items } = JSON.parse(await fs.readFile(new URL('../test/fixtures/listing-evaluation-cases.json', import.meta.url), 'utf8'));
@@ -49,7 +51,7 @@ assert.match(botw.referenceLabel, /^PriceCharting PAL/);
 
 // Never a guessed verdict: no stored valuation → unrated.
 assert.equal(evaluateListing({ title: 'Zelda Minish Cap GBA', price: 20 }, null).verdict, 'unrated');
-assert.match(evaluationLine(evaluateListing({ title: 'Zelda Minish Cap GBA', price: 20 }, null)), /sem avaliação ainda/);
+assert.equal(evaluationLine(evaluateListing({ title: 'Zelda Minish Cap GBA', price: 20 }, null)), 'sem avaliação ainda', 'an unknown, unrated listing gets one short line');
 assert.equal(evaluateListing({ title: 'Zelda Minish Cap GBA', price: 80 }, { valuation: { cex: { identitySellTotal: 58, identityCashTotal: 31 }, pricecharting: {} } }).verdict, 'expensive');
 assert.equal(lotSummary({ bundleParse: { signals: { totalUnits: 1 } } }, 10), null, 'one item is not a lot');
 

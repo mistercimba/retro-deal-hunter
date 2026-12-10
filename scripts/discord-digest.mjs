@@ -5,6 +5,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { readRetroHubTargets } from '../vendor/collection/hunter-target-read.mjs';
+import { evaluateListing, evaluationLine, VERDICT_HEADINGS } from './listing-evaluation.mjs';
 
 export const DISCORD_LIMIT = 2000;
 
@@ -155,7 +156,24 @@ const listingLine = (mark, item, extra = '') => `${mark} [${item.platform ?? '?'
 function dealLines(shortlist, source, wishlist, feedback) {
   return (shortlist?.items ?? [])
     .filter((item) => item?.source === source && Array.isArray(item?.notification?.deltas) && item.notification.deltas.length > 0 && !isHidden(feedback, keyOf(source, item.id)) && !isCut(item))
-    .map((item) => ({ id: String(item.id ?? ''), line: `${isWatched(feedback, keyOf(source, item.id)) ? '👀 ' : ''}${star(wishlist, item.title, item.platform)}${item.class} — ${clip(item.title, 70)} — **${euro(item.askPrice)}** (ref. ${euro(item.conservativeReferenceEur)}) ${link(item.url)}` }));
+    .map((item) => ({ id: String(item.id ?? ''), deal: item, line: `${isWatched(feedback, keyOf(source, item.id)) ? '👀 ' : ''}${star(wishlist, item.title, item.platform)}${item.class} — ${clip(item.title, 70)} — **${euro(item.askPrice)}** (ref. ${euro(item.conservativeReferenceEur)}) ${link(item.url)}` }));
+}
+
+// --- Evaluation of each highlighted listing (#30) ------------------------------------------
+// The stored valuation (data/cex-review.json) when there is one; for a shortlist deal without
+// it, the deal's own CeX/PriceCharting references. Never a guessed verdict.
+const VERDICT_ORDER = ['good', 'fair', 'expensive', 'check', 'unrated'];
+function reviewFromDeal(deal) {
+  if (!deal) return null;
+  return { valuation: {
+    pricecharting: { selectedReferenceEur: deal.pricecharting?.selectedReferenceEur ?? null },
+    cex: { identitySellTotal: deal.cex?.sellEur ?? null, identityCashTotal: deal.cex?.cashEur ?? null },
+  } };
+}
+function evaluated(entry, source, reviews) {
+  const review = reviews?.get(keyOf(source, entry.id)) ?? reviewFromDeal(entry.deal);
+  const evaluation = evaluateListing(entry.listing, review);
+  return { ...entry, verdict: evaluation.verdict, lines: [entry.line, `   ↳ ${evaluationLine(evaluation)}`] };
 }
 
 function dropLines(priceDrops, source, runStartedAt, feedback) {
@@ -165,7 +183,7 @@ function dropLines(priceDrops, source, runStartedAt, feedback) {
 }
 
 /** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
-function listingDigest({ label, at, items, shortlist, priceDrops, source, runStartedAt, wishlist, feedback }) {
+function listingDigest({ label, at, items, shortlist, priceDrops, source, runStartedAt, wishlist, feedback, reviews = new Map() }) {
   const shown = new Set();
   const sections = [];
   const add = (title, lines) => { if (lines.length) sections.push('', title, ...lines); return lines.length; };
@@ -178,7 +196,6 @@ function listingDigest({ label, at, items, shortlist, priceDrops, source, runSta
   const deals = isFresh(shortlist?.meta?.generatedAt, runStartedAt) ? dealLines(shortlist, source, wishlist, feedback) : [];
   const dealIds = new Set(deals.map((d) => d.id));
   items.forEach((item) => { if (dealIds.has(String(item.id))) shown.add(item); });
-  highlights += add('**🔥 Negócios**', deals.map((d) => d.line));
   highlights += add('**📉 Descidas de preço**', dropLines(priceDrops, source, runStartedAt, feedback));
 
   const open = items.filter((item) => !shown.has(item) && !isCut(item));
@@ -186,7 +203,6 @@ function listingDigest({ label, at, items, shortlist, priceDrops, source, runSta
   // Above the owner's ceiling the listing is not wanted at that price: it is only counted.
   wished.forEach((w) => shown.add(w.item));
   const wishedUnder = wished.filter((w) => underCeiling(w.match, w.item.price)).slice(0, MAX_WISHLIST);
-  highlights += add('**🎯 Da tua Wishlist**', wishedUnder.map(({ item, match }) => listingLine('🎯', item, match.ceilingEur != null ? ` · teu teto ${euro(match.ceilingEur)}` : '')));
 
   const rest = open.filter((item) => !shown.has(item));
   const zelda = rest.filter(isZelda);
@@ -195,11 +211,20 @@ function listingDigest({ label, at, items, shortlist, priceDrops, source, runSta
   const consoles = rest.filter((item) => item.cheapConsole && !zelda.includes(item) && !lots.includes(item) && looksLikeConsole(item.title))
     .sort((a, b) => Number(a.price) - Number(b.price)).slice(0, MAX_CONSOLES);
   [...zelda, ...lots, ...consoles].forEach((item) => shown.add(item));
-  highlights += add('**⭐ Alvos prioritários**', [
-    ...zelda.map((item) => listingLine('⭐ Zelda', item)),
-    ...lots.map((item) => listingLine('⭐ Lote', item)),
-    ...consoles.map((item) => listingLine('🕹️ Consola', item)),
-  ]);
+
+  // Deals, Wishlist hits and priority targets are grouped by verdict, each with one explanation line (#30).
+  const listingOf = (item) => ({ title: item.title, price: item.price, isBundle: item.isBundle });
+  const entries = [
+    ...deals.map((d) => ({ id: d.id, deal: d.deal, listing: { title: d.deal.title, price: d.deal.askPrice, isBundle: d.deal.isBundle }, line: d.line })),
+    ...wishedUnder.map(({ item, match }) => ({ id: String(item.id), listing: listingOf(item), line: listingLine('🎯', item, match.ceilingEur != null ? ` · teu teto ${euro(match.ceilingEur)}` : '') })),
+    ...zelda.map((item) => ({ id: String(item.id), listing: listingOf(item), line: listingLine('⭐ Zelda', item) })),
+    ...lots.map((item) => ({ id: String(item.id), listing: listingOf(item), line: listingLine('⭐ Lote', item) })),
+    ...consoles.map((item) => ({ id: String(item.id), listing: listingOf(item), line: listingLine('🕹️ Consola', item) })),
+  ].map((entry) => evaluated(entry, source, reviews));
+  for (const verdict of VERDICT_ORDER) {
+    const group = entries.filter((entry) => entry.verdict === verdict);
+    if (group.length) { sections.push('', `**${VERDICT_HEADINGS[verdict]}**`, ...group.flatMap((entry) => entry.lines)); highlights += group.length; }
+  }
 
   const header = `${label} · ${at} — ${items.length} novos`;
   if (!highlights) return `${header}, nada em destaque ✅`;
@@ -209,15 +234,15 @@ function listingDigest({ label, at, items, shortlist, priceDrops, source, runSta
   return lines.join('\n');
 }
 
-export function buildVintedDigest({ delta, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map() }) {
+export function buildVintedDigest({ delta, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reviews = new Map() }) {
   if (!isFresh(delta?.meta?.generatedAt, runStartedAt)) return null;
   const items = (delta.items ?? []).filter((item) => item?.changeType === 'new' && !isHidden(feedback, keyOf('vinted', item.listingId)) && !isMagicCards(item))
     .map((item) => ({ id: item.listingId, title: item.title, platform: item.platform ?? null, price: item.price, url: item.url,
       isBundle: Boolean(item.isBundle) || /\bbundle\b/i.test(item.category ?? ''), cheapConsole: /cheap console lead/i.test(item.category ?? '') }));
-  return listingDigest({ label: SOURCES.vinted.label, at: time(delta.meta.generatedAt), items, shortlist, priceDrops, source: 'vinted', runStartedAt, wishlist, feedback });
+  return listingDigest({ label: SOURCES.vinted.label, at: time(delta.meta.generatedAt), items, shortlist, priceDrops, source: 'vinted', runStartedAt, wishlist, feedback, reviews });
 }
 
-export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map() }) {
+export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reviews = new Map() }) {
   if (!isFresh(candidates?.meta?.generatedAt, runStartedAt)) return null;
   // OLX has no reliable publication date; a listing detailed during this run and not rejected is "new here".
   const started = Date.parse(runStartedAt);
@@ -225,7 +250,7 @@ export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt
     && !String(item?.verdict ?? '').startsWith('REJECT') && (item.priority ?? 0) > 0 && !isHidden(feedback, keyOf('olx', item.id)) && !isMagicCards(item))
     .map((item) => ({ id: item.id, title: item.title, platform: item.platform ?? null, price: item.effectivePrice ?? item.price, url: item.url,
       isBundle: item.dealType === 'Bundle', cheapConsole: item.dealType === 'Console lead' }));
-  return listingDigest({ label: SOURCES.olx.label, at: time(candidates.meta.generatedAt), items, shortlist, priceDrops, source: 'olx', runStartedAt, wishlist, feedback });
+  return listingDigest({ label: SOURCES.olx.label, at: time(candidates.meta.generatedAt), items, shortlist, priceDrops, source: 'olx', runStartedAt, wishlist, feedback, reviews });
 }
 
 const CEX_LABELS = Object.freeze({
@@ -297,14 +322,20 @@ async function readJson(root, file) {
   try { return JSON.parse(await fs.readFile(path.join(root, file), 'utf8')); } catch { return null; }
 }
 
+/** Stored valuations by listing key (data/cex-review.json); read-only, public listing data. */
+export function reviewIndex(review) {
+  return new Map((review?.items ?? []).filter((item) => item?.source && item?.id != null).map((item) => [keyOf(item.source, item.id), item]));
+}
+
 export async function buildDigest({ source, root, runStartedAt, wishlist = [], feedback = new Map() }) {
+  const reviews = source === 'cex' ? new Map() : reviewIndex(await readJson(root, 'data/cex-review.json'));
   if (source === 'vinted') {
     return buildVintedDigest({ delta: await readJson(root, 'data/fresh-delta-vinted.json'), shortlist: await readJson(root, 'data/deal-shortlist.json'),
-      priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt, wishlist, feedback });
+      priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt, wishlist, feedback, reviews });
   }
   if (source === 'olx') {
     return buildOlxDigest({ candidates: await readJson(root, 'data/olx-candidates.json'), shortlist: await readJson(root, 'data/deal-shortlist.json'),
-      priceDrops: await readJson(root, 'data/olx-price-drops.json'), runStartedAt, wishlist, feedback });
+      priceDrops: await readJson(root, 'data/olx-price-drops.json'), runStartedAt, wishlist, feedback, reviews });
   }
   if (source === 'cex') {
     return buildCexDigest({ events: await readJson(root, 'data/cex-catalog-events.json'), catalog: await readJson(root, 'data/reference/cex-pt-catalog.json'),
@@ -313,14 +344,39 @@ export async function buildDigest({ source, root, runStartedAt, wishlist = [], f
   return null;
 }
 
+// With one explanation line per listing (#30) a digest can pass Discord's 2 000 characters:
+// it is split at section boundaries into at most MAX_MESSAGES messages; the last is trimmed.
+export const MAX_MESSAGES = 3;
+export function splitDiscord(text) {
+  if (text.length <= DISCORD_LIMIT) return [text];
+  const blocks = text.split('\n\n');
+  const messages = [];
+  let current = '';
+  for (const block of blocks) {
+    const next = current ? `${current}\n\n${block}` : block;
+    if (next.length <= DISCORD_LIMIT) { current = next; continue; }
+    if (current) messages.push(current);
+    current = block;
+  }
+  if (current) messages.push(current);
+  const kept = messages.slice(0, MAX_MESSAGES).map(fitDiscord);
+  if (messages.length > MAX_MESSAGES) kept[kept.length - 1] = fitDiscord(`${kept[kept.length - 1]}\n…`);
+  return kept;
+}
+
 export async function sendDigest({ webhookUrl, content, fetcher = fetch }) {
   if (!/^https:\/\/(discord\.com|discordapp\.com)\/api\/webhooks\//.test(webhookUrl ?? '')) throw new Error('Discord webhook is not configured');
-  // One attempt, no retry: a duplicate digest is worse than a missing one.
-  const response = await fetcher(`${webhookUrl}?wait=true`, {
-    method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(10_000),
-    body: JSON.stringify({ content: fitDiscord(content), allowed_mentions: { parse: [] }, flags: 4 }),
-  });
-  return response.status;
+  // One attempt per message, no retry: a duplicate digest is worse than a missing one.
+  let status = 0;
+  for (const message of splitDiscord(content)) {
+    const response = await fetcher(`${webhookUrl}?wait=true`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(10_000),
+      body: JSON.stringify({ content: message, allowed_mentions: { parse: [] }, flags: 4 }),
+    });
+    status = response.status;
+    if (status < 200 || status >= 300) break;
+  }
+  return status;
 }
 
 async function main([command, ...args]) {
@@ -343,9 +399,9 @@ async function main([command, ...args]) {
   }
   const content = await buildDigest({ source, root: process.cwd(), runStartedAt, wishlist, feedback });
   if (!content) { console.log(`No fresh ${source} output for the run started at ${runStartedAt}; nothing sent.`); return; }
-  if (process.env.DIGEST_DRY_RUN === 'true') { console.log(fitDiscord(content)); return; }
+  if (process.env.DIGEST_DRY_RUN === 'true') { console.log(splitDiscord(content).join('\n───\n')); return; }
   const status = await sendDigest({ webhookUrl: process.env.DISCORD_SHADOW_WEBHOOK_URL, content });
-  console.log(`Discord digest for ${source}: HTTP ${status}, ${fitDiscord(content).length} characters.`);
+  console.log(`Discord digest for ${source}: HTTP ${status}, ${splitDiscord(content).length} message(s), ${content.length} characters.`);
   if (status < 200 || status >= 300) process.exitCode = 1;
 }
 
