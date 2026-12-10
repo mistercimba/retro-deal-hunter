@@ -183,6 +183,31 @@ function dropLines(priceDrops, source, runStartedAt, feedback) {
 }
 
 /** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
+/** Priority targets the digest highlights (Zelda, priority lots, cheap consoles). Also used by the
+ *  valuation step so highlighted listings get a stored valuation before the digest is sent (#30). */
+export function priorityHighlights(items) {
+  const zelda = items.filter(isZelda);
+  const lots = items.filter((item) => !zelda.includes(item) && isPriorityLot(item))
+    .sort((a, b) => lotRank(a) - lotRank(b) || Number(a.price) - Number(b.price)).slice(0, MAX_PRIORITY_LOTS);
+  const consoles = items.filter((item) => item.cheapConsole && !zelda.includes(item) && !lots.includes(item) && looksLikeConsole(item.title))
+    .sort((a, b) => Number(a.price) - Number(b.price)).slice(0, MAX_CONSOLES);
+  return { zelda, lots, consoles };
+}
+
+/** The new Vinted listings of a fresh delta, as the digest sees them (before owner decisions). */
+export function vintedDeltaItems(delta) {
+  return (delta?.items ?? []).filter((item) => item?.changeType === 'new' && !isMagicCards(item))
+    .map((item) => ({ id: item.listingId, title: item.title, platform: item.platform ?? null, price: item.price, url: item.url, currency: item.currency ?? 'EUR',
+      category: item.category ?? null, confidence: item.confidence ?? null,
+      isBundle: Boolean(item.isBundle) || /\bbundle\b/i.test(item.category ?? ''), cheapConsole: /cheap console lead/i.test(item.category ?? '') }));
+}
+
+/** Highlighted Vinted listings worth valuing this run: priority targets that are not cut (#30). */
+export function vintedHighlightsToValue(delta) {
+  const { zelda, lots, consoles } = priorityHighlights(vintedDeltaItems(delta).filter((item) => !isCut(item)));
+  return [...zelda, ...lots, ...consoles];
+}
+
 function listingDigest({ label, at, items, shortlist, priceDrops, source, runStartedAt, wishlist, feedback, reviews = new Map() }) {
   const shown = new Set();
   const sections = [];
@@ -205,11 +230,7 @@ function listingDigest({ label, at, items, shortlist, priceDrops, source, runSta
   const wishedUnder = wished.filter((w) => underCeiling(w.match, w.item.price)).slice(0, MAX_WISHLIST);
 
   const rest = open.filter((item) => !shown.has(item));
-  const zelda = rest.filter(isZelda);
-  const lots = rest.filter((item) => !zelda.includes(item) && isPriorityLot(item))
-    .sort((a, b) => lotRank(a) - lotRank(b) || Number(a.price) - Number(b.price)).slice(0, MAX_PRIORITY_LOTS);
-  const consoles = rest.filter((item) => item.cheapConsole && !zelda.includes(item) && !lots.includes(item) && looksLikeConsole(item.title))
-    .sort((a, b) => Number(a.price) - Number(b.price)).slice(0, MAX_CONSOLES);
+  const { zelda, lots, consoles } = priorityHighlights(rest);
   [...zelda, ...lots, ...consoles].forEach((item) => shown.add(item));
 
   // Deals, Wishlist hits and priority targets are grouped by verdict, each with one explanation line (#30).
@@ -236,9 +257,7 @@ function listingDigest({ label, at, items, shortlist, priceDrops, source, runSta
 
 export function buildVintedDigest({ delta, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reviews = new Map() }) {
   if (!isFresh(delta?.meta?.generatedAt, runStartedAt)) return null;
-  const items = (delta.items ?? []).filter((item) => item?.changeType === 'new' && !isHidden(feedback, keyOf('vinted', item.listingId)) && !isMagicCards(item))
-    .map((item) => ({ id: item.listingId, title: item.title, platform: item.platform ?? null, price: item.price, url: item.url,
-      isBundle: Boolean(item.isBundle) || /\bbundle\b/i.test(item.category ?? ''), cheapConsole: /cheap console lead/i.test(item.category ?? '') }));
+  const items = vintedDeltaItems(delta).filter((item) => !isHidden(feedback, keyOf('vinted', item.id)));
   return listingDigest({ label: SOURCES.vinted.label, at: time(delta.meta.generatedAt), items, shortlist, priceDrops, source: 'vinted', runStartedAt, wishlist, feedback, reviews });
 }
 
