@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-10T17:47:45.339Z
+Generated: 2026-12-10T21:49:08.750Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-10T17:47:44.052Z
+Catalog: 2026-12-10T21:49:07.427Z
 Bootstrap: no
-Current online: 5250
+Current online: 5262
 Tracked products: 16537
-Events: 12
+Events: 16
 Deal alerts: 0
 
 ## Event counts
@@ -15,8 +15,8 @@ Deal alerts: 0
 | Type | Count |
 |---|---:|
 | NEW_ONLINE | 0 |
-| RESTOCK | 6 |
-| OUT_OF_STOCK | 6 |
+| RESTOCK | 14 |
+| OUT_OF_STOCK | 2 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
 | VOUCHER_PRICE_INCREASE | 0 |
@@ -25,16 +25,20 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| OUT_OF_STOCK | Pokemon Mystery Dungeon Gates To Infinity | 3DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496523503) |
-| RESTOCK | Shaun: The Sheep | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060125482520) |
-| RESTOCK | Daffy Duck, Sem Caixa | Game Boy | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBOS087C) |
-| RESTOCK | Gauntlet II, Sem Caixa | Game Boy | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBOS141C) |
-| RESTOCK | Mario's Picross, Sem Caixa | Game Boy | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBOS225C) |
-| OUT_OF_STOCK | Tomb Raider, Platinum Ed., Perfeito | PS1 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SPS1G628A) |
-| RESTOCK | Kids Next Door: Operation Videogame | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5026555304641) |
-| OUT_OF_STOCK | Fire Emblem Warriors: Three Hopes | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496429980) |
-| OUT_OF_STOCK | Fire Emblem: Three Houses | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5601988375781) |
-| RESTOCK | Wii Fit U + Fit Meter | Wii U | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=45496331283) |
-| OUT_OF_STOCK | Dogz | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307210260697) |
-| OUT_OF_STOCK | Horsez - Ranch Rescue | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307210321763) |
+| RESTOCK | LEGO Marvel Super Heroes: Universe in Peril | 3DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5051892132992) |
+| RESTOCK | Surf's Up | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=008888163558) |
+| RESTOCK | Sudoku Master | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496463328) |
+| RESTOCK | Settlers | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307210233363) |
+| RESTOCK | Lost in Blue 3 | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4012927082775) |
+| RESTOCK | Diddy Kong Racing | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=45496738532) |
+| RESTOCK | Blue Dragon Plus | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060050947699) |
+| RESTOCK | Final Fantasy I & II (1&2), + Manual, Caixa | GBA | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SNINGBAG035AB) |
+| RESTOCK | Legend Of Zelda, The: Oracle Of Seasons, Sem Caixa | GBC | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG202C) |
+| RESTOCK | Whirl Tour | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3348542171367) |
+| RESTOCK | Noble Racing | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5036675007032) |
+| OUT_OF_STOCK | Tchia: Oleti Edition | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5016488140676) |
+| RESTOCK | Dogz | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307210260697) |
+| RESTOCK | Horsez - Ranch Rescue | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307210321763) |
+| RESTOCK | Glacier 3 | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5055377601287) |
+| OUT_OF_STOCK | Cooking Mama World: Babysitting S/Boneco | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=8023171024394S) |
 
