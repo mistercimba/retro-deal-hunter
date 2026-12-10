@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-09T23:22:42.368Z
+Generated: 2026-12-10T07:22:43.610Z
 Detail provider: direct-browser
-New candidates received: 80
+New candidates received: 91
 Carried from previous queue: 299
-Review queue considered: 379
-Uncached candidates before retention: 379
+Review queue considered: 390
+Uncached candidates before retention: 389
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 79 (0 stale + 79 over capacity)
+Evicted by queue retention: 89 (0 stale + 89 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan | 54.00 EUR | — | NES confirmed | Zelda II: The Adventure of Link Family Computer Disk System de Link no Bōken famicom Nes japan - Release Date: January 14, 1987. Language: Japanese. ID: FMC-LNK. Region lock: Japanese disk. Requires … | — | [Open on Vinted](https://www.vinted.pt/items/11102929114-zelda-ii-the-adventure-of-link-family-computer-disk-system-de-link-no-boken-famicom-nes-japan) |
+| Zelda NES | Jeux Nes Zelda | 65.00 EUR | — | NES confirmed | Jeux Nes Zelda - Jeu Nintendo NES d'origine. Cartouche testée sur console NES. Le jeu démarre et fonctionne correctement. État esthétique conforme aux photos. Jeu vendu seul avec pochette de rangemen… | — | [Open on Vinted](https://www.vinted.pt/items/10984302825-jeux-nes-zelda) |
 
 ## Deferred
 
@@ -32,7 +32,6 @@ Terminal detail failures evicted: 0
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - The légende of Zelda classic séries Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeux Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Vend carte Zelda NES FAH — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,6 +321,11 @@ Terminal detail failures evicted: 0
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Cube Nero Argentato Console testato Controller originale — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda the minish cap GBA/GBC eur — remains in bounded persistent queue; detail budget exhausted for this run
+- Porte feuille collector Zelda ocarina of time — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Oracle of seasons GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Violette en Boîte + Pikmin 2 + 2 Manettes + Carte Mémoire — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 2 jeux Tekken sur Playstation 2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lote de cajas y manuales ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux Console Playstation 1 : Ps1 Qui Veut Gagner des Millions Junior — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Nuevo! Mega Man Legacy Collection PS4 — Explicit unsupported platform in title
