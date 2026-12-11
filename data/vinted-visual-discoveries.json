@@ -1,28 +1,28 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T19:23:46.467Z",
-    "sourceReviewGeneratedAt": "2026-12-11T19:23:11.142Z",
-    "sourceCandidatesGeneratedAt": "2026-12-11T19:21:39.192Z",
+    "generatedAt": "2026-12-11T20:23:53.861Z",
+    "sourceReviewGeneratedAt": "2026-12-11T20:23:14.045Z",
+    "sourceCandidatesGeneratedAt": "2026-12-11T20:21:34.078Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 96,
-    "visualInputCount": 97,
+    "freshCandidateInputCount": 97,
+    "visualInputCount": 98,
     "enabled": true,
-    "eligibleCount": 97,
+    "eligibleCount": 98,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 2,
-      "gamecube": 2,
-      "ps1-ps2": 75,
+      "zelda-nes": 0,
+      "zelda-other": 5,
+      "gamecube": 1,
+      "ps1-ps2": 76,
       "bundle": 10,
-      "other": 7
+      "other": 6
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
+      "zelda-nes": 0,
+      "zelda-other": 2,
       "gamecube": 1,
       "ps1-ps2": 2,
       "bundle": 1,
@@ -30,22 +30,22 @@
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 73,
+      "zelda-other": 3,
+      "gamecube": 0,
+      "ps1-ps2": 74,
       "bundle": 9,
-      "other": 7
+      "other": 6
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 91,
+    "deferredByBudget": 92,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,10 +57,10 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 1,
-      "fallbackApiRequests": 5,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,224 +75,18 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11170441622",
-      "title": "Légend of zelda nes fonctionnelle",
-      "price": "40.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11170441622-legend-of-zelda-nes-fonctionnelle",
-      "components": [
-        {
-          "label": "The Legend of Zelda",
-          "type": "game",
-          "platform": "NES",
-          "edition": null,
-          "region": "NTSC-U",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1,
-            2
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1,
-              2
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 40,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 40,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "26f736d4e58c0fef318e873a436fe262e8252affe647e06181a873040625da42"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11178228403",
-      "title": "Lote 3 juegos PS2 solo discos: Dragon Ball Z Budokai Tenkaichi 1 y 2 + One Piece",
-      "price": "20.00",
+      "listingId": "11178662058",
+      "title": "Lote Play Station 4 y Play Station 2",
+      "price": "150.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11178228403-lote-3-juegos-ps2-solo-discos-dragon-ball-z-budokai-tenkaichi-1-y-2-one-piece",
-      "components": [
-        {
-          "label": "Dragon Ball Z: Budokai Tenkaichi",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dragon Ball Z: Budokai Tenkaichi 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "One Piece: Grand Adventure",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Dragon Ball Z: Budokai Tenkaichi",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dragon Ball Z: Budokai Tenkaichi 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "One Piece: Grand Adventure",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 20,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 6.67,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.15
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "025c295165cd79af782a88fe5701ddd75da6b6d5987250713dfe560d0b742bed"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11178209957",
-      "title": "Lote PS2",
-      "price": "60.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11178209957-lote-ps2",
+      "url": "https://www.vinted.pt/items/11178662058-lote-play-station-4-y-play-station-2",
       "components": [
         {
           "label": "PlayStation 2 Controller",
@@ -300,6 +94,18 @@
           "platform": "PS2",
           "edition": null,
           "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Slim",
+          "type": "console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -307,24 +113,12 @@
           ]
         },
         {
-          "label": "PlayStation 2 Console",
+          "label": "PlayStation 4 Slim",
           "type": "console",
-          "platform": "PS2",
+          "platform": "PS4",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "V-Rally 3",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -344,6 +138,20 @@
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Slim",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
             "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
@@ -351,28 +159,14 @@
             ]
           },
           {
-            "title": "PlayStation 2 Console",
-            "platform": "PS2",
+            "title": "PlayStation 4 Slim",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "V-Rally 3",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -386,13 +180,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 60,
+        "effectiveListingPrice": 150,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 20,
+          "bundleUnitPrice": 50,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
+          "identifiedValueDensity": 0.02
         },
         "evidence": {
           "positive": {
@@ -401,7 +195,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
+            "listingWideAskingPrice": 150,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -414,101 +208,41 @@
         "label": "PS2",
         "source": "visual"
       },
-      "visualInputFingerprint": "4543441c234bafff1bf2701278e54ba5dec1ac4ee37525759d91ab6ac2cfc6f8"
+      "visualInputFingerprint": "f868390e1c74f67ee828cb12d95ee22dbbf466eec1558a4b36d1297bd98f5385"
     },
     {
       "source": "vinted",
-      "listingId": "11177712005",
-      "title": "Game Boy Advance Édition Zelda",
-      "price": "119.99",
+      "listingId": "11178951381",
+      "title": "🎮 Nintendo GameCube Índigo + Need for Speed Underground",
+      "price": "130.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11177712005-game-boy-advance-edition-zelda",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11178951381-nintendo-gamecube-indigo-need-for-speed-underground",
       "components": [
         {
-          "label": "Game Boy Advance",
-          "type": "console",
-          "platform": "GBA",
-          "edition": "Zelda Edition",
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Game Boy Advance",
-            "platform": "GBA",
-            "edition": "Zelda Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 119.99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 119.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0083
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 119.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GBA",
-        "category": "gba",
-        "label": "GBA",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "33c785057d8edfe5c67724bd26add5f95ac90fc2e1f574c5c1630bb02861972c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11177608238",
-      "title": "Gamecube grise loose",
-      "price": "50.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11177608238-gamecube-grise-loose",
-      "components": [
+        {
+          "label": "Nintendo GameCube Power Supply and AV Cables",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
         {
           "label": "Nintendo GameCube Console",
           "type": "console",
@@ -524,9 +258,37 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Power Supply and AV Cables",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
           {
             "title": "Nintendo GameCube Console",
             "platform": "GameCube",
@@ -542,24 +304,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 130,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 50,
+          "bundleUnitPrice": 43.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
+          "identifiedValueDensity": 0.0231
         },
         "evidence": {
           "positive": {
@@ -568,9 +326,9 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 130,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
@@ -581,90 +339,7 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "cecf9b57d1d8bf9a121ddeced0bdba0fcb217f42bc29fe144418d8099623fc93"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11177669891",
-      "title": "🎮 Gros Lot Nintendo WII U Nou 32 GO + 10 Jeux + Accessoi",
-      "price": "155.00",
-      "currency": "EUR",
-      "platform": "Wii U",
-      "url": "https://www.vinted.pt/items/11177669891-gros-lot-nintendo-wii-u-nou-32-go-10-jeux-accessoi",
-      "components": [
-        {
-          "label": "Wii U GamePad Charging Cradle",
-          "type": "accessory",
-          "platform": "Wii U",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Wii U GamePad Charging Cradle",
-            "platform": "Wii U",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 155,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 155,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0065
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 155,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Wii U",
-        "category": "wii-u",
-        "label": "Wii U",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "e159679d7ea08e48a6c43be735434b33efce3422660e104d9e7515dec433ea08"
+      "visualInputFingerprint": "4116332c25e4f4a835b7284f22e47cfddf44bc9725add456d9fd1b9f39dd649b"
     }
   ]
 }

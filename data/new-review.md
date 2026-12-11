@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T19:23:11.142Z
+Generated: 2026-12-11T20:23:14.045Z
 Detail provider: direct-browser
-New candidates received: 149
+New candidates received: 133
 Carried from previous queue: 299
-Review queue considered: 448
-Uncached candidates before retention: 446
+Review queue considered: 432
+Uncached candidates before retention: 431
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 146 (0 stale + 146 over capacity)
+Evicted by queue retention: 131 (0 stale + 131 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Légend of zelda nes fonctionnelle | 40.00 EUR | — | NES confirmed | Légend of zelda nes fonctionnelle - Jeux de légende of zelda nes fonctionnelle | — | [Open on Vinted](https://www.vinted.pt/items/11170441622-legend-of-zelda-nes-fonctionnelle) |
+| Zelda GBA SP | Nintendo Game Boy Advance SP  Doré Console Portable Édition Zelda | 145.00 EUR | — | GBA SP explicit/inferred in search listing | Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda - Vendu avec son chargeur Présence de rayure voir les photos | — | [Open on Vinted](https://www.vinted.pt/items/4164907390-nintendo-game-boy-advance-sp-dore-console-portable-edition-zelda) |
 
 ## Deferred
 
@@ -35,7 +35,6 @@ Terminal detail failures evicted: 0
 - Lot 2 jeux Zelda GameCube Jap — remains in bounded persistent queue; detail budget exhausted for this run
 - the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e Mario 1 per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -61,6 +60,7 @@ Terminal detail failures evicted: 0
 - Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube - Paper Mario, Zelda, Soulcalibur, Worms — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
+- Gamecube noire en boîte . Console + jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,5 +328,4 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Support officiel stand Nintendo Wii U WUP-016 — Obvious non-game/accessory/packaging listing
-- Chargeur PS2 — Obvious non-game/accessory/packaging listing
+- Manette ps2 max pack — Obvious non-game/accessory/packaging listing
