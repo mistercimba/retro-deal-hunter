@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T12:25:10.131Z",
-    "sourceGeneratedAt": "2026-12-11T12:25:09.136Z",
+    "generatedAt": "2026-12-11T13:24:50.579Z",
+    "sourceGeneratedAt": "2026-12-11T13:24:49.654Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 152,
+    "evaluatedCount": 138,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
       "workflow": "Vinted Retro Search",
       "workflowId": "438107285",
-      "runId": "48781433039",
+      "runId": "48791051163",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -78,6 +78,54 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-10T23:21:34.763Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11173593726",
+      "url": "https://www.vinted.pt/items/11173593726-zelda-a-link-to-the-past-four-swords-game-boy-advance",
+      "title": "Zelda A Link to the Past Four Swords Game Boy Advance",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11173593726",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-11T13:21:29.275Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -468,54 +516,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-05T20:23:29.725Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11123785929",
-      "url": "https://www.vinted.pt/items/11123785929-the-legend-of-zelda-minish-cap-nintendo-game-boy-advance",
-      "title": "The legend of Zelda minish Cap Nintendo Game Boy advance",
-      "platform": "GBA",
-      "askPrice": 23,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 58,
-        "cashEur": 31,
-        "voucherEur": 39
-      },
-      "conservativeReferenceEur": 58,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.3966,
-      "absoluteSpreadEur": 35,
-      "score": 79,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 39.7% of the conservative reference (35.00 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11123785929",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-07T13:21:37.124Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",

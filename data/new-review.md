@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T12:23:46.770Z
+Generated: 2026-12-11T13:22:47.605Z
 Detail provider: direct-browser
-New candidates received: 260
+New candidates received: 112
 Carried from previous queue: 299
-Review queue considered: 559
-Uncached candidates before retention: 556
+Review queue considered: 411
+Uncached candidates before retention: 410
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 256 (0 stale + 256 over capacity)
+Evicted by queue retention: 110 (0 stale + 110 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 nes | 65.00 EUR | — | NES confirmed | Zelda 2 nes - Le jeu Zelda 2 adventure of link sur nes. Le livret est présent mais sans sa couverture, voir photos. Vendu avec fourreau d'origine | — | [Open on Vinted](https://www.vinted.pt/items/10481386457-zelda-2-nes) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes rassemblées dans cette compilation. Une cartouche unique. Cette compilation Zelda est la plus complète jamais sortie sur GB… | — | [Open on Vinted](https://www.vinted.pt/items/11165928938-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
 
 ## Deferred
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -161,6 +160,7 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES avec le jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nes The Legend Of Zelda - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nes Fah — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -300,9 +300,9 @@ Terminal detail failures evicted: 0
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,6 +328,4 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Lote juegos tom clancy ps3 — Explicit unsupported platform in title
-- Lote 2 mandos Logitech RumblePad 2 USB – Gaming PC Retro — Explicit unsupported platform in title
-- Pack chargeur Wiimote/manette Wii - Double chargeur - Nintendo Wii/Wii U — Obvious non-game/accessory/packaging listing
+- Lot 2 nunchuks Wii - neuve — Obvious non-game/accessory/packaging listing

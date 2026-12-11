@@ -1,6 +1,93 @@
 {
   "version": 1,
   "entries": {
+    "ccc9ba2db9ec264ece5b1a4817d7e6f6d8cdec62f00b7f1c638d2a66703f8d04": {
+      "createdAt": "2026-12-11T13:24:45.531Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Les Sims",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Les Urbz: Les Sims in the City",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "23df23eec5ff39e87558c1dcafbeeab191a56ccd8a66fc3206ae2b31b07f1e0a": {
+      "createdAt": "2026-12-11T13:24:37.957Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo Wii Nunchuk",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo Wii Nunchuk",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "2 Wii Nunchuks",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "74932bfb3ecd972ad28c0d3860e52ea08d09e7137f8b8c8783c006ec02ec19ec": {
       "createdAt": "2026-12-11T12:24:44.965Z",
       "model": "gemini-3.5-flash-lite",
@@ -70305,5 +70392,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-11T12:24:44.965Z"
+  "updatedAt": "2026-12-11T13:24:45.531Z"
 }
