@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-11T01:48:28.342Z",
-    "catalogGeneratedAt": "2026-12-11T01:48:26.724Z",
+    "generatedAt": "2026-12-11T05:48:53.268Z",
+    "catalogGeneratedAt": "2026-12-11T05:48:51.460Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5260,
     "trackedProductCount": 16537,
-    "eventCount": 4,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 1,
-      "OUT_OF_STOCK": 3,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,46 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|4005209149648",
-      "at": "2026-12-11T01:48:28.342Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "4005209149648",
-      "boxName": "Disney Princess Enchanting Storybooks",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209149648"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|8023171015941",
-      "at": "2026-12-11T01:48:28.342Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "8023171015941",
-      "boxName": "Diva Girls - Diva Dancers",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=8023171015941"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Switch|5030944125519",
-      "at": "2026-12-11T01:48:28.342Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5030944125519",
-      "boxName": "EA Sports FC 27",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944125519"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii|7340044301101M",
-      "at": "2026-12-11T01:48:28.342Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "7340044301101M",
-      "boxName": "We Dance (With Mat)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=7340044301101M"
-    }
-  ]
+  "events": []
 }
