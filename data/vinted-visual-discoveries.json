@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T17:24:15.343Z",
-    "sourceReviewGeneratedAt": "2026-12-11T17:23:21.404Z",
-    "sourceCandidatesGeneratedAt": "2026-12-11T17:21:29.388Z",
+    "generatedAt": "2026-12-11T18:23:44.851Z",
+    "sourceReviewGeneratedAt": "2026-12-11T18:23:05.962Z",
+    "sourceCandidatesGeneratedAt": "2026-12-11T18:21:33.434Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 105,
-    "visualInputCount": 106,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 90,
+    "visualInputCount": 90,
     "enabled": true,
-    "eligibleCount": 106,
+    "eligibleCount": 90,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 4,
-      "gamecube": 1,
-      "ps1-ps2": 75,
-      "bundle": 15,
-      "other": 10
+      "zelda-nes": 0,
+      "zelda-other": 5,
+      "gamecube": 2,
+      "ps1-ps2": 60,
+      "bundle": 12,
+      "other": 11
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 2,
       "gamecube": 1,
-      "ps1-ps2": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 74,
-      "bundle": 14,
-      "other": 10
+      "zelda-other": 3,
+      "gamecube": 1,
+      "ps1-ps2": 58,
+      "bundle": 11,
+      "other": 11
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 100,
+    "deferredByBudget": 84,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -76,28 +76,364 @@
       "listingTimeouts": 0
     },
     "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11099913791",
-      "title": "Zelda 2 the avventure of Link gioco nintedo NES",
-      "price": "69.00",
+      "listingId": "11177181490",
+      "title": "Lote Juegos Ps2",
+      "price": "12.99",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11099913791-zelda-2-the-avventure-of-link-gioco-nintedo-nes",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11177181490-lote-juegos-ps2",
       "components": [
         {
-          "label": "Zelda II: The Adventure of Link",
+          "label": "Final Fantasy XII",
           "type": "game",
-          "platform": "NES",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Jet Ion GP",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wild Wild Racing",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Final Fantasy XII",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Jet Ion GP",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wild Wild Racing",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 12.99,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2309
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 12.99,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "984166e622a1ad84cb20b37dc1928471273a7b5c65051e4b809d0c2367fd6149"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11176986167",
+      "title": "5 just dance games (lot)",
+      "price": "20.00",
+      "currency": "EUR",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11176986167",
+      "components": [
+        {
+          "label": "Just Dance 2014",
+          "type": "game",
+          "platform": "Wii",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
-          "sourceImageIndex": 1,
+          "sourceImageIndex": 0,
           "sourceImageIndexes": [
-            1
+            0
+          ]
+        },
+        {
+          "label": "Just Dance 2017",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Just Dance 4",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Just Dance Disney Party",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Just Dance Kids",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Just Dance 2014",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Just Dance 2017",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Just Dance 4",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Just Dance Disney Party",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Just Dance Kids",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.25
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "c26bc65d473744ed1a193d9693f8bf8a4d12fff77985594b830bddc1813c8770"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11177475425",
+      "title": "The Legend of Zelda Collection GBA 7 jeux en 1 version vintage",
+      "price": "34.99",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11177475425-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage",
+      "components": [],
+      "risks": [
+        {
+          "type": "fake-risk",
+          "label": "The Legend of Zelda Collection 7 in 1 (Bootleg/Repro)",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "1640c8ffbe79ffb1dadccc58d36f686f44d0b8434ff6095cf355aa44203e4434"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11165517540",
+      "title": "Timesplitters Future Perfect - Gamecube",
+      "price": "40.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11165517540-timesplitters-future-perfect-gamecube",
+      "components": [
+        {
+          "label": "TimeSplitters Future Perfect",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
           ]
         }
       ],
@@ -107,36 +443,38 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Zelda II: The Adventure of Link",
-            "platform": "NES",
+            "title": "TimeSplitters Future Perfect",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 0,
             "sourceImageIndexes": [
-              1
+              0
             ]
           }
         ],
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
+        "confidence": "low",
+        "format": null,
         "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 69,
+        "effectiveListingPrice": 40,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 69,
+          "bundleUnitPrice": 40,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0145
+          "identifiedValueDensity": 0.025
         },
         "evidence": {
           "positive": {
@@ -145,7 +483,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 69,
+            "listingWideAskingPrice": 40,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -153,831 +491,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d1cec3c5f9d9934b4b1828e28c447fb656b977749b399c46a439ec6321223ba9"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11176405723",
-      "title": "Lote videojuegos ps2",
-      "price": "32.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11176405723-lote-videojuegos-ps2",
-      "components": [
-        {
-          "label": "Buzz! Junior: Jungle Party",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Buzz! The Mega Quiz",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Enter the Matrix",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "European Tennis Pro",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Gran Turismo 3: A-Spec",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "MotoGP 08",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Motor Mayhem",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PES 2010: Pro Evolution Soccer",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "WRC II Extreme",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Buzz! Junior: Jungle Party",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Buzz! The Mega Quiz",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Enter the Matrix",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "European Tennis Pro",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Gran Turismo 3: A-Spec",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "MotoGP 08",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Motor Mayhem",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PES 2010: Pro Evolution Soccer",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 4",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "WRC II Extreme",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 10,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 32,
-        "signals": {
-          "totalUnits": 10,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3.2,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3125
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 32,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1e8bb35d2c147b7ad58a47b8fa6110bfc487de40d24707c91189bdf53a01f540"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11176765340",
-      "title": "Lote jogos Playstation (Ps1,Ps2,Ps3,PsP)",
-      "price": "42.00",
-      "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11176765340-lote-jogos-playstation-ps1ps2ps3psp",
-      "components": [
-        {
-          "label": "Buzz!: Concurso Universal",
-          "type": "game",
-          "platform": "PSP",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Grand Theft Auto: Liberty City Stories",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Invizimals",
-          "type": "game",
-          "platform": "PSP",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "MotorStorm",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed: Most Wanted",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed ProStreet",
-          "type": "game",
-          "platform": "PSP",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed: Undercover",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pro Evolution Soccer 2011",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Race Driver: Grid",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Splashdown",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Buzz!: Concurso Universal",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Grand Theft Auto: Liberty City Stories",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Invizimals",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "MotorStorm",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed: Most Wanted",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed ProStreet",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed: Undercover",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pro Evolution Soccer 2011",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Race Driver: Grid",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Splashdown",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 10,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 42,
-        "signals": {
-          "totalUnits": 10,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 4.2,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2381
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 42,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4c33aa3027179bca648f154ebe0a913e5566c4393dff3916e7417b4c6ac22f55"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11176792129",
-      "title": "Nintendo GameCube japonesa con Game Boy Player",
-      "price": "199.99",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11176792129-nintendo-gamecube-japonesa-con-game-boy-player",
-      "components": [
-        {
-          "label": "AC Adapter and AV Cables",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Game Boy Player",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Memory Card",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "GameCube Game",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "AC Adapter and AV Cables",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Game Boy Player",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Memory Card",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "GameCube Game",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 6,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 199.99,
-        "signals": {
-          "totalUnits": 6,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 33.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.03
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 199.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "28e7a8cd4620a4685c8787bfd6dcb94812f6334dd97a5b2b0030a288cb3c2f9f"
+      "visualInputFingerprint": "1210c4dcd1012583efe0f159f2662f58ffbf853bba73c3b9a6ab35cd68ee241c"
     }
   ]
 }

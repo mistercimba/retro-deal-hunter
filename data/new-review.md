@@ -1,32 +1,32 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T17:23:21.404Z
+Generated: 2026-12-11T18:23:05.962Z
 Detail provider: direct-browser
-New candidates received: 156
+New candidates received: 129
 Carried from previous queue: 299
-Review queue considered: 455
-Uncached candidates before retention: 452
+Review queue considered: 428
+Uncached candidates before retention: 427
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 152 (0 stale + 152 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 127 (0 stale + 127 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 the avventure of Link gioco nintedo NES | 69.00 EUR | — | NES confirmed | Zelda 2 the avventure of Link gioco nintedo NES - Videogame Per Nintedo NES Cartuccia in buone condizioni Scatola discrete condizioni | — | [Open on Vinted](https://www.vinted.pt/items/11099913791-zelda-2-the-avventure-of-link-gioco-nintedo-nes) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -35,7 +35,6 @@ Terminal detail failures evicted: 0
 - the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e Mario 1 per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,10 +323,11 @@ Terminal detail failures evicted: 0
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda game boy — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- The Legend of Zelda (NES) — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot Manette Wii Wiimote + Nunchuk officiels Nintendo blancs — Obvious non-game/accessory/packaging listing
-- Nunchuk Nintendo Wii blanc — Obvious non-game/accessory/packaging listing
-- Wiimote blanche Wii Remote Plus + Nunchuk noir Wii U, avec boîtes d'origine — Obvious non-game/accessory/packaging listing
+- nunchuk wii — Obvious non-game/accessory/packaging listing
