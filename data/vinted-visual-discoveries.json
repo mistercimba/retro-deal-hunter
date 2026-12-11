@@ -1,28 +1,28 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T07:24:24.786Z",
-    "sourceReviewGeneratedAt": "2026-12-11T07:23:39.035Z",
-    "sourceCandidatesGeneratedAt": "2026-12-11T07:21:31.666Z",
+    "generatedAt": "2026-12-11T08:24:13.789Z",
+    "sourceReviewGeneratedAt": "2026-12-11T08:22:52.605Z",
+    "sourceCandidatesGeneratedAt": "2026-12-11T08:21:39.303Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 185,
-    "visualInputCount": 186,
+    "freshCandidateInputCount": 33,
+    "visualInputCount": 34,
     "enabled": true,
-    "eligibleCount": 186,
+    "eligibleCount": 34,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 19,
-      "gamecube": 42,
-      "ps1-ps2": 101,
-      "bundle": 13,
-      "other": 10
+      "zelda-nes": 0,
+      "zelda-other": 2,
+      "gamecube": 7,
+      "ps1-ps2": 20,
+      "bundle": 2,
+      "other": 3
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
+      "zelda-nes": 0,
+      "zelda-other": 2,
       "gamecube": 2,
       "ps1-ps2": 1,
       "bundle": 1,
@@ -30,22 +30,22 @@
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 18,
-      "gamecube": 40,
-      "ps1-ps2": 100,
-      "bundle": 12,
-      "other": 10
+      "zelda-other": 0,
+      "gamecube": 5,
+      "ps1-ps2": 19,
+      "bundle": 1,
+      "other": 3
     },
-    "completedCount": 4,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 180,
+    "deferredByBudget": 28,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,78 +55,46 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 6,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
       "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 3,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 2
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11156309574",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
-      "price": "34.99",
+      "listingId": "11171393019",
+      "title": "Nintendo GameCube en loose",
+      "price": "30.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11156309574-the-legend-of-zelda-collection-gba-7-jeux-en-1",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "Custom homebrew/bootleg multi-game cartridge and case",
-          "platform": "GBA",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "e9f56dff0c84493d80c098f61a9938025cf065869391fe4799325be74c106ab1"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11170441622",
-      "title": "Légend of zelda nes fonctionnelle",
-      "price": "40.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11170441622-legend-of-zelda-nes-fonctionnelle",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11171393019-nintendo-gamecube-en-loose",
       "components": [
         {
-          "label": "The Legend of Zelda",
-          "type": "game",
-          "platform": "NES",
+          "label": "Nintendo GameCube Indigo",
+          "type": "console",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -139,14 +107,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
+            "title": "Nintendo GameCube Indigo",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -164,13 +132,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 30,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 40,
+          "bundleUnitPrice": 30,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
+          "identifiedValueDensity": 0.0333
         },
         "evidence": {
           "positive": {
@@ -179,44 +147,49 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a299157a9fd28cac813673b7c9c2e73bf5f4572ba45c748b16a37836f735164f"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "942243c74a40e2b3e2395eabddefdeec6e4bc5d40287c67184e60c35d110ed77"
     },
     {
       "source": "vinted",
-      "listingId": "11109506359",
-      "title": "Lot 2 Rainbow Six PS1 + Lone Wolf complets",
-      "price": "17.00",
+      "listingId": "11171304442",
+      "title": "Lot 2 jeux Nintendo 3DS : Animal Crossing New Leaf + Bob l'éponge",
+      "price": "18.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11109506359-lot-2-rainbow-six-ps1-lone-wolf-complets",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11171304442-lot-2-jeux-nintendo-3ds-animal-crossing-new-leaf-bob-leponge",
       "components": [
         {
-          "label": "Tom Clancy's Rainbow Six",
+          "label": "Animal Crossing: New Leaf",
           "type": "game",
-          "platform": "PS1",
-          "edition": "Ubisoft Exclusive",
+          "platform": "3DS",
+          "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Tom Clancy's Rainbow Six: Lone Wolf",
+          "label": "SpongeBob SquigglePants",
           "type": "game",
-          "platform": "PS1",
+          "platform": "3DS",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.98,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -229,29 +202,28 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Tom Clancy's Rainbow Six",
-            "platform": "PS1",
-            "edition": "Ubisoft Exclusive",
+            "title": "Animal Crossing: New Leaf",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Tom Clancy's Rainbow Six: Lone Wolf",
-            "platform": "PS1",
+            "title": "SpongeBob SquigglePants",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.98",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -265,13 +237,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 17,
+        "effectiveListingPrice": 18,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 8.5,
+          "bundleUnitPrice": 9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1176
+          "identifiedValueDensity": 0.1111
         },
         "evidence": {
           "positive": {
@@ -280,7 +252,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 17,
+            "listingWideAskingPrice": 18,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -288,140 +260,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "69c3224d321ff2687bc1f0c61863cdbb93a2eb47aba282e6313c7dfdcaa5d7ff"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11162461091",
-      "title": "Pack Nintendo GameCube Platine Mario Kart Double Dash | Boîte + Manette + Jeu + Notice",
-      "price": "199.99",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11162461091-pack-nintendo-gamecube-platine-mario-kart-double-dash-boite-manette-jeu-notice",
-      "components": [
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": "Platinum",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Kart: Double Dash!!",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Kart: Double Dash!!",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 199.99,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 66.66,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.015
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 199.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "faad835a0361c6af05c78a6cc54a1d86db6176ad99f70964d27e4680819ec54c"
+      "visualInputFingerprint": "370063591d434594a73a7358cb7ae9b8b4599298fb9023bfa587f4a616fa0bc0"
     }
   ]
 }

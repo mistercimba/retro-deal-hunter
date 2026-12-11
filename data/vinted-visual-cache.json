@@ -1,6 +1,129 @@
 {
   "version": 1,
   "entries": {
+    "32484e75f562f6a948e2b4e1ffb997e442d35a8f74e968866901ea097bc931c7": {
+      "createdAt": "2026-12-11T08:23:48.755Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Animal Crossing: New Leaf",
+          "platform": "Nintendo 3DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "SpongeBob SquigglePants",
+          "platform": "Nintendo 3DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "2 Nintendo 3DS game cartridges",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "f7e2022166595397c203aa95bd50d958bb04950c9b2ecc787f2e8dc824dff7f0": {
+      "createdAt": "2026-12-11T08:23:36.832Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Metal Gear Solid",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Single game listing",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 1,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "af0d119ebc95cbfee392c14ad00fa17b748b13819fba78c8a0e2df6aa9fef64e": {
+      "createdAt": "2026-12-11T08:23:29.894Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo GameCube Indigo",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "1 console",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 1,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "47685fb4a795bafb89bdb9d5ed8338434225c234b2eb49ec8d32523fdac92060": {
       "createdAt": "2026-12-11T07:24:24.748Z",
       "model": "gemini-3.5-flash-lite",
@@ -69003,5 +69126,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-11T07:24:24.748Z"
+  "updatedAt": "2026-12-11T08:23:48.755Z"
 }
