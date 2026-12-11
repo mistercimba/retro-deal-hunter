@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T18:23:05.962Z
+Generated: 2026-12-11T19:23:11.142Z
 Detail provider: direct-browser
-New candidates received: 129
+New candidates received: 149
 Carried from previous queue: 299
-Review queue considered: 428
-Uncached candidates before retention: 427
+Review queue considered: 448
+Uncached candidates before retention: 446
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 127 (0 stale + 127 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 146 (0 stale + 146 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | Légend of zelda nes fonctionnelle | 40.00 EUR | — | NES confirmed | Légend of zelda nes fonctionnelle - Jeux de légende of zelda nes fonctionnelle | — | [Open on Vinted](https://www.vinted.pt/items/11170441622-legend-of-zelda-nes-fonctionnelle) |
 
 ## Deferred
 
@@ -31,7 +33,6 @@ No queued candidates have item details available yet.
 - Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Zelda GameCube Jap — remains in bounded persistent queue; detail budget exhausted for this run
-- Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e Mario 1 per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +324,9 @@ No queued candidates have item details available yet.
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- The Legend of Zelda (NES) — Vinted public item returned HTTP 404; removed from persistent queue
+- Repro Game Boy Color - Zelda : Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- nunchuk wii — Obvious non-game/accessory/packaging listing
+- Support officiel stand Nintendo Wii U WUP-016 — Obvious non-game/accessory/packaging listing
+- Chargeur PS2 — Obvious non-game/accessory/packaging listing
