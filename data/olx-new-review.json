@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T02:24:08.249Z",
+    "generatedAt": "2026-12-11T05:24:03.543Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 229,
+    "feedbackSuppressedCount": 234,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 77,
+      "terminal-card:standalone-accessory": 80,
       "terminal-card:per-item-catalogue": 12,
-      "terminal-card:unsupported-platform": 137,
+      "terminal-card:unsupported-platform": 139,
       "terminal-card:wanted-only": 3
     },
     "directLinksFound": 1539,
-    "candidates": 1,
-    "eligible": 104,
-    "newCandidates": 1,
+    "candidates": 4,
+    "eligible": 103,
+    "newCandidates": 4,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19224,
-    "reviewQueueRemaining": 19224,
+    "detailDeferred": 19217,
+    "reviewQueueRemaining": 19217,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -86,7 +86,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 87,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -119,7 +119,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -130,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -141,7 +141,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 85,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -448,8 +448,8 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 50,
-          "seenStreak": 0,
+          "uniqueIds": 51,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -459,8 +459,8 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 1,
+          "uniqueIds": 50,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -470,19 +470,19 @@
     "visualAnalysis": {
       "enabled": true,
       "queuedForVisual": 90,
-      "attemptedListings": 1,
+      "attemptedListings": 3,
       "completedThisRun": 90,
-      "cacheHitsThisRun": 89,
+      "cacheHitsThisRun": 87,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
       "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 6,
+      "imagesSelected": 11,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 18702,
+      "elapsedMs": 23514,
       "provider": {
         "apiRequests": 4,
         "maxListings": 8,
@@ -492,15 +492,15 @@
         "primaryApiRequests": 1,
         "fallbackApiRequests": 3,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 2,
-        "transientRetries": 2,
+        "fallbackTransientRetries": 0,
+        "transientRetries": 0,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 238
+        "completed": 241
       }
     },
     "qualityFilterVersion": 5,
@@ -509,7 +509,7 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "reviewCount": 4,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -518,41 +518,37 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDG9Tji",
-      "url": "https://www.olx.pt/d/anuncio/2-jogos-gameboy-advance-nintendo-IDG9Tji.html",
-      "title": "2 Jogos Gameboy Advance - Nintendo",
-      "description": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ correio registado",
-      "price": 30,
+      "id": "IDHDIOf",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-para-ps2-IDHDIOf.html",
+      "title": "LOTE DE JOGOS PARA PS2",
+      "description": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP- 5€ Arthur And The Minimoys- 3€ Battle Engine Aquila- 3€ Smuggler’s Run Platinum - 5€ Ape Escape 3- 15€ VENDIDO The Incredibles Rise Of The Underminer- 5€ Tak And the Power of Juju-2€ Superbike GP- 2€ Prince Of Persia Warrior Within- 5€ Astro Boy- 3€ Sonic Riders- 10€ Spiderman- 5€ Off Road Extreme- 3€ Down Hill Domination- 5€ Flushed Away- 3€ Gran Turismo 4- 10€ SpyHunter- 3€ Terminator 3: Rise of The Machines- 3€ Tourist Trophy-",
+      "price": 2,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/i6fja9a2r5u7-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zbzwdnomkgjd1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/w2ynl0sz4zom3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i6fja9a2r5u7-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i6fja9a2r5u7-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T02:31:07.975Z",
+      "fetchedAt": "2026-12-11T05:30:45.089Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 30,
+        "advertisedTitle": "LOTE DE JOGOS PARA PS2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 2,
         "currency": "EUR",
-        "description": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ correio registado",
+        "description": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP- 5€ Arthur And The Minimoys- 3€ Battle Engine Aquila- 3€ Smuggler’s Run Platinum - 5€ Ape Escape 3- 15€ VENDIDO The Incredibles Rise Of The Underminer- 5€ Tak And the Power of Juju-2€ Superbike GP- 2€ Prince Of Persia Warrior Within- 5€ Astro Boy- 3€ Sonic Riders- 10€ Spiderman- 5€ Off Road Extreme- 3€ Down Hill Domination- 5€ Flushed Away- 3€ Gran Turismo 4- 10€ SpyHunter- 3€ Terminator 3: Rise of The Machines- 3€ Tourist Trophy-",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zbzwdnomkgjd1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/w2ynl0sz4zom3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zydwxm9nm7ei2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i6fja9a2r5u7-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i6fja9a2r5u7-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
-          "perItemPrice": 15,
+          "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 2,
+          "statedCount": null,
           "soldSignal": true,
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
@@ -560,90 +556,405 @@
         },
         "visualEvidence": [
           {
+            "type": "game",
+            "label": "Flushed Away",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "SpyHunter",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Terminator 3: Rise of the Machines",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gran Turismo 4",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gran Turismo 4",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Playboy: The Mansion",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Dragon Ball Z: Budokai Tenkaichi 3",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Off Road Extreme!",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Downhill Domination",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sonic Heroes",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Spider-Man",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Astro Boy: The Video Game",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "PES 2009",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Micro Machines",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Incredibles: Rise of the Underminer",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ape Escape 3",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tak and the Power of Juju",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Prince of Persia: Warrior Within",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Superbike GP",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 08",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Chicken Little",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Myth Makers: Super Kart GP",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Arthur and the Minimoys",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Battle Engine Aquila",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Smuggler's Run",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Splashdown",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
             "type": "item-count",
-            "label": "2 Game Boy Advance Cartridges for Sale",
-            "platform": "GBA",
+            "label": "total visible PS2 items",
+            "platform": "PS2",
             "edition": null,
             "region": null,
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
-            "count": 2,
+            "count": 26,
             "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Lara Croft Tomb Raider: Legend",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Teenage Mutant Ninja Turtles Tournament Fighters",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "fake-risk",
-            "label": "Counterfeit/Bootleg TMNT Tournament Fighters GBA Cartridge (Unofficial Release/Bootleg)",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": true,
-            "fakeRisk": true,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon Pinball: Ruby & Sapphire",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon FireRed Version",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": true,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
@@ -659,8 +970,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
-          "advertisedPlatform": "GBA",
+          "advertisedTitle": "LOTE DE JOGOS PARA PS2",
+          "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -671,74 +982,48 @@
         },
         "conflicts": [
           {
-            "type": "price-per-item",
-            "severity": "high",
-            "message": "Description states 15 EUR per item; advertised price is not a whole-lot price."
-          },
-          {
             "type": "excluded-item-visible",
             "severity": "high",
             "message": "An item visible in photos may be explicitly excluded by the listing text."
-          },
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
           }
         ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
+      "discoveryPriority": 130,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "Bundle",
-          "query": "lote gameboy",
+          "query": "lote ps2",
           "overlapTerms": [
-            "gameboy"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote gameboy advance",
-          "overlapTerms": [
-            "gameboy",
-            "advance"
+            "lote",
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
       "priority": 125,
-      "dealScore": 70,
-      "effectivePrice": 30,
-      "priceNote": "Descrição indica 15 EUR cada",
+      "dealScore": 105,
+      "effectivePrice": 2,
+      "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": null,
-        "saleMode": "per-item",
-        "note": "Descrição indica 15 EUR cada"
+        "advertisedPrice": 2,
+        "effectivePrice": 2,
+        "saleMode": "advertised",
+        "note": null
       },
-      "skipAutomatedValuation": true,
+      "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote gameboy"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote gameboy advance"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
+          "query": "lote ps2"
         }
       ],
       "verdict": "REVIEW",
@@ -751,31 +1036,131 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
+        "headlinePriceEur": 2,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
+        "effectivePriceEur": 2,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [
           {
-            "priceEur": 30,
+            "priceEur": 2,
             "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 7.5,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 2,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
           },
           {
             "priceEur": 15,
             "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
           },
           {
-            "priceEur": 1.5,
+            "priceEur": 5,
             "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
           },
           {
-            "priceEur": 3.5,
+            "priceEur": 2,
             "status": "unknown",
-            "evidence": "2 Jogos para Gamboy Advance - Nintendo Vendo o lote de 2 jogos por: 30€ Pokémons já foram vendidos Ou avulso: 15€ cada O valor anunciado é o valor mínimo de venda Acrescem portes de envio 1,50€ correio normal 3,50€ corre"
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 2,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Lista atualizada de jogos disponíveis para PS2. Dragon Ball Budokai Tenkaichi 3- VENDIDO MicroMachines- 2€ Playboy The Mansion- 7,5€ Pes 2009- 5€ Fifa 2008- 5€ Splashdown- 2€ Chicken Little- 3€ Myth Makers Super Kart GP-"
           }
         ],
         "conditionNotes": [
@@ -786,9 +1171,1054 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
-        "detailSelectedAt": "2026-11-29T11:30:32.815Z",
-        "detailFetchedAt": "2026-12-11T02:31:07.975Z",
+        "firstDirectObservedAt": "2026-12-06T17:24:37.602Z",
+        "detailSelectedAt": "2026-12-06T17:30:07.661Z",
+        "detailFetchedAt": "2026-12-11T05:30:45.089Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIj6oa",
+      "url": "https://www.olx.pt/d/anuncio/grande-lote-retro-gameboy-nintendo-64-sega-megadrive-saturn-IDIj6oa.html",
+      "title": "Grande Lote Retro - Gameboy, Nintendo 64, Sega MegaDrive & Saturn",
+      "description": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30€] Ariel: The Little Mermaid [Pequena Sereia, Sega Mega Drive] [30€] Altered Beast [Sega Mega Drive] [VENDIDO] V.R. - Virtua Racing [Sega Mega Drive] [30€] Paperboy [Sega Mega Drive] Nintendo 64, N64, apenas os cartuchos: [25€] Banjo-Kazooie [VENDIDO] Bomberman Hero [50€] Mortal Kombat Mythologies: Sub-Zero [16€] Super Mario 64 [8€] MRC: Multi-Racing Championship Gameboy Color (GBC) & Advance (GBA), todos autênticos: [VENDIDO] Harry Potter e o Prisioneiro de Azkaban [Completo, Gameboy Advance] [15€] Men in Black - MIB The Series [Completo, Gameboy Advance] [5€] Disney's Dinosaur [Gameboy Color] [15€] Robocop [Gameboy Color] [10€] Tomb Raider: Curse of the Sword [Gameboy Color] [45€] Final Fantasy I & II Dawn of Souls [Gameboy Advance] [50€] Pokémon Ruby [Gameboy Advance] [VENDIDO] Harvest Moon: Friends Of Mineral Town [Gameboy Advance] [20€] The Revenge of Shinobi [Gameboy Advance] [25€] Final Fight One [Gameboy Advance] [60€] Shining Soul [Gameboy Advance] [VENDIDO] Dragon Ball Z: Collectible Card Game [Gameboy Advance] [30€] Dragon Ball Z: The Legacy of Goku II [[Gameboy Advance + Manual] Qualquer dúvida, fotografias detalhadas ou informação adicional, não hesite em me contactar. Posso enviar para todo o país, tanto em correio normal, como em registado, ficando os portes ao cargo do comprador",
+      "price": 5,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/0v54z4nr7gl62-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0v54z4nr7gl62-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/isivi5elncln3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/07090jl4i4uh-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/krrvrwdyao5x2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zpxwvk2eh2ee-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0v54z4nr7gl62-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-11T05:30:50.684Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Grande Lote Retro - Gameboy, Nintendo 64, Sega MegaDrive & Saturn",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": 5,
+        "currency": "EUR",
+        "description": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30€] Ariel: The Little Mermaid [Pequena Sereia, Sega Mega Drive] [30€] Altered Beast [Sega Mega Drive] [VENDIDO] V.R. - Virtua Racing [Sega Mega Drive] [30€] Paperboy [Sega Mega Drive] Nintendo 64, N64, apenas os cartuchos: [25€] Banjo-Kazooie [VENDIDO] Bomberman Hero [50€] Mortal Kombat Mythologies: Sub-Zero [16€] Super Mario 64 [8€] MRC: Multi-Racing Championship Gameboy Color (GBC) & Advance (GBA), todos autênticos: [VENDIDO] Harry Potter e o Prisioneiro de Azkaban [Completo, Gameboy Advance] [15€] Men in Black - MIB The Series [Completo, Gameboy Advance] [5€] Disney's Dinosaur [Gameboy Color] [15€] Robocop [Gameboy Color] [10€] Tomb Raider: Curse of the Sword [Gameboy Color] [45€] Final Fantasy I & II Dawn of Souls [Gameboy Advance] [50€] Pokémon Ruby [Gameboy Advance] [VENDIDO] Harvest Moon: Friends Of Mineral Town [Gameboy Advance] [20€] The Revenge of Shinobi [Gameboy Advance] [25€] Final Fight One [Gameboy Advance] [60€] Shining Soul [Gameboy Advance] [VENDIDO] Dragon Ball Z: Collectible Card Game [Gameboy Advance] [30€] Dragon Ball Z: The Legacy of Goku II [[Gameboy Advance + Manual] Qualquer dúvida, fotografias detalhadas ou informação adicional, não hesite em me contactar. Posso enviar para todo o país, tanto em correio normal, como em registado, ficando os portes ao cargo do comprador",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0v54z4nr7gl62-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/isivi5elncln3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/07090jl4i4uh-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/krrvrwdyao5x2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zpxwvk2eh2ee-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0v54z4nr7gl62-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Mystaria: The Realms of Lore",
+            "platform": "Saturn",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sega Rally Championship",
+            "platform": "Saturn",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ariel: The Little Mermaid",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Altered Beast",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Paperboy",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Virtua Racing",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "MRC: Multi-Racing Championship",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario 64",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Banjo-Kazooie",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Bomberman Hero",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mortal Kombat Mythologies: Sub-Zero",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Harry Potter e o Prisioneiro de Azkaban",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Men in Black - MIB The Series",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney's Dinosaur",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Robocop",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tomb Raider: Curse of the Sword",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Final Fantasy I & II Dawn of Souls",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Revenge of Shinobi",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pokémon Ruby",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Final Fight One",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Dragon Ball Z: The Legacy of Goku II",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Donkey Kong (NES Classics)",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Shining Soul",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Harvest Moon: Friends of Mineral Town",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Dragon Ball Z: Collectible Card Game",
+            "platform": "GBA",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Grande Lote Retro - Gameboy, Nintendo 64, Sega MegaDrive & Saturn",
+          "advertisedPlatform": "Game Boy",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "N64",
+      "identifiedTarget": "N64",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 125,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote nintendo 64",
+          "overlapTerms": [
+            "lote",
+            "64"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gameboy",
+          "overlapTerms": [
+            "lote",
+            "gameboy"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gameboy advance",
+          "overlapTerms": [
+            "lote",
+            "gameboy"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 5,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 5,
+        "effectivePrice": 5,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote nintendo 64"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gameboy"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gameboy advance"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 5,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 5,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 65,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 13,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 50,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 16,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 8,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 45,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 50,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 60,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          },
+          {
+            "priceEur": 30,
+            "status": "unknown",
+            "evidence": "Vendo os seguintes jogos para a Sega Mega Drive e a Sega Saturn, estão em relativamente bom estado, completos com o manual: [65€] Mystaria: The Realms of Lore [Sega Saturn] [13€] Sega Rally Championship [Sega Saturn] [30"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-11-28T17:24:36.208Z",
+        "detailSelectedAt": "2026-11-28T23:30:43.482Z",
+        "detailFetchedAt": "2026-12-11T05:30:50.684Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJmYR9",
+      "url": "https://www.olx.pt/d/anuncio/lote-jogos-sega-dreamcast-originais-classicos-IDJmYR9.html",
+      "title": "Lote Jogos Sega Dreamcast Originais - Classicos",
+      "description": "Lote de jogos originais para Sega Dreamcast em bom estado. Todos a funcionar sem problemas. Vários títulos clássicos da consola retro (ver fotos). Ideal para colecionadores. Todos incluem capa e manual.",
+      "price": 60,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/37a1grozsda61-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-11T05:30:32.281Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote Jogos Sega Dreamcast Originais - Classicos",
+        "advertisedPlatform": "Dreamcast",
+        "advertisedPrice": 60,
+        "currency": "EUR",
+        "description": "Lote de jogos originais para Sega Dreamcast em bom estado. Todos a funcionar sem problemas. Vários títulos clássicos da consola retro (ver fotos). Ideal para colecionadores. Todos incluem capa e manual.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/37a1grozsda61-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "problemas"
+          ]
+        },
+        "visualEvidence": [
+          {
+            "type": "item-count",
+            "label": "3 Sega Dreamcast games",
+            "platform": "Dreamcast",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sega GT",
+            "platform": "Dreamcast",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "UEFA Dream Soccer",
+            "platform": "Dreamcast",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Snow Surfers",
+            "platform": "Dreamcast",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote Jogos Sega Dreamcast Originais - Classicos",
+          "advertisedPlatform": "Dreamcast",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Dreamcast",
+      "identifiedTarget": "Dreamcast",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos retro",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 60,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 60,
+        "effectivePrice": 60,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos retro"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 60,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 60,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-11-30T17:24:22.460Z",
+        "detailSelectedAt": "2026-12-01T05:32:09.161Z",
+        "detailFetchedAt": "2026-12-11T05:30:32.281Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 2
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIF1Cs",
+      "url": "https://www.olx.pt/d/anuncio/jogos-gameboy-individual-ou-lote-IDIF1Cs.html",
+      "title": "Jogos Gameboy - individual ou lote",
+      "description": "Mega Man: Dr. Wily’s Revenge: VENDIDO Spider-Man 2: 18,8€ Spider-Man 3: 20,4€ Lote: 35 Não estou interessado em trocas",
+      "price": 18.8,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/n0e5kpobsy891-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n0e5kpobsy891-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zt8flfujo75n-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n0e5kpobsy891-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-11T05:30:49.051Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Gameboy - individual ou lote",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": 18.8,
+        "currency": "EUR",
+        "description": "Mega Man: Dr. Wily’s Revenge: VENDIDO Spider-Man 2: 18,8€ Spider-Man 3: 20,4€ Lote: 35 Não estou interessado em trocas",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n0e5kpobsy891-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zt8flfujo75n-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n0e5kpobsy891-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Mega Man: Dr. Wily's Revenge",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Spider-Man 2",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Spider-Man 3",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Gameboy - individual ou lote",
+          "advertisedPlatform": "Game Boy",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Game Boy",
+      "identifiedTarget": "Game Boy",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 120,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote gameboy",
+          "overlapTerms": [
+            "lote",
+            "gameboy"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 70,
+      "effectivePrice": 35,
+      "priceNote": "OLX mostra 18.8 EUR; descrição indica 35 EUR pelo lote",
+      "priceInterpretation": {
+        "advertisedPrice": 18.8,
+        "effectivePrice": 35,
+        "saleMode": "whole-lot",
+        "note": "OLX mostra 18.8 EUR; descrição indica 35 EUR pelo lote"
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote gameboy"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 18.8,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 18.8,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 18.8,
+            "status": "unknown",
+            "evidence": "Mega Man: Dr. Wily’s Revenge: VENDIDO Spider-Man 2: 18,8€ Spider-Man 3: 20,4€ Lote: 35 Não estou interessado em trocas"
+          },
+          {
+            "priceEur": 20.4,
+            "status": "unknown",
+            "evidence": "Mega Man: Dr. Wily’s Revenge: VENDIDO Spider-Man 2: 18,8€ Spider-Man 3: 20,4€ Lote: 35 Não estou interessado em trocas"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-11-28T17:24:36.208Z",
+        "detailSelectedAt": "2026-11-28T23:30:43.482Z",
+        "detailFetchedAt": "2026-12-11T05:30:49.051Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -798,5 +2228,5 @@
       }
     }
   ],
-  "generationId": "36c33d17-f36f-4d06-9fb5-b01b8cd58e61"
+  "generationId": "ae936520-3700-470a-a6f7-e37906e33768"
 }
