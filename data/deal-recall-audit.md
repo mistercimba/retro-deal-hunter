@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-11T09:24:13.381Z
+Generated: 2026-12-11T10:24:04.824Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 4; selected 4; deferred 0
+Queue selection: eligible 7; selected 7; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -12,6 +12,7 @@ Reconciled: eligible true; selected true; deferred true
 
 | Listing | Strata | T0 | T1 | Wait (h) | Runs missed | Decision | Reason |
 |---|---|---|---|---:|---:|---|---|
+| [Carregador PS2 Playstation 2 AC 8.5v Consola PS2 70000 cabo NOVO](https://www.olx.pt/d/anuncio/carregador-ps2-playstation-2-ac-8-5v-consola-ps2-70000-cabo-novo-IDJdHsx.html) | PS1/PS2, Bundles, High Priority | 2026-09-30T11:24:06.132Z | 2026-12-11T08:31:29.270Z | 1725.123 | 282 | Pass | partial-bundle-coverage |
 | [Nintendo switch jogos Pack](https://www.olx.pt/d/anuncio/nintendo-switch-jogos-pack-IDJ9j0u.html) | Bundles, High Priority | 2026-09-14T17:35:31.932Z | 2026-11-13T17:30:45.340Z | 1439.92 | 229 | — | detail-queue-capacity |
 | [5 Jogos Wii.](https://www.olx.pt/d/anuncio/5-jogos-wii-IDJDTMz.html) | Bundles, High Priority | 2026-10-12T20:26:55.292Z | 2026-11-11T23:30:28.322Z | 723.059 | 104 | Pass | detail-queue-capacity |
 | [Vendo Nintendo Wii + 2 Comandos+ 2 jogos](https://www.olx.pt/d/anuncio/vendo-nintendo-wii-2-comandos-2-jogos-IDJCElX.html) | Bundles, High Priority | 2026-10-07T02:43:58.880Z | 2026-11-06T03:49:30.523Z | 721.092 | 91 | — | detail-queue-capacity |
@@ -454,33 +455,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 2
+- **Current post-deploy instrumented rows:** 2
 - **Persisted snapshot/history rows considered:** 1100
-- **Known timing timelines (historical + rigorous):** 751
+- **Known timing timelines (historical + rigorous):** 753
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 687
+- **Unique post-deploy instrumented timelines:** 689
 - **Complete T0 → T4 timelines:** 86 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 687 | 86 | 26.4% | 75.043 | 77.04 |
-| High Priority | 607 | 65 | 27.8% | 63.972 | 50.142 |
+| All eligible | 689 | 86 | 26.4% | 75.075 | 77.04 |
+| High Priority | 609 | 65 | 27.9% | 66.127 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 182 | 56 | 54.9% | 6.912 | 12.202 |
 | GameCube | 5 | 0 | 40.0% | 15.607 | 15.674 |
-| PS1/PS2 | 208 | 0 | 18.3% | 78.009 | 108.142 |
-| Bundles | 420 | 12 | 18.3% | 72.122 | 144.226 |
+| PS1/PS2 | 209 | 0 | 18.2% | 80.056 | 108.142 |
+| Bundles | 422 | 12 | 18.5% | 74.011 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 4
-- **selected_total:** 4
+- **eligible_total:** 7
+- **selected_total:** 7
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 4
-- **fresh_unattempted_selected:** 4
+- **fresh_unattempted_total:** 5
+- **fresh_unattempted_selected:** 5
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -494,24 +495,24 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 1
+- **bundle_deferred:** 2
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 0
+- **eligible_retry_state_partial_bundle:** 2
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 0
-- **retry_selected_share:** 0
+- **retry_selected_total:** 2
+- **retry_selected_share:** 0.2857
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 4 | 0 | 0 | 0 | 0 |
-| queue_to_first_valuation_attempt | 4 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 7 | 0 | 0.02 | 0.03 | 0.03 |
+| queue_to_first_valuation_attempt | 7 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 86 | 4.13 | 12.17 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 15 | 6.19 | 24.2 | 42.22 | 77.04 |
-| t0_to_t1_detail_selection | 687 | 6.12 | 24.12 | 75.04 | 1752.08 |
-| t1_to_t2_detail_fetch | 687 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 689 | 6.12 | 24.12 | 75.07 | 1752.08 |
+| t1_to_t2_detail_fetch | 689 | 0.03 | 0.05 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 86 | 0.06 | 0.09 | 0.11 | 99.04 |
 | t3_to_t4_final_decision | 86 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 282 | 6.19 | 42.11 | 77.04 | 1752.13 |

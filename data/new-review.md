@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T09:22:38.496Z
+Generated: 2026-12-11T10:23:07.557Z
 Detail provider: direct-browser
-New candidates received: 80
+New candidates received: 115
 Carried from previous queue: 299
-Review queue considered: 379
-Uncached candidates before retention: 378
+Review queue considered: 414
+Uncached candidates before retention: 411
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 78 (0 stale + 78 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 111 (0 stale + 111 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GBA SP | Gameboy advance sp + Zelda collection 7 en 1 | 100.00 EUR | — | GBA SP explicit/inferred in search listing | Gameboy advance sp + Zelda collection 7 en 1 - Gameboy advance sp avec quelques traces d’usure tout est fonctionnel, vendu avec une cartouche Zelda, un grand Classic contenant: The Legend of Zelda – … | — | [Open on Vinted](https://www.vinted.pt/items/11161109942-gameboy-advance-sp-zelda-collection-7-en-1) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -31,7 +29,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of zelda (Nes Classics) — remains in bounded persistent queue; detail budget exhausted for this run
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 Link Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the avventure of Link gioco nintedo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +322,14 @@ Terminal detail failures evicted: 0
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Nintendo Gamecube au détail ou en lot — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu gamecube Zelda the wind waker (09968) — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Zelda 2 Link Nintendo Nes — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Chargeur secteur pour Nintendo dsi, 2ds, 2dsxl, 3ds, 3 ds xl, New 3ds — Obvious non-game/accessory/packaging listing
+- lot 2 manettes ps one ps1 , playstation 1 fonctionne parfaitement offres ridicules ignorées — Obvious non-game/accessory/packaging listing
+- lot 2 manettes ps one ps1 , playstation 1 fonctionne parfaitement offres ridicules ignorées — Obvious non-game/accessory/packaging listing
+- Support d'exposition pour Nintendo Gamecube — Obvious non-game/accessory/packaging listing
