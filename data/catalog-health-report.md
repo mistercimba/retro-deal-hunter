@@ -1,35 +1,35 @@
 # Local market catalog health
 
-Generated: 2026-12-11T13:48:53.196Z
+Generated: 2026-12-11T17:49:58.571Z
 
 ## Catalogs
 
 | Catalog | Products | Age | Freshness | Latest changes |
 |---|---:|---:|---|---|
-| CeX Portugal | 16532 | 0.00 h | fresh | 103 products |
-| PriceCharting PAL | 17034 | 208.48 h | age-observed-no-expiry-policy | supplement 0 |
+| CeX Portugal | 16533 | 0.02 h | fresh | 173 products |
+| PriceCharting PAL | 17034 | 212.50 h | age-observed-no-expiry-policy | supplement 0 |
 
 ### CeX local-first
 
-- Latest marketplace queries: 20
-- Live CeX API request rate: 20.0%
-- Cache hit rate: 80.0%
-- Current-catalog replay local hit rate: 75.7% (134/177)
+- Latest marketplace queries: 6
+- Live CeX API request rate: 100.0%
+- Cache hit rate: 0.0%
+- Current-catalog replay local hit rate: 75.8% (125/165)
 
 ### PriceCharting local coverage
 
-- CeX catalog local hit rate: 64.3% (10626/16532)
+- CeX catalog local hit rate: 64.3% (10627/16533)
 - Miss reasons: LOCAL_MATCH_FAILED=5235, NOT_IN_LOCAL_CATALOG=622, PRICE_DATA_MISSING=47, AMBIGUOUS_LOCAL_MATCH=2
 
 ## Time to deal
 
 | Metric | Samples | P50 | P90 | Max |
 |---|---:|---:|---:|---:|
-| Fresh listing → first valuation attempt (latest run) | 7 | 0.00 h | 0.00 h | 0.00 h |
-| Queue → first valuation attempt (latest run) | 7 | 0.00 h | 0.00 h | 0.00 h |
-| First observation → safe reference (historical telemetry) | 128 | 1.05 h | 386.03 h | 986.03 h |
-| First observation → Watch+ (historical telemetry) | 64 | 1.21 h | 518.04 h | 906.02 h |
-| First observation → notification (historical telemetry) | 29680 | 0.00 h | 0.00 h | 0.00 h |
+| Fresh listing → first valuation attempt (latest run) | 1 | 0.05 h | 0.05 h | 0.05 h |
+| Queue → first valuation attempt (latest run) | 1 | 0.00 h | 0.00 h | 0.00 h |
+| First observation → safe reference (historical telemetry) | 130 | 1.05 h | 218.03 h | 986.03 h |
+| First observation → Watch+ (historical telemetry) | 65 | 1.21 h | 518.04 h | 906.02 h |
+| First observation → notification (historical telemetry) | 29678 | 0.00 h | 0.00 h | 0.00 h |
 | CeX detected event → alert | 0 | — | — | — |
 
 Tracked listing timelines: 30000.

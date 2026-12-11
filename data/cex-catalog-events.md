@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-11T13:48:52.788Z
+Generated: 2026-12-11T17:49:58.146Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-11T13:48:51.425Z
+Catalog: 2026-12-11T17:49:04.080Z
 Bootstrap: no
-Current online: 5256
-Tracked products: 16537
-Events: 14
+Current online: 5252
+Tracked products: 16538
+Events: 18
 Deal alerts: 0
 
 ## Event counts
@@ -16,7 +16,7 @@ Deal alerts: 0
 |---|---:|
 | NEW_ONLINE | 0 |
 | RESTOCK | 7 |
-| OUT_OF_STOCK | 7 |
+| OUT_OF_STOCK | 11 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
 | VOUCHER_PRICE_INCREASE | 0 |
@@ -25,18 +25,22 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| RESTOCK | Pokemon Ranger | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496737351) |
-| RESTOCK | Winx Club - Your Magic Universe | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4012927083253) |
-| RESTOCK | Uno / Skip-Bo / Uno Free Fall | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060034555070) |
-| RESTOCK | Dungeon Maker | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060102951216) |
-| OUT_OF_STOCK | Worms, Sem Caixa | Game Boy | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBOS451C) |
-| RESTOCK | Rainbow Six 3 | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307210165626) |
-| OUT_OF_STOCK | Bratz: Rock Angelz | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4005209067188) |
-| RESTOCK | World Championship 2004 Pool | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060070410081) |
-| OUT_OF_STOCK | Survivor: Castaway Island | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3701529509926) |
-| RESTOCK | Wonder Boy: Asha In Monster World | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4260650741937) |
-| OUT_OF_STOCK | My Friend Pedro | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5056635601629) |
-| OUT_OF_STOCK | Nikoderiko: The Magical World | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5056635614223) |
-| OUT_OF_STOCK | Many Pieces of Mr. Coo, The | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=8437024411215) |
-| OUT_OF_STOCK | Sports Island 2 | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4012927091920) |
+| OUT_OF_STOCK | Ben 10 Omniverse | 3DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3391891966276) |
+| OUT_OF_STOCK | Power Rangers Super Megaforce | 3DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3391891980784) |
+| RESTOCK | Inkheart | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=9006113178309) |
+| RESTOCK | Goldeneye, Sem Caixa | N64 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496870072C) |
+| RESTOCK | V Rally Edition 99, Sem Caixa | N64 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3546430002636C) |
+| OUT_OF_STOCK | Soul Blade, Platinum Ed., + Manual, Caixa | PS1 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SPS1G447AB) |
+| RESTOCK | Uefa Champions League 2006-07 | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030946054985) |
+| OUT_OF_STOCK | Toy Story 3 | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=8717418296674) |
+| RESTOCK | F Zero, Sem Caixa | SNES | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496830021C) |
+| OUT_OF_STOCK | Garfield Kart 2 - All You Can Drift | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3701529519369) |
+| OUT_OF_STOCK | EA Sports FC 27 | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030944125519) |
+| OUT_OF_STOCK | Trollhunters: Defenders Of Arcadia | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060528033145) |
+| OUT_OF_STOCK | Nascar Rivals | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060760889494) |
+| OUT_OF_STOCK | Nickelodeon All-Star Brawl 2 | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060968301316) |
+| RESTOCK | Monster Hunter 3 Ultimate | Wii U | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=45496331528) |
+| OUT_OF_STOCK | Injustice - Gods Among Us | Wii U | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5051892116107) |
+| RESTOCK | Skylanders Giants - Starter Pack | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030917115639) |
+| OUT_OF_STOCK | Urban Extreme - Street Rage | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5603625237292) |
 
