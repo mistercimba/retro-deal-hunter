@@ -1,6 +1,48 @@
 {
   "version": 1,
   "entries": {
+    "2aa833a6a51b01387f86973e95963ae86e3e7d95c0b9c1b104cc0cc7e2d6690d": {
+      "createdAt": "2026-12-11T15:23:28.033Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Twilight Princess",
+          "platform": "Wii",
+          "edition": "Nintendo Selects",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "0804dd0a501e69ec7d0daabd471f6907aac79d19ee0edd6079b0659fa490638c": {
+      "createdAt": "2026-12-11T15:23:10.212Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Classic NES Series: The Legend of Zelda",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "950cc755bd154496db0c0a46c2eb1f11626bb3b09348e3c2839edecc09a8e04b": {
       "createdAt": "2026-12-11T14:24:33.805Z",
       "model": "gemini-3.5-flash-lite",
@@ -70641,5 +70683,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-11T14:24:33.805Z"
+  "updatedAt": "2026-12-11T15:23:28.033Z"
 }

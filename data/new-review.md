@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T14:23:16.081Z
+Generated: 2026-12-11T15:23:06.503Z
 Detail provider: direct-browser
-New candidates received: 123
+New candidates received: 155
 Carried from previous queue: 299
-Review queue considered: 422
-Uncached candidates before retention: 422
+Review queue considered: 454
+Uncached candidates before retention: 453
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 122 (0 stale + 122 over capacity)
+Evicted by queue retention: 153 (0 stale + 153 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,16 +22,16 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies là. Une cartouche peu commune. Cette compilation Zelda est la plus complète jamais proposée sur GBA — de la NES originale aux exclu… | — | [Open on Vinted](https://www.vinted.pt/items/11165669277-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda NES | The Legend of zelda (Nes Classics) | 30.00 EUR | — | NES confirmed | The Legend of zelda (Nes Classics) - Gameboy game; gameboy advance | — | [Open on Vinted](https://www.vinted.pt/items/11166926914-the-legend-of-zelda-nes-classics) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Zelda GameCube Jap — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of zelda (Nes Classics) — remains in bounded persistent queue; detail budget exhausted for this run
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda e Mario 1 per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the avventure of Link gioco nintedo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +325,7 @@ Terminal detail failures evicted: 0
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot 3 manettes Wii MotionPlus + 3 Nunchuk + 3 volants — Obvious non-game/accessory/packaging listing
