@@ -1,9 +1,9 @@
 # Retro deal shortlist
 
-Generated: 2026-12-11T08:34:50.668Z
-Source valuation: 2026-12-11T08:34:49.931Z
+Generated: 2026-12-11T09:24:14.128Z
+Source valuation: 2026-12-11T09:24:13.381Z
 Opportunities: 10/129 evaluated
-Globally notifiable this run: 0
+Globally notifiable this run: 1
 
 > Only Watch, Strong Deal and GRANDA BLAST listings appear here. Pass rows are intentionally omitted. Notification state is global across fresh/deep/price-drop surfaces.
 
@@ -18,4 +18,4 @@ Globally notifiable this run: 0
 | 🔥 GRANDA BLAST | 82 | no material delta | vinted | Lot 2 jeux Zelda GameBoyAdvance | 22,50 € | Unknown | Loose — | 110,00 € | 59,00 € | 110,00 € (CeX sell) | 20.4% / 87,50 € | [Open listing](https://www.vinted.pt/items/11100334436-lot-2-jeux-zelda-gameboyadvance) |
 | 🔥 Strong Deal | 79 | no material delta | vinted | The legend of Zelda minish Cap Nintendo Game Boy advance | 23,00 € | Unknown | Loose — | 58,00 € | 31,00 € | 58,00 € (CeX sell) | 39.7% / 35,00 € | [Open listing](https://www.vinted.pt/items/11123785929-the-legend-of-zelda-minish-cap-nintendo-game-boy-advance) |
 | 🔥 Strong Deal | 77 | no material delta | vinted | Lot Jeux DS 3ds | 10,00 € | Unknown | Loose — | 37,00 € | 12,00 € | 37,00 € (CeX sell) | 27.0% / 27,00 € | [Open listing](https://www.vinted.pt/items/10556364592-lot-jeux-ds-3ds) |
-| 🔥 Strong Deal | 70 | no material delta | vinted | Zelda The Minish Cap ROM GBA | 28,50 € | Unknown | Loose — | 58,00 € | 31,00 € | 58,00 € (CeX sell) | 49.1% / 29,50 € | [Open listing](https://www.vinted.pt/items/11156289608-zelda-the-minish-cap-rom-gba) |
+| 🔥 Strong Deal | 70 | YES: bundle-components-changed | vinted | Lot de 5 jeux Nintendo 3DS | 20,00 € | Unknown | Loose — | 66,00 € | 21,00 € | 66,00 € (CeX sell) | 30.3% / 46,00 € | [Open listing](https://www.vinted.pt/items/11171402497-lot-de-5-jeux-nintendo-3ds) |

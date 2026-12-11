@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T08:22:52.605Z
+Generated: 2026-12-11T09:22:38.496Z
 Detail provider: direct-browser
-New candidates received: 66
+New candidates received: 80
 Carried from previous queue: 299
-Review queue considered: 365
-Uncached candidates before retention: 364
+Review queue considered: 379
+Uncached candidates before retention: 378
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 64 (0 stale + 64 over capacity)
+Evicted by queue retention: 78 (0 stale + 78 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | Zelda collection 7 en 1 pour gameboy advance | 30.00 EUR | — | GBA confirmed | Zelda collection 7 en 1 pour gameboy advance - Cartouche Zelda collection 7 en 1 The Legend of Zelda – version NES ⁠ Zelda II: The Adventure of Link – version NES ⁠ Zelda: A Link to the Past & Four S… | — | [Open on Vinted](https://www.vinted.pt/items/11161063654-zelda-collection-7-en-1-pour-gameboy-advance) |
+| Zelda GBA SP | Gameboy advance sp + Zelda collection 7 en 1 | 100.00 EUR | — | GBA SP explicit/inferred in search listing | Gameboy advance sp + Zelda collection 7 en 1 - Gameboy advance sp avec quelques traces d’usure tout est fonctionnel, vendu avec une cartouche Zelda, un grand Classic contenant: The Legend of Zelda – … | — | [Open on Vinted](https://www.vinted.pt/items/11161109942-gameboy-advance-sp-zelda-collection-7-en-1) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Gameboy advance sp + Zelda collection 7 en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of zelda (Nes Classics) — remains in bounded persistent queue; detail budget exhausted for this run
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Link Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -310,6 +309,7 @@ Terminal detail failures evicted: 0
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +324,8 @@ Terminal detail failures evicted: 0
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda: Majora’s Mask 3D – version USA - Nintendo 3DS avec boîte #1080 — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux Nintendo Gamecube au détail ou en lot — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Support d'exposition pour Nintendo Gamecube — Obvious non-game/accessory/packaging listing
+- Chargeur secteur pour Nintendo dsi, 2ds, 2dsxl, 3ds, 3 ds xl, New 3ds — Obvious non-game/accessory/packaging listing
