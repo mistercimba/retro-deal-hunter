@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T16:22:51.133Z
+Generated: 2026-12-11T17:23:21.404Z
 Detail provider: direct-browser
-New candidates received: 128
+New candidates received: 156
 Carried from previous queue: 299
-Review queue considered: 427
-Uncached candidates before retention: 424
+Review queue considered: 455
+Uncached candidates before retention: 452
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 124 (0 stale + 124 over capacity)
+Evicted by queue retention: 152 (0 stale + 152 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda nes | 68.00 EUR | — | NES confirmed | Zelda nes - Bon état des marque d'usures "voir photos" 100% officiel Nintendo ! "Voir cette superbe carte électronique" 😉 Vous achetez ce que vous voyez. Fonctionne parfaitement je l'ai même nettoyé… | — | [Open on Vinted](https://www.vinted.pt/items/11120979978-zelda-nes) |
+| Zelda NES | Zelda 2 the avventure of Link gioco nintedo NES | 69.00 EUR | — | NES confirmed | Zelda 2 the avventure of Link gioco nintedo NES - Videogame Per Nintedo NES Cartuccia in buone condizioni Scatola discrete condizioni | — | [Open on Vinted](https://www.vinted.pt/items/11099913791-zelda-2-the-avventure-of-link-gioco-nintedo-nes) |
 
 ## Deferred
 
@@ -34,7 +34,6 @@ Terminal detail failures evicted: 0
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e Mario 1 per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 the avventure of Link gioco nintedo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Link nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,9 +324,10 @@ Terminal detail failures evicted: 0
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda game boy — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot de 2 Wiimotes Motion Plus Inside + 2 Nunchuks blancs Nintendo Wii / Wii U — Obvious non-game/accessory/packaging listing
-- Lot de 3 Wiimotes Motion Plus Inside + 3 Nunchuks blancs Nintendo Wii / Wii U — Obvious non-game/accessory/packaging listing
-- Wiimote nintendo wii — Obvious non-game/accessory/packaging listing
+- Lot Manette Wii Wiimote + Nunchuk officiels Nintendo blancs — Obvious non-game/accessory/packaging listing
+- Nunchuk Nintendo Wii blanc — Obvious non-game/accessory/packaging listing
+- Wiimote blanche Wii Remote Plus + Nunchuk noir Wii U, avec boîtes d'origine — Obvious non-game/accessory/packaging listing
