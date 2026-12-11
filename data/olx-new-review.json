@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T08:25:25.926Z",
+    "generatedAt": "2026-12-11T11:25:32.663Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -26,20 +26,20 @@
     "disabledByAcquiredTargetCount": 21,
     "feedbackSuppressedCount": 256,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 87,
+      "terminal-card:standalone-accessory": 91,
       "terminal-card:per-item-catalogue": 12,
-      "terminal-card:unsupported-platform": 154,
+      "terminal-card:unsupported-platform": 150,
       "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1523,
-    "candidates": 3,
-    "eligible": 90,
-    "newCandidates": 3,
+    "directLinksFound": 1536,
+    "candidates": 0,
+    "eligible": 87,
+    "newCandidates": 0,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19275,
-    "reviewQueueRemaining": 19275,
+    "detailDeferred": 19314,
+    "reviewQueueRemaining": 19314,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -52,8 +52,8 @@
           "query": "zelda nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
+          "uniqueIds": 77,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -96,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -130,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 1,
           "uniqueIds": 39,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -151,19 +151,19 @@
           "query": "lote jogos nintendo",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
+          "uniqueIds": 79,
+          "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
-          "seenStreak": 1,
+          "uniqueIds": 86,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -217,8 +217,8 @@
           "query": "lote game boy color",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
+          "uniqueIds": 79,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 4,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -261,7 +261,7 @@
           "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -283,7 +283,7 @@
           "query": "jogos snes",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 42,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -305,7 +305,7 @@
           "query": "jogos game boy",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -317,7 +317,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -339,7 +339,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -372,7 +372,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -393,7 +393,7 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 50,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -405,7 +405,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -415,8 +415,8 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 87,
-          "seenStreak": 0,
+          "uniqueIds": 86,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -470,755 +470,51 @@
     "visualAnalysis": {
       "enabled": true,
       "queuedForVisual": 90,
-      "attemptedListings": 3,
+      "attemptedListings": 1,
       "completedThisRun": 90,
-      "cacheHitsThisRun": 87,
+      "cacheHitsThisRun": 89,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
       "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 14,
+      "imagesSelected": 3,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 62690,
+      "elapsedMs": 9265,
       "provider": {
-        "apiRequests": 5,
+        "apiRequests": 3,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.7-flash",
-        "primaryApiRequests": 5,
-        "fallbackApiRequests": 0,
-        "primaryTransientRetries": 2,
+        "activeModel": "gemini-3.5-flash-lite",
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 1,
+        "primaryTransientRetries": 1,
         "fallbackTransientRetries": 0,
-        "transientRetries": 2,
-        "fallbackActive": false,
-        "fallbackActivations": 0,
+        "transientRetries": 1,
+        "fallbackActive": true,
+        "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 192
+        "completed": 174
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 2,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 3,
+    "reviewCount": 0,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
-  "items": [
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDGjXlc",
-      "url": "https://www.olx.pt/d/anuncio/consola-gamecube-10-jogos-IDGjXlc.html",
-      "title": "Consola Gamecube + 10 jogos",
-      "description": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro Surfer com caixa e manual 10,00€ VENDIDO Minority Report com caixa e manual 10,00€ VENDIDO Pikmin com caixa e manual 35,00€ VENDIDO Reign of Fire com caixa e manual 10,00€ VENDIDO Residente Evil com caixa e manual 25,00€ VENDIDO Residente Evil Zero com caixa e manual 25,00€ VENDIDO Sonic Adventure 2 Battle com caixa 25,00€ VENDIDO Spyro: Enter the Dragonfly (selado) 50,00€",
-      "price": 10,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/69qbvvuxrkix2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/69qbvvuxrkix2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/flqwdk9fhmrl1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/rr0f3q15i1uq-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vi3caq8czec6-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/69qbvvuxrkix2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-11T08:32:36.247Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Consola Gamecube + 10 jogos",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": 10,
-        "currency": "EUR",
-        "description": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro Surfer com caixa e manual 10,00€ VENDIDO Minority Report com caixa e manual 10,00€ VENDIDO Pikmin com caixa e manual 35,00€ VENDIDO Reign of Fire com caixa e manual 10,00€ VENDIDO Residente Evil com caixa e manual 25,00€ VENDIDO Residente Evil Zero com caixa e manual 25,00€ VENDIDO Sonic Adventure 2 Battle com caixa 25,00€ VENDIDO Spyro: Enter the Dragonfly (selado) 50,00€",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/69qbvvuxrkix2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/flqwdk9fhmrl1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/rr0f3q15i1uq-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vi3caq8czec6-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/69qbvvuxrkix2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Nintendo GameCube Console Boxed",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Conflict: Desert Storm",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Spyro: Enter the Dragonfly",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Resident Evil",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Resident Evil Zero",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pikmin",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Reign of Fire",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.85,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sonic Adventure 2: Battle",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.88,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Consola Gamecube + 10 jogos",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "GameCube",
-      "identifiedTarget": "GameCube",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "gamecube consola jogos",
-          "overlapTerms": [
-            "gamecube"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
-          "overlapTerms": [
-            "gamecube"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 160,
-      "effectivePrice": 10,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "gamecube consola jogos"
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 130,
-            "status": "unknown",
-            "evidence": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro"
-          },
-          {
-            "priceEur": 35,
-            "status": "unknown",
-            "evidence": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro"
-          },
-          {
-            "priceEur": 50,
-            "status": "unknown",
-            "evidence": "Consola Gamecube preta com caixa, manuais, comando, cabo AV, transformador e cartão de memória 130,00€ VENDIDA Jogos: Castleween com caixa e manual 25,00€ VENDIDO Desert Storm com caixa e manual 10,00€ Kelly Slater's Pro"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-10T14:25:18.582Z",
-        "detailSelectedAt": "2026-12-10T14:30:20.507Z",
-        "detailFetchedAt": "2026-12-11T08:32:36.247Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJL86v",
-      "url": "https://www.olx.pt/d/anuncio/gameboy-consola-retro-2-jogos-IDJL86v.html",
-      "title": "GameBoy Consola Retro + 2 jogos",
-      "description": "Consola portátil Game Boy de estilo retro, em amarelo, acompanhada por dois jogos.",
-      "price": 60,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ojs5ofsdrvkp3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ojs5ofsdrvkp3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/12hiwg08q1vh2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ojs5ofsdrvkp3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-11T08:32:42.807Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "GameBoy Consola Retro + 2 jogos",
-        "advertisedPlatform": "Game Boy",
-        "advertisedPrice": 60,
-        "currency": "EUR",
-        "description": "Consola portátil Game Boy de estilo retro, em amarelo, acompanhada por dois jogos.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ojs5ofsdrvkp3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/12hiwg08q1vh2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ojs5ofsdrvkp3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Game Boy Pocket Yellow",
-            "platform": "Game Boy",
-            "edition": "Yellow",
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Golf",
-            "platform": "Game Boy",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Football International",
-            "platform": "Game Boy",
-            "edition": null,
-            "region": null,
-            "confidence": 0.7,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Carrying Case",
-            "platform": "Game Boy",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Total items overview",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "GameBoy Consola Retro + 2 jogos",
-          "advertisedPlatform": "Game Boy",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Game Boy",
-      "identifiedTarget": "Game Boy",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 55,
-      "identifiedTargetPriority": 120,
-      "matchedQueryEvidence": [],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 120,
-      "dealScore": 155,
-      "effectivePrice": 60,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 60,
-        "effectivePrice": 60,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 60,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 60,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-11T08:25:25.926Z",
-        "detailSelectedAt": "2026-12-11T08:31:29.270Z",
-        "detailFetchedAt": "2026-12-11T08:32:42.807Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJdHsx",
-      "url": "https://www.olx.pt/d/anuncio/carregador-ps2-playstation-2-ac-8-5v-consola-ps2-70000-cabo-novo-IDJdHsx.html",
-      "title": "Carregador PS2 Playstation 2 AC 8.5v Consola PS2 70000 cabo NOVO",
-      "description": "Carregador para PlayStation 2 AC 8.5v, compatível com o modelo PS2 70000. Novo e pronto a usar! Carregador para substituir carregador de playstation 2. Fornece energia ao seu console player. Inclui adaptador UE e cabo de alimentação que vai do PS2 ao adaptador. Substituto perfeito para sistemas perdidos ou quebrados para PS2.",
-      "price": 19.99,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ynenwedlswtu-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ynenwedlswtu-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/za2a7xw29pyz-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/su7hncdcttiz2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/78tt9dg0nryn1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/nbegwt2w81qc3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ynenwedlswtu-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-11T08:33:42.476Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Carregador PS2 Playstation 2 AC 8.5v Consola PS2 70000 cabo NOVO",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 19.99,
-        "currency": "EUR",
-        "description": "Carregador para PlayStation 2 AC 8.5v, compatível com o modelo PS2 70000. Novo e pronto a usar! Carregador para substituir carregador de playstation 2. Fornece energia ao seu console player. Inclui adaptador UE e cabo de alimentação que vai do PS2 ao adaptador. Substituto perfeito para sistemas perdidos ou quebrados para PS2.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ynenwedlswtu-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/za2a7xw29pyz-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/su7hncdcttiz2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/78tt9dg0nryn1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/nbegwt2w81qc3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ynenwedlswtu-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "accessory",
-            "label": "PlayStation 2 Slim AC Adapter SCPH-70100",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "AC Power Cable EU Plug",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Carregador PS2 Playstation 2 AC 8.5v Consola PS2 70000 cabo NOVO",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 110,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Console Lead",
-          "query": "consola ps2",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 0,
-      "effectivePrice": 19.99,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 19.99,
-        "effectivePrice": 19.99,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Console Lead",
-          "query": "consola ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 19.99,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 19.99,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-09-30T11:24:06.132Z",
-        "detailSelectedAt": "2026-12-11T08:31:29.270Z",
-        "detailFetchedAt": "2026-12-11T08:33:42.476Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 282
-      }
-    }
-  ],
-  "generationId": "522650ed-0caa-4535-bd77-a781a6fcc281"
+  "items": [],
+  "generationId": "3af13d1c-ac8e-47ec-9bec-f2810208e090"
 }
