@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-11T05:48:53.268Z",
-    "catalogGeneratedAt": "2026-12-11T05:48:51.460Z",
+    "generatedAt": "2026-12-11T08:47:57.024Z",
+    "catalogGeneratedAt": "2026-12-11T08:47:55.264Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5260,
+    "currentOnlineCount": 5258,
     "trackedProductCount": 16537,
-    "eventCount": 0,
+    "eventCount": 2,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
       "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "OUT_OF_STOCK": 2,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,26 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|5030944067093",
+      "at": "2026-12-11T08:47:57.024Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5030944067093",
+      "boxName": "My Sims Party",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944067093"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "SNES|045496830021C",
+      "at": "2026-12-11T08:47:57.024Z",
+      "freshnessState": "live-confirmed",
+      "platform": "SNES",
+      "boxId": "045496830021C",
+      "boxName": "F Zero, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496830021C"
+    }
+  ]
 }
