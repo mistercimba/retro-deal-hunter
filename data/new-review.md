@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-10T23:22:48.667Z
+Generated: 2026-12-11T07:23:39.035Z
 Detail provider: direct-browser
-New candidates received: 92
+New candidates received: 242
 Carried from previous queue: 299
-Review queue considered: 391
-Uncached candidates before retention: 391
+Review queue considered: 541
+Uncached candidates before retention: 538
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 91 (0 stale + 91 over capacity)
+Evicted by queue retention: 238 (0 stale + 238 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,17 +22,17 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda - Nintendo NES | 65.00 EUR | — | NES confirmed | Zelda - Nintendo NES - Perfect condition | — | [Open on Vinted](https://www.vinted.pt/items/10589830108-zelda-nintendo-nes) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées ici. Une cartouche assez rare. Cette compilation Zelda est la plus complète jamais proposée sur GBA — des classiques NES aux ex… | — | [Open on Vinted](https://www.vinted.pt/items/11156309574-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
 - Zelda collection 7 en 1 pour gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy advance sp + Zelda collection 7 en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of zelda (Nes Classics) — remains in bounded persistent queue; detail budget exhausted for this run
+- Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Link Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -300,6 +300,7 @@ Terminal detail failures evicted: 0
 - 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +325,9 @@ Terminal detail failures evicted: 0
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
-- SingStar - jogo musical de karaoke para a consola Playstation 2 — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Nuevo ! Lisa: Decade of Joy Collection PS5 — Explicit unsupported platform in title
+- Ps3 slim avec 24 jeux — Explicit unsupported platform in title
+- Chargeur 3DS — Obvious non-game/accessory/packaging listing

@@ -1,6 +1,165 @@
 {
   "version": 1,
   "entries": {
+    "47685fb4a795bafb89bdb9d5ed8338434225c234b2eb49ec8d32523fdac92060": {
+      "createdAt": "2026-12-11T07:24:24.748Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Tom Clancy's Rainbow Six: Lone Wolf",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Tom Clancy's Rainbow Six",
+          "platform": "PS1",
+          "edition": "Ubisoft Exclusive",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Lot of 2 games",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "a6dfbcdd61f79042a560222501c7625edc5064c061ac609ce90bc81b51fa34ac": {
+      "createdAt": "2026-12-11T07:24:09.809Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo GameCube Console",
+          "platform": "GameCube",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo GameCube Controller",
+          "platform": "GameCube",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Mario Kart: Double Dash!!",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "7f12203e95ebc97b02444410920cdaaa805b245fefd5df0425fe01be96c13ed6": {
+      "createdAt": "2026-12-11T07:23:56.854Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda Collection 7-in-1",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        },
+        {
+          "type": "fake-risk",
+          "label": "Custom homebrew/bootleg multi-game cartridge and case",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "bd89b90194f7256b4a3d0a9a8861ddd5d453ca5247bc164e896a80e0b344cfe3": {
+      "createdAt": "2026-12-11T07:23:48.169Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "a1311d436248f5c1a7cc8d5aa251f2bc51a56fa968ceccf75f7a7f5c2465df6d": {
       "createdAt": "2026-12-10T23:23:53.267Z",
       "model": "gemini-3.5-flash-lite",
@@ -68844,5 +69003,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-10T23:23:53.267Z"
+  "updatedAt": "2026-12-11T07:24:24.748Z"
 }
