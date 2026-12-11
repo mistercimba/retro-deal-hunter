@@ -1,6 +1,37 @@
 {
   "version": 1,
   "entries": {
+    "de9292c32e4bf25be02896ab0b64059321245cc0f39b16f6ac1b33c47f4c2d65": {
+      "createdAt": "2026-12-11T20:34:23.643Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "The Legend of Zelda 40th Anniversary Edition Carrying Case & Screen Protector",
+          "platform": "Nintendo Switch",
+          "edition": "40th Anniversary Edition",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "6b994e3cd8ae9f729793661f94ec36ee009974e9a582efa23e332354da91afe6": {
+      "createdAt": "2026-12-11T20:34:15.586Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "b2f1f1590adbc0730063b34daa31664489e3e8f5ba5c8bd65532a709e0bcb3d3": {
+      "createdAt": "2026-12-11T20:34:10.574Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
     "daaa0f52325a30082fcc86ba90fed41ff9be61b0bb1159e045ba8fe8e23e9e79": {
       "createdAt": "2026-12-11T17:34:09.920Z",
       "model": "gemini-3.5-flash-lite",
@@ -119180,235 +119211,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "8243166cf85cc389121ff432401d6c1fc721e397396e4fb0304d5e2cf3ab7599": {
-      "createdAt": "2026-09-09T21:31:11.892Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "GUN",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Killzone",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "Lote de 2 jogos para PS2",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 2,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "1e2be8baf9b405cf769f0b7e9d351b6993f6e2619d4e18366021bfccca9dd519": {
-      "createdAt": "2026-09-09T21:31:04.035Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Marvel: Ultimate Alliance",
-          "platform": "PlayStation 2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 2,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Assassin's Creed II",
-          "platform": "PS3",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 2,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Call of Duty: Black Ops II",
-          "platform": "PS3",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 2,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Street Fighter EX3",
-          "platform": "PlayStation 2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "be7235771275e03e76b406a826db26125926fbafc9fbd9e081d8151ee8211b13": {
-      "createdAt": "2026-09-09T17:32:45.114Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Incredibles",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": true,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "The Scorpion King - Sword of Osiris",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": true,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Yu-Gi-Oh! World Championship 2007",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Gremlins Stripe vs. Gizmo",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Yu-Gi-Oh! Reshef of Destruction",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Van Helsing",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": true,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Altered Beast - Guardian of the Realms",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": true,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-11T17:34:09.920Z"
+  "updatedAt": "2026-12-11T20:34:23.643Z"
 }
