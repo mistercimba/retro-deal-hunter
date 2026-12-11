@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T22:23:03.957Z
+Generated: 2026-12-11T23:22:34.722Z
 Detail provider: direct-browser
-New candidates received: 120
+New candidates received: 78
 Carried from previous queue: 299
-Review queue considered: 419
-Uncached candidates before retention: 416
+Review queue considered: 377
+Uncached candidates before retention: 377
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 116 (0 stale + 116 over capacity)
+Evicted by queue retention: 77 (0 stale + 77 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 Nes | 70.00 EUR | — | NES confirmed | Zelda 2 Nes - Jeu 100% original je viens de le nettoyer au nettoyant contact pour ne pas encrasser votre console ! Il fonctionne parfaitement et dans un état plutôt rare car la face et côtés sont qua… | — | [Open on Vinted](https://www.vinted.pt/items/11121132750-zelda-2-nes) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette compilation. Une cartouche à elle seule. Cette compilation Zelda réunit le plus grand nombre de titres jamais publiés su… | — | [Open on Vinted](https://www.vinted.pt/items/11172576332-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,9 +324,4 @@ Terminal detail failures evicted: 0
 - Pack complet Manette Gamecube Super Smash Bros édition — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Link's Crossbow Training (Zelda) - Nintendo Wii - Pal fr - Complet avec code VIP non gratté — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot manette Wii wiimote + nunchuk + protection — Obvious non-game/accessory/packaging listing
-- Wiimote Blanche pour Nintendo Wii — Obvious non-game/accessory/packaging listing
-- Accesorios deportes wii — Obvious non-game/accessory/packaging listing
+- The Legend of Zelda Link's Awakening DX Game Boy Color GBC — remains in bounded persistent queue; detail budget exhausted for this run
