@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T11:35:04.011Z",
-    "sourceGeneratedAt": "2026-12-11T11:35:03.277Z",
+    "generatedAt": "2026-12-11T12:25:10.131Z",
+    "sourceGeneratedAt": "2026-12-11T12:25:09.136Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 126,
+    "evaluatedCount": 152,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "48772564049",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "48781433039",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -78,6 +78,54 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-10T23:21:34.763Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11167634772",
+      "url": "https://www.vinted.pt/items/11167634772-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc-ingles",
+      "title": "The Legend of Zelda Link's Awakening DX Game Boy Color GBC Inglés",
+      "platform": "GBC",
+      "askPrice": 10.99,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.57
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.57,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2709,
+      "absoluteSpreadEur": 29.58,
+      "score": 93,
+      "class": "🔥 Strong Deal",
+      "reasons": [
+        "Ask is 27.1% of the conservative reference (29.58 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11167634772",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-11T12:21:36.755Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -285,6 +333,54 @@
     },
     {
       "source": "vinted",
+      "id": "11167196428",
+      "url": "https://www.vinted.pt/items/11167196428-the-legend-of-zelda-oracle-of-seasons-game-boy-color-gbc-ingles",
+      "title": "The Legend of Zelda Oracle of Seasons Game Boy Color GBC Inglés",
+      "platform": "GBC",
+      "askPrice": 10.99,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 45,
+        "cashEur": 20,
+        "voucherEur": 26
+      },
+      "conservativeReferenceEur": 45,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.2442,
+      "absoluteSpreadEur": 34.01,
+      "score": 87,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.4% of the conservative reference (34.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11167196428",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-11T12:21:36.755Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
       "id": "11072532404",
       "url": "https://www.vinted.pt/items/11072532404-nintendo-gba-zelda-the-minish-cap",
       "title": "Nintendo GBA Zelda The Minish Cap",
@@ -420,104 +516,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-07T13:21:37.124Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "10556364592",
-      "url": "https://www.vinted.pt/items/10556364592-lot-jeux-ds-3ds",
-      "title": "Lot Jeux DS 3ds",
-      "platform": "3DS",
-      "askPrice": 10,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 37,
-        "cashEur": 12,
-        "voucherEur": 17
-      },
-      "conservativeReferenceEur": 37,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2703,
-      "absoluteSpreadEur": 27,
-      "score": 77,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 27% of the conservative reference (27.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:10556364592",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-11-02T19:26:25.821Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11171402497",
-      "url": "https://www.vinted.pt/items/11171402497-lot-de-5-jeux-nintendo-3ds",
-      "title": "Lot de 5 jeux Nintendo 3DS",
-      "platform": "3DS",
-      "askPrice": 20,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 66,
-        "cashEur": 21,
-        "voucherEur": 28
-      },
-      "conservativeReferenceEur": 66,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.303,
-      "absoluteSpreadEur": 46,
-      "score": 70,
-      "class": "🔥 Strong Deal",
-      "reasons": [
-        "Ask is 30.3% of the conservative reference (46.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11171402497",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-11T09:24:13.381Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
