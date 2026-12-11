@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-11T21:24:06.240Z
+Generated: 2026-12-11T22:23:51.627Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 9; selected 9; deferred 0
+Queue selection: eligible 11; selected 11; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -234,8 +234,8 @@ Reconciled: eligible true; selected true; deferred true
 | [Lote de 8 Jogos para PlayStation 2 (PS2)](https://www.olx.pt/d/anuncio/lote-de-8-jogos-para-playstation-2-ps2-IDJGMZ0.html) | PS1/PS2, Bundles, High Priority | 2026-11-06T03:43:23.346Z | 2026-11-06T11:32:01.164Z | 7.811 | 2 | — | detail-queue-capacity |
 | [Coleção Nintendo Switch Colecionador \| Zelda, Metroid, Amiibos, Edições Especiais](https://www.olx.pt/d/anuncio/coleo-nintendo-switch-colecionador-zelda-metroid-amiibos-edies-especiais-IDJpcXp.html) | Zelda, High Priority | 2026-09-15T14:41:29.859Z | 2026-09-15T21:36:13.681Z | 6.912 | 2 | Pass | detail-queue-capacity |
 | [Ps1 playstation mala saco transporte viagem consola coleção vintage](https://www.olx.pt/d/anuncio/ps1-playstation-mala-saco-transporte-viagem-consola-coleo-vintage-IDGGJbT.html) | PS1/PS2, Bundles, High Priority | 2026-12-10T14:25:18.582Z | 2026-12-10T20:31:35.981Z | 6.105 | 2 | — | detail-queue-capacity |
-| [Vendo lote de jogos e game boy](https://www.olx.pt/d/anuncio/vendo-lote-de-jogos-e-game-boy-IDJL96f.html) | Bundles, High Priority | 2026-12-11T11:25:32.663Z | 2026-12-11T17:31:09.285Z | 6.094 | 2 | Pass | detail-queue-capacity |
 | [3 jogos Nintendo Switch](https://www.olx.pt/d/anuncio/3-jogos-nintendo-switch-IDJDQJa.html) | Bundles, High Priority | 2026-12-11T11:25:32.663Z | 2026-12-11T17:31:09.285Z | 6.094 | 2 | — | detail-queue-capacity |
+| [Vendo lote de jogos e game boy](https://www.olx.pt/d/anuncio/vendo-lote-de-jogos-e-game-boy-IDJL96f.html) | Bundles, High Priority | 2026-12-11T11:25:32.663Z | 2026-12-11T17:31:09.285Z | 6.094 | 2 | Pass | detail-queue-capacity |
 | [Lote Super Mario Galaxy 1 e 2 Nintendo Wii completos; cartões VIP por raspar.](https://www.olx.pt/d/anuncio/lote-super-mario-galaxy-1-e-2-nintendo-wii-completos-cartes-vip-por-raspar-IDJKmYk.html) | Bundles, High Priority | 2026-12-03T17:25:03.341Z | 2026-12-03T23:30:04.125Z | 6.084 | 2 | — | detail-queue-capacity |
 | [Conjunto de 5 jogos SingStar originais para PlayStation 2 (PS2)](https://www.olx.pt/d/anuncio/conjunto-de-5-jogos-singstar-originais-para-playstation-2-ps2-IDJDOct.html) | PS1/PS2, Bundles, High Priority | 2026-12-10T17:25:51.627Z | 2026-12-10T23:30:06.968Z | 6.071 | 2 | Pass | detail-queue-capacity |
 | [Retro gamers NES 620 jogos mini game Anniversary edition c 2 comandos](https://www.olx.pt/d/anuncio/retro-gamers-nes-620-jogos-mini-game-anniversary-edition-c-2-comandos-IDJAt47.html) | Bundles, High Priority | 2026-09-16T05:35:27.409Z | 2026-09-16T11:36:20.148Z | 6.015 | 2 | — | detail-queue-capacity |
@@ -458,9 +458,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1105
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1106
 - **Known timing timelines (historical + rigorous):** 757
 - **Excluded pre-deploy timing timelines:** 64
 - **Unique post-deploy instrumented timelines:** 693
@@ -480,11 +480,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 9
-- **selected_total:** 9
+- **eligible_total:** 11
+- **selected_total:** 11
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 8
-- **fresh_unattempted_selected:** 8
+- **fresh_unattempted_total:** 9
+- **fresh_unattempted_selected:** 9
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -498,20 +498,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 2
+- **bundle_deferred:** 6
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
 - **eligible_retry_state_partial_bundle:** 1
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 1
-- **retry_selected_share:** 0.1111
+- **retry_selected_total:** 2
+- **retry_selected_share:** 0.1818
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 9 | 0 | 0 | 0.04 | 0.04 |
-| queue_to_first_valuation_attempt | 9 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 10 | 0 | 0 | 0 | 0.01 |
+| queue_to_first_valuation_attempt | 11 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 86 | 4.13 | 12.17 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 15 | 6.19 | 24.2 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 693 | 6.12 | 23.8 | 75.04 | 1752.08 |

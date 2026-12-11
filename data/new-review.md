@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T21:22:39.075Z
+Generated: 2026-12-11T22:23:03.957Z
 Detail provider: direct-browser
-New candidates received: 87
+New candidates received: 120
 Carried from previous queue: 299
-Review queue considered: 386
-Uncached candidates before retention: 386
+Review queue considered: 419
+Uncached candidates before retention: 416
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 86 (0 stale + 86 over capacity)
+Evicted by queue retention: 116 (0 stale + 116 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda Link nes | 70.00 EUR | — | NES confirmed | Zelda Link nes - Vends une cartouche zelda 2 link pour nintendo Nes, Avec protection cristal. Fonctionnel . Sans le support bleu ‼️ | — | [Open on Vinted](https://www.vinted.pt/items/11147022715-zelda-link-nes) |
+| Zelda NES | Zelda 2 Nes | 70.00 EUR | — | NES confirmed | Zelda 2 Nes - Jeu 100% original je viens de le nettoyer au nettoyant contact pour ne pas encrasser votre console ! Il fonctionne parfaitement et dans un état plutôt rare car la face et côtés sont qua… | — | [Open on Vinted](https://www.vinted.pt/items/11121132750-zelda-2-nes) |
 
 ## Deferred
 
@@ -34,8 +34,8 @@ Terminal detail failures evicted: 0
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Zelda GameCube Jap — remains in bounded persistent queue; detail budget exhausted for this run
 - the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e Mario 1 per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo ) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,6 +322,12 @@ Terminal detail failures evicted: 0
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack complet Manette Gamecube Super Smash Bros édition — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Repro Game Boy Color - Zelda : Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot game cube + accessoires officiels — remains in bounded persistent queue; detail budget exhausted for this run
+- Link's Crossbow Training (Zelda) - Nintendo Wii - Pal fr - Complet avec code VIP non gratté — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot manette Wii wiimote + nunchuk + protection — Obvious non-game/accessory/packaging listing
+- Wiimote Blanche pour Nintendo Wii — Obvious non-game/accessory/packaging listing
+- Accesorios deportes wii — Obvious non-game/accessory/packaging listing
