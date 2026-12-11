@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-11T09:48:54.223Z",
-    "catalogGeneratedAt": "2026-12-11T09:48:52.587Z",
+    "generatedAt": "2026-12-11T13:48:52.788Z",
+    "catalogGeneratedAt": "2026-12-11T13:48:51.425Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5256,
     "trackedProductCount": 16537,
-    "eventCount": 2,
+    "eventCount": 14,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 2,
+      "RESTOCK": 7,
+      "OUT_OF_STOCK": 7,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,24 +23,144 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|045496740504",
-      "at": "2026-12-11T09:48:54.223Z",
+      "type": "RESTOCK",
+      "key": "DS|045496737351",
+      "at": "2026-12-11T13:48:52.788Z",
       "freshnessState": "live-confirmed",
       "platform": "DS",
-      "boxId": "045496740504",
-      "boxName": "Legend of Zelda: Spirit Tracks",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496740504"
+      "boxId": "045496737351",
+      "boxName": "Pokemon Ranger",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496737351"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|4012927083253",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "4012927083253",
+      "boxName": "Winx Club - Your Magic Universe",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927083253"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|5060034555070",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5060034555070",
+      "boxName": "Uno / Skip-Bo / Uno Free Fall",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060034555070"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|5060102951216",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5060102951216",
+      "boxName": "Dungeon Maker",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060102951216"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "DS|4012927082775",
-      "at": "2026-12-11T09:48:54.223Z",
+      "key": "Game Boy|SGBOS451C",
+      "at": "2026-12-11T13:48:52.788Z",
       "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "4012927082775",
-      "boxName": "Lost in Blue 3",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927082775"
+      "platform": "Game Boy",
+      "boxId": "SGBOS451C",
+      "boxName": "Worms, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS451C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|3307210165626",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "3307210165626",
+      "boxName": "Rainbow Six 3",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210165626"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|4005209067188",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "4005209067188",
+      "boxName": "Bratz: Rock Angelz",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209067188"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5060070410081",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5060070410081",
+      "boxName": "World Championship 2004 Pool",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060070410081"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3701529509926",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3701529509926",
+      "boxName": "Survivor: Castaway Island",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3701529509926"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|4260650741937",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4260650741937",
+      "boxName": "Wonder Boy: Asha In Monster World",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4260650741937"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5056635601629",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5056635601629",
+      "boxName": "My Friend Pedro",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5056635601629"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5056635614223",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5056635614223",
+      "boxName": "Nikoderiko: The Magical World",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5056635614223"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|8437024411215",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "8437024411215",
+      "boxName": "Many Pieces of Mr. Coo, The",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8437024411215"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|4012927091920",
+      "at": "2026-12-11T13:48:52.788Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "4012927091920",
+      "boxName": "Sports Island 2",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927091920"
     }
   ]
 }
