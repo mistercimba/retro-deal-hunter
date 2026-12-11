@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T08:47:55.264Z",
+  "generatedAt": "2026-12-11T09:48:52.587Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -51626,15 +51626,10 @@
       "sellPrice": 75,
       "cashPrice": 33,
       "exchangePrice": 43,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Forum Montijo"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496740504"
     },
     {
@@ -53938,11 +53933,10 @@
       "sellPrice": 12,
       "cashPrice": 4,
       "exchangePrice": 5,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Almada Forum"
@@ -738492,7 +738486,7 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-11T05:48:51.460Z",
+    "previousGeneratedAt": "2026-12-11T08:47:55.264Z",
     "addedOnlineCount": 0,
     "removedOnlineCount": 2,
     "sellPriceChangedCount": 0,
@@ -738502,15 +738496,15 @@
     "changedProductCount": 2,
     "addedOnlineKeys": [],
     "removedOnlineKeys": [
-      "DS|5030944067093",
-      "SNES|045496830021C"
+      "DS|045496740504",
+      "DS|4012927082775"
     ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "DS|5030944067093",
-      "SNES|045496830021C"
+      "DS|045496740504",
+      "DS|4012927082775"
     ]
   }
 }
