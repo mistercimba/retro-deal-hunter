@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-10T21:49:08.750Z
+Generated: 2026-12-11T01:48:28.342Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-10T21:49:07.427Z
+Catalog: 2026-12-11T01:48:26.724Z
 Bootstrap: no
-Current online: 5262
+Current online: 5260
 Tracked products: 16537
-Events: 16
+Events: 4
 Deal alerts: 0
 
 ## Event counts
@@ -15,8 +15,8 @@ Deal alerts: 0
 | Type | Count |
 |---|---:|
 | NEW_ONLINE | 0 |
-| RESTOCK | 14 |
-| OUT_OF_STOCK | 2 |
+| RESTOCK | 1 |
+| OUT_OF_STOCK | 3 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
 | VOUCHER_PRICE_INCREASE | 0 |
@@ -25,20 +25,8 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| RESTOCK | LEGO Marvel Super Heroes: Universe in Peril | 3DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5051892132992) |
-| RESTOCK | Surf's Up | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=008888163558) |
-| RESTOCK | Sudoku Master | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496463328) |
-| RESTOCK | Settlers | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307210233363) |
-| RESTOCK | Lost in Blue 3 | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4012927082775) |
-| RESTOCK | Diddy Kong Racing | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=45496738532) |
-| RESTOCK | Blue Dragon Plus | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060050947699) |
-| RESTOCK | Final Fantasy I & II (1&2), + Manual, Caixa | GBA | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SNINGBAG035AB) |
-| RESTOCK | Legend Of Zelda, The: Oracle Of Seasons, Sem Caixa | GBC | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG202C) |
-| RESTOCK | Whirl Tour | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3348542171367) |
-| RESTOCK | Noble Racing | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5036675007032) |
-| OUT_OF_STOCK | Tchia: Oleti Edition | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5016488140676) |
-| RESTOCK | Dogz | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307210260697) |
-| RESTOCK | Horsez - Ranch Rescue | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307210321763) |
-| RESTOCK | Glacier 3 | Wii | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5055377601287) |
-| OUT_OF_STOCK | Cooking Mama World: Babysitting S/Boneco | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=8023171024394S) |
+| OUT_OF_STOCK | Disney Princess Enchanting Storybooks | DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4005209149648) |
+| OUT_OF_STOCK | Diva Girls - Diva Dancers | DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=8023171015941) |
+| RESTOCK | EA Sports FC 27 | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030944125519) |
+| OUT_OF_STOCK | We Dance (With Mat) | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=7340044301101M) |
 
