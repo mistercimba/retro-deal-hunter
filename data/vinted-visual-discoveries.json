@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T13:24:45.581Z",
-    "sourceReviewGeneratedAt": "2026-12-11T13:22:47.605Z",
-    "sourceCandidatesGeneratedAt": "2026-12-11T13:21:27.592Z",
+    "generatedAt": "2026-12-11T14:24:37.879Z",
+    "sourceReviewGeneratedAt": "2026-12-11T14:23:16.081Z",
+    "sourceCandidatesGeneratedAt": "2026-12-11T14:21:40.299Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 84,
-    "visualInputCount": 85,
+    "freshCandidateInputCount": 89,
+    "visualInputCount": 90,
     "enabled": true,
-    "eligibleCount": 85,
+    "eligibleCount": 90,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 3,
-      "gamecube": 2,
-      "ps1-ps2": 64,
-      "bundle": 5,
-      "other": 10
+      "zelda-other": 2,
+      "gamecube": 0,
+      "ps1-ps2": 73,
+      "bundle": 8,
+      "other": 6
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 1,
+      "zelda-other": 2,
+      "gamecube": 0,
       "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 1,
-      "ps1-ps2": 62,
-      "bundle": 4,
-      "other": 10
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 71,
+      "bundle": 7,
+      "other": 6
     },
-    "completedCount": 2,
+    "completedCount": 4,
     "failedCount": 0,
-    "deferredCount": 4,
+    "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 79,
+    "deferredByBudget": 84,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 2,
-      "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,25 +73,134 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 4
+      "listingTimeouts": 1
     },
-    "itemCount": 1,
-    "promotedVisualOnlyReviewCount": 1
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11173836688",
-      "title": "Les Sims + Les Urbz : Les Sims in the City – Lot 2 jeux PS2 – PAL FR – Complets avec notices",
-      "price": "25.00",
+      "listingId": "11165669277",
+      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
+      "price": "34.99",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11165669277-the-legend-of-zelda-collection-gba-7-jeux-en-1",
+      "components": [],
+      "risks": [
+        {
+          "type": "fake-risk",
+          "label": "Custom fake compilation cartridge and case",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "d14ff2df9b3189a32d8dc63722d3deef1bc2b211a6c19d22367a8d77521f2576"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11174710060",
+      "title": "Lote FIFA Football 2003 y FIFA 2004 PS2 - PAL España Completos",
+      "price": "10.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11173836688-les-sims-les-urbz-les-sims-in-the-city-lot-2-jeux-ps2-pal-fr-complets-avec-notices",
+      "url": "https://www.vinted.pt/items/11174710060-lote-fifa-football-2003-y-fifa-2004-ps2-pal-espana-completos",
       "components": [
         {
-          "label": "Les Sims",
+          "label": "FIFA Football 2003",
           "type": "game",
           "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "FIFA Football 2003",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 10,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 10,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "a77eb8b2dd71fdc319f6c608aea0fd6b9f7eb480408202edea056cddbc6f9046"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11174399889",
+      "title": "🎮 Lotto 6 Giochi Nintendo Wii – Zelda, Mario Kart e altri",
+      "price": "18.00",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11174399889-lotto-6-giochi-nintendo-wii-zelda-mario-kart-e-altri",
+      "components": [
+        {
+          "label": "FIFA 10",
+          "type": "game",
+          "platform": "Wii",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -101,9 +210,57 @@
           ]
         },
         {
-          "label": "Les Urbz: Les Sims in the City",
+          "label": "The Legend of Zelda: Skyward Sword",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Kart Wii",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mario Power Tennis",
+          "type": "game",
+          "platform": "Wii",
+          "edition": "New Play Control!",
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Play",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Sports",
+          "type": "game",
+          "platform": "Wii",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -119,8 +276,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Les Sims",
-            "platform": "PS2",
+            "title": "FIFA 10",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -133,8 +290,65 @@
             ]
           },
           {
-            "title": "Les Urbz: Les Sims in the City",
-            "platform": "PS2",
+            "title": "The Legend of Zelda: Skyward Sword",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Kart Wii",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mario Power Tennis",
+            "platform": "Wii",
+            "edition": "New Play Control!",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Play",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Sports",
+            "platform": "Wii",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -147,20 +361,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 18,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 12.5,
+          "bundleUnitPrice": 3,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.08
+          "identifiedValueDensity": 0.3333
         },
         "evidence": {
           "positive": {
@@ -169,15 +383,203 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
+            "listingWideAskingPrice": 18,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "31fd3e5c146dd415fbde3c659d4bee61c915f7e40adff4fb7cab7f8cd7511822"
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "e8f2467c5324a542f6cded4777d9e691136251713a2157f369f7932275e16384"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11126683458",
+      "title": "Pack wii",
+      "price": "40.00",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11126683458-pack-wii",
+      "components": [
+        {
+          "label": "Nintendo Wii Balance Board",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Remote and Nunchuk",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Wheel and Sports Attachments",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Console",
+          "type": "console",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Wii Fit",
+          "type": "game",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Wii Balance Board",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Remote and Nunchuk",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Wheel and Sports Attachments",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Console",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Wii Fit",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 40,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 8,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.125
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 40,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "0ba18d602ce4eb6fdc3f6a010eece5a21960f3ea18a0cd897afb257377d0444e"
     }
   ]
 }
