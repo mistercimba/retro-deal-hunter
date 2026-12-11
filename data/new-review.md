@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T15:23:06.503Z
+Generated: 2026-12-11T16:22:51.133Z
 Detail provider: direct-browser
-New candidates received: 155
+New candidates received: 128
 Carried from previous queue: 299
-Review queue considered: 454
-Uncached candidates before retention: 453
+Review queue considered: 427
+Uncached candidates before retention: 424
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 153 (0 stale + 153 over capacity)
+Evicted by queue retention: 124 (0 stale + 124 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,17 +22,18 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of zelda (Nes Classics) | 30.00 EUR | — | NES confirmed | The Legend of zelda (Nes Classics) - Gameboy game; gameboy advance | — | [Open on Vinted](https://www.vinted.pt/items/11166926914-the-legend-of-zelda-nes-classics) |
+| Zelda NES | Zelda nes | 68.00 EUR | — | NES confirmed | Zelda nes - Bon état des marque d'usures "voir photos" 100% officiel Nintendo ! "Voir cette superbe carte électronique" 😉 Vous achetez ce que vous voyez. Fonctionne parfaitement je l'ai même nettoyé… | — | [Open on Vinted](https://www.vinted.pt/items/11120979978-zelda-nes) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Zelda GameCube Jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e Mario 1 per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the avventure of Link gioco nintedo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -316,16 +317,17 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 2 DK Bongos Nintendo GameCube (1 avec boîte + 1 sans boîte) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 8 jeux Nintendo GameCube sans notice (2 jeux en PAL non FR) — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 DK Bongos Nintendo GameCube (1 avec boîte + 1 sans boîte) — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube – Smash Bros Melee, SoulCalibur II, DBZ Budokai 2, Sega Soccer Slam, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda A Link to the Past Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot 3 manettes Wii MotionPlus + 3 Nunchuk + 3 volants — Obvious non-game/accessory/packaging listing
+- Lot de 2 Wiimotes Motion Plus Inside + 2 Nunchuks blancs Nintendo Wii / Wii U — Obvious non-game/accessory/packaging listing
+- Lot de 3 Wiimotes Motion Plus Inside + 3 Nunchuks blancs Nintendo Wii / Wii U — Obvious non-game/accessory/packaging listing
+- Wiimote nintendo wii — Obvious non-game/accessory/packaging listing
