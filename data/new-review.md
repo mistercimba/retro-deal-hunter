@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T20:23:14.045Z
+Generated: 2026-12-11T21:22:39.075Z
 Detail provider: direct-browser
-New candidates received: 133
+New candidates received: 87
 Carried from previous queue: 299
-Review queue considered: 432
-Uncached candidates before retention: 431
+Review queue considered: 386
+Uncached candidates before retention: 386
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 131 (0 stale + 131 over capacity)
+Evicted by queue retention: 86 (0 stale + 86 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA SP | Nintendo Game Boy Advance SP  Doré Console Portable Édition Zelda | 145.00 EUR | — | GBA SP explicit/inferred in search listing | Nintendo Game Boy Advance SP Doré Console Portable Édition Zelda - Vendu avec son chargeur Présence de rayure voir les photos | — | [Open on Vinted](https://www.vinted.pt/items/4164907390-nintendo-game-boy-advance-sp-dore-console-portable-edition-zelda) |
+| Zelda NES | Zelda Link nes | 70.00 EUR | — | NES confirmed | Zelda Link nes - Vends une cartouche zelda 2 link pour nintendo Nes, Avec protection cristal. Fonctionnel . Sans le support bleu ‼️ | — | [Open on Vinted](https://www.vinted.pt/items/11147022715-zelda-link-nes) |
 
 ## Deferred
 
@@ -35,7 +35,6 @@ Terminal detail failures evicted: 0
 - Lot 2 jeux Zelda GameCube Jap — remains in bounded persistent queue; detail budget exhausted for this run
 - the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e Mario 1 per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -307,10 +306,10 @@ Terminal detail failures evicted: 0
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,4 @@ Terminal detail failures evicted: 0
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Repro Game Boy Color - Zelda : Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Manette ps2 max pack — Obvious non-game/accessory/packaging listing
+- Lot game cube + accessoires officiels — remains in bounded persistent queue; detail budget exhausted for this run
