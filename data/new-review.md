@@ -1,32 +1,35 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T10:23:07.557Z
+Generated: 2026-12-11T11:22:56.936Z
 Detail provider: direct-browser
-New candidates received: 115
+New candidates received: 171
 Carried from previous queue: 299
-Review queue considered: 414
-Uncached candidates before retention: 411
+Review queue considered: 470
+Uncached candidates before retention: 469
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 111 (0 stale + 111 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 169 (0 stale + 169 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées ici. Une cartouche assez rare. Cette compilation Zelda est la plus complète jamais proposée sur GBA — des classiques NES aux ex… | — | [Open on Vinted](https://www.vinted.pt/items/11163350839-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Zelda GameCube Jap — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of zelda (Nes Classics) — remains in bounded persistent queue; detail budget exhausted for this run
 - Légend of zelda nes fonctionnelle — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -280,6 +283,7 @@ No queued candidates have item details available yet.
 - Lot de 2 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 jaquette Nintendo Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube viewtiful Joe 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -287,10 +291,10 @@ No queued candidates have item details available yet.
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 14 jeux vidéo : 13 jeux Xbox 360 + 1 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 14 jeux vidéo : 13 jeux Xbox 360 + 1 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection sur Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,15 +325,7 @@ No queued candidates have item details available yet.
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda A Link to the Past Four Swords GBA — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeux Nintendo Gamecube au détail ou en lot — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu gamecube Zelda the wind waker (09968) — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Zelda 2 Link Nintendo Nes — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- lot 2 manettes ps one ps1 , playstation 1 fonctionne parfaitement offres ridicules ignorées — Obvious non-game/accessory/packaging listing
-- lot 2 manettes ps one ps1 , playstation 1 fonctionne parfaitement offres ridicules ignorées — Obvious non-game/accessory/packaging listing
-- Support d'exposition pour Nintendo Gamecube — Obvious non-game/accessory/packaging listing
+- Custodia porta giochi colore Red Nintendo Switch/Nintendo Switch 2 16 Slot — Obvious non-game/accessory/packaging listing

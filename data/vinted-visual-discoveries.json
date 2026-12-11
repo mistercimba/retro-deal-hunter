@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T10:24:01.295Z",
-    "sourceReviewGeneratedAt": "2026-12-11T10:23:07.557Z",
-    "sourceCandidatesGeneratedAt": "2026-12-11T10:21:41.397Z",
+    "generatedAt": "2026-12-11T11:23:54.113Z",
+    "sourceReviewGeneratedAt": "2026-12-11T11:22:56.936Z",
+    "sourceCandidatesGeneratedAt": "2026-12-11T11:21:25.743Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 53,
-    "visualInputCount": 53,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 102,
+    "visualInputCount": 103,
     "enabled": true,
-    "eligibleCount": 53,
+    "eligibleCount": 103,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 7,
-      "ps1-ps2": 36,
-      "bundle": 7,
-      "other": 2
+      "zelda-other": 4,
+      "gamecube": 21,
+      "ps1-ps2": 76,
+      "bundle": 1,
+      "other": 1
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
+      "zelda-other": 3,
       "gamecube": 1,
-      "ps1-ps2": 3,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 6,
-      "ps1-ps2": 33,
-      "bundle": 6,
-      "other": 2
+      "zelda-other": 1,
+      "gamecube": 20,
+      "ps1-ps2": 75,
+      "bundle": 0,
+      "other": 1
     },
-    "completedCount": 4,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 47,
+    "deferredByBudget": 97,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 3,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 4,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,23 +75,79 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 2,
-    "promotedVisualOnlyReviewCount": 2
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11172091771",
-      "title": "Jeu gamecube Zelda the wind waker (09968)",
-      "price": "89.99",
+      "listingId": "11163350839",
+      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
+      "price": "34.99",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11172091771-jeu-gamecube-zelda-the-wind-waker-09968",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11163350839-the-legend-of-zelda-collection-gba-7-jeux-en-1",
+      "components": [],
+      "risks": [
+        {
+          "type": "fake-risk",
+          "label": "Custom homebrew/bootleg multi-game cartridge and case",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "e9f56dff0c84493d80c098f61a9938025cf065869391fe4799325be74c106ab1"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11172361730",
+      "title": "Lot 3 Jeux PS1 🇫🇷 EA Sports FIFA, F1, Knockout Kings 2000 Version PAL Complets & Testés",
+      "price": "12.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11172361730-lot-3-jeux-ps1-ea-sports-fifa-f1-knockout-kings-2000-version-pal-complets-testes",
       "components": [
         {
-          "label": "The Legend of Zelda: The Wind Waker",
+          "label": "F1 2000",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 2000",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Knockout Kings 2000",
+          "type": "game",
+          "platform": "PS1",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
@@ -103,9 +159,137 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
+          {
+            "title": "F1 2000",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA 2000",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Knockout Kings 2000",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 12,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.25
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 12,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "40cd6739d18a1381d2f2940e2c74aa5117288779b2203005898189cec4fb4fc8"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11172338198",
+      "title": "Lot 2 jeux Zelda GameCube Jap",
+      "price": "70.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11172338198-lot-2-jeux-zelda-gamecube-jap",
+      "components": [
+        {
+          "label": "The Legend of Zelda: Four Swords Adventures",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Legend of Zelda: The Wind Waker",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda: Four Swords Adventures",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
           {
             "title": "The Legend of Zelda: The Wind Waker",
             "platform": "GameCube",
@@ -114,31 +298,27 @@
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 89.99,
+        "effectiveListingPrice": 70,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 89.99,
+          "bundleUnitPrice": 35,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0111
+          "identifiedValueDensity": 0.0286
         },
         "evidence": {
           "positive": {
@@ -147,32 +327,108 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 89.99,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "fb783058c614fe52a797e2cae0000d274e47bedf6356b05920af80b221ee3e29"
+      "visualInputFingerprint": "3cb7e8b719094d3e798a94950b6928e3b7de2d5b9a9d37b80a130a30ce0d798f"
     },
     {
       "source": "vinted",
-      "listingId": "11172224963",
-      "title": "Nintendo GameCube Metroid Prime - PAL - Retro Studios - Très bon état",
-      "price": "57.00",
+      "listingId": "11172576332",
+      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
+      "price": "34.99",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11172576332-the-legend-of-zelda-collection-gba-7-jeux-en-1",
+      "components": [],
+      "risks": [
+        {
+          "type": "fake-risk",
+          "label": "Unofficial multi-game cartridge and custom case",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "641f2c2021a3a6cf68d08c26eaa95509dcfd767fb951cdb22b7bf28201dca50b"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11172719457",
+      "title": "Lot de 2 jaquette Nintendo Game cube",
+      "price": "5.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11172224963-nintendo-gamecube-metroid-prime-pal-retro-studios-tres-bon-etat",
-      "components": [
+      "url": "https://www.vinted.pt/items/11172719457-lot-de-2-jaquette-nintendo-game-cube",
+      "components": [],
+      "risks": [
         {
-          "label": "Metroid Prime",
-          "type": "game",
+          "type": "packaging-only",
+          "label": "Lot de 2 jaquettes Nintendo GameCube",
           "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "e3a890b039b1075cbc27b6bb178de66be562593355bbec845983a610e7bb7ad6"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11172435029",
+      "title": "Pochettes Rangement Accessoires Console de Jeu Nintendo DS DSLite DSi",
+      "price": "16.00",
+      "currency": "EUR",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11172435029-pochettes-rangement-accessoires-console-de-jeu-nintendo-ds-dslite-dsi",
+      "components": [
+        {
+          "label": "Bigben Interactive Flip and Store Nintendo DS Case",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo DS Game Traveller Case",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -181,42 +437,52 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Metroid Prime",
-            "platform": "GameCube",
+            "title": "Bigben Interactive Flip and Store Nintendo DS Case",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo DS Game Traveller Case",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 57,
+        "effectiveListingPrice": 16,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 57,
+          "bundleUnitPrice": 8,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0175
+          "identifiedValueDensity": 0.125
         },
         "evidence": {
           "positive": {
@@ -225,15 +491,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 57,
+            "listingWideAskingPrice": 16,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "147d87cc6c5fad56bdbbf107dbca5e1c0b8edb503d1f85997f2f2ed8cad25356"
+      "visualPlatformCorrection": {
+        "platform": "DS",
+        "category": "ds",
+        "label": "DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "2aee30551d8962e6c487ad60e92238fbde70483483e6ef4a1a2bb05dbf3cb2aa"
     }
   ]
 }
