@@ -281,7 +281,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:13.299Z",
+      "fetchedAt": "2026-12-12T02:30:18.595Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Mario Kart Double Dash/Zelda Collector's Edition - Nintendo GameCube",
@@ -3398,7 +3398,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:34:11.091Z",
+      "fetchedAt": "2026-12-12T02:30:01.458Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de jogos PC originais",
@@ -6815,7 +6815,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:48.778Z",
+      "fetchedAt": "2026-12-12T02:31:06.135Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Antigos para Spectrum Lote 7",
@@ -6841,128 +6841,7 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Saint & Greavsie",
-            "platform": "ZX Spectrum",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Light Corridor",
-            "platform": "ZX Spectrum",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Curro Jimenez",
-            "platform": "ZX Spectrum",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Hero Quest",
-            "platform": "ZX Spectrum",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Little Puff",
-            "platform": "ZX Spectrum",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Traz",
-            "platform": "ZX Spectrum",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "F-16 Combat Pilot",
-            "platform": "ZX Spectrum",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Skate Wars",
-            "platform": "ZX Spectrum",
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
+        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -6987,15 +6866,11 @@
             "type": "price-per-item",
             "severity": "high",
             "message": "Description states 7 EUR per item; advertised price is not a whole-lot price."
-          },
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
           }
         ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
       }
     },
     "IDJ77pc": {
@@ -13246,7 +13121,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:46.043Z",
+      "fetchedAt": "2026-12-12T02:31:03.158Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 Jogos Nintendo Ds",
@@ -14204,7 +14079,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:39.964Z",
+      "fetchedAt": "2026-12-12T02:30:55.017Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 Jogos Gameboy Advance - Nintendo",
@@ -14674,7 +14549,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:34.984Z",
+      "fetchedAt": "2026-12-12T02:30:49.699Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 7 Jogos Nintendo Wii (Need For Speed, Just Dance, Wii Sports Resort)",
@@ -15857,7 +15732,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:32.584Z",
+      "fetchedAt": "2026-12-12T02:30:45.133Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos Nintendo Wii Originais (Mario Kart / Mario Galaxy 2 / Mario Party 8)",
@@ -16938,7 +16813,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:33.913Z",
+      "fetchedAt": "2026-12-12T02:30:48.147Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Antigo Lote de jogos Nintendo Gameboy Color - unidade 12 EUR",
@@ -19968,7 +19843,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:23.289Z",
+      "fetchedAt": "2026-12-12T02:30:32.223Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote jogos Gameboy Color",
@@ -20012,7 +19887,7 @@
             "platform": "GBC",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.9,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": true,
@@ -20055,7 +19930,7 @@
             "type": "game",
             "label": "Pac-Man Special Colour Edition",
             "platform": "GBC",
-            "edition": null,
+            "edition": "Special Colour Edition",
             "region": "PAL",
             "confidence": 0.95,
             "sourceImageIndex": 0,
@@ -20068,7 +19943,7 @@
           },
           {
             "type": "game",
-            "label": "Looney Tunes: Sylvester and Tweety",
+            "label": "Sylvester and Tweety",
             "platform": "GBC",
             "edition": null,
             "region": "PAL",
@@ -20076,6 +19951,21 @@
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Game Boy cartridges lot overview",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 6,
+            "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
@@ -20224,7 +20114,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:28.447Z",
+      "fetchedAt": "2026-12-12T02:30:41.283Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Disney Mulan + F1 Game Boy Color – Lote Jogos Originais",
@@ -20357,7 +20247,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:30.191Z",
+      "fetchedAt": "2026-12-12T02:30:41.651Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos Nintendo Wii / Wii U – Pokémon, Ben 10 (c/ Volante), Skylanders e Angry Birds",
@@ -20886,7 +20776,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:31.490Z",
+      "fetchedAt": "2026-12-12T02:30:44.024Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos Nintendo Switch e 3DS (Novos e Selados c/ selo IGAC)",
@@ -21071,7 +20961,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-28T11:32:32.858Z",
+      "fetchedAt": "2026-12-12T02:30:47.128Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Mega Lote de Jogos PS2/PS3/PS4/NINTENDO SWITCH",
@@ -21851,7 +21741,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:38.910Z",
+      "fetchedAt": "2026-12-12T02:30:53.602Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo DS/3DS - 2 jogos",
@@ -22160,7 +22050,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:45.152Z",
+      "fetchedAt": "2026-12-12T02:31:01.979Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "3 Jogos Nintendo DS - tudo por 9€",
@@ -22491,7 +22381,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:47.614Z",
+      "fetchedAt": "2026-12-12T02:31:04.322Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de jogos 3ds e ds",
@@ -22522,7 +22412,7 @@
             "label": "Sushi Striker: The Way of Sushido",
             "platform": "3DS",
             "edition": null,
-            "region": "PAL",
+            "region": null,
             "confidence": 0.99,
             "sourceImageIndex": 1,
             "count": 0,
@@ -22537,7 +22427,7 @@
             "label": "Lego Star Wars: The Force Awakens",
             "platform": "3DS",
             "edition": null,
-            "region": "PAL",
+            "region": null,
             "confidence": 0.99,
             "sourceImageIndex": 1,
             "count": 0,
@@ -22552,7 +22442,7 @@
             "label": "Heroes of Ruin",
             "platform": "3DS",
             "edition": null,
-            "region": "PAL",
+            "region": null,
             "confidence": 0.99,
             "sourceImageIndex": 1,
             "count": 0,
@@ -22567,7 +22457,7 @@
             "label": "Sonic Rush Adventure",
             "platform": "DS",
             "edition": null,
-            "region": "PAL",
+            "region": null,
             "confidence": 0.99,
             "sourceImageIndex": 1,
             "count": 0,
@@ -22582,7 +22472,7 @@
             "label": "Lego Marvel Super Heroes: Universe in Peril",
             "platform": "3DS",
             "edition": null,
-            "region": "PAL",
+            "region": null,
             "confidence": 0.99,
             "sourceImageIndex": 1,
             "count": 0,
@@ -22590,7 +22480,7 @@
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": false
+            "packagingOnly": true
           }
         ],
         "visualTitle": null,
@@ -22617,6 +22507,11 @@
             "type": "excluded-item-visible",
             "severity": "high",
             "message": "An item visible in photos may be explicitly excluded by the listing text."
+          },
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
           }
         ],
         "confidence": "medium",
@@ -22643,7 +22538,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:51.516Z",
+      "fetchedAt": "2026-12-12T02:31:09.151Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 jogos para GameBoy Adanvce",
@@ -25499,7 +25394,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-25T17:32:00.664Z",
+      "fetchedAt": "2026-12-12T02:30:11.063Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola de jogos retro de tv 2 comandos sem fio hdmi",
@@ -28305,7 +28200,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:39.822Z",
+      "fetchedAt": "2026-12-12T02:30:12.817Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo DS lite + 500 Jogos",
@@ -42580,7 +42475,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:36.268Z",
+      "fetchedAt": "2026-12-12T02:30:50.982Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos Nintendo Wii",
@@ -47605,7 +47500,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:18.226Z",
+      "fetchedAt": "2026-12-12T02:30:08.160Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda: Echoes of Wisdom (SELADO)",
@@ -48843,7 +48738,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T14:32:29.171Z",
+      "fetchedAt": "2026-12-12T02:31:33.795Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Manual jogo Nintendo 64 Zelda Ocarina of Time",
@@ -51830,7 +51725,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:16.137Z",
+      "fetchedAt": "2026-12-12T02:30:22.423Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos PS2 - Pack Jogos PS2 - Manuais PS2 - Venda avulso",
@@ -54425,7 +54320,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:10.215Z",
+      "fetchedAt": "2026-12-12T02:30:13.417Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Gamecube + 10 jogos",
@@ -55052,7 +54947,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:50.953Z",
+      "fetchedAt": "2026-12-12T02:31:13.235Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de 5 pósteres Nintendo Game Boy, Mario Kart, Splatoon e Kirby",
@@ -55279,7 +55174,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:20.773Z",
+      "fetchedAt": "2026-12-12T02:30:28.586Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 2 jogos para PS2",
@@ -55310,7 +55205,7 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "GUN",
+            "label": "Gun",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
@@ -55340,7 +55235,7 @@
           },
           {
             "type": "item-count",
-            "label": "Lote de 2 jogos para PS2",
+            "label": "2 jogos para PS2",
             "platform": "PS2",
             "edition": null,
             "region": null,
@@ -55402,7 +55297,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:24.562Z",
+      "fetchedAt": "2026-12-12T02:30:34.849Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos PS3 e PS2 (Black Ops 2, Assassin's Creed 2, Street Fighter)",
@@ -55429,12 +55324,12 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Marvel: Ultimate Alliance",
+            "label": "Street Fighter EX3",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
             "confidence": 0.95,
-            "sourceImageIndex": 2,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -55448,8 +55343,8 @@
             "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -55463,22 +55358,7 @@
             "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Street Fighter EX3",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.98,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -56400,7 +56280,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:32:28.709Z",
+      "fetchedAt": "2026-12-12T02:29:26.927Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Gamecube Raros CIB - Final Fantasy, Metroid Prime, Pikmin",
@@ -57227,7 +57107,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:44.604Z",
+      "fetchedAt": "2026-12-12T02:30:25.153Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 jogos para Master System",
@@ -57334,7 +57214,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:12.210Z",
+      "fetchedAt": "2026-12-12T02:30:16.965Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola retro tipo game boy com 500 jogos",
@@ -57565,7 +57445,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T11:32:22.851Z",
+      "fetchedAt": "2026-12-12T02:29:24.211Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Bolsa zelda pouch majora's mask amiibo pikachu",
@@ -57717,74 +57597,6 @@
         "visualEvidenceStatus": "completed"
       }
     },
-    "IDJA1BP": {
-      "detailSchemaVersion": 5,
-      "id": "IDJA1BP",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-echoes-of-wisdom-nintendo-switch-IDJA1BP.html",
-      "title": "The Legend of Zelda Echoes of Wisdom - Nintendo Switch",
-      "description": "Jogo como NOVO, comprado na Worten (45€) Vendo por 35€ com oferta de portes",
-      "price": 35,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/u1ln51fwxm1a3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/u1ln51fwxm1a3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/fpiydjzolw312-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/t3l1thq0q8sq-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/u1ln51fwxm1a3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-11T23:32:52.839Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda Echoes of Wisdom - Nintendo Switch",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 35,
-        "currency": "EUR",
-        "description": "Jogo como NOVO, comprado na Worten (45€) Vendo por 35€ com oferta de portes",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/u1ln51fwxm1a3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/fpiydjzolw312-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/t3l1thq0q8sq-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/u1ln51fwxm1a3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda Echoes of Wisdom - Nintendo Switch",
-          "advertisedPlatform": "Switch",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
-      }
-    },
     "IDJuUwH": {
       "detailSchemaVersion": 5,
       "id": "IDJuUwH",
@@ -57874,7 +57686,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-26T11:33:08.223Z",
+      "fetchedAt": "2026-12-12T02:31:00.433Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "“Game boy” 400 Jogos",
@@ -59285,7 +59097,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-13T17:31:42.533Z",
+      "fetchedAt": "2026-12-12T02:30:15.164Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Box com cartucho 3 jogos consola Sega Mega Drive, Mega Games I",
@@ -59372,7 +59184,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:53.883Z",
+      "fetchedAt": "2026-12-12T02:31:11.833Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto Cocoto Magic Circus Nintendo Wii",
@@ -78895,7 +78707,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-13T11:33:55.155Z",
+      "fetchedAt": "2026-12-12T02:30:09.827Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola e Jogos Retro - PlayStation 1 | Jogos PS1 e PS2 | Jogos PC",
@@ -88818,7 +88630,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:18.946Z",
+      "fetchedAt": "2026-12-12T02:30:28.040Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de jogos Nintendo DS",
@@ -93533,170 +93345,6 @@
         "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       }
     },
-    "IDJG3NB": {
-      "detailSchemaVersion": 5,
-      "id": "IDJG3NB",
-      "url": "https://www.olx.pt/d/anuncio/zelda-four-swords-adventures-gamecube-caixa-grande-ntsc-u-usa-IDJG3NB.html",
-      "title": "Zelda: Four Swords Adventures GameCube (Caixa Grande NTSC-U USA)",
-      "description": "Vendo The Legend of Zelda: Four Swords Adventures para Nintendo GameCube, com a caixa exterior grande original. - IMPORTANTE (Região): Versão norte-americana (NTSC-U / USA). Requer consola GameCube ou Wii americana (NTSC-U), ou consola europeia com Freeloader / Swiss / Picoboot. - Na CeX Portugal a versão standard sem cabo é vendida a 130€. - Excelente peça para colecionadores de Zelda / GameCube. Entrega em mãos em Lisboa (Arroios / Saldanha) ou envio bem acondicionado por CTT Registado.",
-      "price": 114,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/4ef5hxoqav801-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4ef5hxoqav801-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bicvaz74u1qk1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4ef5hxoqav801-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-11T23:31:08.962Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Zelda: Four Swords Adventures GameCube (Caixa Grande NTSC-U USA)",
-        "advertisedPlatform": "GameCube",
-        "advertisedPrice": 114,
-        "currency": "EUR",
-        "description": "Vendo The Legend of Zelda: Four Swords Adventures para Nintendo GameCube, com a caixa exterior grande original. - IMPORTANTE (Região): Versão norte-americana (NTSC-U / USA). Requer consola GameCube ou Wii americana (NTSC-U), ou consola europeia com Freeloader / Swiss / Picoboot. - Na CeX Portugal a versão standard sem cabo é vendida a 130€. - Excelente peça para colecionadores de Zelda / GameCube. Entrega em mãos em Lisboa (Arroios / Saldanha) ou envio bem acondicionado por CTT Registado.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4ef5hxoqav801-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bicvaz74u1qk1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4ef5hxoqav801-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "cabo e vendida a 130"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Four Swords Adventures",
-            "platform": "GameCube",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Fable II",
-            "platform": "Xbox 360",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mass Effect",
-            "platform": "Xbox 360",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mass Effect 2",
-            "platform": "Xbox 360",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Assassin's Creed Revelations",
-            "platform": "Xbox 360",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "pile of games and accessories",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 1,
-            "count": 42,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda: Four Swords Adventures GameCube (Caixa Grande NTSC-U USA)",
-          "advertisedPlatform": "GameCube",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      }
-    },
     "IDJG4bf": {
       "detailSchemaVersion": 5,
       "id": "IDJG4bf",
@@ -94460,7 +94108,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:21.388Z",
+      "fetchedAt": "2026-12-12T02:30:31.434Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo Switch (Lote/Unitário)",
@@ -96589,7 +96237,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:55.766Z",
+      "fetchedAt": "2026-12-12T02:31:16.169Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 Jogos Game Boy Advance - W.I.T.C.H. + Pro Tennis WTA Tour (Originais)",
@@ -97921,7 +97569,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T05:31:42.305Z",
+      "fetchedAt": "2026-12-12T02:31:31.729Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Dragon Ball Z Super Nintendo SNES FAH FRA Testado e Funcional",
@@ -100188,149 +99836,6 @@
         "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       }
     },
-    "IDJHudv": {
-      "detailSchemaVersion": 5,
-      "id": "IDJHudv",
-      "url": "https://www.olx.pt/d/anuncio/nintendo-dsi-branca-2-jogos-IDJHudv.html",
-      "title": "Nintendo DSi branca + 2 jogos",
-      "description": "Vendo consola portátil Nintendo DSi branca, completa com carregador original, caneta, e dois jogos incluídos. Qualquer dúvida, não hesite em contatar. Veja meus outros anúncios.",
-      "price": 60,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/2suq8viwsk5v3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2suq8viwsk5v3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/6cfx1vxrb3g-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pxyy4xvmpf5p-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2suq8viwsk5v3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-11T23:30:42.661Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Nintendo DSi branca + 2 jogos",
-        "advertisedPlatform": null,
-        "advertisedPrice": 60,
-        "currency": "EUR",
-        "description": "Vendo consola portátil Nintendo DSi branca, completa com carregador original, caneta, e dois jogos incluídos. Qualquer dúvida, não hesite em contatar. Veja meus outros anúncios.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2suq8viwsk5v3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/6cfx1vxrb3g-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pxyy4xvmpf5p-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2suq8viwsk5v3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Nintendo DSi",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo DSi Charger",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo DSi Stylus",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Bakugan Battle Brawlers",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 09",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo DSi branca + 2 jogos",
-          "advertisedPlatform": null,
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      }
-    },
     "IDJHvxl": {
       "detailSchemaVersion": 5,
       "id": "IDJHvxl",
@@ -101960,7 +101465,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:46.483Z",
+      "fetchedAt": "2026-12-12T02:30:34.500Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 3 jogos PS2 – Mace Griffin, Paris-Dakar Rally, Terminator 3: Rise of the Machines",
@@ -102048,78 +101553,6 @@
         ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
-      }
-    },
-    "IDJHKTj": {
-      "detailSchemaVersion": 5,
-      "id": "IDJHKTj",
-      "url": "https://www.olx.pt/d/anuncio/caixa-para-10-jogos-nintendo-switch-IDJHKTj.html",
-      "title": "Caixa para 10 jogos Nintendo Switch",
-      "description": "Caixa cúbica para 10 jogos Nintendo Switch, em amarelo, com símbolos de interrogação brancos em relevo. Modelo “Super Mario Question Block for Nintendo Switch” de SF3DPrints, publicado no MakerWorld, licença Creative Commons CC BY.",
-      "price": 10,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/b1jpp853odiw1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/b1jpp853odiw1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a16oe6ugfwy31-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8r69eezdmc9d1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/go4ch24rri0i1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/lp27fyl971h41-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/b1jpp853odiw1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-11T23:31:53.269Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Caixa para 10 jogos Nintendo Switch",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 10,
-        "currency": "EUR",
-        "description": "Caixa cúbica para 10 jogos Nintendo Switch, em amarelo, com símbolos de interrogação brancos em relevo. Modelo “Super Mario Question Block for Nintendo Switch” de SF3DPrints, publicado no MakerWorld, licença Creative Commons CC BY.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/b1jpp853odiw1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a16oe6ugfwy31-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8r69eezdmc9d1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/go4ch24rri0i1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/lp27fyl971h41-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/b1jpp853odiw1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 10,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Caixa para 10 jogos Nintendo Switch",
-          "advertisedPlatform": "Switch",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
       }
     },
     "IDJysE0": {
@@ -102356,7 +101789,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:43.444Z",
+      "fetchedAt": "2026-12-12T02:29:35.274Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Comandos / Gamepads USB",
@@ -102518,138 +101951,6 @@
         "confidence": "text-only",
         "visualEvidenceStatus": "deferred",
         "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
-      }
-    },
-    "IDIscuL": {
-      "detailSchemaVersion": 5,
-      "id": "IDIscuL",
-      "url": "https://www.olx.pt/d/anuncio/novo-selado-ori-the-collection-2-jogos-em-1-nintendo-switch-IDIscuL.html",
-      "title": "Novo/selado - Ori The Collection -2 Jogos em 1 - Nintendo Switch",
-      "description": "Vendo jogo para Nintendo Switch novo e selado, por estrear: Ori - the Collection' Jogo físico, inclui os dois excelentes jogos Ori (Blind Forest + Will of the Whisps) + banda sonora original + 6 ilustraçoes em art cards Multilingua, adapta-se automaticamente à linguagem do sistema da sua Switch. Entrega em maos na zona do colombo.",
-      "price": 36,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zsbhyjptbgk11-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zsbhyjptbgk11-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4mk5fa6rbcnf2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zsbhyjptbgk11-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-11T23:33:13.557Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Novo/selado - Ori The Collection -2 Jogos em 1 - Nintendo Switch",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 36,
-        "currency": "EUR",
-        "description": "Vendo jogo para Nintendo Switch novo e selado, por estrear: Ori - the Collection' Jogo físico, inclui os dois excelentes jogos Ori (Blind Forest + Will of the Whisps) + banda sonora original + 6 ilustraçoes em art cards Multilingua, adapta-se automaticamente à linguagem do sistema da sua Switch. Entrega em maos na zona do colombo.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zsbhyjptbgk11-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4mk5fa6rbcnf2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zsbhyjptbgk11-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Novo/selado - Ori The Collection -2 Jogos em 1 - Nintendo Switch",
-          "advertisedPlatform": "Switch",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
-      }
-    },
-    "IDJxb9i": {
-      "detailSchemaVersion": 5,
-      "id": "IDJxb9i",
-      "url": "https://www.olx.pt/d/anuncio/19-jogos-psp-e-ps2-IDJxb9i.html",
-      "title": "19 Jogos PSP e PS2",
-      "description": "Conjunto de 19 jogos para PSP e PS2. Diversão garantida para os amantes de videojogos. Aproveite esta oportunidade única para expandir a sua coleção. Os 50€ é por todos.",
-      "price": 50,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/n4n2m4a66fot1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/n4n2m4a66fot1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/6xeh5hnlqfu23-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/n4n2m4a66fot1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-11T23:33:20.945Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "19 Jogos PSP e PS2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 50,
-        "currency": "EUR",
-        "description": "Conjunto de 19 jogos para PSP e PS2. Diversão garantida para os amantes de videojogos. Aproveite esta oportunidade única para expandir a sua coleção. Os 50€ é por todos.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/n4n2m4a66fot1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/6xeh5hnlqfu23-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/n4n2m4a66fot1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 19,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "19 Jogos PSP e PS2",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
       }
     },
     "IDGFdD7": {
@@ -102869,7 +102170,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:01.984Z",
+      "fetchedAt": "2026-12-12T02:31:31.265Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 3 Cabos SCART / Euroconector Pretos (~1.30m)",
@@ -103513,7 +102814,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:45.008Z",
+      "fetchedAt": "2026-12-12T02:29:36.968Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos PC",
@@ -119651,7 +118952,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:12.609Z",
+      "fetchedAt": "2026-12-12T02:30:02.535Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda - Echoes of Wisdom - Nintendo Switch",
@@ -125953,7 +125254,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:13.489Z",
+      "fetchedAt": "2026-12-12T02:30:04.302Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda Tears Of the Kingdom",
@@ -126289,7 +125590,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:25.842Z",
+      "fetchedAt": "2026-12-12T02:30:38.328Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos Nintendo 3ds - Pokemon - PLaystation - Gameboy e Mais",
@@ -127070,7 +126371,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:48.326Z",
+      "fetchedAt": "2026-12-12T02:29:39.546Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo Educativo Vintage Anos 70/80 com Tabuleiro Perfurado | Lote de Pins / Mosaicos Coloridos, Letras e Números de Encaixar em Plástico Néon Retro",
@@ -127166,7 +126467,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:49.783Z",
+      "fetchedAt": "2026-12-12T02:29:41.556Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo Educativo Vintage Anos 70/80 com Tabuleiro Perfurado | Lote de Pins / Mosaicos Coloridos, Letras e Números de Encaixar em Plástico Néon Retro",
@@ -132192,7 +131493,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:42.498Z",
+      "fetchedAt": "2026-12-12T02:30:57.396Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos educativos Lote de 3, puzzles, ver fotos",
@@ -132764,7 +132065,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:50.246Z",
+      "fetchedAt": "2026-12-12T02:31:07.130Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de relogios",
@@ -132835,7 +132136,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:53.288Z",
+      "fetchedAt": "2026-12-12T02:31:10.316Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote brinquedos oferecer",
@@ -136027,7 +135328,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:36.992Z",
+      "fetchedAt": "2026-12-12T02:29:29.944Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote calçado de menina",
@@ -136093,7 +135394,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:38.681Z",
+      "fetchedAt": "2026-12-12T02:29:31.143Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote roupa menina 9 / 10 Anos",
@@ -136311,7 +135612,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:41.875Z",
+      "fetchedAt": "2026-12-12T02:29:34.103Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote sandálias e havaianas menina",
@@ -136378,7 +135679,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:46.714Z",
+      "fetchedAt": "2026-12-12T02:29:38.146Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote cpu's amd athlon",
@@ -136528,7 +135829,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:52.620Z",
+      "fetchedAt": "2026-12-12T02:29:44.589Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de brinquedos kinder",
@@ -136949,7 +136250,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:34:08.336Z",
+      "fetchedAt": "2026-12-12T02:29:58.565Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 5 puzzles (completos)",
@@ -137108,7 +136409,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:34:09.675Z",
+      "fetchedAt": "2026-12-12T02:30:00.160Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos lote. Jogos vintage",
@@ -138200,7 +137501,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:19.915Z",
+      "fetchedAt": "2026-12-12T02:31:20.137Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 15 peças menino (6 a 12 meses)",
@@ -141479,7 +140780,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:23.439Z",
+      "fetchedAt": "2026-12-12T02:31:29.372Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de roupa menino 12 meses",
@@ -142217,7 +141518,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:43.718Z",
+      "fetchedAt": "2026-12-12T02:30:58.997Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Utensílios uteis de cozinha",
@@ -142396,7 +141697,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:53.341Z",
+      "fetchedAt": "2026-12-12T02:31:15.125Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Puzzles Infantis / Juvenis (Batman, Superman e Piratas) – Completos e Como Novos",
@@ -145555,7 +144856,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:22.161Z",
+      "fetchedAt": "2026-12-12T02:31:28.443Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Camisas menino.",
@@ -148452,7 +147753,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:32:23.513Z",
+      "fetchedAt": "2026-12-12T02:29:25.744Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Dragon Ball Z Game Boy Advance GBA (Originais PAL UKV/EUR) — Unidade ou Lote",
@@ -148706,7 +148007,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:34:00.635Z",
+      "fetchedAt": "2026-12-12T02:29:52.090Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote brinquedos",
@@ -151161,7 +150462,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:59.462Z",
+      "fetchedAt": "2026-12-12T02:31:22.461Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de roupas 4-5 anos",
@@ -151224,7 +150525,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:20.845Z",
+      "fetchedAt": "2026-12-12T02:31:23.372Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de roupa menino",
@@ -151482,7 +150783,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T23:30:37.080Z",
+      "fetchedAt": "2026-12-12T02:31:25.918Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de roupa de rapaz - Inverno - 9/10 anos",
@@ -153320,7 +152621,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:15.612Z",
+      "fetchedAt": "2026-12-12T02:30:04.911Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda ocarina of time",
@@ -155249,7 +154550,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:34:03.861Z",
+      "fetchedAt": "2026-12-12T02:29:54.725Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote guarda jóias porcelana",
@@ -155317,7 +154618,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:56.688Z",
+      "fetchedAt": "2026-12-12T02:31:19.692Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de utensilios antigos",
@@ -155846,7 +155147,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:51.034Z",
+      "fetchedAt": "2026-12-12T02:29:42.886Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote material bricolage",
@@ -156860,7 +156161,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:27.089Z",
+      "fetchedAt": "2026-12-12T02:30:38.431Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 4 carregadores Nintendo Dsi (novos)",
@@ -158340,7 +157641,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:40.414Z",
+      "fetchedAt": "2026-12-12T02:29:32.227Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote vasos plantas",
@@ -158403,7 +157704,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:54.426Z",
+      "fetchedAt": "2026-12-12T02:29:45.903Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote calças rapaz 12 anos.",
@@ -158766,7 +158067,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:55.662Z",
+      "fetchedAt": "2026-12-12T02:29:47.487Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de material informatico",
@@ -160887,7 +160188,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:37.489Z",
+      "fetchedAt": "2026-12-12T02:30:52.270Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Sensores Estacionamento lote 25 unid. revenda",
@@ -161177,7 +160478,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:57.874Z",
+      "fetchedAt": "2026-12-12T02:29:48.739Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Militar: Avião de Carga + Helicóptero + Jipe + Soldados (Invincible Heroes)",
@@ -161864,7 +161165,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:41.401Z",
+      "fetchedAt": "2026-12-12T02:30:56.657Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote, conjunto de roupa. (7 peças)",
@@ -162280,7 +161581,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:33:58.946Z",
+      "fetchedAt": "2026-12-12T02:29:49.921Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote cartas invizimals",
@@ -162364,7 +161665,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:34:02.054Z",
+      "fetchedAt": "2026-12-12T02:29:52.658Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo Switch (Luigi’s Mansion e All-Star Brawl 2) – Unitário ou em conjunto - NEGOCIÁVEL",
@@ -162630,7 +161931,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:32:26.213Z",
+      "fetchedAt": "2026-12-12T02:31:17.487Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "5 jogos para a nintendo 3ds",
@@ -162792,7 +162093,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:01.273Z",
+      "fetchedAt": "2026-12-12T02:31:25.651Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Calças de ganga jogger para criança 6 anos impecável lote de 5",
@@ -163083,7 +162384,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:44.102Z",
+      "fetchedAt": "2026-12-12T02:30:21.057Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Originais de Mega Drive valor de 2 jogos",
@@ -163764,7 +163065,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:18.137Z",
+      "fetchedAt": "2026-12-12T02:30:25.374Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos de Culto para a Nintendo Wii - Lote ou individual",
@@ -163974,7 +163275,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:32:32.057Z",
+      "fetchedAt": "2026-12-12T02:29:28.497Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogo para Consola Nintendo Switch Zelda: Skyward Sword HD",
@@ -164155,7 +163456,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:34:05.290Z",
+      "fetchedAt": "2026-12-12T02:29:55.673Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de várias peças antigas",
@@ -164218,7 +163519,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T14:34:06.850Z",
+      "fetchedAt": "2026-12-12T02:29:57.476Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de várias peças antigas",
@@ -165123,7 +164424,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:32:15.030Z",
+      "fetchedAt": "2026-12-12T02:30:19.557Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "GameBoy Consola Retro + 2 jogos",
@@ -165705,7 +165006,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T17:31:58.439Z",
+      "fetchedAt": "2026-12-12T02:30:07.039Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Edição Limitada 40.º Aniversário The Legend of Zelda – Bolsa Nintendo Switch 2",
@@ -166250,5 +165551,5 @@
       }
     }
   },
-  "generationId": "2ecf0e4d-7520-44e1-9a9d-f94faf01e57d"
+  "generationId": "5073a41c-6398-4db0-8111-bd6f5e773829"
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T23:25:19.849Z",
+    "generatedAt": "2026-12-12T02:23:58.282Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83195,
-      "rotationOffset": 25,
+      "rotationSlot": 83196,
+      "rotationOffset": 4,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 278,
+    "feedbackSuppressedCount": 226,
     "feedbackSuppressedReasons": {
-      "terminal-card:per-item-catalogue": 12,
-      "terminal-card:unsupported-platform": 178,
-      "terminal-card:standalone-accessory": 84,
-      "terminal-card:wanted-only": 4
+      "terminal-card:unsupported-platform": 122,
+      "terminal-card:per-item-catalogue": 14,
+      "terminal-card:standalone-accessory": 87,
+      "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1573,
-    "candidates": 1,
-    "eligible": 105,
-    "newCandidates": 1,
+    "directLinksFound": 1520,
+    "candidates": 4,
+    "eligible": 102,
+    "newCandidates": 4,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19319,
-    "reviewQueueRemaining": 19319,
+    "detailDeferred": 19323,
+    "reviewQueueRemaining": 19323,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -75,7 +75,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -257,41 +257,118 @@
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos ps1",
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "super nintendo consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos playstation 1",
+          "label": "Console Lead",
+          "query": "game boy advance sp",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "NES",
-          "query": "jogos nes",
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -301,8 +378,8 @@
           "truncated": true
         },
         {
-          "label": "SNES",
-          "query": "jogos snes",
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -312,41 +389,19 @@
           "truncated": true
         },
         {
-          "label": "N64",
-          "query": "jogos nintendo 64",
+          "label": "GameCube",
+          "query": "jogos gamecube",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
+          "uniqueIds": 40,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 43,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBC",
-          "query": "jogos game boy color",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
+          "label": "GameCube",
+          "query": "gamecube jogo",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -356,8 +411,8 @@
           "truncated": true
         },
         {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
+          "label": "Sega",
+          "query": "lote jogos sega",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -367,8 +422,19 @@
           "truncated": true
         },
         {
-          "label": "DS",
-          "query": "jogos nintendo ds",
+          "label": "Sega",
+          "query": "consola sega",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega drive",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
@@ -378,119 +444,53 @@
           "truncated": true
         },
         {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
+          "label": "Sega",
+          "query": "jogos master system",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
+          "label": "Sega",
+          "query": "jogos mega cd",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii U",
-          "query": "jogos wii u",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 39,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 50,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola ps2",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 86,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "playstation 1 consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 90,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
           "truncated": true
         }
       ]
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 90,
-      "attemptedListings": 2,
-      "completedThisRun": 90,
-      "cacheHitsThisRun": 88,
+      "queuedForVisual": 91,
+      "attemptedListings": 6,
+      "completedThisRun": 89,
+      "cacheHitsThisRun": 85,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 0,
+      "deferredThisRun": 2,
       "noImagesThisRun": 0,
-      "imagesSelected": 8,
+      "imagesSelected": 28,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 9955,
+      "elapsedMs": 129867,
       "provider": {
-        "apiRequests": 3,
+        "apiRequests": 7,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 1,
-        "fallbackApiRequests": 2,
+        "primaryApiRequests": 3,
+        "fallbackApiRequests": 4,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
@@ -500,16 +500,17 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 242
+        "completed": 250,
+        "deferred": 2
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
-    "qualityRejected": 1,
+    "qualityRefresh": 0,
+    "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "reviewCount": 4,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -518,39 +519,37 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLb1k",
-      "url": "https://www.olx.pt/d/anuncio/bundle-5-jogos-game-boy-advance-e-game-boy-color-IDJLb1k.html",
-      "title": "Bundle 5 jogos Game Boy Advance e Game Boy Color",
-      "description": "Bundle com 5 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color - Ronaldo V-Football - Game Boy Color Preço pelo conjunto: 32€. Também estão anunciados individualmente noutra plataforma; a disponibilidade é confirmada por mensagem antes da venda. Estado conforme as fotografias. Não afirmo que estejam testados porque isso ainda não foi confirmado. Entrega em mão possível na zona do Grande Porto, em local e horário a combinar. Envio a combinar.",
-      "price": 32,
+      "id": "IDJfSNh",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-2-jogos-para-ps2-IDJfSNh.html",
+      "title": "Lote de 2 jogos para PS2",
+      "description": "Jogos como novos, cd's praticamente sem riscos, Killzone completo sendo que a capa é platinum mas o CD é o original como podem ver. O Gun vem sem manual. Ambos os jogos com vários idiomas sendo o inglês o principal.",
+      "price": 10,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gg4qq4nhtw85-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dqcym1hrgbr2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ixe5eo1uipj22-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/lvz6apxbdxyu3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/99igb8ngu278-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gg4qq4nhtw85-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rrvqhc9xy0033-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hws09rgwzjiz1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dxi96szpwdnr1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gg4qq4nhtw85-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-11T23:31:18.414Z",
+      "fetchedAt": "2026-12-12T02:30:28.586Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Bundle 5 jogos Game Boy Advance e Game Boy Color",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 32,
+        "advertisedTitle": "Lote de 2 jogos para PS2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 10,
         "currency": "EUR",
-        "description": "Bundle com 5 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color - Ronaldo V-Football - Game Boy Color Preço pelo conjunto: 32€. Também estão anunciados individualmente noutra plataforma; a disponibilidade é confirmada por mensagem antes da venda. Estado conforme as fotografias. Não afirmo que estejam testados porque isso ainda não foi confirmado. Entrega em mão possível na zona do Grande Porto, em local e horário a combinar. Envio a combinar.",
+        "description": "Jogos como novos, cd's praticamente sem riscos, Killzone completo sendo que a capa é platinum mas o CD é o original como podem ver. O Gun vem sem manual. Ambos os jogos com vários idiomas sendo o inglês o principal.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dqcym1hrgbr2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ixe5eo1uipj22-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/lvz6apxbdxyu3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/99igb8ngu278-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gg4qq4nhtw85-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rrvqhc9xy0033-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hws09rgwzjiz1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dxi96szpwdnr1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gg4qq4nhtw85-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
@@ -558,15 +557,18 @@
           "materialFromPhotos": false,
           "statedCount": null,
           "soldSignal": false,
-          "exclusionSignal": false,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "riscos killzone completo sendo que a capa e platinum mas o cd e o original como podem ver",
+            "manual"
+          ]
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Beyblade GRevolution",
-            "platform": "GBA",
+            "label": "Gun",
+            "platform": "PS2",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
@@ -580,12 +582,184 @@
           },
           {
             "type": "game",
-            "label": "Beyblade VForce",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
+            "label": "Killzone",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "2 jogos para PS2",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote de 2 jogos para PS2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote ps2",
+          "overlapTerms": [
+            "lote",
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 10,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 10,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-08T20:25:35.852Z",
+        "detailSelectedAt": "2026-12-08T23:29:59.205Z",
+        "detailFetchedAt": "2026-12-12T02:30:28.586Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJidxM",
+      "url": "https://www.olx.pt/d/anuncio/lote-jogos-ps3-e-ps2-black-ops-2-assassins-creed-2-street-fighter-IDJidxM.html",
+      "title": "Lote Jogos PS3 e PS2 (Black Ops 2, Assassin's Creed 2, Street Fighter)",
+      "description": "Vendo jogos para PlayStation 3 e PlayStation 2. Podem ser vendidos em conjunto ou em separado. O lote inclui: Call of Duty: Black Ops II (PS3): Caixa, manual e disco. Assassin's Creed II (PS3): Caixa e disco (inclui um panfleto extra do jogo Avatar). Caixa Marvel Ultimate Alliance (PS2): ATENÇÃO: O disco que se encontra no interior não é o da capa, mas sim o jogo Street Fighter EX3 (PS2). Lote completo: 20€ Venda individual: 8€ por cada jogo.",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/7nuy692yoqx71-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7nuy692yoqx71-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dqe8zburw5ke1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ji08iktv2d42-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7nuy692yoqx71-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-12T02:30:34.849Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote Jogos PS3 e PS2 (Black Ops 2, Assassin's Creed 2, Street Fighter)",
+        "advertisedPlatform": "PS3",
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "Vendo jogos para PlayStation 3 e PlayStation 2. Podem ser vendidos em conjunto ou em separado. O lote inclui: Call of Duty: Black Ops II (PS3): Caixa, manual e disco. Assassin's Creed II (PS3): Caixa e disco (inclui um panfleto extra do jogo Avatar). Caixa Marvel Ultimate Alliance (PS2): ATENÇÃO: O disco que se encontra no interior não é o da capa, mas sim o jogo Street Fighter EX3 (PS2). Lote completo: 20€ Venda individual: 8€ por cada jogo.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7nuy692yoqx71-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dqe8zburw5ke1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ji08iktv2d42-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7nuy692yoqx71-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Street Fighter EX3",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -595,12 +769,12 @@
           },
           {
             "type": "game",
-            "label": "FIFA Football 2004",
-            "platform": "GBA",
+            "label": "Assassin's Creed II",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 2,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -610,42 +784,12 @@
           },
           {
             "type": "game",
-            "label": "Game & Watch Gallery 3",
-            "platform": "Game Boy",
+            "label": "Call of Duty: Black Ops II",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Ronaldo V-Football",
-            "platform": "Game Boy",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Beyblade GRevolution",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 5,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -663,8 +807,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Bundle 5 jogos Game Boy Advance e Game Boy Color",
-          "advertisedPlatform": "GBA",
+          "advertisedTitle": "Lote Jogos PS3 e PS2 (Black Ops 2, Assassin's Creed 2, Street Fighter)",
+          "advertisedPlatform": "PS3",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -673,44 +817,49 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 55,
+      "discoveryPriority": 130,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "Bundle",
+          "query": "lote ps1",
           "overlapTerms": [
-            "boy"
+            "lote"
           ],
           "confidenceBonus": 5
         },
         {
-          "label": "GBC",
-          "query": "jogos game boy color",
+          "label": "Bundle",
+          "query": "lote ps2",
           "overlapTerms": [
-            "boy",
-            "color"
+            "lote",
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 70,
-      "effectivePrice": 32,
+      "dealScore": 105,
+      "effectivePrice": 20,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 32,
-        "effectivePrice": 32,
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
         "saleMode": "whole-lot",
         "note": null
       },
@@ -718,12 +867,12 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Game Boy",
-          "query": "jogos game boy"
+          "label": "Bundle",
+          "query": "lote ps1"
         },
         {
-          "label": "GBC",
-          "query": "jogos game boy color"
+          "label": "Bundle",
+          "query": "lote ps2"
         }
       ],
       "verdict": "REVIEW",
@@ -736,27 +885,557 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 32,
+        "headlinePriceEur": 20,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 32,
+        "effectivePriceEur": 20,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [
           {
-            "priceEur": 32,
+            "priceEur": 20,
             "status": "unknown",
-            "evidence": "Bundle com 5 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color - Ronaldo V-Football - Game Boy Col"
+            "evidence": "Vendo jogos para PlayStation 3 e PlayStation 2. Podem ser vendidos em conjunto ou em separado. O lote inclui: Call of Duty: Black Ops II (PS3): Caixa, manual e disco. Assassin's Creed II (PS3): Caixa e disco (inclui um p"
+          },
+          {
+            "priceEur": 8,
+            "status": "unknown",
+            "evidence": "Vendo jogos para PlayStation 3 e PlayStation 2. Podem ser vendidos em conjunto ou em separado. O lote inclui: Call of Duty: Black Ops II (PS3): Caixa, manual e disco. Assassin's Creed II (PS3): Caixa e disco (inclui um p"
           }
         ],
-        "conditionNotes": [],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-11T20:25:35.124Z",
-        "detailSelectedAt": "2026-12-11T23:30:37.852Z",
-        "detailFetchedAt": "2026-12-11T23:31:18.414Z",
+        "firstDirectObservedAt": "2026-12-08T20:25:35.852Z",
+        "detailSelectedAt": "2026-12-08T23:29:59.205Z",
+        "detailFetchedAt": "2026-12-12T02:30:34.849Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJhjXi",
+      "url": "https://www.olx.pt/d/anuncio/lote-jogos-gameboy-color-IDJhjXi.html",
+      "title": "Lote jogos Gameboy Color",
+      "description": "• Ronaldo V‑Football — 8€ • Looney Tunes: sylvester and tweety ! — vendido • rugrats time travelers — vendido • Super rc pro am — 15 € • V‑Rally (GB) — vendido Pac‑Man — vendido Preço total individual - 23€ Preço do lote - 20€",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/wq8gnjjcqpsp1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wq8gnjjcqpsp1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wq8gnjjcqpsp1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-12T02:30:32.223Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote jogos Gameboy Color",
+        "advertisedPlatform": "GBC",
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "• Ronaldo V‑Football — 8€ • Looney Tunes: sylvester and tweety ! — vendido • rugrats time travelers — vendido • Super rc pro am — 15 € • V‑Rally (GB) — vendido Pac‑Man — vendido Preço total individual - 23€ Preço do lote - 20€",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wq8gnjjcqpsp1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wq8gnjjcqpsp1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Super RC Pro-Am",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Rugrats Time Travelers",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ronaldo V-Football",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "V-Rally",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pac-Man Special Colour Edition",
+            "platform": "GBC",
+            "edition": "Special Colour Edition",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sylvester and Tweety",
+            "platform": "GBC",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Game Boy cartridges lot overview",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 6,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote jogos Gameboy Color",
+          "advertisedPlatform": "GBC",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "GBC",
+      "identifiedTarget": "GBC",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 120,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote gameboy",
+          "overlapTerms": [
+            "lote",
+            "gameboy"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 75,
+      "effectivePrice": 20,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
+        "saleMode": "whole-lot",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote gameboy"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 20,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 20,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 8,
+            "status": "unknown",
+            "evidence": "Ronaldo V‑Football — 8€"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Super rc pro am — 15 €"
+          },
+          {
+            "priceEur": 23,
+            "status": "unknown",
+            "evidence": "V‑Rally (GB) — vendido Pac‑Man — vendido Preço total individual - 23€ Preço do lote - 20€"
+          },
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "V‑Rally (GB) — vendido Pac‑Man — vendido Preço total individual - 23€ Preço do lote - 20€"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-11-29T11:24:28.587Z",
+        "detailSelectedAt": "2026-11-29T17:30:27.877Z",
+        "detailFetchedAt": "2026-12-12T02:30:32.223Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDHGHKr",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-3ds-e-ds-IDHGHKr.html",
+      "title": "Lote de jogos 3ds e ds",
+      "description": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 15€ Sonic Rush Adventure - 15€- vendido Heroes of Ruin - 15€ Entrego em mãos na Guarda. Envio pago pelo comprador. Qualquer dúvida que tenha mande mensagem.",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/lt2eqojxcyk52-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lt2eqojxcyk52-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5rgviijoslyv1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/eeyqo0cvhwr43-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vghdhnlc97f02-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lt2eqojxcyk52-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-12T02:31:04.322Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote de jogos 3ds e ds",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 15€ Sonic Rush Adventure - 15€- vendido Heroes of Ruin - 15€ Entrego em mãos na Guarda. Envio pago pelo comprador. Qualquer dúvida que tenha mande mensagem.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lt2eqojxcyk52-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5rgviijoslyv1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/eeyqo0cvhwr43-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vghdhnlc97f02-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lt2eqojxcyk52-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Sushi Striker: The Way of Sushido",
+            "platform": "3DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego Star Wars: The Force Awakens",
+            "platform": "3DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Heroes of Ruin",
+            "platform": "3DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sonic Rush Adventure",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego Marvel Super Heroes: Universe in Peril",
+            "platform": "3DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote de jogos 3ds e ds",
+          "advertisedPlatform": "3DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          },
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "3DS",
+      "identifiedTarget": "3DS",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 120,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote nintendo ds",
+          "overlapTerms": [
+            "lote",
+            "ds"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 75,
+      "effectivePrice": 20,
+      "priceNote": "OLX mostra 15 EUR; descrição indica 20 EUR pelo lote",
+      "priceInterpretation": {
+        "advertisedPrice": 15,
+        "effectivePrice": 20,
+        "saleMode": "whole-lot",
+        "note": "OLX mostra 15 EUR; descrição indica 20 EUR pelo lote"
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote nintendo ds"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 15,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 15,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 20,
+            "status": "unknown",
+            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
+        "detailSelectedAt": "2026-11-29T11:30:32.815Z",
+        "detailFetchedAt": "2026-12-12T02:31:04.322Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -766,5 +1445,5 @@
       }
     }
   ],
-  "generationId": "f65ad00c-c966-4e27-a0ae-4cfd7e678ca4"
+  "generationId": "b50c48fd-e629-45bd-930c-d66d1645756e"
 }
