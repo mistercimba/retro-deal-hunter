@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T08:25:05.225Z",
+    "generatedAt": "2026-12-12T11:26:29.836Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 272,
+    "feedbackSuppressedCount": 255,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 83,
-      "terminal-card:unsupported-platform": 172,
+      "terminal-card:unsupported-platform": 153,
       "terminal-card:per-item-catalogue": 13,
-      "terminal-card:wanted-only": 4
+      "terminal-card:standalone-accessory": 86,
+      "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1641,
-    "candidates": 1,
-    "eligible": 96,
-    "newCandidates": 1,
+    "directLinksFound": 1616,
+    "candidates": 5,
+    "eligible": 86,
+    "newCandidates": 5,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19343,
-    "reviewQueueRemaining": 19343,
+    "detailDeferred": 19411,
+    "reviewQueueRemaining": 19411,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -107,7 +107,7 @@
           "query": "lote gamecube",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 76,
+          "uniqueIds": 77,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -173,7 +173,7 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 37,
+          "uniqueIds": 36,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -196,7 +196,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 4,
+          "seenStreak": 5,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -207,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -251,7 +251,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -283,7 +283,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 50,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -294,7 +294,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 50,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -361,7 +361,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -372,7 +372,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -393,7 +393,7 @@
           "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 44,
+          "uniqueIds": 43,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -404,7 +404,7 @@
           "query": "jogos nintendo 3ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -416,7 +416,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 3,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -427,7 +427,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 3,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -437,7 +437,7 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 50,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -459,7 +459,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -469,39 +469,38 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 90,
-      "attemptedListings": 2,
-      "completedThisRun": 88,
-      "cacheHitsThisRun": 88,
+      "queuedForVisual": 91,
+      "attemptedListings": 6,
+      "completedThisRun": 91,
+      "cacheHitsThisRun": 85,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 2,
+      "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 9,
+      "imagesSelected": 26,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 90032,
+      "elapsedMs": 42410,
       "provider": {
-        "apiRequests": 3,
+        "apiRequests": 7,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.7-flash",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 0,
-        "primaryTransientRetries": 1,
+        "activeModel": "gemini-3.5-flash-lite",
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 6,
+        "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
-        "transientRetries": 1,
-        "fallbackActive": false,
-        "fallbackActivations": 0,
+        "transientRetries": 0,
+        "fallbackActive": true,
+        "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 230,
-        "deferred": 2
+        "completed": 176
       }
     },
     "qualityFilterVersion": 5,
@@ -510,7 +509,7 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "reviewCount": 5,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,39 +518,39 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJL6oq",
-      "url": "https://www.olx.pt/d/anuncio/conjunto-nintendo-wiiconsola-e-acessrios-IDJL6oq.html",
-      "title": "Conjunto Nintendo Wii::Consola e acessórios",
-      "description": "Conjunto Nintendo Wii composto por: Consola branca completamente funcional com os 2 cabos necessários e a barra de sensor, um joystick nunchuk, uma espingarda, uma pistola e uma balança Wii Fit. Tudo em excelente estado e pronto para jogar. Veja as fotografias pois não aceito trocas neste produto. Ofereço fantásticos descontos na compra de conjuntos. Condições de compra: . entrega em mão em Braga, em Maximinos, com pagamento em dinheiro ou mbway; . envio via CTT com pagamento antecipado via MBWay. . os produtos são enviados tal como constam nas fotografias, se tem qualquer dúvida, disponha; . não são aceites trocas ou devoluções de produtos usados e novos já usados ou danificados; . entregas em mão, apenas a pessoas maiores de 18 anos de idade. Veja os meus outros anúncios. Qualquer questão, enviem mensagem. Façam as vossas propostas. AJMerchandiser desde 2012 no OlX, é sinónimo de Confiança, Qualidade e Segurança online com muitos artigos vendidos, com entrega em mão ou por correio, a satisfação do cliente é primordial.",
-      "price": 56,
+      "id": "IDJA2QM",
+      "url": "https://www.olx.pt/d/anuncio/jogos-de-culto-para-a-nintendo-wii-lote-ou-individual-IDJA2QM.html",
+      "title": "Jogos de Culto para a Nintendo Wii - Lote ou individual",
+      "description": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M - Vendido - Okami - Vendido - PokéPark Wii: Pikachu's Adventure - Vendido - Resident Evil: Wii Edition 15€ - Beyblade: Metal Fusion - Counter Leone 7€ - Legend of Zelda Twilight Princess 18€ - Monster Hunter 3 Tri 10€ Preço ajustado conforme o número de jogos comprados. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
+      "price": 10,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/pflmsktwp24l2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pflmsktwp24l2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/tjbmiorhzwgn-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/tmg25031z8iu2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q5lyjvykuvw93-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a2bbi5ciij132-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pflmsktwp24l2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9h97a3xbi7zv3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f5cir8g65yj9-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dutzap0y58a31-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/eyeqi7twlh003-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-12T08:32:12.356Z",
+      "fetchedAt": "2026-12-12T11:33:37.374Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Conjunto Nintendo Wii::Consola e acessórios",
+        "advertisedTitle": "Jogos de Culto para a Nintendo Wii - Lote ou individual",
         "advertisedPlatform": "Wii",
-        "advertisedPrice": 56,
+        "advertisedPrice": 10,
         "currency": "EUR",
-        "description": "Conjunto Nintendo Wii composto por: Consola branca completamente funcional com os 2 cabos necessários e a barra de sensor, um joystick nunchuk, uma espingarda, uma pistola e uma balança Wii Fit. Tudo em excelente estado e pronto para jogar. Veja as fotografias pois não aceito trocas neste produto. Ofereço fantásticos descontos na compra de conjuntos. Condições de compra: . entrega em mão em Braga, em Maximinos, com pagamento em dinheiro ou mbway; . envio via CTT com pagamento antecipado via MBWay. . os produtos são enviados tal como constam nas fotografias, se tem qualquer dúvida, disponha; . não são aceites trocas ou devoluções de produtos usados e novos já usados ou danificados; . entregas em mão, apenas a pessoas maiores de 18 anos de idade. Veja os meus outros anúncios. Qualquer questão, enviem mensagem. Façam as vossas propostas. AJMerchandiser desde 2012 no OlX, é sinónimo de Confiança, Qualidade e Segurança online com muitos artigos vendidos, com entrega em mão ou por correio, a satisfação do cliente é primordial.",
+        "description": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M - Vendido - Okami - Vendido - PokéPark Wii: Pikachu's Adventure - Vendido - Resident Evil: Wii Edition 15€ - Beyblade: Metal Fusion - Counter Leone 7€ - Legend of Zelda Twilight Princess 18€ - Monster Hunter 3 Tri 10€ Preço ajustado conforme o número de jogos comprados. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pflmsktwp24l2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/tjbmiorhzwgn-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/tmg25031z8iu2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q5lyjvykuvw93-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a2bbi5ciij132-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pflmsktwp24l2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9h97a3xbi7zv3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f5cir8g65yj9-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dutzap0y58a31-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/eyeqi7twlh003-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8hk42x39rtcx1-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
@@ -563,7 +562,158 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "MadWorld",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pokémon Battle Revolution",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Metroid: Other M",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Okami",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "PokéPark Wii: Pikachu's Adventure",
+            "platform": "Wii",
+            "edition": "Nintendo Selects",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Resident Evil: Wii Edition",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Beyblade: Metal Fusion - Counter Leone",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Twilight Princess",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Monster Hunter 3 Tri",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Wii Games Lot Overview",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 9,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -573,7 +723,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Conjunto Nintendo Wii::Consola e acessórios",
+          "advertisedTitle": "Jogos de Culto para a Nintendo Wii - Lote ou individual",
           "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
@@ -583,22 +733,36 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Wii",
       "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 100,
+      "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
+          "label": "Bundle",
+          "query": "lote jogos nintendo",
           "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "overlapTerms": [
+            "lote",
             "wii"
           ],
           "confidenceBonus": 5
@@ -606,21 +770,240 @@
       ],
       "dealType": "Bundle",
       "priority": 125,
-      "dealScore": 35,
-      "effectivePrice": 56,
-      "priceNote": "Descrição indica preços desde 2012 EUR",
+      "dealScore": 105,
+      "effectivePrice": 10,
+      "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 56,
-        "effectivePrice": 56,
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
         "saleMode": "advertised",
-        "note": "Descrição indica preços desde 2012 EUR"
+        "note": null
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 10,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M - Vendido - Okami - Vendido - PokéPark Wii: Pikac"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M - Vendido - Okami - Vendido - PokéPark Wii: Pikac"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M - Vendido - Okami - Vendido - PokéPark Wii: Pikac"
+          },
+          {
+            "priceEur": 18,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M - Vendido - Okami - Vendido - PokéPark Wii: Pikac"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Conjunto de jogos de culto para a Nintendo Wii, perfeitos para colecionadores e fãs de videojogos. - MadWorld - Vendido - Pokémon Battle Revolution 15€ - Metroid: Other M - Vendido - Okami - Vendido - PokéPark Wii: Pikac"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-09-13T10:34:02.471Z",
+        "detailSelectedAt": "2026-12-10T14:30:20.507Z",
+        "detailFetchedAt": "2026-12-12T11:33:37.374Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 380
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDzMOd3",
+      "url": "https://www.olx.pt/d/anuncio/3-jogos-ps2-da-saga-tom-clancys-completos-IDzMOd3.html",
+      "title": "3 Jogos PS2 da saga \"Tom Clancy`s\"/Completos!",
+      "description": "Para venda 3 Jogos para a Playstation 2 da saga \"Tom Clancy`s\" em excelente estado! São eles: Tom Clancy`s- Splinter Cell- vendido Tom Clancy`s- Rainbow Six 3- vendido Tom Clancy`s- Splinter Cell: Chaos Theory Jogos completos (Caixa, capa, disco e manual de instruções) Preço pelos 3 jogos- 18 euros Também vendo em separado por 6 euros cada. Veja os meus outros anúncios e faça a sua escolha entre as centenas de filmes, jogos, CDs e outros artigos que tenho para venda. Efectuo envios via CTT em correio normal, verde, registado ou cobrança! Entrego em mão na Trofa, Santo Tirso, Póvoa ou no Norteshopping. Qualquer dúvida não hesite em me contactar! Obrigado",
+      "price": 18,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/iet776k72hvt2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/iet776k72hvt2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fg2hmgpxhr122-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/sdbp3evls3wu1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/iet776k72hvt2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-12T11:34:06.902Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "3 Jogos PS2 da saga \"Tom Clancy`s\"/Completos!",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 18,
+        "currency": "EUR",
+        "description": "Para venda 3 Jogos para a Playstation 2 da saga \"Tom Clancy`s\" em excelente estado! São eles: Tom Clancy`s- Splinter Cell- vendido Tom Clancy`s- Rainbow Six 3- vendido Tom Clancy`s- Splinter Cell: Chaos Theory Jogos completos (Caixa, capa, disco e manual de instruções) Preço pelos 3 jogos- 18 euros Também vendo em separado por 6 euros cada. Veja os meus outros anúncios e faça a sua escolha entre as centenas de filmes, jogos, CDs e outros artigos que tenho para venda. Efectuo envios via CTT em correio normal, verde, registado ou cobrança! Entrego em mão na Trofa, Santo Tirso, Póvoa ou no Norteshopping. Qualquer dúvida não hesite em me contactar! Obrigado",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/iet776k72hvt2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fg2hmgpxhr122-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/sdbp3evls3wu1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/iet776k72hvt2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 3,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Tom Clancy's Splinter Cell",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tom Clancy's Rainbow Six 3",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tom Clancy's Splinter Cell Chaos Theory",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "3 Jogos PS2 da saga \"Tom Clancy`s\"/Completos!",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 18,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 18,
+        "effectivePrice": 18,
+        "saleMode": "advertised",
+        "note": null
       },
       "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Console Lead",
-          "query": "nintendo wii consola"
+          "label": "PS2",
+          "query": "jogos ps2"
         }
       ],
       "verdict": "REVIEW",
@@ -633,9 +1016,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 56,
+        "headlinePriceEur": 18,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 56,
+        "effectivePriceEur": 18,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -645,17 +1028,836 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-11T02:24:08.249Z",
-        "detailSelectedAt": "2026-12-12T08:29:52.395Z",
-        "detailFetchedAt": "2026-12-12T08:32:12.356Z",
+        "firstDirectObservedAt": "2026-12-12T11:26:29.836Z",
+        "detailSelectedAt": "2026-12-12T11:32:01.463Z",
+        "detailFetchedAt": "2026-12-12T11:34:06.902Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 10
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDGlUiQ",
+      "url": "https://www.olx.pt/d/anuncio/ps2-pack-2-jogos-devil-may-cry-spider-man-2-IDGlUiQ.html",
+      "title": "PS2 - Pack 2 Jogos: Devil May Cry + Spider-Man 2",
+      "description": "PS2 - Pack de 2 jogos: 1- Devil may cry 2- Spider-Man 2 Preço unitário = 10€. Estado: bom estado. Observações: Negócio só com entrega em mão na zona de Massamá.",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/pxagt07gz8ot3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pxagt07gz8ot3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lrhzlkytyio11-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pxagt07gz8ot3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-12T08:30:25.779Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "PS2 - Pack 2 Jogos: Devil May Cry + Spider-Man 2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "PS2 - Pack de 2 jogos: 1- Devil may cry 2- Spider-Man 2 Preço unitário = 10€. Estado: bom estado. Observações: Negócio só com entrega em mão na zona de Massamá.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pxagt07gz8ot3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lrhzlkytyio11-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pxagt07gz8ot3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 2,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Devil May Cry",
+            "platform": "PS2",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "game",
+            "label": "Spider-Man 2",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "game",
+            "label": "Devil May Cry",
+            "platform": "PS2",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "PS2 - Pack 2 Jogos: Devil May Cry + Spider-Man 2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 120,
+      "matchedQueryEvidence": [],
+      "dealType": "Bundle",
+      "priority": 120,
+      "dealScore": 105,
+      "effectivePrice": 10,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "PS1",
+          "query": "jogos ps1"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 10,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "PS2 - Pack de 2 jogos: 1- Devil may cry 2- Spider-Man 2 Preço unitário = 10€. Estado: bom estado. Observações: Negócio só com entrega em mão na zona de Massamá."
+          }
+        ],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-12T08:25:05.225Z",
+        "detailSelectedAt": "2026-12-12T08:29:52.395Z",
+        "detailFetchedAt": "2026-12-12T08:30:25.779Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJzVaA",
+      "url": "https://www.olx.pt/d/anuncio/pack-duplo-castlevania-game-boy-advance-cib-original-completo-IDJzVaA.html",
+      "title": "Pack duplo Castlevania game Boy advance CIB original completo",
+      "description": "Pack duplo Castlevania game Boy advance CIB original completo. Pack com os dois melhores jogos Castlevania da gameboy advance. Oferta de portes em correio registado via OLX.",
+      "price": 160,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/2p8lko44hx9l-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2p8lko44hx9l-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3aonzdnd9wqp3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/cvtoe683wovq-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/je964f6hlwnh2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ga52a054wdhh2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2p8lko44hx9l-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-12T11:33:19.452Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Pack duplo Castlevania game Boy advance CIB original completo",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 160,
+        "currency": "EUR",
+        "description": "Pack duplo Castlevania game Boy advance CIB original completo. Pack com os dois melhores jogos Castlevania da gameboy advance. Oferta de portes em correio registado via OLX.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2p8lko44hx9l-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3aonzdnd9wqp3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/cvtoe683wovq-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/je964f6hlwnh2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ga52a054wdhh2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2p8lko44hx9l-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Castlevania Double Pack",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Castlevania Double Pack",
+        "visualPlatform": "GBA",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Pack duplo Castlevania game Boy advance CIB original completo",
+          "advertisedPlatform": "GBA",
+          "visualTitle": "Castlevania Double Pack",
+          "visualPlatform": "GBA",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 55,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy",
+          "overlapTerms": [
+            "boy"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance",
+          "overlapTerms": [
+            "advance"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 60,
+      "effectivePrice": 160,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 160,
+        "effectivePrice": 160,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy"
+        },
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 160,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 160,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-12T11:26:29.836Z",
+        "detailSelectedAt": "2026-12-12T11:32:01.463Z",
+        "detailFetchedAt": "2026-12-12T11:33:19.452Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJuUwH",
+      "url": "https://www.olx.pt/d/anuncio/capas-originais-nintendo-switch-1-e-2-zelda-mario-metroid-e-mais-10-IDJuUwH.html",
+      "title": "Capas Originais Nintendo Switch 1 e 2 – Zelda, Mario, Metroid e mais – 10€",
+      "description": "Capas originais para jogos Nintendo Switch 1 e 2– 7€ cada Vendo capas originais de jogos para Nintendo Switch. Preço: 7€ cada. Na compra de mais do que uma capa, faço desconto. Envio por CTT para todo o país ou entrego em mãos no Porto, Vila do Conde ou Póvoa de Varzim. Todas as capas encontram-se em excelente estado de conservação. Capas disponíveis: Metroid Prime Remastered Metroid Prime 4: Beyond Hyrule Warriors: Age of Calamity (Zeit der Verheerung) Paper Mario: The Origami King Paper Mario: The Thousand-Year Door Super Mario RPG Super Mario Odyssey Donkey Kong Country: Tropical Freeze Donkey Kong Country Returns HD Everybody 1-2-Switch! Rayman Legends: Definitive Edition Mario & Luigi: Brothership (Conexión Fraternal) Crysis Remastered Trilogy Wolfenstein II: The New Colossus Luigi's Mansion 3 Mario Kart 8 Deluxe The Legend of Zelda: Skyward Sword HD The Legend of Zelda: Echoes of Wisdom Se tiver alguma dúvida ou pretender mais fotografias, envie mensagem.",
+      "price": 7,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/yxsdrf0a5yii2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yxsdrf0a5yii2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bxfso7334rkr-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yxsdrf0a5yii2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-12T11:32:05.134Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Capas Originais Nintendo Switch 1 e 2 – Zelda, Mario, Metroid e mais – 10€",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 7,
+        "currency": "EUR",
+        "description": "Capas originais para jogos Nintendo Switch 1 e 2– 7€ cada Vendo capas originais de jogos para Nintendo Switch. Preço: 7€ cada. Na compra de mais do que uma capa, faço desconto. Envio por CTT para todo o país ou entrego em mãos no Porto, Vila do Conde ou Póvoa de Varzim. Todas as capas encontram-se em excelente estado de conservação. Capas disponíveis: Metroid Prime Remastered Metroid Prime 4: Beyond Hyrule Warriors: Age of Calamity (Zeit der Verheerung) Paper Mario: The Origami King Paper Mario: The Thousand-Year Door Super Mario RPG Super Mario Odyssey Donkey Kong Country: Tropical Freeze Donkey Kong Country Returns HD Everybody 1-2-Switch! Rayman Legends: Definitive Edition Mario & Luigi: Brothership (Conexión Fraternal) Crysis Remastered Trilogy Wolfenstein II: The New Colossus Luigi's Mansion 3 Mario Kart 8 Deluxe The Legend of Zelda: Skyward Sword HD The Legend of Zelda: Echoes of Wisdom Se tiver alguma dúvida ou pretender mais fotografias, envie mensagem.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yxsdrf0a5yii2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bxfso7334rkr-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yxsdrf0a5yii2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": 7,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Metroid Prime Remastered",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Metroid Prime 4: Beyond",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Paper Mario: The Origami King",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Skyward Sword HD",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Everybody 1-2-Switch!",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Rayman Legends: Definitive Edition",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Paper Mario: The Thousand-Year Door",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Donkey Kong Country: Tropical Freeze",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Hyrule Warriors: Age of Calamity",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Donkey Kong Country Returns HD",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Crysis Remastered Trilogy",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario Odyssey",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario & Luigi: Brothership",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario RPG",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Metroid Prime 4: Beyond Nintendo Switch 2 Edition",
+            "platform": "Switch",
+            "edition": "Nintendo Switch 2 Edition",
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Wolfenstein II: The New Colossus",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Luigi's Mansion 3",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario Kart 8 Deluxe",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Echoes of Wisdom",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Nintendo Switch game cases",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 19,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "packaging-only",
+            "label": "Empty game cases",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Capas Originais Nintendo Switch 1 e 2 – Zelda, Mario, Metroid e mais – 10€",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "price-per-item",
+            "severity": "high",
+            "message": "Description states 7 EUR per item; advertised price is not a whole-lot price."
+          },
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 45,
+      "effectivePrice": 7,
+      "priceNote": "Descrição indica 7 EUR cada",
+      "priceInterpretation": {
+        "advertisedPrice": 7,
+        "effectivePrice": null,
+        "saleMode": "per-item",
+        "note": "Descrição indica 7 EUR cada"
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 7,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 7,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Capas originais para jogos Nintendo Switch 1 e 2– 7€ cada Vendo capas originais de jogos para Nintendo Switch. Preço: 7€ cada. Na compra de mais do que uma capa, faço desconto. Envio por CTT para todo o país ou entrego e"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Capas originais para jogos Nintendo Switch 1 e 2– 7€ cada Vendo capas originais de jogos para Nintendo Switch. Preço: 7€ cada. Na compra de mais do que uma capa, faço desconto. Envio por CTT para todo o país ou entrego e"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-12T11:26:29.836Z",
+        "detailSelectedAt": "2026-12-12T11:32:01.463Z",
+        "detailFetchedAt": "2026-12-12T11:32:05.134Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
       }
     }
   ],
-  "generationId": "8359f452-7c6f-4daa-af4e-27afba6081c4"
+  "generationId": "ab37d3fb-972b-48ea-b1f2-127c18aae618"
 }
