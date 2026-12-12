@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-12T21:24:07.881Z
+Generated: 2026-12-12T22:24:46.231Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 15; selected 15; deferred 0
+Queue selection: eligible 20; selected 20; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -490,11 +490,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 15
-- **selected_total:** 15
+- **eligible_total:** 20
+- **selected_total:** 20
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 7
-- **fresh_unattempted_selected:** 7
+- **fresh_unattempted_total:** 5
+- **fresh_unattempted_selected:** 5
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -508,20 +508,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 7
+- **bundle_deferred:** 11
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 2
+- **eligible_retry_state_partial_bundle:** 15
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 8
-- **retry_selected_share:** 0.5333
+- **retry_selected_total:** 15
+- **retry_selected_share:** 0.75
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 12 | 0 | 0.01 | 0.02 | 0.04 |
-| queue_to_first_valuation_attempt | 15 | 0 | 0 | 0.01 | 0.01 |
+| discovery_to_queue | 17 | 0 | 0.01 | 0.02 | 0.04 |
+| queue_to_first_valuation_attempt | 20 | 0.01 | 0.01 | 0.01 | 0.01 |
 | discovery_to_first_reference_found | 87 | 4.13 | 12.17 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 15 | 6.19 | 24.2 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 706 | 6.12 | 23.8 | 75.04 | 1752.08 |

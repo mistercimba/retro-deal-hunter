@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T21:23:21.565Z
+Generated: 2026-12-12T22:23:23.315Z
 Detail provider: direct-browser
-New candidates received: 169
+New candidates received: 178
 Carried from previous queue: 299
-Review queue considered: 468
-Uncached candidates before retention: 462
+Review queue considered: 477
+Uncached candidates before retention: 476
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 162 (0 stale + 162 over capacity)
+Evicted by queue retention: 176 (0 stale + 176 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 6
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda NES | 70.00 EUR | — | NES confirmed | Zelda NES - Cartouche du jeu Zelda sur NES. | — | [Open on Vinted](https://www.vinted.pt/items/10750494423-zelda-nes) |
+| Zelda NES | The legend of Zelda  NES | 70.00 EUR | — | NES confirmed | The legend of Zelda NES - Jogo da Nintendo nes the legend of Zelda | — | [Open on Vinted](https://www.vinted.pt/items/10648927993-the-legend-of-zelda-nes) |
 
 ## Deferred
 
 - Jeu NES Zelda 2 The Adventure of Link Pal B 1985 — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto Zelda 2 nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,12 +324,8 @@ Terminal detail failures evicted: 0
 - Lot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - ot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux vidéo nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo switch 2 the legend of zelda 40th anniversary edition console neuve scellée — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Chargeur pour console Nintendo 3DS 2DS — Obvious non-game/accessory/packaging listing
-- Pack 2 Manettes Sans Fil Nintendo Switch : 'Afterglow Wave' - Violet + Bleu — Obvious non-game/accessory/packaging listing
-- Chargeur mannette switch — Obvious non-game/accessory/packaging listing
-- Custodia consolle switch — Obvious non-game/accessory/packaging listing
-- Support vertical officiel Sony Playstation 2 fat scph-10040 bleu — Obvious non-game/accessory/packaging listing
-- Support horizontal officiel Sony Playstation 2 fat scph-10110 — Obvious non-game/accessory/packaging listing
+- Chargeur secteur Nintendo Switch Parfait état — Obvious non-game/accessory/packaging listing
