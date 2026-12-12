@@ -1,6 +1,138 @@
 {
   "version": 1,
   "entries": {
+    "ad0803013b7e0bd986c43c7d719b1067f998419ed3eabf3431f5698dce7e2613": {
+      "createdAt": "2026-12-12T12:25:36.801Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Lego Harry Potter: Years 1-4",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Lego Harry Potter: Years 5-7",
+          "platform": "Wii",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "2 games",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "9d16cac4cedf860f213f33bb167e59f29e280b777741a8188f68c8476a175d5d": {
+      "createdAt": "2026-12-12T12:24:53.808Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "NBA Courtside 2002",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Tony Hawk's Pro Skater 3",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Luigi's Mansion",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Wave Race: Blue Storm",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "GameCube discs",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 4,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "fcf73ff7fda3f816a304ea29a9fca3e2ae7f11e20a2f5278309ac27dec05ee5a": {
       "createdAt": "2026-12-12T11:24:50.983Z",
       "model": "gemini-3.5-flash-lite",
@@ -74115,5 +74247,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-12T11:24:50.983Z"
+  "updatedAt": "2026-12-12T12:25:36.801Z"
 }

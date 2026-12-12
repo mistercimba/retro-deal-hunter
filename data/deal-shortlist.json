@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T11:35:11.346Z",
-    "sourceGeneratedAt": "2026-12-12T11:35:10.785Z",
+    "generatedAt": "2026-12-12T12:26:12.435Z",
+    "sourceGeneratedAt": "2026-12-12T12:26:11.472Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 142,
+    "evaluatedCount": 157,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "48968292123",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "48973500120",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -126,6 +126,54 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-11T13:21:29.275Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11179915696",
+      "url": "https://www.vinted.pt/items/11179915696-zelda-a-link-to-the-past-four-swords-gba",
+      "title": "Zelda A Link to the Past Four Swords GBA",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11179915696",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-12T12:21:25.577Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -467,54 +515,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-11T23:21:29.446Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11167196428",
-      "url": "https://www.vinted.pt/items/11167196428-the-legend-of-zelda-oracle-of-seasons-game-boy-color-gbc-ingles",
-      "title": "The Legend of Zelda Oracle of Seasons Game Boy Color GBC Inglés",
-      "platform": "GBC",
-      "askPrice": 10.99,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 45,
-        "cashEur": 20,
-        "voucherEur": 26
-      },
-      "conservativeReferenceEur": 45,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.2442,
-      "absoluteSpreadEur": 34.01,
-      "score": 87,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 24.4% of the conservative reference (34.01 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11167196428",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-11T12:21:36.755Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
