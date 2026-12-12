@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T12:23:45.707Z
+Generated: 2026-12-12T13:23:27.258Z
 Detail provider: direct-browser
-New candidates received: 270
+New candidates received: 211
 Carried from previous queue: 299
-Review queue considered: 569
-Uncached candidates before retention: 562
+Review queue considered: 510
+Uncached candidates before retention: 509
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 262 (0 stale + 262 over capacity)
+Evicted by queue retention: 209 (0 stale + 209 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 7
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Zelda collection nintendo GameCube | 45.00 EUR | — | GameCube explicit/inferred in search listing | Zelda collection nintendo GameCube - Jeu Nintendo GameCube cube compatible Wii Ceci est un cd bonus il n'a pas de boîte sera livré dans une boîte game cube HS (pour protéger du transport) Le CD compr… | — | [Open on Vinted](https://www.vinted.pt/items/11175789392-zelda-collection-nintendo-gamecube) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes réunies dans cette compilation. Une unique cartouche. Cette compilation Zelda est la plus complète jamais sortie sur GBA — … | — | [Open on Vinted](https://www.vinted.pt/items/11177475425-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
 
 ## Deferred
 
 - Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES Zelda 2 The Adventure of Link Pal B 1985 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -296,6 +295,7 @@ Terminal detail failures evicted: 0
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube – WarioWare & Naruto 2 – Japon NTSC-J Complets — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection sur Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,10 +328,4 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Lot de 2 manettes filaires Nintendo GameCube — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes gamecube — Obvious non-game/accessory/packaging listing
-- Chargeur console Nintendo 3DS 2DS — Obvious non-game/accessory/packaging listing
-- Chargeur pour console Nintendo 3DS 2DS — Obvious non-game/accessory/packaging listing
-- Custodia switch — Obvious non-game/accessory/packaging listing
-- Soporte de Nintendo switch — Obvious non-game/accessory/packaging listing
-- Accessoire housse kit écouteurs produit officiel sport Paris Saint-Germain nintendo switch — Obvious non-game/accessory/packaging listing
+- Soporte cargador Nintendo switch — Obvious non-game/accessory/packaging listing
