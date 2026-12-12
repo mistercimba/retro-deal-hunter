@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T05:48:52.400Z",
+  "generatedAt": "2026-12-12T09:48:59.768Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -444541,11 +444541,10 @@
       "sellPrice": 22,
       "cashPrice": 5,
       "exchangePrice": 8,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Ubbo"
@@ -444588,11 +444587,10 @@
       "sellPrice": 22,
       "cashPrice": 5,
       "exchangePrice": 8,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Coimbra"
@@ -738485,21 +738483,25 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-12T02:55:03.237Z",
+    "previousGeneratedAt": "2026-12-12T05:48:52.400Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 2,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 1,
-    "changedProductCount": 1,
+    "availabilityChangedCount": 2,
+    "changedProductCount": 2,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "PS2|3546430113394",
+      "PS2|3546430136027"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "Switch|0811949032959"
+      "PS2|3546430113394",
+      "PS2|3546430136027"
     ]
   }
 }
