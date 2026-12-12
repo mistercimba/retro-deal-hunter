@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T13:23:27.258Z
+Generated: 2026-12-12T14:23:01.229Z
 Detail provider: direct-browser
-New candidates received: 211
+New candidates received: 165
 Carried from previous queue: 299
-Review queue considered: 510
-Uncached candidates before retention: 509
+Review queue considered: 464
+Uncached candidates before retention: 463
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 209 (0 stale + 209 over capacity)
+Evicted by queue retention: 163 (0 stale + 163 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes réunies dans cette compilation. Une unique cartouche. Cette compilation Zelda est la plus complète jamais sortie sur GBA — … | — | [Open on Vinted](https://www.vinted.pt/items/11177475425-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette collection. Une cartouche unique. Cette compilation Zelda rassemble le plus grand nombre de titres jamais publiés sur GB… | — | [Open on Vinted](https://www.vinted.pt/items/11177008653-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
 - Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES Zelda 2 The Adventure of Link Pal B 1985 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,8 @@ Terminal detail failures evicted: 0
 - Lot jeux GameCube – Smash Bros Melee, SoulCalibur II, DBZ Budokai 2, Sega Soccer Slam, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda tears of the kingdom nintendo switch neuf sous blister mais boite cassée prix ferme — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Soporte cargador Nintendo switch — Obvious non-game/accessory/packaging listing
+- Pack accessoires sports switch (neuf) — Obvious non-game/accessory/packaging listing

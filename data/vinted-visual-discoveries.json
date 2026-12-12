@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T13:24:21.798Z",
-    "sourceReviewGeneratedAt": "2026-12-12T13:23:27.258Z",
-    "sourceCandidatesGeneratedAt": "2026-12-12T13:21:32.682Z",
+    "generatedAt": "2026-12-12T14:23:39.173Z",
+    "sourceReviewGeneratedAt": "2026-12-12T14:23:01.229Z",
+    "sourceCandidatesGeneratedAt": "2026-12-12T14:21:22.558Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 93,
-    "visualInputCount": 94,
+    "freshCandidateInputCount": 84,
+    "visualInputCount": 85,
     "enabled": true,
-    "eligibleCount": 94,
+    "eligibleCount": 85,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 8,
-      "gamecube": 1,
-      "ps1-ps2": 80,
-      "bundle": 5,
+      "zelda-other": 10,
+      "gamecube": 3,
+      "ps1-ps2": 63,
+      "bundle": 9,
       "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 3,
+      "zelda-other": 1,
       "gamecube": 1,
-      "ps1-ps2": 1,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 5,
-      "gamecube": 0,
-      "ps1-ps2": 79,
-      "bundle": 4,
+      "zelda-other": 9,
+      "gamecube": 2,
+      "ps1-ps2": 60,
+      "bundle": 8,
       "other": 0
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 88,
+    "deferredByBudget": 79,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 5,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,32 +75,32 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11177475425",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1 version vintage",
+      "listingId": "11177008653",
+      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
       "price": "34.99",
       "currency": "EUR",
       "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11177475425-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage",
+      "url": "https://www.vinted.pt/items/11177008653-the-legend-of-zelda-collection-gba-7-jeux-en-1",
       "components": [],
       "risks": [
         {
           "type": "fake-risk",
-          "label": "The Legend of Zelda Collection 7-in-1 Unofficial Bootleg Multi-cart",
+          "label": "The Legend of Zelda Collection 7-in-1 bootleg/reproduction cartridge and custom box",
           "platform": "GBA",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.98,
           "sourceImageIndex": 1,
           "count": 0,
           "excluded": false,
           "blocksAutomatedValuation": true,
-          "reproRisk": false,
+          "reproRisk": true,
           "fakeRisk": true,
           "packagingOnly": false
         }
@@ -109,156 +109,60 @@
       "visualBundleValuable": false,
       "visualBundleParse": null,
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "aed84cb376001522ff190098d6c3fecbbfff5ffbdf1a48d523e1170802ce26a1"
+      "visualInputFingerprint": "66a6c5cf6eefc16b6c16e223ff7130be99b6a5297c83261274db0ed522b10f22"
     },
     {
       "source": "vinted",
-      "listingId": "11185595817",
-      "title": "Lot de jeux playstion et gamecube",
-      "price": "70.00",
+      "listingId": "11185883265",
+      "title": "Lot jeux",
+      "price": "8.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11185595817-lot-de-jeux-playstion-et-gamecube",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11185883265-lot-jeux",
       "components": [
         {
-          "label": "Batman: Arkham Asylum",
+          "label": "Buzz! Brain Twister",
           "type": "game",
-          "platform": "PS3",
-          "edition": "Game of the Year Edition",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dark Chronicle",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "PSP",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "FIFA World Cup 2002",
+          "label": "Les Sims Permis de Sortir",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Final Fantasy X",
+          "label": "PES 2010: Pro Evolution Soccer",
           "type": "game",
-          "platform": "PS2",
+          "platform": "PS3",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Uncharted 2: Among Thieves",
+          "type": "game",
+          "platform": "PS3",
           "edition": "Platinum",
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Final Fantasy XIII-2",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Harry Potter and the Philosopher's Stone",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Jak and Daxter: The Precursor Legacy",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Oddworld: Abe's Oddysee",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Prince of Persia: The Forgotten Sands",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Ratchet & Clank: Q-Force",
-          "type": "game",
-          "platform": "PS3",
-          "edition": "Essentials",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Super Mario Sunshine",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomb Raider: The Angel of Darkness",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -271,191 +175,77 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Batman: Arkham Asylum",
+            "title": "Buzz! Brain Twister",
             "platform": null,
-            "edition": "Game of the Year Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Dark Chronicle",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA World Cup 2002",
+            "title": "Les Sims Permis de Sortir",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Final Fantasy X",
-            "platform": "PS2",
+            "title": "PES 2010: Pro Evolution Soccer",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Uncharted 2: Among Thieves",
+            "platform": null,
             "edition": "Platinum",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Final Fantasy XIII-2",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Harry Potter and the Philosopher's Stone",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Jak and Daxter: The Precursor Legacy",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Oddworld: Abe's Oddysee",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Prince of Persia: The Forgotten Sands",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Ratchet & Clank: Q-Force",
-            "platform": null,
-            "edition": "Essentials",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Super Mario Sunshine",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider: The Angel of Darkness",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 12,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 70,
+        "effectiveListingPrice": 8,
         "signals": {
-          "totalUnits": 12,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 5.83,
+          "bundleUnitPrice": 2,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1714
+          "identifiedValueDensity": 0.5
         },
         "evidence": {
           "positive": {
@@ -464,7 +254,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
+            "listingWideAskingPrice": 8,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -472,23 +262,35 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ee80cc073ddc210212f50ba965b80980d960c392bf3d69a363c6e58b1c70a1e4"
+      "visualInputFingerprint": "bfc29db6df40abff01666828af6aa91ab7fd9f0164ec9ab389d480314db5ba6a"
     },
     {
       "source": "vinted",
-      "listingId": "11185007713",
-      "title": "Lot jeux Legend Zelda",
-      "price": "24.00",
+      "listingId": "11186411019",
+      "title": "Lot de 12 jeux Nintendo gamecube",
+      "price": "220.00",
       "currency": "EUR",
-      "platform": "Zelda platform unconfirmed",
-      "url": "https://www.vinted.pt/items/11185007713-lot-jeux-legend-zelda",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11186411019-lot-de-12-jeux-nintendo-gamecube",
       "components": [
         {
-          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
+          "label": "Casper Spirit Dimensions",
           "type": "game",
-          "platform": "GBA",
+          "platform": "GameCube",
           "edition": null,
-          "region": "EUR",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Harry Potter et le Prisonnier d'Azkaban",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -496,11 +298,47 @@
           ]
         },
         {
-          "label": "The Legend of Zelda: The Minish Cap",
+          "label": "Ikaruga",
           "type": "game",
-          "platform": "GBA",
+          "platform": "GameCube",
           "edition": null,
-          "region": "EUR",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Madden 2005",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "SSX On Tour",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "UEFA Champions League 2004-2005",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -514,8 +352,22 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
-            "platform": "GBA",
+            "title": "Casper Spirit Dimensions",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Harry Potter et le Prisonnier d'Azkaban",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -528,8 +380,50 @@
             ]
           },
           {
-            "title": "The Legend of Zelda: The Minish Cap",
-            "platform": "GBA",
+            "title": "Ikaruga",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Madden 2005",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "SSX On Tour",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "UEFA Champions League 2004-2005",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -542,20 +436,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 24,
+        "effectiveListingPrice": 220,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 12,
+          "bundleUnitPrice": 36.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0833
+          "identifiedValueDensity": 0.0273
         },
         "evidence": {
           "positive": {
@@ -564,7 +458,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 24,
+            "listingWideAskingPrice": 220,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -572,24 +466,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b41712819c5985b5da03c041628f07492fb30b2635b8cc560d413c1096afa9d5"
+      "visualInputFingerprint": "0608f1aa6461526ed6ba1d342633780003650201b5e6547020698ada7b129f30"
     },
     {
       "source": "vinted",
-      "listingId": "11167552002",
-      "title": "The legend of Zelda link’s awakening Nintendo switch",
-      "price": "40.00",
+      "listingId": "11186301942",
+      "title": "Lot carte mémoire PS1",
+      "price": "12.00",
       "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11167552002",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11186301942-lot-carte-memoire-ps1",
       "components": [
         {
-          "label": "The Legend of Zelda: Link's Awakening",
-          "type": "game",
-          "platform": "Switch",
+          "label": "PlayStation 1 Memory Card",
+          "type": "accessory",
+          "platform": "PS1",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -602,14 +496,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: Link's Awakening",
-            "platform": "Switch",
+            "title": "PlayStation 1 Memory Card",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -627,13 +521,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 12,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 40,
+          "bundleUnitPrice": 12,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
+          "identifiedValueDensity": 0.0833
         },
         "evidence": {
           "positive": {
@@ -642,293 +536,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 12,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1632be5b6436eede4675e7a291cdb991e4129bb84eb74bd694f58148bbfd82e4"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11185566112",
-      "title": "Lot de 5 jeux de ps2",
-      "price": "20.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11185566112-lot-de-5-jeux-de-ps2",
-      "components": [
-        {
-          "label": "Burnout 2: Point of Impact",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FlatOut 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "MotoGP 07",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "MX Rider",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed: ProStreet",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Burnout 2: Point of Impact",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FlatOut 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "MotoGP 07",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "MX Rider",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed: ProStreet",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 5,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 20,
-        "signals": {
-          "totalUnits": 5,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 4,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.25
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
+      "visualPlatformCorrection": {
+        "platform": "PS1",
+        "category": "ps1",
+        "label": "PS1",
+        "source": "visual"
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "fdbc7edeadbf263168db34e6c067e7474d5cadc29a68831342b72c7a133a3d0c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11159576044",
-      "title": "Lot jeux switch Pokémon violet écarlate",
-      "price": "58.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11159576044",
-      "components": [
-        {
-          "label": "Pokémon Écarlate",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pokémon Violet",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Pokémon Écarlate",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pokémon Violet",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 58,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 29,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0345
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 58,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "57b14203079bd471ed9f42ca856b0c18f25d7fc690edcbec6668ee9dcbe229fc"
+      "visualInputFingerprint": "82586b3387c81f36f8f43a12c6ce2c6dbaafb0db503ad65f0a2da8f6a42f25fa"
     }
   ]
 }
