@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T20:23:57.495Z",
-    "sourceReviewGeneratedAt": "2026-12-12T20:23:19.815Z",
-    "sourceCandidatesGeneratedAt": "2026-12-12T20:21:31.383Z",
+    "generatedAt": "2026-12-12T21:23:53.537Z",
+    "sourceReviewGeneratedAt": "2026-12-12T21:23:21.565Z",
+    "sourceCandidatesGeneratedAt": "2026-12-12T21:21:30.036Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 145,
-    "visualInputCount": 146,
+    "freshCandidateInputCount": 99,
+    "visualInputCount": 100,
     "enabled": true,
-    "eligibleCount": 146,
+    "eligibleCount": 100,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 136,
-      "bundle": 6,
-      "other": 1
+      "zelda-other": 5,
+      "gamecube": 3,
+      "ps1-ps2": 81,
+      "bundle": 8,
+      "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 3,
+      "gamecube": 2,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 133,
-      "bundle": 5,
-      "other": 1
+      "zelda-other": 4,
+      "gamecube": 1,
+      "ps1-ps2": 80,
+      "bundle": 7,
+      "other": 2
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 140,
+    "deferredByBudget": 94,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -57,7 +57,7 @@
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 1,
-      "fallbackApiRequests": 6,
+      "fallbackApiRequests": 5,
       "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
       "transientRetries": 0,
@@ -75,18 +75,18 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 5,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10760454387",
-      "title": "The Legend of Zelda (NES)",
+      "listingId": "10750494423",
+      "title": "Zelda NES",
       "price": "70.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/10760454387-the-legend-of-zelda-nes",
+      "url": "https://www.vinted.pt/items/10750494423-zelda-nes",
       "components": [
         {
           "label": "The Legend of Zelda",
@@ -95,9 +95,9 @@
           "edition": null,
           "region": "FAH",
           "confidence": 0.99,
-          "sourceImageIndex": 2,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            2
+            1
           ]
         }
       ],
@@ -115,18 +115,20 @@
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.99",
-            "sourceImageIndex": 2,
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              2
+              1
             ]
           }
         ],
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
+        "confidence": "low",
+        "format": null,
         "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
@@ -153,23 +155,180 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b95a1a6f0a2d6e2b6584040f39039ef2e2b23f9512812e2a3007f3a92a169417"
+      "visualInputFingerprint": "0f114e332a5194d43aa0fc6384bde0130cc7c2d625d766d9771714cd262b92d2"
     },
     {
       "source": "vinted",
-      "listingId": "11191166022",
-      "title": "Lot 2 jeux vidéo pokémon",
-      "price": "49.50",
+      "listingId": "11191634410",
+      "title": "Lot 10 jeux Nintendo GameCube japonais - Smash Bros DX, Mario Kart, FF Crystal Chronicles, Naruto",
+      "price": "139.00",
       "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11191166022-lot-2-jeux-video-pokemon",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11191634410-lot-10-jeux-nintendo-gamecube-japonais-smash-bros-dx-mario-kart-ff-crystal-chronicles-naruto",
       "components": [
         {
-          "label": "Pokemon Version Argent",
-          "type": "game",
-          "platform": "GBC",
+          "label": "Nintendo GameCube Broadband Adapter / Cable Set",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
-          "region": "FRA",
+          "region": "NTSC-J",
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Animal Forest e+",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Final Fantasy Crystal Chronicles",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Naruto Clash of Ninja",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Broadband Adapter / Cable Set",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Animal Forest e+",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Final Fantasy Crystal Chronicles",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Naruto Clash of Ninja",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 139,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 34.75,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0288
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 139,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "da265f44d60a4cb906624f8028653b9b1bb68523ffa608895c8254ef401178a2"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11191435707",
+      "title": "Lot jeux Legend Zelda",
+      "price": "24.00",
+      "currency": "EUR",
+      "platform": "Zelda platform unconfirmed",
+      "url": "https://www.vinted.pt/items/11191435707-lot-jeux-legend-zelda",
+      "components": [
+        {
+          "label": "The Legend of Zelda: A Link to the Past & Four Swords",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "EUR",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -177,11 +336,11 @@
           ]
         },
         {
-          "label": "Pokemon Version Or",
+          "label": "The Legend of Zelda: The Minish Cap",
           "type": "game",
-          "platform": "GBC",
+          "platform": "GBA",
           "edition": null,
-          "region": "FRA",
+          "region": "EUR",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -195,8 +354,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Pokemon Version Argent",
-            "platform": "GBC",
+            "title": "The Legend of Zelda: A Link to the Past & Four Swords",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -209,8 +368,8 @@
             ]
           },
           {
-            "title": "Pokemon Version Or",
-            "platform": "GBC",
+            "title": "The Legend of Zelda: The Minish Cap",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -230,13 +389,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 49.5,
+        "effectiveListingPrice": 24,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 24.75,
+          "bundleUnitPrice": 12,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0404
+          "identifiedValueDensity": 0.0833
         },
         "evidence": {
           "positive": {
@@ -245,7 +404,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 49.5,
+            "listingWideAskingPrice": 24,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -253,512 +412,21 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ddd0a505e5e8cf9aa68b7f45ace4c439a44e4e9508a111b96e16995469883112"
+      "visualInputFingerprint": "b41712819c5985b5da03c041628f07492fb30b2635b8cc560d413c1096afa9d5"
     },
     {
       "source": "vinted",
-      "listingId": "11190914766",
-      "title": "Lot 28 jeux PS1 japonais - Macross, Gundam, Super Robot Wars, Ridge Racer",
-      "price": "159.00",
+      "listingId": "11191346603",
+      "title": "Lot 30 Étuis Boîtiers de Protection Cartouches Nintendo Game Boy Advance GBA",
+      "price": "21.90",
       "currency": "EUR",
-      "platform": "Mega Drive",
-      "url": "https://www.vinted.pt/items/11190914766-lot-28-jeux-ps1-japonais-macross-gundam-super-robot-wars-ridge-racer",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11191346603-lot-30-etuis-boitiers-de-protection-cartouches-nintendo-game-boy-advance-gba",
       "components": [
         {
-          "label": "Dai-4-Ji Super Robot Taisen S",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Double Cast",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Langrisser I & II",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mobile Suit Z Gundam",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Neon Genesis Evangelion: Koutetsu no Girlfriend",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Real Robots Final Attack",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Shin Super Robot Taisen",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tantei Jinguuji Saburou: Mikan no Rupo",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tantei Jinguuji Saburou: Yume no Owarini",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Dai-4-Ji Super Robot Taisen S",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Double Cast",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Langrisser I & II",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mobile Suit Z Gundam",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Neon Genesis Evangelion: Koutetsu no Girlfriend",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Real Robots Final Attack",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Shin Super Robot Taisen",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tantei Jinguuji Saburou: Mikan no Rupo",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tantei Jinguuji Saburou: Yume no Owarini",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 9,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 159,
-        "signals": {
-          "totalUnits": 9,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 17.67,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0566
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 159,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Mega Drive",
-        "category": "mega-drive",
-        "label": "Mega Drive",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "2b2d0c55900393f2ccedd0baa502d19ac59d64cdde41665d4c22e1eba5ce4be1"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11191315730",
-      "title": "The Legend of Zelda Tears of the Kingdom Nintendo Switch",
-      "price": "42.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11191315730-the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch",
-      "components": [
-        {
-          "label": "The Legend of Zelda: Tears of the Kingdom",
-          "type": "game",
-          "platform": "Switch",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda: Tears of the Kingdom",
-            "platform": "Switch",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 42,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 42,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0238
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 42,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a52fab6d3d946873e167dce5b0705d73357f126c643b4ee373d763e568c7e5d9"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11191079517",
-      "title": "Lot sing star ps2",
-      "price": "12.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11191079517-lot-sing-star-ps2",
-      "components": [
-        {
-          "label": "SingStar Pop Hits",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar Pop Hits 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar Pop Hits 3",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "SingStar Pop Hits",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar Pop Hits 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar Pop Hits 3",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 12,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 4,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.25
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c09fe1e0a7bf418895aab9ddb370d56cc622d3d06161cdb48bd6c0c1278cbc9c"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11190049488",
-      "title": "Portefeuille design console Sony PlayStation 2 PS2 noir cuir Végan vintage pour collection",
-      "price": "50.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11190049488-portefeuille-design-console-sony-playstation-2-ps2-noir-cuir-vegan-vintage-pour-collection",
-      "components": [
-        {
-          "label": "PlayStation 2 Wallet",
+          "label": "Nintendo Game Boy Advance cartridge protective cases",
           "type": "accessory",
-          "platform": "PS2",
+          "platform": "GBA",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -774,8 +442,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 Wallet",
-            "platform": "PS2",
+            "title": "Nintendo Game Boy Advance cartridge protective cases",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -799,13 +467,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 21.9,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 50,
+          "bundleUnitPrice": 21.9,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
+          "identifiedValueDensity": 0.0457
         },
         "evidence": {
           "positive": {
@@ -814,7 +482,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 21.9,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -822,12 +490,112 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
+        "platform": "GBA",
+        "category": "gba",
+        "label": "GBA",
         "source": "visual"
       },
-      "visualInputFingerprint": "f4f1a4ec8c8c806b402206cfa9bb8e080f233a8274aef3b0745ad5df2c03ed87"
+      "visualInputFingerprint": "f77907f6fc04a0aa782c32767a286ffe178c0e3212cc28e730f6a4c9d2b9e631"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11191644979",
+      "title": "Pack ps2",
+      "price": "28.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11191644979-pack-ps2",
+      "components": [
+        {
+          "label": "Countryside Bears",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Knight Rider 2",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Countryside Bears",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Knight Rider 2",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 28,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 14,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0714
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 28,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "e36ec76d4196bc29cfe7a916f3de73dcac343fc713f4b8c0ddda6d1df36fa436"
     }
   ]
 }
