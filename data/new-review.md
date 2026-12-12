@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-11T23:22:34.722Z
+Generated: 2026-12-12T07:22:50.243Z
 Detail provider: direct-browser
-New candidates received: 78
+New candidates received: 109
 Carried from previous queue: 299
-Review queue considered: 377
-Uncached candidates before retention: 377
+Review queue considered: 408
+Uncached candidates before retention: 407
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 77 (0 stale + 77 over capacity)
+Evicted by queue retention: 107 (0 stale + 107 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette compilation. Une cartouche à elle seule. Cette compilation Zelda réunit le plus grand nombre de titres jamais publiés su… | — | [Open on Vinted](https://www.vinted.pt/items/11172576332-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées dans cette compilation. Une seule cartouche. Cette compilation Zelda rassemble le plus grand nombre de titres jamais publiés su… | — | [Open on Vinted](https://www.vinted.pt/items/11172919891-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
@@ -95,6 +95,7 @@ Terminal detail failures evicted: 0
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -270,6 +271,7 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +325,7 @@ Terminal detail failures evicted: 0
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack complet Manette Gamecube Super Smash Bros édition — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Link's Crossbow Training (Zelda) - Nintendo Wii - Pal fr - Complet avec code VIP non gratté — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Link's Awakening DX Game Boy Color GBC — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot de jeux pc — Explicit unsupported platform in title
