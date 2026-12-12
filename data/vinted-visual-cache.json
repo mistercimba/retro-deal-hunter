@@ -1,6 +1,138 @@
 {
   "version": 1,
   "entries": {
+    "316cd163c174781a020f58f5914ea4ac1edd3cd2aa8153d5e0f6f4c5d48aeafc": {
+      "createdAt": "2026-12-12T10:24:12.287Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "5 PS2 GTA Games",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 5,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Grand Theft Auto III",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Grand Theft Auto: Vice City Stories",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Grand Theft Auto: San Andreas",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Grand Theft Auto: Liberty City Stories",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Grand Theft Auto: Vice City",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "2e66dcde8d2a3ec040d1877e15f6d5d43aa8139e9b0b389ab31f9722d8c4a27d": {
+      "createdAt": "2026-12-12T10:23:22.934Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Breath of the Wild",
+          "platform": "Wii U",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "total items",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 1,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "6ea83f8746356eeef5383d5fc55b87b0219b8ddf516d3b664f834bc3a62dbe46": {
       "createdAt": "2026-12-12T08:23:40.239Z",
       "model": "gemini-3.5-flash-lite",
@@ -73659,5 +73791,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-12T08:23:40.239Z"
+  "updatedAt": "2026-12-12T10:24:12.287Z"
 }

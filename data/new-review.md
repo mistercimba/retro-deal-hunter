@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T09:22:22.254Z
+Generated: 2026-12-12T10:22:36.797Z
 Detail provider: direct-browser
-New candidates received: 90
+New candidates received: 105
 Carried from previous queue: 299
-Review queue considered: 389
-Uncached candidates before retention: 388
+Review queue considered: 404
+Uncached candidates before retention: 403
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 88 (0 stale + 88 over capacity)
+Evicted by queue retention: 103 (0 stale + 103 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested | 40.00 EUR | — | NES confirmed | the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested - the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested | — | [Open on Vinted](https://www.vinted.pt/items/11174481767-the-legen-of-zelda-1987-nintendo-nes-ntsc-usa-version-tested) |
+| Zelda NES | Zelda | 45.00 EUR | — | NES confirmed | Zelda - Gioco per Nintendo Nes perfettamente funzionanti. Zelda è scheggiato. | — | [Open on Vinted](https://www.vinted.pt/items/11175360774-zelda) |
 
 ## Deferred
 
@@ -32,7 +32,6 @@ Terminal detail failures evicted: 0
 - Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda e Mario 1 per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo ) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -150,6 +149,7 @@ Terminal detail failures evicted: 0
 - Zelda 2 nes 🚫vintedGo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II the adventure of Link NES palmattel con scatola — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES Nintendo Funzionante ed originale — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo Funzionante ed originale — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +324,8 @@ Terminal detail failures evicted: 0
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack complet Manette Gamecube Super Smash Bros édition — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Wind Waker HD Wii U — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux wii U zelda — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle blanche bon état — Obvious non-game/accessory/packaging listing
+- Soporte expositor sega dreamcast — Obvious non-game/accessory/packaging listing
