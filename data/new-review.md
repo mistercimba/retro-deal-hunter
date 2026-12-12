@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T10:22:36.797Z
+Generated: 2026-12-12T11:23:01.056Z
 Detail provider: direct-browser
-New candidates received: 105
+New candidates received: 114
 Carried from previous queue: 299
-Review queue considered: 404
-Uncached candidates before retention: 403
+Review queue considered: 413
+Uncached candidates before retention: 413
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 103 (0 stale + 103 over capacity)
+Evicted by queue retention: 113 (0 stale + 113 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda | 45.00 EUR | — | NES confirmed | Zelda - Gioco per Nintendo Nes perfettamente funzionanti. Zelda è scheggiato. | — | [Open on Vinted](https://www.vinted.pt/items/11175360774-zelda) |
+| Zelda GBC | Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons | 35.00 EUR | — | GBC confirmed | Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons - Reproductions sur PCB moderne des deux Zelda Oracle of Ages et Seasons. Les deux jeux sont en version française; sauvegarde fonc… | — | [Open on Vinted](https://www.vinted.pt/items/11175917477-repros-game-boy-color-lot-zelda-oracle-of-ages-oracle-of-seasons) |
 
 ## Deferred
 
 - Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,4 @@ Terminal detail failures evicted: 0
 - Pack complet Manette Gamecube Super Smash Bros édition — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux wii U zelda — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Soporte expositor sega dreamcast — Obvious non-game/accessory/packaging listing
+- Lot de 2 jeux de PlayStation 2 — remains in bounded persistent queue; detail budget exhausted for this run
