@@ -1,13 +1,13 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-12T17:48:35.971Z
+Generated: 2026-12-12T21:07:40.579Z
 Status: ok
 Freshness: live-confirmed
-Catalog: 2026-12-12T17:48:34.170Z
+Catalog: 2026-12-12T21:07:38.778Z
 Bootstrap: no
-Current online: 5240
+Current online: 5241
 Tracked products: 16539
-Events: 19
+Events: 15
 Deal alerts: 0
 
 ## Event counts
@@ -15,8 +15,8 @@ Deal alerts: 0
 | Type | Count |
 |---|---:|
 | NEW_ONLINE | 0 |
-| RESTOCK | 9 |
-| OUT_OF_STOCK | 10 |
+| RESTOCK | 8 |
+| OUT_OF_STOCK | 7 |
 | SELL_PRICE_DROP | 0 |
 | CASH_PRICE_INCREASE | 0 |
 | VOUCHER_PRICE_INCREASE | 0 |
@@ -25,23 +25,19 @@ Deal alerts: 0
 
 | Type | Game | Platform | Change | Freshness | Link |
 |---|---|---|---|---|---|
-| OUT_OF_STOCK | Tekken 3d Prime Edition | 3DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496521806) |
-| RESTOCK | Kingdom Hearts 3D - Dream Drop Distance | 3DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496522438) |
-| RESTOCK | Rabbids Rumble | 3DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307215608692) |
-| RESTOCK | Michael Jackson - The Experience | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307219902284) |
-| OUT_OF_STOCK | Bella Sara | DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5024866338485) |
-| OUT_OF_STOCK | Legend of Zelda: Four Swords+Offic. Link Cable/OuterBox/Manual, Caixa | GameCube | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SLEGGCS148CB) |
-| RESTOCK | Pokemon PiNBAll, Sem Caixa | GBC | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG291C) |
-| OUT_OF_STOCK | Spirou Robot Invasion, Sem Caixa | GBC | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBCG365C) |
-| OUT_OF_STOCK | Legend Of Zelda, The, + Manual, Caixa | NES | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496630324AB) |
-| RESTOCK | Final Fantasy VII (3 Discos), Platinum Ed., + Manual, Caixa | PS1 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SPS1G1381AB) |
-| OUT_OF_STOCK | Bomberman Hardball | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3307210195098) |
-| OUT_OF_STOCK | Whirl Tour | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3348542171367) |
-| OUT_OF_STOCK | Project Zero 3, Perfeito | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SLEGPS2S1445A) |
-| OUT_OF_STOCK | Street Fighter II, Sem Manual, Caixa | SNES | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=013388130054B) |
-| RESTOCK | Goof Troop, Sem Caixa | SNES | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=013388130108C) |
-| RESTOCK | Emio: The Smiling Man | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496512286) |
-| RESTOCK | Ion Fury - Double Shot Edition | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5055957706982) |
-| OUT_OF_STOCK | Moonlighter | Switch | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060264372362) |
-| RESTOCK | Reynatis | Switch | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=810100863722) |
+| RESTOCK | New Art Academy | 3DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=045496522308) |
+| RESTOCK | Adventure Time: Finn & Jake Investigations | 3DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=8154030103988) |
+| RESTOCK | Puss In Boots | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4005209153676) |
+| OUT_OF_STOCK | Grand Theft Auto: China Town Wars | DS | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5026555043380) |
+| RESTOCK | Alpha and Omega | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5055377601096) |
+| RESTOCK | Astroboy The Video Game | DS | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5060125483848) |
+| OUT_OF_STOCK | Mortal Kombat II, Sem Caixa | Game Boy | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=SGBOS252C) |
+| RESTOCK | Titeuf Mega Compet | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3546430111703) |
+| RESTOCK | Frank Herbert's Dune | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=3554540535074) |
+| OUT_OF_STOCK | Teenage Mutant Ninja Turtles 2 - BattleNexus | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=4012927025833) |
+| RESTOCK | Spawn Armageddon | PS2 | RESTOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030934037068) |
+| OUT_OF_STOCK | Twisted Metal: Black Online | PS2 | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=711719479024) |
+| OUT_OF_STOCK | Spiderman X-Men, Sem Caixa | SNES | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=023582087016C) |
+| OUT_OF_STOCK | Doom, Sem Caixa | SNES | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5013156610929C) |
+| OUT_OF_STOCK | Skylanders Giants - Starter Pack | Wii | OUT_OF_STOCK | live-confirmed | [CeX](https://pt.webuy.com/product-detail?id=5030917115639) |
 
