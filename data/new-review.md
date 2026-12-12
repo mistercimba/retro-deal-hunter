@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T16:23:07.132Z
+Generated: 2026-12-12T17:23:05.494Z
 Detail provider: direct-browser
-New candidates received: 167
+New candidates received: 173
 Carried from previous queue: 299
-Review queue considered: 466
-Uncached candidates before retention: 465
+Review queue considered: 472
+Uncached candidates before retention: 471
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 165 (0 stale + 165 over capacity)
+Evicted by queue retention: 171 (0 stale + 171 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 the adventure of Link Nintendo NES | 70.00 EUR | — | NES confirmed | Zelda 2 the adventure of Link Nintendo NES - Gioco Zelda 2 the adventure of Link per Nintendo NES Gioco funzionante con custod8a salva polvere | — | [Open on Vinted](https://www.vinted.pt/items/10966541791-zelda-2-the-adventure-of-link-nintendo-nes) |
+| Zelda Wii | Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros | 120.00 EUR | — | Wii explicit/inferred in search listing | Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros - Vends pack complet Nintendo Wii blanche (modèle RVL-001, rétrocompatible GameCube), vendu en l'état, testé et… | — | [Open on Vinted](https://www.vinted.pt/items/11179808915-pack-complet-nintendo-wii-blanche-2-manettes-volant-8-jeux-mario-kart-zelda-smash-bros) |
 
 ## Deferred
 
 - Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES Zelda 2 The Adventure of Link Pal B 1985 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo ) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -250,6 +249,7 @@ Terminal detail failures evicted: 0
 - Lote retro videojuegos mando Genius juegos PSP y GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de deux manettes GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,4 +328,4 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Chargeur pour console Nintendo 3DS 2DS — Obvious non-game/accessory/packaging listing
+- Gamepad Nintendo Wii U — Obvious non-game/accessory/packaging listing
