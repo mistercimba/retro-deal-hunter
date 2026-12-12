@@ -1,34 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T17:23:05.494Z
+Generated: 2026-12-12T18:23:28.403Z
 Detail provider: direct-browser
-New candidates received: 173
+New candidates received: 220
 Carried from previous queue: 299
-Review queue considered: 472
-Uncached candidates before retention: 471
+Review queue considered: 519
+Uncached candidates before retention: 518
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 171 (0 stale + 171 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 218 (0 stale + 218 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda Wii | Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros | 120.00 EUR | — | Wii explicit/inferred in search listing | Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros - Vends pack complet Nintendo Wii blanche (modèle RVL-001, rétrocompatible GameCube), vendu en l'état, testé et… | — | [Open on Vinted](https://www.vinted.pt/items/11179808915-pack-complet-nintendo-wii-blanche-2-manettes-volant-8-jeux-mario-kart-zelda-smash-bros) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES Zelda 2 The Adventure of Link Pal B 1985 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo ) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -296,6 +293,7 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube – WarioWare & Naruto 2 – Japon NTSC-J Complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 4 jeux Nintendo GameCube (3x Harry Potter + Enter the Matrix) - PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection sur Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,6 +324,10 @@ Terminal detail failures evicted: 0
 - ot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube – Super Mario Sunshine, Sonic Adventure 2 Battle, Super Monkey Ball — remains in bounded persistent queue; detail budget exhausted for this run
 
+## Detail errors
+
+- The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo ) — Vinted public item returned HTTP 404; removed from persistent queue
+
 ## Skipped before details
 
-- Gamepad Nintendo Wii U — Obvious non-game/accessory/packaging listing
+- Custodia Nintendo switch — Obvious non-game/accessory/packaging listing

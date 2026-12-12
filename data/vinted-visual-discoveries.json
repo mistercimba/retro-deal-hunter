@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T17:23:43.957Z",
-    "sourceReviewGeneratedAt": "2026-12-12T17:23:05.494Z",
-    "sourceCandidatesGeneratedAt": "2026-12-12T17:21:22.373Z",
+    "generatedAt": "2026-12-12T18:24:06.235Z",
+    "sourceReviewGeneratedAt": "2026-12-12T18:23:28.403Z",
+    "sourceCandidatesGeneratedAt": "2026-12-12T18:21:35.213Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 88,
-    "visualInputCount": 89,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 140,
+    "visualInputCount": 140,
     "enabled": true,
-    "eligibleCount": 89,
+    "eligibleCount": 140,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 5,
-      "gamecube": 5,
-      "ps1-ps2": 64,
-      "bundle": 10,
-      "other": 5
+      "zelda-other": 0,
+      "gamecube": 3,
+      "ps1-ps2": 128,
+      "bundle": 9,
+      "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 1,
+      "zelda-other": 0,
+      "gamecube": 2,
       "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 4,
-      "gamecube": 4,
-      "ps1-ps2": 61,
-      "bundle": 9,
-      "other": 5
+      "zelda-other": 0,
+      "gamecube": 1,
+      "ps1-ps2": 125,
+      "bundle": 8,
+      "other": 0
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 83,
+    "deferredByBudget": 134,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,23 +75,101 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11188518018",
-      "title": "Lot de deux manettes GameCube",
-      "price": "8.00",
+      "listingId": "11170111905",
+      "title": "LEGO Harry Potter Collection switch - french box, complete",
+      "price": "19.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11188518018-lot-de-deux-manettes-gamecube",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11170111905-lego-harry-potter-collection-switch-french-box-complete",
       "components": [
         {
-          "label": "GameCube Controller",
+          "label": "LEGO Harry Potter Collection",
+          "type": "game",
+          "platform": "Switch",
+          "edition": null,
+          "region": "FR",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "LEGO Harry Potter Collection",
+            "platform": "Switch",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 19,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 19,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0526
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 19,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "2c23b05fd1a061ad70a3e7861d6d4c472a6337979c1a86daf3da6e2639002c6c"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11189472603",
+      "title": "Lot PlayStation 2 + Jeu Singstar",
+      "price": "40.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11189472603-lot-playstation-2-jeu-singstar",
+      "components": [
+        {
+          "label": "SingStar Microphones",
           "type": "accessory",
-          "platform": "GameCube",
+          "platform": "PS2",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -101,12 +179,24 @@
           ]
         },
         {
-          "label": "Under Control GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
+          "label": "PlayStation 2 Slim",
+          "type": "console",
+          "platform": "PS2",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "SingStar",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -119,8 +209,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "GameCube Controller",
-            "platform": "GameCube",
+            "title": "SingStar Microphones",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -133,34 +223,48 @@
             ]
           },
           {
-            "title": "Under Control GameCube Controller",
-            "platform": "GameCube",
+            "title": "PlayStation 2 Slim",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "SingStar",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 8,
+        "effectiveListingPrice": 40,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4,
+          "bundleUnitPrice": 13.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.25
+          "identifiedValueDensity": 0.075
         },
         "evidence": {
           "positive": {
@@ -169,7 +273,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 8,
+            "listingWideAskingPrice": 40,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -177,176 +281,24 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
         "source": "visual"
       },
-      "visualInputFingerprint": "65c420ed280813bb75f2ceb9d6f3269827e110c427177c4ae6029256357c89f9"
+      "visualInputFingerprint": "b19bc7af694b6012cab803462280a90766b55b9a2387fc9b2da57ca7ea3862a4"
     },
     {
       "source": "vinted",
-      "listingId": "11131303863",
-      "title": "Lot 4 jeux vidéo foot football soccer FIFA EA",
-      "price": "9.90",
-      "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11131303863-lot-4-jeux-video-foot-football-soccer-fifa-ea",
-      "components": [
-        {
-          "label": "FIFA 14",
-          "type": "game",
-          "platform": "PS4",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 15",
-          "type": "game",
-          "platform": "PS4",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 16",
-          "type": "game",
-          "platform": "PS4",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 17",
-          "type": "game",
-          "platform": "PS4",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "FIFA 14",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 15",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 16",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 17",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 9.9,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 2.48,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.404
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 9.9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b65dda02c442f880c82a4c8e1b704cf7f146778dc4e36b0a6a2cf88a301696da"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11188786479",
-      "title": "Lot 5 jeux PS2 Action & Infiltration : Splinter Cell Chaos Theory, Prince of Persia, Ace Combat",
-      "price": "19.90",
+      "listingId": "11189371177",
+      "title": "Lote 18 juegos PlayStation 2 PS2 sony",
+      "price": "170.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11188786479-lot-5-jeux-ps2-action-infiltration-splinter-cell-chaos-theory-prince-of-persia-ace-combat",
+      "url": "https://www.vinted.pt/items/11189371177-lote-18-juegos-playstation-2-ps2-sony",
       "components": [
         {
-          "label": "Ace Combat: Distant Thunder",
+          "label": "Big Mutha Truckers",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -358,7 +310,7 @@
           ]
         },
         {
-          "label": "Medal of Honor: Soleil Levant",
+          "label": "Cars",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -370,7 +322,19 @@
           ]
         },
         {
-          "label": "Prince of Persia: L'Âme du Guerrier",
+          "label": "Dragon Ball Z: Budokai Tenkaichi 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 10",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -382,7 +346,19 @@
           ]
         },
         {
-          "label": "Tom Clancy's Splinter Cell",
+          "label": "Gran Turismo 4",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Locos por el Surf",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -394,7 +370,7 @@
           ]
         },
         {
-          "label": "Tom Clancy's Splinter Cell Chaos Theory",
+          "label": "Madagascar",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -404,131 +380,13 @@
           "sourceImageIndexes": [
             0
           ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Ace Combat: Distant Thunder",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Medal of Honor: Soleil Levant",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Prince of Persia: L'Âme du Guerrier",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tom Clancy's Splinter Cell",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tom Clancy's Splinter Cell Chaos Theory",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 5,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 19.9,
-        "signals": {
-          "totalUnits": 5,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3.98,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2513
         },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 19.9,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "9241a3d1472c53b19efea3020008597784b3475a40bf4e208c0d3aca02a4baaa"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11188771176",
-      "title": "Lot jeux PS2",
-      "price": "20.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11188771176-lot-jeux-ps2",
-      "components": [
         {
-          "label": "Naruto: Ultimate Ninja 2",
+          "label": "Meet the Robinsons",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -536,11 +394,35 @@
           ]
         },
         {
-          "label": "Naruto Uzumaki Chronicles",
+          "label": "MotoGP 3",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "MotoGP 4",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "MX vs. ATV Untamed",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -548,11 +430,23 @@
           ]
         },
         {
-          "label": "PES 2008 Pro Evolution Soccer",
+          "label": "Naruto Shippuden: Ultimate Ninja Heroes 3",
           "type": "game",
           "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "NBA 2K11",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -560,11 +454,47 @@
           ]
         },
         {
-          "label": "PES 2011 Pro Evolution Soccer",
+          "label": "NBA 2K8",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Shrek Tercero",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Trucks",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tourist Trophy",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -578,7 +508,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Naruto: Ultimate Ninja 2",
+            "title": "Big Mutha Truckers",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -592,7 +522,135 @@
             ]
           },
           {
-            "title": "Naruto Uzumaki Chronicles",
+            "title": "Cars",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Dragon Ball Z: Budokai Tenkaichi 3",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "FIFA 10",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Gran Turismo 4",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Locos por el Surf",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Madagascar",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Meet the Robinsons",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "MotoGP 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "MotoGP 4",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "MX vs. ATV Untamed",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -606,144 +664,21 @@
             ]
           },
           {
-            "title": "PES 2008 Pro Evolution Soccer",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PES 2011 Pro Evolution Soccer",
+            "title": "Naruto Shippuden: Ultimate Ninja Heroes 3",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 20,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
           },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "eb44319b80e09c237ba79a83b33475067af13ee00bb3f8a0ad2225ee72d599b6"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11188732080",
-      "title": "Lot 5 jeux PS2 Course & Arcade : Burnout 3 Takedown, Burnout Revenge, Gran Turismo 3",
-      "price": "24.90",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11188732080-lot-5-jeux-ps2-course-arcade-burnout-3-takedown-burnout-revenge-gran-turismo-3",
-      "components": [
-        {
-          "label": "18 Wheeler American Pro Trucker",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Burnout 3 Takedown",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Burnout Revenge",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Colin McRae Rally 2005",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Gran Turismo 3 A-Spec",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
           {
-            "title": "18 Wheeler American Pro Trucker",
+            "title": "NBA 2K11",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -757,7 +692,7 @@
             ]
           },
           {
-            "title": "Burnout 3 Takedown",
+            "title": "NBA 2K8",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -771,7 +706,7 @@
             ]
           },
           {
-            "title": "Burnout Revenge",
+            "title": "Shrek Tercero",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -785,7 +720,7 @@
             ]
           },
           {
-            "title": "Colin McRae Rally 2005",
+            "title": "Super Trucks",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -799,7 +734,7 @@
             ]
           },
           {
-            "title": "Gran Turismo 3 A-Spec",
+            "title": "Tourist Trophy",
             "platform": "PS2",
             "edition": "Platinum",
             "completeness": "Unknown",
@@ -814,29 +749,29 @@
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 17,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 24.9,
+        "effectiveListingPrice": 170,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 17,
           "boxedUnits": 0,
-          "bundleUnitPrice": 4.98,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2008
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 24.9,
+            "listingWideAskingPrice": 170,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -844,7 +779,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ef5a3f09d136de69c3b512f86d495e9de8d8e2dc5a65a02977130b748b2259d4"
+      "visualInputFingerprint": "c42c33921105606d1f6933f87386de62d8631e8a725260fb7104047d94fd269b"
     }
   ]
 }
