@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T18:23:28.403Z
+Generated: 2026-12-12T19:23:00.606Z
 Detail provider: direct-browser
-New candidates received: 220
+New candidates received: 158
 Carried from previous queue: 299
-Review queue considered: 519
-Uncached candidates before retention: 518
+Review queue considered: 457
+Uncached candidates before retention: 455
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 218 (0 stale + 218 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 155 (0 stale + 155 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBC | Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC | 30.00 EUR | — | GBC confirmed | Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC - Juegos fabricados recientemente (repros). 🎮 Zelda Oracle of Ages. 🎮 Zelda Oracle of Seasons. 🎮 Zelda Link's Awakening DX. 🌍 Idioma inglé… | — | [Open on Vinted](https://www.vinted.pt/items/11180226836-pack-3-zelda-oracle-ages-seasons-links-awakening-dx-gbc) |
 
 ## Deferred
 
-- Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES Zelda 2 The Adventure of Link Pal B 1985 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -82,8 +83,8 @@ No queued candidates have item details available yet.
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -261,8 +262,8 @@ No queued candidates have item details available yet.
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -293,6 +294,8 @@ No queued candidates have item details available yet.
 - Lot de 3 jeux Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube – WarioWare & Naruto 2 – Japon NTSC-J Complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Nintendo GameCube (3x Harry Potter + Enter the Matrix) - PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection sur Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,12 +325,8 @@ No queued candidates have item details available yet.
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - ot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 3 jeux GameCube – Super Mario Sunshine, Sonic Adventure 2 Battle, Super Monkey Ball — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo ) — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Custodia Nintendo switch — Obvious non-game/accessory/packaging listing
+- Tekken 5 PS2 Platinum Solo Custodia Box Only — Obvious non-game/accessory/packaging listing
+- Chargeur joy-con switch — Obvious non-game/accessory/packaging listing

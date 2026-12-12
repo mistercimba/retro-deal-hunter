@@ -1,6 +1,6 @@
 # Vinted price drops
 
-Generated: 2026-12-12T18:21:35.213Z
+Generated: 2026-12-12T19:21:24.997Z
 Threshold: at least 5.00 EUR and 20.0%
 Price drops detected: 0
 Globally notifiable: 0
