@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T19:23:39.253Z",
-    "sourceReviewGeneratedAt": "2026-12-12T19:23:00.606Z",
-    "sourceCandidatesGeneratedAt": "2026-12-12T19:21:24.997Z",
+    "generatedAt": "2026-12-12T20:23:57.495Z",
+    "sourceReviewGeneratedAt": "2026-12-12T20:23:19.815Z",
+    "sourceCandidatesGeneratedAt": "2026-12-12T20:21:31.383Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 87,
-    "visualInputCount": 88,
+    "freshCandidateInputCount": 145,
+    "visualInputCount": 146,
     "enabled": true,
-    "eligibleCount": 88,
+    "eligibleCount": 146,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
+      "zelda-nes": 1,
       "zelda-other": 2,
-      "gamecube": 6,
-      "ps1-ps2": 76,
-      "bundle": 4,
-      "other": 0
+      "gamecube": 0,
+      "ps1-ps2": 136,
+      "bundle": 6,
+      "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
+      "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 3,
-      "ps1-ps2": 1,
+      "gamecube": 0,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 3,
-      "ps1-ps2": 75,
-      "bundle": 3,
-      "other": 0
+      "gamecube": 0,
+      "ps1-ps2": 133,
+      "bundle": 5,
+      "other": 1
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 82,
+    "deferredByBudget": 140,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -81,49 +81,480 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11180226836",
-      "title": "Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC",
-      "price": "30.00",
+      "listingId": "10760454387",
+      "title": "The Legend of Zelda (NES)",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "GBC",
-      "url": "https://www.vinted.pt/items/11180226836-pack-3-zelda-oracle-ages-seasons-links-awakening-dx-gbc",
-      "components": [],
-      "risks": [
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/10760454387-the-legend-of-zelda-nes",
+      "components": [
         {
-          "type": "repro-risk",
-          "label": "repro-risk",
-          "platform": null,
+          "label": "The Legend of Zelda",
+          "type": "game",
+          "platform": "NES",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 1,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": false,
-          "packagingOnly": false
+          "region": "FAH",
+          "confidence": 0.99,
+          "sourceImageIndex": 2,
+          "sourceImageIndexes": [
+            2
+          ]
         }
       ],
-      "blockingAutomatedValuation": true,
+      "risks": [],
+      "blockingAutomatedValuation": false,
       "visualBundleValuable": false,
-      "visualBundleParse": null,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "The Legend of Zelda",
+            "platform": "NES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 2,
+            "sourceImageIndexes": [
+              2
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "newline",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 70,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 70,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0143
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 70,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ebad6da0f641f3041cf1605570dbc7c3bc01c388a71f1c80ae93f45b0d80a897"
+      "visualInputFingerprint": "b95a1a6f0a2d6e2b6584040f39039ef2e2b23f9512812e2a3007f3a92a169417"
     },
     {
       "source": "vinted",
-      "listingId": "10415190173",
-      "title": "Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection",
-      "price": "30.00",
+      "listingId": "11191166022",
+      "title": "Lot 2 jeux vidéo pokémon",
+      "price": "49.50",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/10415190173",
+      "platform": "Retro bundle",
+      "url": "https://www.vinted.pt/items/11191166022-lot-2-jeux-video-pokemon",
       "components": [
         {
-          "label": "Dragon Ball Z Budokai",
+          "label": "Pokemon Version Argent",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "GBC",
+          "edition": null,
+          "region": "FRA",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pokemon Version Or",
+          "type": "game",
+          "platform": "GBC",
+          "edition": null,
+          "region": "FRA",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Pokemon Version Argent",
+            "platform": "GBC",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pokemon Version Or",
+            "platform": "GBC",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 49.5,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 24.75,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0404
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 49.5,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "ddd0a505e5e8cf9aa68b7f45ace4c439a44e4e9508a111b96e16995469883112"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11190914766",
+      "title": "Lot 28 jeux PS1 japonais - Macross, Gundam, Super Robot Wars, Ridge Racer",
+      "price": "159.00",
+      "currency": "EUR",
+      "platform": "Mega Drive",
+      "url": "https://www.vinted.pt/items/11190914766-lot-28-jeux-ps1-japonais-macross-gundam-super-robot-wars-ridge-racer",
+      "components": [
+        {
+          "label": "Dai-4-Ji Super Robot Taisen S",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Double Cast",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Langrisser I & II",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mobile Suit Z Gundam",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Neon Genesis Evangelion: Koutetsu no Girlfriend",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Real Robots Final Attack",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Shin Super Robot Taisen",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tantei Jinguuji Saburou: Mikan no Rupo",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tantei Jinguuji Saburou: Yume no Owarini",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Dai-4-Ji Super Robot Taisen S",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Double Cast",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Langrisser I & II",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mobile Suit Z Gundam",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Neon Genesis Evangelion: Koutetsu no Girlfriend",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Real Robots Final Attack",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Shin Super Robot Taisen",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tantei Jinguuji Saburou: Mikan no Rupo",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tantei Jinguuji Saburou: Yume no Owarini",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 9,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 159,
+        "signals": {
+          "totalUnits": 9,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 17.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0566
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 159,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Mega Drive",
+        "category": "mega-drive",
+        "label": "Mega Drive",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "2b2d0c55900393f2ccedd0baa502d19ac59d64cdde41665d4c22e1eba5ce4be1"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11191315730",
+      "title": "The Legend of Zelda Tears of the Kingdom Nintendo Switch",
+      "price": "42.00",
+      "currency": "EUR",
+      "platform": "Switch",
+      "url": "https://www.vinted.pt/items/11191315730-the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch",
+      "components": [
+        {
+          "label": "The Legend of Zelda: Tears of the Kingdom",
+          "type": "game",
+          "platform": "Switch",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
@@ -139,8 +570,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Dragon Ball Z Budokai",
-            "platform": "GameCube",
+            "title": "The Legend of Zelda: Tears of the Kingdom",
+            "platform": "Switch",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -164,13 +595,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 42,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 30,
+          "bundleUnitPrice": 42,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
+          "identifiedValueDensity": 0.0238
         },
         "evidence": {
           "positive": {
@@ -179,7 +610,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 42,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -187,48 +618,48 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "185798b50bf1b3b5cfe1facb5d3d7364b1ef61c0e3d60589ac951ddab5ca1db3"
+      "visualInputFingerprint": "a52fab6d3d946873e167dce5b0705d73357f126c643b4ee373d763e568c7e5d9"
     },
     {
       "source": "vinted",
-      "listingId": "11190311052",
-      "title": "Console Nintendo Wii Blanche - Pack Wii Sports - PAL - En boîte d'origine",
-      "price": "79.00",
+      "listingId": "11191079517",
+      "title": "Lot sing star ps2",
+      "price": "12.00",
       "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11190311052-console-nintendo-wii-blanche-pack-wii-sports-pal-en-boite-dorigine",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11191079517-lot-sing-star-ps2",
       "components": [
         {
-          "label": "Wii Remote",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Console",
-          "type": "console",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Wii Sports",
+          "label": "SingStar Pop Hits",
           "type": "game",
-          "platform": "Wii",
+          "platform": "PS2",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "SingStar Pop Hits 2",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "SingStar Pop Hits 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -241,42 +672,42 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Wii Remote",
-            "platform": "Wii",
+            "title": "SingStar Pop Hits",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Nintendo Wii Console",
-            "platform": "Wii",
+            "title": "SingStar Pop Hits 2",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Wii Sports",
-            "platform": "Wii",
+            "title": "SingStar Pop Hits 3",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -290,13 +721,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 79,
+        "effectiveListingPrice": 12,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 26.33,
+          "bundleUnitPrice": 4,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.038
+          "identifiedValueDensity": 0.25
         },
         "evidence": {
           "positive": {
@@ -305,164 +736,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 79,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "d1eeacb5a19a66dcf685246599e68182d02905d1d4ec6e5c8c364c1755bf3d0f"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11189921948",
-      "title": "Lot Mario Party 4 5 6 7 GameCube japonais complets",
-      "price": "79.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11189921948-lot-mario-party-4-5-6-7-gamecube-japonais-complets",
-      "components": [
-        {
-          "label": "Mario Party 4",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Party 5",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Party 6",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mario Party 7",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Mario Party 4",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Party 5",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Party 6",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mario Party 7",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 79,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 19.75,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0506
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 79,
+            "listingWideAskingPrice": 12,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -470,206 +744,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3c3f3fa33a6095670981c1e853dc5c63de0a893a25fee869cccf48ded51bea5b"
+      "visualInputFingerprint": "c09fe1e0a7bf418895aab9ddb370d56cc622d3d06161cdb48bd6c0c1278cbc9c"
     },
     {
       "source": "vinted",
-      "listingId": "11189835227",
-      "title": "Lot complet Nintendo GameCube DOL-001 – entièrement nettoyée et dépoussiérée",
-      "price": "85.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11189835227-lot-complet-nintendo-gamecube-dol-001-entierement-nettoyee-et-depoussieree",
-      "components": [
-        {
-          "label": "Nintendo GameCube AV Cable",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Memory Card",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Power Supply",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube AV Cable",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Memory Card",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Power Supply",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 5,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 85,
-        "signals": {
-          "totalUnits": 5,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 17,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0588
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 85,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "f71f780f06250599f0edfd7d3a55a7cd91930c3aff4f5a796fbede8a55515466"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11190468264",
-      "title": "Silent Hill 2 para PS2 PAL España. Pack con DVD",
-      "price": "98.00",
+      "listingId": "11190049488",
+      "title": "Portefeuille design console Sony PlayStation 2 PS2 noir cuir Végan vintage pour collection",
+      "price": "50.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11190468264-silent-hill-2-para-ps2-pal-espana-pack-con-dvd",
+      "url": "https://www.vinted.pt/items/11190049488-portefeuille-design-console-sony-playstation-2-ps2-noir-cuir-vegan-vintage-pour-collection",
       "components": [
         {
-          "label": "Silent Hill 2",
-          "type": "game",
+          "label": "PlayStation 2 Wallet",
+          "type": "accessory",
           "platform": "PS2",
-          "edition": "Special Edition",
-          "region": "PAL",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -683,9 +774,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Silent Hill 2",
+            "title": "PlayStation 2 Wallet",
             "platform": "PS2",
-            "edition": "Special Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -709,13 +799,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 98,
+        "effectiveListingPrice": 50,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 98,
+          "bundleUnitPrice": 50,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0102
+          "identifiedValueDensity": 0.02
         },
         "evidence": {
           "positive": {
@@ -724,15 +814,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 98,
+            "listingWideAskingPrice": 50,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1fec46f9f800cde579b78055160bca33840bd3c2fd1e633d7b39b5c57fc99e09"
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "f4f1a4ec8c8c806b402206cfa9bb8e080f233a8274aef3b0745ad5df2c03ed87"
     }
   ]
 }

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T19:23:00.606Z
+Generated: 2026-12-12T20:23:19.815Z
 Detail provider: direct-browser
-New candidates received: 158
+New candidates received: 206
 Carried from previous queue: 299
-Review queue considered: 457
-Uncached candidates before retention: 455
+Review queue considered: 505
+Uncached candidates before retention: 501
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 155 (0 stale + 155 over capacity)
+Evicted by queue retention: 201 (0 stale + 201 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBC | Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC | 30.00 EUR | — | GBC confirmed | Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC - Juegos fabricados recientemente (repros). 🎮 Zelda Oracle of Ages. 🎮 Zelda Oracle of Seasons. 🎮 Zelda Link's Awakening DX. 🌍 Idioma inglé… | — | [Open on Vinted](https://www.vinted.pt/items/11180226836-pack-3-zelda-oracle-ages-seasons-links-awakening-dx-gbc) |
+| Zelda NES | The Legend of Zelda (NES) | 70.00 EUR | — | NES confirmed | The Legend of Zelda (NES) - The Legend of Zelda Sur Nintendo Entertainment Système (NES). Avec fourreau Le jeu est testé et parfaitement fonctionnel. La sauvegarde également Les photos correspondent … | — | [Open on Vinted](https://www.vinted.pt/items/10760454387-the-legend-of-zelda-nes) |
 
 ## Deferred
 
 - Jeu NES Zelda 2 The Adventure of Link Pal B 1985 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -108,8 +107,8 @@ Terminal detail failures evicted: 0
 - The leyend of zelda,primera versión de esta saga para la Nintendo nes(precio a convenir) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (met handleiding) - Nintendo Entertainment System (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu The Legend of Zelda-NES — remains in bounded persistent queue; detail budget exhausted for this run
 - the legend of zelda nes – magnifique cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +324,11 @@ Terminal detail failures evicted: 0
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - ot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Tears of the Kingdom Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Tekken 5 PS2 Platinum Solo Custodia Box Only — Obvious non-game/accessory/packaging listing
-- Chargeur joy-con switch — Obvious non-game/accessory/packaging listing
+- Lot accessoires Nintendo Switch édition Animal Crossing — Obvious non-game/accessory/packaging listing
+- Accessoires, Nintendo switch — Obvious non-game/accessory/packaging listing
+- Accesorios para juego Nintendo Switch sports — Obvious non-game/accessory/packaging listing
+- Soporte Vertical PS2 Fat SCPH-10040 Sony Japan — Obvious non-game/accessory/packaging listing
