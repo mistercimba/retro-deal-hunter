@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T14:25:40.163Z",
+    "generatedAt": "2026-12-12T17:25:25.600Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -26,20 +26,20 @@
     "disabledByAcquiredTargetCount": 21,
     "feedbackSuppressedCount": 240,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 95,
-      "terminal-card:unsupported-platform": 130,
+      "terminal-card:standalone-accessory": 90,
+      "terminal-card:unsupported-platform": 135,
       "terminal-card:per-item-catalogue": 13,
       "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1442,
+    "directLinksFound": 1447,
     "candidates": 2,
-    "eligible": 74,
+    "eligible": 106,
     "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19436,
-    "reviewQueueRemaining": 19436,
+    "detailDeferred": 19364,
+    "reviewQueueRemaining": 19364,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -75,7 +75,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -130,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 78,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -217,7 +217,7 @@
           "query": "lote game boy color",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -250,19 +250,19 @@
           "query": "lote nintendo 3ds",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 80,
           "seenStreak": 2,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Console Lead",
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 90,
-          "seenStreak": 0,
+          "uniqueIds": 88,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -284,7 +284,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -294,7 +294,7 @@
           "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -339,7 +339,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -383,7 +383,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -416,7 +416,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -459,8 +459,8 @@
           "query": "jogos mega drive",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
-          "seenStreak": 0,
+          "uniqueIds": 41,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -477,20 +477,20 @@
       "failedThisRun": 0,
       "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 7,
+      "imagesSelected": 8,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 86268,
+      "elapsedMs": 17631,
       "provider": {
         "apiRequests": 4,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 1,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 3,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
@@ -500,12 +500,12 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 173
+        "completed": 251
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
@@ -518,325 +518,37 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDIo9eT",
-      "url": "https://www.olx.pt/d/anuncio/pack-do-jogos-ps2-IDIo9eT.html",
-      "title": "Pack do jogos Ps2",
-      "description": "Devil may cry 3 special editon completo - 10€ Broken sword sleeping dogs completo - 8€ Baldurs gate 2 dark alliance sem manual - 10€ Onimisha 2 completo - 10€ King Kong collectors edition completo - 9€ Dragon ball budokai tenkaichi sem manual - 9€ Preco pelo pack 55€",
-      "price": 55,
+      "id": "IDJLeXR",
+      "url": "https://www.olx.pt/d/anuncio/pack-2-jogos-power-rangers-sega-mega-drive-IDJLeXR.html",
+      "title": "Pack 2 Jogos Power Rangers – SEGA Mega Drive",
+      "description": "Vendo conjunto de 2 jogos clássicos da SEGA Mega Drive: Mighty Morphin Power Rangers (1994) Mighty Morphin Power Rangers The Movie (1995) Dois jogos clássicos dos Power Rangers, ideais para colecionadores e fãs da Mega Drive. Cartuchos originais. Vendidos em conjunto.",
+      "price": 24.9,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vxe90nxod7aj3-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/u5rvz8gllpun3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vxe90nxod7aj3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vxe90nxod7aj3-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u5rvz8gllpun3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u5rvz8gllpun3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-12T14:34:42.150Z",
+      "fetchedAt": "2026-12-12T17:31:46.442Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Pack do jogos Ps2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 55,
+        "advertisedTitle": "Pack 2 Jogos Power Rangers – SEGA Mega Drive",
+        "advertisedPlatform": "Mega Drive",
+        "advertisedPrice": 24.9,
         "currency": "EUR",
-        "description": "Devil may cry 3 special editon completo - 10€ Broken sword sleeping dogs completo - 8€ Baldurs gate 2 dark alliance sem manual - 10€ Onimisha 2 completo - 10€ King Kong collectors edition completo - 9€ Dragon ball budokai tenkaichi sem manual - 9€ Preco pelo pack 55€",
+        "description": "Vendo conjunto de 2 jogos clássicos da SEGA Mega Drive: Mighty Morphin Power Rangers (1994) Mighty Morphin Power Rangers The Movie (1995) Dois jogos clássicos dos Power Rangers, ideais para colecionadores e fãs da Mega Drive. Cartuchos originais. Vendidos em conjunto.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vxe90nxod7aj3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vxe90nxod7aj3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "manual 10 onimisha 2 completo 10 king kong collectors edition completo 9 dragon ball budokai tenkaichi sem manual 9 preco pelo pack 55"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "PS2 games collection",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 6,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Devil May Cry 3: Dante's Awakening Special Edition",
-            "platform": "PS2",
-            "edition": "Special Edition",
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Broken Sword: The Sleeping Dragon",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Baldur's Gate: Dark Alliance",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Onimusha 2: Samurai's Destiny",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Peter Jackson's King Kong: The Official Game of the Movie Limited Collector's Edition",
-            "platform": "PS2",
-            "edition": "Collector's Edition",
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Dragon Ball Z: Budokai Tenkaichi",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack do jogos Ps2",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 100,
-      "effectivePrice": 55,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 55,
-        "effectivePrice": 55,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": true,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "PS2",
-          "query": "jogos ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "broken",
-        "headlinePriceEur": 55,
-        "headlineVariantStatus": "broken",
-        "effectivePriceEur": 55,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 10,
-            "status": "broken",
-            "evidence": "Devil may cry 3 special editon completo - 10€ Broken sword sleeping dogs completo - 8€ Baldurs gate 2 dark alliance sem manual - 10€ Onimisha 2 completo - 10€ King Kong collectors edition completo - 9€ Dragon ball budoka"
-          },
-          {
-            "priceEur": 8,
-            "status": "broken",
-            "evidence": "Devil may cry 3 special editon completo - 10€ Broken sword sleeping dogs completo - 8€ Baldurs gate 2 dark alliance sem manual - 10€ Onimisha 2 completo - 10€ King Kong collectors edition completo - 9€ Dragon ball budoka"
-          },
-          {
-            "priceEur": 10,
-            "status": "broken",
-            "evidence": "Devil may cry 3 special editon completo - 10€ Broken sword sleeping dogs completo - 8€ Baldurs gate 2 dark alliance sem manual - 10€ Onimisha 2 completo - 10€ King Kong collectors edition completo - 9€ Dragon ball budoka"
-          },
-          {
-            "priceEur": 10,
-            "status": "broken",
-            "evidence": "Devil may cry 3 special editon completo - 10€ Broken sword sleeping dogs completo - 8€ Baldurs gate 2 dark alliance sem manual - 10€ Onimisha 2 completo - 10€ King Kong collectors edition completo - 9€ Dragon ball budoka"
-          },
-          {
-            "priceEur": 9,
-            "status": "broken",
-            "evidence": "Devil may cry 3 special editon completo - 10€ Broken sword sleeping dogs completo - 8€ Baldurs gate 2 dark alliance sem manual - 10€ Onimisha 2 completo - 10€ King Kong collectors edition completo - 9€ Dragon ball budoka"
-          },
-          {
-            "priceEur": 9,
-            "status": "broken",
-            "evidence": "Devil may cry 3 special editon completo - 10€ Broken sword sleeping dogs completo - 8€ Baldurs gate 2 dark alliance sem manual - 10€ Onimisha 2 completo - 10€ King Kong collectors edition completo - 9€ Dragon ball budoka"
-          },
-          {
-            "priceEur": 55,
-            "status": "broken",
-            "evidence": "Devil may cry 3 special editon completo - 10€ Broken sword sleeping dogs completo - 8€ Baldurs gate 2 dark alliance sem manual - 10€ Onimisha 2 completo - 10€ King Kong collectors edition completo - 9€ Dragon ball budoka"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants",
-          "headline-price-unit-broken"
-        ],
-        "recommendationBlocked": true,
-        "blockerReason": "headline-price-unit-broken"
-      },
-      "automatedValuationBlocker": "description:headline-price-unit-broken",
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-12T11:26:29.836Z",
-        "detailSelectedAt": "2026-12-12T14:32:30.318Z",
-        "detailFetchedAt": "2026-12-12T14:34:42.150Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDICXP9",
-      "url": "https://www.olx.pt/d/anuncio/lote-jogos-playstation-ps1-IDICXP9.html",
-      "title": "Lote Jogos PlayStation PS1",
-      "description": "Lote de 4 jogos para PlayStation (PS1) (nota: Jogo 007 já foi vendido)",
-      "price": 40,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vx987g93cmhc1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vx987g93cmhc1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ue0xt16qxst32-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/533bjjnunun3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vx987g93cmhc1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-12T14:34:40.599Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote Jogos PlayStation PS1",
-        "advertisedPlatform": "PS1",
-        "advertisedPrice": 40,
-        "currency": "EUR",
-        "description": "Lote de 4 jogos para PlayStation (PS1) (nota: Jogo 007 já foi vendido)",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vx987g93cmhc1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ue0xt16qxst32-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/533bjjnunun3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vx987g93cmhc1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u5rvz8gllpun3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u5rvz8gllpun3-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 4,
+          "statedCount": 2,
           "soldSignal": true,
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
@@ -845,38 +557,8 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "007: Tomorrow Never Dies",
-            "platform": "PlayStation",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Gran Turismo",
-            "platform": "PlayStation",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Viva Football",
-            "platform": "PlayStation",
+            "label": "Mighty Morphin Power Rangers",
+            "platform": "Mega Drive",
             "edition": null,
             "region": "PAL",
             "confidence": 0.95,
@@ -890,8 +572,8 @@
           },
           {
             "type": "game",
-            "label": "FIFA Football 2002",
-            "platform": "PlayStation",
+            "label": "Mighty Morphin Power Rangers The Movie",
+            "platform": "Mega Drive",
             "edition": null,
             "region": "PAL",
             "confidence": 0.95,
@@ -905,12 +587,27 @@
           },
           {
             "type": "game",
-            "label": "FIFA Soccer 96",
-            "platform": "PlayStation",
+            "label": "Mighty Morphin Power Rangers",
+            "platform": "Mega Drive",
             "edition": null,
             "region": "PAL",
             "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mighty Morphin Power Rangers The Movie",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -928,8 +625,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote Jogos PlayStation PS1",
-          "advertisedPlatform": "PS1",
+          "advertisedTitle": "Pack 2 Jogos Power Rangers – SEGA Mega Drive",
+          "advertisedPlatform": "Mega Drive",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -948,31 +645,31 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "PS1",
-      "identifiedTarget": "PS1",
+      "platform": "Mega Drive",
+      "identifiedTarget": "Mega Drive",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
+      "discoveryPriority": 70,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote ps1",
+          "label": "Sega",
+          "query": "jogos mega drive",
           "overlapTerms": [
-            "lote",
-            "ps1"
+            "mega",
+            "drive"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
       "priority": 125,
-      "dealScore": 70,
-      "effectivePrice": 40,
+      "dealScore": 105,
+      "effectivePrice": 24.9,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
+        "advertisedPrice": 24.9,
+        "effectivePrice": 24.9,
         "saleMode": "advertised",
         "note": null
       },
@@ -980,8 +677,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "lote ps1"
+          "label": "Sega",
+          "query": "jogos mega drive"
         }
       ],
       "verdict": "REVIEW",
@@ -994,9 +691,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
+        "headlinePriceEur": 24.9,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
+        "effectivePriceEur": 24.9,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1006,9 +703,210 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-11T11:25:32.663Z",
-        "detailSelectedAt": "2026-12-11T17:31:09.285Z",
-        "detailFetchedAt": "2026-12-12T14:34:40.599Z",
+        "firstDirectObservedAt": "2026-12-12T14:25:40.163Z",
+        "detailSelectedAt": "2026-12-12T17:30:52.470Z",
+        "detailFetchedAt": "2026-12-12T17:31:46.442Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJmYR9",
+      "url": "https://www.olx.pt/d/anuncio/lote-jogos-sega-dreamcast-originais-classicos-IDJmYR9.html",
+      "title": "Lote Jogos Sega Dreamcast Originais - Classicos",
+      "description": "Lote de jogos originais para Sega Dreamcast em bom estado. Todos a funcionar sem problemas. Vários títulos clássicos da consola retro (ver fotos). Ideal para colecionadores. Todos incluem capa e manual.",
+      "price": 60,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/37a1grozsda61-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-12T17:31:11.305Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote Jogos Sega Dreamcast Originais - Classicos",
+        "advertisedPlatform": "Dreamcast",
+        "advertisedPrice": 60,
+        "currency": "EUR",
+        "description": "Lote de jogos originais para Sega Dreamcast em bom estado. Todos a funcionar sem problemas. Vários títulos clássicos da consola retro (ver fotos). Ideal para colecionadores. Todos incluem capa e manual.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/37a1grozsda61-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/z71q1ydgm8es1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "problemas"
+          ]
+        },
+        "visualEvidence": [
+          {
+            "type": "item-count",
+            "label": "3 Sega Dreamcast games",
+            "platform": "Dreamcast",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sega GT",
+            "platform": "Dreamcast",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "UEFA Dream Soccer",
+            "platform": "Dreamcast",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Snow Surfers",
+            "platform": "Dreamcast",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote Jogos Sega Dreamcast Originais - Classicos",
+          "advertisedPlatform": "Dreamcast",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Dreamcast",
+      "identifiedTarget": "Dreamcast",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos retro",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 60,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 60,
+        "effectivePrice": 60,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos retro"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 60,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 60,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-11-30T17:24:22.460Z",
+        "detailSelectedAt": "2026-12-01T05:32:09.161Z",
+        "detailFetchedAt": "2026-12-12T17:31:11.305Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1018,5 +916,5 @@
       }
     }
   ],
-  "generationId": "955d39b6-c314-4809-83b3-2c7e7c3a1a58"
+  "generationId": "f69989cb-5092-406f-b54a-e5df1428b45a"
 }
