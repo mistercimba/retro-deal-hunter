@@ -1,18 +1,13 @@
 # New OLX retro candidates
 
-Generated: 2026-12-12T20:25:31.785Z
-Candidates: 9
+Generated: 2026-12-12T23:25:38.877Z
+Candidates: 4
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | Switch | Estojo/Caixa porta jogos Nintendo Switch, Tema: Dragon Ball Z - espaço para guardar 24 jogos | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/estojo-caixa-porta-jogos-nintendo-switch-tema-dragon-ball-z-espao-para-guardar-24-jogos-IDJDZOs.html) |
-| Bundle | Wii | Lote 7 Jogos Nintendo Wii (Need For Speed, Just Dance, Wii Sports Resort) | 12,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-7-jogos-nintendo-wii-need-for-speed-just-dance-wii-sports-resort-IDJxOMm.html) |
-| Bundle | Mega Drive | Pack 4 Jogos SEGA Mega Drive – FIFA, World Cup e Super Hang-On | 19,90 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/pack-4-jogos-sega-mega-drive-fifa-world-cup-e-super-hang-on-IDJLfKX.html) |
-| Bundle | Mega Drive | Pack 2 Cartuchos Mega Games 6 – SEGA Mega Drive – 12 Jogos | 24,90 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/pack-2-cartuchos-mega-games-6-sega-mega-drive-12-jogos-IDJLeZz.html) |
-| Bundle | PS2 | Conjunto Buzz PS2 (comandos + jogo) | 35,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/conjunto-buzz-ps2-comandos-jogo-IDJLfC6.html) |
-| Bundle | PS1 | Lote Jogos PlayStation 1 (PS1 PAL) – Final Fantasy VI, VII, IX, Kartia, Breath of Fire III e mais | 120,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-jogos-playstation-1-ps1-pal-final-fantasy-vi-vii-ix-kartia-breath-of-fire-iii-e-mais-IDJL7KG.html) |
-| Single | Zelda | Legend od Zelda Ocarina of Time Remake | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/legend-od-zelda-ocarina-of-time-remake-IDJLf6G.html) |
-| Single | Switch | Zelda Breath of Wild - Nintendo Switch | 40,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-breath-of-wild-nintendo-switch-IDJLfAI.html) |
-| Single | Zelda | Zelda Ocarina of Time | 55,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-IDJLgnG.html) |
+| Bundle | DS | Jogo 4 Game Fun Pack (Monopoly + 3 games) (Nintendo DS) | 8,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogo-4-game-fun-pack-monopoly-3-games-nintendo-ds-IDHPKUW.html) |
+| Bundle | 3DS | Lote 4 Jogos Nintendo 3DS - Pokémon Sun, Pokémon Moon, Super Mario Maker e Bros 2 | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-4-jogos-nintendo-3ds-pokmon-sun-pokmon-moon-super-mario-maker-e-bros-2-IDJKPFe.html) |
+| Bundle | GBC | Lote Jogos Gameboy Color | 60,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-jogos-gameboy-color-IDJhkvK.html) |
+| Single | N64 | Zelda Ocarina of Time n64 | 50,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-n64-IDHLTeM.html) |
