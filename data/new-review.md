@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T22:23:23.315Z
+Generated: 2026-12-12T23:23:11.572Z
 Detail provider: direct-browser
-New candidates received: 178
+New candidates received: 140
 Carried from previous queue: 299
-Review queue considered: 477
-Uncached candidates before retention: 476
+Review queue considered: 439
+Uncached candidates before retention: 438
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 176 (0 stale + 176 over capacity)
+Evicted by queue retention: 138 (0 stale + 138 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | The legend of Zelda  NES | 70.00 EUR | — | NES confirmed | The legend of Zelda NES - Jogo da Nintendo nes the legend of Zelda | — | [Open on Vinted](https://www.vinted.pt/items/10648927993-the-legend-of-zelda-nes) |
+| Zelda NES | Zelda 2 the adventure of Link NES | 70.00 EUR | — | NES confirmed | Zelda 2 the adventure of Link NES - Jogo Zelda 2 the adventure of Link | — | [Open on Vinted](https://www.vinted.pt/items/10648963542-zelda-2-the-adventure-of-link-nes) |
 
 ## Deferred
 
 - Jeu NES Zelda 2 The Adventure of Link Pal B 1985 — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 the adventure of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto Zelda 2 nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube noire en boîte . Console + jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +323,9 @@ Terminal detail failures evicted: 0
 - Lot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - ot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux vidéo nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo switch 2 the legend of zelda 40th anniversary edition console neuve scellée — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Switch: Zelda - Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
+- Juego The Legend os Zelda Breath of the Wild Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Chargeur secteur Nintendo Switch Parfait état — Obvious non-game/accessory/packaging listing
+- Accessoires Nintendo Sports pour switch — Obvious non-game/accessory/packaging listing
