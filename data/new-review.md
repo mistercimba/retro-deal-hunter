@@ -1,10 +1,10 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T14:23:01.229Z
+Generated: 2026-12-12T15:23:20.036Z
 Detail provider: direct-browser
-New candidates received: 165
+New candidates received: 166
 Carried from previous queue: 299
-Review queue considered: 464
+Review queue considered: 465
 Uncached candidates before retention: 463
 Retained for detail queue: 300/300 max
 Evicted by queue retention: 163 (0 stale + 163 over capacity)
@@ -14,7 +14,7 @@ Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette collection. Une cartouche unique. Cette compilation Zelda rassemble le plus grand nombre de titres jamais publiés sur GB… | — | [Open on Vinted](https://www.vinted.pt/items/11177008653-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda NES | Zelda 1 Nintendo NES | 70.00 EUR | — | NES confirmed | Zelda 1 Nintendo NES - Zelda 1 Nintendo NES FAH, très bon état, non jauni, un léger accro sur l'étiquette sur le dessus du jeu (voir photo), entièrement démonté et nettoyé, testé et fonctionnel. Pile… | — | [Open on Vinted](https://www.vinted.pt/items/11011008868-zelda-1-nintendo-nes) |
 
 ## Deferred
 
 - Pack 3 Zelda Oracle Ages Seasons Link's Awakening DX GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES Zelda 2 The Adventure of Link Pal B 1985 — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of Link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES (Cartouche dorée officielle FRA + Fourreau officiel Nintendo ) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -38,6 +37,7 @@ Terminal detail failures evicted: 0
 - Zelda 2 the adventure of Link NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto Zelda 2 nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- Gamecube noire en boîte . Console + jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Game Cube violette - 2 manettes - 6 jeux dont Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -52,7 +52,6 @@ Terminal detail failures evicted: 0
 - Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube - Paper Mario, Zelda, Soulcalibur, Worms — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
-- Gamecube noire en boîte . Console + jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
@@ -281,6 +280,8 @@ Terminal detail failures evicted: 0
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jaquette Nintendo Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube viewtiful Joe 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -303,6 +304,7 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
@@ -313,6 +315,7 @@ Terminal detail failures evicted: 0
 - Lot carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 4 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,10 +325,8 @@ Terminal detail failures evicted: 0
 - Lot de 2 DK Bongos Nintendo GameCube (1 avec boîte + 1 sans boîte) — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube – Smash Bros Melee, SoulCalibur II, DBZ Budokai 2, Sega Soccer Slam, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de jeux 7 Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda tears of the kingdom nintendo switch neuf sous blister mais boite cassée prix ferme — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Pack accessoires sports switch (neuf) — Obvious non-game/accessory/packaging listing
+- Lot manettes gamecube — Obvious non-game/accessory/packaging listing
+- Soporte organizador de juegos PS5 / PS4 / Xbox / Switch – LinYuvo KP06 (18 cajas) — Obvious non-game/accessory/packaging listing
