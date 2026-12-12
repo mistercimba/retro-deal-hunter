@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T02:23:58.282Z",
+    "generatedAt": "2026-12-12T05:23:52.909Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 226,
+    "feedbackSuppressedCount": 227,
     "feedbackSuppressedReasons": {
+      "terminal-card:standalone-accessory": 88,
       "terminal-card:unsupported-platform": 122,
       "terminal-card:per-item-catalogue": 14,
-      "terminal-card:standalone-accessory": 87,
       "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1520,
-    "candidates": 4,
-    "eligible": 102,
-    "newCandidates": 4,
+    "directLinksFound": 1521,
+    "candidates": 3,
+    "eligible": 112,
+    "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19323,
-    "reviewQueueRemaining": 19323,
+    "detailDeferred": 19312,
+    "reviewQueueRemaining": 19312,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -438,7 +438,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -470,26 +470,26 @@
     "visualAnalysis": {
       "enabled": true,
       "queuedForVisual": 91,
-      "attemptedListings": 6,
-      "completedThisRun": 89,
-      "cacheHitsThisRun": 85,
+      "attemptedListings": 4,
+      "completedThisRun": 91,
+      "cacheHitsThisRun": 87,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 2,
+      "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 28,
+      "imagesSelected": 21,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 129867,
+      "elapsedMs": 23532,
       "provider": {
-        "apiRequests": 7,
+        "apiRequests": 5,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
+        "primaryApiRequests": 1,
         "fallbackApiRequests": 4,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
@@ -500,17 +500,16 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 250,
-        "deferred": 2
+        "completed": 263
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 4,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,91 +518,54 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJfSNh",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-2-jogos-para-ps2-IDJfSNh.html",
-      "title": "Lote de 2 jogos para PS2",
-      "description": "Jogos como novos, cd's praticamente sem riscos, Killzone completo sendo que a capa é platinum mas o CD é o original como podem ver. O Gun vem sem manual. Ambos os jogos com vários idiomas sendo o inglês o principal.",
-      "price": 10,
+      "id": "IDINiEC",
+      "url": "https://www.olx.pt/d/anuncio/mario-mini-pack-kit-nintendo-ds-novo-selado-raro-IDINiEC.html",
+      "title": "Mario Mini Pack Kit Nintendo DS Novo/Selado/Raro",
+      "description": "Mario Mini Pack Kit Nintendo DS Official Nintendo Seal Licensed. Distributed by: BDA. Novo/Selado. ARTIGO RARO. Includes: - Protective Carry Case, - 3 x Replacement DS Lite Stylus, - DS Game Cartrdige Cases, - DS Lite Console Sticker. Vejam os meus outros anúncios, nas mais variadas categorias. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mesmo é feito pelos correios (consulte a tabela de preços nos CTT). Não são aceites devoluções, exceto em casos pontuais. O que vê nas fotos é o que recebe.",
+      "price": 45,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gg4qq4nhtw85-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/av6byuxl8sl7-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gg4qq4nhtw85-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/rrvqhc9xy0033-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/hws09rgwzjiz1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dxi96szpwdnr1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gg4qq4nhtw85-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/av6byuxl8sl7-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/r35hdko8msyc3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/av6byuxl8sl7-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-12T02:30:28.586Z",
+      "fetchedAt": "2026-12-12T05:29:43.908Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lote de 2 jogos para PS2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 10,
+        "advertisedTitle": "Mario Mini Pack Kit Nintendo DS Novo/Selado/Raro",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 45,
         "currency": "EUR",
-        "description": "Jogos como novos, cd's praticamente sem riscos, Killzone completo sendo que a capa é platinum mas o CD é o original como podem ver. O Gun vem sem manual. Ambos os jogos com vários idiomas sendo o inglês o principal.",
+        "description": "Mario Mini Pack Kit Nintendo DS Official Nintendo Seal Licensed. Distributed by: BDA. Novo/Selado. ARTIGO RARO. Includes: - Protective Carry Case, - 3 x Replacement DS Lite Stylus, - DS Game Cartrdige Cases, - DS Lite Console Sticker. Vejam os meus outros anúncios, nas mais variadas categorias. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mesmo é feito pelos correios (consulte a tabela de preços nos CTT). Não são aceites devoluções, exceto em casos pontuais. O que vê nas fotos é o que recebe.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gg4qq4nhtw85-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/rrvqhc9xy0033-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/hws09rgwzjiz1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dxi96szpwdnr1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gg4qq4nhtw85-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/av6byuxl8sl7-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/r35hdko8msyc3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/av6byuxl8sl7-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
           "soldSignal": false,
-          "exclusionSignal": true,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
-          "exclusions": [
-            "riscos killzone completo sendo que a capa e platinum mas o cd e o original como podem ver",
-            "manual"
-          ]
+          "exclusions": []
         },
         "visualEvidence": [
           {
-            "type": "game",
-            "label": "Gun",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Killzone",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "2 jogos para PS2",
-            "platform": "PS2",
+            "type": "accessory",
+            "label": "Mario Mini Pack Kit",
+            "platform": "DS",
             "edition": null,
             "region": null,
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
-            "count": 2,
+            "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -620,7 +582,405 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de 2 jogos para PS2",
+          "advertisedTitle": "Mario Mini Pack Kit Nintendo DS Novo/Selado/Raro",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "DS",
+      "identifiedTarget": "DS",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 105,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
+          "overlapTerms": [
+            "ds"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 45,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 45,
+        "effectivePrice": 45,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 45,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 45,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-12T02:23:58.282Z",
+        "detailSelectedAt": "2026-12-12T05:29:20.143Z",
+        "detailFetchedAt": "2026-12-12T05:29:43.908Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIxfBv",
+      "url": "https://www.olx.pt/d/anuncio/43-jogos-ps2-e-psone-ps1-psx-varios-novos-preos-IDIxfBv.html",
+      "title": "43 Jogos ps2 e psone ps1 psx varios ( novos preços )",
+      "description": "Vários jogos ps2 e ps1 Capcom classics volume 1 e 2 (60) vendido Street fighter alpha anthology (44) Hyper street fighter 30 Ico edição especial 30 vendido Shadow of colossus 28 vendido Taito legends 1 e 2 (35) vendido Sega mega drive collection 20 Colecao Tomb raider 4 jogos 40 Sphinx 15 Vexx 15 Legend of kay 15 Crash bandicoot nitro 10 Jak and dexter 2 10 Jak and dexter 3 10 Fahrenheit 12 Alone in the dark 10 Grand turismo prologue 6 Wrc 6 Soul reaver 2 15 Star wars 4 Ratchet and clank 10 vendido God of war 16 Pitfall 12 So cd Ratchet and clank 6 vendido Ratchet and clank loaded 6 vendido Snk arcade classics volume 1 ( 20) Midway arcade treasures 2 ( 20) Jogos ps1 Crash bandicoot 2 22 Crash bandicoot 3 bl 27 Crash bandicoot 3 platinum cd com alguns riscos 12 Mortal kombat triology 27 Tomb raider 3 15 Tomb raider 4 15 So cd Raiden project ( raro) 25 Tomb raider 3 7 Tomb raider 7 Tekken 3 10 Boxing 3 Bust a move 4 5 Envio via CTT portes a cargo do comprador entrego em mãos na rinchoa preços a partir dos 3 euros para os jogos só cd. Os outros preços a combinar excepto os que têm o valor em frente. Faço descontos se levar 3 ou mais jogos envio fotos detalhadas aos verdadeiros interessados",
+      "price": 60,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/px1s9970invt2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/px1s9970invt2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ietxaalu8l7r1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fo1i3tzow8vm1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qd9ccqov62n82-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yufryw7i2w8t3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/px1s9970invt2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-12T05:31:19.570Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "43 Jogos ps2 e psone ps1 psx varios ( novos preços )",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 60,
+        "currency": "EUR",
+        "description": "Vários jogos ps2 e ps1 Capcom classics volume 1 e 2 (60) vendido Street fighter alpha anthology (44) Hyper street fighter 30 Ico edição especial 30 vendido Shadow of colossus 28 vendido Taito legends 1 e 2 (35) vendido Sega mega drive collection 20 Colecao Tomb raider 4 jogos 40 Sphinx 15 Vexx 15 Legend of kay 15 Crash bandicoot nitro 10 Jak and dexter 2 10 Jak and dexter 3 10 Fahrenheit 12 Alone in the dark 10 Grand turismo prologue 6 Wrc 6 Soul reaver 2 15 Star wars 4 Ratchet and clank 10 vendido God of war 16 Pitfall 12 So cd Ratchet and clank 6 vendido Ratchet and clank loaded 6 vendido Snk arcade classics volume 1 ( 20) Midway arcade treasures 2 ( 20) Jogos ps1 Crash bandicoot 2 22 Crash bandicoot 3 bl 27 Crash bandicoot 3 platinum cd com alguns riscos 12 Mortal kombat triology 27 Tomb raider 3 15 Tomb raider 4 15 So cd Raiden project ( raro) 25 Tomb raider 3 7 Tomb raider 7 Tekken 3 10 Boxing 3 Bust a move 4 5 Envio via CTT portes a cargo do comprador entrego em mãos na rinchoa preços a partir dos 3 euros para os jogos só cd. Os outros preços a combinar excepto os que têm o valor em frente. Faço descontos se levar 3 ou mais jogos envio fotos detalhadas aos verdadeiros interessados",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/px1s9970invt2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ietxaalu8l7r1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fo1i3tzow8vm1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qd9ccqov62n82-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yufryw7i2w8t3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/px1s9970invt2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 4,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Tomb Raider: Underworld",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tomb Raider: Anniversary",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tomb Raider: Legend",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tomb Raider: The Angel of Darkness",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Crash Bandicoot: The Wrath of Cortex",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ico",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Shadow of the Colossus",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sega Mega Drive Collection",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Fahrenheit",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Street Fighter Alpha Anthology",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Street Fighter III: 3rd Strike - Fight for the Future",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Taito Legends 2",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Legacy of Kain: Soul Reaver 2",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Capcom Classics Collection Volume 2",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Capcom Classics Collection",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Taito Legends",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Alone in the Dark: The New Nightmare",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "43 Jogos ps2 e psone ps1 psx varios ( novos preços )",
           "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
@@ -640,31 +1000,21 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote ps2",
-          "overlapTerms": [
-            "lote",
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 120,
+      "matchedQueryEvidence": [],
       "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 10,
+      "priority": 120,
+      "dealScore": 100,
+      "effectivePrice": 60,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
+        "advertisedPrice": 60,
+        "effectivePrice": 60,
         "saleMode": "advertised",
         "note": null
       },
@@ -672,8 +1022,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "lote ps2"
+          "label": "Sega",
+          "query": "jogos mega cd"
         }
       ],
       "verdict": "REVIEW",
@@ -686,9 +1036,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
+        "headlinePriceEur": 60,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
+        "effectivePriceEur": 60,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -698,9 +1048,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-08T20:25:35.852Z",
-        "detailSelectedAt": "2026-12-08T23:29:59.205Z",
-        "detailFetchedAt": "2026-12-12T02:30:28.586Z",
+        "firstDirectObservedAt": "2026-12-07T11:25:26.594Z",
+        "detailSelectedAt": "2026-12-07T14:29:45.632Z",
+        "detailFetchedAt": "2026-12-12T05:31:19.570Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -711,41 +1061,45 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJidxM",
-      "url": "https://www.olx.pt/d/anuncio/lote-jogos-ps3-e-ps2-black-ops-2-assassins-creed-2-street-fighter-IDJidxM.html",
-      "title": "Lote Jogos PS3 e PS2 (Black Ops 2, Assassin's Creed 2, Street Fighter)",
-      "description": "Vendo jogos para PlayStation 3 e PlayStation 2. Podem ser vendidos em conjunto ou em separado. O lote inclui: Call of Duty: Black Ops II (PS3): Caixa, manual e disco. Assassin's Creed II (PS3): Caixa e disco (inclui um panfleto extra do jogo Avatar). Caixa Marvel Ultimate Alliance (PS2): ATENÇÃO: O disco que se encontra no interior não é o da capa, mas sim o jogo Street Fighter EX3 (PS2). Lote completo: 20€ Venda individual: 8€ por cada jogo.",
-      "price": 20,
+      "id": "IDJL6Ai",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-nintendo-wiiconsola-jogos-e-acessrios-IDJL6Ai.html",
+      "title": "Conjunto Nintendo Wii::Consola, Jogos e acessórios",
+      "description": "Conjunto Nintendo Wii composto por: . Consola preta completamente funcional com os 2 cabos necessários e a barra de sensor, 2 comandos, o azul não está funcional. Acessórios: 1 carregador de comandos, 4 acessórios Wii Sports, um lightsaber Star Wars e 2 volantes. 3 jogos: Red Steel Samba de Amigo TNA Impact Wrestling Tudo em excelente estado e pronto para jogar. Veja as fotografias pois não aceito trocas neste produto. Ofereço fantásticos descontos na compra de conjuntos. Condições de compra: . entrega em mão em Braga, em Maximinos, com pagamento em dinheiro ou mbway; . envio via CTT com pagamento antecipado via MBWay. . os produtos são enviados tal como constam nas fotografias, se tem qualquer dúvida, disponha; . não são aceites trocas ou devoluções de produtos usados e novos já usados ou danificados; . entregas em mão, apenas a pessoas maiores de 18 anos de idade. Veja os meus outros anúncios. Qualquer questão, enviem mensagem. Façam as vossas propostas. AJMerchandiser desde 2012 no OlX, é sinónimo de Confiança, Qualidade e Segurança online com muitos artigos vendidos, com entrega em mão ou por correio, a satisfação do cliente é primordial.",
+      "price": 58,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/7nuy692yoqx71-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/p8ymr7j3uxja1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7nuy692yoqx71-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/dqe8zburw5ke1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ji08iktv2d42-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7nuy692yoqx71-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/p8ymr7j3uxja1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bwswqxdlfsn23-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7lt9zz93oeeg-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3kbstmc8hw3a2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/x5lf5ry4tc5u1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/p8ymr7j3uxja1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-12T02:30:34.849Z",
+      "fetchedAt": "2026-12-12T05:31:43.477Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lote Jogos PS3 e PS2 (Black Ops 2, Assassin's Creed 2, Street Fighter)",
-        "advertisedPlatform": "PS3",
-        "advertisedPrice": 20,
+        "advertisedTitle": "Conjunto Nintendo Wii::Consola, Jogos e acessórios",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 58,
         "currency": "EUR",
-        "description": "Vendo jogos para PlayStation 3 e PlayStation 2. Podem ser vendidos em conjunto ou em separado. O lote inclui: Call of Duty: Black Ops II (PS3): Caixa, manual e disco. Assassin's Creed II (PS3): Caixa e disco (inclui um panfleto extra do jogo Avatar). Caixa Marvel Ultimate Alliance (PS2): ATENÇÃO: O disco que se encontra no interior não é o da capa, mas sim o jogo Street Fighter EX3 (PS2). Lote completo: 20€ Venda individual: 8€ por cada jogo.",
+        "description": "Conjunto Nintendo Wii composto por: . Consola preta completamente funcional com os 2 cabos necessários e a barra de sensor, 2 comandos, o azul não está funcional. Acessórios: 1 carregador de comandos, 4 acessórios Wii Sports, um lightsaber Star Wars e 2 volantes. 3 jogos: Red Steel Samba de Amigo TNA Impact Wrestling Tudo em excelente estado e pronto para jogar. Veja as fotografias pois não aceito trocas neste produto. Ofereço fantásticos descontos na compra de conjuntos. Condições de compra: . entrega em mão em Braga, em Maximinos, com pagamento em dinheiro ou mbway; . envio via CTT com pagamento antecipado via MBWay. . os produtos são enviados tal como constam nas fotografias, se tem qualquer dúvida, disponha; . não são aceites trocas ou devoluções de produtos usados e novos já usados ou danificados; . entregas em mão, apenas a pessoas maiores de 18 anos de idade. Veja os meus outros anúncios. Qualquer questão, enviem mensagem. Façam as vossas propostas. AJMerchandiser desde 2012 no OlX, é sinónimo de Confiança, Qualidade e Segurança online com muitos artigos vendidos, com entrega em mão ou por correio, a satisfação do cliente é primordial.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7nuy692yoqx71-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/dqe8zburw5ke1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ji08iktv2d42-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7nuy692yoqx71-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/p8ymr7j3uxja1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bwswqxdlfsn23-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7lt9zz93oeeg-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3kbstmc8hw3a2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/x5lf5ry4tc5u1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/p8ymr7j3uxja1-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 3,
           "soldSignal": true,
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
@@ -753,12 +1107,12 @@
         },
         "visualEvidence": [
           {
-            "type": "game",
-            "label": "Street Fighter EX3",
-            "platform": "PS2",
+            "type": "console",
+            "label": "Nintendo Wii Console",
+            "platform": "Wii",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
+            "region": null,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -769,11 +1123,11 @@
           },
           {
             "type": "game",
-            "label": "Assassin's Creed II",
-            "platform": "PS3",
+            "label": "Red Steel",
+            "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.98,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -784,11 +1138,56 @@
           },
           {
             "type": "game",
-            "label": "Call of Duty: Black Ops II",
-            "platform": "PS3",
+            "label": "Samba de Amigo",
+            "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.98,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "TNA Impact! Wrestling",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Wii Remote",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Wii Steering Wheel",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -807,8 +1206,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote Jogos PS3 e PS2 (Black Ops 2, Assassin's Creed 2, Street Fighter)",
-          "advertisedPlatform": "PS3",
+          "advertisedTitle": "Conjunto Nintendo Wii::Consola, Jogos e acessórios",
+          "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -827,52 +1226,55 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 130,
+      "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote ps1",
+          "label": "Wii",
+          "query": "jogos nintendo wii",
           "overlapTerms": [
-            "lote"
+            "wii"
           ],
           "confidenceBonus": 5
         },
         {
-          "label": "Bundle",
-          "query": "lote ps2",
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
           "overlapTerms": [
-            "lote",
-            "ps2"
+            "wii"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
       "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 20,
-      "priceNote": null,
+      "dealScore": 65,
+      "effectivePrice": 58,
+      "priceNote": "Descrição indica preços desde 2012 EUR",
       "priceInterpretation": {
-        "advertisedPrice": 20,
-        "effectivePrice": 20,
-        "saleMode": "whole-lot",
-        "note": null
+        "advertisedPrice": 58,
+        "effectivePrice": 58,
+        "saleMode": "advertised",
+        "note": "Descrição indica preços desde 2012 EUR"
       },
       "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote ps1"
+          "query": "consola nintendo jogos"
         },
         {
-          "label": "Bundle",
-          "query": "lote ps2"
+          "label": "Wii",
+          "query": "jogos nintendo wii"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola"
         }
       ],
       "verdict": "REVIEW",
@@ -885,565 +1287,29 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 20,
+        "headlinePriceEur": 58,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 20,
+        "effectivePriceEur": 58,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Vendo jogos para PlayStation 3 e PlayStation 2. Podem ser vendidos em conjunto ou em separado. O lote inclui: Call of Duty: Black Ops II (PS3): Caixa, manual e disco. Assassin's Creed II (PS3): Caixa e disco (inclui um p"
-          },
-          {
-            "priceEur": 8,
-            "status": "unknown",
-            "evidence": "Vendo jogos para PlayStation 3 e PlayStation 2. Podem ser vendidos em conjunto ou em separado. O lote inclui: Call of Duty: Black Ops II (PS3): Caixa, manual e disco. Assassin's Creed II (PS3): Caixa e disco (inclui um p"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
+        "priceVariants": [],
+        "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-08T20:25:35.852Z",
-        "detailSelectedAt": "2026-12-08T23:29:59.205Z",
-        "detailFetchedAt": "2026-12-12T02:30:34.849Z",
+        "firstDirectObservedAt": "2026-12-10T23:25:19.722Z",
+        "detailSelectedAt": "2026-12-12T05:29:20.143Z",
+        "detailFetchedAt": "2026-12-12T05:31:43.477Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJhjXi",
-      "url": "https://www.olx.pt/d/anuncio/lote-jogos-gameboy-color-IDJhjXi.html",
-      "title": "Lote jogos Gameboy Color",
-      "description": "• Ronaldo V‑Football — 8€ • Looney Tunes: sylvester and tweety ! — vendido • rugrats time travelers — vendido • Super rc pro am — 15 € • V‑Rally (GB) — vendido Pac‑Man — vendido Preço total individual - 23€ Preço do lote - 20€",
-      "price": 20,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/wq8gnjjcqpsp1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wq8gnjjcqpsp1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wq8gnjjcqpsp1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-12T02:30:32.223Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote jogos Gameboy Color",
-        "advertisedPlatform": "GBC",
-        "advertisedPrice": 20,
-        "currency": "EUR",
-        "description": "• Ronaldo V‑Football — 8€ • Looney Tunes: sylvester and tweety ! — vendido • rugrats time travelers — vendido • Super rc pro am — 15 € • V‑Rally (GB) — vendido Pac‑Man — vendido Preço total individual - 23€ Preço do lote - 20€",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wq8gnjjcqpsp1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wq8gnjjcqpsp1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Super RC Pro-Am",
-            "platform": "Game Boy",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Rugrats Time Travelers",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Ronaldo V-Football",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "V-Rally",
-            "platform": "Game Boy",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pac-Man Special Colour Edition",
-            "platform": "GBC",
-            "edition": "Special Colour Edition",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sylvester and Tweety",
-            "platform": "GBC",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Game Boy cartridges lot overview",
-            "platform": "Game Boy",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 6,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote jogos Gameboy Color",
-          "advertisedPlatform": "GBC",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "GBC",
-      "identifiedTarget": "GBC",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 120,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote gameboy",
-          "overlapTerms": [
-            "lote",
-            "gameboy"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 75,
-      "effectivePrice": 20,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 20,
-        "effectivePrice": 20,
-        "saleMode": "whole-lot",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote gameboy"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 20,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 20,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 8,
-            "status": "unknown",
-            "evidence": "Ronaldo V‑Football — 8€"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Super rc pro am — 15 €"
-          },
-          {
-            "priceEur": 23,
-            "status": "unknown",
-            "evidence": "V‑Rally (GB) — vendido Pac‑Man — vendido Preço total individual - 23€ Preço do lote - 20€"
-          },
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "V‑Rally (GB) — vendido Pac‑Man — vendido Preço total individual - 23€ Preço do lote - 20€"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-11-29T11:24:28.587Z",
-        "detailSelectedAt": "2026-11-29T17:30:27.877Z",
-        "detailFetchedAt": "2026-12-12T02:30:32.223Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDHGHKr",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-3ds-e-ds-IDHGHKr.html",
-      "title": "Lote de jogos 3ds e ds",
-      "description": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 15€ Sonic Rush Adventure - 15€- vendido Heroes of Ruin - 15€ Entrego em mãos na Guarda. Envio pago pelo comprador. Qualquer dúvida que tenha mande mensagem.",
-      "price": 15,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/lt2eqojxcyk52-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/lt2eqojxcyk52-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/5rgviijoslyv1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/eeyqo0cvhwr43-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vghdhnlc97f02-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/lt2eqojxcyk52-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-12T02:31:04.322Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote de jogos 3ds e ds",
-        "advertisedPlatform": "3DS",
-        "advertisedPrice": 15,
-        "currency": "EUR",
-        "description": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 15€ Sonic Rush Adventure - 15€- vendido Heroes of Ruin - 15€ Entrego em mãos na Guarda. Envio pago pelo comprador. Qualquer dúvida que tenha mande mensagem.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/lt2eqojxcyk52-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/5rgviijoslyv1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/eeyqo0cvhwr43-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vghdhnlc97f02-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/lt2eqojxcyk52-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Sushi Striker: The Way of Sushido",
-            "platform": "3DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Lego Star Wars: The Force Awakens",
-            "platform": "3DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Heroes of Ruin",
-            "platform": "3DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sonic Rush Adventure",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Lego Marvel Super Heroes: Universe in Peril",
-            "platform": "3DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": true
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de jogos 3ds e ds",
-          "advertisedPlatform": "3DS",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          },
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "3DS",
-      "identifiedTarget": "3DS",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 120,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds",
-          "overlapTerms": [
-            "lote",
-            "ds"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 75,
-      "effectivePrice": 20,
-      "priceNote": "OLX mostra 15 EUR; descrição indica 20 EUR pelo lote",
-      "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": 20,
-        "saleMode": "whole-lot",
-        "note": "OLX mostra 15 EUR; descrição indica 20 EUR pelo lote"
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Vendo lote de jogos de 3ds e de ds assim como jogos em separado Lote - 20€ Sushi striker: The way of sushido - 15€- vendido Lego Marvel Super Heroes: Universe in Peril - 10€- vendido Lego Star Wars: The Force Awakens - 1"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-11-29T05:24:53.513Z",
-        "detailSelectedAt": "2026-11-29T11:30:32.815Z",
-        "detailFetchedAt": "2026-12-12T02:31:04.322Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
+        "detailDeferredRunsBeforeSelection": 10
       }
     }
   ],
-  "generationId": "b50c48fd-e629-45bd-930c-d66d1645756e"
+  "generationId": "d29cb334-41d8-4916-a48a-62c076324127"
 }
