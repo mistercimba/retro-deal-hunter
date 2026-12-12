@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T09:48:59.768Z",
+  "generatedAt": "2026-12-12T13:48:45.195Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
   "pagesFetched": 376,
-  "gameCount": 16533,
+  "gameCount": 16534,
   "categoryStats": [
     {
       "categoryFriendlyName": "3DS Jogos",
@@ -257,9 +257,9 @@
     {
       "categoryFriendlyName": "Switch Jogos",
       "platform": "Switch",
-      "nbHits": 1659,
-      "fetchedHits": 1659,
-      "uniqueHits": 1659,
+      "nbHits": 1660,
+      "fetchedHits": 1660,
+      "uniqueHits": 1660,
       "duplicateHits": 0,
       "firstPageHits": 100,
       "pagesFetched": 38,
@@ -269,7 +269,7 @@
       "maxPartitionDepth": 2,
       "partitionStrategy": "numeric-range:sellPrice",
       "observedNbHitsMin": 153,
-      "observedNbHitsMax": 1659,
+      "observedNbHitsMax": 1660,
       "complete": true,
       "incompleteReason": null
     },
@@ -3855,13 +3855,9 @@
       "cashPrice": 2,
       "exchangePrice": 3,
       "online": false,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja"
-      ],
-      "stores": [
-        "Braga Avenida Central"
-      ],
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496474058"
     },
     {
@@ -4326,7 +4322,6 @@
       ],
       "stores": [
         "Forum Algarve",
-        "Porto Alameda",
         "Telheiras",
         "Ubbo",
         "Vila Nova de Gaia Republica"
@@ -4419,6 +4414,7 @@
       ],
       "stores": [
         "Braga Parque",
+        "Centro Vasco Da Gama",
         "Forum Castelo Branco",
         "Porto Santa Catarina"
       ],
@@ -18731,7 +18727,6 @@
         "Aqua Portimao Shopping Centre",
         "Avenida Sao Joao Da Madeira",
         "Barra Shopping",
-        "Barreiro B Planet",
         "Coimbra",
         "Estacao Viana",
         "Forum Algarve",
@@ -20553,8 +20548,7 @@
         "Disponível online"
       ],
       "stores": [
-        "Avenida Sao Joao Da Madeira",
-        "Porto Alameda"
+        "Avenida Sao Joao Da Madeira"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496527730"
     },
@@ -47636,7 +47630,6 @@
         "Oeiras Parque",
         "Olhao Algarve Outlet",
         "Parque Nascente",
-        "Porto Alameda",
         "Porto Santa Catarina",
         "Rio Sul Shopping",
         "Ubbo",
@@ -55216,7 +55209,6 @@
         "Avenida Sao Joao Da Madeira",
         "Barra Shopping",
         "Braga Parque",
-        "Centro Vasco Da Gama",
         "Coimbra",
         "Forum Coimbra",
         "Forum Madeira",
@@ -63503,7 +63495,6 @@
         "Leiria Shopping",
         "Lisboa Chiado",
         "Loures Shopping",
-        "Madeira Shopping",
         "Maia Shopping",
         "Oeiras Parque",
         "Olhao Algarve Outlet",
@@ -68868,7 +68859,6 @@
         "Forum Algarve",
         "Forum Viseu",
         "Porto Alameda",
-        "Porto Santa Catarina",
         "Rio Sul Shopping",
         "Telheiras",
         "Ubbo",
@@ -76586,15 +76576,10 @@
       "sellPrice": 12,
       "cashPrice": 4,
       "exchangePrice": 5,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Centro Vasco Da Gama"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030917046469"
     },
     {
@@ -85412,15 +85397,10 @@
       "sellPrice": 20,
       "cashPrice": 7,
       "exchangePrice": 9,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Ubbo"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=4012927083253"
     },
     {
@@ -355899,7 +355879,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Loures Shopping",
         "Oeiras Parque"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1377AB"
@@ -359333,10 +359312,15 @@
       "sellPrice": 140,
       "cashPrice": 88,
       "exchangePrice": 102,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Forum Algarve"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1443CAB"
     },
     {
@@ -408064,15 +408048,10 @@
       "sellPrice": 15,
       "cashPrice": 3,
       "exchangePrice": 5,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Leiria Shopping"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030917019326"
     },
     {
@@ -410650,8 +410629,7 @@
       ],
       "stores": [
         "Braga Parque",
-        "Guimaraes Shopping",
-        "Leiria Shopping"
+        "Guimaraes Shopping"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=711719601043"
     },
@@ -413905,7 +413883,6 @@
         "Centro Vasco Da Gama",
         "Forum Algarve",
         "Forum Castelo Branco",
-        "Forum Montijo",
         "Porto Santa Catarina",
         "Torres Vedras Arena Shopping",
         "Ubbo",
@@ -415122,7 +415099,6 @@
         "Forum Algarve",
         "Forum Castelo Branco",
         "Forum Coimbra",
-        "Forum Madeira",
         "Guimaraes Shopping",
         "La Vie Funchal",
         "Lisboa Almirante",
@@ -417709,7 +417685,6 @@
         "Oeiras Parque",
         "Olhao Algarve Outlet",
         "Parque Nascente",
-        "Porto Alameda",
         "Porto Santa Catarina",
         "Rio Sul Shopping",
         "Serra Shopping",
@@ -418527,7 +418502,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Barra Shopping",
         "Centro Vasco Da Gama",
         "Estacao Viana",
@@ -418979,6 +418953,7 @@
         "Forum Viseu",
         "LA Vie Guarda",
         "Oeiras Parque",
+        "Parque Nascente",
         "Porto Alameda",
         "Porto Santa Catarina"
       ],
@@ -427505,10 +427480,15 @@
       "sellPrice": 50,
       "cashPrice": 22,
       "exchangePrice": 29,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Aqua Portimao Shopping Centre"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S419C"
     },
     {
@@ -429018,7 +428998,6 @@
         "Madeira Shopping",
         "Maia Shopping",
         "Oeiras Parque",
-        "Porto Santa Catarina",
         "Rio Sul Shopping",
         "Serra Shopping",
         "Telheiras",
@@ -431128,6 +431107,7 @@
         "Leiria Shopping",
         "Lisboa Almirante",
         "Maia Shopping",
+        "Parque Nascente",
         "Porto Santa Catarina",
         "Telheiras",
         "Vila Nova de Gaia Republica"
@@ -431186,7 +431166,6 @@
         "Lisboa Almirante",
         "Loures Shopping",
         "Maia Shopping",
-        "Oeiras Parque",
         "Porto Alameda",
         "Porto Santa Catarina",
         "Telheiras",
@@ -431696,6 +431675,7 @@
         "Forum Montijo",
         "Leiria Shopping",
         "Madeira Shopping",
+        "Parque Nascente",
         "Serra Shopping",
         "Telheiras",
         "Vila Nova de Gaia Republica"
@@ -435839,8 +435819,7 @@
         "Rio Sul Shopping",
         "Serra Shopping",
         "Telheiras",
-        "Torres Vedras Arena Shopping",
-        "Vila Real Nosso"
+        "Torres Vedras Arena Shopping"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=711719109617"
     },
@@ -436859,8 +436838,7 @@
         "Avenida Sao Joao Da Madeira",
         "Centro Vasco Da Gama",
         "Forum Castelo Branco",
-        "Oeiras Parque",
-        "Rio Sul Shopping"
+        "Oeiras Parque"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030930054977"
     },
@@ -437365,7 +437343,6 @@
         "Braga Avenida Central",
         "Braga Parque",
         "Centro Vasco Da Gama",
-        "Coimbra",
         "Estacao Viana",
         "Forum Algarve",
         "Forum Madeira",
@@ -437377,6 +437354,7 @@
         "Madeira Shopping",
         "Maia Shopping",
         "Oeiras Parque",
+        "Parque Nascente",
         "Porto Santa Catarina",
         "Rio Sul Shopping",
         "Telheiras",
@@ -437432,7 +437410,6 @@
         "Aqua Portimao Shopping Centre",
         "Aveiro",
         "Avenida Sao Joao Da Madeira",
-        "Braga Avenida Central",
         "Centro Vasco Da Gama",
         "Coimbra",
         "Forum Coimbra",
@@ -437963,7 +437940,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Avenida Sao Joao Da Madeira",
         "Braga Avenida Central",
         "Braga Parque",
@@ -443302,7 +443278,6 @@
       "stores": [
         "Braga Parque",
         "Guimaraes Shopping",
-        "Porto Santa Catarina",
         "Serra Shopping",
         "Ubbo"
       ],
@@ -445255,6 +445230,7 @@
         "Braga Avenida Central",
         "Estacao Viana",
         "Forum Montijo",
+        "Forum Viseu",
         "Guimaraes Shopping",
         "La Vie Funchal",
         "Lisboa Almirante",
@@ -449151,8 +449127,7 @@
         "Porto Santa Catarina",
         "Torres Vedras Arena Shopping",
         "Ubbo",
-        "Vila Nova de Gaia Republica",
-        "Vila Real Nosso"
+        "Vila Nova de Gaia Republica"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030930057268"
     },
@@ -449556,7 +449531,6 @@
         "Centro Vasco Da Gama",
         "Coimbra",
         "Forum Castelo Branco",
-        "LA Vie Guarda",
         "Oeiras Parque",
         "Olhao Algarve Outlet",
         "Parque Nascente",
@@ -452716,7 +452690,6 @@
         "Barreiro B Planet",
         "Braga Parque",
         "Estacao Viana",
-        "Forum Coimbra",
         "Forum Madeira",
         "Guimaraes Shopping",
         "Rio Sul Shopping"
@@ -453211,8 +453184,8 @@
         "LA Vie Guarda",
         "Lisboa Almirante",
         "Loures Shopping",
-        "Madeira Shopping",
         "Maia Shopping",
+        "Parque Nascente",
         "Porto Alameda",
         "Serra Shopping",
         "Telheiras",
@@ -453390,7 +453363,6 @@
         "Forum Madeira",
         "Glicínias Plaza",
         "Loures Shopping",
-        "Madeira Shopping",
         "Oeiras Parque",
         "Porto Alameda",
         "Rio Sul Shopping",
@@ -455506,6 +455478,7 @@
         "Leiria Shopping",
         "Lisboa Almirante",
         "Oeiras Parque",
+        "Parque Nascente",
         "Ubbo"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=8717449594635"
@@ -455856,15 +455829,10 @@
       "sellPrice": 25,
       "cashPrice": 6,
       "exchangePrice": 9,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Madeira Shopping"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3307210208583"
     },
     {
@@ -457866,15 +457834,10 @@
       "sellPrice": 6,
       "cashPrice": 1.4,
       "exchangePrice": 2,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Forum Castelo Branco"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=711719292029"
     },
     {
@@ -460444,6 +460407,7 @@
         "Madeira Shopping",
         "Maia Shopping",
         "Oeiras Parque",
+        "Parque Nascente",
         "Porto Alameda",
         "Porto Santa Catarina",
         "Torres Vedras Arena Shopping",
@@ -466788,7 +466752,6 @@
       ],
       "stores": [
         "Almada Forum",
-        "Forum Algarve",
         "Forum Madeira",
         "Forum Montijo"
       ],
@@ -468063,6 +468026,7 @@
         "Disponível online"
       ],
       "stores": [
+        "Alegro Sintra",
         "Forum Algarve",
         "Forum Montijo"
       ],
@@ -469043,6 +469007,7 @@
         "Forum Montijo",
         "Oeiras Parque",
         "Olhao Algarve Outlet",
+        "Parque Nascente",
         "Vila Nova de Gaia Republica"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3296580810895"
@@ -478864,8 +478829,6 @@
         "Estacao Viana",
         "Forum Algarve",
         "Forum Castelo Branco",
-        "Forum Viseu",
-        "LA Vie Guarda",
         "Lisboa Almirante",
         "Oeiras Parque",
         "Parque Nascente",
@@ -479366,6 +479329,7 @@
         "Maia Shopping",
         "Oeiras Parque",
         "Olhao Algarve Outlet",
+        "Parque Nascente",
         "Rio Sul Shopping",
         "Serra Shopping",
         "Telheiras",
@@ -490268,8 +490232,7 @@
       ],
       "stores": [
         "Madeira Shopping",
-        "Parque Nascente",
-        "Ubbo"
+        "Parque Nascente"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5032921020688"
     },
@@ -491666,11 +491629,10 @@
       "sellPrice": 70,
       "cashPrice": 38,
       "exchangePrice": 47,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Coimbra"
@@ -494968,7 +494930,6 @@
       "stores": [
         "Almada Forum",
         "Aveiro",
-        "Barra Shopping",
         "Barreiro B Planet",
         "Braga Parque",
         "Estacao Viana",
@@ -494977,7 +494938,6 @@
         "Forum Montijo",
         "Glicínias Plaza",
         "Guimaraes Shopping",
-        "Leiria Shopping",
         "Maia Shopping",
         "Serra Shopping",
         "Telheiras"
@@ -497118,6 +497078,7 @@
         "Maia Shopping",
         "Oeiras Parque",
         "Olhao Algarve Outlet",
+        "Parque Nascente",
         "Porto Alameda",
         "Porto Santa Catarina",
         "Serra Shopping",
@@ -498185,8 +498146,7 @@
         "Lisboa Almirante",
         "Oeiras Parque",
         "Parque Nascente",
-        "Telheiras",
-        "Ubbo"
+        "Telheiras"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5060004765256"
     },
@@ -506627,7 +506587,6 @@
         "Barreiro B Planet",
         "Braga Parque",
         "Coimbra",
-        "LA Vie Guarda",
         "Loures Shopping",
         "Vila Real Nosso"
       ],
@@ -507244,8 +507203,7 @@
         "Barra Shopping",
         "Braga Parque",
         "Forum Viseu",
-        "Leiria Shopping",
-        "Madeira Shopping"
+        "Leiria Shopping"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030930035242"
     },
@@ -507294,7 +507252,6 @@
       "stores": [
         "Alegro Sintra",
         "Lisboa Almirante",
-        "Madeira Shopping",
         "Olhao Algarve Outlet"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030930042998"
@@ -508437,7 +508394,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Aqua Portimao Shopping Centre",
         "Avenida Sao Joao Da Madeira",
         "Barra Shopping",
         "Braga Avenida Central",
@@ -512468,7 +512424,6 @@
         "Forum Coimbra",
         "Forum Montijo",
         "Loures Shopping",
-        "Maia Shopping",
         "Olhao Algarve Outlet",
         "Ubbo",
         "Vila Real Nosso"
@@ -513870,7 +513825,6 @@
       ],
       "stores": [
         "Braga Parque",
-        "Centro Vasco Da Gama",
         "Forum Viseu",
         "Glicínias Plaza"
       ],
@@ -517061,7 +517015,8 @@
         "Aveiro",
         "Barreiro B Planet",
         "Glicínias Plaza",
-        "Olhao Algarve Outlet"
+        "Olhao Algarve Outlet",
+        "Parque Nascente"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=711719657743"
     },
@@ -517875,6 +517830,7 @@
         "Madeira Shopping",
         "Maia Shopping",
         "Oeiras Parque",
+        "Parque Nascente",
         "Porto Alameda",
         "Rio Sul Shopping",
         "Serra Shopping",
@@ -581786,15 +581742,10 @@
       "sellPrice": 15,
       "cashPrice": 3,
       "exchangePrice": 5,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Vila Nova de Gaia Republica"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496830533C"
     },
     {
@@ -598606,10 +598557,15 @@
       "sellPrice": 8,
       "cashPrice": 3,
       "exchangePrice": 4,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Almada Forum"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3499550381313"
     },
     {
@@ -601798,7 +601754,6 @@
         "Loures Shopping",
         "Maia Shopping",
         "Oeiras Parque",
-        "Porto Santa Catarina",
         "Vila Nova de Gaia Republica"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496422370"
@@ -609423,7 +609378,6 @@
         "Alegro Sintra",
         "Maia Shopping",
         "Rio Sul Shopping",
-        "Telheiras",
         "Torres Vedras Arena Shopping",
         "Vila Nova de Gaia Republica"
       ],
@@ -614353,7 +614307,6 @@
         "Rio Sul Shopping",
         "Telheiras",
         "Torres Vedras Arena Shopping",
-        "Ubbo",
         "Vila Nova de Gaia Republica",
         "Vila Real Nosso"
       ],
@@ -614539,7 +614492,6 @@
         "Barra Shopping",
         "Barreiro B Planet",
         "Braga Avenida Central",
-        "Braga Parque",
         "Centro Vasco Da Gama",
         "Estacao Viana",
         "Forum Coimbra",
@@ -615033,7 +614985,6 @@
       ],
       "stores": [
         "Braga Parque",
-        "Lisboa Almirante",
         "Maia Shopping",
         "Oeiras Parque"
       ],
@@ -618498,13 +618449,9 @@
       "cashPrice": 16,
       "exchangePrice": 21,
       "online": false,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja"
-      ],
-      "stores": [
-        "Torres Vedras Arena Shopping"
-      ],
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=4020628740948"
     },
     {
@@ -621414,6 +621361,7 @@
         "Disponível online"
       ],
       "stores": [
+        "Almada Forum",
         "Aqua Portimao Shopping Centre",
         "Avenida Sao Joao Da Madeira",
         "Barra Shopping",
@@ -623395,6 +623343,48 @@
       "cexUrl": "https://pt.webuy.com/product-detail?id=5060146468596"
     },
     {
+      "boxId": "5055957706982",
+      "boxName": "Ion Fury - Double Shot Edition",
+      "normalizedTitle": "ion fury double shot edition",
+      "platform": "Switch",
+      "categoryName": "Switch Jogos",
+      "productKind": "game",
+      "variantSignals": {
+        "version": 1,
+        "edition": {
+          "flags": {
+            "limited": false,
+            "collector": false,
+            "steel": false,
+            "platinum": false,
+            "playersChoice": false,
+            "nintendoSelects": false,
+            "essentials": false,
+            "greatestHits": false,
+            "nesClassics": false,
+            "dayOne": false
+          },
+          "branded": [],
+          "premium": [],
+          "isStandard": true
+        },
+        "packaging": "standard",
+        "accessory": {
+          "camera": "unspecified",
+          "withoutGame": false
+        },
+        "hardwareModel": null
+      },
+      "sellPrice": 28,
+      "cashPrice": 13,
+      "exchangePrice": 16,
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5055957706982"
+    },
+    {
       "boxId": "5056280424581",
       "boxName": "Iris Fall",
       "normalizedTitle": "iris fall",
@@ -624405,7 +624395,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Aveiro",
         "Avenida Sao Joao Da Madeira",
         "Barra Shopping",
@@ -625160,7 +625149,6 @@
         "Madeira Shopping",
         "Maia Shopping",
         "Oeiras Parque",
-        "Parque Nascente",
         "Porto Alameda",
         "Telheiras",
         "Vila Nova de Gaia Republica",
@@ -627290,7 +627278,6 @@
         "Lisboa Almirante",
         "Loures Shopping",
         "Maia Shopping",
-        "Oeiras Parque",
         "Parque Nascente",
         "Rio Sul Shopping",
         "Torres Vedras Arena Shopping",
@@ -627495,7 +627482,6 @@
         "Coimbra",
         "Loures Shopping",
         "Olhao Algarve Outlet",
-        "Porto Santa Catarina",
         "Torres Vedras Arena Shopping",
         "Vila Nova de Gaia Republica",
         "Vila Real Nosso"
@@ -628292,7 +628278,6 @@
       ],
       "stores": [
         "Avenida Sao Joao Da Madeira",
-        "Estacao Viana",
         "La Vie Funchal",
         "Oeiras Parque",
         "Vila Nova de Gaia Republica",
@@ -628516,7 +628501,6 @@
         "Forum Castelo Branco",
         "Forum Madeira",
         "Guimaraes Shopping",
-        "Leiria Shopping",
         "Madeira Shopping",
         "Parque Nascente",
         "Porto Alameda",
@@ -629486,15 +629470,10 @@
       "sellPrice": 10,
       "cashPrice": 4,
       "exchangePrice": 6,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Vila Nova de Gaia Republica"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=4020628717131"
     },
     {
@@ -629963,7 +629942,6 @@
       ],
       "stores": [
         "La Vie Funchal",
-        "LA Vie Guarda",
         "Oeiras Parque"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5056208821881"
@@ -631458,7 +631436,6 @@
         "Forum Madeira",
         "Forum Montijo",
         "Forum Viseu",
-        "Lisboa Almirante",
         "Lisboa Chiado",
         "Maia Shopping",
         "Porto Santa Catarina",
@@ -631579,7 +631556,6 @@
         "Aveiro",
         "Avenida Sao Joao Da Madeira",
         "Barra Shopping",
-        "Barreiro B Planet",
         "Braga Parque",
         "Centro Vasco Da Gama",
         "Coimbra",
@@ -631721,7 +631697,6 @@
         "Aveiro",
         "Avenida Sao Joao Da Madeira",
         "Coimbra",
-        "Estacao Viana",
         "Forum Castelo Branco",
         "Forum Coimbra",
         "Guimaraes Shopping",
@@ -633171,7 +633146,6 @@
         "Estacao Viana",
         "Forum Algarve",
         "Forum Castelo Branco",
-        "Forum Montijo",
         "Forum Viseu",
         "Guimaraes Shopping",
         "La Vie Funchal",
@@ -633189,8 +633163,7 @@
         "Telheiras",
         "Torres Vedras Arena Shopping",
         "Ubbo",
-        "Vila Nova de Gaia Republica",
-        "Vila Real Nosso"
+        "Vila Nova de Gaia Republica"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496420642"
     },
@@ -633777,8 +633750,7 @@
       "stores": [
         "Almada Forum",
         "Barreiro B Planet",
-        "La Vie Funchal",
-        "Telheiras"
+        "La Vie Funchal"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3307216026839"
     },
@@ -634319,8 +634291,7 @@
         "Forum Castelo Branco",
         "Oeiras Parque",
         "Parque Nascente",
-        "Torres Vedras Arena Shopping",
-        "Ubbo"
+        "Torres Vedras Arena Shopping"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=0045496427924"
     },
@@ -634932,7 +634903,6 @@
         "Forum Coimbra",
         "Forum Montijo",
         "LA Vie Guarda",
-        "Leiria Shopping",
         "Porto Alameda",
         "Vila Nova de Gaia Republica"
       ],
@@ -637257,7 +637227,6 @@
       ],
       "stores": [
         "Almada Forum",
-        "Forum Algarve",
         "LA Vie Guarda",
         "Loures Shopping",
         "Ubbo",
@@ -637469,6 +637438,7 @@
         "Barreiro B Planet",
         "Centro Vasco Da Gama",
         "Estacao Viana",
+        "Porto Alameda",
         "Vila Nova de Gaia Republica",
         "Vila Real Nosso"
       ],
@@ -640400,7 +640370,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Barra Shopping",
         "Coimbra",
         "Estacao Viana",
         "Forum Coimbra",
@@ -644732,7 +644701,6 @@
         "Maia Shopping",
         "Oeiras Parque",
         "Olhao Algarve Outlet",
-        "Parque Nascente",
         "Porto Alameda",
         "Porto Santa Catarina",
         "Rio Sul Shopping",
@@ -644788,7 +644756,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Barra Shopping",
         "Barreiro B Planet",
         "Braga Avenida Central",
@@ -644810,6 +644777,7 @@
         "Oeiras Parque",
         "Olhao Algarve Outlet",
         "Serra Shopping",
+        "Ubbo",
         "Vila Nova de Gaia Republica",
         "Vila Real Nosso"
       ],
@@ -644860,7 +644828,6 @@
       "stores": [
         "Alegro Sintra",
         "Almada Forum",
-        "Aqua Portimao Shopping Centre",
         "Aveiro",
         "Barra Shopping",
         "Barreiro B Planet",
@@ -644992,7 +644959,6 @@
         "Aveiro",
         "Avenida Sao Joao Da Madeira",
         "Barreiro B Planet",
-        "Braga Avenida Central",
         "Centro Vasco Da Gama",
         "Coimbra",
         "Forum Algarve",
@@ -645439,7 +645405,6 @@
         "Braga Parque",
         "Centro Vasco Da Gama",
         "Forum Algarve",
-        "Forum Castelo Branco",
         "Forum Coimbra",
         "Forum Madeira",
         "Forum Montijo",
@@ -646088,7 +646053,6 @@
         "Maia Shopping",
         "Oeiras Parque",
         "Parque Nascente",
-        "Porto Alameda",
         "Porto Santa Catarina",
         "Rio Sul Shopping"
       ],
@@ -647652,8 +647616,6 @@
         "Braga Avenida Central",
         "Braga Parque",
         "Coimbra",
-        "Estacao Viana",
-        "Forum Algarve",
         "LA Vie Guarda",
         "Leiria Shopping",
         "Lisboa Almirante",
@@ -653551,7 +653513,6 @@
         "Forum Castelo Branco",
         "Forum Coimbra",
         "Forum Madeira",
-        "Forum Montijo",
         "Forum Viseu",
         "Guimaraes Shopping",
         "Leiria Shopping",
@@ -657885,7 +657846,6 @@
       ],
       "stores": [
         "Almada Forum",
-        "Centro Vasco Da Gama",
         "Estacao Viana",
         "Lisboa Almirante",
         "Olhao Algarve Outlet",
@@ -661498,15 +661458,10 @@
       "sellPrice": 10,
       "cashPrice": 4,
       "exchangePrice": 6,
-      "online": true,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Alegro Sintra"
-      ],
+      "online": false,
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=9120080070647"
     },
     {
@@ -664166,8 +664121,7 @@
         "Forum Montijo",
         "Guimaraes Shopping",
         "La Vie Funchal",
-        "Madeira Shopping",
-        "Parque Nascente"
+        "Madeira Shopping"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3499550373745"
     },
@@ -668246,7 +668200,6 @@
         "Loures Shopping",
         "Oeiras Parque",
         "Porto Santa Catarina",
-        "Rio Sul Shopping",
         "Telheiras",
         "Vila Nova de Gaia Republica"
       ],
@@ -674983,12 +674936,10 @@
         "Forum Algarve",
         "Forum Castelo Branco",
         "Loures Shopping",
-        "Maia Shopping",
         "Oeiras Parque",
         "Porto Alameda",
         "Porto Santa Catarina",
         "Rio Sul Shopping",
-        "Serra Shopping",
         "Ubbo",
         "Vila Nova de Gaia Republica",
         "Vila Real Nosso"
@@ -688531,6 +688482,7 @@
       "stores": [
         "Braga Parque",
         "Oeiras Parque",
+        "Ubbo",
         "Vila Nova de Gaia Republica"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=8717418217266"
@@ -689078,6 +689030,7 @@
         "Disponível online"
       ],
       "stores": [
+        "Avenida Sao Joao Da Madeira",
         "Glicínias Plaza",
         "Lisboa Chiado",
         "Parque Nascente"
@@ -694735,6 +694688,7 @@
         "Coimbra",
         "LA Vie Guarda",
         "Madeira Shopping",
+        "Oeiras Parque",
         "Ubbo"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5060034556732"
@@ -696056,6 +696010,7 @@
         "Almada Forum",
         "Aqua Portimao Shopping Centre",
         "Aveiro",
+        "Avenida Sao Joao Da Madeira",
         "Braga Avenida Central",
         "Braga Parque",
         "Centro Vasco Da Gama",
@@ -698273,7 +698228,6 @@
         "Forum Coimbra",
         "Madeira Shopping",
         "Porto Alameda",
-        "Rio Sul Shopping",
         "Telheiras",
         "Torres Vedras Arena Shopping",
         "Vila Real Nosso"
@@ -700883,7 +700837,6 @@
         "Porto Santa Catarina",
         "Rio Sul Shopping",
         "Serra Shopping",
-        "Torres Vedras Arena Shopping",
         "Ubbo",
         "Vila Real Nosso"
       ],
@@ -703115,6 +703068,7 @@
         "Braga Parque",
         "Leiria Shopping",
         "Lisboa Almirante",
+        "Ubbo",
         "Vila Nova de Gaia Republica",
         "Vila Real Nosso"
       ],
@@ -706393,7 +706347,6 @@
         "Barreiro B Planet",
         "Braga Avenida Central",
         "Forum Madeira",
-        "Maia Shopping",
         "Ubbo"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030930052836"
@@ -707487,10 +707440,15 @@
       "sellPrice": 15,
       "cashPrice": 5,
       "exchangePrice": 7,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Ubbo"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5060138434417"
     },
     {
@@ -717759,7 +717717,6 @@
         "Lisboa Almirante",
         "Lisboa Chiado",
         "Madeira Shopping",
-        "Maia Shopping",
         "Oeiras Parque",
         "Olhao Algarve Outlet",
         "Parque Nascente",
@@ -720922,7 +720879,6 @@
         "Braga Avenida Central",
         "Braga Parque",
         "Centro Vasco Da Gama",
-        "Coimbra",
         "Estacao Viana",
         "Forum Coimbra",
         "Forum Montijo",
@@ -727621,7 +727577,6 @@
         "Avenida Sao Joao Da Madeira",
         "Barra Shopping",
         "Barreiro B Planet",
-        "Braga Parque",
         "Centro Vasco Da Gama",
         "Coimbra",
         "Estacao Viana",
@@ -733488,7 +733443,6 @@
         "Avenida Sao Joao Da Madeira",
         "Braga Avenida Central",
         "Leiria Shopping",
-        "Oeiras Parque",
         "Vila Nova de Gaia Republica"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3307215654408"
@@ -736646,7 +736600,6 @@
       ],
       "stores": [
         "Coimbra",
-        "Forum Castelo Branco",
         "Forum Coimbra",
         "La Vie Funchal",
         "Maia Shopping",
@@ -737223,7 +737176,6 @@
         "LA Vie Guarda",
         "Leiria Shopping",
         "Oeiras Parque",
-        "Parque Nascente",
         "Porto Santa Catarina",
         "Rio Sul Shopping",
         "Ubbo"
@@ -737278,7 +737230,6 @@
         "Aqua Portimao Shopping Centre",
         "Aveiro",
         "Barra Shopping",
-        "Forum Castelo Branco",
         "LA Vie Guarda",
         "Leiria Shopping",
         "Oeiras Parque",
@@ -738277,10 +738228,15 @@
       "sellPrice": 22,
       "cashPrice": 7,
       "exchangePrice": 10,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Estacao Viana"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496334567"
     },
     {
@@ -738483,25 +738439,152 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-12T05:48:52.400Z",
-    "addedOnlineCount": 0,
-    "removedOnlineCount": 2,
+    "previousGeneratedAt": "2026-12-12T09:48:59.768Z",
+    "addedOnlineCount": 5,
+    "removedOnlineCount": 9,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 2,
-    "changedProductCount": 2,
-    "addedOnlineKeys": [],
+    "availabilityChangedCount": 116,
+    "changedProductCount": 117,
+    "addedOnlineKeys": [
+      "PS1|SPS1G1443CAB",
+      "PS2|SLEGPS2S419C",
+      "Switch|3499550381313",
+      "Wii U|045496334567",
+      "Wii|5060138434417"
+    ],
     "removedOnlineKeys": [
-      "PS2|3546430113394",
-      "PS2|3546430136027"
+      "DS|4012927083253",
+      "DS|5030917046469",
+      "PS2|3307210208583",
+      "PS2|5030917019326",
+      "PS2|711719292029",
+      "PS2|SLEGPS2S1669A",
+      "SNES|045496830533C",
+      "Switch|4020628717131",
+      "Switch|9120080070647"
     ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "PS2|3546430113394",
-      "PS2|3546430136027"
+      "3DS|045496474058",
+      "3DS|045496521196",
+      "3DS|045496527730",
+      "3DS|3391891989367",
+      "3DS|5603625290044",
+      "DS|045496462338",
+      "DS|045496463106",
+      "DS|045496465728",
+      "DS|045496470685",
+      "DS|4012927083253",
+      "DS|5030917046469",
+      "PS1|SPS1G1377AB",
+      "PS1|SPS1G1443CAB",
+      "PS2|3296580802166",
+      "PS2|3296580802739",
+      "PS2|3296580810895",
+      "PS2|3307210208583",
+      "PS2|3546430024768",
+      "PS2|3546430108147",
+      "PS2|4005209077408",
+      "PS2|4005209092753",
+      "PS2|4012927026854",
+      "PS2|4012927121085",
+      "PS2|5021290026070",
+      "PS2|5026555301213",
+      "PS2|5026555302203",
+      "PS2|5026555306218",
+      "PS2|5030917019326",
+      "PS2|5030930035242",
+      "PS2|5030930042998",
+      "PS2|5030930044534",
+      "PS2|5030930054977",
+      "PS2|5030930057268",
+      "PS2|5030944036006",
+      "PS2|5030944047880",
+      "PS2|5030944059159",
+      "PS2|5030944067406",
+      "PS2|5030944078228",
+      "PS2|5032921020688",
+      "PS2|5036675007308",
+      "PS2|5055060923979",
+      "PS2|5060004762255",
+      "PS2|5060004765256",
+      "PS2|5060138437289",
+      "PS2|5603625190009",
+      "PS2|711719109617",
+      "PS2|711719117957",
+      "PS2|711719292029",
+      "PS2|711719499350",
+      "PS2|711719601043",
+      "PS2|711719620815",
+      "PS2|711719657743",
+      "PS2|711719664741",
+      "PS2|711719696049",
+      "PS2|711719720751",
+      "PS2|711719920755",
+      "PS2|8717449594635",
+      "PS2|SLEGPS2S1669A",
+      "PS2|SLEGPS2S419C",
+      "SNES|045496830533C",
+      "Switch|0045496423179",
+      "Switch|0045496423254",
+      "Switch|0045496427924",
+      "Switch|0045496478599",
+      "Switch|0045496510763",
+      "Switch|0045496510862",
+      "Switch|045496420079",
+      "Switch|045496420642",
+      "Switch|045496421335",
+      "Switch|045496422202",
+      "Switch|045496422370",
+      "Switch|045496425975",
+      "Switch|045496427849",
+      "Switch|045496429317",
+      "Switch|045496479985",
+      "Switch|045496512545",
+      "Switch|045496513023",
+      "Switch|3307216014102",
+      "Switch|3307216024415",
+      "Switch|3307216026839",
+      "Switch|3307216164111",
+      "Switch|3307216272755",
+      "Switch|3499550373745",
+      "Switch|3499550381313",
+      "Switch|3665962001754",
+      "Switch|4020628717131",
+      "Switch|4020628740948",
+      "Switch|5026555069076",
+      "Switch|5026555071680",
+      "Switch|5030949124289",
+      "Switch|5035223123477",
+      "Switch|5051892210478",
+      "Switch|5051892220101",
+      "Switch|5051892221542",
+      "Switch|5055277048380",
+      "Switch|5056208821881",
+      "Switch|8057168503449",
+      "Switch|9120080070647",
+      "Wii U|045496334567",
+      "Wii U|045496334987",
+      "Wii U|3307215654408",
+      "Wii U|45496332778",
+      "Wii U|5055277019885",
+      "Wii|045496367596",
+      "Wii|045496401467",
+      "Wii|045496900397",
+      "Wii|3307215647080",
+      "Wii|4005209149969",
+      "Wii|5030930052836",
+      "Wii|5051892011310",
+      "Wii|5055277008711",
+      "Wii|5060015539525",
+      "Wii|5060034556732",
+      "Wii|5060138434417",
+      "Wii|5603625271661",
+      "Wii|8717418217266"
     ]
   }
 }

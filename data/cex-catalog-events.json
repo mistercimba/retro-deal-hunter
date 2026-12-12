@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-12T09:49:01.087Z",
-    "catalogGeneratedAt": "2026-12-12T09:48:59.768Z",
+    "generatedAt": "2026-12-12T13:50:12.104Z",
+    "catalogGeneratedAt": "2026-12-12T13:48:45.195Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5245,
-    "trackedProductCount": 16538,
-    "eventCount": 2,
+    "currentOnlineCount": 5241,
+    "trackedProductCount": 16539,
+    "eventCount": 14,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 2,
+      "RESTOCK": 5,
+      "OUT_OF_STOCK": 9,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,23 +24,143 @@
   "events": [
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|3546430113394",
-      "at": "2026-12-12T09:49:01.087Z",
+      "key": "DS|4012927083253",
+      "at": "2026-12-12T13:50:12.104Z",
       "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3546430113394",
-      "boxName": "Godzilla: Save The Earth",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430113394"
+      "platform": "DS",
+      "boxId": "4012927083253",
+      "boxName": "Winx Club - Your Magic Universe",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927083253"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|3546430136027",
-      "at": "2026-12-12T09:49:01.087Z",
+      "key": "DS|5030917046469",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5030917046469",
+      "boxName": "Spider Man - Friend of Foe",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917046469"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS1|SPS1G1443CAB",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1443CAB",
+      "boxName": "Grand Theft Auto: Collector's Pack (3 Discos), + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1443CAB"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|3307210208583",
+      "at": "2026-12-12T13:50:12.104Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "3546430136027",
-      "boxName": "Godzilla Unleashed",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3546430136027"
+      "boxId": "3307210208583",
+      "boxName": "King Kong CE",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210208583"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5030917019326",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030917019326",
+      "boxName": "Activision Anthology",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917019326"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|711719292029",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "711719292029",
+      "boxName": "Le Monde Des Bleus 2002",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=711719292029"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|SLEGPS2S1669A",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S1669A",
+      "boxName": "Silent Hill 2 Directors Cut Platinum Edition (Sem DLC), Perfeito",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1669A"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|SLEGPS2S419C",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S419C",
+      "boxName": "Def Jam - Fight for NY, Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S419C"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "SNES|045496830533C",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "SNES",
+      "boxId": "045496830533C",
+      "boxName": "Tetris Attack, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496830533C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|3499550381313",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3499550381313",
+      "boxName": "Bee Simulator",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3499550381313"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|4020628717131",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4020628717131",
+      "boxName": "Lets Sing 2021 (Só Jogo)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4020628717131"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|9120080070647",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "9120080070647",
+      "boxName": "This Is The Police",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=9120080070647"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii U|045496334567",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii U",
+      "boxId": "045496334567",
+      "boxName": "Yoshi's Woolly World",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496334567"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|5060138434417",
+      "at": "2026-12-12T13:50:12.104Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5060138434417",
+      "boxName": "Nights - Journey Of Dreams",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060138434417"
     }
   ]
 }

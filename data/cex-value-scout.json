@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T09:48:59.768Z",
+    "generatedAt": "2026-12-12T13:48:45.195Z",
     "cexSearchIndex": "prod_cex_pt",
     "cexCategorySource": "live-facet",
     "cexCategoryCount": 17,
     "cexPagesFetched": 376,
-    "cexExpectedHits": 16614,
-    "cexFetchedHits": 16614,
-    "cexUniqueHits": 16614,
+    "cexExpectedHits": 16615,
+    "cexFetchedHits": 16615,
+    "cexUniqueHits": 16615,
     "cexDuplicateHits": 0,
     "cexTotalRequests": 376,
     "cexPartitionRequests": 254,
@@ -18,8 +18,8 @@
     "cexConfiguredHitsPerPage": 100,
     "cexConfiguredDelayMs": 100,
     "cexConfiguredMinPrice": 1,
-    "cexInStockCount": 5245,
-    "cexReferenceCatalogCount": 16533,
+    "cexInStockCount": 5241,
+    "cexReferenceCatalogCount": 16534,
     "cexCategoryStats": [
       {
         "categoryFriendlyName": "Playstation2 Jogos",
@@ -62,9 +62,9 @@
       {
         "categoryFriendlyName": "Switch Jogos",
         "platform": "Switch",
-        "nbHits": 1659,
-        "fetchedHits": 1659,
-        "uniqueHits": 1659,
+        "nbHits": 1660,
+        "fetchedHits": 1660,
+        "uniqueHits": 1660,
         "duplicateHits": 0,
         "firstPageHits": 100,
         "pagesFetched": 38,
@@ -74,7 +74,7 @@
         "maxPartitionDepth": 2,
         "partitionStrategy": "numeric-range:sellPrice",
         "observedNbHitsMin": 153,
-        "observedNbHitsMax": 1659,
+        "observedNbHitsMax": 1660,
         "complete": true,
         "incompleteReason": null
       },
@@ -346,35 +346,162 @@
       }
     ],
     "cexLocalCatalogStatus": "refreshed",
-    "cexLocalCatalogGeneratedAt": "2026-12-12T09:48:59.768Z",
-    "cexLocalCatalogGameCount": 16533,
+    "cexLocalCatalogGeneratedAt": "2026-12-12T13:48:45.195Z",
+    "cexLocalCatalogGameCount": 16534,
     "cexLocalCatalogChanges": {
-      "previousGeneratedAt": "2026-12-12T05:48:52.400Z",
-      "addedOnlineCount": 0,
-      "removedOnlineCount": 2,
+      "previousGeneratedAt": "2026-12-12T09:48:59.768Z",
+      "addedOnlineCount": 5,
+      "removedOnlineCount": 9,
       "sellPriceChangedCount": 0,
       "cashPriceChangedCount": 0,
       "voucherPriceChangedCount": 0,
-      "availabilityChangedCount": 2,
-      "changedProductCount": 2,
-      "addedOnlineKeys": [],
+      "availabilityChangedCount": 116,
+      "changedProductCount": 117,
+      "addedOnlineKeys": [
+        "PS1|SPS1G1443CAB",
+        "PS2|SLEGPS2S419C",
+        "Switch|3499550381313",
+        "Wii U|045496334567",
+        "Wii|5060138434417"
+      ],
       "removedOnlineKeys": [
-        "PS2|3546430113394",
-        "PS2|3546430136027"
+        "DS|4012927083253",
+        "DS|5030917046469",
+        "PS2|3307210208583",
+        "PS2|5030917019326",
+        "PS2|711719292029",
+        "PS2|SLEGPS2S1669A",
+        "SNES|045496830533C",
+        "Switch|4020628717131",
+        "Switch|9120080070647"
       ],
       "sellPriceChangedKeys": [],
       "cashPriceChangedKeys": [],
       "voucherPriceChangedKeys": [],
       "availabilityChangedKeys": [
-        "PS2|3546430113394",
-        "PS2|3546430136027"
+        "3DS|045496474058",
+        "3DS|045496521196",
+        "3DS|045496527730",
+        "3DS|3391891989367",
+        "3DS|5603625290044",
+        "DS|045496462338",
+        "DS|045496463106",
+        "DS|045496465728",
+        "DS|045496470685",
+        "DS|4012927083253",
+        "DS|5030917046469",
+        "PS1|SPS1G1377AB",
+        "PS1|SPS1G1443CAB",
+        "PS2|3296580802166",
+        "PS2|3296580802739",
+        "PS2|3296580810895",
+        "PS2|3307210208583",
+        "PS2|3546430024768",
+        "PS2|3546430108147",
+        "PS2|4005209077408",
+        "PS2|4005209092753",
+        "PS2|4012927026854",
+        "PS2|4012927121085",
+        "PS2|5021290026070",
+        "PS2|5026555301213",
+        "PS2|5026555302203",
+        "PS2|5026555306218",
+        "PS2|5030917019326",
+        "PS2|5030930035242",
+        "PS2|5030930042998",
+        "PS2|5030930044534",
+        "PS2|5030930054977",
+        "PS2|5030930057268",
+        "PS2|5030944036006",
+        "PS2|5030944047880",
+        "PS2|5030944059159",
+        "PS2|5030944067406",
+        "PS2|5030944078228",
+        "PS2|5032921020688",
+        "PS2|5036675007308",
+        "PS2|5055060923979",
+        "PS2|5060004762255",
+        "PS2|5060004765256",
+        "PS2|5060138437289",
+        "PS2|5603625190009",
+        "PS2|711719109617",
+        "PS2|711719117957",
+        "PS2|711719292029",
+        "PS2|711719499350",
+        "PS2|711719601043",
+        "PS2|711719620815",
+        "PS2|711719657743",
+        "PS2|711719664741",
+        "PS2|711719696049",
+        "PS2|711719720751",
+        "PS2|711719920755",
+        "PS2|8717449594635",
+        "PS2|SLEGPS2S1669A",
+        "PS2|SLEGPS2S419C",
+        "SNES|045496830533C",
+        "Switch|0045496423179",
+        "Switch|0045496423254",
+        "Switch|0045496427924",
+        "Switch|0045496478599",
+        "Switch|0045496510763",
+        "Switch|0045496510862",
+        "Switch|045496420079",
+        "Switch|045496420642",
+        "Switch|045496421335",
+        "Switch|045496422202",
+        "Switch|045496422370",
+        "Switch|045496425975",
+        "Switch|045496427849",
+        "Switch|045496429317",
+        "Switch|045496479985",
+        "Switch|045496512545",
+        "Switch|045496513023",
+        "Switch|3307216014102",
+        "Switch|3307216024415",
+        "Switch|3307216026839",
+        "Switch|3307216164111",
+        "Switch|3307216272755",
+        "Switch|3499550373745",
+        "Switch|3499550381313",
+        "Switch|3665962001754",
+        "Switch|4020628717131",
+        "Switch|4020628740948",
+        "Switch|5026555069076",
+        "Switch|5026555071680",
+        "Switch|5030949124289",
+        "Switch|5035223123477",
+        "Switch|5051892210478",
+        "Switch|5051892220101",
+        "Switch|5051892221542",
+        "Switch|5055277048380",
+        "Switch|5056208821881",
+        "Switch|8057168503449",
+        "Switch|9120080070647",
+        "Wii U|045496334567",
+        "Wii U|045496334987",
+        "Wii U|3307215654408",
+        "Wii U|45496332778",
+        "Wii U|5055277019885",
+        "Wii|045496367596",
+        "Wii|045496401467",
+        "Wii|045496900397",
+        "Wii|3307215647080",
+        "Wii|4005209149969",
+        "Wii|5030930052836",
+        "Wii|5051892011310",
+        "Wii|5055277008711",
+        "Wii|5060015539525",
+        "Wii|5060034556732",
+        "Wii|5060138434417",
+        "Wii|5603625271661",
+        "Wii|8717418217266"
       ]
     },
-    "pricechartingLookups": 5245,
+    "pricechartingLookups": 5241,
     "pricechartingHttpRequests": 0,
-    "pricechartingUsableCount": 3902,
-    "pricechartingLocalMatchCount": 3925,
-    "pricechartingLocalMissCount": 1320,
+    "pricechartingUsableCount": 3901,
+    "pricechartingLocalMatchCount": 3924,
+    "pricechartingLocalMissCount": 1317,
     "pricechartingLocalMatcherVersion": "local-pal-v1",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
@@ -382,35 +509,102 @@
     "pricechartingLegacyVolumeReuseCount": 0,
     "fxUsdEur": 0.92421,
     "fxSource": "frankfurter.app",
-    "fxFetchedAt": "2026-12-12T09:41:03.543Z",
-    "buyCount": 0,
+    "fxFetchedAt": "2026-12-12T13:41:01.516Z",
+    "buyCount": 1,
     "watchCount": 0,
     "alertCount": 0,
     "cexErrorCount": 0,
     "pricechartingErrorCount": 0,
     "marketplaceRealityCheck": {
       "policyVersion": "market-reality-v2",
-      "observationCount": 763,
-      "suppressionCount": 100,
-      "suppressedCount": 100,
-      "suppressedNoComparableCount": 100,
+      "observationCount": 660,
+      "suppressionCount": 99,
+      "suppressedCount": 99,
+      "suppressedNoComparableCount": 99,
       "suppressedCheaperMarketplaceCount": 0,
       "downgradeCount": 0,
       "httpRequests": 0,
       "maxSnapshotAgeHours": 36,
       "vintedSnapshotGeneratedAt": [
-        "2026-12-12T09:21:16.816Z",
-        "2026-12-12T09:21:18.058Z"
+        "2026-12-12T13:21:32.682Z",
+        "2026-12-12T13:21:34.670Z"
       ],
       "olxSnapshotGeneratedAt": [
-        "2026-12-12T08:25:05.225Z"
+        "2026-12-12T11:26:29.836Z"
       ],
       "vintedSnapshotUsable": true,
       "olxSnapshotUsable": true
     }
   },
   "alerts": [],
-  "opportunities": [],
+  "opportunities": [
+    {
+      "boxId": "3760156484853",
+      "boxName": "Fort Boyard",
+      "platform": "Switch",
+      "categoryName": "Switch Jogos",
+      "sellPrice": 10,
+      "cashPrice": 4,
+      "exchangePrice": 6,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Vila Real Nosso",
+        "Avenida Sao Joao Da Madeira",
+        "Estacao Viana",
+        "Vila Nova de Gaia Republica"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3760156484853",
+      "pricecharting": {
+        "platform": "Switch",
+        "queryTitle": "Fort Boyard",
+        "lookupTitle": "Fort Boyard",
+        "title": "Fort Boyard",
+        "url": "https://www.pricecharting.com/game/pal-nintendo-switch/fort-boyard",
+        "matchConfidence": "high",
+        "matchedBy": "title",
+        "looseUsd": 20.38,
+        "cibUsd": 27.06,
+        "newUsd": 19.89,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.92421,
+      "looseEur": 18.84,
+      "cibEur": 25.01,
+      "referenceEur": 25.01,
+      "referenceCondition": "CIB",
+      "gapEur": 15.01,
+      "discountPct": 60,
+      "looseGapEur": 8.84,
+      "looseDiscountPct": 46.9,
+      "volumeAnnual": null,
+      "verdict": "BUY",
+      "risk": [],
+      "activeComparableCount": 1,
+      "marketplaceFloor": 25,
+      "marketplaceMedian": 25,
+      "marketplaceP25": 25,
+      "priceChartingVsMarketRatio": 1,
+      "marketReferenceConfidence": "observed",
+      "marketReferenceReason": "current-comparable-supply-does-not-undercut-cex",
+      "marketplaceCoverageStatus": "verified",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": false,
+      "marketplaceActionable": true,
+      "comparableListingIds": [
+        "11185761296"
+      ],
+      "cheaperComparableListings": []
+    }
+  ],
   "topDiscrepancies": [
     {
       "boxId": "SLEGPS2S997B",
@@ -1755,70 +1949,6 @@
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
-    },
-    {
-      "boxId": "4012927083253",
-      "boxName": "Winx Club - Your Magic Universe",
-      "platform": "DS",
-      "categoryName": "DS Jogos",
-      "sellPrice": 20,
-      "cashPrice": 7,
-      "exchangePrice": 9,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Ubbo"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927083253",
-      "pricecharting": {
-        "platform": "DS",
-        "queryTitle": "Winx Club - Your Magic Universe",
-        "lookupTitle": "Winx Club - Your Magic Universe",
-        "title": "Winx Club: Your Magic Universe",
-        "url": "https://www.pricecharting.com/game/pal-nintendo-ds/winx-club-your-magic-universe",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": null,
-        "cibUsd": 69.14,
-        "newUsd": 131,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.92421,
-      "looseEur": null,
-      "cibEur": 63.9,
-      "referenceEur": 63.9,
-      "referenceCondition": "CIB",
-      "gapEur": 43.9,
-      "discountPct": 68.7,
-      "looseGapEur": null,
-      "looseDiscountPct": null,
-      "volumeAnnual": null,
-      "verdict": "WATCH",
-      "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total",
         "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
       ],
       "activeComparableCount": 0,
@@ -3713,11 +3843,12 @@
         "Disponível online"
       ],
       "stores": [
-        "Olhao Algarve Outlet",
-        "Vila Nova de Gaia Republica",
-        "Alegro Sintra",
+        "Parque Nascente",
+        "Oeiras Parque",
         "Forum Montijo",
-        "Oeiras Parque"
+        "Alegro Sintra",
+        "Olhao Algarve Outlet",
+        "Vila Nova de Gaia Republica"
       ],
       "online": true,
       "inStore": true,
@@ -3813,6 +3944,70 @@
       "discountPct": 72.2,
       "looseGapEur": null,
       "looseDiscountPct": null,
+      "volumeAnnual": null,
+      "verdict": "WATCH",
+      "risk": [
+        "gap depende de CIB; CeX não garante manual/completude total",
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+      ],
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
+    },
+    {
+      "boxId": "SLEGPS2S419C",
+      "boxName": "Def Jam - Fight for NY, Sem Manual, Caixa",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Raridades",
+      "sellPrice": 50,
+      "cashPrice": 22,
+      "exchangePrice": 29,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Aqua Portimao Shopping Centre"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S419C",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Def Jam - Fight for NY, Sem Manual, Caixa",
+        "lookupTitle": "Def Jam - Fight for NY",
+        "title": "Def Jam Fight for NY",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/def-jam-fight-for-ny",
+        "matchConfidence": "high",
+        "matchedBy": "cex-condition-title",
+        "looseUsd": 53.85,
+        "cibUsd": 81.49,
+        "newUsd": 154.38,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.92421,
+      "looseEur": 49.77,
+      "cibEur": 75.31,
+      "referenceEur": 75.31,
+      "referenceCondition": "CIB",
+      "gapEur": 25.31,
+      "discountPct": 33.6,
+      "looseGapEur": -0.23,
+      "looseDiscountPct": -0.5,
       "volumeAnnual": null,
       "verdict": "WATCH",
       "risk": [
@@ -4755,9 +4950,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Porto Santa Catarina",
         "Forum Castelo Branco",
-        "Braga Parque"
+        "Braga Parque",
+        "Centro Vasco Da Gama",
+        "Porto Santa Catarina"
       ],
       "online": true,
       "inStore": true,
@@ -7330,11 +7526,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "8717449594635",
-      "boxName": "Kids Sports Ice Hockey",
-      "platform": "PS2"
-    },
-    {
       "boxId": "8713399011718",
       "boxName": "Center Court Hard Hitter",
       "platform": "PS2"
@@ -7387,11 +7578,6 @@
     {
       "boxId": "5030930054090",
       "boxName": "NBA Live 07",
-      "platform": "PS2"
-    },
-    {
-      "boxId": "5030930042998",
-      "boxName": "Tiger Woods PGA Tour 2005",
       "platform": "PS2"
     },
     {
@@ -7452,6 +7638,11 @@
     {
       "boxId": "SPS2GETE002",
       "boxName": "Get On Da Mic (Sem Micropfone)",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "8717449594635",
+      "boxName": "Kids Sports Ice Hockey",
       "platform": "PS2"
     },
     {
@@ -7587,6 +7778,11 @@
     {
       "boxId": "5030930051228",
       "boxName": "Tiger Woods PGA Tour 07",
+      "platform": "PS2"
+    },
+    {
+      "boxId": "5030930042998",
+      "boxName": "Tiger Woods PGA Tour 2005",
       "platform": "PS2"
     },
     {
@@ -8490,11 +8686,6 @@
       "platform": "PS2"
     },
     {
-      "boxId": "3307210208583",
-      "boxName": "King Kong CE",
-      "platform": "PS2"
-    },
-    {
       "boxId": "5032921013635",
       "boxName": "Soul Reaver 2",
       "platform": "PS2"
@@ -9015,11 +9206,6 @@
       "platform": "Switch"
     },
     {
-      "boxId": "4020628717131",
-      "boxName": "Lets Sing 2021 (Só Jogo)",
-      "platform": "Switch"
-    },
-    {
       "boxId": "4020628692278",
       "boxName": "King's Bounty II",
       "platform": "Switch"
@@ -9402,6 +9588,16 @@
     {
       "boxId": "810100862312",
       "boxName": "Disgaea 7: Vows of the Virtueless (Sem DLC)",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "810023038917",
+      "boxName": "Yurukill: The Calumniation Games",
+      "platform": "Switch"
+    },
+    {
+      "boxId": "810023036715",
+      "boxName": "Disgaea 6 - Defiance Of Destiny",
       "platform": "Switch"
     }
   ],
@@ -11125,72 +11321,6 @@
       "discountPct": 56.5,
       "looseGapEur": 13.43,
       "looseDiscountPct": 52.8,
-      "volumeAnnual": null,
-      "verdict": "BUY",
-      "risk": [
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
-    },
-    {
-      "boxId": "3760156484853",
-      "boxName": "Fort Boyard",
-      "platform": "Switch",
-      "categoryName": "Switch Jogos",
-      "sellPrice": 10,
-      "cashPrice": 4,
-      "exchangePrice": 6,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Vila Real Nosso",
-        "Avenida Sao Joao Da Madeira",
-        "Estacao Viana",
-        "Vila Nova de Gaia Republica"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3760156484853",
-      "pricecharting": {
-        "platform": "Switch",
-        "queryTitle": "Fort Boyard",
-        "lookupTitle": "Fort Boyard",
-        "title": "Fort Boyard",
-        "url": "https://www.pricecharting.com/game/pal-nintendo-switch/fort-boyard",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": 20.38,
-        "cibUsd": 27.06,
-        "newUsd": 19.89,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.92421,
-      "looseEur": 18.84,
-      "cibEur": 25.01,
-      "referenceEur": 25.01,
-      "referenceCondition": "CIB",
-      "gapEur": 15.01,
-      "discountPct": 60,
-      "looseGapEur": 8.84,
-      "looseDiscountPct": 46.9,
       "volumeAnnual": null,
       "verdict": "BUY",
       "risk": [
@@ -13433,70 +13563,6 @@
       "cheaperComparableListings": []
     },
     {
-      "boxId": "4012927083253",
-      "boxName": "Winx Club - Your Magic Universe",
-      "platform": "DS",
-      "categoryName": "DS Jogos",
-      "sellPrice": 20,
-      "cashPrice": 7,
-      "exchangePrice": 9,
-      "availability": [
-        "Disponível em loja",
-        "Disponível online"
-      ],
-      "stores": [
-        "Ubbo"
-      ],
-      "online": true,
-      "inStore": true,
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927083253",
-      "pricecharting": {
-        "platform": "DS",
-        "queryTitle": "Winx Club - Your Magic Universe",
-        "lookupTitle": "Winx Club - Your Magic Universe",
-        "title": "Winx Club: Your Magic Universe",
-        "url": "https://www.pricecharting.com/game/pal-nintendo-ds/winx-club-your-magic-universe",
-        "matchConfidence": "high",
-        "matchedBy": "title",
-        "looseUsd": null,
-        "cibUsd": 69.14,
-        "newUsd": 131,
-        "looseVolumeAnnual": null,
-        "cibVolumeAnnual": null,
-        "source": "local-pal-catalog",
-        "catalogSource": "pricecharting-pal-local-snapshot",
-        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
-      },
-      "fxUsdEur": 0.92421,
-      "looseEur": null,
-      "cibEur": 63.9,
-      "referenceEur": 63.9,
-      "referenceCondition": "CIB",
-      "gapEur": 43.9,
-      "discountPct": 68.7,
-      "looseGapEur": null,
-      "looseDiscountPct": null,
-      "volumeAnnual": null,
-      "verdict": "WATCH",
-      "risk": [
-        "gap depende de CIB; CeX não garante manual/completude total",
-        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
-      ],
-      "activeComparableCount": 0,
-      "marketplaceFloor": null,
-      "marketplaceMedian": null,
-      "marketplaceP25": null,
-      "priceChartingVsMarketRatio": null,
-      "marketReferenceConfidence": "none",
-      "marketReferenceReason": "no-safe-current-comparables",
-      "marketplaceCoverageStatus": "insufficient",
-      "cheaperComparableCount": 0,
-      "blockAutomatedPromotion": true,
-      "marketplaceActionable": false,
-      "comparableListingIds": [],
-      "cheaperComparableListings": []
-    },
-    {
       "boxId": "SPS1G534B",
       "boxName": "Superbike Masters, Sem Manual, Caixa",
       "platform": "PS1",
@@ -14611,11 +14677,12 @@
         "Disponível online"
       ],
       "stores": [
-        "Olhao Algarve Outlet",
-        "Vila Nova de Gaia Republica",
-        "Alegro Sintra",
+        "Parque Nascente",
+        "Oeiras Parque",
         "Forum Montijo",
-        "Oeiras Parque"
+        "Alegro Sintra",
+        "Olhao Algarve Outlet",
+        "Vila Nova de Gaia Republica"
       ],
       "online": true,
       "inStore": true,
@@ -14711,6 +14778,70 @@
       "discountPct": 72.2,
       "looseGapEur": null,
       "looseDiscountPct": null,
+      "volumeAnnual": null,
+      "verdict": "WATCH",
+      "risk": [
+        "gap depende de CIB; CeX não garante manual/completude total",
+        "sem comparáveis atuais Vinted/OLX validados; promoção CeX suprimida"
+      ],
+      "activeComparableCount": 0,
+      "marketplaceFloor": null,
+      "marketplaceMedian": null,
+      "marketplaceP25": null,
+      "priceChartingVsMarketRatio": null,
+      "marketReferenceConfidence": "none",
+      "marketReferenceReason": "no-safe-current-comparables",
+      "marketplaceCoverageStatus": "insufficient",
+      "cheaperComparableCount": 0,
+      "blockAutomatedPromotion": true,
+      "marketplaceActionable": false,
+      "comparableListingIds": [],
+      "cheaperComparableListings": []
+    },
+    {
+      "boxId": "SLEGPS2S419C",
+      "boxName": "Def Jam - Fight for NY, Sem Manual, Caixa",
+      "platform": "PS2",
+      "categoryName": "Playstation2 Raridades",
+      "sellPrice": 50,
+      "cashPrice": 22,
+      "exchangePrice": 29,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Aqua Portimao Shopping Centre"
+      ],
+      "online": true,
+      "inStore": true,
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S419C",
+      "pricecharting": {
+        "platform": "PS2",
+        "queryTitle": "Def Jam - Fight for NY, Sem Manual, Caixa",
+        "lookupTitle": "Def Jam - Fight for NY",
+        "title": "Def Jam Fight for NY",
+        "url": "https://www.pricecharting.com/game/pal-playstation-2/def-jam-fight-for-ny",
+        "matchConfidence": "high",
+        "matchedBy": "cex-condition-title",
+        "looseUsd": 53.85,
+        "cibUsd": 81.49,
+        "newUsd": 154.38,
+        "looseVolumeAnnual": null,
+        "cibVolumeAnnual": null,
+        "source": "local-pal-catalog",
+        "catalogSource": "pricecharting-pal-local-snapshot",
+        "catalogGeneratedAt": "2026-12-02T21:20:02Z"
+      },
+      "fxUsdEur": 0.92421,
+      "looseEur": 49.77,
+      "cibEur": 75.31,
+      "referenceEur": 75.31,
+      "referenceCondition": "CIB",
+      "gapEur": 25.31,
+      "discountPct": 33.6,
+      "looseGapEur": -0.23,
+      "looseDiscountPct": -0.5,
       "volumeAnnual": null,
       "verdict": "WATCH",
       "risk": [
@@ -15459,9 +15590,10 @@
         "Disponível online"
       ],
       "stores": [
-        "Porto Santa Catarina",
         "Forum Castelo Branco",
-        "Braga Parque"
+        "Braga Parque",
+        "Centro Vasco Da Gama",
+        "Porto Santa Catarina"
       ],
       "online": true,
       "inStore": true,
