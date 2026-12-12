@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T08:22:44.696Z
+Generated: 2026-12-12T09:22:22.254Z
 Detail provider: direct-browser
-New candidates received: 61
+New candidates received: 90
 Carried from previous queue: 299
-Review queue considered: 360
-Uncached candidates before retention: 358
+Review queue considered: 389
+Uncached candidates before retention: 388
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 58 (0 stale + 58 over capacity)
+Evicted by queue retention: 88 (0 stale + 88 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Lot 2 jeux Zelda GameCube Jap | 70.00 EUR | — | GameCube explicit/inferred in search listing | Lot 2 jeux Zelda GameCube Jap - Ce lot comprend 2 jeux GameCube en version Jap. - Zelda four Swords complet. Notice/CD/Boite - Zelda Wind Waker complet. Notice/CD/Boite Dans l'ensemble les jeux sont … | — | [Open on Vinted](https://www.vinted.pt/items/11172338198-lot-2-jeux-zelda-gamecube-jap) |
+| Zelda NES | the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested | 40.00 EUR | — | NES confirmed | the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested - the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested | — | [Open on Vinted](https://www.vinted.pt/items/11174481767-the-legen-of-zelda-1987-nintendo-nes-ntsc-usa-version-tested) |
 
 ## Deferred
 
@@ -31,7 +31,6 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Repros Game Boy Color - Lot Zelda Oracle of Ages & Oracle of Seasons — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- the legen of Zelda 1987 Nintendo Nes Ntsc Usa version tested — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack complet Nintendo Wii blanche 2 manettes volant 8 jeux (Mario Kart Zelda Smash Bros — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e Mario 1 per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 1 Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +324,8 @@ Terminal detail failures evicted: 0
 - Pack Nintendo GameCube DOL-001 (Made in Japan) + Manette + Trilogie Medal of Honor — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack complet Manette Gamecube Super Smash Bros édition — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo game cube + 1 jeux — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Wind Waker HD Wii U — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- 4 Wiimotes Remote Noires Blanches Black White Wii Wii U — Obvious non-game/accessory/packaging listing
-- 4 Wiimotes Remote Blanches Noires White Black Wii Wii U — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes wiimotes Nintendo Wii Wii U officielle blanche bon état — Obvious non-game/accessory/packaging listing
