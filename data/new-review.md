@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-13T20:22:35.552Z
+Generated: 2026-12-13T21:22:45.264Z
 Detail provider: direct-browser
-New candidates received: 84
+New candidates received: 77
 Carried from previous queue: 299
-Review queue considered: 383
-Uncached candidates before retention: 383
+Review queue considered: 376
+Uncached candidates before retention: 376
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 83 (0 stale + 83 over capacity)
+Evicted by queue retention: 76 (0 stale + 76 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
@@ -33,7 +33,6 @@ No queued candidates have item details available yet.
 - 3 jeux Univers Super Mario & Zelda Nintendo Switch ( Neuf sous blister ) possible à 40 l'unité — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube Platinum Zelda Limited Edition Pak CIB + Memory Card + 4 Games — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +322,8 @@ No queued candidates have item details available yet.
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda : Oracle of Seasons (Game Boy Color) — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Pack GameCube+ Zelda windwaker et Twilight princess — Vinted public item returned HTTP 404; removed from persistent queue
+- Nintendo GameCube Platinum Zelda Limited Edition Pak CIB + Memory Card + 4 Games — Vinted public item returned HTTP 404; removed from persistent queue
