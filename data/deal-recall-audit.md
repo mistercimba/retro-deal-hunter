@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-13T02:32:05.511Z
+Generated: 2026-12-13T05:31:56.296Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 16; selected 16; deferred 0
+Queue selection: eligible 4; selected 4; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -436,11 +436,11 @@ Reconciled: eligible true; selected true; deferred true
 | [Zelda " The legend of breath of the wild"](https://www.olx.pt/d/anuncio/zelda-the-legend-of-breath-of-the-wild-IDJEwWM.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Consola Master System e 6 jogos](https://www.olx.pt/d/anuncio/consola-master-system-e-6-jogos-IDJKHdx.html) | Bundles, High Priority | 2026-12-08T02:23:58.600Z | 2026-12-08T05:29:43.973Z | 3.096 | 1 | — | detail-queue-capacity |
 | [Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos](https://www.olx.pt/d/anuncio/consola-super-nintendo-classic-mini-2-comandos-21-jogos-IDJKk9A.html) | Bundles, High Priority | 2026-12-02T20:24:45.494Z | 2026-12-02T23:30:27.321Z | 3.095 | 1 | — | detail-queue-capacity |
-| [Pack 4 Jogos SEGA Mega Drive – FIFA, World Cup e Super Hang-On](https://www.olx.pt/d/anuncio/pack-4-jogos-sega-mega-drive-fifa-world-cup-e-super-hang-on-IDJLfKX.html) | Bundles, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | Pass | detail-queue-capacity |
-| [Zelda Breath of Wild - Nintendo Switch](https://www.olx.pt/d/anuncio/zelda-breath-of-wild-nintendo-switch-IDJLfAI.html) | Zelda, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | Pass | detail-queue-capacity |
+| [Legend od Zelda Ocarina of Time Remake](https://www.olx.pt/d/anuncio/legend-od-zelda-ocarina-of-time-remake-IDJLf6G.html) | Zelda, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | Pass | detail-queue-capacity |
 | [Pack 2 Cartuchos Mega Games 6 – SEGA Mega Drive – 12 Jogos](https://www.olx.pt/d/anuncio/pack-2-cartuchos-mega-games-6-sega-mega-drive-12-jogos-IDJLeZz.html) | Bundles, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | — | detail-queue-capacity |
 | [Conjunto Buzz PS2 (comandos + jogo)](https://www.olx.pt/d/anuncio/conjunto-buzz-ps2-comandos-jogo-IDJLfC6.html) | PS1/PS2, Bundles, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | — | detail-queue-capacity |
-| [Legend od Zelda Ocarina of Time Remake](https://www.olx.pt/d/anuncio/legend-od-zelda-ocarina-of-time-remake-IDJLf6G.html) | Zelda, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | Pass | detail-queue-capacity |
+| [Zelda Breath of Wild - Nintendo Switch](https://www.olx.pt/d/anuncio/zelda-breath-of-wild-nintendo-switch-IDJLfAI.html) | Zelda, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | Pass | detail-queue-capacity |
+| [Pack 4 Jogos SEGA Mega Drive – FIFA, World Cup e Super Hang-On](https://www.olx.pt/d/anuncio/pack-4-jogos-sega-mega-drive-fifa-world-cup-e-super-hang-on-IDJLfKX.html) | Bundles, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | Pass | detail-queue-capacity |
 | [Consola Wii completa (retrocompativel com jogos Gamecube)](https://www.olx.pt/d/anuncio/consola-wii-completa-retrocompativel-com-jogos-gamecube-IDJKWWk.html) | GameCube, Bundles, High Priority | 2026-12-10T02:24:10.063Z | 2026-12-10T05:29:37.579Z | 3.091 | 1 | Pass | detail-queue-capacity |
 | [Lote Material Informático (Mini PC Lenovo i5, Monitor Dell, SSDs, Gráfica Quadro, Webcams, Switch)](https://www.olx.pt/d/anuncio/lote-material-informtico-mini-pc-lenovo-i5-monitor-dell-ssds-grfica-quadro-webcams-switch-IDJKABp.html) | Bundles, High Priority | 2026-12-07T02:23:58.361Z | 2026-12-07T05:29:15.877Z | 3.088 | 1 | — | detail-queue-capacity |
 | [Pack 2 Jogos Power Rangers – SEGA Mega Drive](https://www.olx.pt/d/anuncio/pack-2-jogos-power-rangers-sega-mega-drive-IDJLeXR.html) | Bundles, High Priority | 2026-12-12T14:25:40.163Z | 2026-12-12T17:30:52.470Z | 3.087 | 1 | — | detail-queue-capacity |
@@ -468,9 +468,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 3
-- **Current post-deploy instrumented rows:** 3
-- **Persisted snapshot/history rows considered:** 1118
+- **Current known timing rows:** 1
+- **Current post-deploy instrumented rows:** 1
+- **Persisted snapshot/history rows considered:** 1121
 - **Known timing timelines (historical + rigorous):** 770
 - **Excluded pre-deploy timing timelines:** 64
 - **Unique post-deploy instrumented timelines:** 706
@@ -490,11 +490,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 16
-- **selected_total:** 16
+- **eligible_total:** 4
+- **selected_total:** 4
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 2
-- **fresh_unattempted_selected:** 2
+- **fresh_unattempted_total:** 1
+- **fresh_unattempted_selected:** 1
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -508,20 +508,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 3
+- **bundle_deferred:** 0
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 14
+- **eligible_retry_state_partial_bundle:** 3
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 14
-- **retry_selected_share:** 0.875
+- **retry_selected_total:** 3
+- **retry_selected_share:** 0.75
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 10 | 0 | 0.04 | 0.05 | 6.02 |
-| queue_to_first_valuation_attempt | 16 | 0 | 0.01 | 0.01 | 0.01 |
+| discovery_to_queue | 1 | 0.03 | 0.03 | 0.03 | 0.03 |
+| queue_to_first_valuation_attempt | 4 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 87 | 4.13 | 12.17 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 15 | 6.19 | 24.2 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 706 | 6.12 | 23.8 | 75.04 | 1752.08 |
