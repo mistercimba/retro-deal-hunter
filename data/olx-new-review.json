@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T11:25:06.678Z",
+    "generatedAt": "2026-12-13T14:25:34.183Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83201,
-      "rotationOffset": 19,
+      "rotationSlot": 83202,
+      "rotationOffset": 38,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 250,
+    "feedbackSuppressedCount": 237,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 154,
-      "terminal-card:per-item-catalogue": 18,
-      "terminal-card:standalone-accessory": 77,
-      "terminal-card:wanted-only": 1
+      "terminal-card:unsupported-platform": 140,
+      "terminal-card:per-item-catalogue": 10,
+      "terminal-card:standalone-accessory": 84,
+      "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1708,
-    "candidates": 5,
-    "eligible": 104,
-    "newCandidates": 5,
+    "directLinksFound": 1497,
+    "candidates": 2,
+    "eligible": 88,
+    "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19477,
-    "reviewQueueRemaining": 19477,
+    "detailDeferred": 19465,
+    "reviewQueueRemaining": 19465,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -64,7 +64,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -75,7 +75,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -96,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -107,7 +107,7 @@
           "query": "lote gamecube",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 76,
+          "uniqueIds": 75,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -196,7 +196,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -207,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -228,11 +228,11 @@
           "query": "lote gameboy advance",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 78,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -251,91 +251,25 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "consola sega",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos master system",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 78,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega cd",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos sega saturn",
+          "label": "Wii U",
+          "query": "jogos wii u",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos dreamcast",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos ps1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos playstation 1",
+          "label": "Switch",
+          "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 52,
@@ -345,19 +279,52 @@
           "truncated": true
         },
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Bundle",
+          "query": "lote nintendo wii",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "NES",
-          "query": "jogos nes",
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 90,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 94,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -367,99 +334,132 @@
           "truncated": true
         },
         {
-          "label": "SNES",
-          "query": "jogos snes",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "N64",
-          "query": "jogos nintendo 64",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 43,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBC",
-          "query": "jogos game boy color",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 46,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
+          "label": "Console Lead",
+          "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 42,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,30 +469,30 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 97,
+      "queuedForVisual": 93,
       "attemptedListings": 6,
-      "completedThisRun": 94,
-      "cacheHitsThisRun": 88,
+      "completedThisRun": 93,
+      "cacheHitsThisRun": 87,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 3,
+      "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 17,
+      "imagesSelected": 29,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 77019,
+      "elapsedMs": 47015,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 4,
-        "fallbackApiRequests": 4,
-        "primaryTransientRetries": 1,
-        "fallbackTransientRetries": 0,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
+        "primaryTransientRetries": 0,
+        "fallbackTransientRetries": 1,
         "transientRetries": 1,
         "fallbackActive": true,
         "fallbackActivations": 1,
@@ -500,17 +500,16 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "deferred": 3,
-        "completed": 203
+        "completed": 238
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 5,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,294 +518,137 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLg2K",
-      "url": "https://www.olx.pt/d/anuncio/pack-3-jogos-sega-mega-drive-ecco-terminator-2-e-super-hang-on-IDJLg2K.html",
-      "title": "Pack 3 Jogos SEGA Mega Drive – Ecco, Terminator 2 e Super Hang-On",
-      "description": "Pack de 3 jogos originais para SEGA Mega Drive. Inclui: Ecco the Dolphin Super Hang-On / World Cup Italia '90 Terminator 2: The Arcade Game Cartuchos usados, com marcas normais de utilização e sinais de desgaste nas etiquetas, especialmente no Terminator 2.",
-      "price": 24,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/jk98usucuuhe1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/jk98usucuuhe1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ma0i0l4swktn2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/jk98usucuuhe1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:34:59.737Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pack 3 Jogos SEGA Mega Drive – Ecco, Terminator 2 e Super Hang-On",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 24,
-        "currency": "EUR",
-        "description": "Pack de 3 jogos originais para SEGA Mega Drive. Inclui: Ecco the Dolphin Super Hang-On / World Cup Italia '90 Terminator 2: The Arcade Game Cartuchos usados, com marcas normais de utilização e sinais de desgaste nas etiquetas, especialmente no Terminator 2.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/jk98usucuuhe1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ma0i0l4swktn2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/jk98usucuuhe1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 3,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Ecco the Dolphin",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Super Hang-On / World Cup Italia '90",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Terminator 2: The Arcade Game",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "3 Mega Drive games",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 3 Jogos SEGA Mega Drive – Ecco, Terminator 2 e Super Hang-On",
-          "advertisedPlatform": "Mega Drive",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "overlapTerms": [
-            "mega",
-            "drive"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 24,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 24,
-        "effectivePrice": 24,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 24,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 24,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
-        "detailSelectedAt": "2026-12-13T08:33:03.048Z",
-        "detailFetchedAt": "2026-12-13T08:34:59.737Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLg3J",
-      "url": "https://www.olx.pt/d/anuncio/pack-3-jogos-sega-mega-drive-superman-brutal-e-super-hang-on-IDJLg3J.html",
-      "title": "Pack 3 Jogos SEGA Mega Drive – Superman, Brutal e Super Hang-On",
-      "description": "Pack de 3 jogos para SEGA Mega Drive. Inclui: Superman: The Man of Steel Brutal: Paws of Fury Super Hang-On / World Cup Italia '90 Cartuchos usados, com marcas normais de utilização e algum desgaste nas etiquetas.",
+      "id": "IDJGiBU",
+      "url": "https://www.olx.pt/d/anuncio/cabo-link-game-boy-advance-gba-sp-verde-translcido-retro-pokmon-multijogador-IDJGiBU.html",
+      "title": "Cabo Link Game Boy Advance / GBA SP – Verde Translúcido Retro (Pokémon/Multijogador)",
+      "description": "Se é fã da Nintendo e quer reviver as grandes jogatinas do início dos anos 2000, este acessório é indispensável! Vendo cabo de ligação Link Cable compatível com as consolas Nintendo Game Boy Advance (GBA) e Game Boy Advance SP. O cabo conta com a estética clássica e nostálgica da era áurea dos videojogos portáteis: fichas em plástico verde translúcido e o cabo com blindagem interior prateada. Essencial para jogar em modo multijogador local com amigos ou para quem quer completar a Pokédex nas versões clássicas! Ideal para: • Trocas e Combates Pokémon: Compatível com as versões Pokémon Ruby, Sapphire, Emerald, FireRed e LeafGreen. • Jogos Multijogador: Perfeito para clássicos como Mario Kart: Super Circuit, The Legend of Zelda: Four Swords, Advance Wars, Bomberman, entre outros. Especificações Técnicas: • Plataforma: Game Boy Advance / GBA SP (liga na porta EXT da consola) • Design: Verde transparente com cabo blindado cinzento/prateado (estilo MadCatz/Pelican da época) • Estado: Novo. Os pinos interiores encontram-se direitos e limpos, sem oxidação.",
       "price": 25,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/06hkevf9o3pp-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/d7l9w78h3xus1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/06hkevf9o3pp-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4k7x4cuwm0rn3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/06hkevf9o3pp-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d7l9w78h3xus1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gbf5y3pv03071-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vv6as60wpbfc2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lr7jkjwak15l1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4cx870olpf371-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d7l9w78h3xus1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:35:02.219Z",
+      "fetchedAt": "2026-12-13T14:34:01.602Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Pack 3 Jogos SEGA Mega Drive – Superman, Brutal e Super Hang-On",
-        "advertisedPlatform": "Mega Drive",
+        "advertisedTitle": "Cabo Link Game Boy Advance / GBA SP – Verde Translúcido Retro (Pokémon/Multijogador)",
+        "advertisedPlatform": "GBA SP",
         "advertisedPrice": 25,
         "currency": "EUR",
-        "description": "Pack de 3 jogos para SEGA Mega Drive. Inclui: Superman: The Man of Steel Brutal: Paws of Fury Super Hang-On / World Cup Italia '90 Cartuchos usados, com marcas normais de utilização e algum desgaste nas etiquetas.",
+        "description": "Se é fã da Nintendo e quer reviver as grandes jogatinas do início dos anos 2000, este acessório é indispensável! Vendo cabo de ligação Link Cable compatível com as consolas Nintendo Game Boy Advance (GBA) e Game Boy Advance SP. O cabo conta com a estética clássica e nostálgica da era áurea dos videojogos portáteis: fichas em plástico verde translúcido e o cabo com blindagem interior prateada. Essencial para jogar em modo multijogador local com amigos ou para quem quer completar a Pokédex nas versões clássicas! Ideal para: • Trocas e Combates Pokémon: Compatível com as versões Pokémon Ruby, Sapphire, Emerald, FireRed e LeafGreen. • Jogos Multijogador: Perfeito para clássicos como Mario Kart: Super Circuit, The Legend of Zelda: Four Swords, Advance Wars, Bomberman, entre outros. Especificações Técnicas: • Plataforma: Game Boy Advance / GBA SP (liga na porta EXT da consola) • Design: Verde transparente com cabo blindado cinzento/prateado (estilo MadCatz/Pelican da época) • Estado: Novo. Os pinos interiores encontram-se direitos e limpos, sem oxidação.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/06hkevf9o3pp-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4k7x4cuwm0rn3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/06hkevf9o3pp-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d7l9w78h3xus1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gbf5y3pv03071-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vv6as60wpbfc2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lr7jkjwak15l1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4cx870olpf371-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d7l9w78h3xus1-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 3,
+          "statedCount": null,
           "soldSignal": false,
-          "exclusionSignal": false,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "oxidacao"
+          ]
         },
         "visualEvidence": [
           {
-            "type": "game",
-            "label": "Superman: The Man of Steel",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Brutal: Paws of Fury",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Super Hang-On / World Cup Italia '90",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "3 Mega Drive game cartridges",
-            "platform": "Mega Drive",
+            "type": "accessory",
+            "label": "Game Boy Advance Link Cable",
+            "platform": "GBA",
             "edition": null,
             "region": null,
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
-            "count": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Game Boy Advance Link Cable",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Game Boy Advance Link Cable",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Game Boy Advance Link Cable",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Game Boy Advance Link Cable",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Game Boy Advance Link Cable",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 5,
+            "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -823,8 +665,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 3 Jogos SEGA Mega Drive – Superman, Brutal e Super Hang-On",
-          "advertisedPlatform": "Mega Drive",
+          "advertisedTitle": "Cabo Link Game Boy Advance / GBA SP – Verde Translúcido Retro (Pokémon/Multijogador)",
+          "advertisedPlatform": "GBA SP",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -833,31 +675,62 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
+      "platform": "GBA SP",
+      "identifiedTarget": "GBA SP",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
+      "discoveryPriority": 125,
+      "identifiedTargetPriority": 60,
       "matchedQueryEvidence": [
         {
-          "label": "Sega",
-          "query": "jogos mega drive",
+          "label": "Console Lead",
+          "query": "game boy consola",
           "overlapTerms": [
-            "mega",
-            "drive"
+            "boy"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "overlapTerms": [
+            "boy",
+            "advance"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
+          "overlapTerms": [
+            "boy",
+            "advance",
+            "sp"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy",
+          "overlapTerms": [
+            "boy"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
+      "dealType": "Single",
+      "priority": 60,
+      "dealScore": 45,
       "effectivePrice": 25,
       "priceNote": null,
       "priceInterpretation": {
@@ -870,8 +743,32 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Sega",
-          "query": "jogos mega drive"
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "Console Lead",
+          "query": "super nintendo consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp"
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        },
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy"
         }
       ],
       "verdict": "REVIEW",
@@ -896,52 +793,58 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
-        "detailSelectedAt": "2026-12-13T08:33:03.048Z",
-        "detailFetchedAt": "2026-12-13T08:35:02.219Z",
+        "firstDirectObservedAt": "2026-11-03T05:24:39.552Z",
+        "detailSelectedAt": "2026-12-13T14:31:33.375Z",
+        "detailFetchedAt": "2026-12-13T14:34:01.602Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 204
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLfVR",
-      "url": "https://www.olx.pt/d/anuncio/pack-2-jogos-sega-mega-drive-the-smurfs-disney-pinocchio-IDJLfVR.html",
-      "title": "Pack 2 Jogos SEGA Mega Drive – The Smurfs + Disney Pinocchio",
-      "description": "Pack 2 Jogos SEGA Mega Drive – The Smurfs + Disney Pinocchio Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive. Inclui: The Smurfs (Os Estrumpfes) Disney's Pinocchio Dois jogos clássicos de plataformas dos anos 90, ideais para colecionadores e fãs dos videojogos retro.",
-      "price": 30,
+      "id": "IDJLgnG",
+      "url": "https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-IDJLgnG.html",
+      "title": "Zelda Ocarina of Time",
+      "description": "Jogo usado, em excelente estado. Versão Foil Entrego em mãos na zona de Vila do Conde e Póvoa de Varzim.",
+      "price": 55,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/rnorsemhwrw21-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/atjuktm1hlil1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/rnorsemhwrw21-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/b6maobp1po072-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/rnorsemhwrw21-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/atjuktm1hlil1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/96q83grsgano2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h7eqiw1972hw2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uw5idr6byroq1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d1rees26zetg-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/atjuktm1hlil1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:34:58.918Z",
+      "fetchedAt": "2026-12-13T08:33:33.324Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Pack 2 Jogos SEGA Mega Drive – The Smurfs + Disney Pinocchio",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 30,
+        "advertisedTitle": "Zelda Ocarina of Time",
+        "advertisedPlatform": null,
+        "advertisedPrice": 55,
         "currency": "EUR",
-        "description": "Pack 2 Jogos SEGA Mega Drive – The Smurfs + Disney Pinocchio Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive. Inclui: The Smurfs (Os Estrumpfes) Disney's Pinocchio Dois jogos clássicos de plataformas dos anos 90, ideais para colecionadores e fãs dos videojogos retro.",
+        "description": "Jogo usado, em excelente estado. Versão Foil Entrego em mãos na zona de Vila do Conde e Póvoa de Varzim.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/rnorsemhwrw21-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/b6maobp1po072-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/rnorsemhwrw21-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/atjuktm1hlil1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/96q83grsgano2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h7eqiw1972hw2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uw5idr6byroq1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d1rees26zetg-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/atjuktm1hlil1-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 2,
+          "statedCount": null,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -950,264 +853,88 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "The Smurfs",
-            "platform": "Mega Drive",
-            "edition": null,
+            "label": "The Legend of Zelda: Ocarina of Time",
+            "platform": "Switch",
+            "edition": "Foil",
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.9,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
-            "blocksAutomatedValuation": false,
+            "blocksAutomatedValuation": true,
             "reproRisk": false,
-            "fakeRisk": false,
+            "fakeRisk": true,
             "packagingOnly": false
           },
           {
-            "type": "game",
-            "label": "Disney's Pinocchio",
-            "platform": "Mega Drive",
+            "type": "fake-risk",
+            "label": "Custom/Fake Nintendo Switch 2 game release",
+            "platform": "Switch",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "2 Jogos SEGA Mega Drive",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 2 Jogos SEGA Mega Drive – The Smurfs + Disney Pinocchio",
-          "advertisedPlatform": "Mega Drive",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "overlapTerms": [
-            "mega",
-            "drive"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 30,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
-        "detailSelectedAt": "2026-12-13T08:33:03.048Z",
-        "detailFetchedAt": "2026-12-13T08:34:58.918Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLfRK",
-      "url": "https://www.olx.pt/d/anuncio/pack-2-jogos-disney-sega-mega-drive-livro-da-selva-sylvester-tweety-IDJLfRK.html",
-      "title": "Pack 2 Jogos Disney SEGA Mega Drive – Livro da Selva + Sylvester & Tweety",
-      "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive. Inclui: Disney's The Jungle Book (Livro da Selva) Sylvester & Tweety in Cagey Capers Dois jogos de plataformas clássicos, ideais para colecionadores e fãs dos videojogos retro.",
-      "price": 30,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gou59zb85z332-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:34:56.453Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pack 2 Jogos Disney SEGA Mega Drive – Livro da Selva + Sylvester & Tweety",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 30,
-        "currency": "EUR",
-        "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive. Inclui: Disney's The Jungle Book (Livro da Selva) Sylvester & Tweety in Cagey Capers Dois jogos de plataformas clássicos, ideais para colecionadores e fãs dos videojogos retro.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gou59zb85z332-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 2,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Disney's The Jungle Book",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
-            "blocksAutomatedValuation": false,
+            "blocksAutomatedValuation": true,
             "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sylvester and Tweety in Cagey Capers",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
+            "fakeRisk": true,
             "packagingOnly": false
           }
         ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
+        "visualTitle": "The Legend of Zelda: Ocarina of Time",
+        "visualPlatform": "Switch",
+        "visualEdition": "Foil",
+        "visualRegion": "PAL",
+        "visualConfidence": 0.9,
+        "identityStatus": "confirmed",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 2 Jogos Disney SEGA Mega Drive – Livro da Selva + Sylvester & Tweety",
-          "advertisedPlatform": "Mega Drive",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
+          "advertisedTitle": "Zelda Ocarina of Time",
+          "advertisedPlatform": null,
+          "visualTitle": "The Legend of Zelda: Ocarina of Time",
+          "visualPlatform": "Switch",
+          "visualEdition": "Foil",
+          "visualRegion": "PAL",
+          "visualConfidence": 0.9,
+          "status": "confirmed",
           "reasons": []
         },
-        "conflicts": [],
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
+      "discoveryPriority": 150,
+      "identifiedTargetPriority": 105,
       "matchedQueryEvidence": [
         {
-          "label": "Sega",
-          "query": "jogos mega drive",
+          "label": "Zelda NES",
+          "query": "zelda nes",
           "overlapTerms": [
-            "mega",
-            "drive"
+            "zelda"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 30,
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 10,
+      "effectivePrice": 55,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
+        "advertisedPrice": 55,
+        "effectivePrice": 55,
         "saleMode": "advertised",
         "note": null
       },
@@ -1215,8 +942,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Sega",
-          "query": "jogos mega drive"
+          "label": "Zelda NES",
+          "query": "zelda nes"
         }
       ],
       "verdict": "REVIEW",
@@ -1229,9 +956,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
+        "headlinePriceEur": 55,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
+        "effectivePriceEur": 55,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1241,189 +968,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
-        "detailSelectedAt": "2026-12-13T08:33:03.048Z",
-        "detailFetchedAt": "2026-12-13T08:34:56.453Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLfPp",
-      "url": "https://www.olx.pt/d/anuncio/pack-2-jogos-sega-mega-drive-sonic-pinball-monopoly-IDJLfPp.html",
-      "title": "Pack 2 Jogos SEGA Mega Drive – Sonic Pinball + Monopoly",
-      "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive: Sonic Pinball Monopoly Dois jogos clássicos dos anos 90, ideais para colecionadores e fãs da SEGA Mega Drive. Cartuchos usados.",
-      "price": 30,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bwvii5llgbjc1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:34:52.741Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pack 2 Jogos SEGA Mega Drive – Sonic Pinball + Monopoly",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 30,
-        "currency": "EUR",
-        "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive: Sonic Pinball Monopoly Dois jogos clássicos dos anos 90, ideais para colecionadores e fãs da SEGA Mega Drive. Cartuchos usados.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bwvii5llgbjc1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 2,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "2 Sega Genesis / Mega Drive Cartridges",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 2,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Monopoly",
-            "platform": "Sega Genesis",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sonic The Hedgehog Spinball",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.96,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 2 Jogos SEGA Mega Drive – Sonic Pinball + Monopoly",
-          "advertisedPlatform": "Mega Drive",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "overlapTerms": [
-            "mega",
-            "drive"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 30,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
-        "detailSelectedAt": "2026-12-13T08:33:03.048Z",
-        "detailFetchedAt": "2026-12-13T08:34:52.741Z",
+        "firstDirectObservedAt": "2026-12-12T20:25:31.785Z",
+        "detailSelectedAt": "2026-12-12T20:30:53.780Z",
+        "detailFetchedAt": "2026-12-13T08:33:33.324Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1433,5 +980,5 @@
       }
     }
   ],
-  "generationId": "31bd24c1-0c9c-4895-8a9f-d2f6b6b083d0"
+  "generationId": "3b01493f-8078-4c0d-9858-2c9d5fad1135"
 }
