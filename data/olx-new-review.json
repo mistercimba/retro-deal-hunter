@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T17:25:19.961Z",
+    "generatedAt": "2026-12-13T20:24:35.057Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,38 +16,31 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83202,
-      "rotationOffset": 38,
+      "rotationSlot": 83203,
+      "rotationOffset": 17,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 245,
+    "feedbackSuppressedCount": 237,
     "feedbackSuppressedReasons": {
-      "terminal-card:wanted-only": 4,
-      "terminal-card:unsupported-platform": 144,
-      "terminal-card:per-item-catalogue": 10,
-      "terminal-card:standalone-accessory": 87
+      "terminal-card:standalone-accessory": 69,
+      "terminal-card:unsupported-platform": 148,
+      "terminal-card:per-item-catalogue": 15,
+      "terminal-card:wanted-only": 5
     },
-    "directLinksFound": 1515,
-    "candidates": 1,
-    "eligible": 105,
-    "newCandidates": 1,
+    "directLinksFound": 1657,
+    "candidates": 5,
+    "eligible": 120,
+    "newCandidates": 5,
     "detailAttempts": 90,
-    "detailSuccesses": 89,
-    "detailFailures": 1,
-    "detailDeferred": 19477,
-    "reviewQueueRemaining": 19477,
-    "detailFailureDetails": [
-      {
-        "id": "IDJGj3S",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/consola-sega-master-system-ii-acessrios-IDJGj3S.html"
-      }
-    ],
+    "detailSuccesses": 90,
+    "detailFailures": 0,
+    "detailDeferred": 19507,
+    "reviewQueueRemaining": 19507,
+    "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -147,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -159,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -169,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -247,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -258,36 +251,14 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 5,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Wii U",
-          "query": "jogos wii u",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
+          "label": "GameCube",
+          "query": "gamecube jogo",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
@@ -297,30 +268,8 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "consola ps2",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 90,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "playstation 1 consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 91,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
+          "label": "Sega",
+          "query": "lote jogos sega",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
@@ -330,30 +279,41 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "consola nintendo 64",
+          "label": "Sega",
+          "query": "consola sega",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 81,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "super nintendo consola",
+          "label": "Sega",
+          "query": "jogos mega drive",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 42,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 1,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo nes consola",
+          "label": "Sega",
+          "query": "jogos master system",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega cd",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -363,8 +323,74 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy consola",
+          "label": "Sega",
+          "query": "jogos sega saturn",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos dreamcast",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 50,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 50,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 52,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "NES",
+          "query": "jogos nes",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "SNES",
+          "query": "jogos snes",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -374,41 +400,41 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy color consola",
+          "label": "N64",
+          "query": "jogos nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
+          "label": "Game Boy",
+          "query": "jogos game boy",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 42,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance sp",
+          "label": "GBC",
+          "query": "jogos game boy color",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo ds consola",
+          "label": "GBA",
+          "query": "jogos gameboy advance",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -418,56 +444,23 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo 3ds consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola",
+          "label": "DS",
+          "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
+          "uniqueIds": 45,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -476,28 +469,28 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 89,
-      "attemptedListings": 2,
-      "completedThisRun": 89,
-      "cacheHitsThisRun": 87,
+      "queuedForVisual": 90,
+      "attemptedListings": 5,
+      "completedThisRun": 90,
+      "cacheHitsThisRun": 85,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
       "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 11,
+      "imagesSelected": 19,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 9218,
+      "elapsedMs": 53145,
       "provider": {
-        "apiRequests": 3,
+        "apiRequests": 6,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 1,
-        "fallbackApiRequests": 2,
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 4,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
@@ -507,17 +500,16 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 242,
-        "missing": 1
+        "completed": 245
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 2,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "reviewCount": 5,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -526,43 +518,37 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJylA4",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-wii-IDJylA4.html",
-      "title": "Lote de jogos Wii",
-      "description": "Conjunto de jogos para a Wii. - Wii Sports - Wii Sports Resort - Link's Crossbow Training - RedSteel - WiiFit Plus x2 - SceneIt? - Green Lantern - Rise of the Manhunters - We Sing - u'Draw Studio - instant Artist - Hunting Challenge - Pictionary - WiiParty - Active 2 NOTA: Apenas vendo o conjunto completo",
-      "price": 20,
+      "id": "IDJLjoN",
+      "url": "https://www.olx.pt/d/anuncio/jogos-ps3-playstation-3-1-jogo-7-50euros-5-jogos-30euros-aceito-retoma-de-jogos-ps1-e-ps2-IDJLjoN.html",
+      "title": "Jogos PS3 PlayStation 3 (1 jogo: 7,50euros, 5 jogos: 30euros) aceito retoma de jogos PS1 e PS2",
+      "description": "Vendo jogos para PlayStation 3: 1 jogo: 7,50euros; 5 jogos: 30euros; Preço fixo para entregar em mãos em Rio Tinto e arredores mediante disponibilidade, exceto com retoma de jogos PS1 e PS2 do meu interesse bem como alguns acessórios e consolas; Envio via CTT com acréscimo de portes de envio.",
+      "price": 7.5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/eeg9x852wpy83-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/j2bxg4udmmmt3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/eeg9x852wpy83-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4rqom0uab94t-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/wslhqlo7gz973-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/05d5abiadzrt-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/eeg9x852wpy83-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j2bxg4udmmmt3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j2bxg4udmmmt3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T17:32:29.188Z",
+      "fetchedAt": "2026-12-13T20:31:37.366Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lote de jogos Wii",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 20,
+        "advertisedTitle": "Jogos PS3 PlayStation 3 (1 jogo: 7,50euros, 5 jogos: 30euros) aceito retoma de jogos PS1 e PS2",
+        "advertisedPlatform": "PS3",
+        "advertisedPrice": 7.5,
         "currency": "EUR",
-        "description": "Conjunto de jogos para a Wii. - Wii Sports - Wii Sports Resort - Link's Crossbow Training - RedSteel - WiiFit Plus x2 - SceneIt? - Green Lantern - Rise of the Manhunters - We Sing - u'Draw Studio - instant Artist - Hunting Challenge - Pictionary - WiiParty - Active 2 NOTA: Apenas vendo o conjunto completo",
+        "description": "Vendo jogos para PlayStation 3: 1 jogo: 7,50euros; 5 jogos: 30euros; Preço fixo para entregar em mãos em Rio Tinto e arredores mediante disponibilidade, exceto com retoma de jogos PS1 e PS2 do meu interesse bem como alguns acessórios e consolas; Envio via CTT com acréscimo de portes de envio.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/eeg9x852wpy83-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4rqom0uab94t-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/wslhqlo7gz973-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/05d5abiadzrt-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/eeg9x852wpy83-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j2bxg4udmmmt3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j2bxg4udmmmt3-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 5,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -570,12 +556,27 @@
         },
         "visualEvidence": [
           {
+            "type": "item-count",
+            "label": "PS3 Games",
+            "platform": "PS3",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 16,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
             "type": "game",
-            "label": "Wii Sports",
-            "platform": "Wii",
+            "label": "The Walking Dead: A Telltale Games Series",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -586,11 +587,11 @@
           },
           {
             "type": "game",
-            "label": "Wii Sports Resort",
-            "platform": "Wii",
+            "label": "God of War III",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -601,11 +602,11 @@
           },
           {
             "type": "game",
-            "label": "Link's Crossbow Training",
-            "platform": "Wii",
+            "label": "Batman: Arkham Asylum",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -616,11 +617,11 @@
           },
           {
             "type": "game",
-            "label": "Red Steel",
-            "platform": "Wii",
+            "label": "Red Dead Redemption",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -631,11 +632,11 @@
           },
           {
             "type": "game",
-            "label": "Wii Fit Plus",
-            "platform": "Wii",
+            "label": "Ultimate Action Triple Pack",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -646,11 +647,11 @@
           },
           {
             "type": "game",
-            "label": "Scene It? Bright Lights! Big Screen!",
-            "platform": "Wii",
+            "label": "Call of Duty 3",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -661,11 +662,11 @@
           },
           {
             "type": "game",
-            "label": "Green Lantern: Rise of the Manhunters",
-            "platform": "Wii",
-            "edition": null,
+            "label": "Sniper: Ghost Warrior 2",
+            "platform": "PS3",
+            "edition": "Limited Edition",
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -676,11 +677,11 @@
           },
           {
             "type": "game",
-            "label": "We Sing",
-            "platform": "Wii",
+            "label": "BioShock Infinite",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -691,11 +692,11 @@
           },
           {
             "type": "game",
-            "label": "Wii Fit Plus",
-            "platform": "Wii",
+            "label": "Grand Theft Auto V",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -706,11 +707,11 @@
           },
           {
             "type": "game",
-            "label": "uDraw Studio: Instant Artist",
-            "platform": "Wii",
+            "label": "Tekken 6",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -721,11 +722,11 @@
           },
           {
             "type": "game",
-            "label": "Hunting Challenge",
-            "platform": "Wii",
+            "label": "LittleBigPlanet 2",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -736,11 +737,11 @@
           },
           {
             "type": "game",
-            "label": "Pictionary",
-            "platform": "Wii",
+            "label": "LittleBigPlanet 3",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -751,12 +752,12 @@
           },
           {
             "type": "game",
-            "label": "Wii Party",
-            "platform": "Wii",
+            "label": "Need for Speed ProStreet",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -766,12 +767,42 @@
           },
           {
             "type": "game",
-            "label": "EA Sports Active 2",
-            "platform": "Wii",
+            "label": "GRID 2",
+            "platform": "PS3",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 3,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Juiced 2: Hot Import Nights",
+            "platform": "PS3",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "F1 2014",
+            "platform": "PS3",
+            "edition": "Essentials",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -789,8 +820,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de jogos Wii",
-          "advertisedPlatform": "Wii",
+          "advertisedTitle": "Jogos PS3 PlayStation 3 (1 jogo: 7,50euros, 5 jogos: 30euros) aceito retoma de jogos PS1 e PS2",
+          "advertisedPlatform": "PS3",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -799,30 +830,434 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
+        "conflicts": [
+          {
+            "type": "text-visual-count",
+            "severity": "high",
+            "textCount": 5,
+            "visibleCount": 16,
+            "message": "Photos and listing text disagree on the advertised item count."
+          }
+        ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 45,
+      "discoveryPriority": 130,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Wii U",
-          "query": "jogos wii u",
+          "label": "Bundle",
+          "query": "ps2 consola jogos",
           "overlapTerms": [
-            "wii"
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "playstation 1 consola jogos",
+          "overlapTerms": [
+            "playstation"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1",
+          "overlapTerms": [
+            "ps1"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1",
+          "overlapTerms": [
+            "playstation"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2",
+          "overlapTerms": [
+            "ps2"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 75,
+      "dealScore": 105,
+      "effectivePrice": 7.5,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 7.5,
+        "effectivePrice": 7.5,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "playstation 1 consola jogos"
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1"
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1"
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 7.5,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 7.5,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-13T20:24:35.057Z",
+        "detailSelectedAt": "2026-12-13T20:30:01.977Z",
+        "detailFetchedAt": "2026-12-13T20:31:37.366Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIBkmB",
+      "url": "https://www.olx.pt/d/anuncio/lote-4-jogos-playstation-2-IDIBkmB.html",
+      "title": "lote 4 jogos playstation 2",
+      "description": "entrego em mao na trofa, santo tirso ,castelo da maia e ermesinde em hora e local a combinar ou por correio mediante transferencia bancaria ,ou mbway. veja também os meus outros anuncios. ratchet & clank VENDIDO ratchet & clank com manual 2 12EUR gran turismo 3 a- spec VENDIDO metal gear solid 2 ediçao dupla com manual VENDIDO seek and destroy com manual 2EUR os sims 2 com manual 2EUR home alone com manual 4EUR sega superstars VENDIDO v-rally 3 VENDIDO black com manual VENDIDO grand theft auto liberty city stories com manual VENDIDO madagascar escape 2 africa com manual VENDIDO fievel um conto americano VENDIDO",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/faercihd63ms1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/faercihd63ms1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/evlqwcyn9wmx1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/23363s4fn2gp3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/faercihd63ms1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-13T20:31:42.013Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "lote 4 jogos playstation 2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "entrego em mao na trofa, santo tirso ,castelo da maia e ermesinde em hora e local a combinar ou por correio mediante transferencia bancaria ,ou mbway. veja também os meus outros anuncios. ratchet & clank VENDIDO ratchet & clank com manual 2 12EUR gran turismo 3 a- spec VENDIDO metal gear solid 2 ediçao dupla com manual VENDIDO seek and destroy com manual 2EUR os sims 2 com manual 2EUR home alone com manual 4EUR sega superstars VENDIDO v-rally 3 VENDIDO black com manual VENDIDO grand theft auto liberty city stories com manual VENDIDO madagascar escape 2 africa com manual VENDIDO fievel um conto americano VENDIDO",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/faercihd63ms1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/evlqwcyn9wmx1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/23363s4fn2gp3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/faercihd63ms1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Ratchet & Clank",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ratchet & Clank 2",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gran Turismo 3: A-Spec",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Metal Gear Solid 2: Sons of Liberty",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sega Superstars",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Seek & Destroy",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Sims 2",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "V-Rally 3",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Home Alone",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Fievel: An American Tail",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.9,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Grand Theft Auto: Liberty City Stories",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Black",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Madagascar: Escape 2 Africa",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "lote 4 jogos playstation 2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 75,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Sega",
+          "query": "lote jogos sega",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
       "effectivePrice": 20,
       "priceNote": null,
       "priceInterpretation": {
@@ -835,8 +1270,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Wii U",
-          "query": "jogos wii u"
+          "label": "Sega",
+          "query": "lote jogos sega"
         }
       ],
       "verdict": "REVIEW",
@@ -861,9 +1296,618 @@
       },
       "dealTiming": {
         "version": 1,
+        "firstDirectObservedAt": "2026-12-09T02:24:01.207Z",
+        "detailSelectedAt": "2026-12-09T02:29:01.204Z",
+        "detailFetchedAt": "2026-12-13T20:31:42.013Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJ9j0u",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-jogos-pack-IDJ9j0u.html",
+      "title": "Nintendo switch jogos Pack",
+      "description": "Fifa 23 35€ Super Mario 3D 75€ Kartracers 2 5€",
+      "price": 60,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ny6szsgqb2zv2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ny6szsgqb2zv2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ny6szsgqb2zv2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-13T20:30:55.592Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo switch jogos Pack",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 60,
+        "currency": "EUR",
+        "description": "Fifa 23 35€ Super Mario 3D 75€ Kartracers 2 5€",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ny6szsgqb2zv2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ny6szsgqb2zv2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "FIFA 23 Legacy Edition",
+            "platform": "Switch",
+            "edition": "Legacy Edition",
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario 3D All-Stars",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Nickelodeon Kart Racers Grand Prix",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Nintendo Switch games bundle of 3",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 23 Legacy Edition",
+            "platform": "Switch",
+            "edition": "Legacy Edition",
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario 3D All-Stars",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Nickelodeon Kart Racers Grand Prix",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Nintendo Switch games bundle of 3",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo switch jogos Pack",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 60,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 60,
+        "effectivePrice": 60,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 60,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 60,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "Fifa 23 35€ Super Mario 3D 75€ Kartracers 2 5€"
+          },
+          {
+            "priceEur": 75,
+            "status": "unknown",
+            "evidence": "Fifa 23 35€ Super Mario 3D 75€ Kartracers 2 5€"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Fifa 23 35€ Super Mario 3D 75€ Kartracers 2 5€"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
         "firstDirectObservedAt": "2026-12-13T17:25:19.961Z",
-        "detailSelectedAt": "2026-12-13T17:30:36.653Z",
-        "detailFetchedAt": "2026-12-13T17:32:29.188Z",
+        "detailSelectedAt": "2026-12-13T20:30:01.977Z",
+        "detailFetchedAt": "2026-12-13T20:30:55.592Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLiH9",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-nintendo-64-no-testado-IDJLiH9.html",
+      "title": "Conjunto Nintendo 64 - Não testado",
+      "description": "Conjunto Nintendo 64 com consola, comandos azuis, cabos e acessórios. Não testado.",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/rewky0r766xe-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rewky0r766xe-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/le4pzdmt7a42-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u4rqvoh500wj1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/t257qs7a2j6d3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ql2ih19j7m9-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rewky0r766xe-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-13T20:30:32.829Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Conjunto Nintendo 64 - Não testado",
+        "advertisedPlatform": "N64",
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Conjunto Nintendo 64 com consola, comandos azuis, cabos e acessórios. Não testado.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rewky0r766xe-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/le4pzdmt7a42-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u4rqvoh500wj1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/t257qs7a2j6d3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ql2ih19j7m9-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rewky0r766xe-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "Nintendo 64 Controller",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Cheat Master Tekken 3",
+            "platform": "N64",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Conjunto Nintendo 64 - Não testado",
+          "advertisedPlatform": "N64",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "N64",
+      "identifiedTarget": "N64",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 108,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
+          "overlapTerms": [
+            "64"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 75,
+      "effectivePrice": 25,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 25,
+        "effectivePrice": 25,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Console Lead",
+          "query": "consola nintendo 64"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 25,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 25,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-13T17:25:19.961Z",
+        "detailSelectedAt": "2026-12-13T20:30:01.977Z",
+        "detailFetchedAt": "2026-12-13T20:30:32.829Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJbnwE",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-ds-metroid-hunter-prime-hunters-first-hunt-IDJbnwE.html",
+      "title": "Nintendo DS Metroid Hunter Prime Hunters First Hunt",
+      "description": "Nintendo DS Metroid Hunter Prime Hunters First Hunt jogo original capa imprimida. Entrego em mão em Carnaxide Praceta Ramalho Ortigão Faço envios por CTT Normal ou Registado ao cargo e responsabilidade do comprador",
+      "price": 12,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ws8evhvxf54p2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ws8evhvxf54p2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/kem38bq4bgm13-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ws8evhvxf54p2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-13T20:30:06.267Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Nintendo DS Metroid Hunter Prime Hunters First Hunt",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 12,
+        "currency": "EUR",
+        "description": "Nintendo DS Metroid Hunter Prime Hunters First Hunt jogo original capa imprimida. Entrego em mão em Carnaxide Praceta Ramalho Ortigão Faço envios por CTT Normal ou Registado ao cargo e responsabilidade do comprador",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ws8evhvxf54p2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/kem38bq4bgm13-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ws8evhvxf54p2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Metroid Prime Hunters: First Hunt",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "repro-risk",
+            "label": "capa imprimida",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": true,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Metroid Prime Hunters: First Hunt",
+        "visualPlatform": "DS",
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": 0.95,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Nintendo DS Metroid Hunter Prime Hunters First Hunt",
+          "advertisedPlatform": "DS",
+          "visualTitle": "Metroid Prime Hunters: First Hunt",
+          "visualPlatform": "DS",
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": 0.95,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "DS",
+      "identifiedTarget": "DS",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 50,
+      "identifiedTargetPriority": 55,
+      "matchedQueryEvidence": [
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "overlapTerms": [
+            "ds"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 55,
+      "dealScore": 45,
+      "effectivePrice": 12,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 12,
+        "effectivePrice": 12,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 12,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 12,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-13T20:24:35.057Z",
+        "detailSelectedAt": "2026-12-13T20:30:01.977Z",
+        "detailFetchedAt": "2026-12-13T20:30:06.267Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -873,5 +1917,5 @@
       }
     }
   ],
-  "generationId": "6bc1da3e-d53a-46e6-99ff-20165103b7e7"
+  "generationId": "42c8b7e6-1625-4c8e-90d8-dcaca508d625"
 }
