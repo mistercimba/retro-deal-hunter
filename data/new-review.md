@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-12T23:23:11.572Z
+Generated: 2026-12-13T07:23:15.871Z
 Detail provider: direct-browser
-New candidates received: 140
+New candidates received: 176
 Carried from previous queue: 299
-Review queue considered: 439
-Uncached candidates before retention: 438
+Review queue considered: 475
+Uncached candidates before retention: 475
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 138 (0 stale + 138 over capacity)
+Evicted by queue retention: 175 (0 stale + 175 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 the adventure of Link NES | 70.00 EUR | — | NES confirmed | Zelda 2 the adventure of Link NES - Jogo Zelda 2 the adventure of Link | — | [Open on Vinted](https://www.vinted.pt/items/10648963542-zelda-2-the-adventure-of-link-nes) |
+| Zelda NES | Jeu NES Zelda 2 The Adventure of Link Pal B 1985 | 47.00 EUR | — | NES confirmed | Jeu NES Zelda 2 The Adventure of Link Pal B 1985 - État quasi parfait, testé et fonctionnel Vendu avec le petit livret d’instructions et un étui de jeu NES Le livret est un peu abîmé du à son âge (vo… | — | [Open on Vinted](https://www.vinted.pt/items/11184929785-jeu-nes-zelda-2-the-adventure-of-link-pal-b-1985) |
 
 ## Deferred
 
-- Jeu NES Zelda 2 The Adventure of Link Pal B 1985 — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Libretto Zelda 2 nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube noire en boîte . Console + jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -280,15 +280,15 @@ Terminal detail failures evicted: 0
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version USA — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Nintendo GameCube – WarioWare & Naruto 2 – Japon NTSC-J Complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 14 jeux vidéo : 13 jeux Xbox 360 + 1 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 jeux Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 2 jeux Nintendo GameCube – WarioWare & Naruto 2 – Japon NTSC-J Complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,13 +319,9 @@ Terminal detail failures evicted: 0
 - Lot 4 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 - ot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de jeux pour console Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux vidéo nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Switch: Zelda - Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
-- Juego The Legend os Zelda Breath of the Wild Nintendo Switch — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Accessoires Nintendo Sports pour switch — Obvious non-game/accessory/packaging listing
+- Console Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run

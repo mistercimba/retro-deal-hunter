@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-12T23:23:49.232Z",
-    "sourceReviewGeneratedAt": "2026-12-12T23:23:11.572Z",
-    "sourceCandidatesGeneratedAt": "2026-12-12T23:21:28.497Z",
+    "generatedAt": "2026-12-13T07:23:54.248Z",
+    "sourceReviewGeneratedAt": "2026-12-13T07:23:15.871Z",
+    "sourceCandidatesGeneratedAt": "2026-12-13T07:21:37.011Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 58,
-    "visualInputCount": 59,
+    "freshCandidateInputCount": 106,
+    "visualInputCount": 107,
     "enabled": true,
-    "eligibleCount": 59,
+    "eligibleCount": 107,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 4,
-      "gamecube": 0,
-      "ps1-ps2": 52,
-      "bundle": 2,
-      "other": 0
+      "zelda-other": 18,
+      "gamecube": 16,
+      "ps1-ps2": 54,
+      "bundle": 7,
+      "other": 11
     },
     "selectedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 3,
+      "gamecube": 2,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 3,
-      "gamecube": 0,
-      "ps1-ps2": 49,
-      "bundle": 1,
-      "other": 0
+      "zelda-other": 17,
+      "gamecube": 14,
+      "ps1-ps2": 53,
+      "bundle": 6,
+      "other": 11
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 53,
+    "deferredByBudget": 101,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,31 +75,29 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10648963542",
-      "title": "Zelda 2 the adventure of Link NES",
-      "price": "70.00",
+      "listingId": "11184929785",
+      "title": "Jeu NES Zelda 2 The Adventure of Link Pal B 1985",
+      "price": "47.00",
       "currency": "EUR",
       "platform": "NES",
-      "url": "https://www.vinted.pt/items/10648963542-zelda-2-the-adventure-of-link-nes",
+      "url": "https://www.vinted.pt/items/11184929785-jeu-nes-zelda-2-the-adventure-of-link-pal-b-1985",
       "components": [
         {
           "label": "Zelda II: The Adventure of Link",
           "type": "game",
           "platform": "NES",
           "edition": null,
-          "region": "FAH",
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            1,
-            3,
-            5
+            1
           ]
         }
       ],
@@ -119,9 +117,84 @@
             "confidence": "0.99",
             "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              1,
-              3,
-              5
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "newline",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 47,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 47,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0213
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 47,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "73094442ab60ec20efcaa0f03ba36093b1e54305c471df96b41fba63a582adbb"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11190979786",
+      "title": "Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2",
+      "price": "145.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11190979786-nintendo-gamecube-platinum-pucee-pack-custom-zelda-the-wind-waker-swiss-sd2sp2",
+      "components": [
+        {
+          "label": "Nintendo GameCube Platinum The Legend of Zelda The Wind Waker Pack",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Limited Edition",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Platinum The Legend of Zelda The Wind Waker Pack",
+            "platform": "GameCube",
+            "edition": "Limited Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
             ]
           }
         ],
@@ -136,13 +209,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 70,
+        "effectiveListingPrice": 145,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 70,
+          "bundleUnitPrice": 145,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0143
+          "identifiedValueDensity": 0.0069
         },
         "evidence": {
           "positive": {
@@ -151,30 +224,35 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 70,
+            "listingWideAskingPrice": 145,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cec2440f03819782efc05c23ac3a867c025928219d37f2e579614908e4679216"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "33a9a84e96a5208eca4f776727fc607efd9ea886479df64cb05dee2116ddffdb"
     },
     {
       "source": "vinted",
-      "listingId": "11192645007",
-      "title": "Pack juegos harry potter playstation 2",
-      "price": "5.00",
+      "listingId": "11141970577",
+      "title": "Lote 2 Jogos Disney – Aladdin + Mulan – Nintendo Game Boy Gameboy Color",
+      "price": "11.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11192645007-pack-juegos-harry-potter-playstation-2",
+      "platform": "GBC",
+      "url": "https://www.vinted.pt/items/11141970577-lote-2-jogos-disney-aladdin-mulan-nintendo-game-boy-gameboy-color",
       "components": [
         {
-          "label": "Harry Potter en de Geheime Kamer",
+          "label": "Disney's Aladdin",
           "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
+          "platform": "Game Boy",
+          "edition": null,
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -183,9 +261,9 @@
           ]
         },
         {
-          "label": "Harry Potter en de Vuurbeker",
+          "label": "Disney's Mulan",
           "type": "game",
-          "platform": "PS2",
+          "platform": "Game Boy",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -201,9 +279,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Harry Potter en de Geheime Kamer",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "Disney's Aladdin",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -216,8 +293,8 @@
             ]
           },
           {
-            "title": "Harry Potter en de Vuurbeker",
-            "platform": "PS2",
+            "title": "Disney's Mulan",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -237,22 +314,22 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 5,
+        "effectiveListingPrice": 11,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.5,
+          "bundleUnitPrice": 5.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.4
+          "identifiedValueDensity": 0.1818
         },
         "evidence": {
           "positive": {
             "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
+            "explicitQuantityInventory": 2,
+            "titleQuantityInventory": 2,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 5,
+            "listingWideAskingPrice": 11,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -260,60 +337,72 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "56cf7ec7185f2a7bdbf78c01e2c4eb49213fdb38ed604cbe1cbc209358342fe9"
+      "visualInputFingerprint": "5c1b03acaaf57af9f6538ffda21e7eb3a97292389cc60ae7ac4d85a5671b6582"
     },
     {
       "source": "vinted",
-      "listingId": "11192589838",
-      "title": "Bundle 4 jogos PS2 Buzz! (Superquiz, The Music Quiz, The Mega Quiz, The Sports Quiz)",
-      "price": "24.00",
+      "listingId": "11194542554",
+      "title": "Lot de jeux pour console Nintendo gamecube",
+      "price": "50.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11192589838-bundle-4-jogos-ps2-buzz-superquiz-the-music-quiz-the-mega-quiz-the-sports-quiz",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11194542554-lot-de-jeux-pour-console-nintendo-gamecube",
       "components": [
         {
-          "label": "Buzz! The Mega Quiz",
+          "label": "Chicken Little",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Buzz! The Music Quiz",
+          "label": "James Bond 007: Nightfire",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Buzz! The Sports Quiz",
+          "label": "Looney Tunes: Back in Action",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Buzz! The Superquiz",
+          "label": "Medal of Honor European Assault",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Smash Bros. Melee",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -326,56 +415,406 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Buzz! The Mega Quiz",
-            "platform": "PS2",
+            "title": "Chicken Little",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Buzz! The Music Quiz",
-            "platform": "PS2",
+            "title": "James Bond 007: Nightfire",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Buzz! The Sports Quiz",
-            "platform": "PS2",
+            "title": "Looney Tunes: Back in Action",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Buzz! The Superquiz",
+            "title": "Medal of Honor European Assault",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Smash Bros. Melee",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 50,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 50,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "53c5f6efbfaca78eaa25520b5f78a29c4d39c8d19ec81c5648cc4194e9084b05"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11189950135",
+      "title": "Lot Playstation 2 slim et 5 jeux",
+      "price": "50.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11189950135-lot-playstation-2-slim-et-5-jeux",
+      "components": [
+        {
+          "label": "PlayStation 2 DualShock 2 Controller",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Memory Card 8MB",
+          "type": "accessory",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Slim",
+          "type": "console",
+          "platform": "PS2",
+          "edition": "Slim",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Gran Turismo 4 Prologue",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tekken 5",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 2 DualShock 2 Controller",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Memory Card 8MB",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Slim",
+            "platform": "PS2",
+            "edition": "Slim",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Gran Turismo 4 Prologue",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tekken 5",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 5,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 50,
+        "signals": {
+          "totalUnits": 5,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 50,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "66678bc0be4c5aa11d99df32667c8b4acadcc88a30641d0d6698397bed97764a"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11189013420",
+      "title": "Nintendo GameCube Black PAL Console Bundle + Pokémon Colosseum CIB & Memory Card",
+      "price": "170.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11189013420-nintendo-gamecube-black-pal-console-bundle-pokemon-colosseum-cib-memory-card",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "GameCube Power Supply",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Pokemon Colosseum",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "GameCube Power Supply",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Pokemon Colosseum",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -389,156 +828,35 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 24,
+        "effectiveListingPrice": 170,
         "signals": {
           "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6,
+          "bundleUnitPrice": 42.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1667
+          "identifiedValueDensity": 0.0235
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": 4,
-            "titleQuantityInventory": 4,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 24,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b3309f13a0f94a5d2c13d01dbbca2ecc2fa28a328bc132768f17ad1f9b9dde5a"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11192805844",
-      "title": "lote de 35 juegos play station 2,4 psp,nintendo ds",
-      "price": "284.99",
-      "currency": "EUR",
-      "platform": "DS",
-      "url": "https://www.vinted.pt/items/11192805844-lote-de-35-juegos-play-station-24-pspnintendo-ds",
-      "components": [
-        {
-          "label": "FIFA 07",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Metroid Prime Hunters: First Hunt",
-          "type": "game",
-          "platform": "DS",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomb Raider III",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "FIFA 07",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Metroid Prime Hunters: First Hunt",
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider III",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 284.99,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 95,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0105
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 284.99,
+            "listingWideAskingPrice": 170,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d2b04b69d153b520b94ee3064291ba9934cb1fb8450b7af0bfb7cbf7c152ab8b"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "568e17f387d5ecf5f64f76539fa3539267706eb1aabacb912339fd0d0b0f60a4"
     }
   ]
 }
