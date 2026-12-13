@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-13T12:22:43.286Z
+Generated: 2026-12-13T13:22:31.398Z
 Detail provider: direct-browser
-New candidates received: 193
+New candidates received: 103
 Carried from previous queue: 299
-Review queue considered: 492
-Uncached candidates before retention: 489
+Review queue considered: 402
+Uncached candidates before retention: 402
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 189 (0 stale + 189 over capacity)
+Evicted by queue retention: 102 (0 stale + 102 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Lot de Jeu Zelda édition collector Gamecube | 150.00 EUR | — | GameCube explicit/inferred in search listing | Lot de Jeu Zelda édition collector Gamecube - Jeu Zelda édition collector Gamecube Comprenant 2 cd Zelda 1&2 version nes Zelda ocarina of et majora Mask N64 Zelda wind waker GC En parfait état Possib… | — | [Open on Vinted](https://www.vinted.pt/items/10513790796-lot-de-jeu-zelda-edition-collector-gamecube) |
+| Zelda GameCube | Pack Game Cube violette - 2 manettes - 6 jeux dont Zelda | 155.00 EUR | — | GameCube explicit/inferred in search listing | Pack Game Cube violette - 2 manettes - 6 jeux dont Zelda - Vends lot complet Nintendo GameCube couleur violette (Indigo) en très bon état et parfaitement fonctionnel - ​Console Nintendo GameCube offi… | — | [Open on Vinted](https://www.vinted.pt/items/10989487277-pack-game-cube-violette-2-manettes-6-jeux-dont-zelda) |
 
 ## Deferred
 
@@ -32,7 +32,6 @@ Terminal detail failures evicted: 0
 - Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack Game Cube violette - 2 manettes - 6 jeux dont Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube noire + 5 jeux dont Zelda Twilight Princess et Wind Waker — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube violette + 16 jeux donc Zelda Collector — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube Platinum Zelda Limited Edition Pak CIB + Memory Card + 4 Games — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,9 +324,4 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lote de 4 Juegos para PC — Explicit unsupported platform in title
-- Lot de 2 manettes Nintendo 64 officielles (2) — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes Nintendo 64 officielles — Obvious non-game/accessory/packaging listing
+- Zelda a link to the past — remains in bounded persistent queue; detail budget exhausted for this run
