@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T08:26:35.449Z",
+    "generatedAt": "2026-12-13T11:25:06.678Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 252,
+    "feedbackSuppressedCount": 250,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 155,
-      "terminal-card:per-item-catalogue": 15,
-      "terminal-card:standalone-accessory": 81,
+      "terminal-card:unsupported-platform": 154,
+      "terminal-card:per-item-catalogue": 18,
+      "terminal-card:standalone-accessory": 77,
       "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1676,
-    "candidates": 9,
-    "eligible": 94,
-    "newCandidates": 9,
+    "directLinksFound": 1708,
+    "candidates": 5,
+    "eligible": 104,
+    "newCandidates": 5,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19497,
-    "reviewQueueRemaining": 19497,
+    "detailDeferred": 19477,
+    "reviewQueueRemaining": 19477,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -64,7 +64,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -173,7 +173,7 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 35,
+          "uniqueIds": 36,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -194,12 +194,12 @@
           "label": "Bundle",
           "query": "lote nintendo 64",
           "pageCap": 4,
-          "pagesFetched": 1,
-          "uniqueIds": 39,
-          "seenStreak": 0,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 2,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -207,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -218,7 +218,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -251,7 +251,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -283,7 +283,7 @@
           "query": "jogos master system",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 76,
+          "uniqueIds": 78,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -304,11 +304,11 @@
           "label": "Sega",
           "query": "jogos sega saturn",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
@@ -327,7 +327,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -338,7 +338,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -349,7 +349,7 @@
           "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -405,7 +405,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -416,7 +416,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -460,7 +460,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,445 +469,54 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 90,
+      "queuedForVisual": 97,
       "attemptedListings": 6,
-      "completedThisRun": 82,
-      "cacheHitsThisRun": 78,
+      "completedThisRun": 94,
+      "cacheHitsThisRun": 88,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 7,
-      "noImagesThisRun": 1,
-      "imagesSelected": 21,
+      "deferredThisRun": 3,
+      "noImagesThisRun": 0,
+      "imagesSelected": 17,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
-      "phaseBudgetExhausted": true,
-      "elapsedMs": 180008,
+      "phaseBudgetExhausted": false,
+      "elapsedMs": 77019,
       "provider": {
-        "apiRequests": 6,
+        "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.7-flash",
-        "primaryApiRequests": 6,
-        "fallbackApiRequests": 0,
-        "primaryTransientRetries": 0,
+        "activeModel": "gemini-3.5-flash-lite",
+        "primaryApiRequests": 4,
+        "fallbackApiRequests": 4,
+        "primaryTransientRetries": 1,
         "fallbackTransientRetries": 0,
-        "transientRetries": 0,
-        "fallbackActive": false,
-        "fallbackActivations": 0,
+        "transientRetries": 1,
+        "fallbackActive": true,
+        "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 164,
-        "deferred": 7,
-        "no-images": 1
+        "deferred": 3,
+        "completed": 203
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 9,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 9,
+    "reviewCount": 5,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
   "items": [
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLfN9",
-      "url": "https://www.olx.pt/d/anuncio/pack-3-jogos-fifa-sega-mega-drive-fifa-95-96-e-international-soccer-IDJLfN9.html",
-      "title": "Pack 3 Jogos FIFA – SEGA Mega Drive – FIFA 95, 96 e International Soccer",
-      "description": "Vendo conjunto de 3 jogos clássicos de futebol para SEGA Mega Drive. Inclui: FIFA International Soccer FIFA Soccer 95 FIFA Soccer 96 Três clássicos da EA Sports dos anos 90! Ideal para colecionadores e fãs dos jogos de futebol retro.",
-      "price": 15,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/x9utt4gilwov1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/x9utt4gilwov1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gu161gs87uqp3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/x9utt4gilwov1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:34:49.507Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pack 3 Jogos FIFA – SEGA Mega Drive – FIFA 95, 96 e International Soccer",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 15,
-        "currency": "EUR",
-        "description": "Vendo conjunto de 3 jogos clássicos de futebol para SEGA Mega Drive. Inclui: FIFA International Soccer FIFA Soccer 95 FIFA Soccer 96 Três clássicos da EA Sports dos anos 90! Ideal para colecionadores e fãs dos jogos de futebol retro.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/x9utt4gilwov1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gu161gs87uqp3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/x9utt4gilwov1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 3,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "Pack of 3 Mega Drive / Genesis cartridges",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA International Soccer",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA Soccer 96",
-            "platform": "Sega Genesis",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA Soccer 95",
-            "platform": "Sega Genesis",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 3 Jogos FIFA – SEGA Mega Drive – FIFA 95, 96 e International Soccer",
-          "advertisedPlatform": "Mega Drive",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "overlapTerms": [
-            "mega",
-            "drive"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 15,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": 15,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
-        "detailSelectedAt": "2026-12-13T08:33:03.048Z",
-        "detailFetchedAt": "2026-12-13T08:34:49.507Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLfNY",
-      "url": "https://www.olx.pt/d/anuncio/pack-3-jogos-sega-mega-drive-james-pond-olympic-games-e-pete-sampras-IDJLfNY.html",
-      "title": "Pack 3 Jogos SEGA Mega Drive – James Pond, Olympic Games e Pete Sampras",
-      "description": "Vendo conjunto de 3 jogos clássicos para SEGA Mega Drive. Inclui: James Pond II: Codename Robocod Olympic Summer Games – Atlanta 1996 Pete Sampras Tennis (J-Cart) O Pete Sampras Tennis possui entradas para ligar dois comandos diretamente ao cartucho. Excelente conjunto para colecionadores e fãs dos videojogos retro dos anos 90.",
-      "price": 20,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/sd0dhjkh7j0s1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sd0dhjkh7j0s1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/eb93cd63nujs2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sd0dhjkh7j0s1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:34:52.286Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pack 3 Jogos SEGA Mega Drive – James Pond, Olympic Games e Pete Sampras",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 20,
-        "currency": "EUR",
-        "description": "Vendo conjunto de 3 jogos clássicos para SEGA Mega Drive. Inclui: James Pond II: Codename Robocod Olympic Summer Games – Atlanta 1996 Pete Sampras Tennis (J-Cart) O Pete Sampras Tennis possui entradas para ligar dois comandos diretamente ao cartucho. Excelente conjunto para colecionadores e fãs dos videojogos retro dos anos 90.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sd0dhjkh7j0s1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/eb93cd63nujs2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sd0dhjkh7j0s1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 3,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "Total game cartridges",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Olympic Summer Games",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "James Pond II: Codename: Robocod",
-            "platform": "Sega Genesis",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.96,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pete Sampras Tennis",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 3 Jogos SEGA Mega Drive – James Pond, Olympic Games e Pete Sampras",
-          "advertisedPlatform": "Mega Drive",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "overlapTerms": [
-            "mega",
-            "drive"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 20,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 20,
-        "effectivePrice": 20,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 20,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 20,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
-        "detailSelectedAt": "2026-12-13T08:33:03.048Z",
-        "detailFetchedAt": "2026-12-13T08:34:52.286Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
     {
       "detailSchemaVersion": 5,
       "id": "IDJLg2K",
@@ -948,7 +557,68 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Ecco the Dolphin",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Hang-On / World Cup Italia '90",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Terminator 2: The Arcade Game",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "3 Mega Drive games",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -969,9 +639,8 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Mega Drive",
       "identifiedTarget": "Mega Drive",
@@ -991,6 +660,7 @@
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 105,
       "effectivePrice": 24,
@@ -1044,201 +714,6 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLfQA",
-      "url": "https://www.olx.pt/d/anuncio/pack-3-jogos-sega-mega-drive-eternal-champions-shaq-fu-e-wwf-raw-IDJLfQA.html",
-      "title": "Pack 3 Jogos SEGA Mega Drive – Eternal Champions, Shaq-Fu e WWF Raw",
-      "description": "Pack 3 Jogos SEGA Mega Drive – Eternal Champions, Shaq-Fu e WWF Raw Vendo conjunto de 3 jogos clássicos para SEGA Mega Drive: Eternal Champions Shaq-Fu WWF Raw Três jogos de luta clássicos dos anos 90, ideais para colecionadores e fãs da SEGA Mega Drive.",
-      "price": 25,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/zn88ysuaqhzu2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zn88ysuaqhzu2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a9a1yzvjk6vp2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zn88ysuaqhzu2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:34:55.637Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pack 3 Jogos SEGA Mega Drive – Eternal Champions, Shaq-Fu e WWF Raw",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 25,
-        "currency": "EUR",
-        "description": "Pack 3 Jogos SEGA Mega Drive – Eternal Champions, Shaq-Fu e WWF Raw Vendo conjunto de 3 jogos clássicos para SEGA Mega Drive: Eternal Champions Shaq-Fu WWF Raw Três jogos de luta clássicos dos anos 90, ideais para colecionadores e fãs da SEGA Mega Drive.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zn88ysuaqhzu2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a9a1yzvjk6vp2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zn88ysuaqhzu2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 3,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "item-count",
-            "label": "3 Mega Drive Cartridges",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 3,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Shaq-Fu",
-            "platform": "Sega Genesis",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Eternal Champions",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "WWF Raw",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 3 Jogos SEGA Mega Drive – Eternal Champions, Shaq-Fu e WWF Raw",
-          "advertisedPlatform": "Mega Drive",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "overlapTerms": [
-            "mega",
-            "drive"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 25,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": 25,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
-        "detailSelectedAt": "2026-12-13T08:33:03.048Z",
-        "detailFetchedAt": "2026-12-13T08:34:55.637Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
       "id": "IDJLg3J",
       "url": "https://www.olx.pt/d/anuncio/pack-3-jogos-sega-mega-drive-superman-brutal-e-super-hang-on-IDJLg3J.html",
       "title": "Pack 3 Jogos SEGA Mega Drive – Superman, Brutal e Super Hang-On",
@@ -1277,7 +752,68 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Superman: The Man of Steel",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Brutal: Paws of Fury",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Hang-On / World Cup Italia '90",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "3 Mega Drive game cartridges",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -1298,9 +834,8 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Mega Drive",
       "identifiedTarget": "Mega Drive",
@@ -1320,6 +855,7 @@
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 105,
       "effectivePrice": 25,
@@ -1373,274 +909,6 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLfPp",
-      "url": "https://www.olx.pt/d/anuncio/pack-2-jogos-sega-mega-drive-sonic-pinball-monopoly-IDJLfPp.html",
-      "title": "Pack 2 Jogos SEGA Mega Drive – Sonic Pinball + Monopoly",
-      "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive: Sonic Pinball Monopoly Dois jogos clássicos dos anos 90, ideais para colecionadores e fãs da SEGA Mega Drive. Cartuchos usados.",
-      "price": 30,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bwvii5llgbjc1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:34:52.741Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pack 2 Jogos SEGA Mega Drive – Sonic Pinball + Monopoly",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 30,
-        "currency": "EUR",
-        "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive: Sonic Pinball Monopoly Dois jogos clássicos dos anos 90, ideais para colecionadores e fãs da SEGA Mega Drive. Cartuchos usados.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bwvii5llgbjc1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 2,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 2 Jogos SEGA Mega Drive – Sonic Pinball + Monopoly",
-          "advertisedPlatform": "Mega Drive",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
-      },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "overlapTerms": [
-            "mega",
-            "drive"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 30,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
-        "detailSelectedAt": "2026-12-13T08:33:03.048Z",
-        "detailFetchedAt": "2026-12-13T08:34:52.741Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLfRK",
-      "url": "https://www.olx.pt/d/anuncio/pack-2-jogos-disney-sega-mega-drive-livro-da-selva-sylvester-tweety-IDJLfRK.html",
-      "title": "Pack 2 Jogos Disney SEGA Mega Drive – Livro da Selva + Sylvester & Tweety",
-      "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive. Inclui: Disney's The Jungle Book (Livro da Selva) Sylvester & Tweety in Cagey Capers Dois jogos de plataformas clássicos, ideais para colecionadores e fãs dos videojogos retro.",
-      "price": 30,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gou59zb85z332-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:34:56.453Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pack 2 Jogos Disney SEGA Mega Drive – Livro da Selva + Sylvester & Tweety",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 30,
-        "currency": "EUR",
-        "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive. Inclui: Disney's The Jungle Book (Livro da Selva) Sylvester & Tweety in Cagey Capers Dois jogos de plataformas clássicos, ideais para colecionadores e fãs dos videojogos retro.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gou59zb85z332-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 2,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 2 Jogos Disney SEGA Mega Drive – Livro da Selva + Sylvester & Tweety",
-          "advertisedPlatform": "Mega Drive",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
-      },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "overlapTerms": [
-            "mega",
-            "drive"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 30,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 30,
-        "effectivePrice": 30,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 30,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 30,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
-        "detailSelectedAt": "2026-12-13T08:33:03.048Z",
-        "detailFetchedAt": "2026-12-13T08:34:56.453Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
       "id": "IDJLfVR",
       "url": "https://www.olx.pt/d/anuncio/pack-2-jogos-sega-mega-drive-the-smurfs-disney-pinocchio-IDJLfVR.html",
       "title": "Pack 2 Jogos SEGA Mega Drive – The Smurfs + Disney Pinocchio",
@@ -1679,7 +947,53 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Smurfs",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney's Pinocchio",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "2 Jogos SEGA Mega Drive",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -1700,9 +1014,8 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Mega Drive",
       "identifiedTarget": "Mega Drive",
@@ -1722,6 +1035,7 @@
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 105,
       "effectivePrice": 30,
@@ -1775,45 +1089,39 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLbjB",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-2-consolas-nintendo-ds-com-jogos-IDJLbjB.html",
-      "title": "Lote de 2 consolas Nintendo ds com jogos",
-      "description": "Lote de 2 consolas Nintendo ds edição cor de rosa a funcionar e edição preta que e para peças nao funciona vem com 4 jogos mais uma bateria carregada tudo por 100€",
-      "price": 100,
+      "id": "IDJLfRK",
+      "url": "https://www.olx.pt/d/anuncio/pack-2-jogos-disney-sega-mega-drive-livro-da-selva-sylvester-tweety-IDJLfRK.html",
+      "title": "Pack 2 Jogos Disney SEGA Mega Drive – Livro da Selva + Sylvester & Tweety",
+      "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive. Inclui: Disney's The Jungle Book (Livro da Selva) Sylvester & Tweety in Cagey Capers Dois jogos de plataformas clássicos, ideais para colecionadores e fãs dos videojogos retro.",
+      "price": 30,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/5fizdmz5qrbt-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/5fizdmz5qrbt-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/c1a086ms6ufb2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2xurs2jckap11-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/zn28hqtszdpg3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vyxk99ln10z-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/5fizdmz5qrbt-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gou59zb85z332-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:35:39.898Z",
+      "fetchedAt": "2026-12-13T08:34:56.453Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lote de 2 consolas Nintendo ds com jogos",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": 100,
+        "advertisedTitle": "Pack 2 Jogos Disney SEGA Mega Drive – Livro da Selva + Sylvester & Tweety",
+        "advertisedPlatform": "Mega Drive",
+        "advertisedPrice": 30,
         "currency": "EUR",
-        "description": "Lote de 2 consolas Nintendo ds edição cor de rosa a funcionar e edição preta que e para peças nao funciona vem com 4 jogos mais uma bateria carregada tudo por 100€",
+        "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive. Inclui: Disney's The Jungle Book (Livro da Selva) Sylvester & Tweety in Cagey Capers Dois jogos de plataformas clássicos, ideais para colecionadores e fãs dos videojogos retro.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/5fizdmz5qrbt-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/c1a086ms6ufb2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2xurs2jckap11-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/zn28hqtszdpg3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vyxk99ln10z-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/5fizdmz5qrbt-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gou59zb85z332-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/oqvvh945zv9n-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 4,
+          "statedCount": 2,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -1821,12 +1129,12 @@
         },
         "visualEvidence": [
           {
-            "type": "console",
-            "label": "Nintendo DS Lite Pink",
-            "platform": "DS",
+            "type": "game",
+            "label": "Disney's The Jungle Book",
+            "platform": "Mega Drive",
             "edition": null,
             "region": null,
-            "confidence": 0.98,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -1836,103 +1144,13 @@
             "packagingOnly": false
           },
           {
-            "type": "console",
-            "label": "Nintendo DS Lite Black",
-            "platform": "DS",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
             "type": "game",
-            "label": "Hello Kitty Daily",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Petz Dog Superstar",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "My Baby Girl",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.92,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Imagina: O Meu Diário Secreto",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.92,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo DS Lite Power Supply USG-002",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Nintendo DS Lite Battery USG-003",
-            "platform": "DS",
+            "label": "Sylvester and Tweety in Cagey Capers",
+            "platform": "Mega Drive",
             "edition": null,
             "region": null,
             "confidence": 0.95,
-            "sourceImageIndex": 3,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -1950,8 +1168,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de 2 consolas Nintendo ds com jogos",
-          "advertisedPlatform": "DS",
+          "advertisedTitle": "Pack 2 Jogos Disney SEGA Mega Drive – Livro da Selva + Sylvester & Tweety",
+          "advertisedPlatform": "Mega Drive",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1964,51 +1182,19 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "DS",
-      "identifiedTarget": "DS",
+      "platform": "Mega Drive",
+      "identifiedTarget": "Mega Drive",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
+      "discoveryPriority": 70,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote jogos nintendo",
+          "label": "Sega",
+          "query": "jogos mega drive",
           "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds",
-          "overlapTerms": [
-            "lote",
-            "ds"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo ds consola",
-          "overlapTerms": [
-            "ds"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote snes",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "overlapTerms": [
-            "ds"
+            "mega",
+            "drive"
           ],
           "confidenceBonus": 5
         }
@@ -2016,41 +1202,21 @@
       "dealType": "Bundle",
       "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 90,
-      "effectivePrice": 100,
+      "dealScore": 105,
+      "effectivePrice": 30,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 100,
-        "effectivePrice": 100,
+        "advertisedPrice": 30,
+        "effectivePrice": 30,
         "saleMode": "advertised",
         "note": null
       },
-      "skipAutomatedValuation": true,
+      "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
-        },
-        {
-          "label": "Bundle",
-          "query": "consola nintendo jogos"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds"
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo ds consola"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote snes"
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds"
+          "label": "Sega",
+          "query": "jogos mega drive"
         }
       ],
       "verdict": "REVIEW",
@@ -2062,39 +1228,210 @@
       "descriptionEvidence": {
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
-        "functionalStatus": "broken",
-        "headlinePriceEur": 100,
-        "headlineVariantStatus": "broken",
-        "effectivePriceEur": 100,
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 30,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 30,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 100,
-            "status": "broken",
-            "evidence": "Lote de 2 consolas Nintendo ds edição cor de rosa a funcionar e edição preta que e para peças nao funciona vem com 4 jogos mais uma bateria carregada tudo por 100€"
-          }
-        ],
-        "conditionNotes": [
-          "headline-price-unit-broken"
-        ],
-        "recommendationBlocked": true,
-        "blockerReason": "headline-price-unit-broken"
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
       },
-      "automatedValuationBlocker": "description:headline-price-unit-broken",
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-11T14:26:08.589Z",
+        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
         "detailSelectedAt": "2026-12-13T08:33:03.048Z",
-        "detailFetchedAt": "2026-12-13T08:35:39.898Z",
+        "detailFetchedAt": "2026-12-13T08:34:56.453Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 14
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLfPp",
+      "url": "https://www.olx.pt/d/anuncio/pack-2-jogos-sega-mega-drive-sonic-pinball-monopoly-IDJLfPp.html",
+      "title": "Pack 2 Jogos SEGA Mega Drive – Sonic Pinball + Monopoly",
+      "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive: Sonic Pinball Monopoly Dois jogos clássicos dos anos 90, ideais para colecionadores e fãs da SEGA Mega Drive. Cartuchos usados.",
+      "price": 30,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bwvii5llgbjc1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-13T08:34:52.741Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Pack 2 Jogos SEGA Mega Drive – Sonic Pinball + Monopoly",
+        "advertisedPlatform": "Mega Drive",
+        "advertisedPrice": 30,
+        "currency": "EUR",
+        "description": "Vendo conjunto de 2 jogos clássicos para SEGA Mega Drive: Sonic Pinball Monopoly Dois jogos clássicos dos anos 90, ideais para colecionadores e fãs da SEGA Mega Drive. Cartuchos usados.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bwvii5llgbjc1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/s3en3sylhgyv1-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 2,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "item-count",
+            "label": "2 Sega Genesis / Mega Drive Cartridges",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": null,
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 2,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Monopoly",
+            "platform": "Sega Genesis",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sonic The Hedgehog Spinball",
+            "platform": "Mega Drive",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.96,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Pack 2 Jogos SEGA Mega Drive – Sonic Pinball + Monopoly",
+          "advertisedPlatform": "Mega Drive",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Mega Drive",
+      "identifiedTarget": "Mega Drive",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 70,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Sega",
+          "query": "jogos mega drive",
+          "overlapTerms": [
+            "mega",
+            "drive"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 30,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 30,
+        "effectivePrice": 30,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Sega",
+          "query": "jogos mega drive"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 30,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 30,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-13T08:26:35.449Z",
+        "detailSelectedAt": "2026-12-13T08:33:03.048Z",
+        "detailFetchedAt": "2026-12-13T08:34:52.741Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
       }
     }
   ],
-  "generationId": "5383248f-f2fd-49db-a688-fa54568e1651"
+  "generationId": "31bd24c1-0c9c-4895-8a9f-d2f6b6b083d0"
 }
