@@ -1,6 +1,129 @@
 {
   "version": 1,
   "entries": {
+    "fdd1de3fc6b8220ef8cc5afb2efb4d4cd9af0d2a1188ffb683f19d7df427d852": {
+      "createdAt": "2026-12-13T19:22:40.632Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo GameCube Console Box",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "886dd750ae44ea381e4607724e1156ec8e653ae72d05e3cdad74993d619cb1de": {
+      "createdAt": "2026-12-13T19:22:37.665Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "repro-risk",
+          "label": "Custom/Reproduction Zelda The Wind Waker Nintendo GameCube Box",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "console",
+          "label": "Nintendo GameCube Platinum",
+          "platform": "GameCube",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 3,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo GameCube Controller Platinum",
+          "platform": "GameCube",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 3,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo GameCube Memory Card 59",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 3,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "0e2bdcafb7fe73fe98f3be4a43b8850871b9336ac8468280eb2004a8a1ae821c": {
+      "createdAt": "2026-12-13T19:22:27.885Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda",
+          "platform": "NES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "item-count",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 1,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "e5dae166685fd471c3b73554ba4a7f6ff6600ea93eee097c6a45ffe8e30aff2a": {
       "createdAt": "2026-12-13T18:23:39.651Z",
       "model": "gemini-3.5-flash-lite",
@@ -82743,5 +82866,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-13T18:23:39.651Z"
+  "updatedAt": "2026-12-13T19:22:40.632Z"
 }

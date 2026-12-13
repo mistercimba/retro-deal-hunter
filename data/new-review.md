@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-13T18:23:01.387Z
+Generated: 2026-12-13T19:22:23.961Z
 Detail provider: direct-browser
-New candidates received: 117
+New candidates received: 107
 Carried from previous queue: 299
-Review queue considered: 416
-Uncached candidates before retention: 416
+Review queue considered: 406
+Uncached candidates before retention: 406
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 116 (0 stale + 116 over capacity)
+Evicted by queue retention: 106 (0 stale + 106 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Nintendo GameCube violette + 16 jeux dont Zelda Collector | 299.00 EUR | — | GameCube explicit/inferred in search listing | Nintendo GameCube violette + 16 jeux dont Zelda Collector - Je vends ma Nintendo GameCube violette en parfait état de fonctionnement. Le lot comprend : ✅ Console Nintendo GameCube violette ✅ Câble d'… | — | [Open on Vinted](https://www.vinted.pt/items/10766844643-nintendo-gamecube-violette-16-jeux-dont-zelda-collector) |
+| Zelda GameCube | Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 | 145.00 EUR | — | GameCube explicit/inferred in search listing | Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 - 🎮 Nintendo GameCube PAL argent (Platinum), en excellent état, prête à jouer ! 📦 Contenu : ✅ Console GameCube P… | — | [Open on Vinted](https://www.vinted.pt/items/11190979786-nintendo-gamecube-platinum-pucee-pack-custom-zelda-the-wind-waker-swiss-sd2sp2) |
 
 ## Deferred
 
@@ -31,8 +31,8 @@ Terminal detail failures evicted: 0
 - Pack Zelda – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - 3 jeux Univers Super Mario & Zelda Nintendo Switch ( Neuf sous blister ) possible à 40 l'unité — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube Platinum Zelda Limited Edition Pak CIB + Memory Card + 4 Games — remains in bounded persistent queue; detail budget exhausted for this run
@@ -215,6 +215,7 @@ Terminal detail failures evicted: 0
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo nes zelda 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gioco Zelda nes Mattel — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES versión española completo con mapa — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PC, Nintendo GameCube et PlayStation — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +325,3 @@ Terminal detail failures evicted: 0
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda: Oracle of Seasons Game Boy Color handleiding — remains in bounded persistent queue; detail budget exhausted for this run
