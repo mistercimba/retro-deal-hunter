@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-13T17:22:54.386Z
+Generated: 2026-12-13T18:23:01.387Z
 Detail provider: direct-browser
-New candidates received: 101
+New candidates received: 117
 Carried from previous queue: 299
-Review queue considered: 400
-Uncached candidates before retention: 400
+Review queue considered: 416
+Uncached candidates before retention: 416
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 100 (0 stale + 100 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 116 (0 stale + 116 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GameCube | Nintendo GameCube violette + 16 jeux dont Zelda Collector | 299.00 EUR | — | GameCube explicit/inferred in search listing | Nintendo GameCube violette + 16 jeux dont Zelda Collector - Je vends ma Nintendo GameCube violette en parfait état de fonctionnement. Le lot comprend : ✅ Console Nintendo GameCube violette ✅ Câble d'… | — | [Open on Vinted](https://www.vinted.pt/items/10766844643-nintendo-gamecube-violette-16-jeux-dont-zelda-collector) |
 
 ## Deferred
 
@@ -33,7 +35,6 @@ No queued candidates have item details available yet.
 - Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube violette + 16 jeux donc Zelda Collector — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube Platinum Zelda Limited Edition Pak CIB + Memory Card + 4 Games — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack GameCube+ Zelda windwaker et Twilight princess — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +324,4 @@ No queued candidates have item details available yet.
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Nintendo GameCube noire + 5 jeux dont Zelda Twilight Princess et Wind Waker — Vinted public item returned HTTP 404; removed from persistent queue
+- The Legend of Zelda: Oracle of Seasons Game Boy Color handleiding — remains in bounded persistent queue; detail budget exhausted for this run

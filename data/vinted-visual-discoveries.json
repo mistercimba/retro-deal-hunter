@@ -1,28 +1,28 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T17:23:33.280Z",
-    "sourceReviewGeneratedAt": "2026-12-13T17:22:54.386Z",
-    "sourceCandidatesGeneratedAt": "2026-12-13T17:21:44.700Z",
+    "generatedAt": "2026-12-13T18:23:39.690Z",
+    "sourceReviewGeneratedAt": "2026-12-13T18:23:01.387Z",
+    "sourceCandidatesGeneratedAt": "2026-12-13T18:21:33.461Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 75,
-    "visualInputCount": 75,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 81,
+    "visualInputCount": 82,
     "enabled": true,
-    "eligibleCount": 75,
+    "eligibleCount": 82,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
-      "gamecube": 2,
-      "ps1-ps2": 60,
-      "bundle": 7,
-      "other": 4
+      "zelda-nes": 0,
+      "zelda-other": 2,
+      "gamecube": 4,
+      "ps1-ps2": 70,
+      "bundle": 3,
+      "other": 3
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 1,
+      "zelda-nes": 0,
+      "zelda-other": 2,
       "gamecube": 1,
       "ps1-ps2": 2,
       "bundle": 1,
@@ -31,16 +31,16 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 58,
-      "bundle": 6,
-      "other": 4
+      "gamecube": 3,
+      "ps1-ps2": 68,
+      "bundle": 2,
+      "other": 3
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 69,
+    "deferredByBudget": 76,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -75,25 +75,185 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
+    "itemCount": 6,
     "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11202411059",
-      "title": "The Legend of Zelda NES cartouche dorée PAL FRA",
-      "price": "79.00",
+      "listingId": "10766844643",
+      "title": "Nintendo GameCube violette + 16 jeux dont Zelda Collector",
+      "price": "299.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11202411059-the-legend-of-zelda-nes-cartouche-doree-pal-fra",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/10766844643-nintendo-gamecube-violette-16-jeux-dont-zelda-collector",
       "components": [
         {
-          "label": "The Legend of Zelda",
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        },
+        {
+          "label": "The Legend of Zelda Collector's Edition",
           "type": "game",
-          "platform": "NES",
-          "edition": "Gold Cartridge",
-          "region": "FRA",
+          "platform": "GameCube",
+          "edition": "Collector's Edition",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 3,
+          "sourceImageIndexes": [
+            3
+          ]
+        },
+        {
+          "label": "Mario Kart: Double Dash!!",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 4,
+          "sourceImageIndexes": [
+            4
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          },
+          {
+            "title": "The Legend of Zelda Collector's Edition",
+            "platform": "GameCube",
+            "edition": "Collector's Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 3,
+            "sourceImageIndexes": [
+              3
+            ]
+          },
+          {
+            "title": "Mario Kart: Double Dash!!",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 4,
+            "sourceImageIndexes": [
+              4
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "newline",
+        "warnings": [
+          "Component list was truncated to 20 entries."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 299,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 74.75,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0134
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 299,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "a5714c6a3ca15eff6957ee23773bc1bec695c5524b7c51a4a5f831b6a09b66c1"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11203249826",
+      "title": "The Legend of Zelda: Oracle of Seasons Game Boy Color handleiding",
+      "price": "14.95",
+      "currency": "EUR",
+      "platform": "GBC",
+      "url": "https://www.vinted.pt/items/11203249826-the-legend-of-zelda-oracle-of-seasons-game-boy-color-handleiding",
+      "components": [
+        {
+          "label": "The Legend of Zelda: Oracle of Seasons Instruction Booklet",
+          "type": "accessory",
+          "platform": "GBC",
+          "edition": null,
+          "region": "NOE",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -107,9 +267,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
-            "edition": "Gold Cartridge",
+            "title": "The Legend of Zelda: Oracle of Seasons Instruction Booklet",
+            "platform": "GBC",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -133,13 +292,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 79,
+        "effectiveListingPrice": 14.95,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 79,
+          "bundleUnitPrice": 14.95,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0127
+          "identifiedValueDensity": 0.0669
         },
         "evidence": {
           "positive": {
@@ -148,7 +307,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 79,
+            "listingWideAskingPrice": 14.95,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -156,22 +315,22 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "97d7b27c7049c60369930a2a69016676a60a733984d769cfb767cf3f8f77c956"
+      "visualInputFingerprint": "41df6b353bc3d4b52401897cfefeb05ace76d5592d2dc0911a17d8f4e03ab59d"
     },
     {
       "source": "vinted",
-      "listingId": "11201886563",
-      "title": "Gameboy advance SP 101 Nintendo Zelda Majora’s Mask",
-      "price": "159.99",
+      "listingId": "11203668831",
+      "title": "Lot PlayStation 1/2",
+      "price": "8.00",
       "currency": "EUR",
-      "platform": "GBA SP",
-      "url": "https://www.vinted.pt/items/11201886563-gameboy-advance-sp-101-nintendo-zelda-majoras-mask",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11203668831-lot-playstation-12",
       "components": [
         {
-          "label": "Game Boy Advance SP",
-          "type": "console",
-          "platform": "GBA",
-          "edition": "Zelda Majora's Mask Edition",
+          "label": "F1 05 Formula 1",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
           "region": null,
           "confidence": 0.9,
           "sourceImageIndex": 0,
@@ -180,23 +339,11 @@
           ]
         },
         {
-          "label": "The Legend of Zelda",
+          "label": "FIFA",
           "type": "game",
-          "platform": "GBA",
+          "platform": "PS1",
           "edition": null,
-          "region": null,
-          "confidence": 0.85,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pokemon Version Emeraude",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "FR",
+          "region": "PAL",
           "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -210,9 +357,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Boy Advance SP",
-            "platform": "GBA",
-            "edition": "Zelda Majora's Mask Edition",
+            "title": "F1 05 Formula 1",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -225,28 +371,140 @@
             ]
           },
           {
-            "title": "The Legend of Zelda",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.85",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pokemon Version Emeraude",
-            "platform": "GBA",
+            "title": "FIFA",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
             "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 8,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.25
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 8,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "11796e24b2e603070528c01b635e767da030e5ef63a490e2cfb77c25452dc64f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11203841161",
+      "title": "Lot de 3 jeux cocoto ps2",
+      "price": "20.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11203841161-lot-de-3-jeux-cocoto-ps2",
+      "components": [
+        {
+          "label": "Cocoto Fishing Master",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Cocoto Funfair",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Cocoto Platform Jumper",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Cocoto Fishing Master",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Cocoto Funfair",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Cocoto Platform Jumper",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -260,13 +518,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 159.99,
+        "effectiveListingPrice": 20,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 53.33,
+          "bundleUnitPrice": 6.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0188
+          "identifiedValueDensity": 0.15
         },
         "evidence": {
           "positive": {
@@ -275,35 +533,30 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 159.99,
+            "listingWideAskingPrice": 20,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GBA SP",
-        "category": "gba-sp",
-        "label": "GBA SP",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "ecefdb222f346fd7e065517b93a5af573f335fd3c50edd6a55cd073ef8c32b5d"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "c383e864fde3953f3c3a9a6faefe4c97ab0934d0d33505f586cedae354fa4bfe"
     },
     {
       "source": "vinted",
-      "listingId": "11202685051",
-      "title": "Nintendo GameCube Indigo",
-      "price": "45.00",
+      "listingId": "11202947782",
+      "title": "Nintendo NES Classic Mini – 30 jeux intégrés – Complète en boîte",
+      "price": "99.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11202685051-nintendo-gamecube-indigo",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11202947782-nintendo-nes-classic-mini-30-jeux-integres-complete-en-boite",
       "components": [
         {
-          "label": "Nintendo GameCube Controller (Black)",
+          "label": "NES Classic Controller",
           "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
+          "platform": "NES",
+          "edition": "Classic Mini",
           "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -312,34 +565,10 @@
           ]
         },
         {
-          "label": "Nintendo GameCube Controller (Indigo)",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "GameCube Power Supply and AV Cables",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
+          "label": "Nintendo Classic Mini: Nintendo Entertainment System",
           "type": "console",
-          "platform": "GameCube",
-          "edition": null,
+          "platform": "NES",
+          "edition": "Classic Mini",
           "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -354,8 +583,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller (Black)",
-            "platform": "GameCube",
+            "title": "NES Classic Controller",
+            "platform": "NES",
+            "edition": "Classic Mini",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -368,142 +598,9 @@
             ]
           },
           {
-            "title": "Nintendo GameCube Controller (Indigo)",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "GameCube Power Supply and AV Cables",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 45,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 11.25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0889
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 45,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "6217edb4f6877cf9092a1005585274bd31b8ee1bc179a79ab5d9525900b44395"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11202725743",
-      "title": "Lot jeux Ps2",
-      "price": "2.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11202725743-lot-jeux-ps2",
-      "components": [
-        {
-          "label": "FIFA 06",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SSX 3",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "FIFA 06",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SSX 3",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "Nintendo Classic Mini: Nintendo Entertainment System",
+            "platform": "NES",
+            "edition": "Classic Mini",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -523,13 +620,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 2,
+        "effectiveListingPrice": 99,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 1,
+          "bundleUnitPrice": 49.5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 1
+          "identifiedValueDensity": 0.0202
         },
         "evidence": {
           "positive": {
@@ -538,29 +635,34 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 2,
+            "listingWideAskingPrice": 99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d01c3ebdf10ad433a886ba1e7212250d565d3895e70295c5e779c679edc77f75"
+      "visualPlatformCorrection": {
+        "platform": "NES",
+        "category": "nes",
+        "label": "NES",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "d4bc9d0dcf91e597660b14f0cea013e0144c929346d57408ea3a5c452cf6f77d"
     },
     {
       "source": "vinted",
-      "listingId": "11202843326",
-      "title": "Lot jeux PS2",
-      "price": "14.00",
+      "listingId": "11202922877",
+      "title": "Console game cube resident evil",
+      "price": "245.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11202843326-lot-jeux-ps2",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11202922877-console-game-cube-resident-evil",
       "components": [
         {
-          "label": "Braquage à l'Italienne",
-          "type": "game",
-          "platform": "PS2",
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.95,
@@ -570,11 +672,11 @@
           ]
         },
         {
-          "label": "MotoGP 4",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": null,
+          "label": "Nintendo GameCube Resident Evil 4 Edition",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Resident Evil 4 Limited Edition",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -582,23 +684,11 @@
           ]
         },
         {
-          "label": "Rayman 3 Hoodlum Havoc",
+          "label": "Catwoman",
           "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tom Clancy's Ghost Recon",
-          "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -606,11 +696,47 @@
           ]
         },
         {
-          "label": "Tom Clancy's Splinter Cell Double Agent",
+          "label": "Crash Nitro Kart",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Def Jam Vendetta",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Lord of the Rings: The Return of the King",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Soulcalibur II",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -624,8 +750,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Braquage à l'Italienne",
-            "platform": "PS2",
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -638,9 +764,9 @@
             ]
           },
           {
-            "title": "MotoGP 4",
-            "platform": "PS2",
-            "edition": "Platinum",
+            "title": "Nintendo GameCube Resident Evil 4 Edition",
+            "platform": "GameCube",
+            "edition": "Resident Evil 4 Limited Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -653,23 +779,8 @@
             ]
           },
           {
-            "title": "Rayman 3 Hoodlum Havoc",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tom Clancy's Ghost Recon",
-            "platform": "PS2",
+            "title": "Catwoman",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -682,8 +793,50 @@
             ]
           },
           {
-            "title": "Tom Clancy's Splinter Cell Double Agent",
-            "platform": "PS2",
+            "title": "Crash Nitro Kart",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Def Jam Vendetta",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Lord of the Rings: The Return of the King",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Soulcalibur II",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -696,20 +849,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 7,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 14,
+        "effectiveListingPrice": 245,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 7,
           "boxedUnits": 0,
-          "bundleUnitPrice": 2.8,
+          "bundleUnitPrice": 35,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3571
+          "identifiedValueDensity": 0.0286
         },
         "evidence": {
           "positive": {
@@ -718,15 +871,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 14,
+            "listingWideAskingPrice": 245,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1368daeb64f0f6c0878ed967b0ed1309d06887fe1a5a7a504b54f9c27a7b16e8"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "85a97fce15f46114ebe89c4c28470b4ede1bfff8e3c3c2f31c2d469ca4121c5d"
     }
   ]
 }
