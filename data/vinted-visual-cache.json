@@ -1,6 +1,78 @@
 {
   "version": 1,
   "entries": {
+    "9aac42b0d890a8f2ce4e20d455051d41cf6277f0451f748a42b9ceecdec0f60f": {
+      "createdAt": "2026-12-13T08:23:35.031Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "packaging-only",
+          "label": "International Superstar Soccer Pro manuals only",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": true
+        },
+        {
+          "type": "item-count",
+          "label": "Manual count",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": 2,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "8e743d024def036c649bfc6d65e28568d3526f6e6a805f2465b9faa9c128ba2b": {
+      "createdAt": "2026-12-13T08:23:17.241Z",
+      "model": "gemini-3.7-flash",
+      "findings": [
+        {
+          "type": "game",
+          "label": "007: Everything or Nothing",
+          "platform": "GameCube",
+          "edition": "Player's Choice",
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "1 game visible",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 1,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "66df4ab1b401804e9633f42a5781518c9c20fa74acd8ab983f567fb618cf78a9": {
       "createdAt": "2026-12-13T07:23:54.204Z",
       "model": "gemini-3.5-flash-lite",
@@ -79329,5 +79401,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-13T07:23:54.204Z"
+  "updatedAt": "2026-12-13T08:23:35.031Z"
 }

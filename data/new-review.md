@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-13T07:23:15.871Z
+Generated: 2026-12-13T08:22:36.053Z
 Detail provider: direct-browser
-New candidates received: 176
+New candidates received: 73
 Carried from previous queue: 299
-Review queue considered: 475
-Uncached candidates before retention: 475
+Review queue considered: 372
+Uncached candidates before retention: 370
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 175 (0 stale + 175 over capacity)
+Evicted by queue retention: 70 (0 stale + 70 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Jeu NES Zelda 2 The Adventure of Link Pal B 1985 | 47.00 EUR | — | NES confirmed | Jeu NES Zelda 2 The Adventure of Link Pal B 1985 - État quasi parfait, testé et fonctionnel Vendu avec le petit livret d’instructions et un étui de jeu NES Le livret est un peu abîmé du à son âge (vo… | — | [Open on Vinted](https://www.vinted.pt/items/11184929785-jeu-nes-zelda-2-the-adventure-of-link-pal-b-1985) |
+| Zelda NES | Libretto Zelda 2 nes ita | 70.00 EUR | — | NES confirmed | Libretto Zelda 2 nes ita - Ottimo per completare il gioci | — | [Open on Vinted](https://www.vinted.pt/items/10417053207-libretto-zelda-2-nes-ita) |
 
 ## Deferred
 
 - Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 — remains in bounded persistent queue; detail budget exhausted for this run
-- Libretto Zelda 2 nes ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube noire en boîte . Console + jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,9 @@ Terminal detail failures evicted: 0
 - Lot de jeux pour console Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux vidéo nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 2 notices International Superstar Soccer Pro – PlayStation 1 (PS1) — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Brochure publicitaire Pro Evolution Soccer 2 – PES 2 – Konami / Umbro – PlayStation 2 — Obvious non-game/accessory/packaging listing
+- Dépliant officiel Namco - 100% original Sony ps1 pal français - flyer - oem — Obvious non-game/accessory/packaging listing
