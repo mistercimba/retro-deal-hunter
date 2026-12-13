@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-13T16:23:18.438Z
+Generated: 2026-12-13T17:22:54.386Z
 Detail provider: direct-browser
-New candidates received: 113
+New candidates received: 101
 Carried from previous queue: 299
-Review queue considered: 412
-Uncached candidates before retention: 411
+Review queue considered: 400
+Uncached candidates before retention: 400
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 111 (0 stale + 111 over capacity)
+Evicted by queue retention: 100 (0 stale + 100 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -33,7 +33,6 @@ No queued candidates have item details available yet.
 - Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube noire + 5 jeux dont Zelda Twilight Princess et Wind Waker — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube violette + 16 jeux donc Zelda Collector — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube Platinum Zelda Limited Edition Pak CIB + Memory Card + 4 Games — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas — remains in bounded persistent queue; detail budget exhausted for this run
@@ -78,6 +77,7 @@ No queued candidates have item details available yet.
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - Jeu Nintendo Nes FRA - Avec Fourreau - 100% Authentique & Fonctionnel — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES cartouche dorée PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,8 +326,4 @@ No queued candidates have item details available yet.
 
 ## Detail errors
 
-- Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Support pour les cartouches sega megadrive — Obvious non-game/accessory/packaging listing
+- Nintendo GameCube noire + 5 jeux dont Zelda Twilight Princess et Wind Waker — Vinted public item returned HTTP 404; removed from persistent queue
