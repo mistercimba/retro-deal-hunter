@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T11:23:34.275Z",
-    "sourceReviewGeneratedAt": "2026-12-13T11:22:48.259Z",
-    "sourceCandidatesGeneratedAt": "2026-12-13T11:21:32.413Z",
+    "generatedAt": "2026-12-13T12:23:21.374Z",
+    "sourceReviewGeneratedAt": "2026-12-13T12:22:43.286Z",
+    "sourceCandidatesGeneratedAt": "2026-12-13T12:21:17.358Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 84,
-    "visualInputCount": 84,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 142,
+    "visualInputCount": 143,
     "enabled": true,
-    "eligibleCount": 84,
+    "eligibleCount": 143,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 21,
-      "ps1-ps2": 60,
-      "bundle": 1,
-      "other": 1
+      "zelda-nes": 2,
+      "zelda-other": 22,
+      "gamecube": 2,
+      "ps1-ps2": 80,
+      "bundle": 29,
+      "other": 8
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 1,
+      "zelda-nes": 1,
+      "zelda-other": 2,
       "gamecube": 1,
-      "ps1-ps2": 3,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 20,
-      "ps1-ps2": 57,
-      "bundle": 0,
-      "other": 1
+      "zelda-nes": 1,
+      "zelda-other": 20,
+      "gamecube": 1,
+      "ps1-ps2": 79,
+      "bundle": 28,
+      "other": 8
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 78,
+    "deferredByBudget": 137,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
-      "fallbackApiRequests": 4,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,61 +75,29 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 4,
+    "itemCount": 5,
     "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11196254214",
-      "title": "Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid",
-      "price": "29.99",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11196254214-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "NES Classic 150 Games Multicart / Bootleg",
-          "platform": "GBA",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "93613fd8265de53d101b8e0e09923090198de019caa78950f23c5c633b40d191"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11196606141",
-      "title": "Gamecube",
-      "price": "50.00",
+      "listingId": "10513790796",
+      "title": "Lot de Jeu Zelda édition collector Gamecube",
+      "price": "150.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11196606141-gamecube",
+      "url": "https://www.vinted.pt/items/10513790796-lot-de-jeu-zelda-edition-collector-gamecube",
       "components": [
         {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
+          "label": "The Legend of Zelda: Collector's Edition",
+          "type": "game",
           "platform": "GameCube",
-          "edition": "Pearl White",
-          "region": null,
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
+          "edition": "Collector's Edition",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 2,
           "sourceImageIndexes": [
-            0
+            2
           ]
         }
       ],
@@ -139,39 +107,37 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Console",
+            "title": "The Legend of Zelda: Collector's Edition",
             "platform": "GameCube",
-            "edition": "Pearl White",
+            "edition": "Collector's Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
+            "confidence": "0.95",
+            "sourceImageIndex": 2,
             "sourceImageIndexes": [
-              0
+              2
             ]
           }
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
+        "saleMode": "per-item",
+        "confidence": "high",
+        "format": "newline",
         "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
+          "Seller catalogue, unavailable components, or per-item list must not be valued as one lot."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 150,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 50,
+          "bundleUnitPrice": 150,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
+          "identifiedValueDensity": 0.0067
         },
         "evidence": {
           "positive": {
@@ -180,36 +146,33 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 150,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
-          "negative": []
+          "negative": [
+            "component-specific-price"
+          ]
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "0644af403a2bdddb80e54472d44e11ac5fc976802ed8c554842d0f13e2c96ea1"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "014419c15dd171ecf4b3967632d4386a5a76feb3f1f3df0c38d4cb78897d0038"
     },
     {
       "source": "vinted",
-      "listingId": "11196609068",
-      "title": "Catalogo konami software collection 0.4 ps1",
-      "price": "20.00",
+      "listingId": "11197306069",
+      "title": "Nintendo nes zelda 2",
+      "price": "230.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11196609068-catalogo-konami-software-collection-04-ps1",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11197306069-nintendo-nes-zelda-2",
       "components": [
         {
-          "label": "Konami Software Collection 0.4",
+          "label": "Zelda II: The Adventure of Link",
           "type": "game",
-          "platform": "PS1",
+          "platform": "NES",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -223,8 +186,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Konami Software Collection 0.4",
-            "platform": "PS1",
+            "title": "Zelda II: The Adventure of Link",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -248,13 +211,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 20,
+        "effectiveListingPrice": 230,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 20,
+          "bundleUnitPrice": 230,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
+          "identifiedValueDensity": 0.0043
         },
         "evidence": {
           "positive": {
@@ -263,7 +226,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
+            "listingWideAskingPrice": 230,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -271,58 +234,382 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ced34218ce05bac4e9c0151abb02a9b4276985aa8ca729ba15f74f66e30e7206"
+      "visualInputFingerprint": "3ee149093fe7658578324f2eb7f33c5d27cd26220c13970e0d0e095f2d6bac70"
     },
     {
       "source": "vinted",
-      "listingId": "11196400758",
-      "title": "Lot Console PlayStation 2 Slim (PS2) - Complète + 2 manettes",
-      "price": "60.00",
+      "listingId": "11197647091",
+      "title": "Ps2 lot",
+      "price": "11.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11196400758-lot-console-playstation-2-slim-ps2-complete-2-manettes",
+      "url": "https://www.vinted.pt/items/11197647091-ps2-lot",
       "components": [
         {
-          "label": "PlayStation 2 Controller",
-          "type": "accessory",
+          "label": "Buzz! The Big Quiz",
+          "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.99,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "PlayStation 2 Memory Card",
-          "type": "accessory",
+          "label": "EyeToy: Play",
+          "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.99,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "PlayStation 2 Power Supply and Cables",
-          "type": "accessory",
+          "label": "EyeToy: Play 2",
+          "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.99,
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "PlayStation 2 Slim Console",
+          "label": "EyeToy: Play 3",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Kinetic",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Kinetic Combat",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Buzz! The Big Quiz",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "EyeToy: Play",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "EyeToy: Play 2",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "EyeToy: Play 3",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Kinetic",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Kinetic Combat",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 6,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 11,
+        "signals": {
+          "totalUnits": 6,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 1.83,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.5455
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 11,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "39dc4eae729941f17bfb6319cfe92d1b9a787e074846d6d0e57c471f38075d31"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11197838070",
+      "title": "Pack Console Nintendo Wii Rouge – Édition Collector 25ème Anniversaire Mario (Rétrocompatible)",
+      "price": "29.00",
+      "currency": "EUR",
+      "platform": "Wii",
+      "url": "https://www.vinted.pt/items/11197838070-pack-console-nintendo-wii-rouge-edition-collector-25eme-anniversaire-mario-retrocompatible",
+      "components": [
+        {
+          "label": "Nintendo Wii Nunchuk Red",
+          "type": "accessory",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo Wii Console Red",
           "type": "console",
-          "platform": "PS2",
+          "platform": "Wii",
+          "edition": "25th Anniversary Edition",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "New Super Mario Bros. Wii",
+          "type": "game",
+          "platform": "Wii",
           "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Wii Nunchuk Red",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo Wii Console Red",
+            "platform": "Wii",
+            "edition": "25th Anniversary Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "New Super Mario Bros. Wii",
+            "platform": "Wii",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 29,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 9.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1034
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 29,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "Wii",
+        "category": "wii",
+        "label": "Wii",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "8d7cb7ea56b76388b32f37175297052124965bf3626bb83ec97564d36cd1b46f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11182926536",
+      "title": "Nintendo GameCube Silver + Game Boy Player + Disque PAL + Carte VIP non grattée",
+      "price": "179.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11182926536-nintendo-gamecube-silver-game-boy-player-disque-pal-carte-vip-non-grattee",
+      "components": [
+        {
+          "label": "Game Boy Player",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": "Silver",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Silver",
           "region": null,
           "confidence": 0.99,
           "sourceImageIndex": 0,
@@ -337,8 +624,23 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 Controller",
-            "platform": "PS2",
+            "title": "Game Boy Player",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "edition": "Silver",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -351,36 +653,9 @@
             ]
           },
           {
-            "title": "PlayStation 2 Memory Card",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PlayStation 2 Power Supply and Cables",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PlayStation 2 Slim Console",
-            "platform": "PS2",
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "edition": "Silver",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -393,20 +668,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 60,
+        "effectiveListingPrice": 179,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 15,
+          "bundleUnitPrice": 59.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
+          "identifiedValueDensity": 0.0168
         },
         "evidence": {
           "positive": {
@@ -415,20 +690,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 60,
+            "listingWideAskingPrice": 179,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "34ae1d3dd06aac68f5ea39e2ed63a5fb7299c0974ebf1b6ffd593ad0b0226335"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "3c52e135a383a8fd487f2e87882f97a51131065d7ec0d3bec1f085db16f0016b"
     }
   ]
 }

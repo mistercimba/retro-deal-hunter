@@ -1,29 +1,32 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-13T11:22:48.259Z
+Generated: 2026-12-13T12:22:43.286Z
 Detail provider: direct-browser
-New candidates received: 97
+New candidates received: 193
 Carried from previous queue: 299
-Review queue considered: 396
-Uncached candidates before retention: 396
+Review queue considered: 492
+Uncached candidates before retention: 489
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 96 (0 stale + 96 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 189 (0 stale + 189 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GameCube | Lot de Jeu Zelda édition collector Gamecube | 150.00 EUR | — | GameCube explicit/inferred in search listing | Lot de Jeu Zelda édition collector Gamecube - Jeu Zelda édition collector Gamecube Comprenant 2 cd Zelda 1&2 version nes Zelda ocarina of et majora Mask N64 Zelda wind waker GC En parfait état Possib… | — | [Open on Vinted](https://www.vinted.pt/items/10513790796-lot-de-jeu-zelda-edition-collector-gamecube) |
 
 ## Deferred
 
+- The legend of Zelda collection 7en1 Nintendo game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -36,7 +39,6 @@ No queued candidates have item details available yet.
 - Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 Zelda + Gamecube complète — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack GameCube+ Zelda windwaker et Twilight princess — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de Jeu Zelda édition collector Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube - Paper Mario, Zelda, Soulcalibur, Worms — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -67,6 +69,8 @@ No queued candidates have item details available yet.
 - 2 Jeux Game Boy Advance - Metroid Fusion + Zelda four swords link to the past en boite version fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Consola Game Boy Advance SP edición Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -209,6 +213,8 @@ No queued candidates have item details available yet.
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo nes zelda 2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Gioco Zelda nes Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PC, Nintendo GameCube et PlayStation — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
@@ -233,6 +239,7 @@ No queued candidates have item details available yet.
 - Lot 2 jeux GameCube : FIFA Football 2003 & FIFA 06 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de deux manettes GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Documents Notice GameCube Nintendo Eur — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux vidéo : FIFA 2004 (GameCube), Dr Kawashima (DS), Kinect Adventures (Xbox 360) — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮Lot 2 jeux Gamecube🎮 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -241,7 +248,6 @@ No queued candidates have item details available yet.
 - Lote retro videojuegos mando Genius juegos PSP y GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de deux manettes GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -319,11 +325,9 @@ No queued candidates have item details available yet.
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
-- ot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de jeux pour console Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Sonic Gems Collection Gamecube USA — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
+## Skipped before details
 
-- Console Nintendo gamecube et jeux zelda — Vinted public item returned HTTP 404; removed from persistent queue
+- Lote de 4 Juegos para PC — Explicit unsupported platform in title
+- Lot de 2 manettes Nintendo 64 officielles (2) — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes Nintendo 64 officielles — Obvious non-game/accessory/packaging listing

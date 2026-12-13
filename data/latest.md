@@ -1,706 +1,835 @@
 # Latest Vinted retro search
 
-Generated: 2026-12-13T11:21:32.413Z
+Generated: 2026-12-13T12:21:17.358Z
 Source: Vinted public catalog via ordinary browser
 Market: PT
 Queries: 6/6 successful
 Search requests: 6/6 budget
 Pagination page requests: 0
 Retry attempts: 0
-Unique actionable listings: 514
-New since previous run: 170
-Seen IDs retained: 123154
+Unique actionable listings: 529
+New since previous run: 284
+Seen IDs retained: 123438
 
 ## New listings
 
 | Title | Price | Condition | Seller | Matched search | Link |
 |---|---:|---|---|---|---|
-| Metroid Prime 2 Echoes Nintendo GameCube | 35.00 EUR | Muito bom | — | Zelda NES, Zelda GameCube, GameCube | [Open on Vinted](https://www.vinted.pt/items/11196920617-metroid-prime-2-echoes-nintendo-gamecube) |
-| NBA 2K19 Nintendo Switch | 2.50 EUR | Satisfatório | — | Zelda NES, Zelda GameCube, GameCube | [Open on Vinted](https://www.vinted.pt/items/11196511348-nba-2k19-nintendo-switch) |
-| Nintendo 3DS XL 64 Carte Go Tous Les Jeux Pokemon en Francais et plusiere jeux | 189.00 EUR | Muito bom | — | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11196489098-nintendo-3ds-xl-64-carte-go-tous-les-jeux-pokemon-en-francais-et-plusiere-jeux) |
-| Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid | 29.99 EUR | Muito bom | — | Zelda NES, GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196254214-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid) |
-| 🇮🇹 Kirby e la terra perduta sigillato 🇮🇹 | 45.00 EUR | Novo com etiquetas | — | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11196239981-kirby-e-la-terra-perduta-sigillato) |
-| : Console Nintendo Wii noire + 2 manettes + accessoires + jeux Wii/GameCube | 130.00 EUR | Bom | — | Zelda GameCube, GameCube | [Open on Vinted](https://www.vinted.pt/items/11196798725-console-nintendo-wii-noire-2-manettes-accessoires-jeux-wiigamecube) |
-| Console Nintendo Wii de couleur blanche | 50.00 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11197067936-console-nintendo-wii-de-couleur-blanche) |
-| Console Nintendo Wii blanche + socle et accessoires | 50.00 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11197000022-console-nintendo-wii-blanche-socle-et-accessoires) |
-| Bioshock steelbook. | 10.00 EUR | Muito bom | — | GameCube, PS1 | [Open on Vinted](https://www.vinted.pt/items/11196999094-bioshock-steelbook) |
-| Lot console | 50.00 EUR | Satisfatório | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11197000236-lot-console) |
-| Nintendo Gamecube | 125.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196907404-nintendo-gamecube) |
-| Pac-Man World 2 - Nintendo Gamecube | 25.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196983954-pac-man-world-2-nintendo-gamecube) |
-| Nintendo Gamecube | 240.00 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196890864-nintendo-gamecube) |
-| Mario Party 7 | 65.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196956317-mario-party-7) |
-| Resident evil game cube | 35.00 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196957227-resident-evil-game-cube) |
-| Mario Party 5 | 25.00 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196947360-mario-party-5) |
-| Mario Party 4 | 20.00 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196939097-mario-party-4) |
-| Spyro - Nintendo Gamecube | 15.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196934649-spyro-nintendo-gamecube) |
-| Rayman Gamecube | 8.00 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196924268-rayman-gamecube) |
-| Open Season - Nintendo Gamecube | 12.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196850340-open-season-nintendo-gamecube) |
-| Console Nintendo Wii Bianca Completa + 2 Telecomandi e 2 Nunchuk Originali | 45.00 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196715987-console-nintendo-wii-bianca-completa-2-telecomandi-e-2-nunchuk-originali) |
-| Nintendo Gamecube Console Japan | 69.95 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196788373-nintendo-gamecube-console-japan) |
-| Cocoto Platform Jumper - Nintendo Gamecube | 35.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196759167-cocoto-platform-jumper-nintendo-gamecube) |
-| Nintendo game cube pour pièces HS ou réparation | 45.00 EUR | Satisfatório | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196648671-nintendo-game-cube-pour-pieces-hs-ou-reparation) |
-| Nintendo game cube pour réparation | 45.00 EUR | Satisfatório | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196619177-nintendo-game-cube-pour-reparation) |
-| Jeu game cube Beyond Good & Evil | 15.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196720548-jeu-game-cube-beyond-good-evil) |
-| Console Nintendo GameCube Silver + Manette officielle + Super Mario Sunshine (à réviser) | 80.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196615532-console-nintendo-gamecube-silver-manette-officielle-super-mario-sunshine-a-reviser) |
-| Geist - Nintendo Gamecube | 45.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196710234-geist-nintendo-gamecube) |
-| Gamecube | 50.00 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196606141-gamecube) |
-| The Powerpuff Girls: Relish Rampage - Nintendo Gamecube | 185.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196667244-the-powerpuff-girls-relish-rampage-nintendo-gamecube) |
-| Lot de jeux vidéos Nintendo ds GameCube | 20.00 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196667910-lot-de-jeux-videos-nintendo-ds-gamecube) |
-| Nintendo Wii Blanche RVL-001 Compatible GameCube + Wiimote/Nunchuk + 3 Jeux | 40.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196458252-nintendo-wii-blanche-rvl-001-compatible-gamecube-wiimotenunchuk-3-jeux) |
-| Wii completa boxata più giochi completi | 169.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196548824-wii-completa-boxata-piu-giochi-completi) |
-| Jeu Nintendo GameCube Harry Potter | 15.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196615689-jeu-nintendo-gamecube-harry-potter) |
-| Mario kart double dash JP | 18.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196612825-mario-kart-double-dash-jp) |
-| Game Boy Player - Nintendo Gamecube | 90.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196580447-game-boy-player-nintendo-gamecube) |
-| Super Monkey Ball Nintendo GameCube | 13.99 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196500065-super-monkey-ball-nintendo-gamecube) |
-| International Superstar Soccer 3 Nintendo Gamecube | 9.99 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196486894-international-superstar-soccer-3-nintendo-gamecube) |
-| NBA Courtside 2002 Nintendo Gamecube | 5.99 EUR | Bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196475780-nba-courtside-2002-nintendo-gamecube) |
-| Jeu Nintendo GameCube : Mario Party 4 PAL FR Le Choix des Joueurs | 29.90 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196459733-jeu-nintendo-gamecube-mario-party-4-pal-fr-le-choix-des-joueurs) |
-| Mario Kart - NGC (TBE + carte VIP non grattée) | 40.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196378800-mario-kart-ngc-tbe-carte-vip-non-grattee) |
-| Top Angler Gamecube | 50.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196327762-top-angler-gamecube) |
-| Freeloader game cube | 38.00 EUR | Muito bom | — | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196271062-freeloader-game-cube) |
-| Ps vita Con magia 64gb sd2vita llena de juegos. | 180.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197050684-ps-vita-con-magia-64gb-sd2vita-llena-de-juegos) |
-| Console PlayStation 1 (PS1) testée + DualShock Verte + 1 carte mémoire | 79.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197035151-console-playstation-1-ps1-testee-dualshock-verte-1-carte-memoire) |
-| Chrono Trigger PS1 JP | 90.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197054842-chrono-trigger-ps1-jp) |
-| FIFA99 | 8.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197065205-fifa99) |
-| Ps1 neuf avec un jeux | 53.00 EUR | Novo sem etiquetas | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196968477-ps1-neuf-avec-un-jeux) |
-| Fifa 1999 | 3.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197043488-fifa-1999) |
-| Pley statiom 1 con su mando original en perfecto estado en perfecto estado | 40.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196965862-pley-statiom-1-con-su-mando-original-en-perfecto-estado-en-perfecto-estado) |
-| FIFA Road to word cup | 8.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197037121-fifa-road-to-word-cup) |
-| Rayman jeu ps1(jai d'autres annonces de jeux pour des lots) jeux si vous voulez faire des lots) | 15.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197018894-rayman-jeu-ps1jai-dautres-annonces-de-jeux-pour-des-lots-jeux-si-vous-voulez-faire-des-lots) |
-| Pesaro, uno con cavo di alimentazione, come vedi in foto | 25.00 EUR | Satisfatório | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196936391-pesaro-uno-con-cavo-di-alimentazione-come-vedi-in-foto) |
-| Pursuit Force : extrême Justice PSP | 4.20 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196979351-pursuit-force-extreme-justice-psp) |
-| Peter Pan Aventuras Na Terra Do Nunca Playstation 1 (Portugal) | 20.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197006590-peter-pan-aventuras-na-terra-do-nunca-playstation-1-portugal) |
-| The mummy Playstation 1 | 120.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197005727-the-mummy-playstation-1) |
-| Spec Ops: Airborne Commando – PlayStation 1 🇮🇹 | 6.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196999657-spec-ops-airborne-commando-playstation-1) |
-| Looney Tunes Racing Playstation 1 | 20.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196999848-looney-tunes-racing-playstation-1) |
-| PS1 PlayStation 1 SCPH-7004 + manette DualShock + câbles | 50.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196906504-ps1-playstation-1-scph-7004-manette-dualshock-cables) |
-| ISS2 pro evolution | 10.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196999307-iss2-pro-evolution) |
-| Mickey jeu ps1(jai d'autres annonces de jeux pour des lots) jeux si vous voulez faire des lots) | 15.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196986296-mickey-jeu-ps1jai-dautres-annonces-de-jeux-pour-des-lots-jeux-si-vous-voulez-faire-des-lots) |
-| Bob The Builder Can We Fix It? Playstation 1 | 20.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196993979-bob-the-builder-can-we-fix-it-playstation-1) |
-| Astérix Mega Confusão Playstation 1 (Portugal) | 20.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196986932-asterix-mega-confusao-playstation-1-portugal) |
-| Lot de 5 jeux vidéos Wii, Wii U et Playstation 1 | 12.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196990676-lot-de-5-jeux-videos-wii-wii-u-et-playstation-1) |
-| Monstros e Companhia Ilha Assustadora Playstation 1 (Portugal) | 20.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196980084-monstros-e-companhia-ilha-assustadora-playstation-1-portugal) |
-| Caja PlayStation 5 Slim Digital (1TB) | 10.00 EUR | Satisfatório | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196975682-caja-playstation-5-slim-digital-1tb) |
-| FIFA 2000 | 3.00 EUR | Satisfatório | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196969617-fifa-2000) |
-| Crash bandicoot 2 | 17.90 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196954289-crash-bandicoot-2) |
-| Acclaim Batman & Robin PS1 PAL 1998 PEGI 12 Action Aventure Série Batman notice | 6.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196937737-acclaim-batman-robin-ps1-pal-1998-pegi-12-action-aventure-serie-batman-notice) |
-| Heart of Darkness - Sony Playstation 1 (PS1) | 25.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196941358-heart-of-darkness-sony-playstation-1-ps1) |
-| Gran Turismo 2 - PlayStation 1 PS1 (Complet 2 CDs - PAL FR) | 10.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196932172-gran-turismo-2-playstation-1-ps1-complet-2-cds-pal-fr) |
-| VIP – PlayStation 1 🇮🇹 | 20.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196933028-vip-playstation-1) |
-| Premier Manager 98 | 5.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196941645-premier-manager-98) |
-| Tom Raider ps1 | 7.00 EUR | Satisfatório | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196924542-tom-raider-ps1) |
-| Juegos Tomb Raider 1 y 3 Ps1 Platinum | 35.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196924509-juegos-tomb-raider-1-y-3-ps1-platinum) |
-| Jeu Playstation 2 Le Monde des Bleus 2002 en boite, complet | 1.33 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196935759-jeu-playstation-2-le-monde-des-bleus-2002-en-boite-complet) |
-| Videogioco PS1 - Music | 5.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196909296-videogioco-ps1-music) |
-| Rayman 2 the great escape ps1 | 11.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196926531-rayman-2-the-great-escape-ps1) |
-| 🎮 Metal Gear Solid – Missions Spéciales PS1 – PAL 100 % FR – Complet – État exceptionnel | 69.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196921092-metal-gear-solid-missions-speciales-ps1-pal-100-fr-complet-etat-exceptionnel) |
-| Chocobo playstation collection JP | 25.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196919604-chocobo-playstation-collection-jp) |
-| Metal Gear Solid - Sony Playstation 1 (PS1) | 30.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196902591-metal-gear-solid-sony-playstation-1-ps1) |
-| Tomb Raider la révélation finale | 3.00 EUR | Satisfatório | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196899497-tomb-raider-la-revelation-finale) |
-| Word Cup 98 - coppa del mondo | 6.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196906824-word-cup-98-coppa-del-mondo) |
-| Formula 1 98 – PlayStation 1 🇮🇹 | 10.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196872668-formula-1-98-playstation-1) |
-| Pandemoniun 2 - Sony Playstation 1 (PS1) | 25.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196870721-pandemoniun-2-sony-playstation-1-ps1) |
-| Playstation 1: console | 28.75 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196874153-playstation-1-console) |
-| Namco GunCon NPC-103 1996 | 27.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196817621-namco-guncon-npc-103-1996) |
-| Lotto videogioco PlayStation 1 2 ita retrogaming vintage videogame rare ps1 psone ps2 | 35.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196871185-lotto-videogioco-playstation-1-2-ita-retrogaming-vintage-videogame-rare-ps1-psone-ps2) |
-| Real sound Kaze no regret | 12.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196691081-real-sound-kaze-no-regret) |
-| Prostroke golf PSP | 3.20 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196772004-prostroke-golf-psp) |
-| 🎮 Metal Gear Solid PS1 – Version PAL 100 % FR – Complet – État collection | 89.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196785491-metal-gear-solid-ps1-version-pal-100-fr-complet-etat-collection) |
-| Crash team racing | 20.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196804070-crash-team-racing) |
-| Medal of Honor playstation | 24.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196798522-medal-of-honor-playstation) |
-| Console | 2.00 EUR | Satisfatório | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196644481-console) |
-| Lot jeux ps1 | 15.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196767877-lot-jeux-ps1) |
-| Colín McRae rally ps1 | 25.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196775186-colin-mcrae-rally-ps1) |
-| Jeu vidéo Star Wars: Episode I – La Menace Fantôme – PlayStation (PS1) | 16.90 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196546153-jeu-video-star-wars-episode-i-la-menace-fantome-playstation-ps1) |
-| Ps1 final fantasy 7 | 20.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196720895-ps1-final-fantasy-7) |
-| Formula 1 97 – PlayStation 1 🇮🇹 | 10.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196769496-formula-1-97-playstation-1) |
-| Jeu vidéo Star Wars: Demolition – PlayStation (PS1) | 10.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196487315-jeu-video-star-wars-demolition-playstation-ps1) |
-| Console Nintendo DS Fat (NTR-001) Rosa Originale + Caricabatterie e Pennino – Funzionante | 30.00 EUR | Satisfatório | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196769198-console-nintendo-ds-fat-ntr-001-rosa-originale-caricabatterie-e-pennino-funzionante) |
-| Jeu vidéo Star Wars: Episode I – Jedi Power Battles – PlayStation (PS1) | 16.90 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196427837-jeu-video-star-wars-episode-i-jedi-power-battles-playstation-ps1) |
-| Jeu vidéo Street Fighter Collection – PlayStation (PS1) | 16.90 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196609183-jeu-video-street-fighter-collection-playstation-ps1) |
-| SBK08 Superbike World championship PSP | 4.20 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196709305-sbk08-superbike-world-championship-psp) |
-| Syphon filtra | 25.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196733942-syphon-filtra) |
-| Ps1 ubik | 25.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196677747-ps1-ubik) |
-| Sony PlayStation 2 Slim (SCPH-70004) PAL + Alimentatore, Memory Card 8MB e Controller | 34.99 EUR | Muito bom | — | PS1, Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196626134-sony-playstation-2-slim-scph-70004-pal-alimentatore-memory-card-8mb-e-controller) |
-| Gran turismo 2 | 29.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196713853-gran-turismo-2) |
-| Support jeux Ps1 | 16.00 EUR | Novo sem etiquetas | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196203616-support-jeux-ps1) |
-| Sony PSone (SCPH-102) PAL + Alimentatore Originale Sony | 34.99 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196603947-sony-psone-scph-102-pal-alimentatore-originale-sony) |
-| Time Crisis Project Titan Ps1 | 4.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196636312-time-crisis-project-titan-ps1) |
-| Dragon Quest VII | 15.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196697167-dragon-quest-vii) |
-| Sony PlayStation 1 PS1 vintage + manette originale + carte mémoire | 45.00 EUR | Satisfatório | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196559831-sony-playstation-1-ps1-vintage-manette-originale-carte-memoire) |
-| Carte resident evil | 5.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196691992-carte-resident-evil) |
-| Micro Machines v3 - Sony Playstation 1 (PS1) | 15.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196679001-micro-machines-v3-sony-playstation-1-ps1) |
-| Astérix & obelix XXL2 - Mission ouifix PSP | 6.70 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196648896-asterix-obelix-xxl2-mission-ouifix-psp) |
-| Final fantasy VII playstation JP | 21.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196663734-final-fantasy-vii-playstation-jp) |
-| Ridge Racer type 4 (sans notice) - Sony Playstation 1 (PS1) | 12.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196650961-ridge-racer-type-4-sans-notice-sony-playstation-1-ps1) |
-| Console Sony PlayStation 1 (PS1) + Cavi e Memory Card | 39.99 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196545368-console-sony-playstation-1-ps1-cavi-e-memory-card) |
-| Crash bandicoot warped PlayStation ps1 | 15.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196651427-crash-bandicoot-warped-playstation-ps1) |
-| Consola retro Detroid Pocket 5 | 220.00 EUR | Novo com etiquetas | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196537420-consola-retro-detroid-pocket-5) |
-| Jeu Game Boy The Jungle Book | 7.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196627565-jeu-game-boy-the-jungle-book) |
-| Jeu ps1 | 35.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196618394-jeu-ps1) |
-| 🇮🇹 Guida strategica metal Gear solido ps1 sigillata 🇮🇹 | 42.00 EUR | Novo com etiquetas | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196616722-guida-strategica-metal-gear-solido-ps1-sigillata) |
-| Ps1 driver 2 | 12.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196579112-ps1-driver-2) |
-| Medal of Honor platinum ps1 | 10.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196616374-medal-of-honor-platinum-ps1) |
-| Shérif, fais-moi peur (The Dukes of Hazzard : Racing for Home) PS1 – Complet avec notice – PAL | 20.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196618059-sherif-fais-moi-peur-the-dukes-of-hazzard-racing-for-home-ps1-complet-avec-notice-pal) |
-| Tekken 3 ps1 | 5.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196581222-tekken-3-ps1) |
-| Jeux CD The Nomad Soul | 10.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196624382-jeux-cd-the-nomad-soul) |
-| Game Enhancer + (Action Replay) - PARA PS1 | 11.00 EUR | Novo sem etiquetas | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196598111-game-enhancer-action-replay-para-ps1) |
-| Army of Two Le 40eme jour PSP | 4.20 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196586511-army-of-two-le-40eme-jour-psp) |
-| Catalogo konami software collection 0.4 ps1 | 20.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196609068-catalogo-konami-software-collection-04-ps1) |
-| Console Sony PlayStation PSone (SCPH-102) PAL + Alimentatore Originale 7.5V | 34.99 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196518272-console-sony-playstation-psone-scph-102-pal-alimentatore-originale-75v) |
-| Demo PlayStation 1 | 3.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196611676-demo-playstation-1) |
-| Rage Racer (sans notice) - Sony Playstation 1 (PS1) | 12.00 EUR | Bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196593271-rage-racer-sans-notice-sony-playstation-1-ps1) |
-| Demo PlayStation 1 très bonne état | 5.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196501350-demo-playstation-1-tres-bonne-etat) |
-| Crash Bandicoot Warped ps1 | 5.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196561739-crash-bandicoot-warped-ps1) |
-| Demo PlayStation 1 | 3.00 EUR | Muito bom | — | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196600979-demo-playstation-1) |
-| Nintendo Game Boy Advance SP Silver (AGS-001) + Caricabatterie | 84.90 EUR | Bom | — | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11195183243-nintendo-game-boy-advance-sp-silver-ags-001-caricabatterie) |
-| Nintendo Game Boy Advance SP Blue (AGS-001) + Batteria Nuova + Caricabatterie | 89.90 EUR | Bom | — | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11195176718-nintendo-game-boy-advance-sp-blue-ags-001-batteria-nuova-caricabatterie) |
-| Nintendo Game Boy Advance SP AGS-001 Silver + Pokémon Versione Zaffiro ITA + Caricatore Funzionante | 125.00 EUR | Bom | — | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196799596-nintendo-game-boy-advance-sp-ags-001-silver-pokemon-versione-zaffiro-ita-caricatore-funzionante) |
-| Game Boy | 90.00 EUR | Bom | — | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196763331-game-boy) |
-| Nintendo Game Boy Advance (GBA) spellen bundel + opbergdoos (SpongeBob, Disney | 18.50 EUR | Bom | — | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196754073-nintendo-game-boy-advance-gba-spellen-bundel-opbergdoos-spongebob-disney) |
-| Game Boy Advance SP Kingdom Hearts + Crash & Spyro Superpack Vol. 2 | 219.00 EUR | Muito bom | — | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196496462-game-boy-advance-sp-kingdom-hearts-crash-spyro-superpack-vol-2) |
-| Nintendo Game Boy Advance SP bleue + chargeur + 4 jeux | 115.00 EUR | Muito bom | — | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196504109-nintendo-game-boy-advance-sp-bleue-chargeur-4-jeux) |
-| Nintendo Game Boy Advance SP + IPS e Custom Shell | 129.00 EUR | Novo sem etiquetas | — | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11187764549-nintendo-game-boy-advance-sp-ips-e-custom-shell) |
-| Cartouche GBC Multi-jeux 22-en-1 édition Pokémon – Mortal Kombat 4 | 29.99 EUR | Muito bom | — | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196349126-cartouche-gbc-multi-jeux-22-en-1-edition-pokemon-mortal-kombat-4) |
-| Chargeur compatible DS Lite / Game Boy Advance SP – Prise EU | 6.99 EUR | Muito bom | — | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196331419-chargeur-compatible-ds-lite-game-boy-advance-sp-prise-eu) |
-| Gioco Game Boy Color - Walt Disney's The Jungle Book: Mowgli's Wild Adventure (Originale) | 8.00 EUR | Muito bom | — | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196283934-gioco-game-boy-color-walt-disneys-the-jungle-book-mowglis-wild-adventure-originale) |
-| Vendo ps2 senza cavo di alimentazione | 20.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196975392-vendo-ps2-senza-cavo-di-alimentazione) |
-| Sony PlayStation 2 PS2 SCPH-30004 PAL Console Nera 2 Controller Cavi USB | 100.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196944627-sony-playstation-2-ps2-scph-30004-pal-console-nera-2-controller-cavi-usb) |
-| Consola Ps2 | 65.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196742884-consola-ps2) |
-| Console Sony PlayStation 2 PS2 Slim Nera + Controller + Memory Card + 7 Giochi | 100.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196672994-console-sony-playstation-2-ps2-slim-nera-controller-memory-card-7-giochi) |
-| PlayStation 2 Slim nera, completa di due controller originali e diversi cavi. | 69.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196669231-playstation-2-slim-nera-completa-di-due-controller-originali-e-diversi-cavi) |
-| PS2 slim en boite | 99.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196654856-ps2-slim-en-boite) |
-| Consola PlayStation 2 (PS2) Sony | 50.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196658717-consola-playstation-2-ps2-sony) |
-| Pack play 2 con variedad de juegos muy buenos | 80.00 EUR | Novo sem etiquetas | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196636034-pack-play-2-con-variedad-de-juegos-muy-buenos) |
-| PlayStation 2 | 150.00 EUR | Novo sem etiquetas | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196510516-playstation-2) |
-| Play station 2 | 30.00 EUR | Bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196576502-play-station-2) |
-| Ps2 slim console | 17.00 EUR | Satisfatório | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196539530-ps2-slim-console) |
-| Console PlayStation 2 avec 6 jeu et un manette | 40.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196531880-console-playstation-2-avec-6-jeu-et-un-manette) |
-| Sony Ps2 | 60.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196523552-sony-ps2) |
-| Miniature ps2 | 15.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196514273-miniature-ps2) |
-| Lot Console PlayStation 2 Slim (PS2) - Complète + 2 manettes | 60.00 EUR | Bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196400758-lot-console-playstation-2-slim-ps2-complete-2-manettes) |
-| Carte mémoire PlayStation 1 (PS1) 1 mega- orange transparente | 3.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196353871-carte-memoire-playstation-1-ps1-1-mega-orange-transparente) |
-| PlayStation 2 | 63.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196352973-playstation-2) |
-| Playstation 2 | 35.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196287989-playstation-2) |
-| PlayStation 2 Slim PS2 Completa + 1 Controller + Memory Card 32MB. | 40.00 EUR | Bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196276347-playstation-2-slim-ps2-completa-1-controller-memory-card-32mb) |
-| Playstation 2 fat | 40.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196254180-playstation-2-fat) |
-| Playstation 2 | 45.00 EUR | Muito bom | — | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196228948-playstation-2) |
+| R4 + 500 juegos \| Pokemon, Zelda, Inazuma, Mario | 20.00 EUR | Novo sem etiquetas | — | Zelda NES, PS2 | [Open on Vinted](https://www.vinted.pt/items/11197632647-r4-500-juegos-pokemon-zelda-inazuma-mario) |
+| Console Nintendo nes | 50.00 EUR | Muito bom | — | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11197625955-console-nintendo-nes) |
+| Gioco Zelda nes Mattel | 450.00 EUR | Bom | — | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11197617325-gioco-zelda-nes-mattel) |
+| Sony PSP 1000 Noire + Carte 64 Go (+3000 Jeux) + Batterie, Chargeur & Vitre Neufs – Noël 🎄🎮 | 139.90 EUR | Muito bom | — | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11197632717-sony-psp-1000-noire-carte-64-go-3000-jeux-batterie-chargeur-vitre-neufs-noel) |
+| Nintendo nes zelda 2 | 230.00 EUR | Muito bom | — | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11197306069-nintendo-nes-zelda-2) |
+| Divers jeux Nintendo | 70.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11197835484-divers-jeux-nintendo) |
+| Juego Zelda the minish cap Game boy Advance | 30.00 EUR | Bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11197138531-juego-zelda-the-minish-cap-game-boy-advance) |
+| Juego Zelda Four Swords Game boy Advance | 30.00 EUR | Bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11197100316-juego-zelda-four-swords-game-boy-advance) |
+| The Legend of Zelda: Oracle of Ages - Nintendo GameBoy | 54.99 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11196215459-the-legend-of-zelda-oracle-of-ages-nintendo-gameboy) |
+| The Legend of Zelda: Oracle of Seasons – Game Boy Color JAP | 54.99 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11196206465-the-legend-of-zelda-oracle-of-seasons-game-boy-color-jap) |
+| The Legend of Zelda: Yume o Miru Shima – Game Boy JAP | 79.99 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11196163791-the-legend-of-zelda-yume-o-miru-shima-game-boy-jap) |
+| Gta 4 edition collector complet neuf | 330.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195833176-gta-4-edition-collector-complet-neuf) |
+| 12 Giochi Nintendo Game Boy Originali | 165.00 EUR | Bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195444338-12-giochi-nintendo-game-boy-originali) |
+| The legend of Zelda collection 7en1 Nintendo game Boy advance (cartmod) | 19.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11194738837-the-legend-of-zelda-collection-7en1-nintendo-game-boy-advance-cartmod) |
+| Jeu switch Zelda Tears of the kingdom | 42.50 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11194597721-jeu-switch-zelda-tears-of-the-kingdom) |
+| The Legend of Zelda: Oracle of Seasons (Game Boy Color) | 75.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11193753497-the-legend-of-zelda-oracle-of-seasons-game-boy-color) |
+| Zelda links awakening ESP | 95.00 EUR | Bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11191522690-zelda-links-awakening-esp) |
+| Jurassic park Game boy | 40.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11191537980-jurassic-park-game-boy) |
+| Pokemon Jaune | 45.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11191502031-pokemon-jaune) |
+| The Legend of Zelda Oracle of Ages – Game Boy Color – Fonctionnel | 65.90 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190209360-the-legend-of-zelda-oracle-of-ages-game-boy-color-fonctionnel) |
+| u-Gi-Oh! World Championship 2008 - Nintendo DS | 29.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190289170-u-gi-oh-world-championship-2008-nintendo-ds) |
+| Scribblenauts Showdown - Nintendo Switch | 19.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190267273-scribblenauts-showdown-nintendo-switch) |
+| Giochi PlayStation 3 | 10.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190246343-giochi-playstation-3) |
+| Miitopia - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190173631-miitopia-nintendo-3ds) |
+| Mario Kart 7 - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190158149-mario-kart-7-nintendo-3ds) |
+| Kirby Battle Royale - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190134666-kirby-battle-royale-nintendo-3ds) |
+| Mario Party: Island Tour - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190119290-mario-party-island-tour-nintendo-3ds) |
+| Animal Crossing: Happy Home Designer - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190088674-animal-crossing-happy-home-designer-nintendo-3ds) |
+| Super Pokémon Rumble - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190048873-super-pokemon-rumble-nintendo-3ds) |
+| Giochi Nintendo Game Boy / Color Originali – Vendita Singola o Lotti | 9.00 EUR | Bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11189499797-giochi-nintendo-game-boy-color-originali-vendita-singola-o-lotti) |
+| Yo-kai Watch - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190024384-yo-kai-watch-nintendo-3ds) |
+| Castlevania Legends Game boy | 125.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188215496-castlevania-legends-game-boy) |
+| Kit complet jeu The Legend of Zelda: Oracle of Seasons sur | 150.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11189326282-kit-complet-jeu-the-legend-of-zelda-oracle-of-seasons-sur) |
+| Jeu Game Boy Zelda Oracle of Seasons | 38.99 EUR | Bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188035201-jeu-game-boy-zelda-oracle-of-seasons) |
+| R4 Gold 2025 DSPico | 35.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188665964-r4-gold-2025-dspico) |
+| Zelda Link Awakening Switch | 39.90 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188467814-zelda-link-awakening-switch) |
+| Zelda links awakening | 299.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188193452-zelda-links-awakening) |
+| Cartucho Zelda Link's Awakening DX Nintendo Game Boy, Game Boy Color y Game Boy Advance | 14.99 EUR | Bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11183271547-cartucho-zelda-links-awakening-dx-nintendo-game-boy-game-boy-color-y-game-boy-advance) |
+| Juegos Nintendo ds Pokemon Zelda Inazuma | 26.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11187907701-juegos-nintendo-ds-pokemon-zelda-inazuma) |
+| Notice Zelda a Link to the Past Four Swords / Game Boy Advance | 35.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11187390560-notice-zelda-a-link-to-the-past-four-swords-game-boy-advance) |
+| ESP Metroid return of samus | 250.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11187718739-esp-metroid-return-of-samus) |
+| The Legend of Zelda Link's Awakening DX Game Boy Originale | 35.00 EUR | Satisfatório | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11187549708-the-legend-of-zelda-links-awakening-dx-game-boy-originale) |
+| Molemania game boy | 12.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11184507210-molemania-game-boy) |
+| Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color | 270.00 EUR | Bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11186460411-lot-de-4-jeux-zelda-sur-nintendo-gameboy-et-game-boy-color) |
+| 2 jeux Zelda sur Gameboy advance | 195.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11186284080-2-jeux-zelda-sur-gameboy-advance) |
+| Nintendo DS Lite Vert Lime TBE Zelda Phantom Hourglass Chargeur Housse | 75.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11184149617-nintendo-ds-lite-vert-lime-tbe-zelda-phantom-hourglass-chargeur-housse) |
+| Game Boy Color Bleu Nuit (Midnight Blue) en boite JPN | 99.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11189648366-game-boy-color-bleu-nuit-midnight-blue-en-boite-jpn) |
+| Jeu rare Daikatana - Nintendo Game Boy Color (PAL EUR) | 70.00 EUR | Muito bom | — | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11182160996-jeu-rare-daikatana-nintendo-game-boy-color-pal-eur) |
+| Pack Console Nintendo Wii Rouge – Édition Collector 25ème Anniversaire Mario (Rétrocompatible) | 29.00 EUR | Muito bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11197838070-pack-console-nintendo-wii-rouge-edition-collector-25eme-anniversaire-mario-retrocompatible) |
+| Console Nintendo Wii Bianca Modello Retrocompatibile GameCube 2 Controller Nunchuk Volante e Cavi | 70.00 EUR | Bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11197549801-console-nintendo-wii-bianca-modello-retrocompatibile-gamecube-2-controller-nunchuk-volante-e-cavi) |
+| Console Nintendo GameCube noire (DOL-001) + Mario Party 5 + Carte mémoire | 60.00 EUR | Bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11197427616-console-nintendo-gamecube-noire-dol-001-mario-party-5-carte-memoire) |
+| Lot Console Wii (Modèle 001) + 9 Jeux Mario / NFS | 50.00 EUR | Bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11197372578-lot-console-wii-modele-001-9-jeux-mario-nfs) |
+| Console wii avec jeux | 120.00 EUR | Muito bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11184757077-console-wii-avec-jeux) |
+| Console Nintendo Wii Edizione Limitata London 2012 Mario & Sonic | 70.00 EUR | Muito bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11195418263-console-nintendo-wii-edizione-limitata-london-2012-mario-sonic) |
+| Console Wii + 2 jeux compatible gamecube | 25.00 EUR | Bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11174120110-console-wii-2-jeux-compatible-gamecube) |
+| Nintendo-GameCube | 100.00 EUR | Muito bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11184683770-nintendo-gamecube) |
+| Nintendo Wii RVL-001 losse console – ongetest | 30.00 EUR | Satisfatório | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11184386931-nintendo-wii-rvl-001-losse-console-ongetest) |
+| Console nintendo wii | 30.00 EUR | Muito bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11183811138-console-nintendo-wii) |
+| Nintendo Wii RVL-001 met controller, nunchuk en kabels – ongetest | 45.00 EUR | Satisfatório | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11184392450-nintendo-wii-rvl-001-met-controller-nunchuk-en-kabels-ongetest) |
+| Consola Nintendo GameCube negra completa | 75.00 EUR | Muito bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11183692721-consola-nintendo-gamecube-negra-completa) |
+| Nintendo GameCube Silver + Game Boy Player + Disque PAL + Carte VIP non grattée | 179.00 EUR | Muito bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11182926536-nintendo-gamecube-silver-game-boy-player-disque-pal-carte-vip-non-grattee) |
+| Lotto Console Nintendo Wii Completa + 3 Telecomandi + 5 Giochi | 150.00 EUR | Bom | — | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11183904799-lotto-console-nintendo-wii-completa-3-telecomandi-5-giochi) |
+| Playstation 2 fat boxata | 99.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197896109-playstation-2-fat-boxata) |
+| Console PS2 PlayStation con giochi e joystick | 85.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197883378-console-ps2-playstation-con-giochi-e-joystick) |
+| Juego PS2 "FIFA 06" (PAL España) | 3.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197930286-juego-ps2-fifa-06-pal-espana) |
+| Jeu PS2, PlayStation 2 Disney's Donald Duck Quack Attack (Pal Eur, complet) | 10.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197931265-jeu-ps2-playstation-2-disneys-donald-duck-quack-attack-pal-eur-complet) |
+| DVD SingStar | 9.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197933087-dvd-singstar) |
+| Ps2 singstar | 2.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197912334-ps2-singstar) |
+| Playstation 2 console’s + games | 100.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197844195-playstation-2-consoles-games) |
+| Resident evil outbreak ps2 | 49.98 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197913036-resident-evil-outbreak-ps2) |
+| Juego PS2 "FIFA 07" (PAL España) | 3.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197894483-juego-ps2-fifa-07-pal-espana) |
+| Blood Will Tell - PS2 | 100.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197893643-blood-will-tell-ps2) |
+| TNA Impact ! | 4.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197888884-tna-impact) |
+| Forbidden Siren 2 ita | 220.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197882662-forbidden-siren-2-ita) |
+| Lot de 6 jeux ps2 , eye toy play , Fr 🇨🇵 | 8.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197868194-lot-de-6-jeux-ps2-eye-toy-play-fr) |
+| Final Fantasy XII PS2 Platinum PAL UK completo | 15.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197870315-final-fantasy-xii-ps2-platinum-pal-uk-completo) |
+| Sprint Cars - Road To Knoxville | 5.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197869481-sprint-cars-road-to-knoxville) |
+| Manettes ps2 non testees | 18.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197851199-manettes-ps2-non-testees) |
+| Jeu PS2, PlayStation 2 Disney Kim Possible : quelle est la mission ? (Pal Fr, complet) | 5.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197842077-jeu-ps2-playstation-2-disney-kim-possible-quelle-est-la-mission-pal-fr-complet) |
+| Lot de jeux vidéos | 100.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197842031-lot-de-jeux-videos) |
+| 2 PlayStation 2 , cadeau idéal pour Noël | 115.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197769196-2-playstation-2-cadeau-ideal-pour-noel) |
+| Dragon Ball Z Budokai Super vs AF Ps2 | 15.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197841223-dragon-ball-z-budokai-super-vs-af-ps2) |
+| Mortal Kombat Arcade Collection Ps2 | 15.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197832285-mortal-kombat-arcade-collection-ps2) |
+| PES 6 Legends Ps2 | 15.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197824613-pes-6-legends-ps2) |
+| Crash Lucha de Titanes – PlayStation 2 \| Completo | 16.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197829471-crash-lucha-de-titanes-playstation-2-completo) |
+| Dragon Ball Z Budokai Tenkaichi 4 Ps2 | 15.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197815418-dragon-ball-z-budokai-tenkaichi-4-ps2) |
+| The division PS4 | 3.49 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197821063-the-division-ps4) |
+| Jeu stuntman pour Sony ps2 | 3.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197811786-jeu-stuntman-pour-sony-ps2) |
+| Grand theft auto | 6.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197824978-grand-theft-auto) |
+| Metal gear solid 2 ps2 | 9.90 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197812644-metal-gear-solid-2-ps2) |
+| Shaolin’s Road CDI | 45.00 EUR | Muito bom | — | PS2, Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197813022-shaolins-road-cdi) |
+| Smackdown vs Raw 2007 - ps2 - full set | 5.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197793881-smackdown-vs-raw-2007-ps2-full-set) |
+| The last of US Sony PS4 | 9.99 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197802609-the-last-of-us-sony-ps4) |
+| Guide officiel complet Jak II Hors-la-loi - PS2 | 30.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197793903-guide-officiel-complet-jak-ii-hors-la-loi-ps2) |
+| Final Fantasy X PS2 Platinum PAL ITA completo | 15.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197791139-final-fantasy-x-ps2-platinum-pal-ita-completo) |
+| Gta collezione | 100.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197792269-gta-collezione) |
+| Jeu PlayStation 2 need for speed underground | 10.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197783200-jeu-playstation-2-need-for-speed-underground) |
+| Jeu PS2, PlayStation 2 Devil May Cry 2 (Pal Fr, complet) | 12.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197761803-jeu-ps2-playstation-2-devil-may-cry-2-pal-fr-complet) |
+| Medal of honor | 60.00 EUR | Novo com etiquetas | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197773014-medal-of-honor) |
+| Sony ps2 slim SCPH-75004 | 45.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197665469-sony-ps2-slim-scph-75004) |
+| GTA San Andreas + Guide officiel | 50.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197773050-gta-san-andreas-guide-officiel) |
+| Pay day 2 | 4.99 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197765245-pay-day-2) |
+| Gioco playstation 2🇮🇹 | 4.99 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197758650-gioco-playstation-2) |
+| SingStar Clásicos (PlayStation 2) | 6.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197755908-singstar-clasicos-playstation-2) |
+| 🎮 Kuon + Rule of Rose – 2 jeux rares et complets | 1000.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197740849-kuon-rule-of-rose-2-jeux-rares-et-complets) |
+| Réservé aurorz59 | 12.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197718061-reserve-aurorz59) |
+| Crash Tag Team Racing - PS2 ITA | 8.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197740420-crash-tag-team-racing-ps2-ita) |
+| Crisis Zone PS2 Playstation | 4.99 EUR | Satisfatório | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11196276575-crisis-zone-ps2-playstation) |
+| Jeu PlayStation 2 formula one 2001 édition limitée | 10.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197749218-jeu-playstation-2-formula-one-2001-edition-limitee) |
+| Nintendo Wii en PlayStation 2 | 60.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197649896-nintendo-wii-en-playstation-2) |
+| Jeu Ps2 GTA Vice city | 5.00 EUR | Satisfatório | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197718590-jeu-ps2-gta-vice-city) |
+| Lot 12 Jeux PS2 | 19.99 EUR | Satisfatório | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11196236659-lot-12-jeux-ps2) |
+| Ps2 slim | 50.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197603617-ps2-slim) |
+| Need for speed underground 2 PS2 Playstation | 12.99 EUR | Satisfatório | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11196260143-need-for-speed-underground-2-ps2-playstation) |
+| NBA Live 2002 PS2 PlayStation 2 PAL italiano EA Sports basket | 5.90 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197710691-nba-live-2002-ps2-playstation-2-pal-italiano-ea-sports-basket) |
+| Console Sony PlayStation 2 Fat (Modello SCPH-50004 PAL) + Cavi Originali e 2 Ricevitori Wireless | 65.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197624169-console-sony-playstation-2-fat-modello-scph-50004-pal-cavi-originali-e-2-ricevitori-wireless) |
+| SingStar Summer Party (PlayStation 2) | 6.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197702286-singstar-summer-party-playstation-2) |
+| Ps2 game | 10.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197669042-ps2-game) |
+| Resident evil CODE : Veronica X | 18.00 EUR | Satisfatório | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197696800-resident-evil-code-veronica-x) |
+| Jeu PlayStation 2 GTA III | 10.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197701711-jeu-playstation-2-gta-iii) |
+| X-Men Next Dimension PS2 – Completo con manuale | 13.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197691019-x-men-next-dimension-ps2-completo-con-manuale) |
+| Joystick PlayStation 2 | 4.00 EUR | Satisfatório | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197691677-joystick-playstation-2) |
+| Roland garros tour 2006 | 15.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11175068333-roland-garros-tour-2006) |
+| Jogo PS2 - Barbie as The Island Princess | 7.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197639954-jogo-ps2-barbie-as-the-island-princess) |
+| Caixa original Tomb Raider Angel of Darkness PS2 | 6.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197655622-caixa-original-tomb-raider-angel-of-darkness-ps2) |
+| **Sony PlayStation 2 PS2 Fat noire – Console avec manette, 2 cartes mémoire Et câbles** | 54.59 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197564856-sony-playstation-2-ps2-fat-noire-console-avec-manette-2-cartes-memoire-et-cables) |
+| EyeToy Play 2 Platinum | 2.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197680924-eyetoy-play-2-platinum) |
+| Manette PlayStation 2 | 11.00 EUR | Satisfatório | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197671192-manette-playstation-2) |
+| Sonic Riders Zero Gravity - PS2 ITA | 10.00 EUR | Novo com etiquetas | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197666909-sonic-riders-zero-gravity-ps2-ita) |
+| PlayStation 2 | 55.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197581576-playstation-2) |
+| Jeu state of emergency pour Sony ps2 | 7.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197662963-jeu-state-of-emergency-pour-sony-ps2) |
+| Set di 4 giochi per varie console | 7.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197672093-set-di-4-giochi-per-varie-console) |
+| Ps2 lot | 11.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197647091-ps2-lot) |
+| Jogos ps2 | 2.50 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197592220-jogos-ps2) |
+| Guitar Hero 5 PS2 PlayStation 2 + giochi | 70.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197659284-guitar-hero-5-ps2-playstation-2-giochi) |
+| Gunbird Special Edition – PlayStation 2 | 8.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197656096-gunbird-special-edition-playstation-2) |
+| Nintendo 3DS Mario Party y Yo-Kai Watch | 20.00 EUR | Muito bom | — | PS2, Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197656447-nintendo-3ds-mario-party-y-yo-kai-watch) |
+| Jeu Devil May Cry | 5.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197646406-jeu-devil-may-cry) |
+| Jeux ps2 | 4.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197599087-jeux-ps2) |
+| 12 Giochi da calcio PlayStation 2 | 10.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197655334-12-giochi-da-calcio-playstation-2) |
+| Pack de consolas i accesorios | 295.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197556796-pack-de-consolas-i-accesorios) |
+| Jeu PS2, PlayStation 2 Devil May Cry (Pal Fr, incomplet) | 6.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197635938-jeu-ps2-playstation-2-devil-may-cry-pal-fr-incomplet) |
+| Air ranger ps2 | 5.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11196705895-air-ranger-ps2) |
+| Lotto PS2 Flipnic+Ford racing+Dog’s life | 9.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197619857-lotto-ps2-flipnicford-racingdogs-life) |
+| Jeu Playstation 2 Harry Potter et la Chambre des Secrets en boite, complet | 6.65 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197652352-jeu-playstation-2-harry-potter-et-la-chambre-des-secrets-en-boite-complet) |
+| Project Zero II: Crimson Butterfly – PlayStation 2 (PS2) PAL 🇮🇹Disco pari al nuovo🇪🇸 | 105.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197593881-project-zero-ii-crimson-butterfly-playstation-2-ps2-pal-disco-pari-al-nuovo) |
+| Ratchet & Clank: Totalmente a tope – PS2 Platinum \| Completo | 17.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197625939-ratchet-clank-totalmente-a-tope-ps2-platinum-completo) |
+| PlayStation 2 - pack kinetic FR | 270.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197505862-playstation-2-pack-kinetic-fr) |
+| Manette non officielle, Under Control, PS2 | 4.00 EUR | Satisfatório | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197615654-manette-non-officielle-under-control-ps2) |
+| Jeu playstation 2 18 wheeler | 5.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197635394-jeu-playstation-2-18-wheeler) |
+| The Legend of Spyro A New Beginning - PS2 ITA | 9.00 EUR | Novo com etiquetas | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197628783-the-legend-of-spyro-a-new-beginning-ps2-ita) |
+| Medal of Honor: Rising Sun – PlayStation 2 (PS2) | 10.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197626336-medal-of-honor-rising-sun-playstation-2-ps2) |
+| Console Playstation 2 | 70.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197536763-console-playstation-2) |
+| Tekken 5 PS2 Platinum ITA - Completo con manuale | 11.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197618471-tekken-5-ps2-platinum-ita-completo-con-manuale) |
+| Tomb raider legend | 10.00 EUR | Muito bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197615298-tomb-raider-legend) |
+| Ps2 lego bionicle | 10.00 EUR | Novo com etiquetas | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197554026-ps2-lego-bionicle) |
+| Jeu 50 cent bulletproof pour Sony ps2 | 9.00 EUR | Bom | — | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197591654-jeu-50-cent-bulletproof-pour-sony-ps2) |
+| Madden 96 | 25.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197929419-madden-96) |
+| Lote 2 Juegos Para Megadrive | 48.00 EUR | Novo sem etiquetas | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197920298-lote-2-juegos-para-megadrive) |
+| Megadrive sega | 29.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197921378-megadrive-sega) |
+| Sega Mega Drive – The Disney Collection – Quackshot & Castle Of Illusion | 60.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197904667-sega-mega-drive-the-disney-collection-quackshot-castle-of-illusion) |
+| Sega Megadrive Classic | 20.00 EUR | Novo com etiquetas | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197895618-sega-megadrive-classic) |
+| Sonic The Hedgehog 2 - Sega Game Gear Jap | 31.99 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11195710085-sonic-the-hedgehog-2-sega-game-gear-jap) |
+| Cartouche game gear | 60.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197889470-cartouche-game-gear) |
+| Console Nintendo 64 avec ses câbles officiels + 2 manettes officielles | 100.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197801098-console-nintendo-64-avec-ses-cables-officiels-2-manettes-officielles) |
+| Ecco the Dolphin – Sega Mega Drive Completo | 35.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197866168-ecco-the-dolphin-sega-mega-drive-completo) |
+| 2 console sega master system II | 70.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197793684-2-console-sega-master-system-ii) |
+| Lote de 2 Juegos Megadrive | 49.00 EUR | Novo sem etiquetas | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197840122-lote-de-2-juegos-megadrive) |
+| Jeux sega megadrive sega sports 1 | 10.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197833544-jeux-sega-megadrive-sega-sports-1) |
+| Disney Donald in Maui Mallard – SEGA Mega Drive – Completo Originale 1995 | 45.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197811825-disney-donald-in-maui-mallard-sega-mega-drive-completo-originale-1995) |
+| Sega Mega Drive 2 + Mega CD 2 | 299.99 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197730295-sega-mega-drive-2-mega-cd-2) |
+| Road Avenger Mega CD Original (caixa) | 7.50 EUR | Satisfatório | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197807521-road-avenger-mega-cd-original-caixa) |
+| Sega Master System G.Loc Air Battle | 20.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197800826-sega-master-system-gloc-air-battle) |
+| Jeux sega megadrive fifa soccer 96 complet | 10.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197792446-jeux-sega-megadrive-fifa-soccer-96-complet) |
+| Mario Andretti Racing + Urban Strike – Sega Mega Drive Completi | 60.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197787027-mario-andretti-racing-urban-strike-sega-mega-drive-completi) |
+| Lemmings 2 Tribes | 30.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197784929-lemmings-2-tribes) |
+| Jeux sega mega drive disney toy story | 20.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197747696-jeux-sega-mega-drive-disney-toy-story) |
+| Lotus turbo | 20.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197734282-lotus-turbo) |
+| Lote 2 Juegos Megadrive | 45.00 EUR | Novo sem etiquetas | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197736084-lote-2-juegos-megadrive) |
+| La légende de thor🇫🇷 | 86.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197734931-la-legende-de-thor) |
+| Manette Nintendo 64 officielle jaune (2) | 25.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197720096-manette-nintendo-64-officielle-jaune-2) |
+| Manette Nintendo 64 officielle bleue (2) | 25.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197706829-manette-nintendo-64-officielle-bleue-2) |
+| Sega megadrive games lot (x4) | 45.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197703033-sega-megadrive-games-lot-x4) |
+| Manette Nintendo 64 officielle noire | 25.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197691611-manette-nintendo-64-officielle-noire) |
+| Rescue Mission Sega | 8.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197690058-rescue-mission-sega) |
+| Virtua racing | 40.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197689237-virtua-racing) |
+| Jeux sega megadrive mr' nutz complet | 40.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197682621-jeux-sega-megadrive-mr-nutz-complet) |
+| Shining force 2 Megadrive | 170.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197685652-shining-force-2-megadrive) |
+| Jeu SEGA Megadrive Thunder Force IV | 39.99 EUR | Satisfatório | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11192615550-jeu-sega-megadrive-thunder-force-iv) |
+| Jeu SEGA Genesis Krusty's super fun house | 8.99 EUR | Satisfatório | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11192593509-jeu-sega-genesis-krustys-super-fun-house) |
+| Jeu SEGA Megadrive Back To The Future III | 24.99 EUR | Satisfatório | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11192580667-jeu-sega-megadrive-back-to-the-future-iii) |
+| Mega Games 1 en boîte sans notice Sega Megadrive pal euro incomplet boxed ovp 2 | 7.99 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197670310-mega-games-1-en-boite-sans-notice-sega-megadrive-pal-euro-incomplet-boxed-ovp-2) |
+| Pack Lethal Enforcers II Mega CD | 149.99 EUR | Satisfatório | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11189529958-pack-lethal-enforcers-ii-mega-cd) |
+| Mega games 2 | 50.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197632186-mega-games-2) |
+| Pistolet Lethal Enforcers pour joueur 2 sur Megadrive SEGA | 249.99 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11189399104-pistolet-lethal-enforcers-pour-joueur-2-sur-megadrive-sega) |
+| Jeux sega mega drive ecco kes marées des temps | 20.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197652612-jeux-sega-mega-drive-ecco-kes-marees-des-temps) |
+| Sega Master System Game Global Gladiators | 20.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197651687-sega-master-system-game-global-gladiators) |
+| Phantasy star 3 Megadrive | 65.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197621186-phantasy-star-3-megadrive) |
+| Jeux sega megadrive street fighter 2 | 25.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197617677-jeux-sega-megadrive-street-fighter-2) |
+| Quackshot megadrive sega japonais | 59.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197626032-quackshot-megadrive-sega-japonais) |
+| Micro Machines 96 J-Cart Turbo Tournament Megadrive pal état gamer manque vis | 10.16 EUR | Satisfatório | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197617792-micro-machines-96-j-cart-turbo-tournament-megadrive-pal-etat-gamer-manque-vis) |
+| Monaco gp 2 | 50.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197586273-monaco-gp-2) |
+| Jeux sega mega drive sonic 3 complet | 65.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197587011-jeux-sega-mega-drive-sonic-3-complet) |
+| Manette Nintendo 64 officielle verte | 25.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197575221-manette-nintendo-64-officielle-verte) |
+| Jeux sega mega drive sonic compilation complet | 25.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197552610-jeux-sega-mega-drive-sonic-compilation-complet) |
+| Jeu Sega Master System - Castle of Illusion | 9.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197565504-jeu-sega-master-system-castle-of-illusion) |
+| Phantasy star 2 | 95.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197562511-phantasy-star-2) |
+| Manette Nintendo 64 officielle rouge | 25.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197561544-manette-nintendo-64-officielle-rouge) |
+| Sonic the hedgehog chaos sega master system | 30.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197552502-sonic-the-hedgehog-chaos-sega-master-system) |
+| Jogo da master system | 12.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197437475-jogo-da-master-system) |
+| Manette Nintendo 64 officielle atomic purple violette | 30.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197549732-manette-nintendo-64-officielle-atomic-purple-violette) |
+| Chuck Rock Master System | 8.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197447833-chuck-rock-master-system) |
+| Astérix Master System | 6.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197404546-asterix-master-system) |
+| World Soccer Master System | 3.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197417298-world-soccer-master-system) |
+| Nintendo dsi negra | 60.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197546569-nintendo-dsi-negra) |
+| Kawasaki | 50.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197492999-kawasaki) |
+| Kung Fu Kid Master System | 5.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197378777-kung-fu-kid-master-system) |
+| Summer Games Master System | 5.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197362418-summer-games-master-system) |
+| World Grand Prix Master System | 6.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197305829-world-grand-prix-master-system) |
+| Jeux lots gamegear sega | 5.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197473804-jeux-lots-gamegear-sega) |
+| Jeux sega master system home alone | 280.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197495660-jeux-sega-master-system-home-alone) |
+| Jeux sega master system sonic the hedgehog 2 complet | 15.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197453676-jeux-sega-master-system-sonic-the-hedgehog-2-complet) |
+| Sega Master System Heavyweight Champ | 20.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197458846-sega-master-system-heavyweight-champ) |
+| Jeux sega master system sonic the hedgehog | 15.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197420437-jeux-sega-master-system-sonic-the-hedgehog) |
+| Pack juegos sega | 15.00 EUR | Satisfatório | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197455019-pack-juegos-sega) |
+| Jeux sega master system rescue mission | 8.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197379877-jeux-sega-master-system-rescue-mission) |
+| Manette Nintendo 64 officielle clear red | 25.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197384184-manette-nintendo-64-officielle-clear-red) |
+| Manette Nintendo 64 officielle jaune | 20.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197370468-manette-nintendo-64-officielle-jaune) |
+| Manette Nintendo 64 officielle bleue | 20.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197353995-manette-nintendo-64-officielle-bleue) |
+| Jeux sega master system asterix | 10.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197332438-jeux-sega-master-system-asterix) |
+| Gravity Circuit PS4 | 18.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197355772-gravity-circuit-ps4) |
+| Lot de 2 manettes Nintendo 64 officielles (2) | 20.00 EUR | Satisfatório | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197335127-lot-de-2-manettes-nintendo-64-officielles-2) |
+| Cartuccia Columns Game Gear | 8.90 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197324343-cartuccia-columns-game-gear) |
+| Jeux sega master system ghost house | 15.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197302528-jeux-sega-master-system-ghost-house) |
+| Lot de 2 manettes Nintendo 64 officielles | 20.00 EUR | Satisfatório | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197314644-lot-de-2-manettes-nintendo-64-officielles) |
+| Sega Master System Bonanza Bros | 25.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197309736-sega-master-system-bonanza-bros) |
+| Speedball Master System | 6.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197287118-speedball-master-system) |
+| Jeux sega master system super tennis | 8.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197272577-jeux-sega-master-system-super-tennis) |
+| Jeux sega master system olympic gold | 8.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197249337-jeux-sega-master-system-olympic-gold) |
+| Atgames | 24.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197124206-atgames) |
+| Talmits Adventure Sega Mega Drive PAL Cartucho e Manual Ecofilmes | 24.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11196619285-talmits-adventure-sega-mega-drive-pal-cartucho-e-manual-ecofilmes) |
+| Jeux sega master system sonic the hedgehog 1 et 2 | 15.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197203251-jeux-sega-master-system-sonic-the-hedgehog-1-et-2) |
+| Lot de 2 jeux Sega Mega Drive - Mega Games 2 & Astérix | 60.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197214091-lot-de-2-jeux-sega-mega-drive-mega-games-2-asterix) |
+| Jeux sega master system bank panic | 10.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197175236-jeux-sega-master-system-bank-panic) |
+| Megadrive et deux jeux | 60.00 EUR | Satisfatório | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197064582-megadrive-et-deux-jeux) |
+| Jeux sega master system assault city | 20.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197142445-jeux-sega-master-system-assault-city) |
+| 🎮 Console SEGA Master System II | 80.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197063455-console-sega-master-system-ii) |
+| Lot de 2 jeux Sega Mega Drive complets - Sonic & Batman Returns | 50.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197172195-lot-de-2-jeux-sega-mega-drive-complets-sonic-batman-returns) |
+| Jeu Sega Mega Drive - Streets of Rage (Complet / 1er tirage / TBE) | 60.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197126919-jeu-sega-mega-drive-streets-of-rage-complet-1er-tirage-tbe) |
+| Jeux sega master system the combo cartridge complet | 20.00 EUR | Muito bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197060181-jeux-sega-master-system-the-combo-cartridge-complet) |
+| NBA jam T.E edition sega megadrive | 45.00 EUR | Bom | — | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197027464-nba-jam-te-edition-sega-megadrive) |
+| Consola Sony PlayStation 1 (PS1) Original + Mando y Memory Card | 60.00 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11197496608-consola-sony-playstation-1-ps1-original-mando-y-memory-card) |
+| Lote Nintendo,psp,ps1,ps3 | 49.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11197354996-lote-nintendopspps1ps3) |
+| Lote 15 juegos Japoneses | 89.99 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11196433821-lote-15-juegos-japoneses) |
+| Kamaitachi no yoru | 4.99 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11190383700-kamaitachi-no-yoru) |
+| Neo atlas | 4.99 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11190369439-neo-atlas) |
+| Kiwame | 2.99 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11190358024-kiwame) |
+| Mini-moni | 4.99 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11190346679-mini-moni) |
+| Dragon Quest Monsters 1 & 2 PS1 PlayStation japonés NTSC-J - Nuevo precintado | 140.00 EUR | Novo com etiquetas | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11187693403-dragon-quest-monsters-1-2-ps1-playstation-japones-ntsc-j-nuevo-precintado) |
+| 9 originele werkende Playstation 1 spellen | 33.00 EUR | Satisfatório | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11186088593-9-originele-werkende-playstation-1-spellen) |
+| Lote de 4 Juegos para PC | 6.00 EUR | Satisfatório | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11184371010-lote-de-4-juegos-para-pc) |
+| Harry Potter lot for PlayStation 1 PS1 CIB | 25.00 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11183596627-harry-potter-lot-for-playstation-1-ps1-cib) |
+| PlayStation 1 | 65.00 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11188119790-playstation-1) |
+| PS1 games | 25.00 EUR | Satisfatório | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11177575238-ps1-games) |
+| 2 PS One. | 75.00 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11184556011-2-ps-one) |
+| Lote de juegos ps1 | 7.00 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166318719-lote-de-juegos-ps1) |
+| Lote de juegos ps1 | 7.00 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166342691-lote-de-juegos-ps1) |
+| Lote 5 juegos PS1 | 55.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11168430948-lote-5-juegos-ps1) |
+| Lote de juegos ps1 | 7.00 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166370304-lote-de-juegos-ps1) |
+| Lote de juegos ps1 | 6.00 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166298032-lote-de-juegos-ps1) |
+| The adventure of puppet princess | 4.99 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166860189-the-adventure-of-puppet-princess) |
+| Clásico juego de lucha | 3.99 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166886444-clasico-juego-de-lucha) |
+| Clásico juego japonés | 2.99 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166871559-clasico-juego-japones) |
+| Juegos Sony Playstation 1 PS1 #17 | 10.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165056274-juegos-sony-playstation-1-ps1-17) |
+| Juegos Sony Playstation 1 PS1 #16 | 10.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165047015-juegos-sony-playstation-1-ps1-16) |
+| Lote ps1 play station videojuegos cajas y manuales | 75.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11160802417-lote-ps1-play-station-videojuegos-cajas-y-manuales) |
+| Juegos Sony Playstation 1 PS1 #13 | 10.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165022222-juegos-sony-playstation-1-ps1-13) |
+| Juegos Sony Playstation 1 PS1 #15 | 10.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165039675-juegos-sony-playstation-1-ps1-15) |
+| Juegos Sony Playstation 1 PS1 #14 | 10.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165031493-juegos-sony-playstation-1-ps1-14) |
+| Juegos Sony Playstation 1 PS1 #12 | 10.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165014999-juegos-sony-playstation-1-ps1-12) |
+| Juegos Sony Playstation 1 PS1 #10 | 10.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11164998626-juegos-sony-playstation-1-ps1-10) |
+| Juegos Sony Playstation 1 PS1 #11 | 10.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165006388-juegos-sony-playstation-1-ps1-11) |
+| Juegos Sony Plastation 1 PS1 #9 | 10.00 EUR | Bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11164979321-juegos-sony-plastation-1-ps1-9) |
+| Pack 4 Jogos PlayStation 1 (PS1) Originais PAL | 25.00 EUR | Muito bom | — | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11163404282-pack-4-jogos-playstation-1-ps1-originais-pal) |
 
 ## All current results
 
 | Title | Price | Condition | Matched search | Link |
 |---|---:|---|---|---|
-| Metroid Prime 2 Echoes Nintendo GameCube | 35.00 EUR | Muito bom | Zelda NES, Zelda GameCube, GameCube | [Open on Vinted](https://www.vinted.pt/items/11196920617-metroid-prime-2-echoes-nintendo-gamecube) |
-| NBA 2K19 Nintendo Switch | 2.50 EUR | Satisfatório | Zelda NES, Zelda GameCube, GameCube | [Open on Vinted](https://www.vinted.pt/items/11196511348-nba-2k19-nintendo-switch) |
+| R4 + 500 juegos \| Pokemon, Zelda, Inazuma, Mario | 20.00 EUR | Novo sem etiquetas | Zelda NES, PS2 | [Open on Vinted](https://www.vinted.pt/items/11197632647-r4-500-juegos-pokemon-zelda-inazuma-mario) |
+| Console Nintendo nes | 50.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11197625955-console-nintendo-nes) |
+| Gioco Zelda nes Mattel | 450.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11197617325-gioco-zelda-nes-mattel) |
+| Sony PSP 1000 Noire + Carte 64 Go (+3000 Jeux) + Batterie, Chargeur & Vitre Neufs – Noël 🎄🎮 | 139.90 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11197632717-sony-psp-1000-noire-carte-64-go-3000-jeux-batterie-chargeur-vitre-neufs-noel) |
+| Nintendo nes zelda 2 | 230.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11197306069-nintendo-nes-zelda-2) |
+| Metroid Prime 2 Echoes Nintendo GameCube | 35.00 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11196920617-metroid-prime-2-echoes-nintendo-gamecube) |
+| NBA 2K19 Nintendo Switch | 2.50 EUR | Satisfatório | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11196511348-nba-2k19-nintendo-switch) |
 | Nintendo 3DS XL 64 Carte Go Tous Les Jeux Pokemon en Francais et plusiere jeux | 189.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11196489098-nintendo-3ds-xl-64-carte-go-tous-les-jeux-pokemon-en-francais-et-plusiere-jeux) |
-| Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid | 29.99 EUR | Muito bom | Zelda NES, GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196254214-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid) |
+| Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid | 29.99 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11196254214-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid) |
 | 🇮🇹 Kirby e la terra perduta sigillato 🇮🇹 | 45.00 EUR | Novo com etiquetas | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11196239981-kirby-e-la-terra-perduta-sigillato) |
 | Zelda nes cib | 125.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11196138765-zelda-nes-cib) |
-| Carte R4 - Prête à jouer (compatible toute DS) | 35.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11195998566-carte-r4-prete-a-jouer-compatible-toute-ds) |
-| Jeu Super Famicom - Super Nazo Puyo: Rulue no Roux | 14.99 EUR | Bom | Zelda NES, Zelda GameCube, GameCube | [Open on Vinted](https://www.vinted.pt/items/11173766031-jeu-super-famicom-super-nazo-puyo-rulue-no-roux) |
+| Carte R4 - Prête à jouer (compatible toute DS) | 35.00 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195998566-carte-r4-prete-a-jouer-compatible-toute-ds) |
+| Jeu Super Famicom - Super Nazo Puyo: Rulue no Roux | 14.99 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11173766031-jeu-super-famicom-super-nazo-puyo-rulue-no-roux) |
 | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11195858055-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
-| Cartuccia R4 + 80 Giochi | 18.00 EUR | Novo sem etiquetas | Zelda NES, Zelda GameCube, GameCube | [Open on Vinted](https://www.vinted.pt/items/11195614998-cartuccia-r4-80-giochi) |
-| Sony PSP 1000 Argentée + Carte 64 Go (+3000 Jeux) + Batterie, Chargeur & Vitre Neufs – Noël 🎄🎮 | 139.90 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11195346586-sony-psp-1000-argentee-carte-64-go-3000-jeux-batterie-chargeur-vitre-neufs-noel) |
-| Console Sony PSP 1000 Dorée + Carte 64 Go (+3000 Jeux) + Accessoires Neufs – Noël 🎄🎮 | 139.90 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11195295095-console-sony-psp-1000-doree-carte-64-go-3000-jeux-accessoires-neufs-noel) |
-| Console Sony PSP 2000 Blanche Carte 64 Go – Noël 🎄🎮 | 142.50 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11195284122-console-sony-psp-2000-blanche-carte-64-go-noel) |
-| Console Sony PSP 2000 Mint Green + Carte 64 Go (+3000 Jeux) + Accessoires Neufs – Noël 🎄🎮 | 142.50 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11195262089-console-sony-psp-2000-mint-green-carte-64-go-3000-jeux-accessoires-neufs-noel) |
+| Cartuccia R4 + 80 Giochi | 18.00 EUR | Novo sem etiquetas | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11195614998-cartuccia-r4-80-giochi) |
+| Sony PSP 1000 Argentée + Carte 64 Go (+3000 Jeux) + Batterie, Chargeur & Vitre Neufs – Noël 🎄🎮 | 139.90 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195346586-sony-psp-1000-argentee-carte-64-go-3000-jeux-batterie-chargeur-vitre-neufs-noel) |
+| Console Sony PSP 1000 Dorée + Carte 64 Go (+3000 Jeux) + Accessoires Neufs – Noël 🎄🎮 | 139.90 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195295095-console-sony-psp-1000-doree-carte-64-go-3000-jeux-accessoires-neufs-noel) |
 | Nintendo Famicom Mini | 75.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11195299493-nintendo-famicom-mini) |
-| Console Sony PSP 2000 Lavender Purple + Carte 64 Go (+3000 Jeux) + Accessoires Neufs – Noël 🎄🎮 | 142.50 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11195321963-console-sony-psp-2000-lavender-purple-carte-64-go-3000-jeux-accessoires-neufs-noel) |
-| Console Sony PSP 1000 Bleue + Carte 64 Go (+3000 Jeux) + Accessoires – Noël 🎄🎮 | 139.90 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11195324320-console-sony-psp-1000-bleue-carte-64-go-3000-jeux-accessoires-noel) |
-| Ps4 Fat | 75.00 EUR | Muito bom | Zelda NES, GBA SP, Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195207257-ps4-fat) |
-| Nintendo 3ds XL | 150.00 EUR | Muito bom | Zelda NES, GBA SP, Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195200663-nintendo-3ds-xl) |
+| Console Sony PSP 2000 Blanche Carte 64 Go – Noël 🎄🎮 | 142.50 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195284122-console-sony-psp-2000-blanche-carte-64-go-noel) |
+| Console Sony PSP 2000 Mint Green + Carte 64 Go (+3000 Jeux) + Accessoires Neufs – Noël 🎄🎮 | 142.50 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195262089-console-sony-psp-2000-mint-green-carte-64-go-3000-jeux-accessoires-neufs-noel) |
+| Console Sony PSP 2000 Lavender Purple + Carte 64 Go (+3000 Jeux) + Accessoires Neufs – Noël 🎄🎮 | 142.50 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195321963-console-sony-psp-2000-lavender-purple-carte-64-go-3000-jeux-accessoires-neufs-noel) |
+| Console Sony PSP 1000 Bleue + Carte 64 Go (+3000 Jeux) + Accessoires – Noël 🎄🎮 | 139.90 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195324320-console-sony-psp-1000-bleue-carte-64-go-3000-jeux-accessoires-noel) |
 | Nintendo Wii U + 59 Jeux installés | 140.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11194886764-nintendo-wii-u-59-jeux-installes) |
-| Henry Hatsworth in the Puzzling Adventure - Nintendo DS EUR - Sans Notice | 30.00 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11194491696-henry-hatsworth-in-the-puzzling-adventure-nintendo-ds-eur-sans-notice) |
-| Snowboard Kids SBK - Nintendo DS EUR - Complet | 30.00 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11194470421-snowboard-kids-sbk-nintendo-ds-eur-complet) |
-| 6 pin's Zelda | 12.90 EUR | Novo sem etiquetas | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188966180-6-pins-zelda) |
-| Castlevania Portrait of Ruin - Nintendo DS EUU - Complet | 62.50 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11194462271-castlevania-portrait-of-ruin-nintendo-ds-euu-complet) |
+| Ps4 Fat | 75.00 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195207257-ps4-fat) |
+| Nintendo 3ds XL | 150.00 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195200663-nintendo-3ds-xl) |
+| Henry Hatsworth in the Puzzling Adventure - Nintendo DS EUR - Sans Notice | 30.00 EUR | Bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11194491696-henry-hatsworth-in-the-puzzling-adventure-nintendo-ds-eur-sans-notice) |
+| 6 pin's Zelda | 12.90 EUR | Novo sem etiquetas | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188966180-6-pins-zelda) |
+| Snowboard Kids SBK - Nintendo DS EUR - Complet | 30.00 EUR | Bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11194470421-snowboard-kids-sbk-nintendo-ds-eur-complet) |
 | Cadre 3d zelda | 10.00 EUR | Novo sem etiquetas | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11187654832-cadre-3d-zelda) |
-| Ultra rare Titanfall 2 édition collector Marauder Corps | 165.00 EUR | Novo com etiquetas | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11193729320-ultra-rare-titanfall-2-edition-collector-marauder-corps) |
-| R4 + 30 juegos Nintendo DS | 14.00 EUR | Novo sem etiquetas | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11192988485-r4-30-juegos-nintendo-ds) |
-| The Legend of Zelda Oracle of Seasons - Nintendo Gameboy Color | 145.00 EUR | Satisfatório | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11191623043-the-legend-of-zelda-oracle-of-seasons-nintendo-gameboy-color) |
-| Metroid Prime Pinball - Nintendo DS FHG - Sans Notice | 55.00 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11191469528-metroid-prime-pinball-nintendo-ds-fhg-sans-notice) |
+| Castlevania Portrait of Ruin - Nintendo DS EUU - Complet | 62.50 EUR | Bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11194462271-castlevania-portrait-of-ruin-nintendo-ds-euu-complet) |
+| Ultra rare Titanfall 2 édition collector Marauder Corps | 165.00 EUR | Novo com etiquetas | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11193729320-ultra-rare-titanfall-2-edition-collector-marauder-corps) |
+| R4 + 30 juegos Nintendo DS | 14.00 EUR | Novo sem etiquetas | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11192988485-r4-30-juegos-nintendo-ds) |
+| The Legend of Zelda Oracle of Seasons - Nintendo Gameboy Color | 145.00 EUR | Satisfatório | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11191623043-the-legend-of-zelda-oracle-of-seasons-nintendo-gameboy-color) |
+| Metroid Prime Pinball - Nintendo DS FHG - Sans Notice | 55.00 EUR | Bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11191469528-metroid-prime-pinball-nintendo-ds-fhg-sans-notice) |
 | jeu PS1 Playstation 1 wipeout 2097 en boite avec notice multilingues | 12.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11190101159-jeu-ps1-playstation-1-wipeout-2097-en-boite-avec-notice-multilingues) |
 | jeu PS1 Playstation 1 Darklight conflict en boite sans notice multilingues | 10.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189928408-jeu-ps1-playstation-1-darklight-conflict-en-boite-sans-notice-multilingues) |
 | jeu PS1 Playstation 1 Ace Combat 3 en boite avec notice multilingues | 10.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189787497-jeu-ps1-playstation-1-ace-combat-3-en-boite-avec-notice-multilingues) |
 | jeu PS1 Playstation 1 Action man mission extrême en boite avec notice multilingues | 10.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189750618-jeu-ps1-playstation-1-action-man-mission-extreme-en-boite-avec-notice-multilingues) |
 | Precintado - Juego Wario Ware Move It! Nintendo Switch | 24.95 EUR | Novo com etiquetas | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189597406-precintado-juego-wario-ware-move-it-nintendo-switch) |
-| Jeu Gameboy - Gargoyle's Quest | 29.99 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189537924-jeu-gameboy-gargoyles-quest) |
-| Jeu Gameboy - Batman | 16.99 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189503886-jeu-gameboy-batman) |
-| Jeu Gameboy - Tintin au Tibet | 13.99 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189464320-jeu-gameboy-tintin-au-tibet) |
-| Jeu Gameboy - Donkey Kong | 19.99 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189429594-jeu-gameboy-donkey-kong) |
-| Mario Golf Nintendo Switch | 17.50 EUR | Satisfatório | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189387813-mario-golf-nintendo-switch) |
-| Jeu Gameboy - The Bugs Bunny Crazy Castle | 9.99 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189372039-jeu-gameboy-the-bugs-bunny-crazy-castle) |
-| Tarjeta R4 para todas las Nintendo DS | 26.95 EUR | Novo com etiquetas | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189085089-tarjeta-r4-para-todas-las-nintendo-ds) |
-| Jeu Gameboy - The Amazing Spider-Man | 14.99 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189334096-jeu-gameboy-the-amazing-spider-man) |
+| Jeu Gameboy - Gargoyle's Quest | 29.99 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189537924-jeu-gameboy-gargoyles-quest) |
+| Jeu Gameboy - Batman | 16.99 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189503886-jeu-gameboy-batman) |
+| Jeu Gameboy - Tintin au Tibet | 13.99 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189464320-jeu-gameboy-tintin-au-tibet) |
+| Jeu Gameboy - Donkey Kong | 19.99 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189429594-jeu-gameboy-donkey-kong) |
+| Mario Golf Nintendo Switch | 17.50 EUR | Satisfatório | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11189387813-mario-golf-nintendo-switch) |
+| Jeu Gameboy - The Bugs Bunny Crazy Castle | 9.99 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189372039-jeu-gameboy-the-bugs-bunny-crazy-castle) |
+| Jeu Gameboy - The Amazing Spider-Man | 14.99 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189334096-jeu-gameboy-the-amazing-spider-man) |
 | jeu Playstation 1 Lomax avec notice boitier double multilingue | 140.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189276968-jeu-playstation-1-lomax-avec-notice-boitier-double-multilingue) |
-| No More Heroes Heroes Paradise PS3 Full fr | 320.00 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189108046-no-more-heroes-heroes-paradise-ps3-full-fr) |
-| Digimon All Star Rumble PS3 Full FR | 310.00 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189033841-digimon-all-star-rumble-ps3-full-fr) |
+| Tarjeta R4 para todas las Nintendo DS | 26.95 EUR | Novo com etiquetas | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11189085089-tarjeta-r4-para-todas-las-nintendo-ds) |
 | Ultimate NES Remix Nintendo 3DS Pal 🇪🇸 | 50.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11187302952-ultimate-nes-remix-nintendo-3ds-pal) |
-| Lost Dimension PS3 full Fr | 290.00 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188894522-lost-dimension-ps3-full-fr) |
-| The legend of Heroes Trails of Cold Steel PS3 Full FR | 320.00 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188930907-the-legend-of-heroes-trails-of-cold-steel-ps3-full-fr) |
-| Lot 4 jeux vidéo foot football soccer FIFA EA | 9.90 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11131303863-lot-4-jeux-video-foot-football-soccer-fifa-ea) |
-| Lot 24 jeux vidéo | 55.00 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188112772-lot-24-jeux-video) |
-| Jeux ps1 | 5.00 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188051077-jeux-ps1) |
-| Yoshi's egg famicom nes jap | 25.00 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11186593555-yoshis-egg-famicom-nes-jap) |
-| Fire Emblem Shadow Dragon - Nintendo DS ITA - Blister | 225.00 EUR | Novo com etiquetas | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188015459-fire-emblem-shadow-dragon-nintendo-ds-ita-blister) |
-| Initial D ps1 jap | 35.00 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11186624415-initial-d-ps1-jap) |
-| Jeu The Legend of ZELDA 2 sur Famicom Disk System | 75.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11186299530-jeu-the-legend-of-zelda-2-sur-famicom-disk-system) |
-| New Nintendo 3DS XL Samus Edition - Nintendo 3DS Aus-CO (EUR) - Complet | 625.00 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11186374706-new-nintendo-3ds-xl-samus-edition-nintendo-3ds-aus-co-eur-complet) |
-| Resident evil 2 and 7 gold pc | 8.95 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11184972353-resident-evil-2-and-7-gold-pc) |
-| The Legend of Zelda NES Nintendo Funzionante ed originale | 136.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11182973347-the-legend-of-zelda-nes-nintendo-funzionante-ed-originale) |
-| Zelda II: The Adventure of Link per Nintendo nes | 79.90 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11175357588-zelda-ii-the-adventure-of-link-per-nintendo-nes) |
+| No More Heroes Heroes Paradise PS3 Full fr | 320.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189108046-no-more-heroes-heroes-paradise-ps3-full-fr) |
+| Digimon All Star Rumble PS3 Full FR | 310.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189033841-digimon-all-star-rumble-ps3-full-fr) |
+| Lost Dimension PS3 full Fr | 290.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11188894522-lost-dimension-ps3-full-fr) |
+| The legend of Heroes Trails of Cold Steel PS3 Full FR | 320.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11188930907-the-legend-of-heroes-trails-of-cold-steel-ps3-full-fr) |
+| Lot 4 jeux vidéo foot football soccer FIFA EA | 9.90 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11131303863-lot-4-jeux-video-foot-football-soccer-fifa-ea) |
+| Lot 24 jeux vidéo | 55.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11188112772-lot-24-jeux-video) |
+| Jeux ps1 | 5.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11188051077-jeux-ps1) |
+| Yoshi's egg famicom nes jap | 25.00 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11186593555-yoshis-egg-famicom-nes-jap) |
+| Fire Emblem Shadow Dragon - Nintendo DS ITA - Blister | 225.00 EUR | Novo com etiquetas | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188015459-fire-emblem-shadow-dragon-nintendo-ds-ita-blister) |
+| Initial D ps1 jap | 35.00 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11186624415-initial-d-ps1-jap) |
 | The Legend of Zelda - NES | 95.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11182473646-the-legend-of-zelda-nes) |
-| Mando Ps3 Dualshock 3 | 14.90 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11193145980-mando-ps3-dualshock-3) |
+| The Legend of Zelda NES Nintendo Funzionante ed originale | 136.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11182973347-the-legend-of-zelda-nes-nintendo-funzionante-ed-originale) |
+| Resident evil 2 and 7 gold pc | 8.95 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11184972353-resident-evil-2-and-7-gold-pc) |
+| New Nintendo 3DS XL Samus Edition - Nintendo 3DS Aus-CO (EUR) - Complet | 625.00 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11186374706-new-nintendo-3ds-xl-samus-edition-nintendo-3ds-aus-co-eur-complet) |
+| Jeu The Legend of ZELDA 2 sur Famicom Disk System | 75.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11186299530-jeu-the-legend-of-zelda-2-sur-famicom-disk-system) |
+| Zelda II: The Adventure of Link per Nintendo nes | 79.90 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11175357588-zelda-ii-the-adventure-of-link-per-nintendo-nes) |
 | Nintendo Classic Mini NES - 30 juegos - Caja original | 70.00 EUR | Novo com etiquetas | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11192795299-nintendo-classic-mini-nes-30-juegos-caja-original) |
-| Xbox Original Custom LED – HDD 1 TB Plug & Play Xbox + CoinOPS & Retro console (5000+ Giochi) | 179.90 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11188927432-xbox-original-custom-led-hdd-1-tb-plug-play-xbox-coinops-retro-console-5000-giochi) |
-| Nintendo Wii Negra | 29.90 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11191072776-nintendo-wii-negra) |
-| Ps2 Fat fallo lector | 14.90 EUR | Satisfatório | Zelda NES, Zelda GameCube, Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192106242-ps2-fat-fallo-lector) |
-| Fuente Alimentación Xbox 360 | 9.90 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189200710-fuente-alimentacion-xbox-360) |
+| Xbox Original Custom LED – HDD 1 TB Plug & Play Xbox + CoinOPS & Retro console (5000+ Giochi) | 179.90 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188927432-xbox-original-custom-led-hdd-1-tb-plug-play-xbox-coinops-retro-console-5000-giochi) |
+| Nintendo Wii Negra | 29.90 EUR | Muito bom | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11191072776-nintendo-wii-negra) |
+| Ps2 Fat fallo lector | 14.90 EUR | Satisfatório | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11192106242-ps2-fat-fallo-lector) |
 | WiiU aroma 1 terra | 145.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11191904920-wiiu-aroma-1-terra) |
-| Jeu switch gradé Mario 3d all stars | 269.00 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11180486147-jeu-switch-grade-mario-3d-all-stars) |
-| Psp 2004 | 59.90 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188904895-psp-2004) |
-| Nintendo Ds Fat Gris | 9.90 EUR | Satisfatório | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188950750-nintendo-ds-fat-gris) |
-| Nintendo Ds Fat | 19.90 EUR | Satisfatório | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188940497-nintendo-ds-fat) |
-| Lot console Wii U avec gamepad + 1 jeu super mario 3D world + 2 wiimotes + 1 Nunchuck + accessoires | 95.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11188499027-lot-console-wii-u-avec-gamepad-1-jeu-super-mario-3d-world-2-wiimotes-1-nunchuck-accessoires) |
-| Nintendo Ds Fat Gris | 24.90 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188319721-nintendo-ds-fat-gris) |
-| Cargador Gamepad Nintendo Wii U | 12.90 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188333254-cargador-gamepad-nintendo-wii-u) |
-| Cargador original Sony Psp | 9.90 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188305916-cargador-original-sony-psp) |
-| The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11177475425-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
-| Mando Sega Megadrive | 11.90 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188046810-mando-sega-megadrive) |
-| Sega Mega Drive | 29.90 EUR | Muito bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188018270-sega-mega-drive) |
-| Super Mario Bros 3 NES | 73.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11178530764-super-mario-bros-3-nes) |
-| Nintendo Ds Lite Roja | 24.90 EUR | Satisfatório | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188287784-nintendo-ds-lite-roja) |
-| Gamepad Nintendo Wii U | 39.90 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188262496-gamepad-nintendo-wii-u) |
-| console Nintendo Gamecube noire en boite + câbles officiels + 1 manette générique | 115.00 EUR | Bom | Zelda NES, Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188025031-console-nintendo-gamecube-noire-en-boite-cables-officiels-1-manette-generique) |
+| Psp 2004 | 59.90 EUR | Bom | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188904895-psp-2004) |
+| Fuente Alimentación Xbox 360 | 9.90 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11189200710-fuente-alimentacion-xbox-360) |
+| Jeu switch gradé Mario 3d all stars | 269.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11180486147-jeu-switch-grade-mario-3d-all-stars) |
+| Nintendo Ds Fat Gris | 9.90 EUR | Satisfatório | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188950750-nintendo-ds-fat-gris) |
+| Nintendo Ds Fat | 19.90 EUR | Satisfatório | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188940497-nintendo-ds-fat) |
+| Lot console Wii U avec gamepad + 1 jeu super mario 3D world + 2 wiimotes + 1 Nunchuck + accessoires | 95.00 EUR | Bom | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188499027-lot-console-wii-u-avec-gamepad-1-jeu-super-mario-3d-world-2-wiimotes-1-nunchuck-accessoires) |
+| Nintendo Ds Fat Gris | 24.90 EUR | Bom | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188319721-nintendo-ds-fat-gris) |
+| Cargador Gamepad Nintendo Wii U | 12.90 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11188333254-cargador-gamepad-nintendo-wii-u) |
+| Sega Mega Drive | 29.90 EUR | Muito bom | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188018270-sega-mega-drive) |
+| Cargador original Sony Psp | 9.90 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11188305916-cargador-original-sony-psp) |
+| Super Mario Bros 3 NES | 73.00 EUR | Muito bom | Zelda NES, Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11178530764-super-mario-bros-3-nes) |
+| Mando Sega Megadrive | 11.90 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11188046810-mando-sega-megadrive) |
+| Gamepad Nintendo Wii U | 39.90 EUR | Bom | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188262496-gamepad-nintendo-wii-u) |
+| Nintendo Ds Lite Roja | 24.90 EUR | Satisfatório | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188287784-nintendo-ds-lite-roja) |
 | Gameboy Advance SP NES Edition | 139.99 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11178598079-gameboy-advance-sp-nes-edition) |
-| Adaptateur Nintendo GameBoy | 20.00 EUR | Satisfatório | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11179250659-adaptateur-nintendo-gameboy) |
-| The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11177008653-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| console Nintendo Gamecube noire en boite + câbles officiels + 1 manette générique | 115.00 EUR | Bom | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188025031-console-nintendo-gamecube-noire-en-boite-cables-officiels-1-manette-generique) |
 | Zelda collection nintendo GameCube | 45.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11175789392-zelda-collection-nintendo-gamecube) |
-| Halo 2 Pal Ita | 15.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11177005567-halo-2-pal-ita) |
-| Super Mario 64 Nintendo 64 PAL original | 14.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11176800171-super-mario-64-nintendo-64-pal-original) |
-| Sega Saturn dezonné complète en boîte | 289.00 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11184902214-sega-saturn-dezonne-complete-en-boite) |
-| Lote Juegos nintendo 64 | 100.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11176853961-lote-juegos-nintendo-64) |
-| Zelda Ocarina Of Time Remake Version Jaquette à finition métallisée texturée Nintendo Switch 2 | 60.00 EUR | Novo com etiquetas | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11175960689-zelda-ocarina-of-time-remake-version-jaquette-a-finition-metallisee-texturee-nintendo-switch-2) |
+| The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | Muito bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11177008653-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Adaptateur Nintendo GameBoy | 20.00 EUR | Satisfatório | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11179250659-adaptateur-nintendo-gameboy) |
+| Super Mario 64 Nintendo 64 PAL original | 14.00 EUR | Bom | Zelda NES, Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11176800171-super-mario-64-nintendo-64-pal-original) |
+| Sega Saturn dezonné complète en boîte | 289.00 EUR | Muito bom | Zelda NES, Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11184902214-sega-saturn-dezonne-complete-en-boite) |
+| Lote Juegos nintendo 64 | 100.00 EUR | Bom | Zelda NES, Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11176853961-lote-juegos-nintendo-64) |
+| Pokémon Stadium Nintendo 64 PAL español original | 22.00 EUR | Bom | Zelda NES, Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11176747251-pokemon-stadium-nintendo-64-pal-espanol-original) |
+| Turok Rage Wars Nintendo 64 PAL original | 12.00 EUR | Bom | Zelda NES, Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11176730861-turok-rage-wars-nintendo-64-pal-original) |
 | Cartucho R4 con + de 500 juegos! | 24.00 EUR | Novo sem etiquetas | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11176292176-cartucho-r4-con-de-500-juegos) |
-| Pokémon Stadium Nintendo 64 PAL español original | 22.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11176747251-pokemon-stadium-nintendo-64-pal-espanol-original) |
-| Pokémon Stadium Nintendo 64 PAL francés original | 20.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11176777424-pokemon-stadium-nintendo-64-pal-frances-original) |
-| Turok Rage Wars Nintendo 64 PAL original | 12.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11176730861-turok-rage-wars-nintendo-64-pal-original) |
-| LEGO Racers Nintendo 64 PAL original | 12.00 EUR | Bom | Zelda NES | [Open on Vinted](https://www.vinted.pt/items/11176695206-lego-racers-nintendo-64-pal-original) |
-| : Console Nintendo Wii noire + 2 manettes + accessoires + jeux Wii/GameCube | 130.00 EUR | Bom | Zelda GameCube, GameCube | [Open on Vinted](https://www.vinted.pt/items/11196798725-console-nintendo-wii-noire-2-manettes-accessoires-jeux-wiigamecube) |
-| Mario Kart Double Dash Pal Ita Multilingua | 50.00 EUR | Muito bom | Zelda GameCube, GameCube | [Open on Vinted](https://www.vinted.pt/items/11195965928-mario-kart-double-dash-pal-ita-multilingua) |
-| Boite nintendo gamecube Mario kart zelda | 90.00 EUR | Bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11195148611-boite-nintendo-gamecube-mario-kart-zelda) |
-| Jeu Nintendo switch cooking mama cookstar | 45.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11191217669-jeu-nintendo-switch-cooking-mama-cookstar) |
-| Zelda The Windwaker Nintendo Gamecube | 80.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11191019289-zelda-the-windwaker-nintendo-gamecube) |
-| The Legend of Zelda : The Wind Waker - GameCube - PAL (Français inclus) - Disque seul (Loose) | 39.00 EUR | Bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11190551744-the-legend-of-zelda-the-wind-waker-gamecube-pal-francais-inclus-disque-seul-loose) |
-| The Legend of Zelda Collector’s Edition - Nintendo Gamecube | 69.00 EUR | Bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11190393356-the-legend-of-zelda-collectors-edition-nintendo-gamecube) |
-| The Legend of Zelda : Four Swords Adventures - Nintendo Gamecube | 105.00 EUR | Bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189959036-the-legend-of-zelda-four-swords-adventures-nintendo-gamecube) |
-| Zelda Four sword Adventures Gamecube | 230.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11189248369-zelda-four-sword-adventures-gamecube) |
-| GameCube The Legend of Zelda: The Wind Waker | 34.99 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188405986-gamecube-the-legend-of-zelda-the-wind-waker) |
-| Dragon Ball Z Supersonic Warriors 2 Nintendo Ds | 7.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188225740-dragon-ball-z-supersonic-warriors-2-nintendo-ds) |
-| 🇪🇸 Inazuma Eleven - Nintendo Ds | 9.90 EUR | Bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188185567-inazuma-eleven-nintendo-ds) |
-| The Legend of Zelda The windwaker usa Gamecube | 57.90 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11187432202-the-legend-of-zelda-the-windwaker-usa-gamecube) |
-| Zelda gamecube | 75.00 EUR | Bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11186206338-zelda-gamecube) |
-| zelda wind waker | 50.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11185504057-zelda-wind-waker) |
-| Mario & sonic aux jeux olympiques jeu Wii français ! Olympischen spielen | 8.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11185368267-mario-sonic-aux-jeux-olympiques-jeu-wii-francais-olympischen-spielen) |
-| New super Mario bros jeu Wii | 12.50 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11185341924-new-super-mario-bros-jeu-wii) |
-| Mario & sonic aux jeux olympiques d’hiver jeu français ! Wii giochi olimpici invernali | 8.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11185354415-mario-sonic-aux-jeux-olympiques-dhiver-jeu-francais-wii-giochi-olimpici-invernali) |
-| The Legend of Zelda Twilight Princess Nintendo GameCube | 99.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11182358954-the-legend-of-zelda-twilight-princess-nintendo-gamecube) |
-| Mario sports mix jeu Wii sports Mario | 18.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11185332247-mario-sports-mix-jeu-wii-sports-mario) |
-| Mario & sonic aux jeux olympiques d’hiver jeu Wii | 9.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11185324823-mario-sonic-aux-jeux-olympiques-dhiver-jeu-wii) |
-| Mario Kart: double dash+ cd bonus zelda collector's edition–nintendo gamecube | 124.99 EUR | Bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11185002230-mario-kart-double-dash-cd-bonus-zelda-collectors-edition-nintendo-gamecube) |
-| Mario kart jeu Wii | 12.00 EUR | Bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11185316236-mario-kart-jeu-wii) |
-| The Legend of Zelda: Twilight Princess GameCube pal uk PSA 9.6 A++ Factory Sealed | 600.00 EUR | Novo com etiquetas | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11182666317-the-legend-of-zelda-twilight-princess-gamecube-pal-uk-psa-96-a-factory-sealed) |
-| Harvest Moon + Zelda Twilight Princess Nintendo GameCube | 110.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11183487062-harvest-moon-zelda-twilight-princess-nintendo-gamecube) |
-| (Precintado) Atelier Ryza Trilogy Deluxe Pack PlayStation 5 | 125.00 EUR | Novo com etiquetas | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11183106433-precintado-atelier-ryza-trilogy-deluxe-pack-playstation-5) |
-| Jeux ps2 PlayStation 2 (unité ou lot) | 75.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11184126082-jeux-ps2-playstation-2-unite-ou-lot) |
-| (Precintado) Atelier Ryza Trilogy Deluxe Nintendo Switch | 125.00 EUR | Novo com etiquetas | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11190493009-precintado-atelier-ryza-trilogy-deluxe-nintendo-switch) |
-| Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 | 145.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11190979786-nintendo-gamecube-platinum-pucee-pack-custom-zelda-the-wind-waker-swiss-sd2sp2) |
-| 🇫🇷 the legend of Zelda the wind waker Nintendo GameCube complet version française | 100.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11181886376-the-legend-of-zelda-the-wind-waker-nintendo-gamecube-complet-version-francaise) |
-| Calendrier the Legend of Zelda 2025 | 25.00 EUR | Novo com etiquetas | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188688212-calendrier-the-legend-of-zelda-2025) |
-| Lot de figurine The Legend Of Zelda Windwaker RARE | 39.99 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11191769494-lot-de-figurine-the-legend-of-zelda-windwaker-rare) |
-| Autocollant pour fenêtre Mario kart 8 Deluxe Peach | 5.00 EUR | Novo com etiquetas | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11191709321-autocollant-pour-fenetre-mario-kart-8-deluxe-peach) |
-| The Légend Of Zelda: Tears Of The Kingdom Edition Collector | 100.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188841214-the-legend-of-zelda-tears-of-the-kingdom-edition-collector) |
-| Llavero Zelda Ocarina of Time | 8.00 EUR | Novo com etiquetas | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11183715270-llavero-zelda-ocarina-of-time) |
-| Zelda FR Gamecube Nintendo sans disque | 60.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11177032241-zelda-fr-gamecube-nintendo-sans-disque) |
-| Nintendo Switch V2 + scatola + 2 pad Zelda + custodia | 165.00 EUR | Bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188275756-nintendo-switch-v2-scatola-2-pad-zelda-custodia) |
-| Amiibo Max Animal Crossing | 15.00 EUR | Novo com etiquetas | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188263791-amiibo-max-animal-crossing) |
-| Figurine Tom Nook Animal Crossing | 15.00 EUR | Novo com etiquetas | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11188071696-figurine-tom-nook-animal-crossing) |
-| The legend of Zelda: Wind Waker édition collector GameCube | 110.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11179622241-the-legend-of-zelda-wind-waker-edition-collector-gamecube) |
-| White Nintendo 3ds xl | 149.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11179237999-white-nintendo-3ds-xl) |
-| Final Fantasy crystal chronicles Echoes Of time DS | 29.99 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11179473955-final-fantasy-crystal-chronicles-echoes-of-time-ds) |
-| Final Fantasy The 4 Heroes Of Light DS | 59.99 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11179492303-final-fantasy-the-4-heroes-of-light-ds) |
-| Final Fantasy III DS | 14.50 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11179388591-final-fantasy-iii-ds) |
-| Final Fantasy IV DS | 26.99 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11179454436-final-fantasy-iv-ds) |
-| Mario Kart Double Dash Zelda + Collector's Edition - Gamecube | 70.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11165564697-mario-kart-double-dash-zelda-collectors-edition-gamecube) |
-| Mario party 7 et zelda | 119.00 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11177893399-mario-party-7-et-zelda) |
-| Final Fantasy XII DS | 19.99 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11179438161-final-fantasy-xii-ds) |
-| Lot de 2 Boîtier Nintendo DS | 4.50 EUR | Muito bom | Zelda GameCube | [Open on Vinted](https://www.vinted.pt/items/11179333296-lot-de-2-boitier-nintendo-ds) |
-| Console Nintendo Wii de couleur blanche | 50.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11197067936-console-nintendo-wii-de-couleur-blanche) |
-| Console Nintendo Wii blanche + socle et accessoires | 50.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11197000022-console-nintendo-wii-blanche-socle-et-accessoires) |
-| Bioshock steelbook. | 10.00 EUR | Muito bom | GameCube, PS1 | [Open on Vinted](https://www.vinted.pt/items/11196999094-bioshock-steelbook) |
-| Lot console | 50.00 EUR | Satisfatório | GameCube | [Open on Vinted](https://www.vinted.pt/items/11197000236-lot-console) |
-| Nintendo Gamecube | 125.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196907404-nintendo-gamecube) |
-| Pac-Man World 2 - Nintendo Gamecube | 25.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196983954-pac-man-world-2-nintendo-gamecube) |
-| Nintendo Gamecube | 240.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196890864-nintendo-gamecube) |
-| Mario Party 7 | 65.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196956317-mario-party-7) |
-| Resident evil game cube | 35.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196957227-resident-evil-game-cube) |
-| Mario Party 5 | 25.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196947360-mario-party-5) |
-| Mario Party 4 | 20.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196939097-mario-party-4) |
-| Spyro - Nintendo Gamecube | 15.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196934649-spyro-nintendo-gamecube) |
-| Rayman Gamecube | 8.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196924268-rayman-gamecube) |
-| Open Season - Nintendo Gamecube | 12.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196850340-open-season-nintendo-gamecube) |
-| Console Nintendo Wii Bianca Completa + 2 Telecomandi e 2 Nunchuk Originali | 45.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196715987-console-nintendo-wii-bianca-completa-2-telecomandi-e-2-nunchuk-originali) |
-| Nintendo Gamecube Console Japan | 69.95 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196788373-nintendo-gamecube-console-japan) |
-| Cocoto Platform Jumper - Nintendo Gamecube | 35.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196759167-cocoto-platform-jumper-nintendo-gamecube) |
-| Nintendo game cube pour pièces HS ou réparation | 45.00 EUR | Satisfatório | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196648671-nintendo-game-cube-pour-pieces-hs-ou-reparation) |
-| Nintendo game cube pour réparation | 45.00 EUR | Satisfatório | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196619177-nintendo-game-cube-pour-reparation) |
-| Jeu game cube Beyond Good & Evil | 15.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196720548-jeu-game-cube-beyond-good-evil) |
-| Console Nintendo GameCube Silver + Manette officielle + Super Mario Sunshine (à réviser) | 80.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196615532-console-nintendo-gamecube-silver-manette-officielle-super-mario-sunshine-a-reviser) |
-| Geist - Nintendo Gamecube | 45.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196710234-geist-nintendo-gamecube) |
-| Gamecube | 50.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196606141-gamecube) |
-| The Powerpuff Girls: Relish Rampage - Nintendo Gamecube | 185.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196667244-the-powerpuff-girls-relish-rampage-nintendo-gamecube) |
-| Lot de jeux vidéos Nintendo ds GameCube | 20.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196667910-lot-de-jeux-videos-nintendo-ds-gamecube) |
-| Nintendo Wii Blanche RVL-001 Compatible GameCube + Wiimote/Nunchuk + 3 Jeux | 40.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196458252-nintendo-wii-blanche-rvl-001-compatible-gamecube-wiimotenunchuk-3-jeux) |
-| Wii completa boxata più giochi completi | 169.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196548824-wii-completa-boxata-piu-giochi-completi) |
-| Jeu Nintendo GameCube Harry Potter | 15.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196615689-jeu-nintendo-gamecube-harry-potter) |
-| Mario kart double dash JP | 18.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196612825-mario-kart-double-dash-jp) |
-| Game Boy Player - Nintendo Gamecube | 90.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196580447-game-boy-player-nintendo-gamecube) |
-| Super Monkey Ball Nintendo GameCube | 13.99 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196500065-super-monkey-ball-nintendo-gamecube) |
-| International Superstar Soccer 3 Nintendo Gamecube | 9.99 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196486894-international-superstar-soccer-3-nintendo-gamecube) |
-| NBA Courtside 2002 Nintendo Gamecube | 5.99 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196475780-nba-courtside-2002-nintendo-gamecube) |
-| GameCube avec manette et fil | 75.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196174249-gamecube-avec-manette-et-fil) |
-| Jeu Nintendo GameCube : Mario Party 4 PAL FR Le Choix des Joueurs | 29.90 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196459733-jeu-nintendo-gamecube-mario-party-4-pal-fr-le-choix-des-joueurs) |
-| Mario Kart - NGC (TBE + carte VIP non grattée) | 40.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196378800-mario-kart-ngc-tbe-carte-vip-non-grattee) |
-| Top Angler Gamecube | 50.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196327762-top-angler-gamecube) |
-| Freeloader game cube | 38.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196271062-freeloader-game-cube) |
-| Expositor cartuchos sega megadrive | 6.50 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196212068-expositor-cartuchos-sega-megadrive) |
-| Harry Potter and the Prisoner of Azkaban – GameCube | 8.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196159620-harry-potter-and-the-prisoner-of-azkaban-gamecube) |
-| SSX 3 – Nintendo GameCube – Compleet | 9.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196132498-ssx-3-nintendo-gamecube-compleet) |
-| Captain Tsubasa GameCube JAPON | 30.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196114903-captain-tsubasa-gamecube-japon) |
-| Jeu Nintendo gamecube bleach version japonaise | 7.99 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196098061-jeu-nintendo-gamecube-bleach-version-japonaise) |
-| Console Nintendo GameCube Noire DOL-001 (Console seule / Loose - TBE) | 55.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196016048-console-nintendo-gamecube-noire-dol-001-console-seule-loose-tbe) |
-| Catwoman – Nintendo GameCube – Compleet | 8.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11196087811-catwoman-nintendo-gamecube-compleet) |
-| Pokémon Recharged Pink GBA | 29.99 EUR | Muito bom | GameCube, GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196000198-pokemon-recharged-pink-gba) |
-| Lot de jeux Gamecube PAL FR | 30.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195996101-lot-de-jeux-gamecube-pal-fr) |
-| 3x FIFA Games – Nintendo GameCube – Compleet | 5.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195979778-3x-fifa-games-nintendo-gamecube-compleet) |
-| Consola Nintendo Wii blanca + cables + bolsa transporte oficial | 65.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195829831-consola-nintendo-wii-blanca-cables-bolsa-transporte-oficial) |
-| Rayman 3: Hoodlum Havoc - PC (Edizione Ubisoft Exclusive) | 25.00 EUR | Novo sem etiquetas | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195943302-rayman-3-hoodlum-havoc-pc-edizione-ubisoft-exclusive) |
-| Jeu Phantasy Star Online 1 et 2 GameCube PAL FR🇫🇷 | 25.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195936100-jeu-phantasy-star-online-1-et-2-gamecube-pal-fr) |
-| Jeu Résident Evil Gamecube PAL FR🇫🇷 | 20.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195910147-jeu-resident-evil-gamecube-pal-fr) |
-| Pokémon Light Platinum GBA | 29.99 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195915833-pokemon-light-platinum-gba) |
-| Lot de 32 boîtiers de jeux vidéo avec notices – PlayStation 2 / GameCube – Collection | 200.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195924043-lot-de-32-boitiers-de-jeux-video-avec-notices-playstation-2-gamecube-collection) |
-| Jeu Nintendo GameCube - Sonic Heroes (Complet Notice Pal FR - Non Testé) | 14.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195906270-jeu-nintendo-gamecube-sonic-heroes-complet-notice-pal-fr-non-teste) |
-| Mario Tennis Gamecube USA | 20.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195872889-mario-tennis-gamecube-usa) |
-| Prince Of Persia Gamecube USA | 15.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195849228-prince-of-persia-gamecube-usa) |
-| Wario Ware Inc Gamecube USA | 40.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195828922-wario-ware-inc-gamecube-usa) |
-| Tony Hawks underground Gamecube | 8.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195828947-tony-hawks-underground-gamecube) |
-| Megaman X Command Mission Gamecube USA | 70.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195749864-megaman-x-command-mission-gamecube-usa) |
-| Porte-badge Police Raccoon City S.T.A.R.S. Leon S. Kennedy - Resident Evil - Neuf | 80.00 EUR | Novo sem etiquetas | GameCube | [Open on Vinted](https://www.vinted.pt/items/11173684881-porte-badge-police-raccoon-city-stars-leon-s-kennedy-resident-evil-neuf) |
-| Sonic Adventures DX Gamecube USA | 20.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195795973-sonic-adventures-dx-gamecube-usa) |
-| Super Mario Sunshine Gamecube USA | 20.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195783067-super-mario-sunshine-gamecube-usa) |
-| Rare jeu game cube neuf emballé | 18.00 EUR | Novo com etiquetas | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195823967-rare-jeu-game-cube-neuf-emballe) |
-| Nintendo GameCube Custom Robo Jap NTSC-J Completo | 35.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195794745-nintendo-gamecube-custom-robo-jap-ntsc-j-completo) |
-| Geist Gamecube USA | 30.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195814670-geist-gamecube-usa) |
-| Console Nintendo GameCube Perle DOL-101 très bon état | 80.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195534870-console-nintendo-gamecube-perle-dol-101-tres-bon-etat) |
-| Sonic Gems Collection Gamecube USA | 50.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195771179-sonic-gems-collection-gamecube-usa) |
-| Le cronache di narnia nintendo gamecube | 9.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195776183-le-cronache-di-narnia-nintendo-gamecube) |
-| Télécommande de rechange Kaico HDMI Gamecube | 7.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195774499-telecommande-de-rechange-kaico-hdmi-gamecube) |
-| Pokémon XD GameCube | 150.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195693137-pokemon-xd-gamecube) |
-| Gamecube | 130.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195558059-gamecube) |
-| Nintendo game cube + 1 jeux | 74.50 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195598238-nintendo-game-cube-1-jeux) |
-| WII retrocompatible complete | 20.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195574909-wii-retrocompatible-complete) |
-| Nintendo GameCube F-Zero GX Jap NTSC-J Completo | 60.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195743955-nintendo-gamecube-f-zero-gx-jap-ntsc-j-completo) |
-| Manette GameCube big ben en très bon état | 10.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195238950-manette-gamecube-big-ben-en-tres-bon-etat) |
-| Dragon Ball Z : Ultimate Tenkachi. Ps3 | 10.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195518875-dragon-ball-z-ultimate-tenkachi-ps3) |
-| Pokémon colosseum Nintendo GameCube | 65.00 EUR | Bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195708474-pokemon-colosseum-nintendo-gamecube) |
-| Pokémon Ultra Violet GBA | 29.99 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195722189-pokemon-ultra-violet-gba) |
-| Manette Nintendo nes | 15.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195491715-manette-nintendo-nes) |
-| Control Resonant Steelbook. Neuf. | 70.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195454060-control-resonant-steelbook-neuf) |
-| Dragon Ball Z : BurstLimit. Ps3 | 10.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195494548-dragon-ball-z-burstlimit-ps3) |
-| Onimusha way of the sword. Neuf. | 120.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195444907-onimusha-way-of-the-sword-neuf) |
-| Jeu Désert Storm Gamecube | 3.00 EUR | Satisfatório | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195555238-jeu-desert-storm-gamecube) |
-| Wii complète | 42.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195054707-wii-complete) |
-| Need for speed carbon gamecube | 15.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195547283-need-for-speed-carbon-gamecube) |
-| 🇪🇸 wario ware gamecube | 60.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195437184-wario-ware-gamecube) |
-| Harry Potter et la coupe de feu Game Cube | 15.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195480388-harry-potter-et-la-coupe-de-feu-game-cube) |
-| Jeu Nintendo GameCube Mario Party 4 très bon état | 21.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11195372961-jeu-nintendo-gamecube-mario-party-4-tres-bon-etat) |
-| Catalogue gamecube automne hiver 2003 format dvd | 18.00 EUR | Muito bom | GameCube | [Open on Vinted](https://www.vinted.pt/items/11188775460-catalogue-gamecube-automne-hiver-2003-format-dvd) |
-| Ps vita Con magia 64gb sd2vita llena de juegos. | 180.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197050684-ps-vita-con-magia-64gb-sd2vita-llena-de-juegos) |
-| Console PlayStation 1 (PS1) testée + DualShock Verte + 1 carte mémoire | 79.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197035151-console-playstation-1-ps1-testee-dualshock-verte-1-carte-memoire) |
-| Chrono Trigger PS1 JP | 90.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197054842-chrono-trigger-ps1-jp) |
-| FIFA99 | 8.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197065205-fifa99) |
-| Ps1 neuf avec un jeux | 53.00 EUR | Novo sem etiquetas | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196968477-ps1-neuf-avec-un-jeux) |
-| Fifa 1999 | 3.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197043488-fifa-1999) |
-| Pley statiom 1 con su mando original en perfecto estado en perfecto estado | 40.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196965862-pley-statiom-1-con-su-mando-original-en-perfecto-estado-en-perfecto-estado) |
-| FIFA Road to word cup | 8.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197037121-fifa-road-to-word-cup) |
-| Rayman jeu ps1(jai d'autres annonces de jeux pour des lots) jeux si vous voulez faire des lots) | 15.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197018894-rayman-jeu-ps1jai-dautres-annonces-de-jeux-pour-des-lots-jeux-si-vous-voulez-faire-des-lots) |
-| Pesaro, uno con cavo di alimentazione, come vedi in foto | 25.00 EUR | Satisfatório | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196936391-pesaro-uno-con-cavo-di-alimentazione-come-vedi-in-foto) |
-| Pursuit Force : extrême Justice PSP | 4.20 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196979351-pursuit-force-extreme-justice-psp) |
-| Peter Pan Aventuras Na Terra Do Nunca Playstation 1 (Portugal) | 20.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197006590-peter-pan-aventuras-na-terra-do-nunca-playstation-1-portugal) |
-| The mummy Playstation 1 | 120.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11197005727-the-mummy-playstation-1) |
-| Spec Ops: Airborne Commando – PlayStation 1 🇮🇹 | 6.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196999657-spec-ops-airborne-commando-playstation-1) |
-| Looney Tunes Racing Playstation 1 | 20.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196999848-looney-tunes-racing-playstation-1) |
-| PS1 PlayStation 1 SCPH-7004 + manette DualShock + câbles | 50.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196906504-ps1-playstation-1-scph-7004-manette-dualshock-cables) |
-| ISS2 pro evolution | 10.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196999307-iss2-pro-evolution) |
-| Mickey jeu ps1(jai d'autres annonces de jeux pour des lots) jeux si vous voulez faire des lots) | 15.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196986296-mickey-jeu-ps1jai-dautres-annonces-de-jeux-pour-des-lots-jeux-si-vous-voulez-faire-des-lots) |
-| Bob The Builder Can We Fix It? Playstation 1 | 20.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196993979-bob-the-builder-can-we-fix-it-playstation-1) |
-| Astérix Mega Confusão Playstation 1 (Portugal) | 20.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196986932-asterix-mega-confusao-playstation-1-portugal) |
-| Lot de 5 jeux vidéos Wii, Wii U et Playstation 1 | 12.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196990676-lot-de-5-jeux-videos-wii-wii-u-et-playstation-1) |
-| Monstros e Companhia Ilha Assustadora Playstation 1 (Portugal) | 20.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196980084-monstros-e-companhia-ilha-assustadora-playstation-1-portugal) |
-| Caja PlayStation 5 Slim Digital (1TB) | 10.00 EUR | Satisfatório | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196975682-caja-playstation-5-slim-digital-1tb) |
-| FIFA 2000 | 3.00 EUR | Satisfatório | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196969617-fifa-2000) |
-| Crash bandicoot 2 | 17.90 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196954289-crash-bandicoot-2) |
-| Acclaim Batman & Robin PS1 PAL 1998 PEGI 12 Action Aventure Série Batman notice | 6.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196937737-acclaim-batman-robin-ps1-pal-1998-pegi-12-action-aventure-serie-batman-notice) |
-| Heart of Darkness - Sony Playstation 1 (PS1) | 25.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196941358-heart-of-darkness-sony-playstation-1-ps1) |
-| Gran Turismo 2 - PlayStation 1 PS1 (Complet 2 CDs - PAL FR) | 10.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196932172-gran-turismo-2-playstation-1-ps1-complet-2-cds-pal-fr) |
-| VIP – PlayStation 1 🇮🇹 | 20.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196933028-vip-playstation-1) |
-| Premier Manager 98 | 5.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196941645-premier-manager-98) |
-| Tom Raider ps1 | 7.00 EUR | Satisfatório | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196924542-tom-raider-ps1) |
-| Juegos Tomb Raider 1 y 3 Ps1 Platinum | 35.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196924509-juegos-tomb-raider-1-y-3-ps1-platinum) |
-| Jeu Playstation 2 Le Monde des Bleus 2002 en boite, complet | 1.33 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196935759-jeu-playstation-2-le-monde-des-bleus-2002-en-boite-complet) |
-| Videogioco PS1 - Music | 5.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196909296-videogioco-ps1-music) |
-| Rayman 2 the great escape ps1 | 11.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196926531-rayman-2-the-great-escape-ps1) |
-| 🎮 Metal Gear Solid – Missions Spéciales PS1 – PAL 100 % FR – Complet – État exceptionnel | 69.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196921092-metal-gear-solid-missions-speciales-ps1-pal-100-fr-complet-etat-exceptionnel) |
-| Chocobo playstation collection JP | 25.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196919604-chocobo-playstation-collection-jp) |
-| Metal Gear Solid - Sony Playstation 1 (PS1) | 30.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196902591-metal-gear-solid-sony-playstation-1-ps1) |
-| Tomb Raider la révélation finale | 3.00 EUR | Satisfatório | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196899497-tomb-raider-la-revelation-finale) |
-| Word Cup 98 - coppa del mondo | 6.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196906824-word-cup-98-coppa-del-mondo) |
-| Formula 1 98 – PlayStation 1 🇮🇹 | 10.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196872668-formula-1-98-playstation-1) |
-| Pandemoniun 2 - Sony Playstation 1 (PS1) | 25.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196870721-pandemoniun-2-sony-playstation-1-ps1) |
-| Playstation 1: console | 28.75 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196874153-playstation-1-console) |
-| Namco GunCon NPC-103 1996 | 27.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196817621-namco-guncon-npc-103-1996) |
-| Lotto videogioco PlayStation 1 2 ita retrogaming vintage videogame rare ps1 psone ps2 | 35.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196871185-lotto-videogioco-playstation-1-2-ita-retrogaming-vintage-videogame-rare-ps1-psone-ps2) |
-| Real sound Kaze no regret | 12.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196691081-real-sound-kaze-no-regret) |
-| Prostroke golf PSP | 3.20 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196772004-prostroke-golf-psp) |
-| 🎮 Metal Gear Solid PS1 – Version PAL 100 % FR – Complet – État collection | 89.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196785491-metal-gear-solid-ps1-version-pal-100-fr-complet-etat-collection) |
-| Crash team racing | 20.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196804070-crash-team-racing) |
-| Medal of Honor playstation | 24.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196798522-medal-of-honor-playstation) |
-| Console | 2.00 EUR | Satisfatório | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196644481-console) |
-| Lot jeux ps1 | 15.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196767877-lot-jeux-ps1) |
-| Colín McRae rally ps1 | 25.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196775186-colin-mcrae-rally-ps1) |
-| Jeu vidéo Star Wars: Episode I – La Menace Fantôme – PlayStation (PS1) | 16.90 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196546153-jeu-video-star-wars-episode-i-la-menace-fantome-playstation-ps1) |
-| Ps1 final fantasy 7 | 20.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196720895-ps1-final-fantasy-7) |
-| Formula 1 97 – PlayStation 1 🇮🇹 | 10.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196769496-formula-1-97-playstation-1) |
-| Jeu vidéo Star Wars: Demolition – PlayStation (PS1) | 10.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196487315-jeu-video-star-wars-demolition-playstation-ps1) |
-| Console Nintendo DS Fat (NTR-001) Rosa Originale + Caricabatterie e Pennino – Funzionante | 30.00 EUR | Satisfatório | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196769198-console-nintendo-ds-fat-ntr-001-rosa-originale-caricabatterie-e-pennino-funzionante) |
-| Jeu vidéo Star Wars: Episode I – Jedi Power Battles – PlayStation (PS1) | 16.90 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196427837-jeu-video-star-wars-episode-i-jedi-power-battles-playstation-ps1) |
-| Jeu vidéo Street Fighter Collection – PlayStation (PS1) | 16.90 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196609183-jeu-video-street-fighter-collection-playstation-ps1) |
-| SBK08 Superbike World championship PSP | 4.20 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196709305-sbk08-superbike-world-championship-psp) |
-| Syphon filtra | 25.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196733942-syphon-filtra) |
-| Ps1 ubik | 25.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196677747-ps1-ubik) |
-| Sony PlayStation 2 Slim (SCPH-70004) PAL + Alimentatore, Memory Card 8MB e Controller | 34.99 EUR | Muito bom | PS1, Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196626134-sony-playstation-2-slim-scph-70004-pal-alimentatore-memory-card-8mb-e-controller) |
-| Gran turismo 2 | 29.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196713853-gran-turismo-2) |
-| Support jeux Ps1 | 16.00 EUR | Novo sem etiquetas | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196203616-support-jeux-ps1) |
-| Sony PSone (SCPH-102) PAL + Alimentatore Originale Sony | 34.99 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196603947-sony-psone-scph-102-pal-alimentatore-originale-sony) |
-| Time Crisis Project Titan Ps1 | 4.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196636312-time-crisis-project-titan-ps1) |
-| Dragon Quest VII | 15.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196697167-dragon-quest-vii) |
-| Sony PlayStation 1 PS1 vintage + manette originale + carte mémoire | 45.00 EUR | Satisfatório | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196559831-sony-playstation-1-ps1-vintage-manette-originale-carte-memoire) |
-| Carte resident evil | 5.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196691992-carte-resident-evil) |
-| Micro Machines v3 - Sony Playstation 1 (PS1) | 15.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196679001-micro-machines-v3-sony-playstation-1-ps1) |
-| Astérix & obelix XXL2 - Mission ouifix PSP | 6.70 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196648896-asterix-obelix-xxl2-mission-ouifix-psp) |
-| Final fantasy VII playstation JP | 21.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196663734-final-fantasy-vii-playstation-jp) |
-| Ridge Racer type 4 (sans notice) - Sony Playstation 1 (PS1) | 12.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196650961-ridge-racer-type-4-sans-notice-sony-playstation-1-ps1) |
-| Console Sony PlayStation 1 (PS1) + Cavi e Memory Card | 39.99 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196545368-console-sony-playstation-1-ps1-cavi-e-memory-card) |
-| Crash bandicoot warped PlayStation ps1 | 15.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196651427-crash-bandicoot-warped-playstation-ps1) |
-| Consola retro Detroid Pocket 5 | 220.00 EUR | Novo com etiquetas | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196537420-consola-retro-detroid-pocket-5) |
-| Jeu Game Boy The Jungle Book | 7.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196627565-jeu-game-boy-the-jungle-book) |
-| Jeu ps1 | 35.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196618394-jeu-ps1) |
-| 🇮🇹 Guida strategica metal Gear solido ps1 sigillata 🇮🇹 | 42.00 EUR | Novo com etiquetas | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196616722-guida-strategica-metal-gear-solido-ps1-sigillata) |
-| Ps1 driver 2 | 12.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196579112-ps1-driver-2) |
-| Medal of Honor platinum ps1 | 10.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196616374-medal-of-honor-platinum-ps1) |
-| Shérif, fais-moi peur (The Dukes of Hazzard : Racing for Home) PS1 – Complet avec notice – PAL | 20.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196618059-sherif-fais-moi-peur-the-dukes-of-hazzard-racing-for-home-ps1-complet-avec-notice-pal) |
-| Tekken 3 ps1 | 5.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196581222-tekken-3-ps1) |
-| Jeux CD The Nomad Soul | 10.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196624382-jeux-cd-the-nomad-soul) |
-| Game Enhancer + (Action Replay) - PARA PS1 | 11.00 EUR | Novo sem etiquetas | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196598111-game-enhancer-action-replay-para-ps1) |
-| Army of Two Le 40eme jour PSP | 4.20 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196586511-army-of-two-le-40eme-jour-psp) |
-| Catalogo konami software collection 0.4 ps1 | 20.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196609068-catalogo-konami-software-collection-04-ps1) |
-| Console Sony PlayStation PSone (SCPH-102) PAL + Alimentatore Originale 7.5V | 34.99 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196518272-console-sony-playstation-psone-scph-102-pal-alimentatore-originale-75v) |
-| Demo PlayStation 1 | 3.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196611676-demo-playstation-1) |
-| Rage Racer (sans notice) - Sony Playstation 1 (PS1) | 12.00 EUR | Bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196593271-rage-racer-sans-notice-sony-playstation-1-ps1) |
-| Demo PlayStation 1 très bonne état | 5.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196501350-demo-playstation-1-tres-bonne-etat) |
-| Crash Bandicoot Warped ps1 | 5.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196561739-crash-bandicoot-warped-ps1) |
-| Demo PlayStation 1 | 3.00 EUR | Muito bom | PS1 | [Open on Vinted](https://www.vinted.pt/items/11196600979-demo-playstation-1) |
-| Nintendo Game Boy Advance SP Silver (AGS-001) + Caricabatterie | 84.90 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11195183243-nintendo-game-boy-advance-sp-silver-ags-001-caricabatterie) |
-| Nintendo Game Boy Advance SP Blue (AGS-001) + Batteria Nuova + Caricabatterie | 89.90 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11195176718-nintendo-game-boy-advance-sp-blue-ags-001-batteria-nuova-caricabatterie) |
-| Nintendo Game Boy Advance SP AGS-001 Silver + Pokémon Versione Zaffiro ITA + Caricatore Funzionante | 125.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196799596-nintendo-game-boy-advance-sp-ags-001-silver-pokemon-versione-zaffiro-ita-caricatore-funzionante) |
-| Game Boy | 90.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196763331-game-boy) |
-| Nintendo Game Boy Advance (GBA) spellen bundel + opbergdoos (SpongeBob, Disney | 18.50 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196754073-nintendo-game-boy-advance-gba-spellen-bundel-opbergdoos-spongebob-disney) |
-| Game Boy Advance SP Kingdom Hearts + Crash & Spyro Superpack Vol. 2 | 219.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196496462-game-boy-advance-sp-kingdom-hearts-crash-spyro-superpack-vol-2) |
-| Nintendo Game Boy Advance SP bleue + chargeur + 4 jeux | 115.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196504109-nintendo-game-boy-advance-sp-bleue-chargeur-4-jeux) |
-| Nintendo Game Boy Advance SP + IPS e Custom Shell | 129.00 EUR | Novo sem etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11187764549-nintendo-game-boy-advance-sp-ips-e-custom-shell) |
-| Cartouche GBC Multi-jeux 22-en-1 édition Pokémon – Mortal Kombat 4 | 29.99 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196349126-cartouche-gbc-multi-jeux-22-en-1-edition-pokemon-mortal-kombat-4) |
-| Chargeur compatible DS Lite / Game Boy Advance SP – Prise EU | 6.99 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196331419-chargeur-compatible-ds-lite-game-boy-advance-sp-prise-eu) |
-| Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) | 200.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196175141-lot-nintendo-game-boy-advance-sp-edition-tribal-4-jeux-pokemon-rouge-feu-zelda) |
-| Gioco Game Boy Color - Walt Disney's The Jungle Book: Mowgli's Wild Adventure (Originale) | 8.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196283934-gioco-game-boy-color-walt-disneys-the-jungle-book-mowglis-wild-adventure-originale) |
-| Pokémon Firered Version - Nintendo GameBoy Advance Cartridge | 89.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196186441-pokemon-firered-version-nintendo-gameboy-advance-cartridge) |
-| Les Sims 2 - Game Boy Advance - Cartouche Seule Ea | 3.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196110366-les-sims-2-game-boy-advance-cartouche-seule-ea) |
-| Giochi Gameboy Advance GBA Nintendo | 7.99 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11194925760-giochi-gameboy-advance-gba-nintendo) |
-| Super 108 in 1 – Game Boy Color 108 in 1 | 29.99 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11196052104-super-108-in-1-game-boy-color-108-in-1) |
-| GameBoy advance sp modifiée | 280.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11195800259-gameboy-advance-sp-modifiee) |
-| Pitfall LExpédition Fatale - Game Boy Advance - Cartouche Seule | 5.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11195788258-pitfall-lexpedition-fatale-game-boy-advance-cartouche-seule) |
-| Total Carnage – Nintendo Game Boy / GameboyColor = Original | 16.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11195708829-total-carnage-nintendo-game-boy-gameboycolor-original) |
-| Gameboy advance SP edition TRIBAL | 110.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11195489691-gameboy-advance-sp-edition-tribal) |
-| Super Mario Advance 4 : Super Mario Bros. 3 – Game Boy Advance – cartouche | 15.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11195275159-super-mario-advance-4-super-mario-bros-3-game-boy-advance-cartouche) |
-| Pokémon Émeraude GBA – Game Boy Advance – original FR – testé, sauvegarde OK - pile pour heure HS | 85.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11195246790-pokemon-emeraude-gba-game-boy-advance-original-fr-teste-sauvegarde-ok-pile-pour-heure-hs) |
-| Game Boy Advance SP Nintendo Console | 170.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11195040833-game-boy-advance-sp-nintendo-console) |
-| Game Boy Advance SP Ice Blue AGS-001 with original charger | 90.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11194835703-game-boy-advance-sp-ice-blue-ags-001-with-original-charger) |
-| Lot bundle partij shells behuizing leeg parts | 12.50 EUR | Satisfatório | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11194854079-lot-bundle-partij-shells-behuizing-leeg-parts) |
-| Giochi Gameboy Advance originali | 4.99 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11194868017-giochi-gameboy-advance-originali) |
-| GameBoy Advance SP AGS-101 Surf Blue | 164.99 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11178766741-gameboy-advance-sp-ags-101-surf-blue) |
-| Lotto 2 giochi originali Game Boy Advance: Spider-Man 2 + Popeye Rush for Spinach (PAL) | 12.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11194832792-lotto-2-giochi-originali-game-boy-advance-spider-man-2-popeye-rush-for-spinach-pal) |
-| 🎮 Le Roi Lion Disney – Game Boy – PAL EUR – étiquette tachée – L0612-087 | 7.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11171621901-le-roi-lion-disney-game-boy-pal-eur-etiquette-tachee-l0612-087) |
-| Nintendo Game Boy Advance sp | 220.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11174770254-nintendo-game-boy-advance-sp) |
-| 🎮 Le Cauchemar des Schtroumpfs – Game Boy – PAL FAH – très bon état – L0612-090 | 14.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11171625484-le-cauchemar-des-schtroumpfs-game-boy-pal-fah-tres-bon-etat-l0612-090) |
-| Gameboy Advance Sp Kyogre | 100.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11190454713-gameboy-advance-sp-kyogre) |
-| Nintendo Game Boy Advance SP Tribal Edition + Pokémon Zaffiro ITA + 4 Giochi | 160.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11192426194-nintendo-game-boy-advance-sp-tribal-edition-pokemon-zaffiro-ita-4-giochi) |
-| Nintendo Game Boy Advance SP Silver AGS-001 con caricabatterie originale | 85.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11188672973-nintendo-game-boy-advance-sp-silver-ags-001-con-caricabatterie-originale) |
-| Nintendo Wii Mini Roja | 19.90 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11191297122-nintendo-wii-mini-roja) |
-| console ips nintendo game boy advance sp gba sp super famicon reshelled | 164.90 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11189634645-console-ips-nintendo-game-boy-advance-sp-gba-sp-super-famicon-reshelled) |
-| Nintendo Game Boy Advance SP GBA Rosso AGS-001 + 7 Giochi, Caricatore e Custodie | 120.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11189497575-nintendo-game-boy-advance-sp-gba-rosso-ags-001-7-giochi-caricatore-e-custodie) |
-| Nintendo Game Boy Advance SP Pink Limited Edition – Compleet met doos | 189.95 EUR | Novo com etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11188531251-nintendo-game-boy-advance-sp-pink-limited-edition-compleet-met-doos) |
-| GameBoy Advance SP | 90.00 EUR | Satisfatório | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11188900945-gameboy-advance-sp) |
-| gba sp blu | 80.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11188860346-gba-sp-blu) |
-| game boy advance sp edicion pokeball | 133.00 EUR | Novo sem etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11187361255-game-boy-advance-sp-edicion-pokeball) |
-| Nintendo Game Boy Advance SP Tribal Edition – Compleet met originele doos | 159.95 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11188345112-nintendo-game-boy-advance-sp-tribal-edition-compleet-met-originele-doos) |
-| Nintendo Game Boy Advance SP Tribal Edition – Compleet met originele doos | 189.95 EUR | Novo com etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11188135582-nintendo-game-boy-advance-sp-tribal-edition-compleet-met-originele-doos) |
-| Game boy Advance SP Pikatchu LCD | 190.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11188175933-game-boy-advance-sp-pikatchu-lcd) |
-| Nintendo Wii Completa | 34.90 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11188135561-nintendo-wii-completa) |
-| Game Boy SP Personalizada Gengar \| Pantalla IPS | 159.90 EUR | Novo sem etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11185960008-game-boy-sp-personalizada-gengar-pantalla-ips) |
-| Game boy Advance SP avec accessoires | 190.00 EUR | Novo sem etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11187148606-game-boy-advance-sp-avec-accessoires) |
-| Gba sp edition Pokedex | 130.00 EUR | Novo sem etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11187283213-gba-sp-edition-pokedex) |
-| Nintendo Game Boy Advance SP (Silver) Boxed | 150.00 EUR | Novo com etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11186473283-nintendo-game-boy-advance-sp-silver-boxed) |
-| Nintendo Game Boy Advance SP Blue Console in Originele Doos | 140.00 EUR | Novo com etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11186436923-nintendo-game-boy-advance-sp-blue-console-in-originele-doos) |
-| Console Nintendo Gameboy Advance SP Ags-101 Surf Blue con Caricatore e Case | 149.90 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11169113340-console-nintendo-gameboy-advance-sp-ags-101-surf-blue-con-caricatore-e-case) |
-| Gamecube indigo DOL-001 EUR | 75.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11186714163-gamecube-indigo-dol-001-eur) |
-| 6x Gameboy Advance SP (Limited Editions) | 1300.00 EUR | Novo com etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11186753210-6x-gameboy-advance-sp-limited-editions) |
-| Nintendo Gameboy advance | 99.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11186506884-nintendo-gameboy-advance) |
-| Jeu Game Boy Advance Disney's The Lion King 1 1/2 (Le Roi Lion 3) | 7.99 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11194236071-jeu-game-boy-advance-disneys-the-lion-king-1-12-le-roi-lion-3) |
-| Game Boy advance sp custom nes mod | 180.00 EUR | Novo sem etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11184241674-game-boy-advance-sp-custom-nes-mod) |
-| Jeu Game Boy Advance Winx Club – Konami (Cartouche originale EUR) | 4.99 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11194228397-jeu-game-boy-advance-winx-club-konami-cartouche-originale-eur) |
-| Game Boy Advance SP | 90.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11184323742-game-boy-advance-sp) |
-| GBA sp ags-001 rosa chiaro | 80.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11183378787-gba-sp-ags-001-rosa-chiaro) |
-| Game Boy advance sp e gioco pokemon rubino | 130.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11183711030-game-boy-advance-sp-e-gioco-pokemon-rubino) |
-| Nintendo Game Boy Advance SP Groudon – Carcasa de reemplazo nueva | 109.90 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11182444437-nintendo-game-boy-advance-sp-groudon-carcasa-de-reemplazo-nueva) |
-| nintendo game boy advance sp rosso | 89.90 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11182948054-nintendo-game-boy-advance-sp-rosso) |
-| nintendo game boy advance sp nero | 89.90 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11182940673-nintendo-game-boy-advance-sp-nero) |
-| Gameboy advance SP 001 Nintendo Super Nes Snes, avec sa boite | 139.99 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11182998881-gameboy-advance-sp-001-nintendo-super-nes-snes-avec-sa-boite) |
-| nintendo game boy advance sp blu | 89.90 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11182936221-nintendo-game-boy-advance-sp-blu) |
-| Game boy advance sp tribal authentique | 139.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11181873869-game-boy-advance-sp-tribal-authentique) |
-| nintendo game boy advance sp rosa | 89.90 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11182931985-nintendo-game-boy-advance-sp-rosa) |
-| Game Boy Advance SP - Édition Super Nintendo Custom - Écran IPS V3 + Soft Touch | 199.00 EUR | Novo sem etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11180844354-game-boy-advance-sp-edition-super-nintendo-custom-ecran-ips-v3-soft-touch) |
-| nintendo game boy advance sp azzurro | 89.90 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11182927567-nintendo-game-boy-advance-sp-azzurro) |
-| nintendo game boy advance sp grigio | 89.90 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11182923866-nintendo-game-boy-advance-sp-grigio) |
-| nintendo game boy advance sp tribal con caricatore | 99.90 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11182913752-nintendo-game-boy-advance-sp-tribal-con-caricatore) |
-| Game Boy Advance SP Hard Case briefcase style | 10.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11190489175-game-boy-advance-sp-hard-case-briefcase-style) |
-| Nitendo Game boy advance Sp | 120.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11182635265-nitendo-game-boy-advance-sp) |
-| Gremlins: Unleashed - Game Boy Color (Originale PAL EUR) | 13.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11193282466-gremlins-unleashed-game-boy-color-originale-pal-eur) |
-| Robotech: The Macross Saga - Game Boy Advance (Originale EUR) | 7.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11193256632-robotech-the-macross-saga-game-boy-advance-originale-eur) |
-| Base ricarica Mad Catz PowerDock | 20.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11192791128-base-ricarica-mad-catz-powerdock) |
-| Game boy advance sp | 100.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11181771777-game-boy-advance-sp) |
-| Lote de 4 jogos originais Nintendo Game Boy – Aladdin, Mulan, Star Wars e Simpsons | 35.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11192232189-lote-de-4-jogos-originais-nintendo-game-boy-aladdin-mulan-star-wars-e-simpsons) |
-| Mario Party 9 - Nintendo Wii | 13.90 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11192194587-mario-party-9-nintendo-wii) |
-| 🎮 Pokémon Jaune – Game Boy – version française FRA – L0612-091 | 35.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11171546645-pokemon-jaune-game-boy-version-francaise-fra-l0612-091) |
-| Pokémon Emerald (Émeraude) Version USA Authentique - Game Boy Advance (GBA) | 180.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11191977038-pokemon-emerald-emeraude-version-usa-authentique-game-boy-advance-gba) |
-| Pokémon FireRed (Rouge Feu) Version USA Authentique - Game Boy Advance (GBA) | 150.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11191943458-pokemon-firered-rouge-feu-version-usa-authentique-game-boy-advance-gba) |
-| 🎮 Street Fighter II – Game Boy – version USA – bon état – L0612-094 | 25.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11171536770-street-fighter-ii-game-boy-version-usa-bon-etat-l0612-094) |
-| Crouching Tiger Hidden Dragon Nintendo Gameboy Advance DS Lite SP | 15.00 EUR | Novo sem etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11191652773-crouching-tiger-hidden-dragon-nintendo-gameboy-advance-ds-lite-sp) |
-| Earthworm Jim – Nintendo Game Boy – Version européenne EUR – Cartouche seule – 1995 | 10.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11191502464-earthworm-jim-nintendo-game-boy-version-europeenne-eur-cartouche-seule-1995) |
-| Alla Ricerca di Nemo 2 in 1 Nintendo Gameboy Advance DS Lite SP ITA | 5.00 EUR | Novo sem etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11191601758-alla-ricerca-di-nemo-2-in-1-nintendo-gameboy-advance-ds-lite-sp-ita) |
-| 🎮 Oddworld Adventures 2 – Game Boy Color – PAL EUR – bon état – L0612-101 | 25.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11171493590-oddworld-adventures-2-game-boy-color-pal-eur-bon-etat-l0612-101) |
-| Lot 30 Étuis Boîtiers de Protection Cartouches Nintendo Game Boy Advance GBA | 21.90 EUR | Novo sem etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11191346603-lot-30-etuis-boitiers-de-protection-cartouches-nintendo-game-boy-advance-gba) |
-| Chargeur secteur Nintendo DS Lite / GBA SP | 6.99 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11189107024-chargeur-secteur-nintendo-ds-lite-gba-sp) |
-| Lot 30 Étuis Boîtiers de Protection Cartouches Nintendo Game Boy Advance GBA – Transparents – Neufs | 21.90 EUR | Novo sem etiquetas | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11191296058-lot-30-etuis-boitiers-de-protection-cartouches-nintendo-game-boy-advance-gba-transparents-neufs) |
-| 🎮 Batman The Video Game – Game Boy – PAL – étiquette abîmée – L0612-085 | 9.00 EUR | Bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11171500989-batman-the-video-game-game-boy-pal-etiquette-abimee-l0612-085) |
-| 🎮 Tintin au Tibet – Game Boy – PAL FAH – état correct – L0612-086 | 10.00 EUR | Muito bom | GBA SP | [Open on Vinted](https://www.vinted.pt/items/11171504675-tintin-au-tibet-game-boy-pal-fah-etat-correct-l0612-086) |
-| Vendo ps2 senza cavo di alimentazione | 20.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196975392-vendo-ps2-senza-cavo-di-alimentazione) |
-| Sony PlayStation 2 PS2 SCPH-30004 PAL Console Nera 2 Controller Cavi USB | 100.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196944627-sony-playstation-2-ps2-scph-30004-pal-console-nera-2-controller-cavi-usb) |
-| Consola Ps2 | 65.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196742884-consola-ps2) |
-| Console Sony PlayStation 2 PS2 Slim Nera + Controller + Memory Card + 7 Giochi | 100.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196672994-console-sony-playstation-2-ps2-slim-nera-controller-memory-card-7-giochi) |
-| PlayStation 2 Slim nera, completa di due controller originali e diversi cavi. | 69.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196669231-playstation-2-slim-nera-completa-di-due-controller-originali-e-diversi-cavi) |
-| PS2 slim en boite | 99.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196654856-ps2-slim-en-boite) |
-| Consola PlayStation 2 (PS2) Sony | 50.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196658717-consola-playstation-2-ps2-sony) |
-| Pack play 2 con variedad de juegos muy buenos | 80.00 EUR | Novo sem etiquetas | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196636034-pack-play-2-con-variedad-de-juegos-muy-buenos) |
-| PlayStation 2 | 150.00 EUR | Novo sem etiquetas | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196510516-playstation-2) |
-| Play station 2 | 30.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196576502-play-station-2) |
-| Ps2 slim console | 17.00 EUR | Satisfatório | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196539530-ps2-slim-console) |
-| Console PlayStation 2 avec 6 jeu et un manette | 40.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196531880-console-playstation-2-avec-6-jeu-et-un-manette) |
-| Sony Ps2 | 60.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196523552-sony-ps2) |
-| Miniature ps2 | 15.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196514273-miniature-ps2) |
-| Lot Console PlayStation 2 Slim (PS2) - Complète + 2 manettes | 60.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196400758-lot-console-playstation-2-slim-ps2-complete-2-manettes) |
-| Carte mémoire PlayStation 1 (PS1) 1 mega- orange transparente | 3.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196353871-carte-memoire-playstation-1-ps1-1-mega-orange-transparente) |
-| PlayStation 2 | 63.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196352973-playstation-2) |
-| Playstation 2 | 35.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196287989-playstation-2) |
-| PlayStation 2 Slim PS2 Completa + 1 Controller + Memory Card 32MB. | 40.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196276347-playstation-2-slim-ps2-completa-1-controller-memory-card-32mb) |
-| Playstation 2 fat | 40.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196254180-playstation-2-fat) |
-| Playstation 2 | 45.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196228948-playstation-2) |
-| SCPH 50004 Black+Controlador | 60.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196154192-scph-50004-blackcontrolador) |
-| PlayStatiton 2 | 40.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196213290-playstatiton-2) |
-| SCPH 50004 Black+Buzzers | 70.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196124042-scph-50004-blackbuzzers) |
-| PlayStation 2 fat | 30.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196124107-playstation-2-fat) |
-| Playstation 2 | 50.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196062285-playstation-2) |
-| PlayStation 2 slim | 60.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196060764-playstation-2-slim) |
-| Console Playstation 2 Fat avec câbles alimentation et vidéo + une manette officielle | 42.75 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196045113-console-playstation-2-fat-avec-cables-alimentation-et-video-une-manette-officielle) |
-| PS2 + 14 jeux. En parfait état de fonctionnement | 100.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11196012516-ps2-14-jeux-en-parfait-etat-de-fonctionnement) |
-| Playstation 2 | 60.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195858433-playstation-2) |
-| Sony PlayStation 2 Slim SCPH-90004 CB (Charcoal Black) + Scatola, Controller, Memory Card & 4 Giochi | 139.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195901228-sony-playstation-2-slim-scph-90004-cb-charcoal-black-scatola-controller-memory-card-4-giochi) |
-| Play station 3 con giochi | 40.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195744124-play-station-3-con-giochi) |
-| Console PlayStation 2 PS2 fat funzionante completa | 75.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195733859-console-playstation-2-ps2-fat-funzionante-completa) |
-| Play station Slim Due | 40.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195724855-play-station-slim-due) |
-| PlayStation 2 slim | 45.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195710177-playstation-2-slim) |
-| PlayStation 2 slim | 110.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195622351-playstation-2-slim) |
-| PlayStation | 10.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195660971-playstation) |
-| Console Sony PlayStation 2 Slim noire + manette, carte mémoire et câbles | 60.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195594653-console-sony-playstation-2-slim-noire-manette-carte-memoire-et-cables) |
-| Playstation 3 FAT 80 GO + 1 manette dualshock 3 | 45.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195541645-playstation-3-fat-80-go-1-manette-dualshock-3) |
-| PlayStation 2 | 65.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195590392-playstation-2) |
-| Ps2 négociable | 80.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195239144-ps2-negociable) |
-| PlayStation 2 Slim Nera + 2 Controller + Memory Card 8MB + Gioco | 90.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195548006-playstation-2-slim-nera-2-controller-memory-card-8mb-gioco) |
-| Sony PlayStation 2 PS2 Fat Aqua – Controller Aqua e Cavi | 159.90 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195527248-sony-playstation-2-ps2-fat-aqua-controller-aqua-e-cavi) |
-| PlayStation 2 ps2 Sony Fat SCPH-39004 PAL box scatola manuali e demo sigillati funzionante e testata | 185.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195377271-playstation-2-ps2-sony-fat-scph-39004-pal-box-scatola-manuali-e-demo-sigillati-funzionante-e-testata) |
-| Ps2 slim PlayStation 2 console | 15.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195243416-ps2-slim-playstation-2-console) |
-| PlayStation 2, 2 consoles en 24 games | 88.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195316390-playstation-2-2-consoles-en-24-games) |
-| PlayStation 2 Slim Scph90004 + controller DualShock 2 + memory card | 52.50 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195527629-playstation-2-slim-scph90004-controller-dualshock-2-memory-card) |
-| Lot PlayStation + PSone + jeux | 135.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195279295-lot-playstation-psone-jeux) |
-| Ps2 fat fonctionnelle | 40.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195006557-ps2-fat-fonctionnelle) |
-| Ps2 slim playstation 2 | 59.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11194906683-ps2-slim-playstation-2) |
-| PS2 Fat SCPH-50004 completa con scatola + EyeToy + 12 giochi PAL ITA | 190.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195233710-ps2-fat-scph-50004-completa-con-scatola-eyetoy-12-giochi-pal-ita) |
-| Console ps2 silver | 29.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11194884818-console-ps2-silver) |
-| Sony PlayStation 2 PS2 Fat Nera SCPH-39004 Controller Memory Card Cavi | 64.90 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195195825-sony-playstation-2-ps2-fat-nera-scph-39004-controller-memory-card-cavi) |
-| Ps2 Slim consola | 50.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11194917120-ps2-slim-consola) |
-| Play station 2 y pack de juegos | 95.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195071643-play-station-2-y-pack-de-juegos) |
-| Sony PlayStation 2 Slim + 2 controller - Lotto da collezione- Non testata | 39.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195038491-sony-playstation-2-slim-2-controller-lotto-da-collezione-non-testata) |
-| Lot PlayStation 2 ps2 fat | 160.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195002854-lot-playstation-2-ps2-fat) |
-| Lotto PlayStation 2 Slim funzionante + 2 Memory Card + Vari giochi | 70.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11194962074-lotto-playstation-2-slim-funzionante-2-memory-card-vari-giochi) |
-| 🌟 AYN Odin 2 Portal – AMOLED 7" 120 Hz – Configurée + Grip 🌟 | 330.00 EUR | Novo sem etiquetas | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11195006395-ayn-odin-2-portal-amoled-7-120-hz-configuree-grip) |
-| Playstation 2 | 65.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11194149053-playstation-2) |
-| Console ps2 slim | 80.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11193410213-console-ps2-slim) |
-| Console PlayStation 2 (PS2 Fat) complète + 1 manette + carte mémoire + 5 jeux | 75.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11194602703-console-playstation-2-ps2-fat-complete-1-manette-carte-memoire-5-jeux) |
-| PlayStation 5 +2 manettes+casque sans fil. | 890.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11189471733-playstation-5-2-manettescasque-sans-fil) |
-| PlayStation 2 | 80.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11193553357-playstation-2) |
-| Sony PlayStation 3 PS3 60 Go CECHC04 | 350.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11193313204-sony-playstation-3-ps3-60-go-cechc04) |
-| Ssx 3 ps2 | 4.00 EUR | Satisfatório | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192941796-ssx-3-ps2) |
-| Motocross Mania 3 ps2 | 3.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192937386-motocross-mania-3-ps2) |
-| PlayStation 2 - Console + Accessori | 50.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11193047814-playstation-2-console-accessori) |
-| PlayStation 2 Slim | 60.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192082973-playstation-2-slim) |
-| Pes 2009 ps2 | 2.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192947259-pes-2009-ps2) |
-| Onimusha 3 ps2 | 15.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192948615-onimusha-3-ps2) |
-| Tom Clancy’s Splinter cell chaos theory ps2 | 3.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192947229-tom-clancys-splinter-cell-chaos-theory-ps2) |
-| Maxxed out racing ps2 | 5.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192968784-maxxed-out-racing-ps2) |
-| XGRA extrême G racing association ps2 | 9.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192963957-xgra-extreme-g-racing-association-ps2) |
-| F1 championship saison 2000 ps2 | 3.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192967672-f1-championship-saison-2000-ps2) |
-| Console Ps2 Fat 1 ère génération | 25.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192595433-console-ps2-fat-1-ere-generation) |
-| WRC avec Sébastien Loeb édition 2005 ps2 | 5.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192965772-wrc-avec-sebastien-loeb-edition-2005-ps2) |
-| Bob l’éponge la créature du crabe croustillant ps2 | 8.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192968110-bob-leponge-la-creature-du-crabe-croustillant-ps2) |
-| Playstation 2 Slim | 55.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192787892-playstation-2-slim) |
-| Consola PS2 (solo consola) | 31.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192538005-consola-ps2-solo-consola) |
-| Consola PlayStation 2 fat preta com cabos, sem comando | 35.00 EUR | Satisfatório | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192786048-consola-playstation-2-fat-preta-com-cabos-sem-comando) |
-| PlayStation 2 fat 30004 R, só a consola | 28.00 EUR | Satisfatório | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192793447-playstation-2-fat-30004-r-so-a-consola) |
-| PS2 + gioco | 46.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192721608-ps2-gioco) |
-| Base Vertical LED Azul PS2 Slim com Transformador Sony AC S9010 9V | 46.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192374244-base-vertical-led-azul-ps2-slim-com-transformador-sony-ac-s9010-9v) |
-| Console ps3 CFW 4.93 più 220 giochi ps1 ps2 ps3 e controller Sony | 79.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11192054093-console-ps3-cfw-493-piu-220-giochi-ps1-ps2-ps3-e-controller-sony) |
-| PlayStation 2 | 30.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11190307383-playstation-2) |
-| Consola Ps2 con chip y juegos grabados | 60.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11190795859-consola-ps2-con-chip-y-juegos-grabados) |
-| Playstation 2 slim | 50.00 EUR | Muito bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11191531741-playstation-2-slim) |
-| Playstation 2 Slim | 35.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11190891386-playstation-2-slim) |
-| PlayStation 2 Funzionante senza joystick + Memory 8 Mb | 80.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11191521620-playstation-2-funzionante-senza-joystick-memory-8-mb) |
-| Play station 2 | 20.00 EUR | Satisfatório | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11191335175-play-station-2) |
-| Consola PlayStation 2 (PS2) con SingStar | 65.00 EUR | Bom | Console PS2 | [Open on Vinted](https://www.vinted.pt/items/11190944956-consola-playstation-2-ps2-con-singstar) |
+| Pokémon Stadium Nintendo 64 PAL francés original | 20.00 EUR | Bom | Zelda NES, Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11176777424-pokemon-stadium-nintendo-64-pal-frances-original) |
+| Divers jeux Nintendo | 70.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11197835484-divers-jeux-nintendo) |
+| Juego Zelda the minish cap Game boy Advance | 30.00 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11197138531-juego-zelda-the-minish-cap-game-boy-advance) |
+| Juego Zelda Four Swords Game boy Advance | 30.00 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11197100316-juego-zelda-four-swords-game-boy-advance) |
+| The Legend of Zelda: Oracle of Ages - Nintendo GameBoy | 54.99 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11196215459-the-legend-of-zelda-oracle-of-ages-nintendo-gameboy) |
+| The Legend of Zelda: Oracle of Seasons – Game Boy Color JAP | 54.99 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11196206465-the-legend-of-zelda-oracle-of-seasons-game-boy-color-jap) |
+| The Legend of Zelda: Yume o Miru Shima – Game Boy JAP | 79.99 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11196163791-the-legend-of-zelda-yume-o-miru-shima-game-boy-jap) |
+| Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) | 200.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11196175141-lot-nintendo-game-boy-advance-sp-edition-tribal-4-jeux-pokemon-rouge-feu-zelda) |
+| Gta 4 edition collector complet neuf | 330.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195833176-gta-4-edition-collector-complet-neuf) |
+| 12 Giochi Nintendo Game Boy Originali | 165.00 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11195444338-12-giochi-nintendo-game-boy-originali) |
+| GameBoy Advance SP AGS-101 Surf Blue | 164.99 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11178766741-gameboy-advance-sp-ags-101-surf-blue) |
+| The legend of Zelda collection 7en1 Nintendo game Boy advance (cartmod) | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11194738837-the-legend-of-zelda-collection-7en1-nintendo-game-boy-advance-cartmod) |
+| Jeu switch Zelda Tears of the kingdom | 42.50 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11194597721-jeu-switch-zelda-tears-of-the-kingdom) |
+| The Legend of Zelda: Oracle of Seasons (Game Boy Color) | 75.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11193753497-the-legend-of-zelda-oracle-of-seasons-game-boy-color) |
+| Zelda links awakening ESP | 95.00 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11191522690-zelda-links-awakening-esp) |
+| Jurassic park Game boy | 40.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11191537980-jurassic-park-game-boy) |
+| Pokemon Jaune | 45.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11191502031-pokemon-jaune) |
+| The Legend of Zelda Oracle of Ages – Game Boy Color – Fonctionnel | 65.90 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190209360-the-legend-of-zelda-oracle-of-ages-game-boy-color-fonctionnel) |
+| u-Gi-Oh! World Championship 2008 - Nintendo DS | 29.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190289170-u-gi-oh-world-championship-2008-nintendo-ds) |
+| Scribblenauts Showdown - Nintendo Switch | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190267273-scribblenauts-showdown-nintendo-switch) |
+| Giochi PlayStation 3 | 10.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190246343-giochi-playstation-3) |
+| Miitopia - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190173631-miitopia-nintendo-3ds) |
+| Mario Kart 7 - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190158149-mario-kart-7-nintendo-3ds) |
+| Kirby Battle Royale - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190134666-kirby-battle-royale-nintendo-3ds) |
+| Mario Party: Island Tour - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190119290-mario-party-island-tour-nintendo-3ds) |
+| Animal Crossing: Happy Home Designer - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190088674-animal-crossing-happy-home-designer-nintendo-3ds) |
+| Super Pokémon Rumble - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190048873-super-pokemon-rumble-nintendo-3ds) |
+| Giochi Nintendo Game Boy / Color Originali – Vendita Singola o Lotti | 9.00 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11189499797-giochi-nintendo-game-boy-color-originali-vendita-singola-o-lotti) |
+| Yo-kai Watch - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11190024384-yo-kai-watch-nintendo-3ds) |
+| Castlevania Legends Game boy | 125.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188215496-castlevania-legends-game-boy) |
+| Kit complet jeu The Legend of Zelda: Oracle of Seasons sur | 150.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11189326282-kit-complet-jeu-the-legend-of-zelda-oracle-of-seasons-sur) |
+| Jeu Game Boy Zelda Oracle of Seasons | 38.99 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188035201-jeu-game-boy-zelda-oracle-of-seasons) |
+| R4 Gold 2025 DSPico | 35.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188665964-r4-gold-2025-dspico) |
+| Zelda Link Awakening Switch | 39.90 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188467814-zelda-link-awakening-switch) |
+| Zelda links awakening | 299.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11188193452-zelda-links-awakening) |
+| Cartucho Zelda Link's Awakening DX Nintendo Game Boy, Game Boy Color y Game Boy Advance | 14.99 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11183271547-cartucho-zelda-links-awakening-dx-nintendo-game-boy-game-boy-color-y-game-boy-advance) |
+| Juegos Nintendo ds Pokemon Zelda Inazuma | 26.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11187907701-juegos-nintendo-ds-pokemon-zelda-inazuma) |
+| Notice Zelda a Link to the Past Four Swords / Game Boy Advance | 35.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11187390560-notice-zelda-a-link-to-the-past-four-swords-game-boy-advance) |
+| ESP Metroid return of samus | 250.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11187718739-esp-metroid-return-of-samus) |
+| The Legend of Zelda Link's Awakening DX Game Boy Originale | 35.00 EUR | Satisfatório | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11187549708-the-legend-of-zelda-links-awakening-dx-game-boy-originale) |
+| The legend of Zelda: The Minish Cap GBA | 35.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11185721716-the-legend-of-zelda-the-minish-cap-gba) |
+| Molemania game boy | 12.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11184507210-molemania-game-boy) |
+| Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color | 270.00 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11186460411-lot-de-4-jeux-zelda-sur-nintendo-gameboy-et-game-boy-color) |
+| 2 jeux Zelda sur Gameboy advance | 195.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11186284080-2-jeux-zelda-sur-gameboy-advance) |
+| The Legend of Zelda Link's Awakening DX Game Boy Color GBC | 9.99 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11180253649-the-legend-of-zelda-links-awakening-dx-game-boy-color-gbc) |
+| Mint caja Pokemon zafiro | 145.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11182830326-mint-caja-pokemon-zafiro) |
+| Nintendo DS Lite Vert Lime TBE Zelda Phantom Hourglass Chargeur Housse | 75.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11184149617-nintendo-ds-lite-vert-lime-tbe-zelda-phantom-hourglass-chargeur-housse) |
+| Zelda links awakening Game boy | 495.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11182555831-zelda-links-awakening-game-boy) |
+| Game Boy Color Bleu Nuit (Midnight Blue) en boite JPN | 99.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11189648366-game-boy-color-bleu-nuit-midnight-blue-en-boite-jpn) |
+| Zelda Oracle of seasons GBC | 265.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11182569184-zelda-oracle-of-seasons-gbc) |
+| Fire emblem sacred Stones | 395.00 EUR | Novo com etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11182595885-fire-emblem-sacred-stones) |
+| Repro Game Boy Color - Zelda : Link's Awakening DX | 18.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11177911788-repro-game-boy-color-zelda-links-awakening-dx) |
+| Lote Nintendo Game boy | 150.00 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11182490528-lote-nintendo-game-boy) |
+| Caja e instrucciones Pokemon vert feullie | 135.00 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11182505363-caja-e-instrucciones-pokemon-vert-feullie) |
+| Jeu rare Daikatana - Nintendo Game Boy Color (PAL EUR) | 70.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11182160996-jeu-rare-daikatana-nintendo-game-boy-color-pal-eur) |
+| The Legend of Zelda Oracle of Seasons Game Boy Color GBC | 9.99 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11180249971-the-legend-of-zelda-oracle-of-seasons-game-boy-color-gbc) |
+| Lot 30 Étuis Boîtiers de Protection Cartouches Nintendo Game Boy Advance GBA | 21.90 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11191346603-lot-30-etuis-boitiers-de-protection-cartouches-nintendo-game-boy-advance-gba) |
+| Lot jeux Legend Zelda | 24.00 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11191435707-lot-jeux-legend-zelda) |
+| Lot 30 Étuis Boîtiers de Protection Cartouches Nintendo Game Boy Advance GBA – Transparents – Neufs | 21.90 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11191296058-lot-30-etuis-boitiers-de-protection-cartouches-nintendo-game-boy-advance-gba-transparents-neufs) |
+| The Legend of Zelda Oracle of Ages Game Boy Color GBC | 9.99 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11180246038-the-legend-of-zelda-oracle-of-ages-game-boy-color-gbc) |
+| PS2 Sylver | 120.00 EUR | Bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11189086284-ps2-sylver) |
+| Gioco Zelda Oracle of seasons | 22.00 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11177126902-gioco-zelda-oracle-of-seasons) |
+| Gameboy Micro plateada | 89.99 EUR | Satisfatório | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11178687499-gameboy-micro-plateada) |
+| Gameboy Color | 49.99 EUR | Satisfatório | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11178504705-gameboy-color) |
+| Naruto jap GbA | 4.50 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11178913204-naruto-jap-gba) |
+| Llavero Zelda Ocarina of Time | 8.00 EUR | Novo com etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11183715270-llavero-zelda-ocarina-of-time) |
+| Yu-Gi-Oh! World Championship 2008 - Nintendo DS | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11177509746-yu-gi-oh-world-championship-2008-nintendo-ds) |
+| Inazuma Eleven 2: Bufera di Neve - Nintendo DS | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11177493868-inazuma-eleven-2-bufera-di-neve-nintendo-ds) |
+| Yo-kai Watch - Nintendo 3DS | 19.00 EUR | Novo sem etiquetas | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11177465054-yo-kai-watch-nintendo-3ds) |
+| Zelda A Link to the Past Four Swords Game Boy Advance | 9.99 EUR | Muito bom | Zelda Game Boy | [Open on Vinted](https://www.vinted.pt/items/11173593726-zelda-a-link-to-the-past-four-swords-game-boy-advance) |
+| Pack Console Nintendo Wii Rouge – Édition Collector 25ème Anniversaire Mario (Rétrocompatible) | 29.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11197838070-pack-console-nintendo-wii-rouge-edition-collector-25eme-anniversaire-mario-retrocompatible) |
+| Console Nintendo Wii Bianca Modello Retrocompatibile GameCube 2 Controller Nunchuk Volante e Cavi | 70.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11197549801-console-nintendo-wii-bianca-modello-retrocompatibile-gamecube-2-controller-nunchuk-volante-e-cavi) |
+| Console Nintendo GameCube noire (DOL-001) + Mario Party 5 + Carte mémoire | 60.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11197427616-console-nintendo-gamecube-noire-dol-001-mario-party-5-carte-memoire) |
+| Lot Console Wii (Modèle 001) + 9 Jeux Mario / NFS | 50.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11197372578-lot-console-wii-modele-001-9-jeux-mario-nfs) |
+| Console Nintendo Wii de couleur blanche | 50.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11197067936-console-nintendo-wii-de-couleur-blanche) |
+| Console Nintendo Wii blanche + socle et accessoires | 50.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11197000022-console-nintendo-wii-blanche-socle-et-accessoires) |
+| Nintendo Gamecube | 125.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11196907404-nintendo-gamecube) |
+| Nintendo Gamecube | 240.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11196890864-nintendo-gamecube) |
+| : Console Nintendo Wii noire + 2 manettes + accessoires + jeux Wii/GameCube | 130.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11196798725-console-nintendo-wii-noire-2-manettes-accessoires-jeux-wiigamecube) |
+| Console Nintendo Wii Bianca Completa + 2 Telecomandi e 2 Nunchuk Originali | 45.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11196715987-console-nintendo-wii-bianca-completa-2-telecomandi-e-2-nunchuk-originali) |
+| Nintendo game cube pour pièces HS ou réparation | 45.00 EUR | Satisfatório | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11196648671-nintendo-game-cube-pour-pieces-hs-ou-reparation) |
+| Nintendo game cube pour réparation | 45.00 EUR | Satisfatório | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11196619177-nintendo-game-cube-pour-reparation) |
+| Console Nintendo GameCube Silver + Manette officielle + Super Mario Sunshine (à réviser) | 80.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11196615532-console-nintendo-gamecube-silver-manette-officielle-super-mario-sunshine-a-reviser) |
+| Gamecube | 50.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11196606141-gamecube) |
+| Nintendo Wii Blanche RVL-001 Compatible GameCube + Wiimote/Nunchuk + 3 Jeux | 40.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11196458252-nintendo-wii-blanche-rvl-001-compatible-gamecube-wiimotenunchuk-3-jeux) |
+| GameCube avec manette et fil | 75.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11196174249-gamecube-avec-manette-et-fil) |
+| Consola Nintendo Wii blanca + cables + bolsa transporte oficial | 65.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11195829831-consola-nintendo-wii-blanca-cables-bolsa-transporte-oficial) |
+| Nintendo game cube + 1 jeux | 74.50 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11195598238-nintendo-game-cube-1-jeux) |
+| WII retrocompatible complete | 20.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11195574909-wii-retrocompatible-complete) |
+| Console Nintendo GameCube Perle DOL-101 très bon état | 80.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11195534870-console-nintendo-gamecube-perle-dol-101-tres-bon-etat) |
+| Gamecube | 130.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11195558059-gamecube) |
+| Console Nintendo Wii Bianca (Modello Retrocompatibile GameCube RVL-001) | 27.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11195214599-console-nintendo-wii-bianca-modello-retrocompatibile-gamecube-rvl-001) |
+| Wii complète | 42.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11195054707-wii-complete) |
+| 🌟 AYN Odin 2 Portal – AMOLED 7" 120 Hz – Configurée + Grip 🌟 | 330.00 EUR | Novo sem etiquetas | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11195006395-ayn-odin-2-portal-amoled-7-120-hz-configuree-grip) |
+| Console Nintendo Wii USA (ntsc-usa) Regione Free bianca completa + controller gamecube + accessori | 80.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11166237034-console-nintendo-wii-usa-ntsc-usa-regione-free-bianca-completa-controller-gamecube-accessori) |
+| Game cube câble | 24.99 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11194636545-game-cube-cable) |
+| Nintendo Wii Bianca (retrocompatibile GameCube) + 2 Telecomandi, 2 Nunchuk e cavi | 50.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11193230281-nintendo-wii-bianca-retrocompatibile-gamecube-2-telecomandi-2-nunchuk-e-cavi) |
+| 🎮 Nintendo GameCube Noire PAL – DOL-001 EUR – Complète | 115.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11193623793-nintendo-gamecube-noire-pal-dol-001-eur-complete) |
+| Gamecube | 70.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11192996048-gamecube) |
+| Console Nintendo Wii RVL-001 rétrocompatible GameCube sans fils sans manettes, manque un cache | 10.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11192558207-console-nintendo-wii-rvl-001-retrocompatible-gamecube-sans-fils-sans-manettes-manque-un-cache) |
+| Gamecube with 6 games | 135.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11191396874-gamecube-with-6-games) |
+| Console Nintendo Wii blanche en bon état général et fonctionnant correctement. | 50.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11191278282-console-nintendo-wii-blanche-en-bon-etat-general-et-fonctionnant-correctement) |
+| Console Nintendo GameCube Blanche Pearl White (DOL-101) - PAL - Manette + Carte Mémoire + Câbles | 139.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11190471613-console-nintendo-gamecube-blanche-pearl-white-dol-101-pal-manette-carte-memoire-cables) |
+| Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 | 145.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11190979786-nintendo-gamecube-platinum-pucee-pack-custom-zelda-the-wind-waker-swiss-sd2sp2) |
+| Console Nintendo Wii blanche + convertisseur HDMI, manette, nunchuk, 7 jeux | 55.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11191195622-console-nintendo-wii-blanche-convertisseur-hdmi-manette-nunchuk-7-jeux) |
+| Gamecube avec sd loader et gameboy player et jeux sur sd | 265.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11173263824-gamecube-avec-sd-loader-et-gameboy-player-et-jeux-sur-sd) |
+| GameCube orange DOL-001 port Digital AV japonaise - pour pièces | 99.00 EUR | Satisfatório | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11189984197-gamecube-orange-dol-001-port-digital-av-japonaise-pour-pieces) |
+| Nintendo Wii | 59.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11190782458-nintendo-wii) |
+| Console Nintendo Wii Blanche - Pack Wii Sports - PAL - En boîte d'origine | 69.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11190311052-console-nintendo-wii-blanche-pack-wii-sports-pal-en-boite-dorigine) |
+| Nintendo GameCube orange (Spice) japonaise + manette + câbles | 139.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11189861630-nintendo-gamecube-orange-spice-japonaise-manette-cables) |
+| Nintendo GameCube japonesa Plateada en Caja | 139.99 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11189332167-nintendo-gamecube-japonesa-plateada-en-caja) |
+| Lot complet Nintendo GameCube DOL-001 – entièrement nettoyée et dépoussiérée | 85.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11189835227-lot-complet-nintendo-gamecube-dol-001-entierement-nettoyee-et-depoussieree) |
+| Nintendo GameCube silver japonaise + Smash Bros DX + manette | 169.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11189948952-nintendo-gamecube-silver-japonaise-smash-bros-dx-manette) |
+| Nintendo wii | 20.00 EUR | Satisfatório | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11189859299-nintendo-wii) |
+| Nintendo GameCube Black PAL Console Bundle + Pokémon Colosseum CIB & Memory Card | 170.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11189013420-nintendo-gamecube-black-pal-console-bundle-pokemon-colosseum-cib-memory-card) |
+| AYN Thor Max 16 Go / 1 To – Neuve sous scellé | 600.00 EUR | Novo com etiquetas | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11189430453-ayn-thor-max-16-go-1-to-neuve-sous-scelle) |
+| Anbernic RG556 noire neuve sous blister | 160.00 EUR | Novo com etiquetas | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11189375093-anbernic-rg556-noire-neuve-sous-blister) |
+| Consola Nintendo Wii Blanca Original \| Wii Balance Board + 2 Mandos + 2 Nunchuk + Cables + 3 Juegos | 110.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11189282760-consola-nintendo-wii-blanca-original-wii-balance-board-2-mandos-2-nunchuk-cables-3-juegos) |
+| Nintendo Wii | 35.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11189096958-nintendo-wii) |
+| Nintendo GameCube Resident Evil 4 édition limitée argent + manette + alimentation à réparer | 94.50 EUR | Satisfatório | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188097484-nintendo-gamecube-resident-evil-4-edition-limitee-argent-manette-alimentation-a-reparer) |
+| Nintendo GameCube en boîte + Manette et Câbles officiels | 160.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188832895-nintendo-gamecube-en-boite-manette-et-cables-officiels) |
+| Nintendo Wii + Hombrew Channel | 30.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188638800-nintendo-wii-hombrew-channel) |
+| Wii Nera + Homebrew Channel + SD 4gb | 30.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188551374-wii-nera-homebrew-channel-sd-4gb) |
+| Gamecube Nintendo | 70.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188412995-gamecube-nintendo) |
+| Nintendo Wii Complete Bundle - 2 Wii Remotes + 1 Official Nunchuk + MotionPlus + 3 Games | 50.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11186925112-nintendo-wii-complete-bundle-2-wii-remotes-1-official-nunchuk-motionplus-3-games) |
+| Witte Nintendo Wii console met Wii Remote en sensorbalk | 17.50 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11186754582-witte-nintendo-wii-console-met-wii-remote-en-sensorbalk) |
+| Nintendo Wii completa + 2 Telecomandi MotionPlus + gioco Mario Kart Wii. | 50.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188321674-nintendo-wii-completa-2-telecomandi-motionplus-gioco-mario-kart-wii) |
+| Nintendo Switch V2 + scatola + 2 pad Zelda + custodia | 165.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11188275756-nintendo-switch-v2-scatola-2-pad-zelda-custodia) |
+| Gamecube indigo DOL-001 EUR | 75.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11186714163-gamecube-indigo-dol-001-eur) |
+| Nintendo Wii Noire (RVL-001) + 2 Manettes + Câbles + Just Dance 2 | 39.99 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11187711472-nintendo-wii-noire-rvl-001-2-manettes-cables-just-dance-2) |
+| Nintendo gamecube console | 89.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11187627911-nintendo-gamecube-console) |
+| White Nintendo 3ds xl | 149.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11179237999-white-nintendo-3ds-xl) |
+| Console Nintendo Wii blanche | 29.00 EUR | Satisfatório | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11187001174-console-nintendo-wii-blanche) |
+| Gameboy player violet gamecube | 330.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11187101467-gameboy-player-violet-gamecube) |
+| Nintendo GameCube noire testée – 2 manettes et carte mémoire | 75.00 EUR | Satisfatório | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11186732653-nintendo-gamecube-noire-testee-2-manettes-et-carte-memoire) |
+| Gamecube violette en boîte | 140.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11185131612-gamecube-violette-en-boite) |
+| Pack Completo Nintendo Wii Negra (Retrocompatible GameCube) + 8 Juegos Top + Accesorios | 135.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11186663126-pack-completo-nintendo-wii-negra-retrocompatible-gamecube-8-juegos-top-accesorios) |
+| Refroidisseur ventilo pour Xbox one | 45.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11186282178-refroidisseur-ventilo-pour-xbox-one) |
+| Nintendo wii con più di 100 giochi | 70.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11137676905-nintendo-wii-con-piu-di-100-giochi) |
+| Console Nintendo game cube | 98.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11185550061-console-nintendo-game-cube) |
+| Console portatile Anbernic RG405v | 70.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11184924497-console-portatile-anbernic-rg405v) |
+| Console wii avec jeux | 120.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11184757077-console-wii-avec-jeux) |
+| Nintendo gamecube | 125.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11184876743-nintendo-gamecube) |
+| Console Nintendo Wii Edizione Limitata London 2012 Mario & Sonic | 70.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11195418263-console-nintendo-wii-edizione-limitata-london-2012-mario-sonic) |
+| Console Wii + 2 jeux compatible gamecube | 25.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11174120110-console-wii-2-jeux-compatible-gamecube) |
+| Nintendo-GameCube | 100.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11184683770-nintendo-gamecube) |
+| Nintendo Wii RVL-001 losse console – ongetest | 30.00 EUR | Satisfatório | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11184386931-nintendo-wii-rvl-001-losse-console-ongetest) |
+| Consola Retroid Flip 2 snapdragon 865 | 200.00 EUR | Novo sem etiquetas | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11177332875-consola-retroid-flip-2-snapdragon-865) |
+| Console nintendo wii | 30.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11183811138-console-nintendo-wii) |
+| Nintendo Wii RVL-001 met controller, nunchuk en kabels – ongetest | 45.00 EUR | Satisfatório | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11184392450-nintendo-wii-rvl-001-met-controller-nunchuk-en-kabels-ongetest) |
+| Consola Nintendo GameCube negra completa | 75.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11183692721-consola-nintendo-gamecube-negra-completa) |
+| Nintendo GameCube Silver + Game Boy Player + Disque PAL + Carte VIP non grattée | 179.00 EUR | Muito bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11182926536-nintendo-gamecube-silver-game-boy-player-disque-pal-carte-vip-non-grattee) |
+| Lotto Console Nintendo Wii Completa + 3 Telecomandi + 5 Giochi | 150.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11183904799-lotto-console-nintendo-wii-completa-3-telecomandi-5-giochi) |
+| Console Nintendo Wii blanche + Wii Play + manette Nunchuk + boîte | 40.00 EUR | Bom | Console GameCube | [Open on Vinted](https://www.vinted.pt/items/11178526260-console-nintendo-wii-blanche-wii-play-manette-nunchuk-boite) |
+| Playstation 2 fat boxata | 99.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197896109-playstation-2-fat-boxata) |
+| Console PS2 PlayStation con giochi e joystick | 85.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197883378-console-ps2-playstation-con-giochi-e-joystick) |
+| Juego PS2 "FIFA 06" (PAL España) | 3.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197930286-juego-ps2-fifa-06-pal-espana) |
+| Jeu PS2, PlayStation 2 Disney's Donald Duck Quack Attack (Pal Eur, complet) | 10.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197931265-jeu-ps2-playstation-2-disneys-donald-duck-quack-attack-pal-eur-complet) |
+| DVD SingStar | 9.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197933087-dvd-singstar) |
+| Ps2 singstar | 2.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197912334-ps2-singstar) |
+| Playstation 2 console’s + games | 100.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197844195-playstation-2-consoles-games) |
+| Resident evil outbreak ps2 | 49.98 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197913036-resident-evil-outbreak-ps2) |
+| Juego PS2 "FIFA 07" (PAL España) | 3.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197894483-juego-ps2-fifa-07-pal-espana) |
+| Blood Will Tell - PS2 | 100.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197893643-blood-will-tell-ps2) |
+| TNA Impact ! | 4.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197888884-tna-impact) |
+| Forbidden Siren 2 ita | 220.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197882662-forbidden-siren-2-ita) |
+| Lot de 6 jeux ps2 , eye toy play , Fr 🇨🇵 | 8.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197868194-lot-de-6-jeux-ps2-eye-toy-play-fr) |
+| Final Fantasy XII PS2 Platinum PAL UK completo | 15.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197870315-final-fantasy-xii-ps2-platinum-pal-uk-completo) |
+| Sprint Cars - Road To Knoxville | 5.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197869481-sprint-cars-road-to-knoxville) |
+| Manettes ps2 non testees | 18.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197851199-manettes-ps2-non-testees) |
+| Jeu PS2, PlayStation 2 Disney Kim Possible : quelle est la mission ? (Pal Fr, complet) | 5.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197842077-jeu-ps2-playstation-2-disney-kim-possible-quelle-est-la-mission-pal-fr-complet) |
+| Lot de jeux vidéos | 100.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197842031-lot-de-jeux-videos) |
+| 2 PlayStation 2 , cadeau idéal pour Noël | 115.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197769196-2-playstation-2-cadeau-ideal-pour-noel) |
+| Dragon Ball Z Budokai Super vs AF Ps2 | 15.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197841223-dragon-ball-z-budokai-super-vs-af-ps2) |
+| Mortal Kombat Arcade Collection Ps2 | 15.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197832285-mortal-kombat-arcade-collection-ps2) |
+| PES 6 Legends Ps2 | 15.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197824613-pes-6-legends-ps2) |
+| Crash Lucha de Titanes – PlayStation 2 \| Completo | 16.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197829471-crash-lucha-de-titanes-playstation-2-completo) |
+| Dragon Ball Z Budokai Tenkaichi 4 Ps2 | 15.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197815418-dragon-ball-z-budokai-tenkaichi-4-ps2) |
+| The division PS4 | 3.49 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197821063-the-division-ps4) |
+| Jeu stuntman pour Sony ps2 | 3.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197811786-jeu-stuntman-pour-sony-ps2) |
+| Grand theft auto | 6.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197824978-grand-theft-auto) |
+| Metal gear solid 2 ps2 | 9.90 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197812644-metal-gear-solid-2-ps2) |
+| Shaolin’s Road CDI | 45.00 EUR | Muito bom | PS2, Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197813022-shaolins-road-cdi) |
+| Smackdown vs Raw 2007 - ps2 - full set | 5.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197793881-smackdown-vs-raw-2007-ps2-full-set) |
+| The last of US Sony PS4 | 9.99 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197802609-the-last-of-us-sony-ps4) |
+| Guide officiel complet Jak II Hors-la-loi - PS2 | 30.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197793903-guide-officiel-complet-jak-ii-hors-la-loi-ps2) |
+| Final Fantasy X PS2 Platinum PAL ITA completo | 15.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197791139-final-fantasy-x-ps2-platinum-pal-ita-completo) |
+| Gta collezione | 100.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197792269-gta-collezione) |
+| Jeu PlayStation 2 need for speed underground | 10.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197783200-jeu-playstation-2-need-for-speed-underground) |
+| Jeu PS2, PlayStation 2 Devil May Cry 2 (Pal Fr, complet) | 12.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197761803-jeu-ps2-playstation-2-devil-may-cry-2-pal-fr-complet) |
+| Medal of honor | 60.00 EUR | Novo com etiquetas | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197773014-medal-of-honor) |
+| Sony ps2 slim SCPH-75004 | 45.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197665469-sony-ps2-slim-scph-75004) |
+| GTA San Andreas + Guide officiel | 50.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197773050-gta-san-andreas-guide-officiel) |
+| Pay day 2 | 4.99 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197765245-pay-day-2) |
+| Gioco playstation 2🇮🇹 | 4.99 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197758650-gioco-playstation-2) |
+| SingStar Clásicos (PlayStation 2) | 6.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197755908-singstar-clasicos-playstation-2) |
+| 🎮 Kuon + Rule of Rose – 2 jeux rares et complets | 1000.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197740849-kuon-rule-of-rose-2-jeux-rares-et-complets) |
+| Réservé aurorz59 | 12.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197718061-reserve-aurorz59) |
+| Crash Tag Team Racing - PS2 ITA | 8.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197740420-crash-tag-team-racing-ps2-ita) |
+| Crisis Zone PS2 Playstation | 4.99 EUR | Satisfatório | PS2 | [Open on Vinted](https://www.vinted.pt/items/11196276575-crisis-zone-ps2-playstation) |
+| Jeu PlayStation 2 formula one 2001 édition limitée | 10.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197749218-jeu-playstation-2-formula-one-2001-edition-limitee) |
+| Nintendo Wii en PlayStation 2 | 60.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197649896-nintendo-wii-en-playstation-2) |
+| Jeu Ps2 GTA Vice city | 5.00 EUR | Satisfatório | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197718590-jeu-ps2-gta-vice-city) |
+| Lot 12 Jeux PS2 | 19.99 EUR | Satisfatório | PS2 | [Open on Vinted](https://www.vinted.pt/items/11196236659-lot-12-jeux-ps2) |
+| Ps2 slim | 50.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197603617-ps2-slim) |
+| Need for speed underground 2 PS2 Playstation | 12.99 EUR | Satisfatório | PS2 | [Open on Vinted](https://www.vinted.pt/items/11196260143-need-for-speed-underground-2-ps2-playstation) |
+| NBA Live 2002 PS2 PlayStation 2 PAL italiano EA Sports basket | 5.90 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197710691-nba-live-2002-ps2-playstation-2-pal-italiano-ea-sports-basket) |
+| Console Sony PlayStation 2 Fat (Modello SCPH-50004 PAL) + Cavi Originali e 2 Ricevitori Wireless | 65.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197624169-console-sony-playstation-2-fat-modello-scph-50004-pal-cavi-originali-e-2-ricevitori-wireless) |
+| SingStar Summer Party (PlayStation 2) | 6.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197702286-singstar-summer-party-playstation-2) |
+| Ps2 game | 10.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197669042-ps2-game) |
+| Resident evil CODE : Veronica X | 18.00 EUR | Satisfatório | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197696800-resident-evil-code-veronica-x) |
+| Jeu PlayStation 2 GTA III | 10.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197701711-jeu-playstation-2-gta-iii) |
+| X-Men Next Dimension PS2 – Completo con manuale | 13.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197691019-x-men-next-dimension-ps2-completo-con-manuale) |
+| Joystick PlayStation 2 | 4.00 EUR | Satisfatório | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197691677-joystick-playstation-2) |
+| Roland garros tour 2006 | 15.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11175068333-roland-garros-tour-2006) |
+| Jogo PS2 - Barbie as The Island Princess | 7.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197639954-jogo-ps2-barbie-as-the-island-princess) |
+| Caixa original Tomb Raider Angel of Darkness PS2 | 6.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197655622-caixa-original-tomb-raider-angel-of-darkness-ps2) |
+| **Sony PlayStation 2 PS2 Fat noire – Console avec manette, 2 cartes mémoire Et câbles** | 54.59 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197564856-sony-playstation-2-ps2-fat-noire-console-avec-manette-2-cartes-memoire-et-cables) |
+| EyeToy Play 2 Platinum | 2.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197680924-eyetoy-play-2-platinum) |
+| Manette PlayStation 2 | 11.00 EUR | Satisfatório | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197671192-manette-playstation-2) |
+| Sonic Riders Zero Gravity - PS2 ITA | 10.00 EUR | Novo com etiquetas | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197666909-sonic-riders-zero-gravity-ps2-ita) |
+| PlayStation 2 | 55.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197581576-playstation-2) |
+| Jeu state of emergency pour Sony ps2 | 7.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197662963-jeu-state-of-emergency-pour-sony-ps2) |
+| Set di 4 giochi per varie console | 7.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197672093-set-di-4-giochi-per-varie-console) |
+| Ps2 lot | 11.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197647091-ps2-lot) |
+| Jogos ps2 | 2.50 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197592220-jogos-ps2) |
+| Guitar Hero 5 PS2 PlayStation 2 + giochi | 70.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197659284-guitar-hero-5-ps2-playstation-2-giochi) |
+| Gunbird Special Edition – PlayStation 2 | 8.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197656096-gunbird-special-edition-playstation-2) |
+| Nintendo 3DS Mario Party y Yo-Kai Watch | 20.00 EUR | Muito bom | PS2, Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197656447-nintendo-3ds-mario-party-y-yo-kai-watch) |
+| Jeu Devil May Cry | 5.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197646406-jeu-devil-may-cry) |
+| Jeux ps2 | 4.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197599087-jeux-ps2) |
+| 12 Giochi da calcio PlayStation 2 | 10.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197655334-12-giochi-da-calcio-playstation-2) |
+| Pack de consolas i accesorios | 295.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197556796-pack-de-consolas-i-accesorios) |
+| Jeu PS2, PlayStation 2 Devil May Cry (Pal Fr, incomplet) | 6.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197635938-jeu-ps2-playstation-2-devil-may-cry-pal-fr-incomplet) |
+| Air ranger ps2 | 5.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11196705895-air-ranger-ps2) |
+| Lotto PS2 Flipnic+Ford racing+Dog’s life | 9.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197619857-lotto-ps2-flipnicford-racingdogs-life) |
+| Jeu Playstation 2 Harry Potter et la Chambre des Secrets en boite, complet | 6.65 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197652352-jeu-playstation-2-harry-potter-et-la-chambre-des-secrets-en-boite-complet) |
+| Project Zero II: Crimson Butterfly – PlayStation 2 (PS2) PAL 🇮🇹Disco pari al nuovo🇪🇸 | 105.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197593881-project-zero-ii-crimson-butterfly-playstation-2-ps2-pal-disco-pari-al-nuovo) |
+| Ratchet & Clank: Totalmente a tope – PS2 Platinum \| Completo | 17.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197625939-ratchet-clank-totalmente-a-tope-ps2-platinum-completo) |
+| PlayStation 2 - pack kinetic FR | 270.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197505862-playstation-2-pack-kinetic-fr) |
+| Manette non officielle, Under Control, PS2 | 4.00 EUR | Satisfatório | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197615654-manette-non-officielle-under-control-ps2) |
+| Jeu playstation 2 18 wheeler | 5.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197635394-jeu-playstation-2-18-wheeler) |
+| The Legend of Spyro A New Beginning - PS2 ITA | 9.00 EUR | Novo com etiquetas | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197628783-the-legend-of-spyro-a-new-beginning-ps2-ita) |
+| Medal of Honor: Rising Sun – PlayStation 2 (PS2) | 10.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197626336-medal-of-honor-rising-sun-playstation-2-ps2) |
+| Console Playstation 2 | 70.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197536763-console-playstation-2) |
+| Tekken 5 PS2 Platinum ITA - Completo con manuale | 11.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197618471-tekken-5-ps2-platinum-ita-completo-con-manuale) |
+| Tomb raider legend | 10.00 EUR | Muito bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197615298-tomb-raider-legend) |
+| Ps2 lego bionicle | 10.00 EUR | Novo com etiquetas | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197554026-ps2-lego-bionicle) |
+| Jeu 50 cent bulletproof pour Sony ps2 | 9.00 EUR | Bom | PS2 | [Open on Vinted](https://www.vinted.pt/items/11197591654-jeu-50-cent-bulletproof-pour-sony-ps2) |
+| Madden 96 | 25.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197929419-madden-96) |
+| Lote 2 Juegos Para Megadrive | 48.00 EUR | Novo sem etiquetas | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197920298-lote-2-juegos-para-megadrive) |
+| Megadrive sega | 29.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197921378-megadrive-sega) |
+| Sega Mega Drive – The Disney Collection – Quackshot & Castle Of Illusion | 60.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197904667-sega-mega-drive-the-disney-collection-quackshot-castle-of-illusion) |
+| Sega Megadrive Classic | 20.00 EUR | Novo com etiquetas | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197895618-sega-megadrive-classic) |
+| Sonic The Hedgehog 2 - Sega Game Gear Jap | 31.99 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11195710085-sonic-the-hedgehog-2-sega-game-gear-jap) |
+| Cartouche game gear | 60.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197889470-cartouche-game-gear) |
+| Console Nintendo 64 avec ses câbles officiels + 2 manettes officielles | 100.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197801098-console-nintendo-64-avec-ses-cables-officiels-2-manettes-officielles) |
+| Ecco the Dolphin – Sega Mega Drive Completo | 35.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197866168-ecco-the-dolphin-sega-mega-drive-completo) |
+| 2 console sega master system II | 70.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197793684-2-console-sega-master-system-ii) |
+| Lote de 2 Juegos Megadrive | 49.00 EUR | Novo sem etiquetas | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197840122-lote-de-2-juegos-megadrive) |
+| Jeux sega megadrive sega sports 1 | 10.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197833544-jeux-sega-megadrive-sega-sports-1) |
+| Disney Donald in Maui Mallard – SEGA Mega Drive – Completo Originale 1995 | 45.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197811825-disney-donald-in-maui-mallard-sega-mega-drive-completo-originale-1995) |
+| Sega Mega Drive 2 + Mega CD 2 | 299.99 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197730295-sega-mega-drive-2-mega-cd-2) |
+| Road Avenger Mega CD Original (caixa) | 7.50 EUR | Satisfatório | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197807521-road-avenger-mega-cd-original-caixa) |
+| Sega Master System G.Loc Air Battle | 20.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197800826-sega-master-system-gloc-air-battle) |
+| Jeux sega megadrive fifa soccer 96 complet | 10.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197792446-jeux-sega-megadrive-fifa-soccer-96-complet) |
+| Mario Andretti Racing + Urban Strike – Sega Mega Drive Completi | 60.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197787027-mario-andretti-racing-urban-strike-sega-mega-drive-completi) |
+| Lemmings 2 Tribes | 30.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197784929-lemmings-2-tribes) |
+| Jeux sega mega drive disney toy story | 20.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197747696-jeux-sega-mega-drive-disney-toy-story) |
+| Lotus turbo | 20.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197734282-lotus-turbo) |
+| Lote 2 Juegos Megadrive | 45.00 EUR | Novo sem etiquetas | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197736084-lote-2-juegos-megadrive) |
+| La légende de thor🇫🇷 | 86.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197734931-la-legende-de-thor) |
+| Manette Nintendo 64 officielle jaune (2) | 25.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197720096-manette-nintendo-64-officielle-jaune-2) |
+| Manette Nintendo 64 officielle bleue (2) | 25.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197706829-manette-nintendo-64-officielle-bleue-2) |
+| Sega megadrive games lot (x4) | 45.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197703033-sega-megadrive-games-lot-x4) |
+| Manette Nintendo 64 officielle noire | 25.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197691611-manette-nintendo-64-officielle-noire) |
+| Rescue Mission Sega | 8.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197690058-rescue-mission-sega) |
+| Virtua racing | 40.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197689237-virtua-racing) |
+| Jeux sega megadrive mr' nutz complet | 40.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197682621-jeux-sega-megadrive-mr-nutz-complet) |
+| Shining force 2 Megadrive | 170.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197685652-shining-force-2-megadrive) |
+| Jeu SEGA Megadrive Thunder Force IV | 39.99 EUR | Satisfatório | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11192615550-jeu-sega-megadrive-thunder-force-iv) |
+| Jeu SEGA Genesis Krusty's super fun house | 8.99 EUR | Satisfatório | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11192593509-jeu-sega-genesis-krustys-super-fun-house) |
+| Jeu SEGA Megadrive Back To The Future III | 24.99 EUR | Satisfatório | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11192580667-jeu-sega-megadrive-back-to-the-future-iii) |
+| Mega Games 1 en boîte sans notice Sega Megadrive pal euro incomplet boxed ovp 2 | 7.99 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197670310-mega-games-1-en-boite-sans-notice-sega-megadrive-pal-euro-incomplet-boxed-ovp-2) |
+| Pack Lethal Enforcers II Mega CD | 149.99 EUR | Satisfatório | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11189529958-pack-lethal-enforcers-ii-mega-cd) |
+| Mega games 2 | 50.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197632186-mega-games-2) |
+| Pistolet Lethal Enforcers pour joueur 2 sur Megadrive SEGA | 249.99 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11189399104-pistolet-lethal-enforcers-pour-joueur-2-sur-megadrive-sega) |
+| Jeux sega mega drive ecco kes marées des temps | 20.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197652612-jeux-sega-mega-drive-ecco-kes-marees-des-temps) |
+| Sega Master System Game Global Gladiators | 20.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197651687-sega-master-system-game-global-gladiators) |
+| Phantasy star 3 Megadrive | 65.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197621186-phantasy-star-3-megadrive) |
+| Jeux sega megadrive street fighter 2 | 25.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197617677-jeux-sega-megadrive-street-fighter-2) |
+| Quackshot megadrive sega japonais | 59.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197626032-quackshot-megadrive-sega-japonais) |
+| Micro Machines 96 J-Cart Turbo Tournament Megadrive pal état gamer manque vis | 10.16 EUR | Satisfatório | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197617792-micro-machines-96-j-cart-turbo-tournament-megadrive-pal-etat-gamer-manque-vis) |
+| Monaco gp 2 | 50.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197586273-monaco-gp-2) |
+| Jeux sega mega drive sonic 3 complet | 65.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197587011-jeux-sega-mega-drive-sonic-3-complet) |
+| Manette Nintendo 64 officielle verte | 25.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197575221-manette-nintendo-64-officielle-verte) |
+| Jeux sega mega drive sonic compilation complet | 25.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197552610-jeux-sega-mega-drive-sonic-compilation-complet) |
+| Jeu Sega Master System - Castle of Illusion | 9.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197565504-jeu-sega-master-system-castle-of-illusion) |
+| Phantasy star 2 | 95.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197562511-phantasy-star-2) |
+| Manette Nintendo 64 officielle rouge | 25.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197561544-manette-nintendo-64-officielle-rouge) |
+| Sonic the hedgehog chaos sega master system | 30.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197552502-sonic-the-hedgehog-chaos-sega-master-system) |
+| Jogo da master system | 12.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197437475-jogo-da-master-system) |
+| Manette Nintendo 64 officielle atomic purple violette | 30.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197549732-manette-nintendo-64-officielle-atomic-purple-violette) |
+| Chuck Rock Master System | 8.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197447833-chuck-rock-master-system) |
+| Astérix Master System | 6.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197404546-asterix-master-system) |
+| World Soccer Master System | 3.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197417298-world-soccer-master-system) |
+| Nintendo dsi negra | 60.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197546569-nintendo-dsi-negra) |
+| Kawasaki | 50.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197492999-kawasaki) |
+| Kung Fu Kid Master System | 5.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197378777-kung-fu-kid-master-system) |
+| Summer Games Master System | 5.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197362418-summer-games-master-system) |
+| World Grand Prix Master System | 6.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197305829-world-grand-prix-master-system) |
+| Jeux lots gamegear sega | 5.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197473804-jeux-lots-gamegear-sega) |
+| Jeux sega master system home alone | 280.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197495660-jeux-sega-master-system-home-alone) |
+| Jeux sega master system sonic the hedgehog 2 complet | 15.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197453676-jeux-sega-master-system-sonic-the-hedgehog-2-complet) |
+| Sega Master System Heavyweight Champ | 20.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197458846-sega-master-system-heavyweight-champ) |
+| Jeux sega master system sonic the hedgehog | 15.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197420437-jeux-sega-master-system-sonic-the-hedgehog) |
+| Pack juegos sega | 15.00 EUR | Satisfatório | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197455019-pack-juegos-sega) |
+| Jeux sega master system rescue mission | 8.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197379877-jeux-sega-master-system-rescue-mission) |
+| Manette Nintendo 64 officielle clear red | 25.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197384184-manette-nintendo-64-officielle-clear-red) |
+| Manette Nintendo 64 officielle jaune | 20.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197370468-manette-nintendo-64-officielle-jaune) |
+| Manette Nintendo 64 officielle bleue | 20.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197353995-manette-nintendo-64-officielle-bleue) |
+| Jeux sega master system asterix | 10.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197332438-jeux-sega-master-system-asterix) |
+| Gravity Circuit PS4 | 18.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197355772-gravity-circuit-ps4) |
+| Lot de 2 manettes Nintendo 64 officielles (2) | 20.00 EUR | Satisfatório | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197335127-lot-de-2-manettes-nintendo-64-officielles-2) |
+| Cartuccia Columns Game Gear | 8.90 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197324343-cartuccia-columns-game-gear) |
+| Jeux sega master system ghost house | 15.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197302528-jeux-sega-master-system-ghost-house) |
+| Lot de 2 manettes Nintendo 64 officielles | 20.00 EUR | Satisfatório | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197314644-lot-de-2-manettes-nintendo-64-officielles) |
+| Sega Master System Bonanza Bros | 25.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197309736-sega-master-system-bonanza-bros) |
+| Speedball Master System | 6.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197287118-speedball-master-system) |
+| Jeux sega master system super tennis | 8.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197272577-jeux-sega-master-system-super-tennis) |
+| Jeux sega master system olympic gold | 8.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197249337-jeux-sega-master-system-olympic-gold) |
+| Atgames | 24.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197124206-atgames) |
+| Talmits Adventure Sega Mega Drive PAL Cartucho e Manual Ecofilmes | 24.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11196619285-talmits-adventure-sega-mega-drive-pal-cartucho-e-manual-ecofilmes) |
+| Jeux sega master system sonic the hedgehog 1 et 2 | 15.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197203251-jeux-sega-master-system-sonic-the-hedgehog-1-et-2) |
+| Lot de 2 jeux Sega Mega Drive - Mega Games 2 & Astérix | 60.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197214091-lot-de-2-jeux-sega-mega-drive-mega-games-2-asterix) |
+| Jeux sega master system bank panic | 10.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197175236-jeux-sega-master-system-bank-panic) |
+| Megadrive et deux jeux | 60.00 EUR | Satisfatório | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197064582-megadrive-et-deux-jeux) |
+| Jeux sega master system assault city | 20.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197142445-jeux-sega-master-system-assault-city) |
+| 🎮 Console SEGA Master System II | 80.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197063455-console-sega-master-system-ii) |
+| Lot de 2 jeux Sega Mega Drive complets - Sonic & Batman Returns | 50.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197172195-lot-de-2-jeux-sega-mega-drive-complets-sonic-batman-returns) |
+| Jeu Sega Mega Drive - Streets of Rage (Complet / 1er tirage / TBE) | 60.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197126919-jeu-sega-mega-drive-streets-of-rage-complet-1er-tirage-tbe) |
+| Jeux sega master system the combo cartridge complet | 20.00 EUR | Muito bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197060181-jeux-sega-master-system-the-combo-cartridge-complet) |
+| NBA jam T.E edition sega megadrive | 45.00 EUR | Bom | Sega Mega Drive | [Open on Vinted](https://www.vinted.pt/items/11197027464-nba-jam-te-edition-sega-megadrive) |
+| Consola Sony PlayStation 1 (PS1) Original + Mando y Memory Card | 60.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11197496608-consola-sony-playstation-1-ps1-original-mando-y-memory-card) |
+| Lote Nintendo,psp,ps1,ps3 | 49.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11197354996-lote-nintendopspps1ps3) |
+| Lote 15 juegos Japoneses | 89.99 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11196433821-lote-15-juegos-japoneses) |
+| lote de 35 juegos play station 2,4 psp,nintendo ds | 284.99 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11192805844-lote-de-35-juegos-play-station-24-pspnintendo-ds) |
+| Kamaitachi no yoru | 4.99 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11190383700-kamaitachi-no-yoru) |
+| Neo atlas | 4.99 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11190369439-neo-atlas) |
+| Kiwame | 2.99 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11190358024-kiwame) |
+| Mini-moni | 4.99 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11190346679-mini-moni) |
+| Dragon Quest Monsters 1 & 2 PS1 PlayStation japonés NTSC-J - Nuevo precintado | 140.00 EUR | Novo com etiquetas | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11187693403-dragon-quest-monsters-1-2-ps1-playstation-japones-ntsc-j-nuevo-precintado) |
+| 9 originele werkende Playstation 1 spellen | 33.00 EUR | Satisfatório | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11186088593-9-originele-werkende-playstation-1-spellen) |
+| Lote de 4 Juegos para PC | 6.00 EUR | Satisfatório | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11184371010-lote-de-4-juegos-para-pc) |
+| Harry Potter lot for PlayStation 1 PS1 CIB | 25.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11183596627-harry-potter-lot-for-playstation-1-ps1-cib) |
+| Lote de juegos de PlayStation (PS1) | 310.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11182387844-lote-de-juegos-de-playstation-ps1) |
+| Lote 19 Videojuegos PC, ps2, Wii, ps1. | 50.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11181214112-lote-19-videojuegos-pc-ps2-wii-ps1) |
+| PlayStation 1 | 65.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11188119790-playstation-1) |
+| PS1 games | 25.00 EUR | Satisfatório | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11177575238-ps1-games) |
+| Lote jogos Playstation (Ps1,Ps2,Ps3,PsP) | 35.00 EUR | Satisfatório | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11176765340-lote-jogos-playstation-ps1ps2ps3psp) |
+| 5 just dance games (lot) | 20.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11176986167-5-just-dance-games-lot) |
+| F-1 World Grand Prix Nintendo 64 PAL original | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11176714064-f-1-world-grand-prix-nintendo-64-pal-original) |
+| 2 PS One. | 75.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11184556011-2-ps-one) |
+| LEGO Racers Nintendo 64 PAL original | 12.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11176695206-lego-racers-nintendo-64-pal-original) |
+| Lote 3 consolas Sony PSP | 150.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11183827338-lote-3-consolas-sony-psp) |
+| Lote PlayStation 1 (PS1) + mando + maletín + 4 juegos | 105.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11183348611-lote-playstation-1-ps1-mando-maletin-4-juegos) |
+| Ready 2 Rumble Boxing Nintendo 64 PAL original | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11175310933-ready-2-rumble-boxing-nintendo-64-pal-original) |
+| Rumble Pak + Controller Pak 2 en 1 N64 no oficial | 7.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11175288825-rumble-pak-controller-pak-2-en-1-n64-no-oficial) |
+| Lote de juegos ps1 | 7.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166318719-lote-de-juegos-ps1) |
+| Diddy Kong Racing Nintendo 64 PAL original | 20.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11175237779-diddy-kong-racing-nintendo-64-pal-original) |
+| Pilotwings 64 Nintendo 64 PAL original | 15.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11175187886-pilotwings-64-nintendo-64-pal-original) |
+| Lote de juegos ps1 | 7.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166342691-lote-de-juegos-ps1) |
+| Ps2 juegos | 45.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11173769028-ps2-juegos) |
+| Juegos ps4 | 30.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11173426714-juegos-ps4) |
+| Atelier iris ps2 promo | 149.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11173219900-atelier-iris-ps2-promo) |
+| PS2/PS1: Kelly Slater's Pro Surfer, Porsche Challenge, Grand Tour Racing GTR 400, Euro 2008, FIFA 09 | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11172209896-ps2ps1-kelly-slaters-pro-surfer-porsche-challenge-grand-tour-racing-gtr-400-euro-2008-fifa-09) |
+| Playstation 1 japonesa con juegos | 59.99 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11176896018-playstation-1-japonesa-con-juegos) |
+| Nuevo ! Lisa: Decade of Joy Collection PS5 | 79.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11168901065-nuevo-lisa-decade-of-joy-collection-ps5) |
+| Lote 5 juegos PS1 | 55.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11168430948-lote-5-juegos-ps1) |
+| Lote de juegos ps1 | 7.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166370304-lote-de-juegos-ps1) |
+| Nexus 64 evercade | 390.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11177423128-nexus-64-evercade) |
+| Lote de juegos ps1 | 6.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166298032-lote-de-juegos-ps1) |
+| The adventure of puppet princess | 4.99 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166860189-the-adventure-of-puppet-princess) |
+| Clásico juego de lucha | 3.99 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166886444-clasico-juego-de-lucha) |
+| Clásico juego japonés | 2.99 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11166871559-clasico-juego-japones) |
+| Lote juegos ps1 | 7.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165988537-lote-juegos-ps1) |
+| Lote juegos ps1 | 7.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165917425-lote-juegos-ps1) |
+| Controller Pak original Nintendo 64 PAL memoria | 12.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11175169082-controller-pak-original-nintendo-64-pal-memoria) |
+| Lotto 3 videogiochi ps2 | 9.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165696921-lotto-3-videogiochi-ps2) |
+| Juegos Sony Playstation 1 PS1 #17 | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165056274-juegos-sony-playstation-1-ps1-17) |
+| Controller Pak original Nintendo 64 en caja PAL | 22.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11175058380-controller-pak-original-nintendo-64-en-caja-pal) |
+| Juegos Sony Playstation 1 PS1 #16 | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165047015-juegos-sony-playstation-1-ps1-16) |
+| Lote ps1 play station videojuegos cajas y manuales | 75.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11160802417-lote-ps1-play-station-videojuegos-cajas-y-manuales) |
+| Juegos evercade | 995.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165417587-juegos-evercade) |
+| Juegos Sony Playstation 1 PS1 #13 | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165022222-juegos-sony-playstation-1-ps1-13) |
+| Juegos Sony Playstation 1 PS1 #15 | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165039675-juegos-sony-playstation-1-ps1-15) |
+| Juegos Sony Playstation 1 PS1 #14 | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165031493-juegos-sony-playstation-1-ps1-14) |
+| Juegos Sony Playstation 1 PS1 #12 | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165014999-juegos-sony-playstation-1-ps1-12) |
+| Juegos Sony Playstation 1 PS1 #10 | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11164998626-juegos-sony-playstation-1-ps1-10) |
+| Juegos Sony Playstation 1 PS1 #11 | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11165006388-juegos-sony-playstation-1-ps1-11) |
+| Juegos Sony Plastation 1 PS1 #9 | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11164979321-juegos-sony-plastation-1-ps1-9) |
+| Pack 4 Jogos PlayStation 1 (PS1) Originais PAL | 25.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11163404282-pack-4-jogos-playstation-1-ps1-originais-pal) |
+| Monopoly Party - PlayStation 2 (PS2) PAL España | 8.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11164255826-monopoly-party-playstation-2-ps2-pal-espana) |
+| Lote juegos ps1 | 10.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11160477998-lote-juegos-ps1) |
+| PS One Sony PS1 + 2 mandos + 9 juegos originales | 240.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11172285788-ps-one-sony-ps1-2-mandos-9-juegos-originales) |
+| Nuevo! Slay the Princess: The Pristine Cut PS5 | 35.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11157737869-nuevo-slay-the-princess-the-pristine-cut-ps5) |
+| Nuevo! The adventures of Elliot Ps5 | 45.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11157751098-nuevo-the-adventures-of-elliot-ps5) |
+| Nuevo! Mega Man Legacy Collection PS4 | 40.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11157741977-nuevo-mega-man-legacy-collection-ps4) |
+| Playstation 1 | 50.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11167336634-playstation-1) |
+| Nuevo! Sifu Redemption Edición Nintendo Switch | 85.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11157767148-nuevo-sifu-redemption-edicion-nintendo-switch) |
+| Nuevo! Slay the Spire PS4 | 20.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11157729313-nuevo-slay-the-spire-ps4) |
+| Vendo lote de dos videojuegos clásicos de Disney para PlayStation 1 | 60.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11154174185-vendo-lote-de-dos-videojuegos-clasicos-de-disney-para-playstation-1) |
+| Nuevo! Devil May Cry 4 Special Edition PS4 | 50.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11157699722-nuevo-devil-may-cry-4-special-edition-ps4) |
+| Nuevo! That Time I Got Reincarnated as a Slime PS5 | 44.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11157664064-nuevo-that-time-i-got-reincarnated-as-a-slime-ps5) |
+| Nuevo! Stellar Blade PS5 Pal | 38.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11157711377-nuevo-stellar-blade-ps5-pal) |
+| NUEVO! Español. Yakuza 0 PS5 Director's Cut | 30.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11157689054-nuevo-espanol-yakuza-0-ps5-directors-cut) |
+| Lote Cajas y Manuales PS1 Crash, Digimon, Oddworld | 50.00 EUR | Satisfatório | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11153998262-lote-cajas-y-manuales-ps1-crash-digimon-oddworld) |
+| Lote consolas leer bien gracias | 135.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11167671622-lote-consolas-leer-bien-gracias) |
+| Nuevo! Steelbook Pack Silent Hill F & Townfall | 55.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11154996633-nuevo-steelbook-pack-silent-hill-f-townfall) |
+| 007 Tomorrow Never Dies – PlayStation 1 (PS1) PAL – Completo com manual | 13.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11143951344-007-tomorrow-never-dies-playstation-1-ps1-pal-completo-com-manual) |
+| R4: Ridge Racer Type 4 (PS1 PAL Esp) Completo 2 Discos + Memory Card 1MB | 50.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11117026705-r4-ridge-racer-type-4-ps1-pal-esp-completo-2-discos-memory-card-1mb) |
+| Lote 2 CDs PlayStation 1 - Revista oficial PlayStation n°85 y OPSM Demo 77 | 18.00 EUR | Satisfatório | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11150417610-lote-2-cds-playstation-1-revista-oficial-playstation-ndeg85-y-opsm-demo-77) |
+| Juegos Nintendo DS | 30.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11146703921-juegos-nintendo-ds) |
+| Legacy of Kain: Soul Reaver (PC cd- ROM)Completo en castellano( ponle precio tu ) | 1.00 EUR | Novo sem etiquetas | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11148688873-legacy-of-kain-soul-reaver-pc-cd-romcompleto-en-castellano-ponle-precio-tu) |
+| Lote jogos PlayStation 1 | 11.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11082698175-lote-jogos-playstation-1) |
+| Lote Castlevania Colección (Chronicles PS1 PAL, Symphony of the Night JAP, Dracula X PSP) | 420.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11127657750-lote-castlevania-coleccion-chronicles-ps1-pal-symphony-of-the-night-jap-dracula-x-psp) |
+| PlayStation 2 Fat + Accesorios(Con light gun) | 110.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11145786994-playstation-2-fat-accesorioscon-light-gun) |
+| Juegos Nintendo DS | 55.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11138655947-juegos-nintendo-ds) |
+| Consola Nintendo 64+ Mando + Expansion Pak + Lego racers | 90.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11153802248-consola-nintendo-64-mando-expansion-pak-lego-racers) |
+| Juegos psp | 50.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11134384267-juegos-psp) |
+| Lote 3 Juegos PS1 Japoneses K1 Revenge, Virtual Pro Wrestling y UFC | 12.00 EUR | Satisfatório | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11110208993-lote-3-juegos-ps1-japoneses-k1-revenge-virtual-pro-wrestling-y-ufc) |
+| Lote 2 juegos ps1 | 20.00 EUR | Bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11130552007-lote-2-juegos-ps1) |
+| Lote 6 Videojuegos PlayStation 1 (PS1) | 35.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11122439995-lote-6-videojuegos-playstation-1-ps1) |
+| Silent Hill F Steelbook. No game | 30.00 EUR | Muito bom | Bundle PT | [Open on Vinted](https://www.vinted.pt/items/11123100313-silent-hill-f-steelbook-no-game) |
