@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T14:25:34.183Z",
+    "generatedAt": "2026-12-13T17:25:19.961Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,23 +24,30 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 237,
+    "feedbackSuppressedCount": 245,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 140,
+      "terminal-card:wanted-only": 4,
+      "terminal-card:unsupported-platform": 144,
       "terminal-card:per-item-catalogue": 10,
-      "terminal-card:standalone-accessory": 84,
-      "terminal-card:wanted-only": 3
+      "terminal-card:standalone-accessory": 87
     },
-    "directLinksFound": 1497,
-    "candidates": 2,
-    "eligible": 88,
-    "newCandidates": 2,
+    "directLinksFound": 1515,
+    "candidates": 1,
+    "eligible": 105,
+    "newCandidates": 1,
     "detailAttempts": 90,
-    "detailSuccesses": 90,
-    "detailFailures": 0,
-    "detailDeferred": 19465,
-    "reviewQueueRemaining": 19465,
-    "detailFailureDetails": [],
+    "detailSuccesses": 89,
+    "detailFailures": 1,
+    "detailDeferred": 19477,
+    "reviewQueueRemaining": 19477,
+    "detailFailureDetails": [
+      {
+        "id": "IDJGj3S",
+        "status": 410,
+        "retryable": false,
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/consola-sega-master-system-ii-acessrios-IDJGj3S.html"
+      }
+    ],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -75,7 +82,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -85,7 +92,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 88,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,7 +103,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 88,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -140,7 +147,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -152,7 +159,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -207,7 +214,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -240,7 +247,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -262,7 +269,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -272,7 +279,7 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -305,7 +312,7 @@
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 94,
+          "uniqueIds": 91,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -339,7 +346,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -360,7 +367,7 @@
           "query": "game boy consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -405,7 +412,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -415,7 +422,7 @@
           "query": "nintendo 3ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -427,7 +434,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -448,7 +455,7 @@
           "query": "zelda jogo nintendo",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
+          "uniqueIds": 44,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,47 +476,48 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 93,
-      "attemptedListings": 6,
-      "completedThisRun": 93,
+      "queuedForVisual": 89,
+      "attemptedListings": 2,
+      "completedThisRun": 89,
       "cacheHitsThisRun": 87,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
       "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 29,
+      "imagesSelected": 11,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 47015,
+      "elapsedMs": 9218,
       "provider": {
-        "apiRequests": 8,
+        "apiRequests": 3,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
         "primaryApiRequests": 1,
-        "fallbackApiRequests": 7,
+        "fallbackApiRequests": 2,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 1,
-        "transientRetries": 1,
+        "fallbackTransientRetries": 0,
+        "transientRetries": 0,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 238
+        "completed": 242,
+        "missing": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 1,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -518,60 +526,56 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJGiBU",
-      "url": "https://www.olx.pt/d/anuncio/cabo-link-game-boy-advance-gba-sp-verde-translcido-retro-pokmon-multijogador-IDJGiBU.html",
-      "title": "Cabo Link Game Boy Advance / GBA SP – Verde Translúcido Retro (Pokémon/Multijogador)",
-      "description": "Se é fã da Nintendo e quer reviver as grandes jogatinas do início dos anos 2000, este acessório é indispensável! Vendo cabo de ligação Link Cable compatível com as consolas Nintendo Game Boy Advance (GBA) e Game Boy Advance SP. O cabo conta com a estética clássica e nostálgica da era áurea dos videojogos portáteis: fichas em plástico verde translúcido e o cabo com blindagem interior prateada. Essencial para jogar em modo multijogador local com amigos ou para quem quer completar a Pokédex nas versões clássicas! Ideal para: • Trocas e Combates Pokémon: Compatível com as versões Pokémon Ruby, Sapphire, Emerald, FireRed e LeafGreen. • Jogos Multijogador: Perfeito para clássicos como Mario Kart: Super Circuit, The Legend of Zelda: Four Swords, Advance Wars, Bomberman, entre outros. Especificações Técnicas: • Plataforma: Game Boy Advance / GBA SP (liga na porta EXT da consola) • Design: Verde transparente com cabo blindado cinzento/prateado (estilo MadCatz/Pelican da época) • Estado: Novo. Os pinos interiores encontram-se direitos e limpos, sem oxidação.",
-      "price": 25,
+      "id": "IDJylA4",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-wii-IDJylA4.html",
+      "title": "Lote de jogos Wii",
+      "description": "Conjunto de jogos para a Wii. - Wii Sports - Wii Sports Resort - Link's Crossbow Training - RedSteel - WiiFit Plus x2 - SceneIt? - Green Lantern - Rise of the Manhunters - We Sing - u'Draw Studio - instant Artist - Hunting Challenge - Pictionary - WiiParty - Active 2 NOTA: Apenas vendo o conjunto completo",
+      "price": 20,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/d7l9w78h3xus1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/eeg9x852wpy83-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/d7l9w78h3xus1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gbf5y3pv03071-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vv6as60wpbfc2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/lr7jkjwak15l1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4cx870olpf371-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/d7l9w78h3xus1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/eeg9x852wpy83-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4rqom0uab94t-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wslhqlo7gz973-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/05d5abiadzrt-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/eeg9x852wpy83-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T14:34:01.602Z",
+      "fetchedAt": "2026-12-13T17:32:29.188Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Cabo Link Game Boy Advance / GBA SP – Verde Translúcido Retro (Pokémon/Multijogador)",
-        "advertisedPlatform": "GBA SP",
-        "advertisedPrice": 25,
+        "advertisedTitle": "Lote de jogos Wii",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 20,
         "currency": "EUR",
-        "description": "Se é fã da Nintendo e quer reviver as grandes jogatinas do início dos anos 2000, este acessório é indispensável! Vendo cabo de ligação Link Cable compatível com as consolas Nintendo Game Boy Advance (GBA) e Game Boy Advance SP. O cabo conta com a estética clássica e nostálgica da era áurea dos videojogos portáteis: fichas em plástico verde translúcido e o cabo com blindagem interior prateada. Essencial para jogar em modo multijogador local com amigos ou para quem quer completar a Pokédex nas versões clássicas! Ideal para: • Trocas e Combates Pokémon: Compatível com as versões Pokémon Ruby, Sapphire, Emerald, FireRed e LeafGreen. • Jogos Multijogador: Perfeito para clássicos como Mario Kart: Super Circuit, The Legend of Zelda: Four Swords, Advance Wars, Bomberman, entre outros. Especificações Técnicas: • Plataforma: Game Boy Advance / GBA SP (liga na porta EXT da consola) • Design: Verde transparente com cabo blindado cinzento/prateado (estilo MadCatz/Pelican da época) • Estado: Novo. Os pinos interiores encontram-se direitos e limpos, sem oxidação.",
+        "description": "Conjunto de jogos para a Wii. - Wii Sports - Wii Sports Resort - Link's Crossbow Training - RedSteel - WiiFit Plus x2 - SceneIt? - Green Lantern - Rise of the Manhunters - We Sing - u'Draw Studio - instant Artist - Hunting Challenge - Pictionary - WiiParty - Active 2 NOTA: Apenas vendo o conjunto completo",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/d7l9w78h3xus1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gbf5y3pv03071-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vv6as60wpbfc2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/lr7jkjwak15l1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4cx870olpf371-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/d7l9w78h3xus1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/eeg9x852wpy83-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4rqom0uab94t-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wslhqlo7gz973-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/05d5abiadzrt-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/eeg9x852wpy83-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
           "soldSignal": false,
-          "exclusionSignal": true,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
-          "exclusions": [
-            "oxidacao"
-          ]
+          "exclusions": []
         },
         "visualEvidence": [
           {
-            "type": "accessory",
-            "label": "Game Boy Advance Link Cable",
-            "platform": "GBA",
+            "type": "game",
+            "label": "Wii Sports",
+            "platform": "Wii",
             "edition": null,
-            "region": null,
-            "confidence": 0.95,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -581,12 +585,177 @@
             "packagingOnly": false
           },
           {
-            "type": "accessory",
-            "label": "Game Boy Advance Link Cable",
-            "platform": "GBA",
+            "type": "game",
+            "label": "Wii Sports Resort",
+            "platform": "Wii",
             "edition": null,
-            "region": null,
-            "confidence": 0.95,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Link's Crossbow Training",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Red Steel",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Wii Fit Plus",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Scene It? Bright Lights! Big Screen!",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Green Lantern: Rise of the Manhunters",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "We Sing",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Wii Fit Plus",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "uDraw Studio: Instant Artist",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Hunting Challenge",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pictionary",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Wii Party",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
@@ -596,58 +765,13 @@
             "packagingOnly": false
           },
           {
-            "type": "accessory",
-            "label": "Game Boy Advance Link Cable",
-            "platform": "GBA",
+            "type": "game",
+            "label": "EA Sports Active 2",
+            "platform": "Wii",
             "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Game Boy Advance Link Cable",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Game Boy Advance Link Cable",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Game Boy Advance Link Cable",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 5,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -665,8 +789,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Cabo Link Game Boy Advance / GBA SP – Verde Translúcido Retro (Pokémon/Multijogador)",
-          "advertisedPlatform": "GBA SP",
+          "advertisedTitle": "Lote de jogos Wii",
+          "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -675,67 +799,35 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
+        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "GBA SP",
-      "identifiedTarget": "GBA SP",
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 60,
+      "discoveryPriority": 45,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Console Lead",
-          "query": "game boy consola",
+          "label": "Wii U",
+          "query": "jogos wii u",
           "overlapTerms": [
-            "boy"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
-          "overlapTerms": [
-            "boy",
-            "advance"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance sp",
-          "overlapTerms": [
-            "boy",
-            "advance",
-            "sp"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "overlapTerms": [
-            "boy"
+            "wii"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 60,
-      "dealScore": 45,
-      "effectivePrice": 25,
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 75,
+      "effectivePrice": 20,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": 25,
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
         "saleMode": "advertised",
         "note": null
       },
@@ -743,32 +835,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "consola nintendo jogos"
-        },
-        {
-          "label": "Console Lead",
-          "query": "super nintendo consola"
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy consola"
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance consola"
-        },
-        {
-          "label": "Console Lead",
-          "query": "game boy advance sp"
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy"
+          "label": "Wii U",
+          "query": "jogos wii u"
         }
       ],
       "verdict": "REVIEW",
@@ -781,9 +849,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
+        "headlinePriceEur": 20,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
+        "effectivePriceEur": 20,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -793,184 +861,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-11-03T05:24:39.552Z",
-        "detailSelectedAt": "2026-12-13T14:31:33.375Z",
-        "detailFetchedAt": "2026-12-13T14:34:01.602Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 204
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLgnG",
-      "url": "https://www.olx.pt/d/anuncio/zelda-ocarina-of-time-IDJLgnG.html",
-      "title": "Zelda Ocarina of Time",
-      "description": "Jogo usado, em excelente estado. Versão Foil Entrego em mãos na zona de Vila do Conde e Póvoa de Varzim.",
-      "price": 55,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/atjuktm1hlil1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/atjuktm1hlil1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/96q83grsgano2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/h7eqiw1972hw2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/uw5idr6byroq1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/d1rees26zetg-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/atjuktm1hlil1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-13T08:33:33.324Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Zelda Ocarina of Time",
-        "advertisedPlatform": null,
-        "advertisedPrice": 55,
-        "currency": "EUR",
-        "description": "Jogo usado, em excelente estado. Versão Foil Entrego em mãos na zona de Vila do Conde e Póvoa de Varzim.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/atjuktm1hlil1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/96q83grsgano2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/h7eqiw1972hw2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/uw5idr6byroq1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/d1rees26zetg-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/atjuktm1hlil1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Ocarina of Time",
-            "platform": "Switch",
-            "edition": "Foil",
-            "region": "PAL",
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": false,
-            "fakeRisk": true,
-            "packagingOnly": false
-          },
-          {
-            "type": "fake-risk",
-            "label": "Custom/Fake Nintendo Switch 2 game release",
-            "platform": "Switch",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": false,
-            "fakeRisk": true,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda: Ocarina of Time",
-        "visualPlatform": "Switch",
-        "visualEdition": "Foil",
-        "visualRegion": "PAL",
-        "visualConfidence": 0.9,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda Ocarina of Time",
-          "advertisedPlatform": null,
-          "visualTitle": "The Legend of Zelda: Ocarina of Time",
-          "visualPlatform": "Switch",
-          "visualEdition": "Foil",
-          "visualRegion": "PAL",
-          "visualConfidence": 0.9,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda NES",
-          "query": "zelda nes",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 10,
-      "effectivePrice": 55,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 55,
-        "effectivePrice": 55,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Zelda NES",
-          "query": "zelda nes"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 55,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 55,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-12T20:25:31.785Z",
-        "detailSelectedAt": "2026-12-12T20:30:53.780Z",
-        "detailFetchedAt": "2026-12-13T08:33:33.324Z",
+        "firstDirectObservedAt": "2026-12-13T17:25:19.961Z",
+        "detailSelectedAt": "2026-12-13T17:30:36.653Z",
+        "detailFetchedAt": "2026-12-13T17:32:29.188Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -980,5 +873,5 @@
       }
     }
   ],
-  "generationId": "3b01493f-8078-4c0d-9858-2c9d5fad1135"
+  "generationId": "6bc1da3e-d53a-46e6-99ff-20165103b7e7"
 }
