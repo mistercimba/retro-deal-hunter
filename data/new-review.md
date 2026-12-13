@@ -1,31 +1,30 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-13T10:22:30.671Z
+Generated: 2026-12-13T11:22:48.259Z
 Detail provider: direct-browser
-New candidates received: 93
+New candidates received: 97
 Carried from previous queue: 299
-Review queue considered: 392
-Uncached candidates before retention: 392
+Review queue considered: 396
+Uncached candidates before retention: 396
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 92 (0 stale + 92 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 96 (0 stale + 96 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Gamecube noire en boîte . Console + jeu Zelda | 150.00 EUR | — | GameCube explicit/inferred in search listing | Gamecube noire en boîte . Console + jeu Zelda - Je vend ma Console gamecube C.I.B + jeu Zelda . Du Japon . Parfait état de fonctionnement . Testée fonctionnelle . Envoi express et soigné. N’hésitez p… | — | [Open on Vinted](https://www.vinted.pt/items/11178570709-gamecube-noire-en-boite-console-jeu-zelda) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
+- Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
@@ -33,7 +32,6 @@ Terminal detail failures evicted: 0
 - Pack Game Cube violette - 2 manettes - 6 jeux dont Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube noire + 5 jeux dont Zelda Twilight Princess et Wind Waker — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube violette + 16 jeux donc Zelda Collector — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Nintendo gamecube et jeux zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo GameCube Platinum Zelda Limited Edition Pak CIB + Memory Card + 4 Games — remains in bounded persistent queue; detail budget exhausted for this run
 - Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 Zelda + Gamecube complète — remains in bounded persistent queue; detail budget exhausted for this run
@@ -263,10 +261,10 @@ Terminal detail failures evicted: 0
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 9 jeux Nintendo Gc gamecube game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -283,13 +281,13 @@ Terminal detail failures evicted: 0
 - Lot de 4 jeux Gamecube version USA — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube – WarioWare & Naruto 2 – Japon NTSC-J Complets — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 14 jeux vidéo : 13 jeux Xbox 360 + 1 GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Nintendo GameCube (3x Harry Potter + Enter the Matrix) - PAL — remains in bounded persistent queue; detail budget exhausted for this run
@@ -300,16 +298,16 @@ Terminal detail failures evicted: 0
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +323,7 @@ Terminal detail failures evicted: 0
 - Lot gamecube hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux pour console Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Gems Collection Gamecube USA — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Console Nintendo gamecube et jeux zelda — Vinted public item returned HTTP 404; removed from persistent queue
