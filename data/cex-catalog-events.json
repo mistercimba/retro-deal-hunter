@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-12T21:48:44.487Z",
-    "catalogGeneratedAt": "2026-12-12T21:48:42.783Z",
+    "generatedAt": "2026-12-13T01:48:48.676Z",
+    "catalogGeneratedAt": "2026-12-13T01:48:47.382Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5241,
+    "currentOnlineCount": 5240,
     "trackedProductCount": 16539,
-    "eventCount": 2,
+    "eventCount": 5,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 1,
-      "OUT_OF_STOCK": 1,
+      "RESTOCK": 2,
+      "OUT_OF_STOCK": 3,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,23 +24,53 @@
   "events": [
     {
       "type": "OUT_OF_STOCK",
-      "key": "Switch|5055957703745",
-      "at": "2026-12-12T21:48:44.487Z",
+      "key": "PS1|SPS1G628AB",
+      "at": "2026-12-13T01:48:48.676Z",
       "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5055957703745",
-      "boxName": "Mortal Shell",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5055957703745"
+      "platform": "PS1",
+      "boxId": "SPS1G628AB",
+      "boxName": "Tomb Raider, Platinum Ed., + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G628AB"
     },
     {
       "type": "RESTOCK",
-      "key": "Wii|7340044301101M",
-      "at": "2026-12-12T21:48:44.487Z",
+      "key": "PS2|5060050940942",
+      "at": "2026-12-13T01:48:48.676Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5060050940942",
+      "boxName": "King of Fighters: Maximum Impact",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060050940942"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|SLEGPS2S1668B",
+      "at": "2026-12-13T01:48:48.676Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S1668B",
+      "boxName": "Silent Hill 2 (2 Disc), + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1668B"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5021290099883",
+      "at": "2026-12-13T01:48:48.676Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5021290099883",
+      "boxName": "Fantasian Neo Dimension",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5021290099883"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|5060015539273",
+      "at": "2026-12-13T01:48:48.676Z",
       "freshnessState": "live-confirmed",
       "platform": "Wii",
-      "boxId": "7340044301101M",
-      "boxName": "We Dance (With Mat)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=7340044301101M"
+      "boxId": "5060015539273",
+      "boxName": "PDC World Championship Darts 2009",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060015539273"
     }
   ]
 }
