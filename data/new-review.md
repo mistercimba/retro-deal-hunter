@@ -1,33 +1,30 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-13T08:22:36.053Z
+Generated: 2026-12-13T09:25:34.181Z
 Detail provider: direct-browser
-New candidates received: 73
+New candidates received: 53
 Carried from previous queue: 299
-Review queue considered: 372
-Uncached candidates before retention: 370
+Review queue considered: 352
+Uncached candidates before retention: 352
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 70 (0 stale + 70 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 52 (0 stale + 52 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Libretto Zelda 2 nes ita | 70.00 EUR | — | NES confirmed | Libretto Zelda 2 nes ita - Ottimo per completare il gioci | — | [Open on Vinted](https://www.vinted.pt/items/10417053207-libretto-zelda-2-nes-ita) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Nintendo GameCube Platinum pucée – Pack Custom Zelda The Wind Waker – Swiss / SD2SP2 — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube noire en boîte . Console + jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +322,8 @@ Terminal detail failures evicted: 0
 - Lot jeux vidéo nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 notices International Superstar Soccer Pro – PlayStation 1 (PS1) — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de jaquettes et documents originaux – International Superstar Soccer Pro 98 – PS1 – Konami – PAL — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Skipped before details
+## Detail errors
 
-- Brochure publicitaire Pro Evolution Soccer 2 – PES 2 – Konami / Umbro – PlayStation 2 — Obvious non-game/accessory/packaging listing
-- Dépliant officiel Namco - 100% original Sony ps1 pal français - flyer - oem — Obvious non-game/accessory/packaging listing
+- The Legend of Zelda (NES) — Vinted public item returned HTTP 404; removed from persistent queue
