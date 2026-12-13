@@ -1,6 +1,161 @@
 {
   "version": 1,
   "entries": {
+    "6cada733079d8c8aa0eb2973b809446f890c269ef803a1a08a3017d2b0f86381": {
+      "createdAt": "2026-12-13T22:23:32.169Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Smash Court Tennis Pro Tournament 2",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "7898c361f28f4e675bf3e2491437eb8b7e21b9469197227aaf86b40470dbea7c": {
+      "createdAt": "2026-12-13T22:23:22.723Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Game Boy DMG-01",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Link's Awakening",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "f684efc1190e9215255cbc84332aa3b4361036631015ec36ff6d3de06b2ee183": {
+      "createdAt": "2026-12-13T22:23:10.066Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "daf3d04ba5bcb2eec1f8ac21a2c52e897345e923932b35f280cde391e7fb1b72": {
+      "createdAt": "2026-12-13T22:23:04.975Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "PlayStation 2 Slim Console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "9992b4ce83aff6d28d3ae862c30f063732ee233e6b072f99f46b79354cf47051": {
+      "createdAt": "2026-12-13T22:23:01.539Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo GameCube",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Game Boy Player",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "d856dbcc6e47bc8b136c8a249118596685917ae04a138b635b58f3a9747d4589": {
+      "createdAt": "2026-12-13T22:22:53.551Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda Collection 7-in-1",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        },
+        {
+          "type": "repro-risk",
+          "label": "Reproduction custom game cartridge and case",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
     "4dedfad49d9db7eddaf0e32af8fafbeebd6bfa7f898753afdf0f13689978e7bc": {
       "createdAt": "2026-12-13T21:23:35.555Z",
       "model": "gemini-3.5-flash-lite",
@@ -83703,5 +83858,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-13T21:23:35.555Z"
+  "updatedAt": "2026-12-13T22:23:32.169Z"
 }
