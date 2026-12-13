@@ -1,6 +1,177 @@
 {
   "version": 1,
   "entries": {
+    "d8da549234f5af4acea093034b21573e9cf651c6ae68f09e358f1a9eb32e0786": {
+      "createdAt": "2026-12-13T16:24:04.244Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Game & Watch: The Legend of Zelda",
+          "platform": "Game & Watch",
+          "edition": null,
+          "region": null,
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "2cbb29df1750e189b01a7727a913d26826184726c292fe62f749b1ac85ee92b5": {
+      "createdAt": "2026-12-13T16:23:56.281Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Art of Fighting",
+          "platform": "Mega Drive",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "1832fdf92dbe11f31330408aac07c8f9bc2941994ae59e31a719906458434297": {
+      "createdAt": "2026-12-13T16:23:49.180Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Sonic Gems Collection",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "f1b66f6722ad205390aa00022caee9bd5ebe532fc14ba27f67199a9d6ab88b1f": {
+      "createdAt": "2026-12-13T16:23:42.332Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo GameCube Game Wallet",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "0af56e188eb4efa5ae30bcff607d45dfdbcdcb21fb95c7e85cc68151515e05fd": {
+      "createdAt": "2026-12-13T16:23:35.833Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Oracle of Seasons",
+          "platform": "Game Boy Color",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Link's Awakening DX",
+          "platform": "Game Boy Color",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Oracle of Ages",
+          "platform": "Game Boy Color",
+          "edition": null,
+          "region": "NTSC-U",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "3 games",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 3,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "cb78df28aeb7cd5f7b29c6f1a5ca02ccd8de6f247c23f98f550c1887525fd0e1": {
+      "createdAt": "2026-12-13T16:23:27.563Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda",
+          "platform": "NES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "ee05a944a9e5f14dd0da9d722d06e78a9f98399bb2abb9212581df59a68e418c": {
       "createdAt": "2026-12-13T15:23:20.619Z",
       "model": "gemini-3.5-flash-lite",
@@ -81930,5 +82101,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-13T15:23:20.619Z"
+  "updatedAt": "2026-12-13T16:24:04.244Z"
 }

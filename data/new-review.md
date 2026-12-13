@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-13T15:22:39.862Z
+Generated: 2026-12-13T16:23:18.438Z
 Detail provider: direct-browser
-New candidates received: 117
+New candidates received: 113
 Carried from previous queue: 299
-Review queue considered: 416
-Uncached candidates before retention: 416
+Review queue considered: 412
+Uncached candidates before retention: 411
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 116 (0 stale + 116 over capacity)
+Evicted by queue retention: 111 (0 stale + 111 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -26,6 +26,7 @@ No queued candidates have item details available yet.
 
 - The legend of Zelda collection 7en1 Nintendo game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack Zelda – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - 3 jeux Univers Super Mario & Zelda Nintendo Switch ( Neuf sous blister ) possible à 40 l'unité — remains in bounded persistent queue; detail budget exhausted for this run
@@ -38,7 +39,6 @@ No queued candidates have item details available yet.
 - Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack GameCube+ Zelda windwaker et Twilight princess — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
@@ -133,6 +133,7 @@ No queued candidates have item details available yet.
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES console — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes cib — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes 🚫vintedGo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II the adventure of Link NES palmattel con scatola — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,8 +323,11 @@ No queued candidates have item details available yet.
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 6 jeux GameCube course – Crazy Taxi, Need for Speed Underground 2, Tony Hawk's 1 & 2, Burnout — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Lot 2 Zelda + Gamecube complète — Vinted public item returned HTTP 404; removed from persistent queue
+- Console Nintendo GameCube - Pak Platine + 3 Jeux (Resident Evil, Zelda) — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Support pour les cartouches sega megadrive — Obvious non-game/accessory/packaging listing
