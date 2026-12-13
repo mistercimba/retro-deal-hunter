@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-13T09:48:42.209Z",
-    "catalogGeneratedAt": "2026-12-13T09:48:40.544Z",
+    "generatedAt": "2026-12-13T13:48:56.188Z",
+    "catalogGeneratedAt": "2026-12-13T13:48:54.476Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5240,
+    "currentOnlineCount": 5242,
     "trackedProductCount": 16539,
-    "eventCount": 0,
+    "eventCount": 12,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
-      "OUT_OF_STOCK": 0,
+      "RESTOCK": 7,
+      "OUT_OF_STOCK": 5,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,5 +21,126 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "3DS|045496475864",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "3DS",
+      "boxId": "045496475864",
+      "boxName": "Yo-Kai Watch 2: Mentespectros",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496475864"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|5030935066616",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5030935066616",
+      "boxName": "The Sims 2 Apartment Pets",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030935066616"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "DS|5060121822375",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5060121822375",
+      "boxName": "Final Fantasy XII - Revenant Wings",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060121822375"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|5060125483848",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5060125483848",
+      "boxName": "Astroboy The Video Game",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125483848"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "GameCube|SLEGGCS167C",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "GameCube",
+      "boxId": "SLEGGCS167C",
+      "boxName": "Mario Kart Double Dash (Com Zelda Bonus Disc), Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGGCS167C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030942049190",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030942049190",
+      "boxName": "Need For Speed Most Wanted Black Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|711719907121",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "711719907121",
+      "boxName": "Ratchet & Clank Size Matters",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=711719907121"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3391892031492",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3391892031492",
+      "boxName": "One Piece Odyssey",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3391892031492"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|5051892023146",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5051892023146",
+      "boxName": "Legend of the Guardians - The owls of gahoole",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5051892023146"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|5060057025406",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5060057025406",
+      "boxName": "Gottlieb Pinball Classics",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060057025406"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|5603625265196",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5603625265196",
+      "boxName": "Barbie and the Three Musketeers",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625265196"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|9006113182054",
+      "at": "2026-12-13T13:48:56.188Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "9006113182054",
+      "boxName": "Pet Pals Animal Doctor",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=9006113182054"
+    }
+  ]
 }
