@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T12:24:13.310Z",
-    "sourceReviewGeneratedAt": "2026-12-14T12:23:18.018Z",
-    "sourceCandidatesGeneratedAt": "2026-12-14T12:21:22.655Z",
+    "generatedAt": "2026-12-14T13:24:02.763Z",
+    "sourceReviewGeneratedAt": "2026-12-14T13:22:57.801Z",
+    "sourceCandidatesGeneratedAt": "2026-12-14T13:21:29.667Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 124,
-    "visualInputCount": 125,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 103,
+    "visualInputCount": 103,
     "enabled": true,
-    "eligibleCount": 125,
+    "eligibleCount": 103,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 9,
-      "gamecube": 25,
-      "ps1-ps2": 72,
-      "bundle": 14,
-      "other": 5
+      "zelda-nes": 2,
+      "zelda-other": 1,
+      "gamecube": 1,
+      "ps1-ps2": 95,
+      "bundle": 3,
+      "other": 1
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
+      "zelda-nes": 2,
       "zelda-other": 1,
-      "gamecube": 3,
+      "gamecube": 1,
       "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 8,
-      "gamecube": 22,
-      "ps1-ps2": 71,
-      "bundle": 13,
-      "other": 5
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 94,
+      "bundle": 2,
+      "other": 1
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 119,
+    "deferredByBudget": 97,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "primaryApiRequests": 4,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 2,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,255 +73,28 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 0
+      "listingTimeouts": 1
     },
-    "itemCount": 6,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11120477310",
-      "title": "Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte",
-      "price": "500.00",
+      "listingId": "11212394477",
+      "title": "The adventure of Link Zelda 2 sur Nintendo NES",
+      "price": "139.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11120477310-pack-console-nintendo-gamecube-platine-zelda-wind-waker-edition-limitee-complet-carte",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11212394477-the-adventure-of-link-zelda-2-sur-nintendo-nes",
       "components": [
         {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": "Platinum",
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 5,
-          "sourceImageIndexes": [
-            5
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Pak Édition Limitée The Legend of Zelda: The Wind Waker",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": "Limited Edition",
+          "label": "Zelda II: The Adventure of Link",
+          "type": "game",
+          "platform": "NES",
+          "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte - Bonjour,",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Le fourreau cartonné collector The Legend of Zelda: The Wind Waker - Pak Édition Limitée en très bon état (usure légère normale aux coins, voir photos)",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "La boîte intérieure blanche Nintendo GameCube Limited Edition Platinum en excellent état",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Toutes les cales en carton et sachets plastiques d'origine",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "La console Nintendo GameCube couleur Platine (Silver) — testée et 100 % fonctionnelle",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "La manette officielle Nintendo GameCube Platine",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Le bloc d'alimentation secteur et le câble vidéo AV/Péritel d'origine",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Le jeu The Legend of Zelda: The Wind Waker (Édition Limitée) complet en boîte avec notice et ses 2 disques :",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Disque 1 : The Legend of Zelda: The Wind Waker",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Disque 2 (Bonus) : The Legend of Zelda: Ocarina of Time + Ocarina of Time Master Quest",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Les notices et documents d'origine de la console",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Bonus inclus : 1 Carte Mémoire officielle Nintendo GameCube 59 blocs dans sa boîte d'origine",
-            "quantity": 1,
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 5,
-            "sourceImageIndexes": [
-              5
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Pak Édition Limitée The Legend of Zelda: The Wind Waker",
-            "platform": "GameCube",
-            "edition": "Limited Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          }
-        ],
-        "parsedComponentCount": 14,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "bullet",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 500,
-        "signals": {
-          "totalUnits": 14,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 35.71,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.028
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 500,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "52fe9306aaf218485af25e19afe330147a928829a4f68feaddd2f5d16b650448"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11177092057",
-      "title": "Lot de 2 cartes mémoire",
-      "price": "6.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11177092057-lot-de-2-cartes-memoire",
-      "components": [
-        {
-          "label": "Nintendo GameCube Memory Card",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Madrics GC 64MB Memory Card",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -330,52 +103,42 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Memory Card",
-            "platform": "GameCube",
+            "title": "Zelda II: The Adventure of Link",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Madrics GC 64MB Memory Card",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 6,
+        "effectiveListingPrice": 139,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3,
+          "bundleUnitPrice": 139,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
+          "identifiedValueDensity": 0.0072
         },
         "evidence": {
           "positive": {
@@ -384,508 +147,109 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 6,
+            "listingWideAskingPrice": 139,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "17cacad10b1a42e3a99196f0c4373298ba81edc7c303cbe2de97298e1ec6d6c9"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11199900645",
-      "title": "Lot 6 jeux Gamecube",
-      "price": "25.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11199900645-lot-6-jeux-gamecube",
-      "components": [
-        {
-          "label": "Die Hard Vendetta",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA Football 2004",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Freekstyle",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Need for Speed: Hot Pursuit 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Shrek 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tony Hawk's Pro Skater 4",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Die Hard Vendetta",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA Football 2004",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Freekstyle",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Need for Speed: Hot Pursuit 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Shrek 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tony Hawk's Pro Skater 4",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 6,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 25,
-        "signals": {
-          "totalUnits": 6,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 4.17,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.24
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "12db2e36c90b4c5bed030903af845d827de41893d19e275c15e1055f459faf92"
+      "visualInputFingerprint": "69135599df2b9fc5fe4a948d058b5f1b9b69fc0d631786a2b21108b122fe42ee"
     },
     {
       "source": "vinted",
-      "listingId": "11198071808",
-      "title": "Lot jeux vidéo PlayStation gamecube",
+      "listingId": "11212570691",
+      "title": "PlayStation 2 - Hitman The Triple Hit Pack",
       "price": "30.00",
-      "currency": "EUR",
-      "platform": "Mega Drive",
-      "url": "https://www.vinted.pt/items/11198071808-lot-jeux-video-playstation-gamecube",
-      "components": [
-        {
-          "label": "007: Quitte ou Double",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Legaia 2: Duel Saga",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Sega Mega Drive Ultimate Collection",
-          "type": "game",
-          "platform": "PS3",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "007: Quitte ou Double",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Legaia 2: Duel Saga",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sega Mega Drive Ultimate Collection",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 10,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Mega Drive",
-        "category": "mega-drive",
-        "label": "Mega Drive",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "0311c5eb6bf72b9ae2053942380502c961c3943e8b6b04a4508eaefb300459d8"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11198748817",
-      "title": "Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices",
-      "price": "30.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11198748817-lot-2-jeux-nintendo-gamecube-dragon-ball-z-budokai-1-2-pal-notices",
-      "components": [
-        {
-          "label": "Dragon Ball Z Budokai",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": "Player's Choice",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Dragon Ball Z Budokai 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Dragon Ball Z Budokai",
-            "platform": "GameCube",
-            "edition": "Player's Choice",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Dragon Ball Z Budokai 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "cf898a23968be8105cd9abeb6a4704f6ec4a376dddfe035378b99fe3d3a4e451"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11211857738",
-      "title": "Lot SingStar PS2 – 3 jeux + 2 microphones",
-      "price": "80.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11211857738-lot-singstar-ps2-3-jeux-2-microphones",
+      "url": "https://www.vinted.pt/items/11212570691-playstation-2-hitman-the-triple-hit-pack",
       "components": [
         {
-          "label": "SingStar Microphones with USB Converter",
+          "label": "Hitman: The Triple Hit Pack",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Hitman: The Triple Hit Pack",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 30,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 30,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 30,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "df9cb6b7bb7f3b18f43ebd66c05756dd68baf0d7e0f4c70e349d5c804d44c06c"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11212223283",
+      "title": "Manette nintendo Game cube",
+      "price": "69.99",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11212223283-manette-nintendo-game-cube",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller Super Smash Bros. Edition",
           "type": "accessory",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar '80s",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar Pop",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
+          "platform": "GameCube",
+          "edition": "Super Smash Bros. Edition",
+          "region": "NTSC-J",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -895,54 +259,13 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "SingStar Microphones with USB Converter",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar '80s",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar Pop",
-            "platform": "PS2",
+            "title": "Nintendo GameCube Controller Super Smash Bros. Edition",
+            "platform": "GameCube",
+            "edition": "Super Smash Bros. Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -955,20 +278,24 @@
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 80,
+        "effectiveListingPrice": 69.99,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 20,
+          "bundleUnitPrice": 69.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
+          "identifiedValueDensity": 0.0143
         },
         "evidence": {
           "positive": {
@@ -977,15 +304,20 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 80,
+            "listingWideAskingPrice": 69.99,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "27724fbe3aab36ca1f7f5447a132693adce93b6ac9abca6d45bb7bf2e6c8db01"
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "eb1eed0c297919ffe328a6dcd9961af9257bca5cf0acdd75cbe612caa5e7b5d6"
     }
   ]
 }

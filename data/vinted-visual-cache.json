@@ -1,6 +1,125 @@
 {
   "version": 1,
   "entries": {
+    "dfc591282c4c56cb768010c4b008a0f12958b992d89879191b723814e9eab4fa": {
+      "createdAt": "2026-12-14T13:24:02.737Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Zelda II: The Adventure of Link",
+          "platform": "NES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "30f10e2fd8cc2370ca55cef4a4d3c1a999eeac15d4f719274bfa4e5cc34d0aa4": {
+      "createdAt": "2026-12-14T13:23:54.381Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Rad Racer",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Kung Fu",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "Lot de 6 Jeux Nintendo (NES)",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "count": 6,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "5064fc7b424ea93b3187f6db06eede4850f154dc7e011c90c01c2e19bff545eb": {
+      "createdAt": "2026-12-14T13:23:46.453Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Hitman: The Triple Hit Pack",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "bf987a5395810116058c3d368e849fa7313b03c2154374b026117f30534e4704": {
+      "createdAt": "2026-12-14T13:23:42.444Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo GameCube Controller Super Smash Bros. Edition",
+          "platform": "GameCube",
+          "edition": "Super Smash Bros. Edition",
+          "region": "NTSC-J",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "6bda89ce1c13a708f8ab3b96799894c40077f534416b9c7a9f9abdca3f6c60b1": {
+      "createdAt": "2026-12-14T13:23:32.884Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
     "990b7d1e927dcfa633c9ef5fbbd3c093afb07322f5ab4c5e7b9226ff232017f0": {
       "createdAt": "2026-12-14T12:24:13.282Z",
       "model": "gemini-3.5-flash-lite",
@@ -85322,5 +85441,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-14T12:24:13.282Z"
+  "updatedAt": "2026-12-14T13:24:02.737Z"
 }

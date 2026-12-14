@@ -1,35 +1,32 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T12:23:18.018Z
+Generated: 2026-12-14T13:22:57.801Z
 Detail provider: direct-browser
-New candidates received: 211
+New candidates received: 121
 Carried from previous queue: 299
-Review queue considered: 510
-Uncached candidates before retention: 500
+Review queue considered: 420
+Uncached candidates before retention: 420
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 200 (0 stale + 200 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 120 (0 stale + 120 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 10
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte | 500.00 EUR | — | GameCube explicit/inferred in search listing | Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte - Bonjour, Je vends le Pak Édition Limitée Nintendo GameCube Platine + The Legend of Zelda: The Wind Waker (ver… | — | [Open on Vinted](https://www.vinted.pt/items/11120477310-pack-console-nintendo-gamecube-platine-zelda-wind-waker-edition-limitee-complet-carte) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy FAT DMG-01 grise + Zelda – Console rétro coque neuve vitre neuve — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
-- Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -132,6 +129,7 @@ Terminal detail failures evicted: 0
 - Jeux zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo Funzionante ed originale — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The adventure of Link Zelda 2 sur Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo Funzionante ed originale — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -207,6 +205,7 @@ Terminal detail failures evicted: 0
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES versión española completo con mapa — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu nes the legend of Zelda player choice — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PC, Nintendo GameCube et PlayStation — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,17 +323,7 @@ Terminal detail failures evicted: 0
 - Lot 4 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux vidéo Nintendo gamecube game cube naruto 1 2 3 4 — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Skipped before details
+## Detail errors
 
-- Lot 2 nunchuk Wii blanc pour manettes Wii — Obvious non-game/accessory/packaging listing
-- Lot 2 nunchuk noir under control pour wii — Obvious non-game/accessory/packaging listing
-- Lot 2 nunchuk Wii blanc pour manettes Wii — Obvious non-game/accessory/packaging listing
-- Lot 2 nunchuk Wii blanc Nintendo pour manettes Wii — Obvious non-game/accessory/packaging listing
-- Lot 2 nunchuk Wii noir Nintendo pour manette Wii — Obvious non-game/accessory/packaging listing
-- Wii Sports Resort - Nintendo Wii [Boîte Seule] — Obvious non-game/accessory/packaging listing
-- Skylanders Swap Force - Nintendo Wii [Boîte Seule] — Obvious non-game/accessory/packaging listing
-- Mario Kart Wii - Nintendo Wii [Boîte Seule] — Obvious non-game/accessory/packaging listing
-- New Super Mario Bros Wii - Nintendo Wii [Boîte Seule] — Obvious non-game/accessory/packaging listing
-- Mario Party 9 - Nintendo Wii [Boîte Seule] — Obvious non-game/accessory/packaging listing
+- Gamecube pack Zelda édition limitée — Vinted public item returned HTTP 404; removed from persistent queue
