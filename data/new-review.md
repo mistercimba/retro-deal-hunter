@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T10:22:22.008Z
+Generated: 2026-12-14T11:22:47.185Z
 Detail provider: direct-browser
-New candidates received: 28
+New candidates received: 63
 Carried from previous queue: 299
-Review queue considered: 327
-Uncached candidates before retention: 326
+Review queue considered: 362
+Uncached candidates before retention: 362
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 26 (0 stale + 26 over capacity)
+Evicted by queue retention: 62 (0 stale + 62 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda Switch | 3 jeux Univers Super Mario & Zelda Nintendo Switch ( Neuf sous blister ) possible à 40 l'unité | 120.00 EUR | — | Switch explicit/inferred in search listing | 3 jeux Univers Super Mario & Zelda Nintendo Switch ( Neuf sous blister ) possible à 40 l'unité - Je vends ce lot de 3 jeux Nintendo Switch : Super Mario RPG, Paper Mario et The Legend of Zelda: Echoe… | — | [Open on Vinted](https://www.vinted.pt/items/11200605947-3-jeux-univers-super-mario-zelda-nintendo-switch-neuf-sous-blister-possible-a-40-lunite) |
+| Zelda GBC | Pack Zelda – Game Boy Color | 30.00 EUR | — | GBC confirmed | Pack Zelda – Game Boy Color - Juegos repro de fabricación actual, en perfecto estado y funcionan perfectamente. Incluye: Oracle of Ages, Oracle of Seasons y Link's Awakening DX. 🇬🇧 Idioma: inglés. … | — | [Open on Vinted](https://www.vinted.pt/items/11201209617-pack-zelda-game-boy-color) |
 
 ## Deferred
 
-- Pack Zelda – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy FAT DMG-01 grise + Zelda – Console rétro coque neuve vitre neuve — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
@@ -123,11 +122,11 @@ Terminal detail failures evicted: 0
 - Zelda en boite NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Carte The Legend of Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 de la Nintendo NES versión europea — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes cib — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda NES console — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes 🚫vintedGo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II the adventure of Link NES palmattel con scatola — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,10 +321,7 @@ Terminal detail failures evicted: 0
 - Nintendo GameCube + 48 games — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Link's Awakening DX – GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Oracle of Seasons – GBC — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Game Boy Color Atomic Purple + Zelda 🎮 | Retro Gaming Klassiker — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoire PlayStation 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 7 Jeux PS1 [Jap] — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 15 Jeux PS1 [Jap] — remains in bounded persistent queue; detail budget exhausted for this run
-- Playstation 1 PS1 Original Console — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Lot n°8 – 57 jeux PC rétro – Diablo, Warcraft, Guild Wars, Tomb Raider, Warhammer — Explicit unsupported platform in title
