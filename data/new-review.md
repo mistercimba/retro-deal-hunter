@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T11:22:47.185Z
+Generated: 2026-12-14T12:23:18.018Z
 Detail provider: direct-browser
-New candidates received: 63
+New candidates received: 211
 Carried from previous queue: 299
-Review queue considered: 362
-Uncached candidates before retention: 362
+Review queue considered: 510
+Uncached candidates before retention: 500
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 62 (0 stale + 62 over capacity)
+Evicted by queue retention: 200 (0 stale + 200 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 10
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBC | Pack Zelda – Game Boy Color | 30.00 EUR | — | GBC confirmed | Pack Zelda – Game Boy Color - Juegos repro de fabricación actual, en perfecto estado y funcionan perfectamente. Incluye: Oracle of Ages, Oracle of Seasons y Link's Awakening DX. 🇬🇧 Idioma: inglés. … | — | [Open on Vinted](https://www.vinted.pt/items/11201209617-pack-zelda-game-boy-color) |
+| Zelda GameCube | Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte | 500.00 EUR | — | GameCube explicit/inferred in search listing | Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte - Bonjour, Je vends le Pak Édition Limitée Nintendo GameCube Platine + The Legend of Zelda: The Wind Waker (ver… | — | [Open on Vinted](https://www.vinted.pt/items/11120477310-pack-console-nintendo-gamecube-platine-zelda-wind-waker-edition-limitee-complet-carte) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy FAT DMG-01 grise + Zelda – Console rétro coque neuve vitre neuve — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
@@ -69,8 +68,8 @@ Terminal detail failures evicted: 0
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda - Jeu Nintendo Nes FRA - Avec Fourreau - 100% Authentique & Fonctionnel — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES cartouche dorée PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda - Jeu Nintendo Nes FRA - Avec Fourreau - 100% Authentique & Fonctionnel — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -229,6 +228,7 @@ Terminal detail failures evicted: 0
 - Lot gamecube game cube nintendo gc jeux les sims pochette boite mini cd fifa 2005 jaquette — remains in bounded persistent queue; detail budget exhausted for this run
 - vis et pièces internes en métal en lot dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeu game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube : FIFA Football 2003 & FIFA 06 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -241,6 +241,7 @@ Terminal detail failures evicted: 0
 - Lote retro videojuegos mando Genius juegos PSP y GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de deux jeux gamecube gang de requins et Winnie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -264,11 +265,13 @@ Terminal detail failures evicted: 0
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux Nintendo GameCube - Spider-Man 2 - Narnia - Les Indestructibles FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 9 jeux Nintendo Gc gamecube game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 5 jeux vidéo PC et Nintendo GameCube (rétro) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jaquette Nintendo Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
@@ -277,9 +280,11 @@ Terminal detail failures evicted: 0
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 6 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version USA — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 boîtiers Mario gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
@@ -289,6 +294,9 @@ Terminal detail failures evicted: 0
 - Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 4 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux vidéo PlayStation gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Nintendo GameCube (3x Harry Potter + Enter the Matrix) - PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -316,12 +324,17 @@ Terminal detail failures evicted: 0
 - Lot 4 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 2 jeux Nintendo GameCube : — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo GameCube + 48 games — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Link's Awakening DX – GBC — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Oracle of Seasons – GBC — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Game Boy Color Atomic Purple + Zelda 🎮 | Retro Gaming Klassiker — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 cartes mémoire PlayStation 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 7 Jeux PS1 [Jap] — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 15 Jeux PS1 [Jap] — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux vidéo Nintendo gamecube game cube naruto 1 2 3 4 — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Lot 2 nunchuk Wii blanc pour manettes Wii — Obvious non-game/accessory/packaging listing
+- Lot 2 nunchuk noir under control pour wii — Obvious non-game/accessory/packaging listing
+- Lot 2 nunchuk Wii blanc pour manettes Wii — Obvious non-game/accessory/packaging listing
+- Lot 2 nunchuk Wii blanc Nintendo pour manettes Wii — Obvious non-game/accessory/packaging listing
+- Lot 2 nunchuk Wii noir Nintendo pour manette Wii — Obvious non-game/accessory/packaging listing
+- Wii Sports Resort - Nintendo Wii [Boîte Seule] — Obvious non-game/accessory/packaging listing
+- Skylanders Swap Force - Nintendo Wii [Boîte Seule] — Obvious non-game/accessory/packaging listing
+- Mario Kart Wii - Nintendo Wii [Boîte Seule] — Obvious non-game/accessory/packaging listing
+- New Super Mario Bros Wii - Nintendo Wii [Boîte Seule] — Obvious non-game/accessory/packaging listing
+- Mario Party 9 - Nintendo Wii [Boîte Seule] — Obvious non-game/accessory/packaging listing

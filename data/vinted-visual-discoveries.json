@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T11:23:59.220Z",
-    "sourceReviewGeneratedAt": "2026-12-14T11:22:47.185Z",
-    "sourceCandidatesGeneratedAt": "2026-12-14T11:21:28.960Z",
+    "generatedAt": "2026-12-14T12:24:13.310Z",
+    "sourceReviewGeneratedAt": "2026-12-14T12:23:18.018Z",
+    "sourceCandidatesGeneratedAt": "2026-12-14T12:21:22.655Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 61,
-    "visualInputCount": 62,
+    "freshCandidateInputCount": 124,
+    "visualInputCount": 125,
     "enabled": true,
-    "eligibleCount": 62,
+    "eligibleCount": 125,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 0,
-      "ps1-ps2": 55,
-      "bundle": 2,
-      "other": 3
+      "zelda-other": 9,
+      "gamecube": 25,
+      "ps1-ps2": 72,
+      "bundle": 14,
+      "other": 5
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 4,
+      "gamecube": 3,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 51,
-      "bundle": 1,
-      "other": 3
+      "zelda-other": 8,
+      "gamecube": 22,
+      "ps1-ps2": 71,
+      "bundle": 13,
+      "other": 5
     },
-    "completedCount": 4,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 2,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 56,
+    "deferredByBudget": 119,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
+      "primaryApiRequests": 2,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 2,
-      "transientRetries": 3,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,49 +73,252 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11211283403",
-      "title": "Lot Nintendo 64 et Sony PS one.",
-      "price": "140.00",
+      "listingId": "11120477310",
+      "title": "Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte",
+      "price": "500.00",
       "currency": "EUR",
-      "platform": "N64",
-      "url": "https://www.vinted.pt/items/11211283403-lot-nintendo-64-et-sony-ps-one",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11120477310-pack-console-nintendo-gamecube-platine-zelda-wind-waker-edition-limitee-complet-carte",
       "components": [
         {
-          "label": "Nintendo 64 Controller",
-          "type": "accessory",
-          "platform": "N64",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo 64 Console",
+          "label": "Nintendo GameCube Console",
           "type": "console",
-          "platform": "N64",
+          "platform": "GameCube",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 5,
+          "sourceImageIndexes": [
+            5
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Pak Édition Limitée The Legend of Zelda: The Wind Waker",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": "Limited Edition",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "sourceImageIndexes": [
+            1
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte - Bonjour,",
+            "quantity": 1,
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Le fourreau cartonné collector The Legend of Zelda: The Wind Waker - Pak Édition Limitée en très bon état (usure légère normale aux coins, voir photos)",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "La boîte intérieure blanche Nintendo GameCube Limited Edition Platinum en excellent état",
+            "quantity": 1,
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Toutes les cales en carton et sachets plastiques d'origine",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "La console Nintendo GameCube couleur Platine (Silver) — testée et 100 % fonctionnelle",
+            "quantity": 1,
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "La manette officielle Nintendo GameCube Platine",
+            "quantity": 1,
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Le bloc d'alimentation secteur et le câble vidéo AV/Péritel d'origine",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Le jeu The Legend of Zelda: The Wind Waker (Édition Limitée) complet en boîte avec notice et ses 2 disques :",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Disque 1 : The Legend of Zelda: The Wind Waker",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Disque 2 (Bonus) : The Legend of Zelda: Ocarina of Time + Ocarina of Time Master Quest",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Les notices et documents d'origine de la console",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Bonus inclus : 1 Carte Mémoire officielle Nintendo GameCube 59 blocs dans sa boîte d'origine",
+            "quantity": 1,
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 5,
+            "sourceImageIndexes": [
+              5
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Pak Édition Limitée The Legend of Zelda: The Wind Waker",
+            "platform": "GameCube",
+            "edition": "Limited Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 1,
+            "sourceImageIndexes": [
+              1
+            ]
+          }
+        ],
+        "parsedComponentCount": 14,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 500,
+        "signals": {
+          "totalUnits": 14,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 35.71,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.028
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 500,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "52fe9306aaf218485af25e19afe330147a928829a4f68feaddd2f5d16b650448"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11177092057",
+      "title": "Lot de 2 cartes mémoire",
+      "price": "6.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11177092057-lot-de-2-cartes-memoire",
+      "components": [
+        {
+          "label": "Nintendo GameCube Memory Card",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "WCW/nWo Revenge",
-          "type": "game",
-          "platform": "N64",
+          "label": "Madrics GC 64MB Memory Card",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.9,
@@ -131,8 +334,161 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo 64 Controller",
-            "platform": "N64",
+            "title": "Nintendo GameCube Memory Card",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Madrics GC 64MB Memory Card",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 6,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.3333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 6,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "17cacad10b1a42e3a99196f0c4373298ba81edc7c303cbe2de97298e1ec6d6c9"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11199900645",
+      "title": "Lot 6 jeux Gamecube",
+      "price": "25.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11199900645-lot-6-jeux-gamecube",
+      "components": [
+        {
+          "label": "Die Hard Vendetta",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA Football 2004",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Freekstyle",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Need for Speed: Hot Pursuit 2",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Shrek 2",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tony Hawk's Pro Skater 4",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Die Hard Vendetta",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -145,28 +501,196 @@
             ]
           },
           {
-            "title": "Nintendo 64 Console",
-            "platform": "N64",
+            "title": "FIFA Football 2004",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "WCW/nWo Revenge",
-            "platform": "N64",
+            "title": "Freekstyle",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Need for Speed: Hot Pursuit 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Shrek 2",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tony Hawk's Pro Skater 4",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 6,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 25,
+        "signals": {
+          "totalUnits": 6,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4.17,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.24
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 25,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "12db2e36c90b4c5bed030903af845d827de41893d19e275c15e1055f459faf92"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11198071808",
+      "title": "Lot jeux vidéo PlayStation gamecube",
+      "price": "30.00",
+      "currency": "EUR",
+      "platform": "Mega Drive",
+      "url": "https://www.vinted.pt/items/11198071808-lot-jeux-video-playstation-gamecube",
+      "components": [
+        {
+          "label": "007: Quitte ou Double",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Legaia 2: Duel Saga",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sega Mega Drive Ultimate Collection",
+          "type": "game",
+          "platform": "PS3",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "007: Quitte ou Double",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Legaia 2: Duel Saga",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sega Mega Drive Ultimate Collection",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -180,13 +704,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 140,
+        "effectiveListingPrice": 30,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 46.67,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0214
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
@@ -195,7 +719,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 140,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -203,27 +727,27 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "N64",
-        "category": "n64",
-        "label": "N64",
+        "platform": "Mega Drive",
+        "category": "mega-drive",
+        "label": "Mega Drive",
         "source": "visual"
       },
-      "visualInputFingerprint": "8fd6203a58e6fb572d6e01ff21f85ad3072b5c56b7f39c8f6b7380aaf3b153e3"
+      "visualInputFingerprint": "0311c5eb6bf72b9ae2053942380502c961c3943e8b6b04a4508eaefb300459d8"
     },
     {
       "source": "vinted",
-      "listingId": "11211398764",
-      "title": "Lot 19 jeux PS1 playstation",
-      "price": "150.00",
+      "listingId": "11198748817",
+      "title": "Lot 2 jeux Nintendo GameCube Dragon Ball Z Budokai 1 & 2 PAL + notices",
+      "price": "30.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11211398764-lot-19-jeux-ps1-playstation",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11198748817-lot-2-jeux-nintendo-gamecube-dragon-ball-z-budokai-1-2-pal-notices",
       "components": [
         {
-          "label": "Bushido Blade",
+          "label": "Dragon Ball Z Budokai",
           "type": "game",
-          "platform": "PS1",
-          "edition": null,
+          "platform": "GameCube",
+          "edition": "Player's Choice",
           "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
@@ -232,129 +756,9 @@
           ]
         },
         {
-          "label": "Cool Boarders",
+          "label": "Dragon Ball Z Budokai 2",
           "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Coupe du Monde FIFA 2002",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Deathtrap Dungeon",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "MTV Sports Snowboarding",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Music",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Ninja: L'Ombre des Tenebres",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Rayman",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Rushdown",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Star Fighter 3000",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Star Wars Episode I: La Menace Fantome",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "X-Bladez Inline Skater",
-          "type": "game",
-          "platform": "PS1",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.95,
@@ -370,8 +774,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Bushido Blade",
-            "platform": "PS1",
+            "title": "Dragon Ball Z Budokai",
+            "platform": "GameCube",
+            "edition": "Player's Choice",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -384,148 +789,8 @@
             ]
           },
           {
-            "title": "Cool Boarders",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Coupe du Monde FIFA 2002",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Deathtrap Dungeon",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "MTV Sports Snowboarding",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Music",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Ninja: L'Ombre des Tenebres",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Rayman",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Rushdown",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Star Fighter 3000",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Star Wars Episode I: La Menace Fantome",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "X-Bladez Inline Skater",
-            "platform": "PS1",
+            "title": "Dragon Ball Z Budokai 2",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -538,20 +803,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 12,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 150,
+        "effectiveListingPrice": 30,
         "signals": {
-          "totalUnits": 12,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 12.5,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.08
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
@@ -560,7 +825,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 150,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -568,131 +833,59 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "758d1a53fa78ccc0a916b922a847dd5f439240fcf6d3d4d40fb5b58f322974f7"
+      "visualInputFingerprint": "cf898a23968be8105cd9abeb6a4704f6ec4a376dddfe035378b99fe3d3a4e451"
     },
     {
       "source": "vinted",
-      "listingId": "11211253881",
-      "title": "Lote 5 juegos , 2 manuales y carátula ps1",
-      "price": "39.00",
+      "listingId": "11211857738",
+      "title": "Lot SingStar PS2 – 3 jeux + 2 microphones",
+      "price": "80.00",
       "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11211253881-lote-5-juegos-2-manuales-y-caratula-ps1",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11211857738-lot-singstar-ps2-3-jeux-2-microphones",
       "components": [
         {
-          "label": "Bugs Bunny & Taz: Time Busters",
-          "type": "game",
-          "platform": "PS1",
+          "label": "SingStar Microphones with USB Converter",
+          "type": "accessory",
+          "platform": "PS2",
           "edition": null,
           "region": null,
-          "confidence": 0.9,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "C3 Racing",
+          "label": "SingStar",
           "type": "game",
-          "platform": "PS1",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Cool Boarders 2",
+          "label": "SingStar '80s",
           "type": "game",
-          "platform": "PS1",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.9,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Dino Crisis",
+          "label": "SingStar Pop",
           "type": "game",
-          "platform": "PS1",
+          "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Driver",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Mickey's Wild Adventure",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Moto Racer",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Superbike World Championship",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Taxi 2",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomb Raider III",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -706,134 +899,50 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Bugs Bunny & Taz: Time Busters",
-            "platform": "PS1",
+            "title": "SingStar Microphones with USB Converter",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "C3 Racing",
-            "platform": "PS1",
+            "title": "SingStar",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Cool Boarders 2",
-            "platform": "PS1",
+            "title": "SingStar '80s",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.9",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Dino Crisis",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Driver",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Mickey's Wild Adventure",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Moto Racer",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Superbike World Championship",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Taxi 2",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider III",
-            "platform": "PS1",
+            "title": "SingStar Pop",
+            "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -846,29 +955,29 @@
             ]
           }
         ],
-        "parsedComponentCount": 10,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 39,
+        "effectiveListingPrice": 80,
         "signals": {
-          "totalUnits": 10,
+          "totalUnits": 4,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.9,
+          "bundleUnitPrice": 20,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2564
+          "identifiedValueDensity": 0.05
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 39,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -876,7 +985,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "69bede7327be48b5802bccd0b6fafd9935a2b679f7576fd10b72a1caa8257cfa"
+      "visualInputFingerprint": "27724fbe3aab36ca1f7f5447a132693adce93b6ac9abca6d45bb7bf2e6c8db01"
     }
   ]
 }

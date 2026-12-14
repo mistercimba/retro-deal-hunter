@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T11:33:35.383Z",
-    "sourceGeneratedAt": "2026-12-14T11:33:34.722Z",
+    "generatedAt": "2026-12-14T12:24:49.899Z",
+    "sourceGeneratedAt": "2026-12-14T12:24:48.948Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 183,
+    "evaluatedCount": 200,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "49274902350",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "49284838262",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -174,6 +174,54 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-12T12:21:25.577Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11201823958",
+      "url": "https://www.vinted.pt/items/11201823958-zelda-a-link-to-the-past-four-swords-gba",
+      "title": "Zelda A Link to the Past & Four Swords – GBA",
+      "platform": "GBA",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": null
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 52,
+      "conservativeReferenceSource": "CeX sell",
+      "askReferenceRatio": 0.1921,
+      "absoluteSpreadEur": 42.01,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 19.2% of the conservative reference (42.01 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11201823958",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-14T12:21:24.515Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -466,55 +514,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-10-22T19:25:24.775Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11069634803",
-      "url": "https://www.vinted.pt/items/11069634803-pack-castlevania-legends-y-belmonts-revenge-game-boy",
-      "title": "Pack Castlevania Legends y Belmont's Revenge Game Boy",
-      "platform": "Game Boy",
-      "askPrice": 20,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 210,
-        "cashEur": 115,
-        "voucherEur": 142
-      },
-      "conservativeReferenceEur": 210,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.0952,
-      "absoluteSpreadEur": 190,
-      "score": 87,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 9.5% of the conservative reference (190.00 EUR spread).",
-        "supported Nintendo priority contributes 1 point.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11069634803",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-03T11:23:58.411Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
