@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T11:25:57.318Z",
+    "generatedAt": "2026-12-14T14:25:22.984Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83205,
-      "rotationOffset": 15,
+      "rotationSlot": 83206,
+      "rotationOffset": 34,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 243,
+    "feedbackSuppressedCount": 239,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 161,
-      "terminal-card:per-item-catalogue": 20,
-      "terminal-card:standalone-accessory": 58,
-      "terminal-card:wanted-only": 4
+      "terminal-card:unsupported-platform": 157,
+      "terminal-card:per-item-catalogue": 8,
+      "terminal-card:standalone-accessory": 71,
+      "terminal-card:wanted-only": 3
     },
-    "directLinksFound": 1611,
-    "candidates": 2,
-    "eligible": 88,
-    "newCandidates": 2,
+    "directLinksFound": 1517,
+    "candidates": 3,
+    "eligible": 103,
+    "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19576,
-    "reviewQueueRemaining": 19576,
+    "detailDeferred": 19574,
+    "reviewQueueRemaining": 19574,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -52,11 +52,11 @@
           "query": "zelda nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
@@ -74,8 +74,8 @@
           "query": "lote ps2",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 1,
+          "uniqueIds": 80,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 82,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 82,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -129,8 +129,8 @@
           "query": "lote ps1",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 78,
-          "seenStreak": 1,
+          "uniqueIds": 79,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -140,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 81,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -257,85 +257,8 @@
           "truncated": true
         },
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "consola sega",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 43,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 42,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos master system",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 38,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega cd",
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -345,30 +268,52 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos sega saturn",
+          "label": "DS",
+          "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 46,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos dreamcast",
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
+          "uniqueIds": 44,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos ps1",
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii U",
+          "query": "jogos wii u",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 51,
@@ -378,30 +323,52 @@
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos playstation 1",
+          "label": "Bundle",
+          "query": "lote nintendo wii",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 49,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Console Lead",
+          "query": "consola ps2",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
+          "pagesFetched": 2,
+          "uniqueIds": 82,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "NES",
-          "query": "jogos nes",
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 90,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -411,41 +378,74 @@
           "truncated": true
         },
         {
-          "label": "SNES",
-          "query": "jogos snes",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "N64",
-          "query": "jogos nintendo 64",
+          "label": "Console Lead",
+          "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "GBC",
-          "query": "jogos game boy color",
+          "label": "Console Lead",
+          "query": "game boy consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -455,11 +455,11 @@
           "truncated": true
         },
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,47 +469,48 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 92,
+      "queuedForVisual": 90,
       "attemptedListings": 4,
-      "completedThisRun": 92,
-      "cacheHitsThisRun": 88,
+      "completedThisRun": 83,
+      "cacheHitsThisRun": 79,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 0,
+      "deferredThisRun": 7,
       "noImagesThisRun": 0,
       "imagesSelected": 16,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 33176,
+      "elapsedMs": 80900,
       "provider": {
-        "apiRequests": 6,
+        "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
         "primaryApiRequests": 3,
-        "fallbackApiRequests": 3,
-        "primaryTransientRetries": 1,
-        "fallbackTransientRetries": 0,
-        "transientRetries": 1,
+        "fallbackApiRequests": 5,
+        "primaryTransientRetries": 2,
+        "fallbackTransientRetries": 1,
+        "transientRetries": 3,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 217
+        "completed": 229,
+        "deferred": 7
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -518,81 +519,229 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJA33T",
-      "url": "https://www.olx.pt/d/anuncio/jogos-infantis-para-wii-lote-ou-individual-IDJA33T.html",
-      "title": "Jogos Infantis para Wii - Lote ou Individual",
-      "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey - Vendido - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
-      "price": 10,
+      "id": "IDGwrP9",
+      "url": "https://www.olx.pt/d/anuncio/game-boy-400-jogos-IDGwrP9.html",
+      "title": "“Game boy” 400 Jogos",
+      "description": "Vendo consola com 400 Jogos",
+      "price": 20,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/skrhwx8qulc33-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i3yvv0lzujtf3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qz1rvaa74tfn3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/skrhwx8qulc33-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nrl41fihm9bl2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/skrhwx8qulc33-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:06.492Z",
+      "fetchedAt": "2026-12-14T14:33:35.282Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos Infantis para Wii - Lote ou Individual",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 10,
+        "advertisedTitle": "“Game boy” 400 Jogos",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": 20,
         "currency": "EUR",
-        "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey - Vendido - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
+        "description": "Vendo consola com 400 Jogos",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i3yvv0lzujtf3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qz1rvaa74tfn3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/skrhwx8qulc33-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nrl41fihm9bl2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/skrhwx8qulc33-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 6,
-          "soldSignal": true,
-          "exclusionSignal": true,
+          "statedCount": 400,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "console",
+            "label": "Generic Handheld Console (400 in 1)",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": true,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "“Game boy” 400 Jogos",
+          "advertisedPlatform": "Game Boy",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Game Boy",
+      "identifiedTarget": "Game Boy",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 108,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Console Lead",
+          "query": "game boy consola",
+          "overlapTerms": [
+            "boy"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola",
+          "overlapTerms": [
+            "boy"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "overlapTerms": [
+            "boy"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 20,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Console Lead",
+          "query": "game boy consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 20,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 20,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-12T02:23:58.282Z",
+        "detailSelectedAt": "2026-12-12T02:29:20.889Z",
+        "detailFetchedAt": "2026-12-14T14:33:35.282Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLkQM",
+      "url": "https://www.olx.pt/d/anuncio/4-jogos-nintendo-ds-IDJLkQM.html",
+      "title": "4 jogos Nintendo DS",
+      "description": "Conjunto de quatro jogos para a consola Nintendo DS.",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/qe7706bbjviy-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qe7706bbjviy-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/p61rs5num1ox-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/awswx6tiuohe-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qe7706bbjviy-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-14T14:32:22.989Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "4 jogos Nintendo DS",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Conjunto de quatro jogos para a consola Nintendo DS.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qe7706bbjviy-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/p61rs5num1ox-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/awswx6tiuohe-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qe7706bbjviy-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Asterix en de Olympische Spelen",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Harry Potter and the Order of the Phoenix",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Wii Party",
-            "platform": "Wii",
+            "label": "Pokémon Ranger",
+            "platform": "DS",
             "edition": null,
             "region": "PAL",
             "confidence": 0.99,
@@ -606,11 +755,11 @@
           },
           {
             "type": "game",
-            "label": "Joyeux Anniversaire Dora l'Exploratrice",
-            "platform": "Wii",
+            "label": "Sonic Rush",
+            "platform": "DS",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.97,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -621,27 +770,12 @@
           },
           {
             "type": "game",
-            "label": "Disney Princesse: Un Voyage Enchante",
-            "platform": "Wii",
+            "label": "ZhuZhu Puppets",
+            "platform": "DS",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Lapins Cretins: Retour vers le Passe",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -650,14 +784,14 @@
             "packagingOnly": false
           },
           {
-            "type": "item-count",
-            "label": "Total games pictured",
-            "platform": null,
+            "type": "accessory",
+            "label": "R4 Upgrade Revolution for DS",
+            "platform": "DS",
             "edition": null,
             "region": null,
             "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 6,
+            "sourceImageIndex": 1,
+            "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -674,8 +808,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos Infantis para Wii - Lote ou Individual",
-          "advertisedPlatform": "Wii",
+          "advertisedTitle": "4 jogos Nintendo DS",
+          "advertisedPlatform": "DS",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -684,55 +818,65 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
+        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
+      "platform": "DS",
+      "identifiedTarget": "DS",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote jogos nintendo",
+          "label": "DS",
+          "query": "jogos nintendo ds",
           "overlapTerms": [
-            "lote"
+            "ds"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
+          "overlapTerms": [
+            "ds"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 105,
-      "effectivePrice": 10,
+      "effectivePrice": 25,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
+        "advertisedPrice": 25,
+        "effectivePrice": 25,
         "saleMode": "advertised",
         "note": null
       },
-      "skipAutomatedValuation": true,
+      "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote jogos nintendo"
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola"
         }
       ],
       "verdict": "REVIEW",
       "rejectReasons": [],
       "qualityFilterVersion": 5,
-      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
       "observedQualityVersion": 6,
       "detailStatus": "available",
       "evaluationConfidence": "description-aware",
@@ -740,44 +884,21 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
+        "headlinePriceEur": 25,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
+        "effectivePriceEur": 25,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 7,
-            "status": "unknown",
-            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
-          },
-          {
-            "priceEur": 18,
-            "status": "unknown",
-            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
-          },
-          {
-            "priceEur": 7,
-            "status": "unknown",
-            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
-          },
-          {
-            "priceEur": 7,
-            "status": "unknown",
-            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
+        "priceVariants": [],
+        "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-10T14:25:18.582Z",
-        "detailSelectedAt": "2026-12-10T17:32:26.446Z",
-        "detailFetchedAt": "2026-12-14T11:31:06.492Z",
+        "firstDirectObservedAt": "2026-12-14T11:25:57.318Z",
+        "detailSelectedAt": "2026-12-14T14:31:13.234Z",
+        "detailFetchedAt": "2026-12-14T14:32:22.989Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -788,149 +909,47 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDIFB7z",
-      "url": "https://www.olx.pt/d/anuncio/jogos-gameboy-advance-venda-individual-e-em-bundle-IDIFB7z.html",
-      "title": "Jogos Gameboy Advance - venda individual e em bundle",
-      "description": "Conjunto de jogos para Gameboy Advance, todos funcionais, apenas cartuchos. Lista completa com preços individuais abaixo. Posso fazer descontos para compras de vários jogos em simultâneo. Disponível para entregas em mão na zona Porto - Penafiel - Amarante. Só faço envios via CTT para encomendas de mais do que um jogo. Altered Beast - Guardian of the Realms // 25 € // VENDIDO Gremlins Stripe VS Gizmo // 15 € The Incredibles // 5 € // VENDIDO The Scorpion King - Sword of Osiris // 6 € // VENDIDO Van Helsing // 8 € // VENDIDO Yu-Gi-Oh! - Reshef of Desctruction // 15 € Yu-Gi-Oh! - World Championship 2007 // 10 €",
-      "price": 5,
+      "id": "IDIHVRd",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-de-6-jogos-para-gameboy-advance-IDIHVRd.html",
+      "title": "Conjunto de 6 jogos para Gameboy Advance",
+      "description": "Vendo conjunto de 6 jogos para Nintendo Gameboy Advance. Jogos limpos e testados. Entrega em mãos na minha zona de residência ou envio por correio registado. Portes de envio 3eu Pagamento por Mbway ou transferência bancária. Tenho outros anúncios de consolas e jogos retrogaming disponíveis para: Sony PlayStation 2 , Atari , Nintendo Gameboy Advance SP , Sega Mega Drive , Wii , Super Nintendo SNES , NES , Nintendo Pokemon Mini , PS1 , Sega Gamegear , Sinclair Spectrum 48k 128k",
+      "price": 28,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/bi2l18rfyvmf2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/erkcdnkiibte2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bi2l18rfyvmf2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bi2l18rfyvmf2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/erkcdnkiibte2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/t3nugd499o8o-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/4vim1cwrbdg6-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/erkcdnkiibte2-PT/image;s=1200x0;r=270"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:32.587Z",
+      "fetchedAt": "2026-12-14T14:33:23.602Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos Gameboy Advance - venda individual e em bundle",
+        "advertisedTitle": "Conjunto de 6 jogos para Gameboy Advance",
         "advertisedPlatform": "GBA",
-        "advertisedPrice": 5,
+        "advertisedPrice": 28,
         "currency": "EUR",
-        "description": "Conjunto de jogos para Gameboy Advance, todos funcionais, apenas cartuchos. Lista completa com preços individuais abaixo. Posso fazer descontos para compras de vários jogos em simultâneo. Disponível para entregas em mão na zona Porto - Penafiel - Amarante. Só faço envios via CTT para encomendas de mais do que um jogo. Altered Beast - Guardian of the Realms // 25 € // VENDIDO Gremlins Stripe VS Gizmo // 15 € The Incredibles // 5 € // VENDIDO The Scorpion King - Sword of Osiris // 6 € // VENDIDO Van Helsing // 8 € // VENDIDO Yu-Gi-Oh! - Reshef of Desctruction // 15 € Yu-Gi-Oh! - World Championship 2007 // 10 €",
+        "description": "Vendo conjunto de 6 jogos para Nintendo Gameboy Advance. Jogos limpos e testados. Entrega em mãos na minha zona de residência ou envio por correio registado. Portes de envio 3eu Pagamento por Mbway ou transferência bancária. Tenho outros anúncios de consolas e jogos retrogaming disponíveis para: Sony PlayStation 2 , Atari , Nintendo Gameboy Advance SP , Sega Mega Drive , Wii , Super Nintendo SNES , NES , Nintendo Pokemon Mini , PS1 , Sega Gamegear , Sinclair Spectrum 48k 128k",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bi2l18rfyvmf2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bi2l18rfyvmf2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/erkcdnkiibte2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/t3nugd499o8o-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/4vim1cwrbdg6-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/erkcdnkiibte2-PT/image;s=1200x0;r=270"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
+          "statedCount": 6,
+          "soldSignal": false,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Incredibles",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Scorpion King - Sword of Osiris",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Yu-Gi-Oh! World Championship 2007",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Gremlins: Stripe vs. Gizmo",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Yu-Gi-Oh! Reshef of Destruction",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Van Helsing",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Altered Beast: Guardian of the Realms",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
+        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -940,7 +959,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos Gameboy Advance - venda individual e em bundle",
+          "advertisedTitle": "Conjunto de 6 jogos para Gameboy Advance",
           "advertisedPlatform": "GBA",
           "visualTitle": null,
           "visualPlatform": null,
@@ -950,26 +969,21 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       },
       "platform": "GBA",
       "identifiedTarget": "GBA",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 55,
+      "discoveryPriority": 108,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
           "overlapTerms": [
             "gameboy",
             "advance"
@@ -979,27 +993,30 @@
       ],
       "dealType": "Bundle",
       "priority": 125,
-      "dealScore": 75,
-      "effectivePrice": 5,
+      "dealScore": 105,
+      "effectivePrice": 28,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 5,
-        "effectivePrice": 5,
+        "advertisedPrice": 28,
+        "effectivePrice": 28,
         "saleMode": "advertised",
         "note": null
       },
-      "skipAutomatedValuation": true,
+      "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance"
+          "label": "GBA SP",
+          "query": "gameboy advance sp"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo nes consola"
         }
       ],
       "verdict": "REVIEW",
       "rejectReasons": [],
       "qualityFilterVersion": 5,
-      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
       "observedQualityVersion": 6,
       "detailStatus": "available",
       "evaluationConfidence": "description-aware",
@@ -1007,59 +1024,21 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 5,
+        "headlinePriceEur": 28,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 5,
+        "effectivePriceEur": 28,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Conjunto de jogos para Gameboy Advance, todos funcionais, apenas cartuchos. Lista completa com preços individuais abaixo. Posso fazer descontos para compras de vários jogos em simultâneo. Disponível para entregas em mão "
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Conjunto de jogos para Gameboy Advance, todos funcionais, apenas cartuchos. Lista completa com preços individuais abaixo. Posso fazer descontos para compras de vários jogos em simultâneo. Disponível para entregas em mão "
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Conjunto de jogos para Gameboy Advance, todos funcionais, apenas cartuchos. Lista completa com preços individuais abaixo. Posso fazer descontos para compras de vários jogos em simultâneo. Disponível para entregas em mão "
-          },
-          {
-            "priceEur": 6,
-            "status": "unknown",
-            "evidence": "Conjunto de jogos para Gameboy Advance, todos funcionais, apenas cartuchos. Lista completa com preços individuais abaixo. Posso fazer descontos para compras de vários jogos em simultâneo. Disponível para entregas em mão "
-          },
-          {
-            "priceEur": 8,
-            "status": "unknown",
-            "evidence": "Conjunto de jogos para Gameboy Advance, todos funcionais, apenas cartuchos. Lista completa com preços individuais abaixo. Posso fazer descontos para compras de vários jogos em simultâneo. Disponível para entregas em mão "
-          },
-          {
-            "priceEur": 15,
-            "status": "unknown",
-            "evidence": "Conjunto de jogos para Gameboy Advance, todos funcionais, apenas cartuchos. Lista completa com preços individuais abaixo. Posso fazer descontos para compras de vários jogos em simultâneo. Disponível para entregas em mão "
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Conjunto de jogos para Gameboy Advance, todos funcionais, apenas cartuchos. Lista completa com preços individuais abaixo. Posso fazer descontos para compras de vários jogos em simultâneo. Disponível para entregas em mão "
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
+        "priceVariants": [],
+        "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-14T08:26:30.231Z",
-        "detailSelectedAt": "2026-12-14T08:32:01.255Z",
-        "detailFetchedAt": "2026-12-14T08:33:32.587Z",
+        "firstDirectObservedAt": "2026-12-12T11:26:29.836Z",
+        "detailSelectedAt": "2026-12-12T11:32:01.463Z",
+        "detailFetchedAt": "2026-12-14T14:33:23.602Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1069,5 +1048,5 @@
       }
     }
   ],
-  "generationId": "dc7091b1-b4a8-48bb-ada3-98ff749b9d1d"
+  "generationId": "03ddb83a-4dc0-4b0d-babd-e9602bede876"
 }
