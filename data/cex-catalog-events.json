@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-14T17:49:08.347Z",
-    "catalogGeneratedAt": "2026-12-14T17:49:06.705Z",
+    "generatedAt": "2026-12-14T21:46:37.493Z",
+    "catalogGeneratedAt": "2026-12-14T21:46:35.665Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5236,
+    "currentOnlineCount": 5231,
     "trackedProductCount": 16539,
-    "eventCount": 6,
+    "eventCount": 11,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 2,
-      "OUT_OF_STOCK": 4,
+      "RESTOCK": 3,
+      "OUT_OF_STOCK": 8,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,63 +24,113 @@
   "events": [
     {
       "type": "OUT_OF_STOCK",
-      "key": "3DS|045496522780",
-      "at": "2026-12-14T17:49:08.347Z",
+      "key": "DS|4012927081938",
+      "at": "2026-12-14T21:46:37.493Z",
       "freshnessState": "live-confirmed",
-      "platform": "3DS",
-      "boxId": "045496522780",
-      "boxName": "New Style Boutique",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496522780"
+      "platform": "DS",
+      "boxId": "4012927081938",
+      "boxName": "Steel Horizon",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4012927081938"
     },
     {
       "type": "RESTOCK",
-      "key": "3DS|045496522964",
-      "at": "2026-12-14T17:49:08.347Z",
+      "key": "DS|5060034554967",
+      "at": "2026-12-14T21:46:37.493Z",
       "freshnessState": "live-confirmed",
-      "platform": "3DS",
-      "boxId": "045496522964",
-      "boxName": "Scribblenauts Unlimited",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496522964"
+      "platform": "DS",
+      "boxId": "5060034554967",
+      "boxName": "MArch of the Penguins",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060034554967"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1382B",
-      "at": "2026-12-14T17:49:08.347Z",
+      "key": "Game Boy|SGBOS390C",
+      "at": "2026-12-14T21:46:37.493Z",
       "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1382B",
-      "boxName": "Final Fantasy VIII (4 Discos), Sem Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1382B"
+      "platform": "Game Boy",
+      "boxId": "SGBOS390C",
+      "boxName": "Super Star Wars: Return of the Jedi, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS390C"
     },
     {
-      "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G748AB",
-      "at": "2026-12-14T17:49:08.347Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G748AB",
-      "boxName": "Wild Arms, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G748AB"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|045496429980",
-      "at": "2026-12-14T17:49:08.347Z",
+      "type": "RESTOCK",
+      "key": "Switch|3760156484310",
+      "at": "2026-12-14T21:46:37.493Z",
       "freshnessState": "live-confirmed",
       "platform": "Switch",
-      "boxId": "045496429980",
-      "boxName": "Fire Emblem Warriors: Three Hopes",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496429980"
+      "boxId": "3760156484310",
+      "boxName": "Mega Party - A Tootuff Adventure",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3760156484310"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|4260650741937",
+      "at": "2026-12-14T21:46:37.493Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "4260650741937",
+      "boxName": "Wonder Boy: Asha In Monster World",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4260650741937"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5026555067638",
+      "at": "2026-12-14T21:46:37.493Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5026555067638",
+      "boxName": "Sid Meiers Civilization VI",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555067638"
     },
     {
       "type": "RESTOCK",
-      "key": "Wii|3348542220867",
-      "at": "2026-12-14T17:49:08.347Z",
+      "key": "Switch|5056635601629",
+      "at": "2026-12-14T21:46:37.493Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5056635601629",
+      "boxName": "My Friend Pedro",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5056635601629"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5060690795469",
+      "at": "2026-12-14T21:46:37.493Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5060690795469",
+      "boxName": "Tandem A Tale Of Shadows",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060690795469"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5060760883973",
+      "at": "2026-12-14T21:46:37.493Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5060760883973",
+      "boxName": "TY The Tasmanian Tiger HD",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060760883973"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|5902385109949",
+      "at": "2026-12-14T21:46:37.493Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5902385109949",
+      "boxName": "Dying Light Platinum Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5902385109949"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|5026555044677",
+      "at": "2026-12-14T21:46:37.493Z",
       "freshnessState": "live-confirmed",
       "platform": "Wii",
-      "boxId": "3348542220867",
-      "boxName": "Mummy: Tomb Of The Dragon Emperor",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3348542220867"
+      "boxId": "5026555044677",
+      "boxName": "Nihao, Kai-Lan: Super Game Day",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555044677"
     }
   ]
 }
