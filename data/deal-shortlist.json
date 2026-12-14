@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T17:24:03.312Z",
-    "sourceGeneratedAt": "2026-12-14T17:24:01.997Z",
+    "generatedAt": "2026-12-14T17:34:10.663Z",
+    "sourceGeneratedAt": "2026-12-14T17:34:09.923Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 194,
+    "evaluatedCount": 191,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "Vinted Retro Search",
-      "workflowId": "438107285",
-      "runId": "49346415760",
+      "workflow": "OLX Retro Search",
+      "workflowId": "438107273",
+      "runId": "49346981282",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 0,
+    "notificationCount": 1,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -375,6 +375,57 @@
       }
     },
     {
+      "source": "olx",
+      "id": "IDIU0v2",
+      "url": "https://www.olx.pt/d/anuncio/jogos-consola-nintendo-2ds-3ds-ds-IDIU0v2.html",
+      "title": "Jogos consola nintendo 2ds 3ds ds",
+      "platform": "3DS",
+      "askPrice": 15,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 64.65
+      },
+      "cex": {
+        "sellEur": 122,
+        "cashEur": 42,
+        "voucherEur": 58
+      },
+      "conservativeReferenceEur": 64.65,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.232,
+      "absoluteSpreadEur": 49.65,
+      "score": 90,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 23.2% of the conservative reference (49.65 EUR spread).",
+        "supported Nintendo priority contributes 1 point.",
+        "Identification confidence: medium.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used).",
+        "Real bundle has full CeX and PriceCharting coverage."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": true,
+        "key": "olx:IDIU0v2",
+        "deltas": [
+          "new-listing"
+        ],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-14T17:34:09.923Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "collectible-special-hardware",
+          "kind": "mixed-bundle",
+          "specialHardware": true
+        }
+      }
+    },
+    {
       "source": "vinted",
       "id": "10923596984",
       "url": "https://www.vinted.pt/items/10923596984-pack-zelda-oracle-seasonsages-gbc-funda-expositora",
@@ -465,55 +516,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-10-21T08:35:50.749Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "10487535181",
-      "url": "https://www.vinted.pt/items/10487535181-pack-2-juegos-gba-zelda-the-minish-cap-zelda-a-link-tho-the-past-and-four-swords-game-boy-advance",
-      "title": "Pack 2 juegos gba zelda the minish cap + zelda a link tho the past and four swords game boy advance",
-      "platform": "GBA",
-      "askPrice": 19.98,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 110,
-        "cashEur": 59,
-        "voucherEur": 74
-      },
-      "conservativeReferenceEur": 110,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.1816,
-      "absoluteSpreadEur": 90.02,
-      "score": 88,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 18.2% of the conservative reference (90.02 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:10487535181",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-10-22T19:25:24.775Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
