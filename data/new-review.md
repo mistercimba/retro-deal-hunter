@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T19:22:41.709Z
+Generated: 2026-12-14T20:22:55.375Z
 Detail provider: direct-browser
-New candidates received: 113
+New candidates received: 96
 Carried from previous queue: 299
-Review queue considered: 412
-Uncached candidates before retention: 410
+Review queue considered: 395
+Uncached candidates before retention: 394
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 110 (0 stale + 110 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 94 (0 stale + 94 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda Wii U | Nintendo Wii U spéciale The legend of Zelda 11 jeux, 13 jeux Mario | 160.00 EUR | — | Wii U explicit/inferred in search listing | Nintendo Wii U spéciale The legend of Zelda 11 jeux, 13 jeux Mario - Nintendo Wii U configurée spécialement pour jouer à The legend of Zelda et Mario ! Console Wii U noire 32Go qui comprend : - le ga… | — | [Open on Vinted](https://www.vinted.pt/items/10528671495-nintendo-wii-u-speciale-the-legend-of-zelda-11-jeux-13-jeux-mario) |
 
 ## Deferred
 
@@ -45,7 +47,6 @@ No queued candidates have item details available yet.
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack collector wii noire en boite • 7 Jeux cultes (zelda/mario 64) • hdmi & yuv • 2 manettes — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo Wii U spéciale The legend of Zelda 11 jeux, 13 jeux Mario — remains in bounded persistent queue; detail budget exhausted for this run
 - Game boy color zelda Pokémon lot de jeux Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
@@ -253,6 +254,7 @@ No queued candidates have item details available yet.
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot notices GameCube – DK Bongos, Need for Speed Most Wanted, Les Sims Permis de sortir — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,11 +326,6 @@ No queued candidates have item details available yet.
 - Lot 4 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
-
-- Lot 2 jeux Nintendo Game Boy Metroid 2 & The legend of Zelda Link’s Awakening — Vinted public item returned HTTP 404; removed from persistent queue
-
 ## Skipped before details
 
-- Lot de 2 manettes argentées type GameCube — Obvious non-game/accessory/packaging listing
-- Lot de 2 manettes blanches type GameCube — Obvious non-game/accessory/packaging listing
+- Lot de 3 manettes gamecube — Obvious non-game/accessory/packaging listing
