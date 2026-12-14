@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T20:25:23.445Z",
+    "generatedAt": "2026-12-14T23:25:31.983Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 254,
+    "feedbackSuppressedCount": 279,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 160,
-      "terminal-card:per-item-catalogue": 15,
-      "terminal-card:standalone-accessory": 76,
-      "terminal-card:wanted-only": 3
+      "terminal-card:unsupported-platform": 181,
+      "terminal-card:per-item-catalogue": 16,
+      "terminal-card:standalone-accessory": 78,
+      "terminal-card:wanted-only": 4
     },
-    "directLinksFound": 1647,
-    "candidates": 4,
-    "eligible": 108,
-    "newCandidates": 4,
+    "directLinksFound": 1645,
+    "candidates": 2,
+    "eligible": 91,
+    "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19652,
-    "reviewQueueRemaining": 19652,
+    "detailDeferred": 19649,
+    "reviewQueueRemaining": 19649,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -130,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -140,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -173,7 +173,7 @@
           "query": "lote nes",
           "pageCap": 4,
           "pagesFetched": 1,
-          "uniqueIds": 36,
+          "uniqueIds": 37,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -207,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -229,7 +229,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 78,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -251,7 +251,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -306,7 +306,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -361,7 +361,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -415,7 +415,7 @@
           "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -427,7 +427,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,28 +469,28 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 92,
+      "queuedForVisual": 91,
       "attemptedListings": 7,
-      "completedThisRun": 91,
-      "cacheHitsThisRun": 84,
+      "completedThisRun": 74,
+      "cacheHitsThisRun": 67,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 1,
-      "noImagesThisRun": 0,
-      "imagesSelected": 25,
+      "deferredThisRun": 16,
+      "noImagesThisRun": 1,
+      "imagesSelected": 38,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 45564,
+      "elapsedMs": 70947,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 1,
-        "fallbackApiRequests": 7,
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 6,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
@@ -500,8 +500,9 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 234,
-        "deferred": 1
+        "completed": 231,
+        "deferred": 16,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
@@ -510,7 +511,7 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 4,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,50 +520,54 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJsztT",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-variados-de-ps2-IDJsztT.html",
-      "title": "Lote de Jogos Variados de PS2",
-      "description": "Excelente oportunidade para abastecer a tua PlayStation 2! Tenho para venda uma seleção variada de jogos originais, todos em excelente estado. Podes comprar à unidade ou levar o lote completo! ​Preços: ​Cada jogo individual: 5,00 € ​Lote completo (os 6 jogos): 20,00 € ​Títulos disponíveis: ​Ratchet: Gladiator (Apenas o CD original, vai em caixa padrão sem capa/manual) ​Just Cause (Ação +16) ​Disney Tarzan: Freeride ​Shrek: Smash n' Crash Racing ​Shark Tale (O Gosto de Tubarão) ​Hugo: Bukkazoom! ​Entrego em mãos na minha zona com pagamento em dinheiro vivo. Envia mensagem com os jogos que queres reservar!",
-      "price": 15,
+      "id": "IDI2dUH",
+      "url": "https://www.olx.pt/d/anuncio/playstation-2-jogos-IDI2dUH.html",
+      "title": "PlayStation 2 Jogos",
+      "description": "FIFA 2004 FIFA 2005 FIFA 2006 Pro Evolution 6 - VENDIDO European Tennis Pro Backyard Wrestling 2: There goes the neighborhood Medal Of Honor 1 game: 5€ All: 25€",
+      "price": 5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/pmjd19g8cd6f1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/xo91vvdzhiyu2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pmjd19g8cd6f1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/c2v53fsfador2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/pmjd19g8cd6f1-PT/image;s=1200x0;r=90"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xo91vvdzhiyu2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/iqe1iafq58212-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/fncuie81ekxa3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/jovzjb6j2qn53-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ul9wwh1ckv383-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xo91vvdzhiyu2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T20:31:42.794Z",
+      "fetchedAt": "2026-12-14T23:32:42.474Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lote de Jogos Variados de PS2",
+        "advertisedTitle": "PlayStation 2 Jogos",
         "advertisedPlatform": "PS2",
-        "advertisedPrice": 15,
+        "advertisedPrice": 5,
         "currency": "EUR",
-        "description": "Excelente oportunidade para abastecer a tua PlayStation 2! Tenho para venda uma seleção variada de jogos originais, todos em excelente estado. Podes comprar à unidade ou levar o lote completo! ​Preços: ​Cada jogo individual: 5,00 € ​Lote completo (os 6 jogos): 20,00 € ​Títulos disponíveis: ​Ratchet: Gladiator (Apenas o CD original, vai em caixa padrão sem capa/manual) ​Just Cause (Ação +16) ​Disney Tarzan: Freeride ​Shrek: Smash n' Crash Racing ​Shark Tale (O Gosto de Tubarão) ​Hugo: Bukkazoom! ​Entrego em mãos na minha zona com pagamento em dinheiro vivo. Envia mensagem com os jogos que queres reservar!",
+        "description": "FIFA 2004 FIFA 2005 FIFA 2006 Pro Evolution 6 - VENDIDO European Tennis Pro Backyard Wrestling 2: There goes the neighborhood Medal Of Honor 1 game: 5€ All: 25€",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pmjd19g8cd6f1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/c2v53fsfador2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/pmjd19g8cd6f1-PT/image;s=1200x0;r=90"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xo91vvdzhiyu2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/iqe1iafq58212-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/fncuie81ekxa3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/jovzjb6j2qn53-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ul9wwh1ckv383-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xo91vvdzhiyu2-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 6,
-          "soldSignal": false,
+          "statedCount": null,
+          "soldSignal": true,
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": [
-            "capa manual just cause acao 16 disney tarzan freeride shrek smash n crash racing shark tale o gosto de tubarao hugo bukkazoom"
-          ]
+          "exclusions": []
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Hugo Bukkazoom!",
+            "label": "FIFA 06",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
@@ -577,7 +582,7 @@
           },
           {
             "type": "game",
-            "label": "Shrek Smash n' Crash Racing",
+            "label": "FIFA Football 2004",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
@@ -592,7 +597,7 @@
           },
           {
             "type": "game",
-            "label": "Shark Tale",
+            "label": "FIFA Football 2005",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
@@ -607,7 +612,7 @@
           },
           {
             "type": "game",
-            "label": "Disney's Tarzan Freeride",
+            "label": "PES 6 Pro Evolution Soccer",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
@@ -622,7 +627,7 @@
           },
           {
             "type": "game",
-            "label": "Just Cause",
+            "label": "Backyard Wrestling 2: There Goes the Neighborhood",
             "platform": "PS2",
             "edition": null,
             "region": "PAL",
@@ -637,28 +642,43 @@
           },
           {
             "type": "game",
-            "label": "Ratchet: Gladiator",
+            "label": "European Tennis Pro",
             "platform": "PS2",
             "edition": null,
-            "region": null,
-            "confidence": 0.9,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
-            "packagingOnly": true
+            "packagingOnly": false
           },
           {
-            "type": "item-count",
-            "label": "Lote de Jogos Variados de PS2",
+            "type": "game",
+            "label": "Medal of Honor Frontline",
             "platform": "PS2",
-            "edition": null,
-            "region": null,
+            "edition": "Platinum",
+            "region": "PAL",
             "confidence": 0.99,
             "sourceImageIndex": 0,
-            "count": 6,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "OPSM Demo 81",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -675,7 +695,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de Jogos Variados de PS2",
+          "advertisedTitle": "PlayStation 2 Jogos",
           "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
@@ -690,11 +710,6 @@
             "type": "excluded-item-visible",
             "severity": "high",
             "message": "An item visible in photos may be explicitly excluded by the listing text."
-          },
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
           }
         ],
         "confidence": "medium",
@@ -704,23 +719,14 @@
       "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 130,
+      "discoveryPriority": 70,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote ps2",
+          "label": "PS1",
+          "query": "jogos playstation 1",
           "overlapTerms": [
-            "lote",
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "overlapTerms": [
-            "ps2"
+            "playstation"
           ],
           "confidenceBonus": 5
         }
@@ -728,11 +734,11 @@
       "dealType": "Bundle",
       "priority": 125,
       "dealScore": 105,
-      "effectivePrice": 15,
+      "effectivePrice": 5,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": 15,
+        "advertisedPrice": 5,
+        "effectivePrice": 5,
         "saleMode": "advertised",
         "note": null
       },
@@ -740,12 +746,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "lote ps2"
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2"
+          "label": "PS1",
+          "query": "jogos playstation 1"
         }
       ],
       "verdict": "REVIEW",
@@ -758,21 +760,21 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
+        "headlinePriceEur": 5,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
+        "effectivePriceEur": 5,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [
           {
             "priceEur": 5,
             "status": "unknown",
-            "evidence": "Excelente oportunidade para abastecer a tua PlayStation 2! Tenho para venda uma seleção variada de jogos originais, todos em excelente estado. Podes comprar à unidade ou levar o lote completo! ​Preços: ​Cada jogo individ"
+            "evidence": "FIFA 2004 FIFA 2005 FIFA 2006 Pro Evolution 6 - VENDIDO European Tennis Pro Backyard Wrestling 2: There goes the neighborhood Medal Of Honor 1 game: 5€ All: 25€"
           },
           {
-            "priceEur": 20,
+            "priceEur": 25,
             "status": "unknown",
-            "evidence": "Excelente oportunidade para abastecer a tua PlayStation 2! Tenho para venda uma seleção variada de jogos originais, todos em excelente estado. Podes comprar à unidade ou levar o lote completo! ​Preços: ​Cada jogo individ"
+            "evidence": "FIFA 2004 FIFA 2005 FIFA 2006 Pro Evolution 6 - VENDIDO European Tennis Pro Backyard Wrestling 2: There goes the neighborhood Medal Of Honor 1 game: 5€ All: 25€"
           }
         ],
         "conditionNotes": [
@@ -783,9 +785,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-14T20:25:23.445Z",
-        "detailSelectedAt": "2026-12-14T20:30:31.494Z",
-        "detailFetchedAt": "2026-12-14T20:31:42.794Z",
+        "firstDirectObservedAt": "2026-12-14T23:25:31.983Z",
+        "detailSelectedAt": "2026-12-14T23:30:36.230Z",
+        "detailFetchedAt": "2026-12-14T23:32:42.474Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -796,31 +798,39 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLnAf",
-      "url": "https://www.olx.pt/d/anuncio/cartucho-retro-game-boy-super-14-in-1-14-jogos-clssicos-IDJLnAf.html",
-      "title": "Cartucho Retro Game Boy – Super 14 in 1 – 14 Jogos Clássicos",
-      "description": "Vendo cartucho vintage para Nintendo Game Boy, edição Super 14 in 1, uma compilação antiga não oficial que reúne vários dos grandes êxitos dos videojogos num único cartucho. Jogos incluídos: Lost World – Jurassic Park Hugo 2 Die Maus Tazmania 2 Buster Bros Os Estrumpfes 2 Mario 4 Asterix Road Rash RoboCop 2 Contra 2 Tetris Mario Land Hyper Lode Runner Cartucho pouco comum e difícil de encontrar, ideal para colecionadores, fãs de videojogos retro e nostálgicos da Nintendo Game Boy. Testado e a funcionar.",
-      "price": 25,
+      "id": "IDJGBs7",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-switch-IDJGBs7.html",
+      "title": "Lote de jogos nintendo Switch",
+      "description": "Lote de jogos para a consola Nintendo Switch, apresentado em caixas individuais. Preço dos jogos depende do jogo",
+      "price": 35,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/i988ct7q181h-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i988ct7q181h-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vgw0sp503gar3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/kzvyixbq8rjv1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nq84vqk21ziu2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/rdtc72a0yi2p2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i988ct7q181h-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T20:31:40.492Z",
+      "fetchedAt": "2026-12-14T23:30:40.067Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Cartucho Retro Game Boy – Super 14 in 1 – 14 Jogos Clássicos",
-        "advertisedPlatform": "Game Boy",
-        "advertisedPrice": 25,
+        "advertisedTitle": "Lote de jogos nintendo Switch",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 35,
         "currency": "EUR",
-        "description": "Vendo cartucho vintage para Nintendo Game Boy, edição Super 14 in 1, uma compilação antiga não oficial que reúne vários dos grandes êxitos dos videojogos num único cartucho. Jogos incluídos: Lost World – Jurassic Park Hugo 2 Die Maus Tazmania 2 Buster Bros Os Estrumpfes 2 Mario 4 Asterix Road Rash RoboCop 2 Contra 2 Tetris Mario Land Hyper Lode Runner Cartucho pouco comum e difícil de encontrar, ideal para colecionadores, fãs de videojogos retro e nostálgicos da Nintendo Game Boy. Testado e a funcionar.",
+        "description": "Lote de jogos para a consola Nintendo Switch, apresentado em caixas individuais. Preço dos jogos depende do jogo",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i988ct7q181h-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vgw0sp503gar3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/kzvyixbq8rjv1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nq84vqk21ziu2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/rdtc72a0yi2p2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i988ct7q181h-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
@@ -835,182 +845,17 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Super 14 in 1",
-            "platform": "Game Boy",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Super 14 in 1",
-            "platform": "Game Boy",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Cartucho Retro Game Boy – Super 14 in 1 – 14 Jogos Clássicos",
-          "advertisedPlatform": "Game Boy",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Game Boy",
-      "identifiedTarget": "Game Boy",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 55,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "overlapTerms": [
-            "boy"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 25,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": 25,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-14T20:25:23.445Z",
-        "detailSelectedAt": "2026-12-14T20:30:31.494Z",
-        "detailFetchedAt": "2026-12-14T20:31:40.492Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLmn2",
-      "url": "https://www.olx.pt/d/anuncio/jogo-novo-selado-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-IDJLmn2.html",
-      "title": "Jogo novo selado: The Legend of Zelda - Ocarina of Time Nintendo Switch 2",
-      "description": "Jogo novo e selado The Legend of Zelda: Ocarina of Time para Nintendo Switch 2.",
-      "price": 55,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/3ozjpwu8t5ha2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/3ozjpwu8t5ha2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/lpkgn67d49lg1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/h5q3vdik8kxg1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/3ozjpwu8t5ha2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-14T17:32:12.154Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jogo novo selado: The Legend of Zelda - Ocarina of Time Nintendo Switch 2",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 55,
-        "currency": "EUR",
-        "description": "Jogo novo e selado The Legend of Zelda: Ocarina of Time para Nintendo Switch 2.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/3ozjpwu8t5ha2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/lpkgn67d49lg1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/h5q3vdik8kxg1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/3ozjpwu8t5ha2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Ocarina of Time",
+            "label": "Super Mario 3D World + Bowser's Fury",
             "platform": "Switch",
             "edition": null,
             "region": null,
-            "confidence": 0.4,
-            "sourceImageIndex": 0,
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
             "count": 0,
             "excluded": false,
-            "blocksAutomatedValuation": true,
+            "blocksAutomatedValuation": false,
             "reproRisk": false,
-            "fakeRisk": true,
+            "fakeRisk": false,
             "packagingOnly": false
           }
         ],
@@ -1023,7 +868,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo novo selado: The Legend of Zelda - Ocarina of Time Nintendo Switch 2",
+          "advertisedTitle": "Lote de jogos nintendo Switch",
           "advertisedPlatform": "Switch",
           "visualTitle": null,
           "visualPlatform": null,
@@ -1041,26 +886,90 @@
       "identifiedTarget": "Switch",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 100,
-      "identifiedTargetPriority": 105,
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
+          "label": "Bundle",
+          "query": "lote jogos retro",
           "overlapTerms": [
-            "zelda"
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gamecube",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nes",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote snes",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo ds",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Sega",
+          "query": "lote jogos sega",
+          "overlapTerms": [
+            "lote"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 55,
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 35,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 55,
-        "effectivePrice": 55,
+        "advertisedPrice": 35,
+        "effectivePrice": 35,
         "saleMode": "advertised",
         "note": null
       },
@@ -1068,8 +977,44 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
+          "label": "Bundle",
+          "query": "lote jogos retro"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote gamecube"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nes"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote snes"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo ds"
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii"
+        },
+        {
+          "label": "Sega",
+          "query": "lote jogos sega"
         }
       ],
       "verdict": "REVIEW",
@@ -1082,9 +1027,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 55,
+        "headlinePriceEur": 35,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 55,
+        "effectivePriceEur": 35,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1094,173 +1039,17 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-14T17:25:44.711Z",
-        "detailSelectedAt": "2026-12-14T17:30:55.267Z",
-        "detailFetchedAt": "2026-12-14T17:32:12.154Z",
+        "firstDirectObservedAt": "2026-11-04T23:24:32.328Z",
+        "detailSelectedAt": "2026-12-14T23:30:36.230Z",
+        "detailFetchedAt": "2026-12-14T23:30:40.067Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJiJ4J",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-minish-cap-nintendo-gba-cib-2-manuais-IDJiJ4J.html",
-      "title": "The Legend of Zelda Minish Cap Nintendo GBA CIB 2 manuais",
-      "description": "Jogo The Legend of Zelda: The Minish Cap para Game Boy Advance. Inclui a caixa original e os manuais. - Jogo The Legend of Zelda: The Minish Cap. - Caixa original. - Manual de instruções em vários idiomas. Modelo Nintendo Game Boy Advance Género Aventura ENTREGO EM MÃO OU ENVIO PELO CORREIO",
-      "price": 189.9,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vydbflnlu6cl-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vydbflnlu6cl-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/awqyuapqxksn-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xlgmljltbmgg3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/13cc5rb0vvdw1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vydbflnlu6cl-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-14T14:33:18.327Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda Minish Cap Nintendo GBA CIB 2 manuais",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 189.9,
-        "currency": "EUR",
-        "description": "Jogo The Legend of Zelda: The Minish Cap para Game Boy Advance. Inclui a caixa original e os manuais. - Jogo The Legend of Zelda: The Minish Cap. - Caixa original. - Manual de instruções em vários idiomas. Modelo Nintendo Game Boy Advance Género Aventura ENTREGO EM MÃO OU ENVIO PELO CORREIO",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vydbflnlu6cl-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/awqyuapqxksn-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xlgmljltbmgg3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/13cc5rb0vvdw1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vydbflnlu6cl-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: The Minish Cap",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda: The Minish Cap",
-        "visualPlatform": "GBA",
-        "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda Minish Cap Nintendo GBA CIB 2 manuais",
-          "advertisedPlatform": "GBA",
-          "visualTitle": "The Legend of Zelda: The Minish Cap",
-          "visualPlatform": "GBA",
-          "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 100,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 30,
-      "effectivePrice": 189.9,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 189.9,
-        "effectivePrice": 189.9,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 189.9,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 189.9,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-14T11:25:57.318Z",
-        "detailSelectedAt": "2026-12-14T14:31:13.234Z",
-        "detailFetchedAt": "2026-12-14T14:33:18.327Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
+        "detailDeferredRunsBeforeSelection": 208
       }
     }
   ],
-  "generationId": "d12ca5f5-706d-4694-abdd-e6d9194b8ba6"
+  "generationId": "44a0704b-e796-485e-9c12-38f9b141a261"
 }

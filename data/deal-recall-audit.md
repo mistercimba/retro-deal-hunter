@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-14T23:23:38.228Z
+Generated: 2026-12-14T23:34:03.496Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 12; selected 12; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 4; selected 4; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -423,9 +423,9 @@ Reconciled: eligible true; selected true; deferred true
 | [80 Jogos ds playstation 1](https://www.olx.pt/d/anuncio/80-jogos-ds-playstation-1-IDJIfkh.html) | PS1/PS2, Bundles, High Priority | 2026-11-16T18:38:43.011Z | 2026-11-16T23:32:09.039Z | 4.891 | 1 | — | detail-queue-capacity |
 | [2 Jogos Playstacion 2 PS2 Jogos PS2 - Usados - Como novos*](https://www.olx.pt/d/anuncio/3-jogos-playstacion-2-ps2jogos-ps2-usados-como-novos-IDJgjEo.html) | PS1/PS2, Bundles, High Priority | 2026-09-15T17:35:27.945Z | 2026-09-15T21:36:13.681Z | 4.013 | 1 | — | detail-queue-capacity |
 | [Pack jogos ps2 em bom estado](https://www.olx.pt/d/anuncio/pack-jogos-ps2-em-bom-estado-IDJsxZd.html) | PS1/PS2, Bundles, High Priority | 2026-09-15T17:35:27.945Z | 2026-09-15T21:36:13.681Z | 4.013 | 1 | — | detail-queue-capacity |
-| [PlayStation 2 Jogos](https://www.olx.pt/d/anuncio/playstation-2-jogos-IDI2dUH.html) | PS1/PS2, Bundles, High Priority | 2026-09-16T05:35:27.409Z | 2026-09-16T09:35:30.257Z | 4.001 | 1 | — | detail-queue-capacity |
 | [the legend of zelda breath of the wild - nintendo switch](https://www.olx.pt/d/anuncio/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-IDJAt2U.html) | Zelda, High Priority | 2026-09-16T05:35:27.409Z | 2026-09-16T09:35:30.257Z | 4.001 | 1 | Pass | detail-queue-capacity |
 | [Lote cds de Euro Demos ps1](https://www.olx.pt/d/anuncio/lote-cds-de-euro-demos-ps1-IDIqxyo.html) | PS1/PS2, Bundles, High Priority | 2026-09-16T05:35:27.409Z | 2026-09-16T09:35:30.257Z | 4.001 | 1 | — | detail-queue-capacity |
+| [PlayStation 2 Jogos](https://www.olx.pt/d/anuncio/playstation-2-jogos-IDI2dUH.html) | PS1/PS2, Bundles, High Priority | 2026-09-16T05:35:27.409Z | 2026-09-16T09:35:30.257Z | 4.001 | 1 | — | detail-queue-capacity |
 | [Lote 3 Jogos PS2 – Driv3r + MotoGP 07 + Golden Age of Racing](https://www.olx.pt/d/anuncio/lote-3-jogos-ps2-driv3r-motogp-07-golden-age-of-racing-IDJExIw.html) | PS1/PS2, Bundles, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | — | detail-queue-capacity |
 | [Lote 3 Jogos PS2 – Ratchet & Clank 2 + 3 + Crash of the Titans](https://www.olx.pt/d/anuncio/lote-3-jogos-ps2-ratchet-clank-2-3-crash-of-the-titans-IDJExME.html) | PS1/PS2, Bundles, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | — | detail-queue-capacity |
 | [Jogo zelda nintendo.](https://www.olx.pt/d/anuncio/jogo-zelda-nintendo-IDJEDeK.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
@@ -477,9 +477,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1151
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1152
 - **Known timing timelines (historical + rigorous):** 792
 - **Excluded pre-deploy timing timelines:** 64
 - **Unique post-deploy instrumented timelines:** 728
@@ -499,11 +499,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 12
-- **selected_total:** 12
+- **eligible_total:** 4
+- **selected_total:** 4
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 5
-- **fresh_unattempted_selected:** 5
+- **fresh_unattempted_total:** 0
+- **fresh_unattempted_selected:** 0
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -520,17 +520,17 @@ Reconciled: eligible true; selected true; deferred true
 - **bundle_deferred:** 4
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 7
+- **eligible_retry_state_partial_bundle:** 4
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 7
-- **retry_selected_share:** 0.5833
+- **retry_selected_total:** 4
+- **retry_selected_share:** 1
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 11 | 0 | 0 | 0 | 0.02 |
-| queue_to_first_valuation_attempt | 12 | 0 | 0 | 0 | 0.01 |
+| discovery_to_queue | 4 | 0 | 0 | 0 | 0 |
+| queue_to_first_valuation_attempt | 4 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 89 | 4.13 | 9.11 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 16 | 6.14 | 12.17 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 728 | 6.11 | 22.2 | 75.04 | 1752.08 |
