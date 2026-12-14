@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T22:22:30.652Z
+Generated: 2026-12-14T23:22:38.705Z
 Detail provider: direct-browser
-New candidates received: 87
+New candidates received: 76
 Carried from previous queue: 299
-Review queue considered: 386
-Uncached candidates before retention: 386
+Review queue considered: 375
+Uncached candidates before retention: 374
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 86 (0 stale + 86 over capacity)
+Evicted by queue retention: 74 (0 stale + 74 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -44,7 +44,6 @@ No queued candidates have item details available yet.
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - lot game boy advance coque et vitre neuve jeux Pokémon émeraude, vert feuille et Zelda. — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack collector wii noire en boite • 7 Jeux cultes (zelda/mario 64) • hdmi & yuv • 2 manettes — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +322,12 @@ No queued candidates have item details available yet.
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote 2 juegos PS2 Pro Evolution Soccer 2 + PES 2009 Platinum — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- 2 Jeux Game Boy Advance - Metroid Fusion + Zelda four swords link to the past en boite version fr — Vinted public item returned HTTP 404; removed from persistent queue
+- Pack collector wii noire en boite • 7 Jeux cultes (zelda/mario 64) • hdmi & yuv • 2 manettes — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- PS3 Ultra Slim 12 Go + Manette officielle + 5 Jeux complets (notices incluses) — Explicit unsupported platform in title
