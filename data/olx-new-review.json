@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T08:26:30.231Z",
+    "generatedAt": "2026-12-14T11:25:57.318Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 239,
+    "feedbackSuppressedCount": 243,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 64,
-      "terminal-card:unsupported-platform": 152,
-      "terminal-card:per-item-catalogue": 18,
-      "terminal-card:wanted-only": 5
+      "terminal-card:unsupported-platform": 161,
+      "terminal-card:per-item-catalogue": 20,
+      "terminal-card:standalone-accessory": 58,
+      "terminal-card:wanted-only": 4
     },
-    "directLinksFound": 1605,
-    "candidates": 1,
-    "eligible": 94,
-    "newCandidates": 1,
+    "directLinksFound": 1611,
+    "candidates": 2,
+    "eligible": 88,
+    "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19614,
-    "reviewQueueRemaining": 19614,
+    "detailDeferred": 19576,
+    "reviewQueueRemaining": 19576,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -75,10 +75,10 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -130,7 +130,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 78,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -207,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -262,7 +262,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -361,7 +361,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -371,8 +371,8 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 50,
-          "seenStreak": 1,
+          "uniqueIds": 51,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -382,7 +382,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 49,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -393,7 +393,7 @@
           "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -437,7 +437,7 @@
           "query": "jogos game boy",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 42,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -449,7 +449,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -459,7 +459,7 @@
           "query": "jogos gameboy advance",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,39 +469,38 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 90,
-      "attemptedListings": 2,
-      "completedThisRun": 88,
+      "queuedForVisual": 92,
+      "attemptedListings": 4,
+      "completedThisRun": 92,
       "cacheHitsThisRun": 88,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 2,
+      "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 6,
+      "imagesSelected": 16,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 90037,
+      "elapsedMs": 33176,
       "provider": {
-        "apiRequests": 2,
+        "apiRequests": 6,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
-        "activeModel": "gemini-3.7-flash",
-        "primaryApiRequests": 2,
-        "fallbackApiRequests": 0,
-        "primaryTransientRetries": 0,
+        "activeModel": "gemini-3.5-flash-lite",
+        "primaryApiRequests": 3,
+        "fallbackApiRequests": 3,
+        "primaryTransientRetries": 1,
         "fallbackTransientRetries": 0,
-        "transientRetries": 0,
-        "fallbackActive": false,
-        "fallbackActivations": 0,
+        "transientRetries": 1,
+        "fallbackActive": true,
+        "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 167,
-        "deferred": 2
+        "completed": 217
       }
     },
     "qualityFilterVersion": 5,
@@ -510,13 +509,283 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
   "items": [
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJA33T",
+      "url": "https://www.olx.pt/d/anuncio/jogos-infantis-para-wii-lote-ou-individual-IDJA33T.html",
+      "title": "Jogos Infantis para Wii - Lote ou Individual",
+      "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey - Vendido - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/i3yvv0lzujtf3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qz1rvaa74tfn3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-14T11:31:06.492Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Infantis para Wii - Lote ou Individual",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey - Vendido - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/i3yvv0lzujtf3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qz1rvaa74tfn3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 6,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Asterix en de Olympische Spelen",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Harry Potter and the Order of the Phoenix",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Wii Party",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Joyeux Anniversaire Dora l'Exploratrice",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.97,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney Princesse: Un Voyage Enchante",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Lapins Cretins: Retour vers le Passe",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.98,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Total games pictured",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 6,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Infantis para Wii - Lote ou Individual",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 125,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 10,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 10,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
+          },
+          {
+            "priceEur": 18,
+            "status": "unknown",
+            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - 18€ - Dora's Big Birthday Adventure 7€ - Disney Princess:"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-10T14:25:18.582Z",
+        "detailSelectedAt": "2026-12-10T17:32:26.446Z",
+        "detailFetchedAt": "2026-12-14T11:31:06.492Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
     {
       "detailSchemaVersion": 5,
       "id": "IDIFB7z",
@@ -555,7 +824,113 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Incredibles",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Scorpion King - Sword of Osiris",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Yu-Gi-Oh! World Championship 2007",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gremlins: Stripe vs. Gizmo",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Yu-Gi-Oh! Reshef of Destruction",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Van Helsing",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Altered Beast: Guardian of the Realms",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -575,10 +950,15 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "GBA",
       "identifiedTarget": "GBA",
@@ -689,5 +1069,5 @@
       }
     }
   ],
-  "generationId": "d5962cea-e7df-4cd3-9536-83a56e319e5d"
+  "generationId": "dc7091b1-b4a8-48bb-ada3-98ff749b9d1d"
 }
