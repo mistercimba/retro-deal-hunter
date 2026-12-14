@@ -1,30 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T13:22:57.801Z
+Generated: 2026-12-14T14:22:57.817Z
 Detail provider: direct-browser
-New candidates received: 121
+New candidates received: 146
 Carried from previous queue: 299
-Review queue considered: 420
-Uncached candidates before retention: 420
+Review queue considered: 445
+Uncached candidates before retention: 445
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 120 (0 stale + 120 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 145 (0 stale + 145 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies ici. Une cartouche plutôt rare. Cette compilation Zelda est la plus complète jamais proposée sur GBA — des classiques NES aux exclu… | — | [Open on Vinted](https://www.vinted.pt/items/11203981765-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy FAT DMG-01 grise + Zelda – Console rétro coque neuve vitre neuve — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
@@ -138,6 +139,7 @@ No queued candidates have item details available yet.
 - Jeu Nes The Legend Of Zelda - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES avec le jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES versión española completo con mapa — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo nes zelda 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gioco Zelda nes Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend Of Zelda Nes Fah — remains in bounded persistent queue; detail budget exhausted for this run
@@ -204,7 +206,6 @@ No queued candidates have item details available yet.
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda NES versión española completo con mapa — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nes the legend of Zelda player choice — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PC, Nintendo GameCube et PlayStation — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +324,4 @@ No queued candidates have item details available yet.
 - Lot 4 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Gamecube pack Zelda édition limitée — Vinted public item returned HTTP 404; removed from persistent queue
+- The Legend of Zelda A Link To The Past Four Swords Game Boy Advance Authentique — remains in bounded persistent queue; detail budget exhausted for this run

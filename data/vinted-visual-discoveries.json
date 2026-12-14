@@ -1,40 +1,40 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T13:24:02.763Z",
-    "sourceReviewGeneratedAt": "2026-12-14T13:22:57.801Z",
-    "sourceCandidatesGeneratedAt": "2026-12-14T13:21:29.667Z",
+    "generatedAt": "2026-12-14T14:23:37.980Z",
+    "sourceReviewGeneratedAt": "2026-12-14T14:22:57.817Z",
+    "sourceCandidatesGeneratedAt": "2026-12-14T14:21:28.805Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 103,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 102,
     "visualInputCount": 103,
     "enabled": true,
     "eligibleCount": 103,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 2,
-      "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 95,
-      "bundle": 3,
-      "other": 1
+      "zelda-nes": 0,
+      "zelda-other": 3,
+      "gamecube": 9,
+      "ps1-ps2": 82,
+      "bundle": 2,
+      "other": 7
     },
     "selectedByBucket": {
-      "zelda-nes": 2,
-      "zelda-other": 1,
+      "zelda-nes": 0,
+      "zelda-other": 2,
       "gamecube": 1,
-      "ps1-ps2": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 94,
-      "bundle": 2,
-      "other": 1
+      "zelda-other": 1,
+      "gamecube": 8,
+      "ps1-ps2": 80,
+      "bundle": 1,
+      "other": 7
     },
     "completedCount": 5,
     "failedCount": 0,
@@ -45,7 +45,7 @@
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 4,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "primaryApiRequests": 1,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,101 +73,55 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 3,
+    "itemCount": 4,
     "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11212394477",
-      "title": "The adventure of Link Zelda 2 sur Nintendo NES",
-      "price": "139.00",
+      "listingId": "11203981765",
+      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
+      "price": "34.99",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11212394477-the-adventure-of-link-zelda-2-sur-nintendo-nes",
-      "components": [
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11203981765-the-legend-of-zelda-collection-gba-7-jeux-en-1",
+      "components": [],
+      "risks": [
         {
-          "label": "Zelda II: The Adventure of Link",
-          "type": "game",
-          "platform": "NES",
+          "type": "fake-risk",
+          "label": "Unofficial custom homebrew or reproduction multi-game cartridge and case",
+          "platform": "GBA",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
         }
       ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
+      "blockingAutomatedValuation": true,
       "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Zelda II: The Adventure of Link",
-            "platform": "NES",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 139,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 139,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0072
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 139,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
+      "visualBundleParse": null,
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "69135599df2b9fc5fe4a948d058b5f1b9b69fc0d631786a2b21108b122fe42ee"
+      "visualInputFingerprint": "8495312c7b2b7f64fa81515436a9cf6744e541e020ccae90b07b296a567aab73"
     },
     {
       "source": "vinted",
-      "listingId": "11212570691",
-      "title": "PlayStation 2 - Hitman The Triple Hit Pack",
-      "price": "30.00",
+      "listingId": "11213214603",
+      "title": "Lot 2 jeux ps2",
+      "price": "5.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11212570691-playstation-2-hitman-the-triple-hit-pack",
+      "url": "https://www.vinted.pt/items/11213214603-lot-2-jeux-ps2",
       "components": [
         {
-          "label": "Hitman: The Triple Hit Pack",
+          "label": "Ford Racing 2",
           "type": "game",
           "platform": "PS2",
           "edition": null,
@@ -185,7 +139,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Hitman: The Triple Hit Pack",
+            "title": "Ford Racing 2",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -210,13 +164,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 5,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 30,
+          "bundleUnitPrice": 5,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
+          "identifiedValueDensity": 0.2
         },
         "evidence": {
           "positive": {
@@ -225,7 +179,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 5,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -233,24 +187,124 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "df9cb6b7bb7f3b18f43ebd66c05756dd68baf0d7e0f4c70e349d5c804d44c06c"
+      "visualInputFingerprint": "95eec68d2d01813fd64b5f486577ebb0be905fe557cb1f3d415ea8ace9be1079"
     },
     {
       "source": "vinted",
-      "listingId": "11212223283",
-      "title": "Manette nintendo Game cube",
-      "price": "69.99",
+      "listingId": "11213068730",
+      "title": "Super Nintendo Star Wars Pack",
+      "price": "180.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11212223283-manette-nintendo-game-cube",
+      "platform": "SNES",
+      "url": "https://www.vinted.pt/items/11213068730-super-nintendo-star-wars-pack",
       "components": [
         {
-          "label": "Nintendo GameCube Controller Super Smash Bros. Edition",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": "Super Smash Bros. Edition",
-          "region": "NTSC-J",
+          "label": "Super Nintendo Entertainment System Console",
+          "type": "console",
+          "platform": "SNES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Star Wars",
+          "type": "game",
+          "platform": "SNES",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Super Nintendo Entertainment System Console",
+            "platform": "SNES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Star Wars",
+            "platform": "SNES",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 180,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 90,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0111
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 180,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "a530c31a161778a285a10c45fb41e06ec43510e1cc341c08f8f43c087c5f2654"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11213134405",
+      "title": "Jeu Nintendo GameCube le seigneur des anneauxe tiers age",
+      "price": "10.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11213134405-jeu-nintendo-gamecube-le-seigneur-des-anneauxe-tiers-age",
+      "components": [
+        {
+          "label": "Le Seigneur des Anneaux : Le Tiers Âge",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -263,15 +317,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Controller Super Smash Bros. Edition",
+            "title": "Le Seigneur des Anneaux : Le Tiers Âge",
             "platform": "GameCube",
-            "edition": "Super Smash Bros. Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -289,13 +342,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 69.99,
+        "effectiveListingPrice": 10,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 69.99,
+          "bundleUnitPrice": 10,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0143
+          "identifiedValueDensity": 0.1
         },
         "evidence": {
           "positive": {
@@ -304,20 +357,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 69.99,
+            "listingWideAskingPrice": 10,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "eb1eed0c297919ffe328a6dcd9961af9257bca5cf0acdd75cbe612caa5e7b5d6"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "56a6419a7dad338ae01a238acbe479122d4131d9c664851b9b4f13b7164c5924"
     }
   ]
 }

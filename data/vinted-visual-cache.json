@@ -1,6 +1,141 @@
 {
   "version": 1,
   "entries": {
+    "33e7fade776d6327b51cf721edf19548874efa0c7c3f945b83b6db1aede780f5": {
+      "createdAt": "2026-12-14T14:23:37.955Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Grand Theft Auto: The Trilogy",
+          "platform": "PlayStation 2",
+          "edition": "Rockstar Games Collection",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "7430c87d224289b542af40ecabc3efeffde69d77c03a876ce9c2431bfce48ef6": {
+      "createdAt": "2026-12-14T14:23:29.056Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Super Nintendo Entertainment System Console",
+          "platform": "Super Nintendo",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Super Star Wars",
+          "platform": "Super Nintendo",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "258e6f4780bf2e91fe926c14b7ab8fbef9bf8c74d30135e92752ae0fe3ed07a1": {
+      "createdAt": "2026-12-14T14:23:22.275Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Ford Racing 2",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "e55077958e5f3341cdee2859121ae5d9cd3e1b46cd38ea2912ccbe3993294b93": {
+      "createdAt": "2026-12-14T14:23:14.412Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Le Seigneur des Anneaux : Le Tiers Âge",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "71e1eeda4ea6f9f68a6069b2012de83f9d80121ddec72f715ed35e0137e40b4a": {
+      "createdAt": "2026-12-14T14:23:08.200Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda Collection 7-in-1",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": false,
+          "fakeRisk": true,
+          "packagingOnly": false
+        },
+        {
+          "type": "fake-risk",
+          "label": "Unofficial custom homebrew or reproduction multi-game cartridge and case",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
+        }
+      ]
+    },
     "dfc591282c4c56cb768010c4b008a0f12958b992d89879191b723814e9eab4fa": {
       "createdAt": "2026-12-14T13:24:02.737Z",
       "model": "gemini-3.5-flash-lite",
@@ -85441,5 +85576,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-14T13:24:02.737Z"
+  "updatedAt": "2026-12-14T14:23:37.955Z"
 }
