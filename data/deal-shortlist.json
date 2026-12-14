@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T17:34:10.663Z",
-    "sourceGeneratedAt": "2026-12-14T17:34:09.923Z",
+    "generatedAt": "2026-12-14T18:23:43.194Z",
+    "sourceGeneratedAt": "2026-12-14T18:23:42.294Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,21 +12,21 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 191,
+    "evaluatedCount": 196,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "49346981282",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "49358954288",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
       "forced": false
     },
     "notificationStateVersion": 1,
-    "notificationCount": 1,
+    "notificationCount": 0,
     "huntPriorities": {
       "version": 1,
       "status": "ok",
@@ -409,11 +409,9 @@
         "Condition is inferred as Unknown and receives less trust."
       ],
       "notification": {
-        "shouldNotify": true,
+        "shouldNotify": false,
         "key": "olx:IDIU0v2",
-        "deltas": [
-          "new-listing"
-        ],
+        "deltas": [],
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-14T17:34:09.923Z",
