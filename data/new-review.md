@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T08:22:26.508Z
+Generated: 2026-12-14T09:22:48.325Z
 Detail provider: direct-browser
-New candidates received: 34
+New candidates received: 60
 Carried from previous queue: 299
-Review queue considered: 333
-Uncached candidates before retention: 333
+Review queue considered: 359
+Uncached candidates before retention: 358
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 33 (0 stale + 33 over capacity)
+Evicted by queue retention: 58 (0 stale + 58 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas | 440.00 EUR | — | GameCube explicit/inferred in search listing | Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas - Vendo lote de Nintendo GameCube con 18 juegos y accesorios. Lee con atención el estado de cada pieza. C… | — | [Open on Vinted](https://www.vinted.pt/items/10658563341-lote-gamecube-18-juegos-paper-mario-animal-crossing-zelda-bongos-consola-para-piezas) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes rassemblées ici. Une seule cartouche. Cette compilation Zelda reste la plus complète jamais sortie sur GBA — de la NES orig… | — | [Open on Vinted](https://www.vinted.pt/items/11199016630-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
 
 ## Deferred
 
 - Pack Zelda – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - 3 jeux Univers Super Mario & Zelda Nintendo Switch ( Neuf sous blister ) possible à 40 l'unité — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy FAT DMG-01 grise + Zelda – Console rétro coque neuve vitre neuve — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +323,9 @@ Terminal detail failures evicted: 0
 - Nintendo GameCube + 48 games — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Link's Awakening DX – GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Oracle of Seasons – GBC — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 5 jeux PS1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 7 Jeux PS1 [Jap] — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 15 Jeux PS1 [Jap] — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Custodia Street Racer PlayStation 1 — Obvious non-game/accessory/packaging listing
