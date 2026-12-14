@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-14T18:23:42.294Z
+Generated: 2026-12-14T19:23:33.592Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 9; selected 9; deferred 0
+Queue selection: eligible 10; selected 10; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -438,7 +438,6 @@ Reconciled: eligible true; selected true; deferred true
 | [Excelente coleção jogos PlayStation 2 (PS2)](https://www.olx.pt/d/anuncio/excelente-coleo-jogos-playstation-2-ps2-IDHrHwP.html) | PS1/PS2, High Priority | 2026-12-13T20:24:35.057Z | 2026-12-13T23:30:43.919Z | 3.102 | 1 | Pass | detail-queue-capacity |
 | [Consola Master System e 6 jogos](https://www.olx.pt/d/anuncio/consola-master-system-e-6-jogos-IDJKHdx.html) | Bundles, High Priority | 2026-12-08T02:23:58.600Z | 2026-12-08T05:29:43.973Z | 3.096 | 1 | — | detail-queue-capacity |
 | [Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos](https://www.olx.pt/d/anuncio/consola-super-nintendo-classic-mini-2-comandos-21-jogos-IDJKk9A.html) | Bundles, High Priority | 2026-12-02T20:24:45.494Z | 2026-12-02T23:30:27.321Z | 3.095 | 1 | — | detail-queue-capacity |
-| [Coleção Nintendo Switch Colecionador \| Zelda, Metroid, Amiibos, Edições Especiais](https://www.olx.pt/d/anuncio/coleo-nintendo-switch-colecionador-zelda-metroid-amiibos-edies-especiais-IDJpcXp.html) | Zelda, Bundles, High Priority | 2026-12-14T14:25:22.984Z | 2026-12-14T17:30:55.267Z | 3.092 | 1 | Pass | partial-bundle-coverage |
 | [Pack 2 Cartuchos Mega Games 6 – SEGA Mega Drive – 12 Jogos](https://www.olx.pt/d/anuncio/pack-2-cartuchos-mega-games-6-sega-mega-drive-12-jogos-IDJLeZz.html) | Bundles, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | — | detail-queue-capacity |
 | [Conjunto Buzz PS2 (comandos + jogo)](https://www.olx.pt/d/anuncio/conjunto-buzz-ps2-comandos-jogo-IDJLfC6.html) | PS1/PS2, Bundles, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | — | detail-queue-capacity |
 | [Zelda Breath of Wild - Nintendo Switch](https://www.olx.pt/d/anuncio/zelda-breath-of-wild-nintendo-switch-IDJLfAI.html) | Zelda, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | Pass | detail-queue-capacity |
@@ -446,6 +445,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Legend od Zelda Ocarina of Time Remake](https://www.olx.pt/d/anuncio/legend-od-zelda-ocarina-of-time-remake-IDJLf6G.html) | Zelda, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | Pass | detail-queue-capacity |
 | [Consola Wii completa (retrocompativel com jogos Gamecube)](https://www.olx.pt/d/anuncio/consola-wii-completa-retrocompativel-com-jogos-gamecube-IDJKWWk.html) | GameCube, Bundles, High Priority | 2026-12-10T02:24:10.063Z | 2026-12-10T05:29:37.579Z | 3.091 | 1 | Pass | detail-queue-capacity |
 | [Lote Material Informático (Mini PC Lenovo i5, Monitor Dell, SSDs, Gráfica Quadro, Webcams, Switch)](https://www.olx.pt/d/anuncio/lote-material-informtico-mini-pc-lenovo-i5-monitor-dell-ssds-grfica-quadro-webcams-switch-IDJKABp.html) | Bundles, High Priority | 2026-12-07T02:23:58.361Z | 2026-12-07T05:29:15.877Z | 3.088 | 1 | — | detail-queue-capacity |
+| [4 jogos Nintendo DS](https://www.olx.pt/d/anuncio/4-jogos-nintendo-ds-IDJLkQM.html) | Bundles, High Priority | 2026-12-14T11:25:57.318Z | 2026-12-14T14:31:13.234Z | 3.088 | 1 | Pass | detail-queue-capacity |
 | [Jogos consola nintendo 2ds 3ds ds](https://www.olx.pt/d/anuncio/jogos-consola-nintendo-2ds-3ds-ds-IDIU0v2.html) | Bundles, High Priority | 2026-12-14T11:25:57.318Z | 2026-12-14T14:31:13.234Z | 3.088 | 1 | 🔥 GRANDA BLAST | detail-queue-capacity |
 | [Pack 2 Jogos Power Rangers – SEGA Mega Drive](https://www.olx.pt/d/anuncio/pack-2-jogos-power-rangers-sega-mega-drive-IDJLeXR.html) | Bundles, High Priority | 2026-12-12T14:25:40.163Z | 2026-12-12T17:30:52.470Z | 3.087 | 1 | — | detail-queue-capacity |
 | [Conjunto de Jogos Nintendo WII testados a 4,99 cada](https://www.olx.pt/d/anuncio/conjunto-de-jogos-nintendo-wii-testados-a-4-99-cada-IDJKmAu.html) | Bundles, High Priority | 2026-12-03T17:25:03.341Z | 2026-12-03T20:30:08.896Z | 3.085 | 1 | — | detail-queue-capacity |
@@ -490,18 +490,18 @@ Reconciled: eligible true; selected true; deferred true
 | All eligible | 725 | 89 | 27.2% | 75.043 | 77.04 |
 | High Priority | 643 | 67 | 28.6% | 63.972 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
-| Zelda | 187 | 57 | 54.5% | 6.912 | 12.202 |
+| Zelda | 186 | 57 | 54.8% | 6.912 | 12.202 |
 | GameCube | 5 | 0 | 40.0% | 15.607 | 15.674 |
 | PS1/PS2 | 216 | 0 | 18.5% | 80.056 | 126.312 |
 | Bundles | 450 | 13 | 20.0% | 71.959 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 9
-- **selected_total:** 9
+- **eligible_total:** 10
+- **selected_total:** 10
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 8
-- **fresh_unattempted_selected:** 8
+- **fresh_unattempted_total:** 5
+- **fresh_unattempted_selected:** 5
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -515,20 +515,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 3
+- **bundle_deferred:** 4
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 1
+- **eligible_retry_state_partial_bundle:** 5
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 1
-- **retry_selected_share:** 0.1111
+- **retry_selected_total:** 5
+- **retry_selected_share:** 0.5
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 9 | 0 | 0 | 0.02 | 0.02 |
-| queue_to_first_valuation_attempt | 9 | 0 | 0 | 0.01 | 0.01 |
+| discovery_to_queue | 8 | 0 | 0.01 | 3.01 | 3.01 |
+| queue_to_first_valuation_attempt | 10 | 0 | 0 | 0 | 0.01 |
 | discovery_to_first_reference_found | 89 | 4.13 | 9.11 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 16 | 6.14 | 12.17 | 42.22 | 77.04 |
 | t0_to_t1_detail_selection | 725 | 6.11 | 23.49 | 75.04 | 1752.08 |
