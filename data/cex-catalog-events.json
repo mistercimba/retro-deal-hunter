@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-14T13:48:48.585Z",
-    "catalogGeneratedAt": "2026-12-14T13:48:47.235Z",
+    "generatedAt": "2026-12-14T16:26:19.943Z",
+    "catalogGeneratedAt": "2026-12-14T16:26:18.262Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5239,
+    "currentOnlineCount": 5238,
     "trackedProductCount": 16539,
-    "eventCount": 4,
+    "eventCount": 13,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 1,
-      "OUT_OF_STOCK": 3,
+      "RESTOCK": 6,
+      "OUT_OF_STOCK": 7,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -23,44 +23,134 @@
   "dealAlerts": [],
   "events": [
     {
-      "type": "OUT_OF_STOCK",
-      "key": "DS|3307210323309",
-      "at": "2026-12-14T13:48:48.585Z",
+      "type": "RESTOCK",
+      "key": "3DS|045496522230",
+      "at": "2026-12-14T16:26:19.943Z",
       "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "3307210323309",
-      "boxName": "Quien Quiere Ser Millonario",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210323309"
+      "platform": "3DS",
+      "boxId": "045496522230",
+      "boxName": "Heroes of Ruin",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496522230"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1689AB",
-      "at": "2026-12-14T13:48:48.585Z",
+      "key": "DS|4005209149877",
+      "at": "2026-12-14T16:26:19.943Z",
       "freshnessState": "live-confirmed",
-      "platform": "PS1",
-      "boxId": "SPS1G1689AB",
-      "boxName": "Mortal Kombat 4, + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1689AB"
+      "platform": "DS",
+      "boxId": "4005209149877",
+      "boxName": "Monster High - Ghoul Spirit",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209149877"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|5030944086049",
+      "at": "2026-12-14T16:26:19.943Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5030944086049",
+      "boxName": "Litle Pet Shop 3: Grandes Estrelas (Equipa Lias)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944086049"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|8427897005499",
+      "at": "2026-12-14T16:26:19.943Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "8427897005499",
+      "boxName": "Monster High 13 Monstros Desejos",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8427897005499"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "DS|8717418207465",
+      "at": "2026-12-14T16:26:19.943Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "8717418207465",
+      "boxName": "Phineas & Ferb",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=8717418207465"
     },
     {
       "type": "RESTOCK",
-      "key": "Switch|5060997482277",
-      "at": "2026-12-14T13:48:48.585Z",
+      "key": "PS1|SPS1G1305AB",
+      "at": "2026-12-14T16:26:19.943Z",
       "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5060997482277",
-      "boxName": "Harvest Moon: The Winds of Anthos",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060997482277"
+      "platform": "PS1",
+      "boxId": "SPS1G1305AB",
+      "boxName": "Driver, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1305AB"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|711719323020",
+      "at": "2026-12-14T16:26:19.943Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "711719323020",
+      "boxName": "Head Hunter",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=711719323020"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|SLEGPS2S1635B",
+      "at": "2026-12-14T16:26:19.943Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S1635B",
+      "boxName": "Shadow Hearts - Covenant, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1635B"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "Wii|SWIISPOE003",
-      "at": "2026-12-14T13:48:48.585Z",
+      "key": "SNES|013388130108C",
+      "at": "2026-12-14T16:26:19.943Z",
+      "freshnessState": "live-confirmed",
+      "platform": "SNES",
+      "boxId": "013388130108C",
+      "boxName": "Goof Troop, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=013388130108C"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "SNES|045496330170C",
+      "at": "2026-12-14T16:26:19.943Z",
+      "freshnessState": "live-confirmed",
+      "platform": "SNES",
+      "boxId": "045496330170C",
+      "boxName": "Secret Of Mana, Sem Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496330170C"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|3499550376340",
+      "at": "2026-12-14T16:26:19.943Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3499550376340",
+      "boxName": "TT Isle Of Man 2: Ride On The Edge",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3499550376340"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5016488137775",
+      "at": "2026-12-14T16:26:19.943Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5016488137775",
+      "boxName": "Power Rangers: Battle For The Grid Super Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5016488137775"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|5030917133060",
+      "at": "2026-12-14T16:26:19.943Z",
       "freshnessState": "live-confirmed",
       "platform": "Wii",
-      "boxId": "SWIISPOE003",
-      "boxName": "Wii Sports + Sports Resort (Normal DVD Case)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SWIISPOE003"
+      "boxId": "5030917133060",
+      "boxName": "Skylanders: Spyro's Adventure Mini Starter Pack",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917133060"
     }
   ]
 }
