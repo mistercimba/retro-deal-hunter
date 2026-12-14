@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T23:23:45.230Z",
-    "sourceReviewGeneratedAt": "2026-12-13T23:22:42.591Z",
-    "sourceCandidatesGeneratedAt": "2026-12-13T23:21:29.060Z",
+    "generatedAt": "2026-12-14T07:23:50.250Z",
+    "sourceReviewGeneratedAt": "2026-12-14T07:23:11.845Z",
+    "sourceCandidatesGeneratedAt": "2026-12-14T07:21:36.363Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 71,
-    "visualInputCount": 72,
+    "freshCandidateInputCount": 113,
+    "visualInputCount": 114,
     "enabled": true,
-    "eligibleCount": 72,
+    "eligibleCount": 114,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 2,
-      "ps1-ps2": 65,
-      "bundle": 2,
+      "zelda-other": 4,
+      "gamecube": 0,
+      "ps1-ps2": 94,
+      "bundle": 14,
       "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 2,
-      "ps1-ps2": 2,
+      "gamecube": 0,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
+      "zelda-other": 3,
       "gamecube": 0,
-      "ps1-ps2": 63,
-      "bundle": 1,
+      "ps1-ps2": 90,
+      "bundle": 13,
       "other": 2
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 66,
+    "deferredByBudget": 108,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,52 +73,96 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
     "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11207455045",
-      "title": "Lote colecciónista Playstation 1",
-      "price": "200.00",
+      "listingId": "11194738837",
+      "title": "The legend of Zelda collection 7en1 Nintendo game Boy advance (cartmod)",
+      "price": "19.00",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11194738837-the-legend-of-zelda-collection-7en1-nintendo-game-boy-advance-cartmod",
+      "components": [],
+      "risks": [
+        {
+          "type": "repro-risk",
+          "label": "Cartmod / Reproduction cartridge",
+          "platform": "GBA",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 1,
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ],
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "82e2903421228a440db5957a8d498472f98e4ea573ef859c7058ea9919f9da53"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11197395570",
+      "title": "Lot de 4 jeux Sony PlayStation 1 (PS1)",
+      "price": "22.00",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11207455045-lote-coleccionista-playstation-1",
+      "url": "https://www.vinted.pt/items/11197395570-lot-de-4-jeux-sony-playstation-1-ps1",
       "components": [
         {
-          "label": "Resident Evil 2",
+          "label": "Actua Ice Hockey 2",
           "type": "game",
           "platform": "PlayStation",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Silent Bomber",
+          "label": "Largo Winch: Commando SAR",
           "type": "game",
           "platform": "PlayStation",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Star Ixiom",
+          "label": "Street Skater",
           "type": "game",
           "platform": "PlayStation",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.99,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "V-Rally 2: Championship Edition",
+          "type": "game",
+          "platform": "PlayStation",
+          "edition": "Championship Edition",
+          "region": "PAL",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -131,42 +175,336 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Resident Evil 2",
+            "title": "Actua Ice Hockey 2",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Silent Bomber",
+            "title": "Largo Winch: Commando SAR",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Star Ixiom",
+            "title": "Street Skater",
             "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "V-Rally 2: Championship Edition",
+            "platform": null,
+            "edition": "Championship Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 22,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5.5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1818
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 22,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "87bc703bf6b453b23cb906b02f6ba00e8d6f0f8c50a5f2e4623c08b23eb41eb4"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11199680747",
+      "title": "Lot de 4 jeux PS1 – Les Razmoket",
+      "price": "35.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11199680747-lot-de-4-jeux-ps1-les-razmoket",
+      "components": [
+        {
+          "label": "Les Razmoket 100% Angelica",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Razmoket a la Recherche de Reptar",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Razmoket a Paris Le Film",
+          "type": "game",
+          "platform": "PS1",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Les Razmoket Le Film",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Les Razmoket 100% Angelica",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Razmoket a la Recherche de Reptar",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Razmoket a Paris Le Film",
+            "platform": "PS1",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Les Razmoket Le Film",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 35,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 8.75,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1143
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 35,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "1b903f20ebfafbe96b1998c156aa90e559804ca70cb1f7534cf69c9d9f545fc3"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11197622169",
+      "title": "Lot jeux ps1",
+      "price": "70.00",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11197622169-lot-jeux-ps1",
+      "components": [
+        {
+          "label": "Dracula 2: Le Dernier Sanctuaire",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Dracula: Résurrection",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Necronomicon: L'Aube des Ténèbres",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Dracula 2: Le Dernier Sanctuaire",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Dracula: Résurrection",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Necronomicon: L'Aube des Ténèbres",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -180,22 +518,22 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 200,
+        "effectiveListingPrice": 70,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 66.67,
+          "bundleUnitPrice": 23.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.015
+          "identifiedValueDensity": 0.0429
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 200,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -203,233 +541,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "33f66e6732784dec3f34cc5c9ebeafd17fdf9b178887fe18288f1f239cf7cd33"
+      "visualInputFingerprint": "14726ab559bf88ea96cf3d7b3beda7a6763d00d53bb6dffa5b1be4f795730530"
     },
     {
       "source": "vinted",
-      "listingId": "11207549618",
-      "title": "Nintendo GameCube violette + support de rangement – Pour pièces ou réparation",
-      "price": "40.00",
+      "listingId": "11197458318",
+      "title": "lot de 17 jeux ps1 en loose sans boite",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11207549618-nintendo-gamecube-violette-support-de-rangement-pour-pieces-ou-reparation",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11197458318-lot-de-17-jeux-ps1-en-loose-sans-boite",
       "components": [
         {
-          "label": "GameCube storage stand",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "GameCube storage stand",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 40,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 20,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "4babd927edad3502c9032563c88bf6c827f85b454ce6ad6e1cff91f8d5fdf257"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11207642126",
-      "title": "Nintendo GameCube + 48 games",
-      "price": "100.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11207642126-nintendo-gamecube-48-games",
-      "components": [
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 100,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 50,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 100,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "b868a354b415919b5948cf4c67f3f3762337a828b9f95e1aa07380c31835d162"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11207593861",
-      "title": "Bundle prince of persia playstation 2",
-      "price": "400.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11207593861-bundle-prince-of-persia-playstation-2",
-      "components": [
-        {
-          "label": "Prince of Persia: The Sands of Time",
+          "label": "CT Special Forces",
           "type": "game",
-          "platform": "PS2",
-          "edition": "Bundle",
-          "region": null,
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -443,9 +571,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Prince of Persia: The Sands of Time",
-            "platform": "PS2",
-            "edition": "Bundle",
+            "title": "CT Special Forces",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -460,147 +587,22 @@
         ],
         "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
+        "saleMode": "unknown",
         "confidence": "low",
         "format": null,
         "warnings": [
           "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 400,
+        "effectiveListingPrice": 70,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 400,
+          "bundleUnitPrice": 70,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 400,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "632694d37a7a1614450bb95c52715cee4978894248bee24fb9fde64b45113a9a"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11207357890",
-      "title": "console sega megadrive + jeu sonic",
-      "price": "75.00",
-      "currency": "EUR",
-      "platform": "Mega Drive",
-      "url": "https://www.vinted.pt/items/11207357890-console-sega-megadrive-jeu-sonic",
-      "components": [
-        {
-          "label": "Sega Mega Drive Controller",
-          "type": "accessory",
-          "platform": "Mega Drive",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Sega Mega Drive",
-          "type": "console",
-          "platform": "Mega Drive",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Sonic the Hedgehog",
-          "type": "game",
-          "platform": "Mega Drive",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Sega Mega Drive Controller",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sega Mega Drive",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sonic the Hedgehog",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 75,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 25,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
+          "identifiedValueDensity": 0.0143
         },
         "evidence": {
           "positive": {
@@ -609,20 +611,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 75,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "Mega Drive",
-        "category": "mega-drive",
-        "label": "Mega Drive",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "1414ac09f8689ac6b13291a7d47efdb3d6b8b9ae2c343225fc67d05fe1800b4d"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "50ad47b0d4ad9a1b8aa5728e6ca207384c64a060ba7aedac7fee776c3db03e75"
     }
   ]
 }

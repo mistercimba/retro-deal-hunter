@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T05:33:10.268Z",
-    "sourceGeneratedAt": "2026-12-14T05:33:09.385Z",
+    "generatedAt": "2026-12-14T07:24:04.950Z",
+    "sourceGeneratedAt": "2026-12-14T07:24:03.886Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -12,14 +12,14 @@
       "dealScore": "v4"
     },
     "status": "current",
-    "evaluatedCount": 186,
+    "evaluatedCount": 189,
     "opportunityCount": 10,
     "limit": 10,
     "policy": "Watch-or-better only; Pass rows never pad the shortlist.",
     "publisherRun": {
-      "workflow": "OLX Retro Search",
-      "workflowId": "438107273",
-      "runId": "49218995298",
+      "workflow": "Vinted Retro Search",
+      "workflowId": "438107285",
+      "runId": "49234365688",
       "runAttempt": 1,
       "event": "workflow_dispatch",
       "triggerSource": "external_scheduler",
@@ -222,6 +222,54 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-11T23:21:29.446Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
+    {
+      "source": "vinted",
+      "id": "11201283382",
+      "url": "https://www.vinted.pt/items/11201283382-zelda-links-awakening-dx-gbc",
+      "title": "Zelda Link's Awakening DX – GBC",
+      "platform": "GBC",
+      "askPrice": 9.99,
+      "condition": "Unknown",
+      "pricecharting": {
+        "selectedCondition": "Loose",
+        "selectedReferenceEur": 40.7
+      },
+      "cex": {
+        "sellEur": 52,
+        "cashEur": 28,
+        "voucherEur": 35
+      },
+      "conservativeReferenceEur": 40.7,
+      "conservativeReferenceSource": "PriceCharting Loose component mix (lower of CeX/PriceCharting)",
+      "askReferenceRatio": 0.2455,
+      "absoluteSpreadEur": 30.71,
+      "score": 93,
+      "class": "🔥 GRANDA BLAST",
+      "reasons": [
+        "Ask is 24.5% of the conservative reference (30.71 EUR spread).",
+        "other Zelda priority contributes 6 points.",
+        "Identification confidence: high.",
+        "Identity confirmation: confirmed via triage+high-cex.",
+        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
+      ],
+      "warnings": [
+        "Condition is inferred as Unknown and receives less trust."
+      ],
+      "notification": {
+        "shouldNotify": false,
+        "key": "vinted:11201283382",
+        "deltas": [],
+        "surface": "cex-deep-review",
+        "reason": "deep-valuation",
+        "notifiedAt": "2026-12-14T07:21:38.404Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
@@ -467,54 +515,6 @@
         "surface": "cex-deep-review",
         "reason": "deep-valuation",
         "notifiedAt": "2026-12-03T11:23:58.411Z",
-        "buyerProfile": {
-          "allow": true,
-          "reason": "games-or-non-hardware",
-          "kind": "game",
-          "specialHardware": false
-        }
-      }
-    },
-    {
-      "source": "vinted",
-      "id": "11180249971",
-      "url": "https://www.vinted.pt/items/11180249971-the-legend-of-zelda-oracle-of-seasons-game-boy-color-gbc",
-      "title": "The Legend of Zelda Oracle of Seasons Game Boy Color GBC",
-      "platform": "GBC",
-      "askPrice": 9.99,
-      "condition": "Unknown",
-      "pricecharting": {
-        "selectedCondition": "Loose",
-        "selectedReferenceEur": null
-      },
-      "cex": {
-        "sellEur": 45,
-        "cashEur": 20,
-        "voucherEur": 26
-      },
-      "conservativeReferenceEur": 45,
-      "conservativeReferenceSource": "CeX sell",
-      "askReferenceRatio": 0.222,
-      "absoluteSpreadEur": 35.01,
-      "score": 87,
-      "class": "🔥 GRANDA BLAST",
-      "reasons": [
-        "Ask is 22.2% of the conservative reference (35.01 EUR spread).",
-        "other Zelda priority contributes 6 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: confirmed via triage+high-cex.",
-        "CeX cash is at least the ask and supports liquidity (voucher value was not used)."
-      ],
-      "warnings": [
-        "Condition is inferred as Unknown and receives less trust."
-      ],
-      "notification": {
-        "shouldNotify": false,
-        "key": "vinted:11180249971",
-        "deltas": [],
-        "surface": "cex-deep-review",
-        "reason": "deep-valuation",
-        "notifiedAt": "2026-12-11T23:21:29.446Z",
         "buyerProfile": {
           "allow": true,
           "reason": "games-or-non-hardware",
