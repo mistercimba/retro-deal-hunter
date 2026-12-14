@@ -1,12 +1,11 @@
 # New OLX retro candidates
 
-Generated: 2026-12-13T23:25:46.614Z
-Candidates: 3
+Generated: 2026-12-14T02:23:58.299Z
+Candidates: 2
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | PS2 | Ps2 vários jogos pack | 20,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/ps2-vrios-jogos-pack-IDG41uD.html) |
-| Single | PS2 | Excelente coleção jogos PlayStation 2 (PS2) | 34,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/excelente-coleo-jogos-playstation-2-ps2-IDHrHwP.html) |
-| Bundle | Mega Drive | Consola Retro Portátil MegaDrive Ultimate 85 Jogos \| Como Nova \| Caixa e Acessórios | 70,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/consola-retro-porttil-megadrive-ultimate-85-jogos-como-nova-caixa-e-acessrios-IDJydCv.html) |
+| Bundle | 3DS | Lote 17 jogos Nintendo DS e 3DS originais | 39,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/lote-17-jogos-nintendo-ds-e-3ds-originais-IDJLjQ4.html) |
+| Bundle | Wii | Conjunto Nintendo Wii::Consola e acessórios | 56,00 EUR (Descrição indica preços desde 2012 EUR) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/conjunto-nintendo-wiiconsola-e-acessrios-IDJL6oq.html) |

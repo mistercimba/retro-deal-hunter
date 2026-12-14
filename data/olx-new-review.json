@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-13T23:25:46.614Z",
+    "generatedAt": "2026-12-14T02:23:58.299Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83203,
-      "rotationOffset": 17,
+      "rotationSlot": 83204,
+      "rotationOffset": 36,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 235,
+    "feedbackSuppressedCount": 251,
     "feedbackSuppressedReasons": {
-      "terminal-card:standalone-accessory": 68,
-      "terminal-card:unsupported-platform": 146,
-      "terminal-card:per-item-catalogue": 15,
+      "terminal-card:standalone-accessory": 89,
+      "terminal-card:unsupported-platform": 149,
+      "terminal-card:per-item-catalogue": 7,
       "terminal-card:wanted-only": 6
     },
-    "directLinksFound": 1650,
-    "candidates": 3,
-    "eligible": 118,
-    "newCandidates": 3,
+    "directLinksFound": 1527,
+    "candidates": 2,
+    "eligible": 89,
+    "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19526,
-    "reviewQueueRemaining": 19526,
+    "detailDeferred": 19538,
+    "reviewQueueRemaining": 19538,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -85,8 +85,8 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
-          "seenStreak": 0,
+          "uniqueIds": 85,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -96,8 +96,8 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
-          "seenStreak": 1,
+          "uniqueIds": 85,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -141,7 +141,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 85,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -257,140 +257,96 @@
           "truncated": true
         },
         {
-          "label": "GameCube",
-          "query": "gamecube jogo",
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "consola sega",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 44,
           "seenStreak": 1,
           "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii U",
+          "query": "jogos wii u",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 50,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
           "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos master system",
+          "label": "Console Lead",
+          "query": "consola ps2",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 38,
+          "pagesFetched": 2,
+          "uniqueIds": 89,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega cd",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos sega saturn",
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 95,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos dreamcast",
+          "label": "Console Lead",
+          "query": "consola gamecube",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos ps1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos playstation 1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "NES",
-          "query": "jogos nes",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "SNES",
-          "query": "jogos snes",
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
@@ -400,52 +356,19 @@
           "truncated": true
         },
         {
-          "label": "N64",
-          "query": "jogos nintendo 64",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy",
+          "label": "Console Lead",
+          "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBC",
-          "query": "jogos game boy color",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -455,11 +378,88 @@
           "truncated": true
         },
         {
-          "label": "DS",
-          "query": "jogos nintendo ds",
+          "label": "Console Lead",
+          "query": "game boy consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 45,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -477,12 +477,12 @@
       "failedThisRun": 0,
       "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 7,
+      "imagesSelected": 12,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 14213,
+      "elapsedMs": 10803,
       "provider": {
         "apiRequests": 3,
         "maxListings": 8,
@@ -500,16 +500,16 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 242
+        "completed": 228
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 3,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -518,39 +518,45 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDG41uD",
-      "url": "https://www.olx.pt/d/anuncio/ps2-vrios-jogos-pack-IDG41uD.html",
-      "title": "Ps2 vários jogos pack",
-      "description": "Jogos da Ps2 pack como novos originais alguma informação disponha ou mais fotos...pack",
-      "price": 20,
+      "id": "IDJLjQ4",
+      "url": "https://www.olx.pt/d/anuncio/lote-17-jogos-nintendo-ds-e-3ds-originais-IDJLjQ4.html",
+      "title": "Lote 17 jogos Nintendo DS e 3DS originais",
+      "description": "Lote de 17 jogos originais para Nintendo DS e 3DS (só cartuchos), entre eles Style Boutique 1 e 2, Art Academy, Happy Home Designer e Monster 4x4. Lista completa nas fotos. Ótimo para quem quer muitos jogos por pouco dinheiro. Barcelos. Entrego em mão ou envio. Aceito propostas razoáveis.",
+      "price": 39,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/0k6zby3lvhzs1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/v16hw07yaiiy-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0k6zby3lvhzs1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/yopkzt16z7m71-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0k6zby3lvhzs1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v16hw07yaiiy-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/nylzwen3okv7-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3tch271qcclg1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qtquq2kapdsc2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/wx0bzd83svt62-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/v16hw07yaiiy-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T23:32:10.368Z",
+      "fetchedAt": "2026-12-14T02:30:16.204Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Ps2 vários jogos pack",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 20,
+        "advertisedTitle": "Lote 17 jogos Nintendo DS e 3DS originais",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": 39,
         "currency": "EUR",
-        "description": "Jogos da Ps2 pack como novos originais alguma informação disponha ou mais fotos...pack",
+        "description": "Lote de 17 jogos originais para Nintendo DS e 3DS (só cartuchos), entre eles Style Boutique 1 e 2, Art Academy, Happy Home Designer e Monster 4x4. Lista completa nas fotos. Ótimo para quem quer muitos jogos por pouco dinheiro. Barcelos. Entrego em mão ou envio. Aceito propostas razoáveis.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0k6zby3lvhzs1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/yopkzt16z7m71-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0k6zby3lvhzs1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v16hw07yaiiy-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/nylzwen3okv7-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3tch271qcclg1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qtquq2kapdsc2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/wx0bzd83svt62-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/v16hw07yaiiy-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 17,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -558,74 +564,74 @@
         },
         "visualEvidence": [
           {
-            "type": "game",
-            "label": "Stealth Force: The War on Terror",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Grand Theft Auto: San Andreas",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Championship Manager 2007",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Football Manager 2006",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
             "type": "item-count",
-            "label": "4 items visible",
-            "platform": null,
+            "label": "Lote de 17 jogos Nintendo DS e 3DS",
+            "platform": "3DS",
             "edition": null,
             "region": null,
             "confidence": 0.95,
             "sourceImageIndex": 0,
-            "count": 4,
+            "count": 17,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "New Style Boutique Styling Star",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "New Style Boutique 2 Fashion Forward",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney Art Academy",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Animal Crossing Happy Home Designer",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 4,
+            "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -642,8 +648,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Ps2 vários jogos pack",
-          "advertisedPlatform": "PS2",
+          "advertisedTitle": "Lote 17 jogos Nintendo DS e 3DS originais",
+          "advertisedPlatform": "3DS",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -656,31 +662,64 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
+      "platform": "3DS",
+      "identifiedTarget": "3DS",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 70,
+      "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Bundle",
+          "query": "lote jogos nintendo",
           "overlapTerms": [
-            "ps2"
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo ds",
+          "overlapTerms": [
+            "lote",
+            "ds"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo 3ds",
+          "overlapTerms": [
+            "lote",
+            "3ds"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "overlapTerms": [
+            "ds"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
+          "overlapTerms": [
+            "3ds"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 20,
+      "dealScore": 100,
+      "effectivePrice": 39,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 20,
-        "effectivePrice": 20,
+        "advertisedPrice": 39,
+        "effectivePrice": 39,
         "saleMode": "advertised",
         "note": null
       },
@@ -688,8 +727,24 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "PS2",
-          "query": "jogos ps2"
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo ds"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo 3ds"
+        },
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds"
+        },
+        {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds"
         }
       ],
       "verdict": "REVIEW",
@@ -702,9 +757,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 20,
+        "headlinePriceEur": 39,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 20,
+        "effectivePriceEur": 39,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -715,409 +770,8 @@
       "dealTiming": {
         "version": 1,
         "firstDirectObservedAt": "2026-12-13T23:25:46.614Z",
-        "detailSelectedAt": "2026-12-13T23:30:43.919Z",
-        "detailFetchedAt": "2026-12-13T23:32:10.368Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDHrHwP",
-      "url": "https://www.olx.pt/d/anuncio/excelente-coleo-jogos-playstation-2-ps2-IDHrHwP.html",
-      "title": "Excelente coleção jogos PlayStation 2 (PS2)",
-      "description": "Vendo excelente coleção pessoal de jogos PlayStation 2, com alguns dos melhores títulos nos vários géneros. Todos os jogos estão a funcionar na perfeição e em bom estado, alguns apenas com marcas ligeiras de uso, outros mesmo em muito bom estado. Conforme mostro na imagem, só dois não têm o respetivo manual, de resto, estão completos. Preços para cada jogo: * Black – VENDIDO * Burnout Revenge – 5 € * Grand Prix Challenge – 2 € * Gran Turismo Concept 2002 Tokyo-Geneva (Platinum) – VENDIDO * NBA Street [sem manual] – VENDIDO * Prince of Persia The Sands of Time (Platinum) – VENDIDO * Psi-Ops: The Mindgate Conspiracy [sem manual] – VENDIDO * Rayman Revolution – 5 € * Red Faction – 5 € * SOCOM II: U.S. Navy SEALs – 5 € * SSX 3 – VENDIDO * Star Wars Battlefront [Platinum] – VENDIDO * Tom Clancy’s Splinter Cell (Platinum) – VENDIDO * Tourist Trophy – The Real Riding Simulator (Platinum) – 2 € - Entrego em mãos na zona Norte de Lisboa, preferencialmente Olivais/Expo/Gare do Oriente/Moscavide ou entre Santa Iria de Azóia e Póvoa de Santa Iria. A entrega noutras zonas pode implicar ajuste do preço. - Envio pelos CTT com despesa a cargo do comprador, à cobrança ou por correio normal, para Portugal Continental e Ilhas. - Aceito pagamentos em dinheiro e por MB Way. Não aceito transferências. - Não procuro trocas. - Qualquer questão, por favor coloque através de mensagem no OLX. Obrigado.",
-      "price": 34,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/qdjc7smsossh2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qdjc7smsossh2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/12963ccji9go-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/yqawao6obj4m-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qdjc7smsossh2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-13T23:31:43.545Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Excelente coleção jogos PlayStation 2 (PS2)",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 34,
-        "currency": "EUR",
-        "description": "Vendo excelente coleção pessoal de jogos PlayStation 2, com alguns dos melhores títulos nos vários géneros. Todos os jogos estão a funcionar na perfeição e em bom estado, alguns apenas com marcas ligeiras de uso, outros mesmo em muito bom estado. Conforme mostro na imagem, só dois não têm o respetivo manual, de resto, estão completos. Preços para cada jogo: * Black – VENDIDO * Burnout Revenge – 5 € * Grand Prix Challenge – 2 € * Gran Turismo Concept 2002 Tokyo-Geneva (Platinum) – VENDIDO * NBA Street [sem manual] – VENDIDO * Prince of Persia The Sands of Time (Platinum) – VENDIDO * Psi-Ops: The Mindgate Conspiracy [sem manual] – VENDIDO * Rayman Revolution – 5 € * Red Faction – 5 € * SOCOM II: U.S. Navy SEALs – 5 € * SSX 3 – VENDIDO * Star Wars Battlefront [Platinum] – VENDIDO * Tom Clancy’s Splinter Cell (Platinum) – VENDIDO * Tourist Trophy – The Real Riding Simulator (Platinum) – 2 € - Entrego em mãos na zona Norte de Lisboa, preferencialmente Olivais/Expo/Gare do Oriente/Moscavide ou entre Santa Iria de Azóia e Póvoa de Santa Iria. A entrega noutras zonas pode implicar ajuste do preço. - Envio pelos CTT com despesa a cargo do comprador, à cobrança ou por correio normal, para Portugal Continental e Ilhas. - Aceito pagamentos em dinheiro e por MB Way. Não aceito transferências. - Não procuro trocas. - Qualquer questão, por favor coloque através de mensagem no OLX. Obrigado.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qdjc7smsossh2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/12963ccji9go-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/yqawao6obj4m-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qdjc7smsossh2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "manual vendido prince of persia the sands of time platinum vendido psi ops the mindgate conspiracy sem manual vendido rayman revolution 5 red faction 5 socom ii u"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Black",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Burnout Revenge",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Grand Prix Challenge",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Gran Turismo Concept 2002 Tokyo-Geneva",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "NBA Street",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Prince of Persia The Sands of Time",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Psi-Ops: The Mindgate Conspiracy",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Rayman Revolution",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Red Faction",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SSX 3",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SOCOM II: U.S. Navy SEALs",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Star Wars Battlefront",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tom Clancy's Splinter Cell",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tourist Trophy - The Real Riding Simulator",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "PS2 games bundle",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 14,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Excelente coleção jogos PlayStation 2 (PS2)",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 70,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 125,
-      "dealScore": 40,
-      "effectivePrice": 34,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 34,
-        "effectivePrice": 34,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "PS2",
-          "query": "jogos ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 34,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 34,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Vendo excelente coleção pessoal de jogos PlayStation 2, com alguns dos melhores títulos nos vários géneros. Todos os jogos estão a funcionar na perfeição e em bom estado, alguns apenas com marcas ligeiras de uso, outros "
-          },
-          {
-            "priceEur": 2,
-            "status": "unknown",
-            "evidence": "Vendo excelente coleção pessoal de jogos PlayStation 2, com alguns dos melhores títulos nos vários géneros. Todos os jogos estão a funcionar na perfeição e em bom estado, alguns apenas com marcas ligeiras de uso, outros "
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Vendo excelente coleção pessoal de jogos PlayStation 2, com alguns dos melhores títulos nos vários géneros. Todos os jogos estão a funcionar na perfeição e em bom estado, alguns apenas com marcas ligeiras de uso, outros "
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Vendo excelente coleção pessoal de jogos PlayStation 2, com alguns dos melhores títulos nos vários géneros. Todos os jogos estão a funcionar na perfeição e em bom estado, alguns apenas com marcas ligeiras de uso, outros "
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Vendo excelente coleção pessoal de jogos PlayStation 2, com alguns dos melhores títulos nos vários géneros. Todos os jogos estão a funcionar na perfeição e em bom estado, alguns apenas com marcas ligeiras de uso, outros "
-          },
-          {
-            "priceEur": 2,
-            "status": "unknown",
-            "evidence": "Vendo excelente coleção pessoal de jogos PlayStation 2, com alguns dos melhores títulos nos vários géneros. Todos os jogos estão a funcionar na perfeição e em bom estado, alguns apenas com marcas ligeiras de uso, outros "
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-13T20:24:35.057Z",
-        "detailSelectedAt": "2026-12-13T23:30:43.919Z",
-        "detailFetchedAt": "2026-12-13T23:31:43.545Z",
+        "detailSelectedAt": "2026-12-14T02:29:32.474Z",
+        "detailFetchedAt": "2026-12-14T02:30:16.204Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1128,58 +782,58 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJydCv",
-      "url": "https://www.olx.pt/d/anuncio/consola-retro-porttil-megadrive-ultimate-85-jogos-como-nova-caixa-e-acessrios-IDJydCv.html",
-      "title": "Consola Retro Portátil MegaDrive Ultimate 85 Jogos | Como Nova | Caixa e Acessórios",
-      "description": "Vendo consola retro portátil Sega Mega Drive Ultimate Game Player com 85 jogos integrados. Encontra-se em excelente estado, praticamente sem uso, totalmente funcional e com bateria a funcionar corretamente. Inclui caixa original e todos os acessórios de origem. Possui ecrã LCD de 2,8\", saída para TV, entrada para auscultadores e slot para cartão SD. Ideal para colecionadores e para quem pretende reviver os clássicos da Sega Mega Drive. Entrega em mão no Montijo ou envio por CTT mediante pré pagamento e custos a cargo do comprador.",
-      "price": 70,
+      "id": "IDJL6oq",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-nintendo-wiiconsola-e-acessrios-IDJL6oq.html",
+      "title": "Conjunto Nintendo Wii::Consola e acessórios",
+      "description": "Conjunto Nintendo Wii composto por: Consola branca completamente funcional com os 2 cabos necessários e a barra de sensor, um joystick nunchuk, uma espingarda, uma pistola e uma balança Wii Fit. Tudo em excelente estado e pronto para jogar. Veja as fotografias pois não aceito trocas neste produto. Ofereço fantásticos descontos na compra de conjuntos. Condições de compra: . entrega em mão em Braga, em Maximinos, com pagamento em dinheiro ou mbway; . envio via CTT com pagamento antecipado via MBWay. . os produtos são enviados tal como constam nas fotografias, se tem qualquer dúvida, disponha; . não são aceites trocas ou devoluções de produtos usados e novos já usados ou danificados; . entregas em mão, apenas a pessoas maiores de 18 anos de idade. Veja os meus outros anúncios. Qualquer questão, enviem mensagem. Façam as vossas propostas. AJMerchandiser desde 2012 no OlX, é sinónimo de Confiança, Qualidade e Segurança online com muitos artigos vendidos, com entrega em mão ou por correio, a satisfação do cliente é primordial.",
+      "price": 56,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/r2jwq68f5ybs2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/pflmsktwp24l2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/r2jwq68f5ybs2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/63qr2sa45zc9-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2e39bcrxh5tv3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/tixjxf7owma42-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/r2jwq68f5ybs2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pflmsktwp24l2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/tjbmiorhzwgn-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/tmg25031z8iu2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/q5lyjvykuvw93-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/a2bbi5ciij132-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pflmsktwp24l2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T23:32:55.611Z",
+      "fetchedAt": "2026-12-14T02:31:52.995Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Consola Retro Portátil MegaDrive Ultimate 85 Jogos | Como Nova | Caixa e Acessórios",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 70,
+        "advertisedTitle": "Conjunto Nintendo Wii::Consola e acessórios",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 56,
         "currency": "EUR",
-        "description": "Vendo consola retro portátil Sega Mega Drive Ultimate Game Player com 85 jogos integrados. Encontra-se em excelente estado, praticamente sem uso, totalmente funcional e com bateria a funcionar corretamente. Inclui caixa original e todos os acessórios de origem. Possui ecrã LCD de 2,8\", saída para TV, entrada para auscultadores e slot para cartão SD. Ideal para colecionadores e para quem pretende reviver os clássicos da Sega Mega Drive. Entrega em mão no Montijo ou envio por CTT mediante pré pagamento e custos a cargo do comprador.",
+        "description": "Conjunto Nintendo Wii composto por: Consola branca completamente funcional com os 2 cabos necessários e a barra de sensor, um joystick nunchuk, uma espingarda, uma pistola e uma balança Wii Fit. Tudo em excelente estado e pronto para jogar. Veja as fotografias pois não aceito trocas neste produto. Ofereço fantásticos descontos na compra de conjuntos. Condições de compra: . entrega em mão em Braga, em Maximinos, com pagamento em dinheiro ou mbway; . envio via CTT com pagamento antecipado via MBWay. . os produtos são enviados tal como constam nas fotografias, se tem qualquer dúvida, disponha; . não são aceites trocas ou devoluções de produtos usados e novos já usados ou danificados; . entregas em mão, apenas a pessoas maiores de 18 anos de idade. Veja os meus outros anúncios. Qualquer questão, enviem mensagem. Façam as vossas propostas. AJMerchandiser desde 2012 no OlX, é sinónimo de Confiança, Qualidade e Segurança online com muitos artigos vendidos, com entrega em mão ou por correio, a satisfação do cliente é primordial.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/r2jwq68f5ybs2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/63qr2sa45zc9-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2e39bcrxh5tv3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/tixjxf7owma42-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/r2jwq68f5ybs2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pflmsktwp24l2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/tjbmiorhzwgn-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/tmg25031z8iu2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/q5lyjvykuvw93-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/a2bbi5ciij132-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pflmsktwp24l2-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 85,
-          "soldSignal": false,
+          "statedCount": null,
+          "soldSignal": true,
           "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": [
-            "uso totalmente funcional e com bateria a funcionar corretamente"
-          ]
+          "exclusions": []
         },
         "visualEvidence": [
           {
             "type": "console",
-            "label": "Sega Mega Drive Ultimate Portable Game Player (AtGames)",
-            "platform": "Mega Drive",
+            "label": "Nintendo Wii Console",
+            "platform": "Wii",
             "edition": null,
             "region": null,
-            "confidence": 0.98,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -1190,8 +844,38 @@
           },
           {
             "type": "accessory",
-            "label": "USB Cable",
-            "platform": null,
+            "label": "Wii Balance Board",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Wii Wheel (x2)",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Wii Zapper Rifle Accessory",
+            "platform": "Wii",
             "edition": null,
             "region": null,
             "confidence": 0.95,
@@ -1204,14 +888,14 @@
             "packagingOnly": false
           },
           {
-            "type": "item-count",
-            "label": "Console and accessories package",
-            "platform": null,
+            "type": "accessory",
+            "label": "Wii Handgun Accessory",
+            "platform": "Wii",
             "edition": null,
             "region": null,
-            "confidence": 0.9,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
-            "count": 1,
+            "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -1228,8 +912,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Consola Retro Portátil MegaDrive Ultimate 85 Jogos | Como Nova | Caixa e Acessórios",
-          "advertisedPlatform": "Mega Drive",
+          "advertisedTitle": "Conjunto Nintendo Wii::Consola e acessórios",
+          "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1240,13 +924,6 @@
         },
         "conflicts": [
           {
-            "type": "text-visual-count",
-            "severity": "high",
-            "textCount": 85,
-            "visibleCount": 1,
-            "message": "Photos and listing text disagree on the advertised item count."
-          },
-          {
             "type": "excluded-item-visible",
             "severity": "high",
             "message": "An item visible in photos may be explicitly excluded by the listing text."
@@ -1255,34 +932,39 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 72,
-      "identifiedTargetPriority": 120,
-      "matchedQueryEvidence": [],
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
       "dealType": "Bundle",
-      "priority": 120,
-      "dealScore": 90,
-      "effectivePrice": 70,
-      "priceNote": null,
+      "priority": 125,
+      "dealScore": 35,
+      "effectivePrice": 56,
+      "priceNote": "Descrição indica preços desde 2012 EUR",
       "priceInterpretation": {
-        "advertisedPrice": 70,
-        "effectivePrice": 70,
+        "advertisedPrice": 56,
+        "effectivePrice": 56,
         "saleMode": "advertised",
-        "note": null
+        "note": "Descrição indica preços desde 2012 EUR"
       },
       "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Sega",
-          "query": "consola sega"
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
+          "label": "Console Lead",
+          "query": "nintendo wii consola"
         }
       ],
       "verdict": "REVIEW",
@@ -1294,10 +976,10 @@
       "descriptionEvidence": {
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
-        "functionalStatus": "functional",
-        "headlinePriceEur": 70,
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 56,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 70,
+        "effectivePriceEur": 56,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1307,17 +989,17 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-12T14:25:40.163Z",
-        "detailSelectedAt": "2026-12-13T23:30:43.919Z",
-        "detailFetchedAt": "2026-12-13T23:32:55.611Z",
+        "firstDirectObservedAt": "2026-12-11T02:24:08.249Z",
+        "detailSelectedAt": "2026-12-12T08:29:52.395Z",
+        "detailFetchedAt": "2026-12-14T02:31:52.995Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 11
+        "detailDeferredRunsBeforeSelection": 10
       }
     }
   ],
-  "generationId": "a4fd330f-d551-4612-b906-d82346068fa0"
+  "generationId": "33deeb24-b7b5-4951-b918-2482a2b48272"
 }

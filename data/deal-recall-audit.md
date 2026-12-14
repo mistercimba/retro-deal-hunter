@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-13T23:33:18.037Z
+Generated: 2026-12-14T02:32:08.606Z
 Trigger: workflow_dispatch
 Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 5; selected 5; deferred 0
+Queue selection: eligible 11; selected 11; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -448,6 +448,8 @@ Reconciled: eligible true; selected true; deferred true
 | [Conjunto de Jogos Nintendo WII testados a 4,99 cada](https://www.olx.pt/d/anuncio/conjunto-de-jogos-nintendo-wii-testados-a-4-99-cada-IDJKmAu.html) | Bundles, High Priority | 2026-12-03T17:25:03.341Z | 2026-12-03T20:30:08.896Z | 3.085 | 1 | — | detail-queue-capacity |
 | [Bundle 5 jogos Game Boy Advance e Game Boy Color](https://www.olx.pt/d/anuncio/bundle-5-jogos-game-boy-advance-e-game-boy-color-IDJLb1k.html) | Bundles, High Priority | 2026-12-11T20:25:35.124Z | 2026-12-11T23:30:37.852Z | 3.084 | 1 | — | detail-queue-capacity |
 | [Lote 3 jogos PS2 – Mace Griffin, Paris-Dakar Rally, Terminator 3: Rise of the Machines](https://www.olx.pt/d/anuncio/lote-3-jogos-ps2-mace-griffin-paris-dakar-rally-terminator-3-rise-of-the-machines-IDJHJYQ.html) | PS1/PS2, Bundles, High Priority | 2026-12-11T14:26:08.589Z | 2026-12-11T17:31:09.285Z | 3.084 | 1 | — | detail-queue-capacity |
+| [Nintendo switch jogos Pack](https://www.olx.pt/d/anuncio/nintendo-switch-jogos-pack-IDJ9j0u.html) | Bundles, High Priority | 2026-12-13T17:25:19.961Z | 2026-12-13T20:30:01.977Z | 3.078 | 1 | Pass | detail-queue-capacity |
+| [Conjunto Nintendo 64 - Não testado](https://www.olx.pt/d/anuncio/conjunto-nintendo-64-no-testado-IDJLiH9.html) | Bundles, High Priority | 2026-12-13T17:25:19.961Z | 2026-12-13T20:30:01.977Z | 3.078 | 1 | Pass | detail-queue-capacity |
 | [Nintendo Switch V1 2017 Unpatched + Dock + Zelda + Just Dance](https://www.olx.pt/d/anuncio/nintendo-switch-v1-2017-unpatched-dock-zelda-just-dance-IDJKuMl.html) | Zelda, Bundles, High Priority | 2026-12-05T14:26:37.257Z | 2026-12-05T17:31:17.336Z | 3.078 | 1 | Pass | detail-queue-capacity |
 | [Jogos de Nintendo DS. Conjunto por 10€.](https://www.olx.pt/d/anuncio/jogos-de-nintendo-ds-conjunto-por-10-IDInrNS.html) | Bundles, High Priority | 2026-12-10T20:25:29.976Z | 2026-12-10T23:30:06.968Z | 3.077 | 1 | Pass | detail-queue-capacity |
 | [Lote 4 Jogos Nintendo 3DS - Pokémon Sun, Pokémon Moon, Super Mario Maker e Bros 2](https://www.olx.pt/d/anuncio/lote-4-jogos-nintendo-3ds-pokmon-sun-pokmon-moon-super-mario-maker-e-bros-2-IDJKPFe.html) | Bundles, High Priority | 2026-12-08T23:24:47.770Z | 2026-12-09T02:29:01.204Z | 3.07 | 1 | — | detail-queue-capacity |
@@ -469,33 +471,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 2
-- **Current post-deploy instrumented rows:** 2
-- **Persisted snapshot/history rows considered:** 1138
-- **Known timing timelines (historical + rigorous):** 782
+- **Current known timing rows:** 3
+- **Current post-deploy instrumented rows:** 3
+- **Persisted snapshot/history rows considered:** 1139
+- **Known timing timelines (historical + rigorous):** 784
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 718
+- **Unique post-deploy instrumented timelines:** 720
 - **Complete T0 → T4 timelines:** 88 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 718 | 88 | 27.3% | 75.043 | 77.04 |
-| High Priority | 636 | 66 | 28.8% | 63.972 | 50.142 |
+| All eligible | 720 | 88 | 27.2% | 74.011 | 77.04 |
+| High Priority | 638 | 66 | 28.7% | 63.972 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
 | Zelda | 185 | 57 | 54.6% | 6.912 | 12.202 |
 | GameCube | 5 | 0 | 40.0% | 15.607 | 15.674 |
 | PS1/PS2 | 215 | 0 | 18.6% | 78.009 | 108.142 |
-| Bundles | 445 | 12 | 20.2% | 72.085 | 144.226 |
+| Bundles | 447 | 12 | 20.1% | 72.085 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 5
-- **selected_total:** 5
+- **eligible_total:** 11
+- **selected_total:** 11
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 2
-- **fresh_unattempted_selected:** 2
+- **fresh_unattempted_total:** 0
+- **fresh_unattempted_selected:** 0
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -509,24 +511,24 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 2
+- **bundle_deferred:** 5
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 3
+- **eligible_retry_state_partial_bundle:** 10
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 3
-- **retry_selected_share:** 0.6
+- **retry_selected_total:** 11
+- **retry_selected_share:** 1
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 2 | 0.02 | 0.02 | 0.02 | 0.02 |
-| queue_to_first_valuation_attempt | 5 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 7 | 0 | 0.04 | 0.04 | 0.04 |
+| queue_to_first_valuation_attempt | 11 | 0 | 0.01 | 0.01 | 0.01 |
 | discovery_to_first_reference_found | 88 | 3.29 | 9.11 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 15 | 6.19 | 24.2 | 42.22 | 77.04 |
-| t0_to_t1_detail_selection | 718 | 6.11 | 23.65 | 75.04 | 1752.08 |
-| t1_to_t2_detail_fetch | 718 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 720 | 6.11 | 23.49 | 74.01 | 1752.08 |
+| t1_to_t2_detail_fetch | 720 | 0.03 | 0.05 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 88 | 0.06 | 0.08 | 0.11 | 99.04 |
 | t3_to_t4_final_decision | 88 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 288 | 6.19 | 40.08 | 77.04 | 1752.13 |
