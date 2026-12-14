@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-14T01:26:11.243Z",
-    "catalogGeneratedAt": "2026-12-14T01:26:09.425Z",
+    "generatedAt": "2026-12-14T01:49:01.649Z",
+    "catalogGeneratedAt": "2026-12-14T01:49:00.029Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5242,
     "trackedProductCount": 16539,
-    "eventCount": 6,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 4,
-      "OUT_OF_STOCK": 2,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,66 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "RESTOCK",
-      "key": "DS|3307210247162",
-      "at": "2026-12-14T01:26:11.243Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "3307210247162",
-      "boxName": "Anikids: Pet Vet",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210247162"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "DS|3307210260369",
-      "at": "2026-12-14T01:26:11.243Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "3307210260369",
-      "boxName": "Catz 2",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3307210260369"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "DS|5024866338485",
-      "at": "2026-12-14T01:26:11.243Z",
-      "freshnessState": "live-confirmed",
-      "platform": "DS",
-      "boxId": "5024866338485",
-      "boxName": "Bella Sara",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5024866338485"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "GBC|SGBCG231C",
-      "at": "2026-12-14T01:26:11.243Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG231C",
-      "boxName": "Maya The Bee, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG231C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|5060690792475",
-      "at": "2026-12-14T01:26:11.243Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5060690792475",
-      "boxName": "Tormented Souls",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060690792475"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Wii U|5003625310872",
-      "at": "2026-12-14T01:26:11.243Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii U",
-      "boxId": "5003625310872",
-      "boxName": "Skylanders Giants - Starter Pack",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5003625310872"
-    }
-  ]
+  "events": []
 }
