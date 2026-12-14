@@ -378,7 +378,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:19.564Z",
+      "fetchedAt": "2026-12-14T20:31:37.717Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola Legend of Zelda",
@@ -689,7 +689,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-16T23:32:42.888Z",
+      "fetchedAt": "2026-12-14T20:31:26.765Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Nintendo Switch OLED + Zelda + Mario Party",
@@ -734,7 +734,7 @@
         "conflicts": [],
         "confidence": "text-only",
         "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       }
     },
     "IDJpcXp": {
@@ -1195,30 +1195,45 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: The Minish Cap",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda: The Minish Cap",
+        "visualPlatform": "GBA",
         "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
           "advertisedTitle": "The Legend of Zelda Minish Cap Nintendo GBA CIB 2 manuais",
           "advertisedPlatform": "GBA",
-          "visualTitle": null,
-          "visualPlatform": null,
+          "visualTitle": "The Legend of Zelda: The Minish Cap",
+          "visualPlatform": "GBA",
           "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       }
     },
     "IDJiVyj": {
@@ -2070,7 +2085,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:36.008Z",
+      "fetchedAt": "2026-12-14T20:32:35.495Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos PC Vintage World of Warcraft + The Orange Box",
@@ -3391,7 +3406,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:10.289Z",
+      "fetchedAt": "2026-12-14T20:31:35.254Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto Driver + Driver 2, Back on the Streets - Best of Infogrames [Sony PlayStation] Completo | Original | PAL FR",
@@ -5358,7 +5373,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-17T11:32:20.385Z",
+      "fetchedAt": "2026-12-14T20:31:42.794Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos Variados de PS2",
@@ -5385,72 +5400,12 @@
         },
         "visualEvidence": [
           {
-            "type": "item-count",
-            "label": "PlayStation 2 games lot",
+            "type": "game",
+            "label": "Hugo Bukkazoom!",
             "platform": "PS2",
             "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 6,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Hugo: Bukkazoom!",
-            "platform": "PS2",
-            "edition": "Original",
             "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Shark Tale",
-            "platform": "PS2",
-            "edition": "Original",
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Just Cause",
-            "platform": "PS2",
-            "edition": "Original",
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Disney's Tarzan Freeride",
-            "platform": "PS2",
-            "edition": "Original",
-            "region": "PAL",
-            "confidence": 0.98,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -5463,9 +5418,9 @@
             "type": "game",
             "label": "Shrek Smash n' Crash Racing",
             "platform": "PS2",
-            "edition": "Original",
+            "edition": null,
             "region": "PAL",
-            "confidence": 0.98,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -5476,13 +5431,73 @@
           },
           {
             "type": "game",
-            "label": "Generic DVD Case / Unidentified Game (Ratchet: Gladiator per description)",
-            "platform": null,
+            "label": "Shark Tale",
+            "platform": "PS2",
             "edition": null,
-            "region": null,
-            "confidence": 0.5,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney's Tarzan Freeride",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Just Cause",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ratchet: Gladiator",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "item-count",
+            "label": "Lote de Jogos Variados de PS2",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 6,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -5514,6 +5529,11 @@
             "type": "excluded-item-visible",
             "severity": "high",
             "message": "An item visible in photos may be explicitly excluded by the listing text."
+          },
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
           }
         ],
         "confidence": "medium",
@@ -6783,7 +6803,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-24T05:34:04.656Z",
+      "fetchedAt": "2026-12-14T20:31:49.103Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto de 5 jogos para Nintendo Wii",
@@ -11029,7 +11049,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-10T17:33:11.479Z",
+      "fetchedAt": "2026-12-14T20:31:46.044Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Jogos PC",
@@ -11145,7 +11165,7 @@
           },
           {
             "type": "game",
-            "label": "Tom Clancy's Rainbow Six Rogue Spear: Black Thorn",
+            "label": "Tom Clancy's Rainbow Six: Rogue Spear - Black Thorn",
             "platform": "PC",
             "edition": null,
             "region": null,
@@ -16401,7 +16421,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:34:14.592Z",
+      "fetchedAt": "2026-12-14T20:30:59.811Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "2 jogos Nintendo DS",
@@ -17412,7 +17432,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:34:12.355Z",
+      "fetchedAt": "2026-12-14T20:30:57.508Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "3 jogos Nintendo 3DS (2 Super Mario e Ridge Racer)",
@@ -19966,7 +19986,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:55.254Z",
+      "fetchedAt": "2026-12-14T20:30:47.442Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote jogos Gameboy Color",
@@ -23261,7 +23281,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T20:32:14.551Z",
+      "fetchedAt": "2026-12-14T20:31:51.097Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Comandos gamepad lote",
@@ -23288,11 +23308,11 @@
         "visualEvidence": [
           {
             "type": "accessory",
-            "label": "Thrustmaster Ferrari racing wheel with pedals",
+            "label": "Thrustmaster Ferrari Racing Wheel",
             "platform": null,
             "edition": null,
             "region": null,
-            "confidence": 0.95,
+            "confidence": 0.9,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -23302,27 +23322,12 @@
             "packagingOnly": false
           },
           {
-            "type": "accessory",
-            "label": "Gamepad controllers lot",
+            "type": "item-count",
+            "label": "Gamepad lot",
             "platform": null,
             "edition": null,
             "region": null,
             "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Controllers in box overview",
-            "platform": null,
-            "edition": null,
-            "region": null,
-            "confidence": 0.9,
             "sourceImageIndex": 1,
             "count": 9,
             "excluded": false,
@@ -23601,7 +23606,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:00.157Z",
+      "fetchedAt": "2026-12-14T20:31:58.159Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Suporte nintendo 64 jogos",
@@ -23695,7 +23700,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:16.713Z",
+      "fetchedAt": "2026-12-14T20:32:16.024Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 3 Cabos S-Video (Mini-DIN 4 Pinos) para Vídeo / Retro Gaming",
@@ -27061,7 +27066,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:58.864Z",
+      "fetchedAt": "2026-12-14T20:31:25.258Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 5 Jogos Super Famicom SFC",
@@ -41659,77 +41664,6 @@
         "visualEvidenceStatus": "completed"
       }
     },
-    "IDIgvxa": {
-      "detailSchemaVersion": 5,
-      "id": "IDIgvxa",
-      "url": "https://www.olx.pt/d/anuncio/lote-124-cartas-lol-da-panini-IDIgvxa.html",
-      "title": "Lote 124 cartas LOL da Panini",
-      "description": "Lote 124 cartas L.O.L. Surprise Para caderneta da Panini. Cartas em muito bom estado Entrego em mão na Margem Sul e em algumas zonas de Lisboa (Algés e Alto dos Moinhos). Envio via ctt.",
-      "price": 6,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/kswae5qzmjiq2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/kswae5qzmjiq2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2gu91uob4kq1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/j89c0efnxmx33-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qpyou9rgtblq2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/cxpvvy1umiz6-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/kswae5qzmjiq2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-14T17:32:17.867Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote 124 cartas LOL da Panini",
-        "advertisedPlatform": null,
-        "advertisedPrice": 6,
-        "currency": "EUR",
-        "description": "Lote 124 cartas L.O.L. Surprise Para caderneta da Panini. Cartas em muito bom estado Entrego em mão na Margem Sul e em algumas zonas de Lisboa (Algés e Alto dos Moinhos). Envio via ctt.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/kswae5qzmjiq2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2gu91uob4kq1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/j89c0efnxmx33-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qpyou9rgtblq2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/cxpvvy1umiz6-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/kswae5qzmjiq2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote 124 cartas LOL da Panini",
-          "advertisedPlatform": null,
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "completed"
-      }
-    },
     "IDIEPr9": {
       "detailSchemaVersion": 5,
       "id": "IDIEPr9",
@@ -43598,7 +43532,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:02.951Z",
+      "fetchedAt": "2026-12-14T20:31:29.456Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Coleção World of Warcraft PC | Battle Chest + 3 Expansões (Lote Colecionador)",
@@ -51364,7 +51298,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:08.828Z",
+      "fetchedAt": "2026-12-14T20:32:09.338Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Equipamentos Cisco Usados – Lote ou Unidades (Best Offer)",
@@ -53180,7 +53114,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-11-17T23:31:59.127Z",
+      "fetchedAt": "2026-12-14T20:31:40.221Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "(NOVA) Consola Portátil X7 com 1000 Jogos / Ecrã 4.3 / 8GB /Ligação TV",
@@ -53207,11 +53141,11 @@
         "visualEvidence": [
           {
             "type": "console",
-            "label": "Consola Portátil X7",
+            "label": "Consola Portatil X7",
             "platform": null,
             "edition": null,
             "region": null,
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -53632,7 +53566,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:43.340Z",
+      "fetchedAt": "2026-12-14T20:31:12.298Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola e jogos Nintendo Game Boy Advance",
@@ -55522,7 +55456,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:52.299Z",
+      "fetchedAt": "2026-12-14T20:30:46.337Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 2 jogos para PS2",
@@ -55645,7 +55579,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:57.698Z",
+      "fetchedAt": "2026-12-14T20:30:50.008Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Jogos PS3 e PS2 (Black Ops 2, Assassin's Creed 2, Street Fighter)",
@@ -56643,7 +56577,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:21.316Z",
+      "fetchedAt": "2026-12-14T20:30:51.422Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Gamecube Raros CIB - Final Fantasy, Metroid Prime, Pikmin",
@@ -57808,7 +57742,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:15.435Z",
+      "fetchedAt": "2026-12-14T20:30:35.847Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Bolsa zelda pouch majora's mask amiibo pikachu",
@@ -57977,7 +57911,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:11.802Z",
+      "fetchedAt": "2026-12-14T20:30:35.186Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Capas Originais Nintendo Switch 1 e 2 – Zelda, Mario, Metroid e mais – 10€",
@@ -59124,7 +59058,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:06.492Z",
+      "fetchedAt": "2026-12-14T20:32:06.588Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Infantis para Wii - Lote ou Individual",
@@ -59494,7 +59428,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T23:31:34.355Z",
+      "fetchedAt": "2026-12-14T20:31:45.509Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto Cocoto Magic Circus Nintendo Wii",
@@ -60251,7 +60185,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:46.896Z",
+      "fetchedAt": "2026-12-14T20:30:40.630Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 1 de Jogos PS2",
@@ -60419,7 +60353,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:48.566Z",
+      "fetchedAt": "2026-12-14T20:30:41.813Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 de Jogos PS2",
@@ -60861,7 +60795,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:40.592Z",
+      "fetchedAt": "2026-12-14T20:31:09.165Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda Ocarina of Time n64",
@@ -61005,7 +60939,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:08.141Z",
+      "fetchedAt": "2026-12-14T20:31:33.728Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Consola NES 620 Jogos",
@@ -61296,7 +61230,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:27.715Z",
+      "fetchedAt": "2026-12-14T20:31:02.431Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Game & Watch The Legend Of Zelda Nintendo Novo/Selado",
@@ -62201,7 +62135,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:45.382Z",
+      "fetchedAt": "2026-12-14T20:31:13.259Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote PS2 – 10 Jogos + 21 Demos Originais | PlayStation 2",
@@ -62479,7 +62413,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:39.646Z",
+      "fetchedAt": "2026-12-14T20:31:07.874Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Metroid Prime Player´s Choice Para Nintendo Game Cube",
@@ -63819,7 +63753,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-06T08:35:48.587Z",
+      "fetchedAt": "2026-12-14T20:32:39.442Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 3 Jogos Nintendo Wii (Wii Party, Wii Sports, Game Party) – Completos com Manual",
@@ -69024,7 +68958,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:44.029Z",
+      "fetchedAt": "2026-12-14T20:30:37.863Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Antigo Lote de jogos Nintendo Gameboy Color - unidade 12 EUR",
@@ -74874,7 +74808,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:48.906Z",
+      "fetchedAt": "2026-12-14T20:31:16.313Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "369 JOGOS Game Boy Advance e SP",
@@ -77228,7 +77162,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:15.310Z",
+      "fetchedAt": "2026-12-14T20:32:14.692Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 13 DVDs Revistas de Informática - PCGuia e Exame Informática (Coleção Retro)",
@@ -79802,7 +79736,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:46.014Z",
+      "fetchedAt": "2026-12-14T20:31:14.909Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos Nintendo Wii U (Vendo em separado ou lote)",
@@ -80005,7 +79939,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:49.840Z",
+      "fetchedAt": "2026-12-14T20:30:43.527Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de jogos ps2",
@@ -83331,7 +83265,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T14:32:47.163Z",
+      "fetchedAt": "2026-12-14T20:31:36.765Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Caixa jogo Nintendo 64 The Legend of Zelda Ocarina of Time",
@@ -85005,7 +84939,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-01T17:31:57.569Z",
+      "fetchedAt": "2026-12-14T20:31:00.637Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 4 caixas de jogos de PC GTA Call of Duty Driver",
@@ -86828,198 +86762,6 @@
         "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
       }
     },
-    "IDJEX0S": {
-      "detailSchemaVersion": 5,
-      "id": "IDJEX0S",
-      "url": "https://www.olx.pt/d/anuncio/lot-de-jogos-nintendo-switch-e-xbox-360-IDJEX0S.html",
-      "title": "Lot de Jogos nintendo switch e xbox 360",
-      "description": "Conjunto de jogos para Nintendo Switch e Xbox 360, com jogos em formato de cartucho e disco, acondicionados em caixas. O preço depende do jogo.",
-      "price": 5,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/e1uqr15lejfi-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/e1uqr15lejfi-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/hjfudqucbfr22-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/hpja8moyqw9f2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/l7b7gy4wh0ar2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/f90qoy6b364s1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/e1uqr15lejfi-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-14T17:32:44.775Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lot de Jogos nintendo switch e xbox 360",
-        "advertisedPlatform": "Xbox 360",
-        "advertisedPrice": 5,
-        "currency": "EUR",
-        "description": "Conjunto de jogos para Nintendo Switch e Xbox 360, com jogos em formato de cartucho e disco, acondicionados em caixas. O preço depende do jogo.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/e1uqr15lejfi-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/hjfudqucbfr22-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/hpja8moyqw9f2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/l7b7gy4wh0ar2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/f90qoy6b364s1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/e1uqr15lejfi-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Call of Duty: Black Ops",
-            "platform": "Xbox 360",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Call of Duty: World at War",
-            "platform": "Xbox 360",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Assassin's Creed The Ezio Collection",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon Brilliant Diamond",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Assassin's Creed The Ezio Collection",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pokémon Brilliant Diamond",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Call of Duty: Black Ops",
-            "platform": "Xbox 360",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Call of Duty: World at War",
-            "platform": "Xbox 360",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lot de Jogos nintendo switch e xbox 360",
-          "advertisedPlatform": "Xbox 360",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      }
-    },
     "IDINCjW": {
       "detailSchemaVersion": 5,
       "id": "IDINCjW",
@@ -88684,7 +88426,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:50.994Z",
+      "fetchedAt": "2026-12-14T20:30:44.752Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de jogos Nintendo DS",
@@ -91780,7 +91522,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:52.629Z",
+      "fetchedAt": "2026-12-14T20:31:19.035Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Colecção / Bundle de 7 Jogos Gameboy e Gameboy Colour - Mint originais",
@@ -94485,7 +94227,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:20.487Z",
+      "fetchedAt": "2026-12-14T20:32:20.172Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos para Computador - Lote",
@@ -96067,7 +95809,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:01.822Z",
+      "fetchedAt": "2026-12-14T20:31:28.272Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 2 Puzzles Vintage \"TOI\" (Anos 70/80) – Raridade / Colecionismo",
@@ -100501,7 +100243,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:57.245Z",
+      "fetchedAt": "2026-12-14T20:30:48.828Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 3 jogos PS2 – Mace Griffin, Paris-Dakar Rally, Terminator 3: Rise of the Machines",
@@ -101198,7 +100940,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:31.955Z",
+      "fetchedAt": "2026-12-14T20:31:03.144Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "[SELADO] Jogo The Legend of Zelda Tears of the Kingdom",
@@ -102442,72 +102184,6 @@
         "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
-      }
-    },
-    "IDIPCqx": {
-      "detailSchemaVersion": 5,
-      "id": "IDIPCqx",
-      "url": "https://www.olx.pt/d/anuncio/pokmon-tcg-lote-25-cartas-IDIPCqx.html",
-      "title": "Pokémon TCG Lote 25 Cartas",
-      "description": "Pokémon TCG Lote 25 Cartas em ingles todas em bom estado.",
-      "price": 5,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/f6ycyyp6waf4-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/f6ycyyp6waf4-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/8zqgjayrfabd1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/f6ycyyp6waf4-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-11-14T17:32:29.449Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Pokémon TCG Lote 25 Cartas",
-        "advertisedPlatform": null,
-        "advertisedPrice": 5,
-        "currency": "EUR",
-        "description": "Pokémon TCG Lote 25 Cartas em ingles todas em bom estado.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/f6ycyyp6waf4-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/8zqgjayrfabd1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/f6ycyyp6waf4-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pokémon TCG Lote 25 Cartas",
-          "advertisedPlatform": null,
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: phase wall-clock budget exhausted for this run"
       }
     },
     "IDJI7mU": {
@@ -127312,7 +126988,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-12T17:33:02.438Z",
+      "fetchedAt": "2026-12-14T20:32:38.962Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 4 jogos de GBC",
@@ -130401,7 +130077,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T20:31:23.099Z",
+      "fetchedAt": "2026-12-14T20:31:48.280Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Jogos e Puzzles Antigos - Lote",
@@ -131578,7 +131254,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:34:06.599Z",
+      "fetchedAt": "2026-12-14T20:30:52.671Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de carregadores",
@@ -131666,7 +131342,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:34:08.670Z",
+      "fetchedAt": "2026-12-14T20:30:53.932Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de brinquedos de criança oportunidade baratos",
@@ -131733,7 +131409,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:34:11.424Z",
+      "fetchedAt": "2026-12-14T20:30:57.075Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote roupa criança - 5/6 anos",
@@ -131976,7 +131652,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:30:57.854Z",
+      "fetchedAt": "2026-12-14T20:31:53.614Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de peças para bijuteria",
@@ -132047,7 +131723,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:30:59.047Z",
+      "fetchedAt": "2026-12-14T20:31:55.512Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 13 revistas Selecções do Mundo de Aventuras",
@@ -132130,7 +131806,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T14:33:08.172Z",
+      "fetchedAt": "2026-12-14T20:31:56.747Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de 5 cinzeirs antigos.",
@@ -132264,7 +131940,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:01.573Z",
+      "fetchedAt": "2026-12-14T20:31:59.539Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 6 pares de calçado N.40 - tudo 5€",
@@ -132327,7 +132003,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:04.004Z",
+      "fetchedAt": "2026-12-14T20:32:02.850Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de jogos e puzzles antigos",
@@ -132416,7 +132092,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T11:31:39.689Z",
+      "fetchedAt": "2026-12-14T20:32:03.576Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de teclados",
@@ -132600,7 +132276,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:07.880Z",
+      "fetchedAt": "2026-12-14T20:32:08.140Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de calcas de ganga",
@@ -132663,7 +132339,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:10.395Z",
+      "fetchedAt": "2026-12-14T20:32:10.717Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote cassetes VHS desenhos animados",
@@ -132743,7 +132419,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:11.494Z",
+      "fetchedAt": "2026-12-14T20:32:12.117Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "lote de peças decorativas",
@@ -132811,7 +132487,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:14.159Z",
+      "fetchedAt": "2026-12-14T20:32:13.367Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de brinquedos militares em plástico com veículos e figuras",
@@ -133031,7 +132707,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:17.815Z",
+      "fetchedAt": "2026-12-14T20:32:17.282Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote madeiras variadas - tudo 4€",
@@ -133098,7 +132774,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:19.214Z",
+      "fetchedAt": "2026-12-14T20:32:18.744Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de brinquedos - loiça, talheres e alimentos em plástico",
@@ -133166,7 +132842,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:21.561Z",
+      "fetchedAt": "2026-12-14T20:32:21.411Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote Figuras disney",
@@ -133248,7 +132924,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:22.974Z",
+      "fetchedAt": "2026-12-14T20:32:22.576Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote calçado de menina",
@@ -133314,7 +132990,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:24.320Z",
+      "fetchedAt": "2026-12-14T20:32:24.476Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote roupa menina 9 / 10 Anos",
@@ -133532,7 +133208,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:25.498Z",
+      "fetchedAt": "2026-12-14T20:32:25.253Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote sandálias e havaianas menina",
@@ -133599,7 +133275,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:26.920Z",
+      "fetchedAt": "2026-12-14T20:32:27.052Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote cpu's amd athlon",
@@ -133749,7 +133425,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:32.103Z",
+      "fetchedAt": "2026-12-14T20:32:29.805Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de brinquedos kinder",
@@ -134103,7 +133779,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T23:32:36.454Z",
+      "fetchedAt": "2026-12-14T20:32:36.874Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de lápis Nici",
@@ -136947,7 +136623,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:54.899Z",
+      "fetchedAt": "2026-12-14T20:31:20.363Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de galhardetes.",
@@ -137014,7 +136690,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:55.257Z",
+      "fetchedAt": "2026-12-14T20:31:21.919Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 2 Jogos de Cubos Antigos Majora – Branca de Neve e Gata Borralheira (Vintage)",
@@ -137113,7 +136789,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:57.813Z",
+      "fetchedAt": "2026-12-14T20:31:23.209Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de roupa tamanho 16 anos \\ S",
@@ -137181,7 +136857,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:04.564Z",
+      "fetchedAt": "2026-12-14T20:31:30.962Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Roupa de criança - 2 anos",
@@ -140406,7 +140082,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:49.200Z",
+      "fetchedAt": "2026-12-14T20:31:17.632Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de Várias Ferramentas",
@@ -141573,7 +141249,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:02.713Z",
+      "fetchedAt": "2026-12-14T20:32:00.807Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote selos Açores",
@@ -141638,7 +141314,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:05.215Z",
+      "fetchedAt": "2026-12-14T20:32:05.381Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote 5 cabides criança",
@@ -148933,7 +148609,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-13T14:32:31.154Z",
+      "fetchedAt": "2026-12-14T20:31:32.487Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de roupa para menino varias marcas",
@@ -151197,7 +150873,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T08:32:31.036Z",
+      "fetchedAt": "2026-12-14T20:31:43.443Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de brinquedos de madeira",
@@ -152134,7 +151810,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-09T14:32:29.485Z",
+      "fetchedAt": "2026-12-14T20:31:52.657Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de DVDs X-Men 1, 2 e 3",
@@ -152468,7 +152144,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:37.900Z",
+      "fetchedAt": "2026-12-14T20:32:32.548Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote guarda jóias porcelana",
@@ -152819,7 +152495,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:33:45.941Z",
+      "fetchedAt": "2026-12-14T20:30:38.585Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Coleção / Lote de 6 Jogos Just Dance - Nintendo Switch (2017 a 2022)",
@@ -153065,7 +152741,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:30.884Z",
+      "fetchedAt": "2026-12-14T20:32:28.109Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote material bricolage",
@@ -155622,7 +155298,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T11:31:33.508Z",
+      "fetchedAt": "2026-12-14T20:32:31.293Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote calças rapaz 12 anos.",
@@ -161337,7 +161013,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:34:09.317Z",
+      "fetchedAt": "2026-12-14T20:30:55.074Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Lote de conjuntos/macacões (XS;S;TU)",
@@ -162954,7 +162630,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:34.760Z",
+      "fetchedAt": "2026-12-14T20:31:05.405Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Edição Limitada 40.º Aniversário The Legend of Zelda – Bolsa Nintendo Switch 2",
@@ -164792,7 +164468,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:36.937Z",
+      "fetchedAt": "2026-12-14T20:31:06.590Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Zelda Breath of Wild - Nintendo Switch",
@@ -164876,7 +164552,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-14T08:32:42.434Z",
+      "fetchedAt": "2026-12-14T20:31:10.557Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Legend od Zelda Ocarina of Time Remake",
@@ -165865,7 +165541,7 @@
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-12T23:31:45.097Z",
+      "fetchedAt": "2026-12-14T20:32:33.862Z",
       "listingEvidence": {
         "schemaVersion": 5,
         "advertisedTitle": "Conjunto lote PC Jogos (CD-ROM / DVD-ROM)",
@@ -170335,7 +170011,23 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Ocarina of Time",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.4,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": true,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -170356,9 +170048,8 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       }
     },
     "IDI9Ttw": {
@@ -170624,7 +170315,101 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       }
+    },
+    "IDJLnAf": {
+      "detailSchemaVersion": 5,
+      "id": "IDJLnAf",
+      "url": "https://www.olx.pt/d/anuncio/cartucho-retro-game-boy-super-14-in-1-14-jogos-clssicos-IDJLnAf.html",
+      "title": "Cartucho Retro Game Boy – Super 14 in 1 – 14 Jogos Clássicos",
+      "description": "Vendo cartucho vintage para Nintendo Game Boy, edição Super 14 in 1, uma compilação antiga não oficial que reúne vários dos grandes êxitos dos videojogos num único cartucho. Jogos incluídos: Lost World – Jurassic Park Hugo 2 Die Maus Tazmania 2 Buster Bros Os Estrumpfes 2 Mario 4 Asterix Road Rash RoboCop 2 Contra 2 Tetris Mario Land Hyper Lode Runner Cartucho pouco comum e difícil de encontrar, ideal para colecionadores, fãs de videojogos retro e nostálgicos da Nintendo Game Boy. Testado e a funcionar.",
+      "price": 25,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-14T20:31:40.492Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Cartucho Retro Game Boy – Super 14 in 1 – 14 Jogos Clássicos",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": 25,
+        "currency": "EUR",
+        "description": "Vendo cartucho vintage para Nintendo Game Boy, edição Super 14 in 1, uma compilação antiga não oficial que reúne vários dos grandes êxitos dos videojogos num único cartucho. Jogos incluídos: Lost World – Jurassic Park Hugo 2 Die Maus Tazmania 2 Buster Bros Os Estrumpfes 2 Mario 4 Asterix Road Rash RoboCop 2 Contra 2 Tetris Mario Land Hyper Lode Runner Cartucho pouco comum e difícil de encontrar, ideal para colecionadores, fãs de videojogos retro e nostálgicos da Nintendo Game Boy. Testado e a funcionar.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Super 14 in 1",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super 14 in 1",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Cartucho Retro Game Boy – Super 14 in 1 – 14 Jogos Clássicos",
+          "advertisedPlatform": "Game Boy",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      }
     }
   },
-  "generationId": "e5c4259c-5608-4243-af01-35f362875ba3"
+  "generationId": "211159ff-8592-4ad6-95ac-6a23b879d668"
 }
