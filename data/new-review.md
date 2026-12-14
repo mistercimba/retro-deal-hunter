@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T14:22:57.817Z
+Generated: 2026-12-14T15:23:04.355Z
 Detail provider: direct-browser
-New candidates received: 146
+New candidates received: 107
 Carried from previous queue: 299
-Review queue considered: 445
-Uncached candidates before retention: 445
+Review queue considered: 406
+Uncached candidates before retention: 406
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 145 (0 stale + 145 over capacity)
+Evicted by queue retention: 106 (0 stale + 106 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies ici. Une cartouche plutôt rare. Cette compilation Zelda est la plus complète jamais proposée sur GBA — des classiques NES aux exclu… | — | [Open on Vinted](https://www.vinted.pt/items/11203981765-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda GameCube | Lot jeux Game Cube Zelda Resident Evil Pokemon | 800.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux Game Cube Zelda Resident Evil Pokemon - ATTENTION : envoi Vinted Go (motif : montant "indemnisation vendeur" insuffisante avec les autres transporteurs en cas de perte selon les CGV Vinted) … | — | [Open on Vinted](https://www.vinted.pt/items/11111081871-lot-jeux-game-cube-zelda-resident-evil-pokemon) |
 
 ## Deferred
 
 - Nintendo Game Boy FAT DMG-01 grise + Zelda – Console rétro coque neuve vitre neuve — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -256,6 +255,7 @@ Terminal detail failures evicted: 0
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot notices GameCube – DK Bongos, Need for Speed Most Wanted, Les Sims Permis de sortir — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +324,4 @@ Terminal detail failures evicted: 0
 - Lot 4 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda A Link To The Past Four Swords Game Boy Advance Authentique — remains in bounded persistent queue; detail budget exhausted for this run
+- R4 + 500 juegos | Pokemon, Zelda.. — remains in bounded persistent queue; detail budget exhausted for this run
