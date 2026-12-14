@@ -1,33 +1,32 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T20:22:55.375Z
+Generated: 2026-12-14T21:22:28.120Z
 Detail provider: direct-browser
-New candidates received: 96
+New candidates received: 83
 Carried from previous queue: 299
-Review queue considered: 395
-Uncached candidates before retention: 394
+Review queue considered: 382
+Uncached candidates before retention: 381
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 94 (0 stale + 94 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 81 (0 stale + 81 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda Wii U | Nintendo Wii U spéciale The legend of Zelda 11 jeux, 13 jeux Mario | 160.00 EUR | — | Wii U explicit/inferred in search listing | Nintendo Wii U spéciale The legend of Zelda 11 jeux, 13 jeux Mario - Nintendo Wii U configurée spécialement pour jouer à The legend of Zelda et Mario ! Console Wii U noire 32Go qui comprend : - le ga… | — | [Open on Vinted](https://www.vinted.pt/items/10528671495-nintendo-wii-u-speciale-the-legend-of-zelda-11-jeux-13-jeux-mario) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -47,7 +46,6 @@ Terminal detail failures evicted: 0
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack collector wii noire en boite • 7 Jeux cultes (zelda/mario 64) • hdmi & yuv • 2 manettes — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve — remains in bounded persistent queue; detail budget exhausted for this run
-- Game boy color zelda Pokémon lot de jeux Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
@@ -286,6 +284,7 @@ Terminal detail failures evicted: 0
 - Lot de 4 jeux Gamecube version USA — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 boîtiers Mario gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo GameCube - Dragon Ball Z Budokai - État Collection — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +323,11 @@ Terminal detail failures evicted: 0
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Game boy color zelda Pokémon lot de jeux Nintendo — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot de 3 manettes gamecube — Obvious non-game/accessory/packaging listing
+- Lot de 2 manettes filaires GameCube / Wii – Under Control (Noires) — Obvious non-game/accessory/packaging listing
