@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T05:48:29.640Z",
+  "generatedAt": "2026-12-14T09:48:49.902Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -483649,11 +483649,10 @@
       "sellPrice": 42,
       "cashPrice": 18,
       "exchangePrice": 24,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Maia Shopping"
@@ -601849,7 +601848,6 @@
         "Braga Avenida Central",
         "Coimbra",
         "Forum Coimbra",
-        "Guimaraes Shopping",
         "LA Vie Guarda",
         "Lisboa Chiado",
         "Oeiras Parque",
@@ -738282,28 +738280,24 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-14T01:49:00.029Z",
+    "previousGeneratedAt": "2026-12-14T05:48:29.640Z",
     "addedOnlineCount": 0,
-    "removedOnlineCount": 0,
+    "removedOnlineCount": 1,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 8,
-    "changedProductCount": 8,
+    "availabilityChangedCount": 2,
+    "changedProductCount": 2,
     "addedOnlineKeys": [],
-    "removedOnlineKeys": [],
+    "removedOnlineKeys": [
+      "PS2|5055060922873"
+    ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "DS|5603625249905",
-      "DS|8717418244392",
-      "PS2|4012927021521",
-      "PS2|5026555301695",
-      "Switch|5035224125012",
-      "Switch|5051892217231",
-      "Wii U|5003625310872",
-      "Wii|45496900212"
+      "PS2|5055060922873",
+      "Switch|3391892009736"
     ]
   }
 }
