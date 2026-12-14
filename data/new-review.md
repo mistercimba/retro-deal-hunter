@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T21:22:28.120Z
+Generated: 2026-12-14T22:22:30.652Z
 Detail provider: direct-browser
-New candidates received: 83
+New candidates received: 87
 Carried from previous queue: 299
-Review queue considered: 382
-Uncached candidates before retention: 381
+Review queue considered: 386
+Uncached candidates before retention: 386
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 81 (0 stale + 81 over capacity)
+Evicted by queue retention: 86 (0 stale + 86 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -49,7 +49,6 @@ No queued candidates have item details available yet.
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 Jeux Game Boy Advance - Metroid Fusion + Zelda four swords link to the past en boite version fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Consola Game Boy Advance SP edición Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -239,6 +238,7 @@ No queued candidates have item details available yet.
 - Lot de deux jeux gamecube gang de requins et Winnie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Nintendo GameCube FIFA 2005 + Coupe du Monde FIFA 2002 Complets FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux gamecube : need for speed underground + ssx on tour — remains in bounded persistent queue; detail budget exhausted for this run
@@ -317,17 +317,13 @@ No queued candidates have item details available yet.
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 4 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Game boy color zelda Pokémon lot de jeux Nintendo — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Lot de 2 manettes filaires GameCube / Wii – Under Control (Noires) — Obvious non-game/accessory/packaging listing
+- 2 Jeux Game Boy Advance - Metroid Fusion + Zelda four swords link to the past en boite version fr — Vinted public item returned HTTP 404; removed from persistent queue
