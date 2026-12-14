@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T16:27:20.566Z
+Generated: 2026-12-14T17:22:55.190Z
 Detail provider: direct-browser
-New candidates received: 98
+New candidates received: 118
 Carried from previous queue: 299
-Review queue considered: 397
-Uncached candidates before retention: 396
+Review queue considered: 417
+Uncached candidates before retention: 415
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 96 (0 stale + 96 over capacity)
+Evicted by queue retention: 115 (0 stale + 115 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA SP | Pack Console Game Boy Advance SP Édition Zelda + Jeu The Minish Cap + Chargeur – 100% Officiel | 150.00 EUR | — | GBA SP explicit/inferred in search listing | Pack Console Game Boy Advance SP Édition Zelda + Jeu The Minish Cap + Chargeur – 100% Officiel - Bonjour, Je vends ma Nintendo Game Boy Advance SP édition limitée The Legend of Zelda (coque dorée ave… | — | [Open on Vinted](https://www.vinted.pt/items/10735450225-pack-console-game-boy-advance-sp-edition-zelda-jeu-the-minish-cap-chargeur-100-officiel) |
+| Zelda Game Boy | Nintendo Game Boy FAT DMG-01 grise + Zelda – Console rétro coque neuve vitre neuve | 129.00 EUR | — | Game Boy confirmed | Nintendo Game Boy FAT DMG-01 grise + Zelda – Console rétro coque neuve vitre neuve - Retrouvez le plaisir du jeu rétro avec cette Nintendo Game Boy , modèle FAT DMG-01, accompagnée de son jeu Zelda !… | — | [Open on Vinted](https://www.vinted.pt/items/11206775409-nintendo-game-boy-fat-dmg-01-grise-zelda-console-retro-coque-neuve-vitre-neuve) |
 
 ## Deferred
 
-- Nintendo Game Boy FAT DMG-01 grise + Zelda – Console rétro coque neuve vitre neuve — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -216,6 +215,7 @@ Terminal detail failures evicted: 0
 - Lot de 5 notices jeu gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Sims PC et GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de cartes mémoire gamecube non officielle — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
 - vis et pièces internes en métal en lot dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 6 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
@@ -265,6 +265,7 @@ Terminal detail failures evicted: 0
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube - Spider-Man 2 - Narnia - Les Indestructibles FR — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 9 jeux Nintendo Gc gamecube game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,9 +324,9 @@ Terminal detail failures evicted: 0
 - Lot 4 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
-- R4 + 500 juegos | Pokemon, Zelda.. — remains in bounded persistent queue; detail budget exhausted for this run
-- 🇬🇧 Sonic gems collection ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+- Pack Zelda Four Swords + Cable Gba Edition Jap - Nintendo Game Cube Ngc ( Etat Ex ) — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Soporte para llaves mando NES — Obvious non-game/accessory/packaging listing
+- Lot de 100 joysticks analogiques jaunes (Stick C) Manette Nintendo GameCube Neuf — Obvious non-game/accessory/packaging listing
+- Lot manettes super nes — Obvious non-game/accessory/packaging listing
