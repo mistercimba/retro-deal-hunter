@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T09:25:19.182Z",
-    "sourceReviewGeneratedAt": "2026-12-14T09:22:48.325Z",
-    "sourceCandidatesGeneratedAt": "2026-12-14T09:21:32.209Z",
+    "generatedAt": "2026-12-14T10:23:53.478Z",
+    "sourceReviewGeneratedAt": "2026-12-14T10:22:22.008Z",
+    "sourceCandidatesGeneratedAt": "2026-12-14T10:21:27.906Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 46,
-    "visualInputCount": 47,
+    "freshCandidateInputCount": 22,
+    "visualInputCount": 23,
     "enabled": true,
-    "eligibleCount": 47,
+    "eligibleCount": 23,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 1,
       "gamecube": 0,
-      "ps1-ps2": 42,
-      "bundle": 3,
-      "other": 1
+      "ps1-ps2": 18,
+      "bundle": 2,
+      "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 0,
@@ -32,20 +32,20 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 38,
-      "bundle": 2,
-      "other": 1
+      "ps1-ps2": 14,
+      "bundle": 1,
+      "other": 2
     },
-    "completedCount": 0,
+    "completedCount": 3,
     "failedCount": 0,
-    "deferredCount": 6,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 41,
+    "deferredByBudget": 17,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,28 +55,107 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.7-flash",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 0,
-      "primaryTransientRetries": 0,
+      "activeModel": "gemini-3.5-flash-lite",
+      "primaryApiRequests": 5,
+      "fallbackApiRequests": 3,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": false,
-      "fallbackActivations": 0,
-      "primaryCircuitBreakerOpen": false,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 6
+      "listingTimeouts": 3
     },
-    "itemCount": 0,
-    "promotedVisualOnlyReviewCount": 0
+    "itemCount": 1,
+    "promotedVisualOnlyReviewCount": 1
   },
-  "items": []
+  "items": [
+    {
+      "source": "vinted",
+      "listingId": "11210496872",
+      "title": "X-Men vs. Street Fighter PlayStation 1 PS1 Completo Italiano",
+      "price": "79.90",
+      "currency": "EUR",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11210496872-x-men-vs-street-fighter-playstation-1-ps1-completo-italiano",
+      "components": [
+        {
+          "label": "X-Men vs. Street Fighter",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "X-Men vs. Street Fighter",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 79.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 79.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0125
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 79.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "1c122aa51e7e889ca123907accd5c4eef41e5500c3e8785ebc9f13e730e08d1c"
+    }
+  ]
 }

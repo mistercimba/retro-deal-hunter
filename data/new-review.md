@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T09:22:48.325Z
+Generated: 2026-12-14T10:22:22.008Z
 Detail provider: direct-browser
-New candidates received: 60
+New candidates received: 28
 Carried from previous queue: 299
-Review queue considered: 359
-Uncached candidates before retention: 358
+Review queue considered: 327
+Uncached candidates before retention: 326
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 58 (0 stale + 58 over capacity)
+Evicted by queue retention: 26 (0 stale + 26 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes rassemblées ici. Une seule cartouche. Cette compilation Zelda reste la plus complète jamais sortie sur GBA — de la NES orig… | — | [Open on Vinted](https://www.vinted.pt/items/11199016630-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
+| Zelda Switch | 3 jeux Univers Super Mario & Zelda Nintendo Switch ( Neuf sous blister ) possible à 40 l'unité | 120.00 EUR | — | Switch explicit/inferred in search listing | 3 jeux Univers Super Mario & Zelda Nintendo Switch ( Neuf sous blister ) possible à 40 l'unité - Je vends ce lot de 3 jeux Nintendo Switch : Super Mario RPG, Paper Mario et The Legend of Zelda: Echoe… | — | [Open on Vinted](https://www.vinted.pt/items/11200605947-3-jeux-univers-super-mario-zelda-nintendo-switch-neuf-sous-blister-possible-a-40-lunite) |
 
 ## Deferred
 
 - Pack Zelda – Game Boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- 3 jeux Univers Super Mario & Zelda Nintendo Switch ( Neuf sous blister ) possible à 40 l'unité — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Game Boy FAT DMG-01 grise + Zelda – Console rétro coque neuve vitre neuve — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,8 @@ Terminal detail failures evicted: 0
 - Zelda Oracle of Seasons – GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 7 Jeux PS1 [Jap] — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 15 Jeux PS1 [Jap] — remains in bounded persistent queue; detail budget exhausted for this run
+- Playstation 1 PS1 Original Console — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Custodia Street Racer PlayStation 1 — Obvious non-game/accessory/packaging listing
+- Lot n°8 – 57 jeux PC rétro – Diablo, Warcraft, Guild Wars, Tomb Raider, Warhammer — Explicit unsupported platform in title

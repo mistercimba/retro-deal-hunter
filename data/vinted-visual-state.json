@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T09:25:19.174Z",
+  "updatedAt": "2026-12-14T10:23:53.474Z",
   "items": {
     "4164907390": {
       "fingerprint": "75c43305bab2f7af2a07b64fd3ccad6e4f133a073d82d80ce739ee775ea7edf6",
@@ -105,6 +105,305 @@
       },
       "visualBundleParse": null,
       "blockingAutomatedValuation": true
+    },
+    "11210525385": {
+      "fingerprint": "76a83b39ab29952a52a1a7217abb9fb976b151c457334d51d5c9f16c78136345",
+      "analyzedAt": "2026-12-14T10:23:53.473Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Metal gear solid ps1 PlayStation 1 ita 🇮🇹",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": "50.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_02172_WYs7SGd1fVaBCeDXdUXnCAKV/310x430/36e83877.webp?s=b91520d322175627daffaf4ce321c9b876ddde32"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Metal Gear Solid",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Metal Gear Solid",
+        "visualPlatform": "PlayStation",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "mismatch",
+        "identityReasons": [
+          {
+            "type": "platform-mismatch",
+            "advertised": "PS1",
+            "visual": "PlayStation"
+          }
+        ],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Metal gear solid ps1 PlayStation 1 ita 🇮🇹",
+          "advertisedPlatform": "PS1",
+          "visualTitle": "Metal Gear Solid",
+          "visualPlatform": "PlayStation",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "mismatch",
+          "reasons": [
+            {
+              "type": "platform-mismatch",
+              "advertised": "PS1",
+              "visual": "PlayStation"
+            }
+          ]
+        },
+        "conflicts": [
+          {
+            "type": "metadata-mismatch",
+            "code": "METADATA_MISMATCH",
+            "severity": "high",
+            "message": "High-confidence visual identity contradicts the advertised listing metadata.",
+            "reasons": [
+              {
+                "type": "platform-mismatch",
+                "advertised": "PS1",
+                "visual": "PlayStation"
+              }
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": true
+    },
+    "11210513655": {
+      "fingerprint": "bee4f245e87513345e3f4526696376a24cbef6471a378e686b1141ec8b01bb10",
+      "analyzedAt": "2026-12-14T10:23:46.320Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Final Fantasy VII International Advent Pieces Limited PS1 Japon Collector Rare",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": "169.00",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/04_0132b_GEUQEhPmzJDwC9jBMoXdLoX7/310x430/2ec285d7.webp?s=d69981244ba2b9dd889f4cef623da67fa0c36c18"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Final Fantasy VII International Advent Pieces: Limited",
+            "platform": "PlayStation",
+            "edition": "Limited Edition",
+            "region": "NTSC-J",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "Final Fantasy VII International Advent Pieces: Limited",
+        "visualPlatform": "PlayStation",
+        "visualEdition": "Limited Edition",
+        "visualRegion": "NTSC-J",
+        "visualConfidence": 0.95,
+        "identityStatus": "mismatch",
+        "identityReasons": [
+          {
+            "type": "platform-mismatch",
+            "advertised": "PS1",
+            "visual": "PlayStation"
+          }
+        ],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Final Fantasy VII International Advent Pieces Limited PS1 Japon Collector Rare",
+          "advertisedPlatform": "PS1",
+          "visualTitle": "Final Fantasy VII International Advent Pieces: Limited",
+          "visualPlatform": "PlayStation",
+          "visualEdition": "Limited Edition",
+          "visualRegion": "NTSC-J",
+          "visualConfidence": 0.95,
+          "status": "mismatch",
+          "reasons": [
+            {
+              "type": "platform-mismatch",
+              "advertised": "PS1",
+              "visual": "PlayStation"
+            }
+          ]
+        },
+        "conflicts": [
+          {
+            "type": "metadata-mismatch",
+            "code": "METADATA_MISMATCH",
+            "severity": "high",
+            "message": "High-confidence visual identity contradicts the advertised listing metadata.",
+            "reasons": [
+              {
+                "type": "platform-mismatch",
+                "advertised": "PS1",
+                "visual": "PlayStation"
+              }
+            ]
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": null,
+      "blockingAutomatedValuation": true
+    },
+    "11210496872": {
+      "fingerprint": "1c122aa51e7e889ca123907accd5c4eef41e5500c3e8785ebc9f13e730e08d1c",
+      "analyzedAt": "2026-12-14T10:23:39.205Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "X-Men vs. Street Fighter PlayStation 1 PS1 Completo Italiano",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": "79.90",
+        "currency": "EUR",
+        "description": "",
+        "images": [
+          "https://images1.vinted.net/t/05_00058_49c78VpXM6Ev8qyUJLBxGW7Z/310x430/ea7ef701.webp?s=8a411ec49a3917ea71c21e40fff5a92021adf5ff"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "X-Men vs. Street Fighter",
+            "platform": "PS1",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "X-Men vs. Street Fighter",
+        "visualPlatform": "PS1",
+        "visualEdition": null,
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "X-Men vs. Street Fighter PlayStation 1 PS1 Completo Italiano",
+          "advertisedPlatform": "PS1",
+          "visualTitle": "X-Men vs. Street Fighter",
+          "visualPlatform": "PS1",
+          "visualEdition": null,
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "X-Men vs. Street Fighter",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 79.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 79.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0125
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 79.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "blockingAutomatedValuation": false
     },
     "11199680747": {
       "fingerprint": "1b903f20ebfafbe96b1998c156aa90e559804ca70cb1f7534cf69c9d9f545fc3",
