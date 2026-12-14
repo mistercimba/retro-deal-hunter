@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T07:23:11.845Z
+Generated: 2026-12-14T08:22:26.508Z
 Detail provider: direct-browser
-New candidates received: 133
+New candidates received: 34
 Carried from previous queue: 299
-Review queue considered: 432
-Uncached candidates before retention: 430
+Review queue considered: 333
+Uncached candidates before retention: 333
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 130 (0 stale + 130 over capacity)
+Evicted by queue retention: 33 (0 stale + 33 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The legend of Zelda collection 7en1 Nintendo game Boy advance (cartmod) | 19.00 EUR | — | GBA confirmed | The legend of Zelda collection 7en1 Nintendo game Boy advance (cartmod) - ⚠️ cartmod ⚠️ vous savez ce que vous achetez 🫵 Description voir deuxième photo 😉 | — | [Open on Vinted](https://www.vinted.pt/items/11194738837-the-legend-of-zelda-collection-7en1-nintendo-game-boy-advance-cartmod) |
+| Zelda GameCube | Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas | 440.00 EUR | — | GameCube explicit/inferred in search listing | Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas - Vendo lote de Nintendo GameCube con 18 juegos y accesorios. Lee con atención el estado de cada pieza. C… | — | [Open on Vinted](https://www.vinted.pt/items/10658563341-lote-gamecube-18-juegos-paper-mario-animal-crossing-zelda-bongos-consola-para-piezas) |
 
 ## Deferred
 
@@ -33,7 +33,6 @@ Terminal detail failures evicted: 0
 - Nintendo Game Boy FAT DMG-01 grise + Zelda – Console rétro coque neuve vitre neuve — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Game Cube Zelda Resident Evil Pokemon — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo GameCube Platine Zelda Wind Waker Édition Limitée Complet + Carte — remains in bounded persistent queue; detail budget exhausted for this run
-- Lote GameCube: 18 juegos (Paper Mario, Animal Crossing, Zelda) + bongos + consola para piezas — remains in bounded persistent queue; detail budget exhausted for this run
 - Gamecube pack Zelda édition limitée — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +324,4 @@ Terminal detail failures evicted: 0
 - Nintendo GameCube + 48 games — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Link's Awakening DX – GBC — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Oracle of Seasons – GBC — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Pharaon + La Reine du Nil Cléopâtre – Lot 2 jeux PC rétro VF Sierra — Explicit unsupported platform in title
-- Jeu Vidéo PlayStation PS3 lot Tomb Raider Underworld en boite + Essentials PAL VF — Explicit unsupported platform in title
+- Lot de 5 jeux PS1 — remains in bounded persistent queue; detail budget exhausted for this run
