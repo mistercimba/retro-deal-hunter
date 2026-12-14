@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T01:49:00.029Z",
+  "generatedAt": "2026-12-14T05:48:29.640Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -135,7 +135,7 @@
       "partitionCount": 4,
       "maxPartitionDepth": 3,
       "partitionStrategy": "numeric-range:sellPrice",
-      "observedNbHitsMin": 75,
+      "observedNbHitsMin": 74,
       "observedNbHitsMax": 1524,
       "complete": true,
       "incompleteReason": null
@@ -49643,7 +49643,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Coimbra",
         "Forum Castelo Branco",
         "Maia Shopping"
       ],
@@ -58982,7 +58981,6 @@
       "stores": [
         "Almada Forum",
         "Barra Shopping",
-        "Coimbra",
         "Lisboa Almirante",
         "Ubbo",
         "Vila Nova de Gaia Republica"
@@ -445413,7 +445411,6 @@
         "Alegro Sintra",
         "Aqua Portimao Shopping Centre",
         "Barreiro B Planet",
-        "Centro Vasco Da Gama",
         "Coimbra",
         "Forum Algarve",
         "Forum Castelo Branco",
@@ -478735,8 +478732,7 @@
         "Alegro Sintra",
         "Barreiro B Planet",
         "Forum Montijo",
-        "Porto Alameda",
-        "Telheiras"
+        "Porto Alameda"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=4012927021521"
     },
@@ -623562,7 +623558,6 @@
       ],
       "stores": [
         "Alegro Sintra",
-        "Braga Avenida Central",
         "Forum Viseu",
         "Oeiras Parque"
       ],
@@ -627952,7 +627947,6 @@
         "Porto Santa Catarina",
         "Rio Sul Shopping",
         "Torres Vedras Arena Shopping",
-        "Vila Nova de Gaia Republica",
         "Vila Real Nosso"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5051892217231"
@@ -701116,7 +701110,6 @@
         "Barreiro B Planet",
         "Braga Parque",
         "Centro Vasco Da Gama",
-        "Estacao Viana",
         "Forum Coimbra",
         "Forum Madeira",
         "Glicínias Plaza",
@@ -736140,13 +736133,9 @@
       "cashPrice": 7,
       "exchangePrice": 9,
       "online": false,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja"
-      ],
-      "stores": [
-        "Forum Montijo"
-      ],
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5003625310872"
     },
     {
@@ -738293,19 +738282,28 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-14T01:26:09.425Z",
+    "previousGeneratedAt": "2026-12-14T01:49:00.029Z",
     "addedOnlineCount": 0,
     "removedOnlineCount": 0,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 0,
-    "changedProductCount": 0,
+    "availabilityChangedCount": 8,
+    "changedProductCount": 8,
     "addedOnlineKeys": [],
     "removedOnlineKeys": [],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
-    "availabilityChangedKeys": []
+    "availabilityChangedKeys": [
+      "DS|5603625249905",
+      "DS|8717418244392",
+      "PS2|4012927021521",
+      "PS2|5026555301695",
+      "Switch|5035224125012",
+      "Switch|5051892217231",
+      "Wii U|5003625310872",
+      "Wii|45496900212"
+    ]
   }
 }
