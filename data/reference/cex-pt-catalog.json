@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T21:48:44.221Z",
+  "generatedAt": "2026-12-14T01:26:09.425Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -9620,7 +9620,6 @@
         "Centro Vasco Da Gama",
         "Coimbra",
         "Forum Castelo Branco",
-        "Forum Montijo",
         "Lisboa Chiado",
         "Loures Shopping",
         "Torres Vedras Arena Shopping"
@@ -23001,10 +23000,15 @@
       "sellPrice": 5,
       "cashPrice": 1.7,
       "exchangePrice": 2,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Madeira Shopping"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3307210247162"
     },
     {
@@ -26496,10 +26500,15 @@
       "sellPrice": 2,
       "cashPrice": 0.3,
       "exchangePrice": 0.6,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Madeira Shopping"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5024866338485"
     },
     {
@@ -30868,10 +30877,15 @@
       "sellPrice": 8,
       "cashPrice": 2,
       "exchangePrice": 3,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Madeira Shopping"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3307210260369"
     },
     {
@@ -64174,6 +64188,7 @@
         "Forum Castelo Branco",
         "Forum Coimbra",
         "Forum Montijo",
+        "Madeira Shopping",
         "Maia Shopping",
         "Oeiras Parque",
         "Porto Alameda",
@@ -70102,6 +70117,7 @@
         "Braga Parque",
         "LA Vie Guarda",
         "Lisboa Almirante",
+        "Oeiras Parque",
         "Parque Nascente"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=045496739270"
@@ -168544,8 +168560,7 @@
         "Disponível online"
       ],
       "stores": [
-        "Forum Montijo",
-        "Oeiras Parque"
+        "Forum Montijo"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5055060950135"
     },
@@ -190687,6 +190702,7 @@
         "Forum Viseu",
         "Lisboa Almirante",
         "Loures Shopping",
+        "Madeira Shopping",
         "Oeiras Parque",
         "Parque Nascente",
         "Porto Santa Catarina",
@@ -191221,6 +191237,7 @@
       "stores": [
         "Almada Forum",
         "Forum Montijo",
+        "Madeira Shopping",
         "Oeiras Parque"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=SNINGBAG106C"
@@ -193143,6 +193160,7 @@
       ],
       "stores": [
         "Lisboa Chiado",
+        "Madeira Shopping",
         "Oeiras Parque"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=SNINGBAG117C"
@@ -221377,10 +221395,15 @@
       "sellPrice": 5,
       "cashPrice": 0.8,
       "exchangePrice": 1.5,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Madeira Shopping"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG231C"
     },
     {
@@ -417676,6 +417699,7 @@
         "La Vie Funchal",
         "Leiria Shopping",
         "Lisboa Almirante",
+        "Lisboa Chiado",
         "Oeiras Parque",
         "Olhao Algarve Outlet",
         "Porto Santa Catarina",
@@ -417746,6 +417770,7 @@
         "LA Vie Guarda",
         "Leiria Shopping",
         "Lisboa Almirante",
+        "Lisboa Chiado",
         "Loures Shopping",
         "Oeiras Parque",
         "Porto Santa Catarina",
@@ -427453,13 +427478,9 @@
       "cashPrice": 22,
       "exchangePrice": 29,
       "online": false,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja"
-      ],
-      "stores": [
-        "Aqua Portimao Shopping Centre"
-      ],
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S419C"
     },
     {
@@ -476664,7 +476685,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Aqua Portimao Shopping Centre",
         "Forum Algarve",
         "Forum Castelo Branco",
@@ -500613,7 +500633,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Alegro Sintra",
         "Aveiro",
         "Avenida Sao Joao Da Madeira",
         "Centro Vasco Da Gama",
@@ -614183,7 +614202,6 @@
         "Loures Shopping",
         "Olhao Algarve Outlet",
         "Parque Nascente",
-        "Porto Alameda",
         "Telheiras",
         "Vila Nova de Gaia Republica"
       ],
@@ -630656,7 +630674,6 @@
         "Glicínias Plaza",
         "Leiria Shopping",
         "Lisboa Almirante",
-        "Parque Nascente",
         "Porto Alameda",
         "Telheiras",
         "Torres Vedras Arena Shopping",
@@ -642608,8 +642625,7 @@
       ],
       "stores": [
         "Alegro Sintra",
-        "Estacao Viana",
-        "Forum Algarve"
+        "Estacao Viana"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5060528033527"
     },
@@ -657564,6 +657580,7 @@
       "stores": [
         "Alegro Sintra",
         "Almada Forum",
+        "Aqua Portimao Shopping Centre",
         "Aveiro",
         "Avenida Sao Joao Da Madeira",
         "Barra Shopping",
@@ -662497,11 +662514,10 @@
       "sellPrice": 25,
       "cashPrice": 12,
       "exchangePrice": 15,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Forum Montijo"
@@ -688970,6 +688986,7 @@
         "Disponível online"
       ],
       "stores": [
+        "Barreiro B Planet",
         "Coimbra",
         "Porto Alameda",
         "Vila Nova de Gaia Republica"
@@ -717335,7 +717352,6 @@
         "Disponível online"
       ],
       "stores": [
-        "Oeiras Parque",
         "Olhao Algarve Outlet"
       ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=3499550286021"
@@ -720339,7 +720355,6 @@
       ],
       "stores": [
         "Almada Forum",
-        "Aqua Portimao Shopping Centre",
         "Aveiro",
         "Barreiro B Planet",
         "Forum Viseu"
@@ -734294,7 +734309,6 @@
         "Maia Shopping",
         "Oeiras Parque",
         "Olhao Algarve Outlet",
-        "Porto Alameda",
         "Porto Santa Catarina",
         "Rio Sul Shopping",
         "Ubbo",
@@ -736125,11 +736139,10 @@
       "sellPrice": 20,
       "cashPrice": 7,
       "exchangePrice": 9,
-      "online": true,
+      "online": false,
       "inStore": true,
       "availability": [
-        "Disponível em loja",
-        "Disponível online"
+        "Disponível em loja"
       ],
       "stores": [
         "Forum Montijo"
@@ -738280,229 +738293,54 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-13T17:48:54.456Z",
+    "previousGeneratedAt": "2026-12-13T21:48:44.221Z",
     "addedOnlineCount": 4,
-    "removedOnlineCount": 7,
+    "removedOnlineCount": 2,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 196,
-    "changedProductCount": 196,
+    "availabilityChangedCount": 26,
+    "changedProductCount": 26,
     "addedOnlineKeys": [
-      "PS2|5021290035874",
-      "PS2|711719186946",
-      "Wii|4012927091265",
-      "Wii|4012927091333"
+      "DS|3307210247162",
+      "DS|3307210260369",
+      "DS|5024866338485",
+      "GBC|SGBCG231C"
     ],
     "removedOnlineKeys": [
-      "DS|5030917075445",
-      "N64|045496870201C",
-      "PS2|4012927024072",
-      "PS2|5030930050115",
-      "PS2|5030942049190",
-      "Switch|5056635605481",
-      "Switch|7350002931509"
+      "Switch|5060690792475",
+      "Wii U|5003625310872"
     ],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "3DS|045496521196",
-      "3DS|045496521264",
-      "3DS|045496522490",
-      "3DS|045496525118",
-      "3DS|045496525620",
-      "3DS|3499550302264",
-      "3DS|45496523831",
-      "3DS|45496524432",
-      "3DS|5055277014323",
-      "3DS|8023171027746",
-      "DS|010086670202",
+      "3DS|5051892168144",
       "DS|045496462277",
-      "DS|045496462338",
-      "DS|045496462963",
-      "DS|045496463106",
-      "DS|045496465964",
-      "DS|045496468743",
-      "DS|045496470685",
-      "DS|045496471101",
-      "DS|3307210260413",
-      "DS|3348542220263",
-      "DS|4005209077323",
-      "DS|5003625231757",
-      "DS|5030917075445",
-      "DS|5030917083891",
-      "DS|5055277001019",
-      "DS|5055277002689",
-      "DS|5060127630004",
-      "DS|5603625252578",
-      "DS|8717418114534",
-      "DS|8717418188221",
-      "GBA|SNINGBAG045C",
-      "GBA|SNINGBAG056C",
-      "GBA|SNINGBAG104C",
-      "GBA|SNINGBAG111C",
-      "N64|045496870010C",
-      "N64|045496870201C",
-      "PS1|SPS1G194B",
-      "PS2|023272328252",
-      "PS2|0711719696278",
-      "PS2|3296580805501",
-      "PS2|3307210124043",
+      "DS|045496739270",
+      "DS|3307210247162",
+      "DS|3307210260369",
+      "DS|5024866338485",
+      "GameCube|5055060950135",
+      "GBA|SNINGBAG103C",
+      "GBA|SNINGBAG106C",
+      "GBA|SNINGBAG117C",
+      "GBC|SGBCG231C",
       "PS2|3307210250032",
-      "PS2|3348542156258",
-      "PS2|3348542190955",
-      "PS2|3348542216693",
-      "PS2|3546430024768",
-      "PS2|4005209098809",
-      "PS2|4005209107556",
-      "PS2|4012927024072",
-      "PS2|4012927026854",
-      "PS2|4012927028001",
-      "PS2|4012927121757",
-      "PS2|4012927123560",
-      "PS2|4012927124666",
-      "PS2|5017783025255",
-      "PS2|5017783459852",
-      "PS2|5021290030978",
-      "PS2|5021290035874",
-      "PS2|5024866330496",
-      "PS2|5026555301213",
-      "PS2|5026555301695",
-      "PS2|5026555303019",
-      "PS2|5030917015786",
-      "PS2|5030917017339",
-      "PS2|5030917022647",
-      "PS2|5030917041518",
-      "PS2|5030917061929",
-      "PS2|5030917068102",
-      "PS2|5030917072260",
-      "PS2|5030930032180",
-      "PS2|5030930039189",
-      "PS2|5030930046361",
-      "PS2|5030930050115",
-      "PS2|5030930109899",
-      "PS2|5030934038652",
-      "PS2|5030934044639",
-      "PS2|5030942049190",
-      "PS2|5030944032619",
-      "PS2|5030944046166",
-      "PS2|5030944046357",
-      "PS2|5030944051955",
-      "PS2|5030944054185",
-      "PS2|5030944059159",
-      "PS2|5030944059357",
-      "PS2|5030944064085",
-      "PS2|5030944067369",
-      "PS2|5030944067406",
-      "PS2|5032921017374",
-      "PS2|5032921020688",
-      "PS2|5055060980040",
-      "PS2|5060004767564",
-      "PS2|5060121824959",
-      "PS2|5060125484616",
-      "PS2|5060138432666",
-      "PS2|5603625141704",
-      "PS2|5603625188839",
-      "PS2|5603625228597",
-      "PS2|711719186946",
-      "PS2|711719348221",
-      "PS2|711719402329",
-      "PS2|711719613374",
-      "PS2|711719616146",
-      "PS2|711719637561",
-      "PS2|711719643944",
-      "PS2|711719654353",
-      "PS2|711719656814",
-      "PS2|711719673262",
-      "PS2|711719695059",
-      "PS2|790561524021",
-      "PS2|8017249592679",
-      "PS2|8717249595151",
-      "PS2|8717249595816",
-      "PS2|8717249597414",
-      "PS2|8717418107765",
-      "Switch|0045496426453",
-      "Switch|0045496427375",
-      "Switch|0045496428112",
-      "Switch|0045496428310",
-      "Switch|0045496428501",
-      "Switch|0045496428693",
-      "Switch|0045496429614",
-      "Switch|0045496513238",
-      "Switch|045496420079",
-      "Switch|045496420208",
-      "Switch|045496420291",
-      "Switch|045496420642",
-      "Switch|045496421168",
-      "Switch|045496421823",
-      "Switch|045496422202",
-      "Switch|045496422288",
-      "Switch|045496422912",
-      "Switch|045496423803",
-      "Switch|045496424183",
-      "Switch|045496479985",
+      "PS2|5030930035297",
+      "PS2|711719648093",
+      "PS2|711719720751",
+      "PS2|SLEGPS2S419C",
+      "Switch|0045496423001",
       "Switch|045496512187",
-      "Switch|045496512644",
-      "Switch|3307216014102",
-      "Switch|3307216024415",
-      "Switch|3307216114383",
-      "Switch|3307216125631",
-      "Switch|3701529503337",
-      "Switch|3760156486789",
-      "Switch|4020628639525",
-      "Switch|5016488137058",
-      "Switch|5021290083684",
-      "Switch|5030917236730",
-      "Switch|5030917269806",
-      "Switch|5030942124002",
-      "Switch|5030949124289",
-      "Switch|5035223123477",
-      "Switch|5035223125129",
-      "Switch|5035223125358",
-      "Switch|5051892210478",
-      "Switch|5051892210744",
-      "Switch|5055277030101",
-      "Switch|5055277033591",
-      "Switch|5055277048380",
-      "Switch|5056635605481",
-      "Switch|5060528032223",
-      "Switch|5060528035453",
-      "Switch|5060760880989",
-      "Switch|5061005356689",
-      "Switch|7350002931509",
-      "Switch|8057168503449",
-      "Switch|884095218805",
-      "Switch|9120080076090",
-      "Switch|9120080079077",
-      "Wii U|5055277019885",
-      "Wii|045496367CAR",
-      "Wii|3296580810093",
-      "Wii|3307215586921",
-      "Wii|3307215647080",
-      "Wii|3307217926572",
-      "Wii|3499550283761",
-      "Wii|4005209120326",
-      "Wii|4005209120791",
-      "Wii|4005209139397",
-      "Wii|4012927091265",
-      "Wii|4012927091333",
-      "Wii|4012927093511",
-      "Wii|45496364632",
-      "Wii|45496900021",
-      "Wii|45496900168",
-      "Wii|5030917060946",
-      "Wii|5030917093326",
-      "Wii|5030917132117",
-      "Wii|5030930078027",
-      "Wii|5030930104474",
-      "Wii|5037930150463",
-      "Wii|5055277002184",
-      "Wii|5055277013661",
-      "Wii|5603625252875",
-      "Wii|8717418320485",
-      "Wii|8717418359591",
-      "Wii|SWIIPARE001"
+      "Switch|5060528033527",
+      "Switch|5060690792475",
+      "Switch|5601988309946",
+      "Wii U|45496333164",
+      "Wii U|5003625310872",
+      "Wii|045496369545",
+      "Wii|3499550286021",
+      "Wii|5060138434370"
     ]
   }
 }
