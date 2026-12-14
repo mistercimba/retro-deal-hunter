@@ -1,66 +1,66 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T15:23:36.764Z",
-    "sourceReviewGeneratedAt": "2026-12-14T15:23:04.355Z",
-    "sourceCandidatesGeneratedAt": "2026-12-14T15:21:29.229Z",
+    "generatedAt": "2026-12-14T16:28:14.453Z",
+    "sourceReviewGeneratedAt": "2026-12-14T16:27:20.566Z",
+    "sourceCandidatesGeneratedAt": "2026-12-14T16:21:22.636Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 83,
-    "visualInputCount": 84,
+    "freshCandidateInputCount": 72,
+    "visualInputCount": 73,
     "enabled": true,
-    "eligibleCount": 84,
+    "eligibleCount": 73,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 3,
-      "gamecube": 3,
-      "ps1-ps2": 73,
+      "zelda-other": 1,
+      "gamecube": 1,
+      "ps1-ps2": 69,
       "bundle": 2,
-      "other": 3
+      "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 2,
-      "ps1-ps2": 2,
+      "gamecube": 1,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 1,
-      "ps1-ps2": 71,
+      "zelda-other": 0,
+      "gamecube": 0,
+      "ps1-ps2": 66,
       "bundle": 1,
-      "other": 3
+      "other": 0
     },
-    "completedCount": 1,
-    "failedCount": 5,
-    "deferredCount": 0,
+    "completedCount": 3,
+    "failedCount": 0,
+    "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 78,
+    "deferredByBudget": 67,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
       "cachePath": "D:\\a\\retro-deal-hunter\\retro-deal-hunter\\data\\vinted-visual-cache.json",
       "minRequestIntervalMs": 7000,
-      "circuitBreakerOpen": true,
+      "circuitBreakerOpen": false,
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 1,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 0,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 1,
       "fallbackTransientRetries": 3,
-      "transientRetries": 3,
+      "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -68,139 +68,31 @@
       "fallbackActivations": 1,
       "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
-      "circuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-      "resilienceCircuitBreakerOpen": true,
-      "resilienceCircuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "circuitBreakerReason": null,
+      "resilienceCircuitBreakerOpen": false,
+      "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 1,
-    "promotedVisualOnlyReviewCount": 0
+    "itemCount": 3,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11111081871",
-      "title": "Lot jeux Game Cube Zelda Resident Evil Pokemon",
-      "price": "800.00",
+      "listingId": "10735450225",
+      "title": "Pack Console Game Boy Advance SP Édition Zelda + Jeu The Minish Cap + Chargeur – 100% Officiel",
+      "price": "150.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11111081871-lot-jeux-game-cube-zelda-resident-evil-pokemon",
+      "platform": "GBA SP",
+      "url": "https://www.vinted.pt/items/10735450225-pack-console-game-boy-advance-sp-edition-zelda-jeu-the-minish-cap-chargeur-100-officiel",
       "components": [
         {
-          "label": "The Legend of Zelda Collector's Edition",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": "Collector's Edition",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "The Legend of Zelda: The Wind Waker",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": "Limited Edition",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Pokemon Colosseum",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Pokemon XD: Gale of Darkness",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Resident Evil",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Resident Evil 2",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Resident Evil 3 Nemesis",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Resident Evil 4",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Resident Evil Code: Veronica X",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Resident Evil Zero",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
+          "label": "Nintendo Game Boy Advance SP Limited Edition The Legend of Zelda",
+          "type": "console",
+          "platform": "GBA",
+          "edition": "The Legend of Zelda Edition",
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 1,
@@ -215,136 +107,45 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda Collector's Edition",
-            "platform": "GameCube",
-            "edition": "Collector's Edition",
+            "title": "Pack Console Game Boy Advance SP Édition Zelda + Jeu The Minish Cap + Chargeur – 100% Officiel - Bonjour,",
+            "quantity": 1,
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
+            "confidence": "low"
           },
           {
-            "title": "The Legend of Zelda: The Wind Waker",
-            "platform": "GameCube",
-            "edition": "Limited Edition",
+            "title": "La console GBA SP Zelda (Modèle AGS-001) d'origine : La coque extérieure supérieure et inférieure présente des rayures d'usage normales et visibles dues au temps et à mes heures passées dessus quand j'étais plus jeune (voir photos).",
+            "quantity": 1,
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
+            "confidence": "low"
           },
           {
-            "title": "Pokemon Colosseum",
-            "platform": "GameCube",
+            "title": "Le jeu The Legend of Zelda: The Minish Cap : Cartouche officielle, étiquette d'origine en excellent état. Le jeu se lance et sauvegarde parfaitement.",
+            "quantity": 1,
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
+            "confidence": "low"
           },
           {
-            "title": "Pokemon XD: Gale of Darkness",
-            "platform": "GameCube",
+            "title": "Le chargeur officiel Nintendo : Chargeur d'origine (indispensable pour préserver la batterie par rapport aux câbles génériques).",
+            "quantity": 1,
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
+            "confidence": "low"
           },
           {
-            "title": "Resident Evil",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Resident Evil 2",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Resident Evil 3 Nemesis",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Resident Evil 4",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Resident Evil Code: Veronica X",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Resident Evil Zero",
-            "platform": "GameCube",
+            "title": "Nintendo Game Boy Advance SP Limited Edition The Legend of Zelda",
+            "platform": "GBA",
+            "edition": "The Legend of Zelda Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -357,20 +158,103 @@
             ]
           }
         ],
-        "parsedComponentCount": 10,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
-        "format": "newline",
+        "format": "numbered-list",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 800,
+        "effectiveListingPrice": 150,
         "signals": {
-          "totalUnits": 10,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 80,
+          "bundleUnitPrice": 30,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0125
+          "identifiedValueDensity": 0.0333
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 150,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GBA SP",
+        "category": "gba-sp",
+        "label": "GBA SP",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "00ea15cd3b63ca98db1cad224fa675e2f218f4a134ea6eb751f95efd336fc2a0"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11212299620",
+      "title": "🇬🇧 Sonic gems collection ps2",
+      "price": "4.99",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11212299620",
+      "components": [
+        {
+          "label": "Sonic Gems Collection",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Sonic Gems Collection",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 4.99,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4.99,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2004
         },
         "evidence": {
           "positive": {
@@ -379,15 +263,93 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 800,
+            "listingWideAskingPrice": 4.99,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ced9f666118d7e00b154213cde5f8d72d2734fec2584d09d952758c384a5231d"
+      "visualInputFingerprint": "25407b73496fa55af6ed7d8583b7ea274fe9849444704d1c4d1f8735f5a9402f"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11200355890",
+      "title": "Prince of persia warior within GameCube",
+      "price": "10.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11200355890-prince-of-persia-warior-within-gamecube",
+      "components": [
+        {
+          "label": "Prince of Persia: Warrior Within",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Prince of Persia: Warrior Within",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 10,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 10,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.1
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 10,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "5a59f4fbed535e03a909f1cd69eef96a655469fabd3c57b284e39d6b17ff1847"
     }
   ]
 }

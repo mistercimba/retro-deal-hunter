@@ -1,6 +1,69 @@
 {
   "version": 1,
   "entries": {
+    "75e58d814c311bc46dba06de340fbb070827222b2a0602f9eda4c433cd4c42af": {
+      "createdAt": "2026-12-14T16:28:09.622Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Sonic Gems Collection",
+          "platform": "PlayStation 2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "f9e6557dd5173a3821998f46c8a8bfe440efb49238dd06e545ee565bffa3f89e": {
+      "createdAt": "2026-12-14T16:27:51.704Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Prince of Persia: Warrior Within",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "b7f443bde65f3df71f5adb431cbeaf7f9a981c4068d9f107e9d9ae7e823c9787": {
+      "createdAt": "2026-12-14T16:27:37.880Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Game Boy Advance SP Limited Edition The Legend of Zelda",
+          "platform": "Game Boy Advance",
+          "edition": "The Legend of Zelda Edition",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "8015cf4bde7d5888d03c63eb2a13ad3764796a02cf5f9b2aca75f9b352a70e2b": {
       "createdAt": "2026-12-14T15:23:21.625Z",
       "model": "gemini-3.5-flash-lite",
@@ -85732,5 +85795,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-14T15:23:21.625Z"
+  "updatedAt": "2026-12-14T16:28:09.622Z"
 }

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-14T15:23:04.355Z
+Generated: 2026-12-14T16:27:20.566Z
 Detail provider: direct-browser
-New candidates received: 107
+New candidates received: 98
 Carried from previous queue: 299
-Review queue considered: 406
-Uncached candidates before retention: 406
+Review queue considered: 397
+Uncached candidates before retention: 396
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 106 (0 stale + 106 over capacity)
+Evicted by queue retention: 96 (0 stale + 96 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Lot jeux Game Cube Zelda Resident Evil Pokemon | 800.00 EUR | — | GameCube explicit/inferred in search listing | Lot jeux Game Cube Zelda Resident Evil Pokemon - ATTENTION : envoi Vinted Go (motif : montant "indemnisation vendeur" insuffisante avec les autres transporteurs en cas de perte selon les CGV Vinted) … | — | [Open on Vinted](https://www.vinted.pt/items/11111081871-lot-jeux-game-cube-zelda-resident-evil-pokemon) |
+| Zelda GBA SP | Pack Console Game Boy Advance SP Édition Zelda + Jeu The Minish Cap + Chargeur – 100% Officiel | 150.00 EUR | — | GBA SP explicit/inferred in search listing | Pack Console Game Boy Advance SP Édition Zelda + Jeu The Minish Cap + Chargeur – 100% Officiel - Bonjour, Je vends ma Nintendo Game Boy Advance SP édition limitée The Legend of Zelda (coque dorée ave… | — | [Open on Vinted](https://www.vinted.pt/items/10735450225-pack-console-game-boy-advance-sp-edition-zelda-jeu-the-minish-cap-chargeur-100-officiel) |
 
 ## Deferred
 
@@ -41,7 +41,6 @@ Terminal detail failures evicted: 0
 - Console Nintendo Wii complète en boîte + 23 jeux Pokémon, Zelda, Mario Galaxy 1 & 2 Resident Evil — remains in bounded persistent queue; detail budget exhausted for this run
 - Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Wii U pack premium the legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack Console Game Boy Advance SP Édition Zelda + Jeu The Minish Cap + Chargeur – 100% Officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - lot game boy advance coque et vitre neuve jeux Pokémon émeraude, vert feuille et Zelda. — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,8 @@ Terminal detail failures evicted: 0
 - Lot 3 jeux GameCube loose - Smash Bros Melee, Mario Sunshine, Mario Smash Football — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Collector Nintendo GameCube MarioKart Double dash / SuperMario Strikers — remains in bounded persistent queue; detail budget exhausted for this run
 - R4 + 500 juegos | Pokemon, Zelda.. — remains in bounded persistent queue; detail budget exhausted for this run
+- 🇬🇧 Sonic gems collection ps2 — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Soporte para llaves mando NES — Obvious non-game/accessory/packaging listing
