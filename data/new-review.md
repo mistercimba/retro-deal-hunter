@@ -1,32 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T16:22:56.101Z
+Generated: 2026-12-15T17:22:46.769Z
 Detail provider: direct-browser
-New candidates received: 85
+New candidates received: 89
 Carried from previous queue: 299
-Review queue considered: 384
-Uncached candidates before retention: 381
+Review queue considered: 388
+Uncached candidates before retention: 387
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 81 (0 stale + 81 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 87 (0 stale + 87 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 3
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 Nes | 37.00 EUR | — | NES confirmed | Zelda 2 Nes - Jeu Zelda 2 sur Nes avec fourreau nintendo officiel Envoi par mondial relay svp | — | [Open on Vinted](https://www.vinted.pt/items/11218702835-zelda-2-nes) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - The Legend of Zelda: Collector's Edition - Nintendo GameCube (Mario Kart Bundle, PAL) — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack zelda mario kart Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES handleiding — remains in bounded persistent queue; detail budget exhausted for this run
@@ -46,7 +45,6 @@ Terminal detail failures evicted: 0
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -234,8 +232,8 @@ Terminal detail failures evicted: 0
 - Lot de 3 jeux sims gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube Hs — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jaquette et notice game cube et ds — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube FIFA 2005 + Coupe du Monde FIFA 2002 Complets FR — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot GameCube FIFA 06 + FIFA 07 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux gamecube : need for speed underground + ssx on tour — remains in bounded persistent queue; detail budget exhausted for this run
@@ -314,9 +312,9 @@ Terminal detail failures evicted: 0
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux Gamecube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -326,8 +324,10 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda / Game boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Ocarina of Time 3D 3ds - cart only — remains in bounded persistent queue; detail budget exhausted for this run
 
+## Detail errors
+
+- 2 jeux Zelda sur Gameboy advance — Vinted public item returned HTTP 404; removed from persistent queue
+
 ## Skipped before details
 
-- Custodia Cartuccia Nintendo 64 N64 Loose PAL 3D Printed — Obvious non-game/accessory/packaging listing
-- Action Replay GTA PlayStation 2 originale — Obvious non-game/accessory/packaging listing
-- Acessórios PlayStation 2 — Obvious non-game/accessory/packaging listing
+- Lot 2 manettes ps3 — Obvious non-game/accessory/packaging listing
