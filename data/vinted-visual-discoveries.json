@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T14:24:28.861Z",
-    "sourceReviewGeneratedAt": "2026-12-15T14:23:08.689Z",
-    "sourceCandidatesGeneratedAt": "2026-12-15T14:21:38.815Z",
+    "generatedAt": "2026-12-15T15:24:03.063Z",
+    "sourceReviewGeneratedAt": "2026-12-15T15:22:50.549Z",
+    "sourceCandidatesGeneratedAt": "2026-12-15T15:21:31.826Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 72,
-    "visualInputCount": 73,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 74,
+    "visualInputCount": 74,
     "enabled": true,
-    "eligibleCount": 73,
+    "eligibleCount": 74,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 4,
-      "gamecube": 0,
-      "ps1-ps2": 67,
-      "bundle": 1,
+      "zelda-nes": 0,
+      "zelda-other": 3,
+      "gamecube": 4,
+      "ps1-ps2": 64,
+      "bundle": 3,
       "other": 0
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 0,
+      "gamecube": 1,
       "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 3,
-      "gamecube": 0,
-      "ps1-ps2": 64,
-      "bundle": 0,
+      "zelda-other": 2,
+      "gamecube": 3,
+      "ps1-ps2": 61,
+      "bundle": 2,
       "other": 0
     },
-    "completedCount": 3,
+    "completedCount": 2,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 4,
     "notConfiguredCount": 0,
-    "deferredByBudget": 67,
+    "deferredByBudget": 68,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -58,155 +58,103 @@
       "activeModel": "gemini-3.5-flash-lite",
       "primaryApiRequests": 3,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 1,
-      "fallbackTransientRetries": 3,
+      "primaryTransientRetries": 2,
+      "fallbackTransientRetries": 2,
       "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
       "fallbackActive": true,
       "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 2
     },
-    "itemCount": 3,
+    "itemCount": 2,
     "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11216549555",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1 version vintage",
-      "price": "34.99",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11216549555-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "Unofficial bootleg compilation cartridge and custom box",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 1,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ce2d2c4e6c651c3df0a7f185b77bd093cbc2592502904552a3a636a868110ea0"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11225215968",
-      "title": "Lot de 13 boîtiers VIDES multi-consoles",
-      "price": "15.00",
+      "listingId": "11225895375",
+      "title": "Lot jeux en loose",
+      "price": "25.00",
       "currency": "EUR",
       "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11225215968-lot-de-13-boitiers-vides-multi-consoles",
-      "components": [],
-      "risks": [
-        {
-          "type": "packaging-only",
-          "label": "Lot de 13 boîtiers VIDES",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": true
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c42b3ed91a086db57e2d6a529ec57310fdaf8a3f7eb7a9129c8bc58369491983"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11206845567",
-      "title": "Lot 4 jeux PS2 + Caméra EyeToy officielle Sony – SingStar",
-      "price": "15.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11206845567-lot-4-jeux-ps2-camera-eyetoy-officielle-sony-singstar",
+      "url": "https://www.vinted.pt/items/11225895375-lot-jeux-en-loose",
       "components": [
         {
-          "label": "Sony EyeToy Camera",
-          "type": "accessory",
+          "label": "Brink",
+          "type": "game",
+          "platform": "PS3",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 12",
+          "type": "game",
+          "platform": "PS3",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "FIFA 22",
+          "type": "game",
+          "platform": "PS4",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Fight Night Round 4",
+          "type": "game",
+          "platform": "Xbox 360",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Grand Theft Auto: Vice City",
+          "type": "game",
           "platform": "PS2",
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "EyeToy: Play",
+          "label": "Spider-Man",
           "type": "game",
-          "platform": "PS2",
+          "platform": "PS4",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar '80s",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar Deutsch Rock-Pop",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar Party",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -219,90 +167,104 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Sony EyeToy Camera",
-            "platform": "PS2",
+            "title": "Brink",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "EyeToy: Play",
-            "platform": "PS2",
+            "title": "FIFA 12",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "SingStar '80s",
-            "platform": "PS2",
+            "title": "FIFA 22",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "SingStar Deutsch Rock-Pop",
-            "platform": "PS2",
+            "title": "Fight Night Round 4",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "SingStar Party",
+            "title": "Grand Theft Auto: Vice City",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Spider-Man",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 6,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 25,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 6,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3,
+          "bundleUnitPrice": 4.17,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
+          "identifiedValueDensity": 0.24
         },
         "evidence": {
           "positive": {
@@ -311,7 +273,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -319,7 +281,164 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "4308c122d624f2d5e31c30fd981b2d77598033b1f22ada4770c25251f23475d6"
+      "visualInputFingerprint": "1a1d1456e1aa7faa87576c713acb263fd89540ab1374d09ff47224d9042a0380"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11225460954",
+      "title": "Nintendo console Game Cube Violette (DOL-001 EUR)",
+      "price": "80.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11225460954-nintendo-console-game-cube-violette-dol-001-eur",
+      "components": [
+        {
+          "label": "AC Power Adapter",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "AV Cable",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Mad Catz Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.98,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "AC Power Adapter",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "AV Cable",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Mad Catz Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.98",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 80,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 20,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.05
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 80,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "b82caf968858b17bf6fa709af906c4c26d927d78790105223e0736dbabc7c220"
     }
   ]
 }

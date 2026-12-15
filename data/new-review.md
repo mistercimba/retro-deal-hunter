@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T14:23:08.689Z
+Generated: 2026-12-15T15:22:50.549Z
 Detail provider: direct-browser
-New candidates received: 83
+New candidates received: 84
 Carried from previous queue: 299
-Review queue considered: 382
+Review queue considered: 383
 Uncached candidates before retention: 382
 Retained for detail queue: 300/300 max
 Evicted by queue retention: 82 (0 stale + 82 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes réunies dans cette compilation. Une cartouche à l'unité. Cette compilation Zelda est la plus complète jamais sortie sur GBA… | — | [Open on Vinted](https://www.vinted.pt/items/11216549555-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -30,6 +28,7 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack zelda mario kart Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES handleiding — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de console Nintendo gamecube zelda four swords adventures — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
@@ -45,7 +44,6 @@ Terminal detail failures evicted: 0
 - lot game boy advance coque et vitre neuve jeux Pokémon émeraude, vert feuille et Zelda. — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel — remains in bounded persistent queue; detail budget exhausted for this run
@@ -244,13 +242,13 @@ Terminal detail failures evicted: 0
 - Lot Notice Livret sécurité GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jeux Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot notices GameCube – DK Bongos, Need for Speed Most Wanted, Les Sims Permis de sortir — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube micro machines — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot jeux Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,5 +321,13 @@ Terminal detail failures evicted: 0
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo console Game Cube Violette (DOL-001 EUR) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda / Game boy Color — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda minish Cap Nintendo Game Boy advance (cartmod) — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- 2 jeux Zelda sur Gameboy advance — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Lot manettes PS2 — Obvious non-game/accessory/packaging listing
