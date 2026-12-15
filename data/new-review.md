@@ -1,35 +1,37 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T08:22:40.320Z
+Generated: 2026-12-15T09:23:10.728Z
 Detail provider: direct-browser
-New candidates received: 80
+New candidates received: 98
 Carried from previous queue: 299
-Review queue considered: 379
-Uncached candidates before retention: 378
+Review queue considered: 397
+Uncached candidates before retention: 397
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 78 (0 stale + 78 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 97 (0 stale + 97 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBA | 2 jeux Zelda sur Gameboy advance | 195.00 EUR | — | GBA confirmed | 2 jeux Zelda sur Gameboy advance - Le lot comprends 2 jeux ZELDA sortis sur Game boy Advance de Nintendo au Japon : ZELDA FOUR SWORDS + A LINK TO THE PAST ZELDA THE MINISH CAP Langue japonaise mais u… | — | [Open on Vinted](https://www.vinted.pt/items/11186284080-2-jeux-zelda-sur-gameboy-advance) |
 
 ## Deferred
 
+- The Legend of Zelda: Collector's Edition - Nintendo GameCube (Mario Kart Bundle, PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack zelda mario kart Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de console Nintendo gamecube zelda four swords adventures — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,12 +324,4 @@ No queued candidates have item details available yet.
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Console game cube et rogue leader — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Console Nintendo Wii complète en boîte + 23 jeux Pokémon, Zelda, Mario Galaxy 1 & 2 Resident Evil — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Lot 2 Manettes officielles super famicom Nintendo snes très bon etat (35) — Obvious non-game/accessory/packaging listing
+- Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
