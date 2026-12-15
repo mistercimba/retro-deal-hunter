@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T13:23:00.268Z
+Generated: 2026-12-15T14:23:08.689Z
 Detail provider: direct-browser
-New candidates received: 94
+New candidates received: 83
 Carried from previous queue: 299
-Review queue considered: 393
-Uncached candidates before retention: 393
+Review queue considered: 382
+Uncached candidates before retention: 382
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 93 (0 stale + 93 over capacity)
+Evicted by queue retention: 82 (0 stale + 82 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,14 +22,14 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette collection. Une cartouche à elle seule. Cette compilation Zelda rassemble le plus grand nombre de titres jamais publiés … | — | [Open on Vinted](https://www.vinted.pt/items/11216068663-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 version vintage - 7 légendes réunies dans cette compilation. Une cartouche à l'unité. Cette compilation Zelda est la plus complète jamais sortie sur GBA… | — | [Open on Vinted](https://www.vinted.pt/items/11216549555-the-legend-of-zelda-collection-gba-7-jeux-en-1-version-vintage) |
 
 ## Deferred
 
 - The Legend of Zelda: Collector's Edition - Nintendo GameCube (Mario Kart Bundle, PAL) — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack zelda mario kart Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda NES handleiding — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de console Nintendo gamecube zelda four swords adventures — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
