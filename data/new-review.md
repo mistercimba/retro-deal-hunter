@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T20:22:53.409Z
+Generated: 2026-12-15T21:22:29.569Z
 Detail provider: direct-browser
-New candidates received: 99
+New candidates received: 79
 Carried from previous queue: 299
-Review queue considered: 398
-Uncached candidates before retention: 397
+Review queue considered: 378
+Uncached candidates before retention: 378
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 97 (0 stale + 97 over capacity)
+Evicted by queue retention: 78 (0 stale + 78 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,13 +22,14 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Jeux de console Nintendo gamecube zelda four swords adventures | 120.00 EUR | — | GameCube explicit/inferred in search listing | Jeux de console Nintendo gamecube zelda four swords adventures - Rare Jeux de console Nintendo game cube , the legend of zelda four swords adventures , version française, original d'époque, complet a… | — | [Open on Vinted](https://www.vinted.pt/items/11212815651-jeux-de-console-nintendo-gamecube-zelda-four-swords-adventures) |
+| Zelda GameCube | The Legend of Zelda: Collector's Edition - Nintendo GameCube (Mario Kart Bundle, PAL) | 25.00 EUR | — | GameCube explicit/inferred in search listing | The Legend of Zelda: Collector's Edition - Nintendo GameCube (Mario Kart Bundle, PAL) - Nintendo GameCube bonus disc The Legend of Zelda: Collector's Edition with its own manual, complete as supplied… | — | [Open on Vinted](https://www.vinted.pt/items/11193596774-the-legend-of-zelda-collectors-edition-nintendo-gamecube-mario-kart-bundle-pal) |
 
 ## Deferred
 
-- The Legend of Zelda: Collector's Edition - Nintendo GameCube (Mario Kart Bundle, PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Dépliant Nintendo Power nes américain vintage - Zelda et Blaster Master — remains in bounded persistent queue; detail budget exhausted for this run
+- Nintendo Power nes usa - Insert Castlevania 2 Zelda - pmg-qu-usa - Vintage 1989 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES handleiding — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
@@ -197,6 +198,7 @@ Terminal detail failures evicted: 0
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 the adventure of Link nes neuf scellé pal fah — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PC, Nintendo GameCube et PlayStation — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes mémoire gamecube non officielle — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,9 +325,3 @@ Terminal detail failures evicted: 0
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo console Game Cube Violette (DOL-001 EUR) — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot GameCube + Manettes + Câbles + Jeu Resident Evil — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda / Game boy Color — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Jeux pc différents titres (unité ou lot) — Explicit unsupported platform in title

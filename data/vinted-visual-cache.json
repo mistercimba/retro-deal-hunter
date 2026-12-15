@@ -1,6 +1,156 @@
 {
   "version": 1,
   "entries": {
+    "d91e29e8c4736117cbfc8753c6b48c7abd58fd98607af955edd07e0de3c38058": {
+      "createdAt": "2026-12-15T21:23:15.009Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo Power Insert / Promotional Flyer",
+          "platform": "NES",
+          "edition": null,
+          "region": "USA",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "fbc0163bfe45f63bbf49709c1e608f969f5fb37381d65f10c751498c6dd80be1": {
+      "createdAt": "2026-12-15T21:23:07.536Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Ratchet & Clank",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Dragon Ball Z Budokai Tenkaichi 2",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Formula One 2003",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "item-count",
+          "label": "3 games",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": 3,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "ea0c2c24387249d66e21b11ac6c6e9e58d76bcf89d6b78022c9ec31394fc483c": {
+      "createdAt": "2026-12-15T21:22:54.427Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "True Crime: New York City",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "854420aae353aa511739ab3e1d56b0e32e7fa617d3e7f47056ddd7f56c0bb698": {
+      "createdAt": "2026-12-15T21:22:47.702Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Collector's Edition",
+          "platform": "GameCube",
+          "edition": "Collector's Edition",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "2a648094da9e22f2351c75740d170e310918302b3172569722c19656a0510662": {
+      "createdAt": "2026-12-15T21:22:39.292Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Zelda II: The Adventure of Link",
+          "platform": "NES",
+          "edition": null,
+          "region": "FAH",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "49fe93ffdf4c366cf484bd532e4cf2b3bfd175094c72810661359ed7de3f048f": {
       "createdAt": "2026-12-15T20:24:00.813Z",
       "model": "gemini-3.5-flash-lite",
@@ -90973,5 +91123,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-15T20:24:00.813Z"
+  "updatedAt": "2026-12-15T21:23:15.009Z"
 }
