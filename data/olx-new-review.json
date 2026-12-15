@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T11:25:31.503Z",
+    "generatedAt": "2026-12-15T14:26:29.267Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,38 +16,31 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83209,
-      "rotationOffset": 11,
+      "rotationSlot": 83210,
+      "rotationOffset": 30,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 270,
+    "feedbackSuppressedCount": 241,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 167,
-      "terminal-card:per-item-catalogue": 15,
-      "terminal-card:standalone-accessory": 85,
-      "terminal-card:wanted-only": 3
+      "terminal-card:unsupported-platform": 151,
+      "terminal-card:per-item-catalogue": 9,
+      "terminal-card:standalone-accessory": 79,
+      "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1629,
-    "candidates": 2,
-    "eligible": 65,
-    "newCandidates": 2,
+    "directLinksFound": 1520,
+    "candidates": 1,
+    "eligible": 77,
+    "newCandidates": 1,
     "detailAttempts": 90,
-    "detailSuccesses": 89,
-    "detailFailures": 1,
-    "detailDeferred": 19737,
-    "reviewQueueRemaining": 19737,
-    "detailFailureDetails": [
-      {
-        "id": "IDJLbjB",
-        "status": 410,
-        "retryable": false,
-        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-de-2-consolas-nintendo-ds-com-jogos-IDJLbjB.html"
-      }
-    ],
+    "detailSuccesses": 90,
+    "detailFailures": 0,
+    "detailDeferred": 19729,
+    "reviewQueueRemaining": 19729,
+    "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -60,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -92,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 81,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -103,7 +96,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 81,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -147,8 +140,8 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
-          "seenStreak": 0,
+          "uniqueIds": 82,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -214,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -247,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -258,113 +251,14 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo ds consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo 3ds consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "consola sega",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
+          "label": "N64",
+          "query": "jogos nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
@@ -374,19 +268,30 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos master system",
+          "label": "Game Boy",
+          "query": "jogos game boy",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 37,
-          "seenStreak": 0,
+          "uniqueIds": 43,
+          "seenStreak": 2,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos mega cd",
+          "label": "GBC",
+          "query": "jogos game boy color",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -396,8 +301,8 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos sega saturn",
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -407,8 +312,41 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos dreamcast",
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 46,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 44,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii U",
+          "query": "jogos wii u",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -418,41 +356,96 @@
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos ps1",
+          "label": "Switch",
+          "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 50,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos playstation 1",
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 83,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 94,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 41,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Console Lead",
+          "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 42,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "NES",
-          "query": "jogos nes",
+          "label": "Console Lead",
+          "query": "game boy consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -462,11 +455,11 @@
           "truncated": true
         },
         {
-          "label": "SNES",
-          "query": "jogos snes",
+          "label": "Console Lead",
+          "query": "game boy color consola",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -477,47 +470,49 @@
     "visualAnalysis": {
       "enabled": true,
       "queuedForVisual": 93,
-      "attemptedListings": 7,
-      "completedThisRun": 88,
-      "cacheHitsThisRun": 81,
+      "attemptedListings": 1,
+      "completedThisRun": 84,
+      "cacheHitsThisRun": 84,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 0,
-      "deferredThisRun": 5,
-      "noImagesThisRun": 0,
-      "imagesSelected": 33,
+      "failedThisRun": 1,
+      "deferredThisRun": 7,
+      "noImagesThisRun": 1,
+      "imagesSelected": 4,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 44131,
+      "elapsedMs": 18345,
       "provider": {
-        "apiRequests": 8,
+        "apiRequests": 4,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
         "primaryApiRequests": 1,
-        "fallbackApiRequests": 7,
+        "fallbackApiRequests": 3,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 0,
-        "transientRetries": 0,
+        "fallbackTransientRetries": 2,
+        "transientRetries": 2,
         "fallbackActive": true,
         "fallbackActivations": 1,
-        "circuitBreakerOpen": false,
-        "resilienceCircuitBreakerOpen": false
+        "circuitBreakerOpen": true,
+        "resilienceCircuitBreakerOpen": true
       },
       "statusCounts": {
-        "completed": 185,
-        "deferred": 5
+        "completed": 218,
+        "deferred": 7,
+        "failed": 1,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 1,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -526,332 +521,43 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDHSmHR",
-      "url": "https://www.olx.pt/d/anuncio/conjunto-cocoto-magic-circus-nintendo-wii-IDHSmHR.html",
-      "title": "Conjunto Cocoto Magic Circus Nintendo Wii",
-      "description": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável VENDIDO Conjunto Draw, inclui tablet + 4 jogos + caixa original 50€ VENDIDO Temos também alguns comandos Wii Motion Plus Inside de várias cores originais (azul,rosa, vermelho,preto) 25€ cada Capa silicone + fita segurança vermelho, preto ou transparente 5€ cada Nunchuck preto ou branco e azul: 10€ Volantes: 10€ Veja os nossos outros anúncios, temos vários jogos, consolas, acessórios etc... Alguns discos podem ter alguns riscos, mas não interferem a leitura dos mesmos Envio via ctt, em correio normal, registado e á cobrança, acresce o valor dos portes. Correio Normal --> 3,5€ (Até 500g) Correio Registado --> 5,5€ (Até 500g) Correio Cobrança --> 9€ ( de momento Indisponivel, devido a supostos compradores que não levantam as encomendas ) Ambas as duas primeiras modalidades tem de ser pago via transferência bancária ou pagamento mbway, de seguida envia-nos o comprovativo da transferência e os dados, após o pagamento dar entrada na conta enviaremos a encomenda. Na modalidade á cobrança, faz uma transferência bancária ou pagamento mbway do valor dos portes, de seguida envia-nos o comprovativo da transferência e os dados, após o pagamento dar entrada na conta enviaremos o artigo, quando for levantar aos ctt paga unicamente o valor do comando Tanto correio registado como correio á cobrança depois de enviar o artigo, enviaremos uma foto com o número de registo para que possa seguir a encomenda ao pormenor Disponha! !",
-      "price": 20,
+      "id": "IDICXP9",
+      "url": "https://www.olx.pt/d/anuncio/lote-jogos-playstation-ps1-IDICXP9.html",
+      "title": "Lote Jogos PlayStation PS1",
+      "description": "Lote de 4 jogos para PlayStation (PS1) (nota: Jogo 007 já foi vendido)",
+      "price": 40,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vtszybv3sagt3-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vx987g93cmhc1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vtszybv3sagt3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/1h5u72fkcwcj3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xmi50b08z4bt1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/itm2hfo5ed0k3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/oo43ayqify542-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/vtszybv3sagt3-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vx987g93cmhc1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ue0xt16qxst32-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/533bjjnunun3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vx987g93cmhc1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-15T11:32:11.568Z",
+      "fetchedAt": "2026-12-15T14:31:58.893Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Conjunto Cocoto Magic Circus Nintendo Wii",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 20,
+        "advertisedTitle": "Lote Jogos PlayStation PS1",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": 40,
         "currency": "EUR",
-        "description": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável VENDIDO Conjunto Draw, inclui tablet + 4 jogos + caixa original 50€ VENDIDO Temos também alguns comandos Wii Motion Plus Inside de várias cores originais (azul,rosa, vermelho,preto) 25€ cada Capa silicone + fita segurança vermelho, preto ou transparente 5€ cada Nunchuck preto ou branco e azul: 10€ Volantes: 10€ Veja os nossos outros anúncios, temos vários jogos, consolas, acessórios etc... Alguns discos podem ter alguns riscos, mas não interferem a leitura dos mesmos Envio via ctt, em correio normal, registado e á cobrança, acresce o valor dos portes. Correio Normal --> 3,5€ (Até 500g) Correio Registado --> 5,5€ (Até 500g) Correio Cobrança --> 9€ ( de momento Indisponivel, devido a supostos compradores que não levantam as encomendas ) Ambas as duas primeiras modalidades tem de ser pago via transferência bancária ou pagamento mbway, de seguida envia-nos o comprovativo da transferência e os dados, após o pagamento dar entrada na conta enviaremos a encomenda. Na modalidade á cobrança, faz uma transferência bancária ou pagamento mbway do valor dos portes, de seguida envia-nos o comprovativo da transferência e os dados, após o pagamento dar entrada na conta enviaremos o artigo, quando for levantar aos ctt paga unicamente o valor do comando Tanto correio registado como correio á cobrança depois de enviar o artigo, enviaremos uma foto com o número de registo para que possa seguir a encomenda ao pormenor Disponha! !",
+        "description": "Lote de 4 jogos para PlayStation (PS1) (nota: Jogo 007 já foi vendido)",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vtszybv3sagt3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/1h5u72fkcwcj3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xmi50b08z4bt1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/itm2hfo5ed0k3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/oo43ayqify542-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/vtszybv3sagt3-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vx987g93cmhc1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ue0xt16qxst32-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/533bjjnunun3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vx987g93cmhc1-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
-          "perItemPrice": 20,
+          "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": 4,
           "soldSignal": true,
           "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Cocoto Magic Circus",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Wii Gun Accessory",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Map Tracks",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Bigben Interactive Wii Wheel",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Sonic & Sega All-Stars Racing Wii Wheel",
-            "platform": "Wii",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Sonic & Sega All-Stars Racing",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Conjunto Cocoto Magic Circus Nintendo Wii",
-          "advertisedPlatform": "Wii",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "price-per-item",
-            "severity": "high",
-            "message": "Description states 20 EUR per item; advertised price is not a whole-lot price."
-          },
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 100,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
-          "overlapTerms": [
-            "wii"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 70,
-      "effectivePrice": 20,
-      "priceNote": "Descrição indica 20 EUR cada",
-      "priceInterpretation": {
-        "advertisedPrice": 20,
-        "effectivePrice": null,
-        "saleMode": "per-item",
-        "note": "Descrição indica 20 EUR cada"
-      },
-      "skipAutomatedValuation": true,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 20,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 20,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 20,
-            "status": "unknown",
-            "evidence": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável V"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável V"
-          },
-          {
-            "priceEur": 50,
-            "status": "unknown",
-            "evidence": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável V"
-          },
-          {
-            "priceEur": 25,
-            "status": "unknown",
-            "evidence": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável V"
-          },
-          {
-            "priceEur": 5,
-            "status": "unknown",
-            "evidence": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável V"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável V"
-          },
-          {
-            "priceEur": 10,
-            "status": "unknown",
-            "evidence": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável V"
-          },
-          {
-            "priceEur": 3.5,
-            "status": "unknown",
-            "evidence": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável V"
-          },
-          {
-            "priceEur": 5.5,
-            "status": "unknown",
-            "evidence": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável V"
-          },
-          {
-            "priceEur": 9,
-            "status": "unknown",
-            "evidence": "Temos disponível alguns conjuntos novos ainda selados para entrega imediata era 20€ cada, neste momento já só temos 2 disponíveis Conjunto Sonic Sega All-Stars Racing + volante Sonic Sega All-Stars Racing 25€ impecável V"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-11T08:25:25.926Z",
-        "detailSelectedAt": "2026-12-11T08:31:29.270Z",
-        "detailFetchedAt": "2026-12-15T11:32:11.568Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLpqX",
-      "url": "https://www.olx.pt/d/anuncio/legend-of-zelda-ocarina-of-time-IDJLpqX.html",
-      "title": "Legend of Zelda - Ocarina of Time",
-      "description": "Jogo da série The Legend of Zelda para a consola Nintendo Switch 2, comprado novo no primeiro dia e vendo em excelente estado. Vendo em mãos na zona da Figueira da Foz. Não estou interessado em trocas.",
-      "price": 50,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-15T11:33:52.267Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Legend of Zelda - Ocarina of Time",
-        "advertisedPlatform": null,
-        "advertisedPrice": 50,
-        "currency": "EUR",
-        "description": "Jogo da série The Legend of Zelda para a consola Nintendo Switch 2, comprado novo no primeiro dia e vendo em excelente estado. Vendo em mãos na zona da Figueira da Foz. Não estou interessado em trocas.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
@@ -865,8 +571,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Legend of Zelda - Ocarina of Time",
-          "advertisedPlatform": null,
+          "advertisedTitle": "Lote Jogos PlayStation PS1",
+          "advertisedPlatform": "PS1",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -877,33 +583,34 @@
         },
         "conflicts": [],
         "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "visualEvidenceStatus": "failed",
+        "visualEvidenceError": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
       },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 125,
-      "identifiedTargetPriority": 105,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
+          "label": "Bundle",
+          "query": "lote ps1",
           "overlapTerms": [
-            "zelda"
+            "lote",
+            "ps1"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 50,
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 70,
+      "effectivePrice": 40,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 50,
-        "effectivePrice": 50,
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
         "saleMode": "advertised",
         "note": null
       },
@@ -912,11 +619,7 @@
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "consola nintendo jogos"
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
+          "query": "lote ps1"
         }
       ],
       "verdict": "REVIEW",
@@ -929,9 +632,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 50,
+        "headlinePriceEur": 40,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 50,
+        "effectivePriceEur": 40,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -941,17 +644,17 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-15T11:25:31.503Z",
-        "detailSelectedAt": "2026-12-15T11:31:32.461Z",
-        "detailFetchedAt": "2026-12-15T11:33:52.267Z",
+        "firstDirectObservedAt": "2026-12-11T11:25:32.663Z",
+        "detailSelectedAt": "2026-12-11T17:31:09.285Z",
+        "detailFetchedAt": "2026-12-15T14:31:58.893Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 2
       }
     }
   ],
-  "generationId": "b024d0ba-5556-42ed-853f-c3612b61677c"
+  "generationId": "b9c4ec1e-5f92-4d26-927d-41b5825b3fca"
 }
