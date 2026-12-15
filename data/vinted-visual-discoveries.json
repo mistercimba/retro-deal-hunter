@@ -1,29 +1,29 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T10:24:10.666Z",
-    "sourceReviewGeneratedAt": "2026-12-15T10:22:32.031Z",
-    "sourceCandidatesGeneratedAt": "2026-12-15T10:21:19.850Z",
+    "generatedAt": "2026-12-15T11:23:52.868Z",
+    "sourceReviewGeneratedAt": "2026-12-15T11:22:37.253Z",
+    "sourceCandidatesGeneratedAt": "2026-12-15T11:21:28.915Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 48,
-    "visualInputCount": 48,
+    "freshCandidateInputCount": 54,
+    "visualInputCount": 54,
     "enabled": true,
-    "eligibleCount": 48,
+    "eligibleCount": 54,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 10,
-      "ps1-ps2": 33,
-      "bundle": 2,
-      "other": 2
+      "zelda-other": 3,
+      "gamecube": 14,
+      "ps1-ps2": 31,
+      "bundle": 3,
+      "other": 3
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 3,
+      "zelda-other": 3,
+      "gamecube": 1,
       "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
@@ -31,21 +31,21 @@
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 7,
-      "ps1-ps2": 32,
-      "bundle": 1,
-      "other": 2
+      "gamecube": 13,
+      "ps1-ps2": 30,
+      "bundle": 2,
+      "other": 3
     },
-    "completedCount": 3,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 3,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 42,
+    "deferredByBudget": 48,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,18 +55,18 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 5,
-      "fallbackApiRequests": 3,
-      "primaryTransientRetries": 1,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
+      "primaryTransientRetries": 3,
       "fallbackTransientRetries": 0,
-      "transientRetries": 1,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
@@ -75,270 +75,8 @@
       "listingCalls": 6,
       "listingTimeouts": 3
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11201964118",
-      "title": "Console jeu vidéo Wii - Pack complet",
-      "price": "55.00",
-      "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11201964118-console-jeu-video-wii-pack-complet",
-      "components": [
-        {
-          "label": "Nintendo Wii Remote",
-          "type": "accessory",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo Wii Console",
-          "type": "console",
-          "platform": "Wii",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Wii Remote",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo Wii Console",
-            "platform": "Wii",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 2,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 55,
-        "signals": {
-          "totalUnits": 2,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 27.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0364
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 55,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "fa4d06789272b44682db52b24e499dc67b43d72fe31c9609af48c48839ab4c44"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11222657323",
-      "title": "Jeu Gamecube Splinter Cell Double Agent fr",
-      "price": "15.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11222657323-jeu-gamecube-splinter-cell-double-agent-fr",
-      "components": [
-        {
-          "label": "Tom Clancy's Splinter Cell: Double Agent",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Tom Clancy's Splinter Cell: Double Agent",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 15,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 15,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0667
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "62c303f00dc620b9210f4507eecaf69f6636582a8ae8040c758143c19f59f2c4"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11222625526",
-      "title": "Resident Evil 4 GameCube Almost New Game 🔥",
-      "price": "75.50",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11222625526-resident-evil-4-gamecube-almost-new-game",
-      "components": [
-        {
-          "label": "Resident Evil 4",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Resident Evil 4",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 75.5,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 75.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0132
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 75.5,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "ed0760f0dde58ae95eb9117036bd7ded1afe806bca1ba8003ba03619a96215b7"
-    }
-  ]
+  "items": []
 }

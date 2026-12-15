@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T10:22:32.031Z
+Generated: 2026-12-15T11:22:37.253Z
 Detail provider: direct-browser
-New candidates received: 108
+New candidates received: 104
 Carried from previous queue: 299
-Review queue considered: 407
-Uncached candidates before retention: 407
+Review queue considered: 403
+Uncached candidates before retention: 399
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 107 (0 stale + 107 over capacity)
+Evicted by queue retention: 99 (0 stale + 99 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -27,6 +27,7 @@ No queued candidates have item details available yet.
 - The Legend of Zelda: Collector's Edition - Nintendo GameCube (Mario Kart Bundle, PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack zelda mario kart Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de console Nintendo gamecube zelda four swords adventures — remains in bounded persistent queue; detail budget exhausted for this run
@@ -38,7 +39,6 @@ No queued candidates have item details available yet.
 - Lot zelda gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 4 Juegos The Legend of Zelda (Nintendo ds y 3ds) — remains in bounded persistent queue; detail budget exhausted for this run
 - New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Wii U pack premium the legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
@@ -297,6 +297,7 @@ No queued candidates have item details available yet.
 - Lot de 2 jeux Resident Evil / Biohazard – Nintendo GameCube – Versions japonaises 🇯🇵 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version US — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 carte mémoires GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot jaquette et notice Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 jeux Nintendo GameCube (3x Harry Potter + Enter the Matrix) - PAL — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Legend Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,8 +323,14 @@ No queued candidates have item details available yet.
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Sacoche pochette housse transport Switch 2 Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
 - 2 jeux Zelda sur Gameboy advance — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Lote de 3 discos demo PC Format — Explicit unsupported platform in title
+- Soporte oficial Joy-Con Grip para Nintendo Switch — Obvious non-game/accessory/packaging listing
+- Accessoires PlayStation 2 — Obvious non-game/accessory/packaging listing
+- custodia nintendo switch — Obvious non-game/accessory/packaging listing
