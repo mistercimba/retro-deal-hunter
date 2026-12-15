@@ -1,4 +1,5 @@
-// Discord digest: one short message after each successful Vinted, OLX or CeX run.
+// Discord digest: one short message after a Vinted, OLX or CeX run that found something
+// from the Wishlist, followed by the owner or very cheap (#40); silent otherwise.
 // Replaces the owner's external ChatGPT summary task. Deterministic, no AI, no state:
 // every section only uses what that run produced, so nothing is re-posted later.
 import fs from 'node:fs/promises';
@@ -11,7 +12,6 @@ import { reportUrl } from './collection-links.mjs';
 export { reportUrl };
 
 export { isJapanese, isPackagingOnly };
-import { evaluateListing, evaluationLine, VERDICT_HEADINGS } from './listing-evaluation.mjs';
 
 export const DISCORD_LIMIT = 2000;
 
@@ -108,12 +108,96 @@ export async function readFeedbackDecisions({ token, url = 'https://retro-collec
   } catch { return { status: 'unavailable', reason: 'read-failure' }; }
 }
 
-// --- Relevance filter (#26) ---------------------------------------------------------------
-// Only what is worth a look reaches Discord; everything else is counted in one footer line.
-// Japanese releases and packaging-only listings never appear, not even as deals.
+// --- What reaches Discord (#40) -----------------------------------------------------------
+// Owner decision 15/12: no fixed preferences (Zelda, lots, consoles) in Discord any more.
+// A digest only lists, one line per game:
+//   👀 listings the owner marked «Acompanhar» in the Collection's Ofertas page;
+//   🎯 Wishlist games at or below the owner's ceiling (and their price drops);
+//   🔥 CeX catalog alerts with a BUY verdict (very cheap against the reference).
+// Very cheap Vinted/OLX listings (🔥 Strong Deal / GRANDA BLAST) keep arriving as the instant
+// alert (discord-natural-alerts.mjs) and are not repeated here.
+// A run with nothing on that list sends no message at all (QUIET_WHEN_EMPTY).
+export const QUIET_WHEN_EMPTY = true;
+const MAX_WISHLIST = 8;
+const MAX_WATCHED = 5;
+const MAX_CEX_DEALS = 3;
+
+const isCut = (item) => isMagicCards(item) || isJapanese(item?.title ?? item?.boxName) || isPackagingOnly(item?.title ?? item?.boxName);
+const underCeiling = (match, price) => match.ceilingEur == null || (Number.isFinite(Number(price)) && Number(price) <= Number(match.ceilingEur));
+// The title itself is the link (masked link, preview suppressed): no long URL on screen.
+const titleLink = (title, url, max = 60) => {
+  const text = clip(title, max).replace(/[[\]()<>*_`~|]/g, ' ').replace(/\s+/g, ' ').trim() || 'anúncio';
+  const href = link(url).slice(1, -1);
+  return /^https:\/\//.test(href) ? `[${text}](<${href}>)` : text;
+};
+// Only a real platform is shown (OLX can carry a target name such as «Zelda» there).
+const platformTag = (platform) => (platformKey(platform) ? ` [${platform}]` : '');
+const ceilingNote = (match) => (match?.ceilingEur != null ? ` (teto ${euro(match.ceilingEur)})` : '');
+
+function header(label, at, counts) {
+  const parts = [
+    counts.wishlist ? `${counts.wishlist} da wishlist` : null,
+    counts.watched ? `${counts.watched} a acompanhar` : null,
+    counts.deals ? `${counts.deals} muito ${counts.deals === 1 ? 'barato' : 'baratos'}` : null,
+  ].filter(Boolean);
+  return `${label} · ${at} — ${parts.length ? parts.join(' · ') : 'nada da wishlist ✅'}`;
+}
+
+const finish = (label, at, counts, lines) => {
+  if (!lines.length) return QUIET_WHEN_EMPTY ? '' : header(label, at, counts);
+  return [header(label, at, counts), ...lines].join('\n');
+};
+
+/** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
+function listingDigest({ label, at, items, priceDrops, source, runStartedAt, wishlist, feedback }) {
+  const shown = new Set();
+  const lines = [];
+  const counts = { wishlist: 0, watched: 0, deals: 0 };
+
+  const open = items.filter((item) => !isCut(item));
+  const watched = open.filter((item) => isWatched(feedback, keyOf(source, item.id))).slice(0, MAX_WATCHED);
+  for (const item of watched) {
+    shown.add(String(item.id));
+    lines.push(`👀 ${titleLink(item.title, item.url)}${platformTag(item.platform)} — **${euro(item.price)}**${report(source, item.id)}`);
+  }
+  counts.watched = watched.length;
+
+  // Above the owner's ceiling the listing is not wanted at that price, so it is not shown.
+  const wished = open.filter((item) => !shown.has(String(item.id)))
+    .map((item) => ({ item, match: wishlistMatch(wishlist, item.title, item.platform) }))
+    .filter((w) => w.match && underCeiling(w.match, w.item.price))
+    .sort((a, b) => Number(a.item.price) - Number(b.item.price))
+    .slice(0, MAX_WISHLIST);
+  for (const { item, match } of wished) {
+    shown.add(String(item.id));
+    lines.push(`🎯 ${titleLink(item.title, item.url)}${platformTag(item.platform)} — **${euro(item.price)}**${ceilingNote(match)}${report(source, item.id)}`);
+  }
+  counts.wishlist = wished.length;
+
+  // Price drops only for a Wishlist game under the ceiling or a listing the owner follows.
+  if (isFresh(priceDrops?.meta?.generatedAt, runStartedAt)) {
+    for (const d of priceDrops.items ?? []) {
+      const id = String(d.id ?? d.listingId ?? '');
+      const key = keyOf(source, id);
+      if (!id || shown.has(id) || isHidden(feedback, key) || isCut(d)) continue;
+      const price = d.price ?? d.currentPrice;
+      const match = wishlistMatch(wishlist, d.title, d.platform);
+      const follow = isWatched(feedback, key);
+      if (!follow && !(match && underCeiling(match, price))) continue;
+      if (counts.wishlist + counts.watched >= MAX_WISHLIST + MAX_WATCHED) break;
+      shown.add(id);
+      lines.push(`${follow ? '👀' : '🎯'} 📉 ${titleLink(d.title, d.url)}${platformTag(d.platform)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(price)}**${follow ? '' : ceilingNote(match)}${report(source, id)}`);
+      if (follow) counts.watched += 1; else counts.wishlist += 1;
+    }
+  }
+  return finish(label, at, counts, lines);
+}
+
+// --- Valuation hand-off (#30) ---------------------------------------------------------------
+// enrich-cex still values these Vinted listings before the digest runs. They no longer reach
+// Discord (#40); retiring the Zelda/lot/console search targets themselves is a separate step.
 const MAX_PRIORITY_LOTS = 4;
 const MAX_CONSOLES = 3;
-const MAX_WISHLIST = 8;
 const ZELDA_MAX_EUR = 150;
 const LOT_MAX_EUR = 200;
 const ACCESSORY = /\b(?:remote|wiimote|nunchuk|nunchuck|manettes?|controllers?|comandos?|mandos?|joy\s?cons?|volantes?|volants?|memory|memoire|memoria|cables?|cabos?|chargeurs?|chargers?|carregador|custodia|cover|capa|housse|etuis?|cases?|boitiers?|estojo|bolsa|sacoche|amiibo|figuras?|figurines?|posters?|stand|suportes?|supports?|skins?|stickers?|eyetoy|camera|camara|guitarra|guitar|microphones?|microfones?|tapete|balance board|sensor|adaptateur|adapter|alimentation)\b/;
@@ -129,9 +213,7 @@ const BARE_CONSOLE_WORDS = new Set(('nintendo sony sega playstation ps ps1 ps2 p
   + 'en em in the a o boite box caixa caja scatola cables cabos chargeur manette manettes comando comandos mando controller alimentation fonte edition limited '
   + 'modele model version versao vintage rare raro rara top scph dol rvl ntr usg twl ctr agb cgb dmg nus hvc snsp').split(' '));
 const LOT_PLATFORM_ORDER = ['GameCube', 'PS1', 'PS2'];
-
 const plain = (text) => normalize(text);
-const isCut = (item) => isMagicCards(item) || isJapanese(item?.title ?? item?.boxName) || isPackagingOnly(item?.title ?? item?.boxName);
 
 /** A "cheap console lead" only counts when the title really names hardware, not a game or an accessory. */
 export function looksLikeConsole(title) {
@@ -146,41 +228,8 @@ const isZelda = (item) => /\bzelda\b/.test(plain(item.title)) && !ACCESSORY.test
 const LOT_WORD = /\b(?:lot|lote|lotes|lotto|pack|bundle|conjunto|set|colecao|collection|jogos|jeux|games|giochi|juegos|spellen|spiele)\b|\+\s*\d/;
 const isPriorityLot = (item) => item.isBundle && item.platform && Number(item.price) <= LOT_MAX_EUR && LOT_WORD.test(plain(item.title)) && !ACCESSORY.test(plain(item.title)) && !/\b2\s+(?:jogos|jeux|games|giochi|juegos|spellen|spiele)\b/.test(plain(item.title));
 const lotRank = (item) => { const i = LOT_PLATFORM_ORDER.indexOf(item.platform); return i < 0 ? LOT_PLATFORM_ORDER.length : i; };
-const underCeiling = (match, price) => match.ceilingEur == null || (Number.isFinite(Number(price)) && Number(price) <= Number(match.ceilingEur));
-const listingLine = (mark, item, extra = '') => `${mark} [${item.platform ?? '?'}] ${clip(item.title, 60)} — **${euro(item.price)}**${extra} ${link(item.url)}${report(item.source, item.id)}`;
 
-function dealLines(shortlist, source, wishlist, feedback) {
-  return (shortlist?.items ?? [])
-    .filter((item) => item?.source === source && Array.isArray(item?.notification?.deltas) && item.notification.deltas.length > 0 && !isHidden(feedback, keyOf(source, item.id)) && !isCut(item))
-    .map((item) => ({ id: String(item.id ?? ''), deal: item, line: `${isWatched(feedback, keyOf(source, item.id)) ? '👀 ' : ''}${star(wishlist, item.title, item.platform)}${item.class} — ${clip(item.title, 70)} — **${euro(item.askPrice)}** (ref. ${euro(item.conservativeReferenceEur)}) ${link(item.url)}${report(source, item.id)}` }));
-}
-
-// --- Evaluation of each highlighted listing (#30) ------------------------------------------
-// The stored valuation (data/cex-review.json) when there is one; for a shortlist deal without
-// it, the deal's own CeX/PriceCharting references. Never a guessed verdict.
-const VERDICT_ORDER = ['good', 'fair', 'expensive', 'check', 'unrated'];
-function reviewFromDeal(deal) {
-  if (!deal) return null;
-  return { valuation: {
-    pricecharting: { selectedReferenceEur: deal.pricecharting?.selectedReferenceEur ?? null },
-    cex: { identitySellTotal: deal.cex?.sellEur ?? null, identityCashTotal: deal.cex?.cashEur ?? null },
-  } };
-}
-function evaluated(entry, source, reviews) {
-  const review = reviews?.get(keyOf(source, entry.id)) ?? reviewFromDeal(entry.deal);
-  const evaluation = evaluateListing(entry.listing, review);
-  return { ...entry, verdict: evaluation.verdict, lines: [entry.line, `   ↳ ${evaluationLine(evaluation)}`] };
-}
-
-function dropLines(priceDrops, source, runStartedAt, feedback) {
-  if (!isFresh(priceDrops?.meta?.generatedAt, runStartedAt)) return [];
-  return (priceDrops.items ?? []).filter((d) => !isHidden(feedback, keyOf(source, d.id ?? d.listingId)) && !isCut(d)).slice(0, 5)
-    .map((d) => `${isWatched(feedback, keyOf(source, d.id ?? d.listingId)) ? '👀 ' : ''}📉 ${clip(d.title, 60)} — ${euro(d.previousPrice ?? d.oldPrice)} → **${euro(d.price ?? d.currentPrice)}** ${link(d.url)}${report(source, d.id ?? d.listingId)}`);
-}
-
-/** Shared Vinted/OLX layout. `items` are this run's new listings, already normalised. */
-/** Priority targets the digest highlights (Zelda, priority lots, cheap consoles). Also used by the
- *  valuation step so highlighted listings get a stored valuation before the digest is sent (#30). */
+/** Priority targets the valuation step values (Zelda, priority lots, cheap consoles). Not sent to Discord (#40). */
 export function priorityHighlights(items) {
   const zelda = items.filter(isZelda);
   const lots = items.filter((item) => !zelda.includes(item) && isPriorityLot(item))
@@ -204,75 +253,27 @@ export function vintedHighlightsToValue(delta) {
   return [...zelda, ...lots, ...consoles];
 }
 
-function listingDigest({ label, at, items, shortlist, priceDrops, source, runStartedAt, wishlist, feedback, reviews = new Map() }) {
-  const shown = new Set();
-  const sections = [];
-  const add = (title, lines) => { if (lines.length) sections.push('', title, ...lines); return lines.length; };
-  let highlights = 0;
-
-  const watched = items.filter((item) => isWatched(feedback, keyOf(source, item.id)));
-  watched.forEach((item) => shown.add(item));
-  highlights += add('**👀 A acompanhar**', watched.map((item) => listingLine('👀', item)));
-
-  const deals = isFresh(shortlist?.meta?.generatedAt, runStartedAt) ? dealLines(shortlist, source, wishlist, feedback) : [];
-  const dealIds = new Set(deals.map((d) => d.id));
-  items.forEach((item) => { if (dealIds.has(String(item.id))) shown.add(item); });
-  highlights += add('**📉 Descidas de preço**', dropLines(priceDrops, source, runStartedAt, feedback));
-
-  const open = items.filter((item) => !shown.has(item) && !isCut(item));
-  const wished = open.map((item) => ({ item, match: wishlistMatch(wishlist, item.title, item.platform) })).filter((w) => w.match);
-  // Above the owner's ceiling the listing is not wanted at that price: it is only counted.
-  wished.forEach((w) => shown.add(w.item));
-  const wishedUnder = wished.filter((w) => underCeiling(w.match, w.item.price)).slice(0, MAX_WISHLIST);
-
-  const rest = open.filter((item) => !shown.has(item));
-  const { zelda, lots, consoles } = priorityHighlights(rest);
-  [...zelda, ...lots, ...consoles].forEach((item) => shown.add(item));
-
-  // Deals, Wishlist hits and priority targets are grouped by verdict, each with one explanation line (#30).
-  const listingOf = (item) => ({ title: item.title, price: item.price, isBundle: item.isBundle });
-  const entries = [
-    ...deals.map((d) => ({ id: d.id, deal: d.deal, listing: { title: d.deal.title, price: d.deal.askPrice, isBundle: d.deal.isBundle }, line: d.line })),
-    ...wishedUnder.map(({ item, match }) => ({ id: String(item.id), listing: listingOf(item), line: listingLine('🎯', item, match.ceilingEur != null ? ` · teu teto ${euro(match.ceilingEur)}` : '') })),
-    ...zelda.map((item) => ({ id: String(item.id), listing: listingOf(item), line: listingLine('⭐ Zelda', item) })),
-    ...lots.map((item) => ({ id: String(item.id), listing: listingOf(item), line: listingLine('⭐ Lote', item) })),
-    ...consoles.map((item) => ({ id: String(item.id), listing: listingOf(item), line: listingLine('🕹️ Consola', item) })),
-  ].map((entry) => evaluated(entry, source, reviews));
-  for (const verdict of VERDICT_ORDER) {
-    const group = entries.filter((entry) => entry.verdict === verdict);
-    if (group.length) { sections.push('', `**${VERDICT_HEADINGS[verdict]}**`, ...group.flatMap((entry) => entry.lines)); highlights += group.length; }
-  }
-
-  const header = `${label} · ${at} — ${items.length} novos`;
-  if (!highlights) return `${header}, nada em destaque ✅`;
-  const unshown = items.filter((item) => !shown.has(item)).length;
-  const lines = [`${header} · ${highlights} em destaque`, ...sections];
-  if (unshown) lines.push('', `+${unshown} sem destaque (jogos soltos comuns) · ver tudo em Ofertas`);
-  return lines.join('\n');
-}
-
-export function buildVintedDigest({ delta, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reviews = new Map() }) {
+// --- Digests per source ------------------------------------------------------------------------
+export function buildVintedDigest({ delta, priceDrops, runStartedAt, wishlist = [], feedback = new Map() }) {
   if (!isFresh(delta?.meta?.generatedAt, runStartedAt)) return null;
   const items = vintedDeltaItems(delta).filter((item) => !isHidden(feedback, keyOf('vinted', item.id)));
-  return listingDigest({ label: SOURCES.vinted.label, at: time(delta.meta.generatedAt), items, shortlist, priceDrops, source: 'vinted', runStartedAt, wishlist, feedback, reviews });
+  return listingDigest({ label: SOURCES.vinted.label, at: time(delta.meta.generatedAt), items, priceDrops, source: 'vinted', runStartedAt, wishlist, feedback });
 }
 
-export function buildOlxDigest({ candidates, shortlist, priceDrops, runStartedAt, wishlist = [], feedback = new Map(), reviews = new Map() }) {
+export function buildOlxDigest({ candidates, priceDrops, runStartedAt, wishlist = [], feedback = new Map() }) {
   if (!isFresh(candidates?.meta?.generatedAt, runStartedAt)) return null;
   // OLX has no reliable publication date; a listing detailed during this run and not rejected is "new here".
   const started = Date.parse(runStartedAt);
   const items = (candidates.items ?? []).filter((item) => Date.parse(item?.fetchedAt ?? '') >= started
-    && !String(item?.verdict ?? '').startsWith('REJECT') && (item.priority ?? 0) > 0 && !isHidden(feedback, keyOf('olx', item.id)) && !isMagicCards(item))
-    .map((item) => ({ source: 'olx', id: item.id, title: item.title, platform: item.platform ?? null, price: item.effectivePrice ?? item.price, url: item.url,
-      isBundle: item.dealType === 'Bundle', cheapConsole: item.dealType === 'Console lead' }));
-  return listingDigest({ label: SOURCES.olx.label, at: time(candidates.meta.generatedAt), items, shortlist, priceDrops, source: 'olx', runStartedAt, wishlist, feedback, reviews });
+    && !String(item?.verdict ?? '').startsWith('REJECT') && !isHidden(feedback, keyOf('olx', item.id)) && !isMagicCards(item))
+    .map((item) => ({ source: 'olx', id: item.id, title: item.title, platform: item.platform ?? null, price: item.effectivePrice ?? item.price, url: item.url }));
+  return listingDigest({ label: SOURCES.olx.label, at: time(candidates.meta.generatedAt), items, priceDrops, source: 'olx', runStartedAt, wishlist, feedback });
 }
 
 const CEX_LABELS = Object.freeze({
-  NEW_ONLINE: '🆕 Entrou', RESTOCK: '🔁 Voltou ao stock', OUT_OF_STOCK: '💨 Esgotou',
-  SELL_PRICE_DROP: '📉 Desceu', CASH_PRICE_INCREASE: '💶 Paga mais em dinheiro', VOUCHER_PRICE_INCREASE: '🎟️ Paga mais em vale',
+  NEW_ONLINE: 'Entrou', RESTOCK: 'Voltou ao stock', OUT_OF_STOCK: 'Esgotou', SELL_PRICE_DROP: 'Desceu',
 });
-const CEX_ORDER = ['NEW_ONLINE', 'RESTOCK', 'SELL_PRICE_DROP', 'OUT_OF_STOCK', 'CASH_PRICE_INCREASE', 'VOUCHER_PRICE_INCREASE'];
+const CEX_ORDER = ['NEW_ONLINE', 'RESTOCK', 'SELL_PRICE_DROP', 'OUT_OF_STOCK'];
 
 /** boxId → {sell, cash, voucher, stores} from the CeX PT catalog the same run wrote. */
 export function cexPriceIndex(catalog) {
@@ -283,47 +284,44 @@ export function cexPriceIndex(catalog) {
   return index;
 }
 
-function cexLine(mark, e, info) {
+function cexLine(mark, e, info, suffix = '') {
   const sell = e.currentPrice ?? info?.sell;
-  if (e.type === 'OUT_OF_STOCK') return `${mark}${CEX_LABELS.OUT_OF_STOCK}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}]${sell != null ? ` — último preço ${euro(sell)}` : ''} ${link(e.cexUrl)}`;
-  const price = e.type === 'SELL_PRICE_DROP' && e.previousPrice != null ? ` ${euro(e.previousPrice)} → **${euro(sell)}**` : sell != null ? ` **${euro(sell)}**` : '';
-  const trade = info && (info.cash != null || info.voucher != null) ? ` · dinheiro ${euro(info.cash)} · vale ${euro(info.voucher)}` : '';
-  const where = info?.stores?.length ? ` · ${clip(info.stores.slice(0, 2).join(', '), 40)}` : info?.online ? ' · online' : '';
-  return `${mark}${CEX_LABELS[e.type] ?? e.type}: ${clip(e.boxName, 55)} [${e.platform ?? '?'}]${price}${trade}${where} ${link(e.cexUrl)}${report('cex', e.boxId)}`;
+  const name = `${titleLink(e.boxName, e.cexUrl, 55)}${platformTag(e.platform)}`;
+  if (e.type === 'OUT_OF_STOCK') return `${mark} 💨 Esgotou: ${name}${sell != null ? ` — era ${euro(sell)}` : ''}`;
+  const price = e.type === 'SELL_PRICE_DROP' && e.previousPrice != null ? ` — ${euro(e.previousPrice)} → **${euro(sell)}**` : sell != null ? ` — **${euro(sell)}**` : '';
+  const where = info?.stores?.length ? ` · ${clip(info.stores[0], 30)}` : info?.online ? ' · online' : '';
+  return `${mark} ${CEX_LABELS[e.type] ?? e.type}: ${name}${price}${suffix}${where}${report('cex', e.boxId)}`;
 }
 
 export function buildCexDigest({ events, catalog = null, runStartedAt, wishlist = [], feedback = new Map() }) {
   if (!isFresh(events?.meta?.generatedAt, runStartedAt) || events.meta.status !== 'ok' || events.meta.bootstrap) return null;
   const prices = cexPriceIndex(catalog);
-  const all = (events.events ?? []).filter((e) => !isHidden(feedback, keyOf('cex', e.boxId)) && !isMagicCards(e));
+  const all = (events.events ?? []).filter((e) => CEX_ORDER.includes(e.type) && !isHidden(feedback, keyOf('cex', e.boxId)) && !isCut(e));
   const shown = new Set();
-  const sections = [];
-  const add = (title, lines) => { if (lines.length) sections.push('', title, ...lines); return lines.length; };
-  let highlights = 0;
+  const lines = [];
+  const counts = { wishlist: 0, watched: 0, deals: 0 };
 
-  const watched = all.filter((e) => isWatched(feedback, keyOf('cex', e.boxId)));
-  watched.forEach((e) => shown.add(e));
-  highlights += add('**👀 A acompanhar**', watched.map((e) => cexLine('👀 ', e, prices.get(String(e.boxId)))));
-  highlights += add('**🔥 Alertas de preço**', (events.dealAlerts ?? []).filter((a) => !isCut(a)).slice(0, 5)
-    .map((a) => `🔥 ${clip(a.boxName ?? a.title, 60)} [${a.platform ?? '?'}] — **${euro(a.currentPrice ?? a.sellPrice)}** ${link(a.cexUrl ?? a.url)}${report('cex', a.boxId)}`));
+  const watched = all.filter((e) => isWatched(feedback, keyOf('cex', e.boxId))).slice(0, MAX_WATCHED);
+  watched.forEach((e) => { shown.add(e); lines.push(cexLine('👀', e, prices.get(String(e.boxId)))); });
+  counts.watched = watched.length;
 
-  const open = all.filter((e) => !shown.has(e) && !isJapanese(e.boxName));
   const arriving = (e) => ['NEW_ONLINE', 'RESTOCK', 'SELL_PRICE_DROP'].includes(e.type);
-  const wished = open.filter((e) => (arriving(e) || e.type === 'OUT_OF_STOCK') && wishlistMatch(wishlist, e.boxName, e.platform))
-    .filter((e) => e.type === 'OUT_OF_STOCK' || underCeiling(wishlistMatch(wishlist, e.boxName, e.platform), e.currentPrice ?? prices.get(String(e.boxId))?.sell))
-    .sort((a, b) => CEX_ORDER.indexOf(a.type) - CEX_ORDER.indexOf(b.type)).slice(0, MAX_WISHLIST);
-  wished.forEach((e) => shown.add(e));
-  highlights += add('**🎯 Da tua Wishlist**', wished.map((e) => cexLine('🎯 ', e, prices.get(String(e.boxId)))));
-  const zelda = open.filter((e) => !shown.has(e) && arriving(e) && /\bzelda\b/.test(plain(e.boxName))).slice(0, MAX_PRIORITY_LOTS);
-  zelda.forEach((e) => shown.add(e));
-  highlights += add('**⭐ Alvos prioritários**', zelda.map((e) => cexLine('⭐ ', e, prices.get(String(e.boxId)))));
+  const wished = all.filter((e) => !shown.has(e))
+    .map((e) => ({ e, match: wishlistMatch(wishlist, e.boxName, e.platform) }))
+    .filter(({ e, match }) => match && (e.type === 'OUT_OF_STOCK' || (arriving(e) && underCeiling(match, e.currentPrice ?? prices.get(String(e.boxId))?.sell))))
+    .sort((a, b) => CEX_ORDER.indexOf(a.e.type) - CEX_ORDER.indexOf(b.e.type)).slice(0, MAX_WISHLIST);
+  wished.forEach(({ e, match }) => { shown.add(e); lines.push(cexLine('🎯', e, prices.get(String(e.boxId)), e.type === 'OUT_OF_STOCK' ? '' : ceilingNote(match))); });
+  counts.wishlist = wished.length;
 
-  const header = `${SOURCES.cex.label} · ${time(events.meta.generatedAt)} — ${all.length} mudanças no catálogo`;
-  const rest = all.filter((e) => !shown.has(e));
-  const counts = CEX_ORDER.map((type) => [type, rest.filter((e) => e.type === type).length]).filter(([, n]) => n > 0);
-  const totals = counts.length ? `${highlights ? 'Resto' : 'Sem destaque'}: ${counts.map(([type, n]) => `${CEX_LABELS[type]} ${n}`).join(' · ')}` : null;
-  if (!highlights) return [`${header}, nada em destaque ✅`, ...(totals ? [totals] : [])].join('\n');
-  return [`${header} · ${highlights} em destaque`, ...sections, ...(totals ? ['', totals] : [])].join('\n');
+  // Very cheap: only the catalog's own BUY verdict, never WATCH.
+  const deals = (events.dealAlerts ?? []).filter((a) => String(a.verdict ?? '').toUpperCase() === 'BUY' && !isCut(a)
+    && !isHidden(feedback, keyOf('cex', a.boxId)) && ![...shown].some((e) => String(e.boxId) === String(a.boxId))).slice(0, MAX_CEX_DEALS);
+  for (const a of deals) {
+    const pct = Number.isFinite(Number(a.discountPct)) ? ` (−${Math.round(Math.abs(Number(a.discountPct)))}%)` : '';
+    lines.push(`🔥 ${titleLink(a.boxName ?? a.title, a.cexUrl ?? a.url, 55)}${platformTag(a.platform)} — **${euro(a.currentPrice ?? a.sellPrice)}**${pct}${report('cex', a.boxId)}`);
+  }
+  counts.deals = deals.length;
+  return finish(SOURCES.cex.label, time(events.meta.generatedAt), counts, lines);
 }
 
 export function fitDiscord(text) {
@@ -337,20 +335,14 @@ async function readJson(root, file) {
   try { return JSON.parse(await fs.readFile(path.join(root, file), 'utf8')); } catch { return null; }
 }
 
-/** Stored valuations by listing key (data/cex-review.json); read-only, public listing data. */
-export function reviewIndex(review) {
-  return new Map((review?.items ?? []).filter((item) => item?.source && item?.id != null).map((item) => [keyOf(item.source, item.id), item]));
-}
-
 export async function buildDigest({ source, root, runStartedAt, wishlist = [], feedback = new Map() }) {
-  const reviews = source === 'cex' ? new Map() : reviewIndex(await readJson(root, 'data/cex-review.json'));
   if (source === 'vinted') {
-    return buildVintedDigest({ delta: await readJson(root, 'data/fresh-delta-vinted.json'), shortlist: await readJson(root, 'data/deal-shortlist.json'),
-      priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt, wishlist, feedback, reviews });
+    return buildVintedDigest({ delta: await readJson(root, 'data/fresh-delta-vinted.json'),
+      priceDrops: await readJson(root, 'data/vinted-price-drops.json'), runStartedAt, wishlist, feedback });
   }
   if (source === 'olx') {
-    return buildOlxDigest({ candidates: await readJson(root, 'data/olx-candidates.json'), shortlist: await readJson(root, 'data/deal-shortlist.json'),
-      priceDrops: await readJson(root, 'data/olx-price-drops.json'), runStartedAt, wishlist, feedback, reviews });
+    return buildOlxDigest({ candidates: await readJson(root, 'data/olx-candidates.json'),
+      priceDrops: await readJson(root, 'data/olx-price-drops.json'), runStartedAt, wishlist, feedback });
   }
   if (source === 'cex') {
     return buildCexDigest({ events: await readJson(root, 'data/cex-catalog-events.json'), catalog: await readJson(root, 'data/reference/cex-pt-catalog.json'),
@@ -359,8 +351,7 @@ export async function buildDigest({ source, root, runStartedAt, wishlist = [], f
   return null;
 }
 
-// With one explanation line per listing (#30) a digest can pass Discord's 2 000 characters:
-// it is split at section boundaries into at most MAX_MESSAGES messages; the last is trimmed.
+// One line per game keeps a digest short; if one still passes Discord's 2 000 characters it is split at section boundaries into at most MAX_MESSAGES messages; the last is trimmed.
 export const MAX_MESSAGES = 3;
 export function splitDiscord(text) {
   if (text.length <= DISCORD_LIMIT) return [text];
@@ -426,7 +417,8 @@ async function main([command, ...args]) {
     console.log(`Owner decisions read: ${decisions.status}${decisions.reason ? ` (${decisions.reason})` : ''}, ${feedback.size} decisions.`); // counts only
   }
   const content = await buildDigest({ source, root: process.cwd(), runStartedAt, wishlist, feedback });
-  if (!content) { console.log(`No fresh ${source} output for the run started at ${runStartedAt}; nothing sent.`); return; }
+  if (content === null) { console.log(`No fresh ${source} output for the run started at ${runStartedAt}; nothing sent.`); return; }
+  if (!content) { console.log(`Nothing from the Wishlist, followed or very cheap in this ${source} run; nothing sent.`); return; }
   if (process.env.DIGEST_DRY_RUN === 'true') { console.log(splitDiscord(content).join('\n───\n')); return; }
   const status = await sendDigest({ webhookUrl: process.env.DISCORD_SHADOW_WEBHOOK_URL, content });
   console.log(`Discord digest for ${source}: HTTP ${status}, ${splitDiscord(content).length} message(s), ${content.length} characters.`);
