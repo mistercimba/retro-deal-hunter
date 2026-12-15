@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-15T09:49:03.025Z",
-    "catalogGeneratedAt": "2026-12-15T09:49:01.214Z",
+    "generatedAt": "2026-12-15T13:36:10.326Z",
+    "catalogGeneratedAt": "2026-12-15T13:35:17.434Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5231,
-    "trackedProductCount": 16539,
-    "eventCount": 1,
+    "currentOnlineCount": 5227,
+    "trackedProductCount": 16540,
+    "eventCount": 10,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 1,
-      "OUT_OF_STOCK": 0,
+      "RESTOCK": 3,
+      "OUT_OF_STOCK": 7,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,13 +24,103 @@
   "events": [
     {
       "type": "RESTOCK",
-      "key": "DS|5030917096648",
-      "at": "2026-12-15T09:49:03.025Z",
+      "key": "DS|4005209149877",
+      "at": "2026-12-15T13:36:10.326Z",
       "freshnessState": "live-confirmed",
       "platform": "DS",
-      "boxId": "5030917096648",
-      "boxName": "Call Of Duty Modern Warfare 3",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917096648"
+      "boxId": "4005209149877",
+      "boxName": "Monster High - Ghoul Spirit",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=4005209149877"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G1304B",
+      "at": "2026-12-15T13:36:10.326Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1304B",
+      "boxName": "Driver 2: Back on the Streets (2 Discos), Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1304B"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G1440B",
+      "at": "2026-12-15T13:36:10.326Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1440B",
+      "boxName": "Gran Turismo 2: The Real Driving Simulator (2 Discos), Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1440B"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS1|SPS1G1441B",
+      "at": "2026-12-15T13:36:10.326Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS1",
+      "boxId": "SPS1G1441B",
+      "boxName": "Gran Turismo: The Real Driving Simulator, Platinum Ed., Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1441B"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "PS2|5030942049190",
+      "at": "2026-12-15T13:36:10.326Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5030942049190",
+      "boxName": "Need For Speed Most Wanted Black Edition",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030942049190"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|5060015533561",
+      "at": "2026-12-15T13:36:10.326Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "5060015533561",
+      "boxName": "Ultimate Sports Quiz",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060015533561"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "PS2|SLEGPS2S1669C",
+      "at": "2026-12-15T13:36:10.326Z",
+      "freshnessState": "live-confirmed",
+      "platform": "PS2",
+      "boxId": "SLEGPS2S1669C",
+      "boxName": "Silent Hill 2 Directors Cut Platinum Edition (Sem DLC), Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1669C"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|5026555044363",
+      "at": "2026-12-15T13:36:10.326Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5026555044363",
+      "boxName": "Dora Saves The Crystal Kingdom",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5026555044363"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|5603625289963",
+      "at": "2026-12-15T13:36:10.326Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5603625289963",
+      "boxName": "Sing 4 (Sem Microfones)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625289963"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Wii|SWIISPOE003",
+      "at": "2026-12-15T13:36:10.326Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "SWIISPOE003",
+      "boxName": "Wii Sports + Sports Resort (Normal DVD Case)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SWIISPOE003"
     }
   ]
 }

@@ -1,35 +1,35 @@
 # Local market catalog health
 
-Generated: 2026-12-15T09:49:03.620Z
+Generated: 2026-12-15T13:36:10.807Z
 
 ## Catalogs
 
 | Catalog | Products | Age | Freshness | Latest changes |
 |---|---:|---:|---|---|
-| CeX Portugal | 16534 | 0.00 h | fresh | 1 products |
-| PriceCharting PAL | 17034 | 300.48 h | age-observed-no-expiry-policy | supplement 0 |
+| CeX Portugal | 16535 | 0.01 h | fresh | 95 products |
+| PriceCharting PAL | 17034 | 304.27 h | age-observed-no-expiry-policy | supplement 0 |
 
 ### CeX local-first
 
-- Latest marketplace queries: 19
-- Live CeX API request rate: 89.5%
-- Cache hit rate: 10.5%
-- Current-catalog replay local hit rate: 76.5% (176/230)
+- Latest marketplace queries: 33
+- Live CeX API request rate: 21.2%
+- Cache hit rate: 78.8%
+- Current-catalog replay local hit rate: 77.3% (191/247)
 
 ### PriceCharting local coverage
 
-- CeX catalog local hit rate: 64.3% (10628/16534)
-- Miss reasons: LOCAL_MATCH_FAILED=5235, NOT_IN_LOCAL_CATALOG=622, PRICE_DATA_MISSING=47, AMBIGUOUS_LOCAL_MATCH=2
+- CeX catalog local hit rate: 64.3% (10628/16535)
+- Miss reasons: LOCAL_MATCH_FAILED=5235, NOT_IN_LOCAL_CATALOG=623, PRICE_DATA_MISSING=47, AMBIGUOUS_LOCAL_MATCH=2
 
 ## Time to deal
 
 | Metric | Samples | P50 | P90 | Max |
 |---|---:|---:|---:|---:|
-| Fresh listing → first valuation attempt (latest run) | 8 | 0.00 h | 0.02 h | 0.02 h |
+| Fresh listing → first valuation attempt (latest run) | 8 | 0.00 h | 0.00 h | 0.00 h |
 | Queue → first valuation attempt (latest run) | 8 | 0.00 h | 0.00 h | 0.00 h |
-| First observation → safe reference (historical telemetry) | 188 | 1.05 h | 142.29 h | 986.03 h |
-| First observation → Watch+ (historical telemetry) | 94 | 1.20 h | 218.03 h | 906.02 h |
-| First observation → notification (historical telemetry) | 29607 | 0.00 h | 0.00 h | 0.00 h |
+| First observation → safe reference (historical telemetry) | 190 | 1.05 h | 138.02 h | 986.03 h |
+| First observation → Watch+ (historical telemetry) | 96 | 1.19 h | 218.03 h | 906.02 h |
+| First observation → notification (historical telemetry) | 29605 | 0.00 h | 0.00 h | 0.00 h |
 | CeX detected event → alert | 0 | — | — | — |
 
 Tracked listing timelines: 30000.

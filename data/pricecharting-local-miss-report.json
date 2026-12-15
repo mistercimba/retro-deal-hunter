@@ -1,26 +1,26 @@
 {
   "version": 2,
   "meta": {
-    "generatedAt": "2026-12-12T13:50:11.814Z",
+    "generatedAt": "2026-12-15T13:36:10.089Z",
     "matcherVersion": "pc-local-7",
     "cleanupVersion": "cex-cleanup-2",
-    "cexCatalogGeneratedAt": "2026-12-12T13:48:45.195Z",
+    "cexCatalogGeneratedAt": "2026-12-15T13:35:17.434Z",
     "pricechartingCatalogGeneratedAt": "2026-12-02T21:20:02Z",
     "pricechartingCatalogSource": "pricecharting-pal-local-snapshot",
-    "inputFingerprint": "fe9f4aaf8dfa25e10f6f30b3b7e9fc5e5593deb1e7c56b38a368cbd6d2cba704",
-    "totalGameCount": 16534,
+    "inputFingerprint": "b3af6546e6a2646bbd47257361415056207859f6df931eb95a29a9cd78f634b2",
+    "totalGameCount": 16535,
     "matchedCount": 10628,
-    "missCount": 5906,
+    "missCount": 5907,
     "reasonCounts": {
       "LOCAL_MATCH_FAILED": 5235,
-      "NOT_IN_LOCAL_CATALOG": 622,
+      "NOT_IN_LOCAL_CATALOG": 623,
       "PRICE_DATA_MISSING": 47,
       "AMBIGUOUS_LOCAL_MATCH": 2
     },
     "patternCounts": {
       "NUMBER_OR_VERSION_MISMATCH": 698,
       "SINGLE_TOKEN_TYPO_LIKE": 120,
-      "NO_NEARBY_CANDIDATE": 622,
+      "NO_NEARBY_CANDIDATE": 623,
       "OTHER_NEAR_MATCH": 713,
       "QUERY_IS_SUBSET_OF_CANDIDATE": 416,
       "EDITION_SIGNAL_MISMATCH": 77,
@@ -30,7 +30,7 @@
     "scoreBandCounts": {
       "0.60-0.69": 1238,
       "0.80-0.89": 2225,
-      "NONE": 622,
+      "NONE": 623,
       "0.90-1.00": 384,
       "0.70-0.79": 467,
       "0.45-0.59": 921
@@ -216,14 +216,14 @@
         }
       },
       "Switch": {
-        "missCount": 412,
+        "missCount": 413,
         "reasons": {
           "PRICE_DATA_MISSING": 12,
-          "NOT_IN_LOCAL_CATALOG": 37,
+          "NOT_IN_LOCAL_CATALOG": 38,
           "LOCAL_MATCH_FAILED": 363
         },
         "patterns": {
-          "NO_NEARBY_CANDIDATE": 37,
+          "NO_NEARBY_CANDIDATE": 38,
           "OTHER_NEAR_MATCH": 59,
           "CONDITION_OR_COMPLETENESS_QUALIFIER": 32,
           "QUERY_IS_SUPERSET_OF_CANDIDATE": 72,
@@ -136107,6 +136107,19 @@
       "platform": "Switch",
       "reason": "NOT_IN_LOCAL_CATALOG",
       "lookupTitle": "Spongebob Squarepants: BfBB Shiny Ed. w/Figurine, Socks & 6x Lithographs",
+      "matchedTitle": null,
+      "pattern": "NO_NEARBY_CANDIDATE",
+      "bestSuggestionTitle": null,
+      "bestSuggestionScore": null,
+      "bestSuggestionScoreBand": "NONE",
+      "suggestions": []
+    },
+    {
+      "boxId": "5061005350830",
+      "boxName": "TMNT: Mutants Unleashed w/ Steelbook, Art Book, 4xKeychains, 4x Pins",
+      "platform": "Switch",
+      "reason": "NOT_IN_LOCAL_CATALOG",
+      "lookupTitle": "TMNT: Mutants Unleashed w/ Steelbook, Art Book, 4xKeychains, 4x Pins",
       "matchedTitle": null,
       "pattern": "NO_NEARBY_CANDIDATE",
       "bestSuggestionTitle": null,
