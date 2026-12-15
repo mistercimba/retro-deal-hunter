@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T11:22:37.253Z
+Generated: 2026-12-15T12:23:34.907Z
 Detail provider: direct-browser
-New candidates received: 104
+New candidates received: 211
 Carried from previous queue: 299
-Review queue considered: 403
-Uncached candidates before retention: 399
+Review queue considered: 510
+Uncached candidates before retention: 508
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 99 (0 stale + 99 over capacity)
+Evicted by queue retention: 208 (0 stale + 208 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -41,7 +41,6 @@ No queued candidates have item details available yet.
 - New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
 - Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Wii U pack premium the legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - lot game boy advance coque et vitre neuve jeux Pokémon émeraude, vert feuille et Zelda. — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve — remains in bounded persistent queue; detail budget exhausted for this run
@@ -199,6 +198,7 @@ No queued candidates have item details available yet.
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PC, Nintendo GameCube et PlayStation — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de cartes mémoire gamecube non officielle — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de 3 plaques métalliques internes de dol-001 nintendo gamecube violet — remains in bounded persistent queue; detail budget exhausted for this run
@@ -209,7 +209,6 @@ No queued candidates have item details available yet.
 - Lot de 5 notices jeu gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Sims PC et GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de cartes mémoire gamecube non officielle — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 4 capuchons de joystick pour manette gamecube neuf — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeu game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - vis et pièces internes en métal en lot dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -254,6 +253,7 @@ No queued candidates have item details available yet.
 - Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇨🇵 lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube - Spider-Man 2 - Narnia - Les Indestructibles FR — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -261,7 +261,6 @@ No queued candidates have item details available yet.
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 5 jeux vidéo PC et Nintendo GameCube (rétro) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 9 jeux Nintendo Gc gamecube game cube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,6 +322,7 @@ No queued candidates have item details available yet.
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda / Game boy Color — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
@@ -330,7 +330,5 @@ No queued candidates have item details available yet.
 
 ## Skipped before details
 
-- Lote de 3 discos demo PC Format — Explicit unsupported platform in title
-- Soporte oficial Joy-Con Grip para Nintendo Switch — Obvious non-game/accessory/packaging listing
-- Accessoires PlayStation 2 — Obvious non-game/accessory/packaging listing
-- custodia nintendo switch — Obvious non-game/accessory/packaging listing
+- Lot manettes — Obvious non-game/accessory/packaging listing
+- Dragon Ball FighterZ - Gioco Sony Playstation 4 Ps4 Psx Versione Pal — Explicit unsupported platform in title

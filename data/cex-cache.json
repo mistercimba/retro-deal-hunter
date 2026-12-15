@@ -2,7 +2,7 @@
   "version": 3,
   "items": {
     "m23|prod_cex_pt|gamecube|accessory|nintendo gamecube controller": {
-      "fetchedAt": "2026-12-13T07:24:11.359Z",
+      "fetchedAt": "2026-12-15T12:24:33.265Z",
       "query": "Nintendo GameCube Controller",
       "platform": "GameCube",
       "confidence": "none",
@@ -226,7 +226,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|hardware|nintendo gamecube console": {
-      "fetchedAt": "2026-12-13T23:23:48.263Z",
+      "fetchedAt": "2026-12-15T12:24:34.213Z",
       "query": "Nintendo GameCube Console",
       "platform": "GameCube",
       "confidence": "none",
@@ -770,7 +770,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|hardware|nintendo gamecube": {
-      "fetchedAt": "2026-12-09T13:23:55.173Z",
+      "fetchedAt": "2026-12-15T12:24:26.095Z",
       "query": "Nintendo gamecube",
       "platform": "GameCube",
       "confidence": "none",
@@ -119576,7 +119576,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gbc|game|the legend of zelda game boy color": {
-      "fetchedAt": "2026-12-11T12:24:49.908Z",
+      "fetchedAt": "2026-12-15T12:24:23.598Z",
       "query": "The Legend of Zelda / Game boy Color",
       "platform": "GBC",
       "confidence": "medium",
@@ -140608,7 +140608,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gba|game|game boy advance edition zelda": {
-      "fetchedAt": "2026-12-11T19:23:51.737Z",
+      "fetchedAt": "2026-12-15T12:24:27.337Z",
       "query": "Game Boy Advance Édition Zelda",
       "platform": "GBA",
       "confidence": "low",
@@ -140624,9 +140624,7 @@
           "Disponível online"
         ],
         "stores": [
-          "Forum Viseu",
           "Aveiro",
-          "Forum Montijo",
           "Avenida Sao Joao Da Madeira",
           "Forum Castelo Branco",
           "Barra Shopping"
@@ -172912,9 +172910,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|grand theft auto liberty city stories": {
-      "fetchedAt": "2026-12-12T14:23:59.201Z",
+      "fetchedAt": "2026-12-15T12:24:21.125Z",
       "query": "Grand Theft Auto: Liberty City Stories",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-15T09:49:01.214Z",
+      "catalogAgeMinutesAtSeed": 155.33,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "5026555305402",
@@ -172928,16 +172931,19 @@
           "Disponível online"
         ],
         "stores": [
-          "La Vie Funchal",
-          "Barreiro B Planet",
-          "Maia Shopping",
-          "Telheiras",
-          "Centro Vasco Da Gama",
-          "Lisboa Almirante",
-          "Aveiro",
-          "Coimbra",
           "Alegro Sintra",
-          "Guimaraes Shopping"
+          "Aveiro",
+          "Barreiro B Planet",
+          "Centro Vasco Da Gama",
+          "Coimbra",
+          "Guimaraes Shopping",
+          "La Vie Funchal",
+          "Lisboa Almirante",
+          "Maia Shopping",
+          "Parque Nascente",
+          "Porto Alameda",
+          "Porto Santa Catarina",
+          "Telheiras"
         ],
         "score": 145,
         "titleScore": 1,
@@ -172986,45 +172992,28 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5026555280105",
-          "boxName": "Grand Theft Auto - Liberty City Stories",
-          "categoryName": "PSP Jogos",
-          "sellPrice": 12,
-          "cashPrice": 2,
-          "exchangePrice": 4,
+          "boxId": "5026555306713",
+          "boxName": "Grand Theft Auto: Vice City Stories",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 25,
+          "cashPrice": 6,
+          "exchangePrice": 9,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Barreiro B Planet",
-            "Guimaraes Shopping",
             "Alegro Sintra",
-            "Olhao Algarve Outlet",
-            "Estacao Viana",
-            "Vila Real Nosso",
-            "Coimbra",
-            "Aveiro",
-            "Lisboa Almirante",
-            "Vila Nova de Gaia Republica",
-            "Porto Santa Catarina",
-            "Ubbo",
-            "Forum Madeira",
-            "Leiria Shopping",
-            "Centro Vasco Da Gama",
-            "Forum Algarve",
-            "Telheiras",
-            "Glicínias Plaza",
-            "Torres Vedras Arena Shopping",
+            "Almada Forum",
+            "Avenida Sao Joao Da Madeira",
             "Braga Parque",
-            "Madeira Shopping",
-            "Forum Castelo Branco",
-            "Loures Shopping",
-            "Avenida Sao Joao Da Madeira"
+            "Estacao Viana",
+            "Guimaraes Shopping",
+            "Telheiras"
           ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 113.3,
+          "titleScore": 0.833,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -173064,7 +173053,196 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5026555280105"
+          "url": "https://pt.webuy.com/product-detail?id=5026555306713"
+        },
+        {
+          "boxId": "5026555301695",
+          "boxName": "Grand Theft Auto: Vice City",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 15,
+          "cashPrice": 3,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aqua Portimao Shopping Centre",
+            "Barreiro B Planet",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Forum Algarve",
+            "Forum Castelo Branco",
+            "Forum Viseu",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Serra Shopping",
+            "Torres Vedras Arena Shopping",
+            "Vila Real Nosso"
+          ],
+          "score": 102.7,
+          "titleScore": 0.727,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555301695"
+        },
+        {
+          "boxId": "5055060920633",
+          "boxName": "Auto Modellista",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 45,
+          "cashPrice": 20,
+          "exchangePrice": 26,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Algarve"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060920633"
+        },
+        {
+          "boxId": "5026555300353",
+          "boxName": "City Crisis",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Coimbra",
+            "Forum Viseu"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555300353"
         }
       ],
       "error": null,
@@ -225956,9 +226134,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|grand theft auto vice city stories": {
-      "fetchedAt": "2026-12-13T11:23:45.473Z",
+      "fetchedAt": "2026-12-15T12:24:21.125Z",
       "query": "Grand Theft Auto: Vice City Stories",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-15T09:49:01.214Z",
+      "catalogAgeMinutesAtSeed": 155.33,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "5026555306713",
@@ -225972,14 +226155,13 @@
           "Disponível online"
         ],
         "stores": [
-          "Estacao Viana",
           "Alegro Sintra",
-          "Guimaraes Shopping",
           "Almada Forum",
           "Avenida Sao Joao Da Madeira",
           "Braga Parque",
-          "Telheiras",
-          "Forum Coimbra"
+          "Estacao Viana",
+          "Guimaraes Shopping",
+          "Telheiras"
         ],
         "score": 145,
         "titleScore": 1,
@@ -226028,49 +226210,36 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5026555280747",
-          "boxName": "Grand Theft Auto - Vice City Stories",
-          "categoryName": "PSP Jogos",
-          "sellPrice": 20,
-          "cashPrice": 4,
-          "exchangePrice": 7,
+          "boxId": "5026555301695",
+          "boxName": "Grand Theft Auto: Vice City",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 15,
+          "cashPrice": 3,
+          "exchangePrice": 5,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Braga Parque",
-            "Torres Vedras Arena Shopping",
-            "Aqua Portimao Shopping Centre",
-            "Glicínias Plaza",
-            "Forum Coimbra",
-            "Centro Vasco Da Gama",
-            "Barra Shopping",
-            "Leiria Shopping",
             "Alegro Sintra",
-            "Oeiras Parque",
-            "Parque Nascente",
-            "LA Vie Guarda",
-            "Aveiro",
-            "Vila Nova de Gaia Republica",
-            "Braga Avenida Central",
-            "Porto Santa Catarina",
-            "Coimbra",
-            "Estacao Viana",
-            "Olhao Algarve Outlet",
-            "Maia Shopping",
-            "Guimaraes Shopping",
-            "Almada Forum",
-            "Ubbo",
-            "La Vie Funchal",
-            "Lisboa Chiado",
+            "Aqua Portimao Shopping Centre",
             "Barreiro B Planet",
-            "Forum Madeira",
-            "Loures Shopping"
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Forum Algarve",
+            "Forum Castelo Branco",
+            "Forum Viseu",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Serra Shopping",
+            "Torres Vedras Arena Shopping",
+            "Vila Real Nosso"
           ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 135.9,
+          "titleScore": 0.909,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -226110,7 +226279,194 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5026555280747"
+          "url": "https://pt.webuy.com/product-detail?id=5026555301695"
+        },
+        {
+          "boxId": "5026555305402",
+          "boxName": "Grand Theft Auto: Liberty City Stories",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aveiro",
+            "Barreiro B Planet",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "Lisboa Almirante",
+            "Maia Shopping",
+            "Parque Nascente",
+            "Porto Alameda",
+            "Porto Santa Catarina",
+            "Telheiras"
+          ],
+          "score": 113.3,
+          "titleScore": 0.833,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555305402"
+        },
+        {
+          "boxId": "5055060920633",
+          "boxName": "Auto Modellista",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 45,
+          "cashPrice": 20,
+          "exchangePrice": 26,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Algarve"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060920633"
+        },
+        {
+          "boxId": "5026555300353",
+          "boxName": "City Crisis",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Coimbra",
+            "Forum Viseu"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555300353"
         }
       ],
       "error": null,
@@ -246054,72 +246410,11 @@
       "deferred": false
     },
     "m23|prod_cex_pt|gamecube|accessory|nintendo gamecube controller platinum": {
-      "fetchedAt": "2026-12-13T15:23:25.879Z",
-      "query": "Nintendo GameCube Controller (Platinum)",
+      "fetchedAt": "2026-12-15T12:24:32.316Z",
+      "query": "Nintendo GameCube Controller Platinum",
       "platform": "GameCube",
-      "confidence": "low",
-      "match": {
-        "boxId": "0454969500BL",
-        "boxName": "Official Gamecube Preto Controller, B",
-        "categoryName": "GameCube Comandos",
-        "sellPrice": 48,
-        "cashPrice": 21,
-        "exchangePrice": 27,
-        "availability": [
-          "Disponível em loja",
-          "Disponível online"
-        ],
-        "stores": [
-          "Oeiras Parque",
-          "Forum Algarve",
-          "Maia Shopping",
-          "Avenida Sao Joao Da Madeira",
-          "Braga Avenida Central"
-        ],
-        "score": 80,
-        "titleScore": 0.5,
-        "platformMatch": true,
-        "productKind": "accessory",
-        "productKindMatch": true,
-        "hardwareModelMatch": true,
-        "mediumIdentityCoherent": true,
-        "editionExact": true,
-        "baselineOnly": false,
-        "missingEditionTerms": [],
-        "unexpectedEditionTerms": [],
-        "cameraVariantExact": true,
-        "cameraVariantReason": null,
-        "numberingExact": true,
-        "wantedNumbering": [],
-        "resultNumbering": [],
-        "variantSignals": {
-          "version": 1,
-          "edition": {
-            "flags": {
-              "limited": false,
-              "collector": false,
-              "steel": false,
-              "platinum": false,
-              "playersChoice": false,
-              "nintendoSelects": false,
-              "essentials": false,
-              "greatestHits": false,
-              "nesClassics": false,
-              "dayOne": false
-            },
-            "branded": [],
-            "premium": [],
-            "isStandard": true
-          },
-          "packaging": "standard",
-          "accessory": {
-            "camera": "unspecified",
-            "withoutGame": false
-          },
-          "hardwareModel": null
-        },
-        "url": "https://pt.webuy.com/product-detail?id=0454969500BL"
-      },
+      "confidence": "none",
+      "match": null,
       "baseline": null,
       "alternatives": [
         {
@@ -317778,9 +318073,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|grand theft auto iii": {
-      "fetchedAt": "2026-12-14T23:23:28.661Z",
+      "fetchedAt": "2026-12-15T12:24:21.125Z",
       "query": "Grand Theft Auto III",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-15T09:49:01.214Z",
+      "catalogAgeMinutesAtSeed": 155.33,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "medium",
       "match": {
         "boxId": "5026555301213",
@@ -317794,19 +318094,19 @@
           "Disponível online"
         ],
         "stores": [
-          "La Vie Funchal",
+          "Aqua Portimao Shopping Centre",
+          "Avenida Sao Joao Da Madeira",
           "Braga Avenida Central",
-          "Vila Real Nosso",
           "Estacao Viana",
-          "Olhao Algarve Outlet",
-          "Guimaraes Shopping",
           "Forum Montijo",
           "Forum Viseu",
-          "Avenida Sao Joao Da Madeira",
-          "Torres Vedras Arena Shopping",
-          "Aqua Portimao Shopping Centre",
+          "Guimaraes Shopping",
+          "La Vie Funchal",
           "Oeiras Parque",
-          "Parque Nascente"
+          "Olhao Algarve Outlet",
+          "Parque Nascente",
+          "Torres Vedras Arena Shopping",
+          "Vila Real Nosso"
         ],
         "score": 130,
         "titleScore": 1,
@@ -317859,80 +318159,27 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "5603311000391",
-          "boxName": "Grand Theft Auto 3",
-          "categoryName": "PC Jogos",
-          "sellPrice": 18,
-          "cashPrice": 4,
-          "exchangePrice": 6,
+          "boxId": "8017249592679",
+          "boxName": "Dalmatians 3",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 1,
+          "cashPrice": 0.01,
+          "exchangePrice": 0.1,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Ubbo",
-            "Alegro Sintra",
-            "Braga Avenida Central"
+            "Barra Shopping",
+            "Forum Algarve",
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Oeiras Parque",
+            "Olhao Algarve Outlet",
+            "Torres Vedras Arena Shopping"
           ],
-          "score": 100,
-          "titleScore": 1,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [
-            "iii"
-          ],
-          "resultNumbering": [
-            "3"
-          ],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5603311000391"
-        },
-        {
-          "boxId": "5026555301640",
-          "boxName": "GTA Double Pack: Grand Theft Auto 3 & Vice City",
-          "categoryName": "Playstation2 Jogos",
-          "sellPrice": 40,
-          "cashPrice": 9,
-          "exchangePrice": 15,
-          "availability": [],
-          "stores": [],
-          "score": 91.5,
-          "titleScore": 0.615,
+          "score": 63.3,
+          "titleScore": 0.333,
           "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
@@ -317977,30 +318224,42 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5026555301640"
+          "url": "https://pt.webuy.com/product-detail?id=8017249592679"
         },
         {
-          "boxId": "SPS1G1443CA",
-          "boxName": "Grand Theft Auto: Collector's Pack (3 Discos), Perfeito",
-          "categoryName": "PS1 Jogos",
-          "sellPrice": 145,
-          "cashPrice": 91,
-          "exchangePrice": 105,
-          "availability": [],
-          "stores": [],
-          "score": 66.7,
-          "titleScore": 0.667,
-          "platformMatch": false,
+          "boxId": "3546430109847",
+          "boxName": "Driver 3",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Avenida Sao Joao Da Madeira",
+            "Barra Shopping",
+            "Barreiro B Planet",
+            "Centro Vasco Da Gama",
+            "Estacao Viana",
+            "Forum Algarve",
+            "Lisboa Chiado",
+            "Parque Nascente",
+            "Telheiras",
+            "Vila Real Nosso"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
           "mediumIdentityCoherent": true,
-          "editionExact": false,
+          "editionExact": true,
           "baselineOnly": false,
           "missingEditionTerms": [],
-          "unexpectedEditionTerms": [
-            "collector"
-          ],
+          "unexpectedEditionTerms": [],
           "cameraVariantExact": true,
           "cameraVariantReason": null,
           "numberingExact": true,
@@ -318015,7 +318274,7 @@
             "edition": {
               "flags": {
                 "limited": false,
-                "collector": true,
+                "collector": false,
                 "steel": false,
                 "platinum": false,
                 "playersChoice": false,
@@ -318026,10 +318285,8 @@
                 "dayOne": false
               },
               "branded": [],
-              "premium": [
-                "collector"
-              ],
-              "isStandard": false
+              "premium": [],
+              "isStandard": true
             },
             "packaging": "standard",
             "accessory": {
@@ -318038,30 +318295,50 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=SPS1G1443CA"
+          "url": "https://pt.webuy.com/product-detail?id=3546430109847"
         },
         {
-          "boxId": "SPS1G1443CB",
-          "boxName": "Grand Theft Auto: Collector's Pack (3 Discos), Sem Manual, Caixa",
-          "categoryName": "PS1 Jogos",
-          "sellPrice": 90,
-          "cashPrice": 49,
-          "exchangePrice": 61,
-          "availability": [],
-          "stores": [],
-          "score": 66.7,
-          "titleScore": 0.667,
-          "platformMatch": false,
+          "boxId": "711719696049",
+          "boxName": "Jak 3",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Avenida Sao Joao Da Madeira",
+            "Braga Avenida Central",
+            "Braga Parque",
+            "Estacao Viana",
+            "Forum Madeira",
+            "Forum Viseu",
+            "La Vie Funchal",
+            "LA Vie Guarda",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Maia Shopping",
+            "Oeiras Parque",
+            "Parque Nascente",
+            "Porto Alameda",
+            "Serra Shopping",
+            "Telheiras",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
           "mediumIdentityCoherent": true,
-          "editionExact": false,
+          "editionExact": true,
           "baselineOnly": false,
           "missingEditionTerms": [],
-          "unexpectedEditionTerms": [
-            "collector"
-          ],
+          "unexpectedEditionTerms": [],
           "cameraVariantExact": true,
           "cameraVariantReason": null,
           "numberingExact": true,
@@ -318076,7 +318353,7 @@
             "edition": {
               "flags": {
                 "limited": false,
-                "collector": true,
+                "collector": false,
                 "steel": false,
                 "platinum": false,
                 "playersChoice": false,
@@ -318087,19 +318364,83 @@
                 "dayOne": false
               },
               "branded": [],
-              "premium": [
-                "collector"
-              ],
-              "isStandard": false
+              "premium": [],
+              "isStandard": true
             },
-            "packaging": "boxed-no-manual",
+            "packaging": "standard",
             "accessory": {
               "camera": "unspecified",
               "withoutGame": false
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=SPS1G1443CB"
+          "url": "https://pt.webuy.com/product-detail?id=711719696049"
+        },
+        {
+          "boxId": "5055060922071",
+          "boxName": "Onimusha 3",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 20,
+          "cashPrice": 4,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Avenida Sao Joao Da Madeira",
+            "Braga Parque",
+            "Forum Algarve",
+            "Loures Shopping"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "iii"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5055060922071"
         }
       ],
       "error": null,
@@ -318850,9 +319191,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|grand theft auto san andreas": {
-      "fetchedAt": "2026-12-14T23:23:30.335Z",
+      "fetchedAt": "2026-12-15T12:24:21.125Z",
       "query": "Grand Theft Auto: San Andreas",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-15T09:49:01.214Z",
+      "catalogAgeMinutesAtSeed": 155.33,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "5026555303019",
@@ -318866,31 +319212,31 @@
           "Disponível online"
         ],
         "stores": [
-          "Rio Sul Shopping",
-          "Barreiro B Planet",
-          "Lisboa Chiado",
-          "La Vie Funchal",
-          "Forum Viseu",
-          "Almada Forum",
           "Alegro Sintra",
-          "LA Vie Guarda",
-          "Porto Alameda",
-          "Vila Real Nosso",
-          "Lisboa Almirante",
-          "Vila Nova de Gaia Republica",
-          "Maia Shopping",
-          "Forum Madeira",
+          "Almada Forum",
           "Avenida Sao Joao Da Madeira",
-          "Leiria Shopping",
+          "Barreiro B Planet",
           "Centro Vasco Da Gama",
           "Forum Algarve",
-          "Telheiras",
-          "Serra Shopping",
-          "Torres Vedras Arena Shopping",
-          "Oeiras Parque",
-          "Madeira Shopping",
           "Forum Castelo Branco",
-          "Loures Shopping"
+          "Forum Madeira",
+          "Forum Viseu",
+          "La Vie Funchal",
+          "LA Vie Guarda",
+          "Leiria Shopping",
+          "Lisboa Almirante",
+          "Lisboa Chiado",
+          "Loures Shopping",
+          "Madeira Shopping",
+          "Maia Shopping",
+          "Oeiras Parque",
+          "Porto Alameda",
+          "Rio Sul Shopping",
+          "Serra Shopping",
+          "Telheiras",
+          "Torres Vedras Arena Shopping",
+          "Vila Nova de Gaia Republica",
+          "Vila Real Nosso"
         ],
         "score": 145,
         "titleScore": 1,
@@ -318939,72 +319285,9 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "602655541955",
-          "boxName": "Grand Theft Auto: San Andreas",
-          "categoryName": "Playstation3 Jogos",
-          "sellPrice": 35,
-          "cashPrice": 15,
-          "exchangePrice": 20,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Almada Forum",
-            "Braga Parque",
-            "Forum Castelo Branco",
-            "Lisboa Chiado",
-            "Forum Montijo",
-            "Serra Shopping"
-          ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=602655541955"
-        },
-        {
-          "boxId": "5626555242165",
-          "boxName": "Grand Theft Auto: San Andreas",
-          "categoryName": "Xbox Jogos",
+          "boxId": "5026555301695",
+          "boxName": "Grand Theft Auto: Vice City",
+          "categoryName": "Playstation2 Jogos",
           "sellPrice": 15,
           "cashPrice": 3,
           "exchangePrice": 5,
@@ -319013,148 +319296,83 @@
             "Disponível online"
           ],
           "stores": [
-            "Parque Nascente",
-            "Serra Shopping",
-            "Lisboa Chiado",
-            "La Vie Funchal",
-            "Almada Forum",
-            "Porto Alameda",
-            "Vila Real Nosso",
-            "Braga Avenida Central"
-          ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5626555242165"
-        },
-        {
-          "boxId": "5026555052665",
-          "boxName": "Grand Theft Auto - San Andreas",
-          "categoryName": "PC Jogos",
-          "sellPrice": 18,
-          "cashPrice": 4,
-          "exchangePrice": 6,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Parque Nascente",
-            "Porto Santa Catarina",
-            "Aveiro",
-            "Coimbra",
-            "Estacao Viana",
-            "LA Vie Guarda",
-            "Guimaraes Shopping",
-            "Forum Montijo",
+            "Alegro Sintra",
+            "Aqua Portimao Shopping Centre",
             "Barreiro B Planet",
-            "Forum Madeira",
-            "Glicínias Plaza",
-            "Telheiras",
-            "Forum Coimbra",
-            "Oeiras Parque",
-            "Ubbo"
-          ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=5026555052665"
-        },
-        {
-          "boxId": "5026555264976",
-          "boxName": "Grand Theft Auto San Andreas",
-          "categoryName": "Xbox 360 Jogos",
-          "sellPrice": 28,
-          "cashPrice": 12,
-          "exchangePrice": 16,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Forum Algarve",
+            "Forum Castelo Branco",
+            "Forum Viseu",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Serra Shopping",
+            "Torres Vedras Arena Shopping",
             "Vila Real Nosso"
           ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 60,
+          "titleScore": 0.6,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555301695"
+        },
+        {
+          "boxId": "5055060920633",
+          "boxName": "Auto Modellista",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 45,
+          "cashPrice": 20,
+          "exchangePrice": 26,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Algarve"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -319194,7 +319412,141 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5026555264976"
+          "url": "https://pt.webuy.com/product-detail?id=5055060920633"
+        },
+        {
+          "boxId": "3546430103173",
+          "boxName": "Grand Prix Challenge",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Forum Castelo Branco",
+            "Forum Montijo",
+            "Guimaraes Shopping",
+            "Loures Shopping",
+            "Olhao Algarve Outlet",
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3546430103173"
+        },
+        {
+          "boxId": "5026555305402",
+          "boxName": "Grand Theft Auto: Liberty City Stories",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aveiro",
+            "Barreiro B Planet",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "Lisboa Almirante",
+            "Maia Shopping",
+            "Parque Nascente",
+            "Porto Alameda",
+            "Porto Santa Catarina",
+            "Telheiras"
+          ],
+          "score": 54.5,
+          "titleScore": 0.545,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555305402"
         }
       ],
       "error": null,
@@ -322318,9 +322670,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|grand theft auto vice city": {
-      "fetchedAt": "2026-12-15T02:33:50.730Z",
+      "fetchedAt": "2026-12-15T12:24:21.125Z",
       "query": "Grand Theft Auto: Vice City",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-15T09:49:01.214Z",
+      "catalogAgeMinutesAtSeed": 155.33,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "5026555301695",
@@ -322334,21 +322691,21 @@
           "Disponível online"
         ],
         "stores": [
-          "Coimbra",
-          "Centro Vasco Da Gama",
-          "Forum Algarve",
-          "Serra Shopping",
+          "Alegro Sintra",
           "Aqua Portimao Shopping Centre",
-          "Torres Vedras Arena Shopping",
-          "Forum Castelo Branco",
-          "Loures Shopping",
           "Barreiro B Planet",
-          "La Vie Funchal",
+          "Centro Vasco Da Gama",
+          "Coimbra",
+          "Forum Algarve",
+          "Forum Castelo Branco",
           "Forum Viseu",
           "Guimaraes Shopping",
-          "Alegro Sintra",
-          "Vila Real Nosso",
-          "Lisboa Almirante"
+          "La Vie Funchal",
+          "Lisboa Almirante",
+          "Loures Shopping",
+          "Serra Shopping",
+          "Torres Vedras Arena Shopping",
+          "Vila Real Nosso"
         ],
         "score": 145,
         "titleScore": 1,
@@ -322408,13 +322765,13 @@
             "Disponível online"
           ],
           "stores": [
-            "Estacao Viana",
-            "Braga Parque",
             "Alegro Sintra",
-            "Guimaraes Shopping",
+            "Almada Forum",
             "Avenida Sao Joao Da Madeira",
-            "Telheiras",
-            "Almada Forum"
+            "Braga Parque",
+            "Estacao Viana",
+            "Guimaraes Shopping",
+            "Telheiras"
           ],
           "score": 135.9,
           "titleScore": 0.909,
@@ -322461,9 +322818,9 @@
           "url": "https://pt.webuy.com/product-detail?id=5026555306713"
         },
         {
-          "boxId": "710425271458",
-          "boxName": "Grand Theft Auto Vice City",
-          "categoryName": "Xbox Jogos",
+          "boxId": "5026555305402",
+          "boxName": "Grand Theft Auto: Liberty City Stories",
+          "categoryName": "Playstation2 Jogos",
           "sellPrice": 12,
           "cashPrice": 2,
           "exchangePrice": 4,
@@ -322472,11 +322829,23 @@
             "Disponível online"
           ],
           "stores": [
-            "Avenida Sao Joao Da Madeira"
+            "Alegro Sintra",
+            "Aveiro",
+            "Barreiro B Planet",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "Lisboa Almirante",
+            "Maia Shopping",
+            "Parque Nascente",
+            "Porto Alameda",
+            "Porto Santa Catarina",
+            "Telheiras"
           ],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
+          "score": 102.7,
+          "titleScore": 0.727,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -322516,52 +322885,107 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=710425271458"
+          "url": "https://pt.webuy.com/product-detail?id=5026555305402"
         },
         {
-          "boxId": "5026555280747",
-          "boxName": "Grand Theft Auto - Vice City Stories",
-          "categoryName": "PSP Jogos",
-          "sellPrice": 20,
-          "cashPrice": 4,
-          "exchangePrice": 7,
+          "boxId": "5026555303019",
+          "boxName": "Grand Theft Auto: San Andreas",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 25,
+          "cashPrice": 6,
+          "exchangePrice": 9,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Barreiro B Planet",
-            "Lisboa Chiado",
-            "La Vie Funchal",
-            "Ubbo",
-            "Forum Madeira",
-            "Almada Forum",
-            "Parque Nascente",
-            "Loures Shopping",
-            "Maia Shopping",
-            "Braga Parque",
-            "Torres Vedras Arena Shopping",
-            "Aqua Portimao Shopping Centre",
-            "Glicínias Plaza",
-            "Forum Coimbra",
-            "Centro Vasco Da Gama",
-            "Barra Shopping",
-            "Leiria Shopping",
-            "Oeiras Parque",
-            "Porto Santa Catarina",
-            "Braga Avenida Central",
-            "Vila Nova de Gaia Republica",
-            "Aveiro",
-            "Coimbra",
-            "Estacao Viana",
-            "Olhao Algarve Outlet",
-            "LA Vie Guarda",
             "Alegro Sintra",
-            "Guimaraes Shopping"
+            "Almada Forum",
+            "Avenida Sao Joao Da Madeira",
+            "Barreiro B Planet",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Forum Castelo Branco",
+            "Forum Madeira",
+            "Forum Viseu",
+            "La Vie Funchal",
+            "LA Vie Guarda",
+            "Leiria Shopping",
+            "Lisboa Almirante",
+            "Lisboa Chiado",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Maia Shopping",
+            "Oeiras Parque",
+            "Porto Alameda",
+            "Rio Sul Shopping",
+            "Serra Shopping",
+            "Telheiras",
+            "Torres Vedras Arena Shopping",
+            "Vila Nova de Gaia Republica",
+            "Vila Real Nosso"
           ],
-          "score": 105.9,
-          "titleScore": 0.909,
-          "platformMatch": false,
+          "score": 60,
+          "titleScore": 0.6,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": false,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5026555303019"
+        },
+        {
+          "boxId": "5055060920633",
+          "boxName": "Auto Modellista",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 45,
+          "cashPrice": 20,
+          "exchangePrice": 26,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Algarve"
+          ],
+          "score": 58.6,
+          "titleScore": 0.286,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -322601,60 +323025,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=5026555280747"
-        },
-        {
-          "boxId": "502655543GSVC",
-          "boxName": "Grand Theft Auto VI Goodtime State Vice City Col. (Concluir)",
-          "categoryName": "Playstation5 Acessorios",
-          "sellPrice": 420,
-          "cashPrice": 306,
-          "exchangePrice": 336,
-          "availability": [],
-          "stores": [],
-          "score": 66.7,
-          "titleScore": 0.667,
-          "platformMatch": false,
-          "productKind": "accessory",
-          "productKindMatch": false,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [],
-          "resultNumbering": [],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=502655543GSVC"
+          "url": "https://pt.webuy.com/product-detail?id=5055060920633"
         }
       ],
       "error": null,
@@ -333224,7 +333595,2651 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|game boy|game|zelda game boy advence": {
+      "fetchedAt": "2026-12-15T12:24:24.003Z",
+      "query": "Zelda game boy advence",
+      "platform": "Game Boy",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SNINGBACSPZG002",
+          "boxName": "Gameboy Advance, SP AGS-001, Zelda Ed. Limitada (Sin Juego), Sem Caixa",
+          "categoryName": "GBA Consolas",
+          "sellPrice": 165,
+          "cashPrice": 90,
+          "exchangePrice": 112,
+          "availability": [],
+          "stores": [],
+          "score": 18.2,
+          "titleScore": 0.182,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPZG002"
+        },
+        {
+          "boxId": "SNINGBACSPZG001",
+          "boxName": "Gameboy Advance, SP AGS-001, Zelda Ed. Limitada (Sin Juego), Caixa",
+          "categoryName": "GBA Consolas",
+          "sellPrice": 290,
+          "cashPrice": 182,
+          "exchangePrice": 211,
+          "availability": [],
+          "stores": [],
+          "score": 18.2,
+          "titleScore": 0.182,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPZG001"
+        },
+        {
+          "boxId": "SNINGBACSPZG003",
+          "boxName": "Gameboy Advance, SP AGS-001, Zelda Ed. Limitada (Sin Juego), Descontada",
+          "categoryName": "GBA Consolas",
+          "sellPrice": 155,
+          "cashPrice": 85,
+          "exchangePrice": 105,
+          "availability": [],
+          "stores": [],
+          "score": 16.7,
+          "titleScore": 0.167,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPZG003"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|game boy|game|cartouche geante game boy zelda dx": {
+      "fetchedAt": "2026-12-15T12:24:24.416Z",
+      "query": "Cartouche Géante Game Boy, Zelda DX",
+      "platform": "Game Boy",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SGBOS204C",
+          "boxName": "Legend of Zelda: Link's Awakening, The, Sem Caixa",
+          "categoryName": "Game Boy Jogos",
+          "sellPrice": 38,
+          "cashPrice": 17,
+          "exchangePrice": 22,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Olhao Algarve Outlet",
+            "Lisboa Chiado",
+            "Aveiro"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBOS204C"
+        },
+        {
+          "boxId": "SGBOS204B",
+          "boxName": "Legend of Zelda: Link's Awakening, The, Sem Manual, Caixa",
+          "categoryName": "Game Boy Jogos",
+          "sellPrice": 80,
+          "cashPrice": 44,
+          "exchangePrice": 54,
+          "availability": [],
+          "stores": [],
+          "score": 52.2,
+          "titleScore": 0.222,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBOS204B"
+        },
+        {
+          "boxId": "SGBOS204AB",
+          "boxName": "Legend of Zelda: Link's Awakening, The, + Manual, Caixa",
+          "categoryName": "Game Boy Jogos",
+          "sellPrice": 95,
+          "cashPrice": 52,
+          "exchangePrice": 64,
+          "availability": [],
+          "stores": [],
+          "score": 52.2,
+          "titleScore": 0.222,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBOS204AB"
+        },
+        {
+          "boxId": "SGBOS204A",
+          "boxName": "Legend of Zelda: Link's Awakening, The, Perfeito",
+          "categoryName": "Game Boy Jogos",
+          "sellPrice": 120,
+          "cashPrice": 75,
+          "exchangePrice": 87,
+          "availability": [],
+          "stores": [],
+          "score": 52.2,
+          "titleScore": 0.222,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBOS204A"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gba|game|the legend of zelda a link to the past four swords 2002 game boy advance eur": {
+      "fetchedAt": "2026-12-15T12:24:24.841Z",
+      "query": "The Legend of Zelda: A Link To The Past / Four Swords 2002 Game Boy Advance EUR",
+      "platform": "GBA",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SNINGBAG055C",
+          "boxName": "Legend Of Zelda: Link to the Past/Four Swords, Sem Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 52,
+          "cashPrice": 28,
+          "exchangePrice": 35,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama",
+            "Madeira Shopping",
+            "Lisboa Chiado",
+            "La Vie Funchal",
+            "Lisboa Almirante"
+          ],
+          "score": 77.5,
+          "titleScore": 0.875,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2002"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG055C"
+        },
+        {
+          "boxId": "SNINGBAG055B",
+          "boxName": "Legend Of Zelda: Link to the Past/Four Swords, Sem Manual, Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 110,
+          "cashPrice": 60,
+          "exchangePrice": 74,
+          "availability": [],
+          "stores": [],
+          "score": 72.4,
+          "titleScore": 0.824,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2002"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG055B"
+        },
+        {
+          "boxId": "SNINGBAG055AB",
+          "boxName": "Legend Of Zelda: Link to the Past/Four Swords, + Manual, Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 160,
+          "cashPrice": 100,
+          "exchangePrice": 116,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Parque Nascente"
+          ],
+          "score": 72.4,
+          "titleScore": 0.824,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2002"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG055AB"
+        },
+        {
+          "boxId": "SNINGBAG055A",
+          "boxName": "Legend Of Zelda: Link to the Past/Four Swords, Perfeito",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 195,
+          "cashPrice": 122,
+          "exchangePrice": 142,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Aveiro"
+          ],
+          "score": 72.4,
+          "titleScore": 0.824,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2002"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG055A"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gbc|game|zelda oracle of seasons game boy color": {
+      "fetchedAt": "2026-12-15T12:24:25.265Z",
+      "query": "Zelda oracle of seasons game boy color",
+      "platform": "GBC",
+      "confidence": "high",
+      "match": {
+        "boxId": "SGBCG202C",
+        "boxName": "Legend Of Zelda, The: Oracle Of Seasons, Sem Caixa",
+        "categoryName": "Game Boy Color Jogos",
+        "sellPrice": 45,
+        "cashPrice": 20,
+        "exchangePrice": 26,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Lisboa Almirante"
+        ],
+        "score": 115.7,
+        "titleScore": 0.857,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "loose",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=SGBCG202C"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SGBCG202B",
+          "boxName": "Legend Of Zelda, The: Oracle Of Seasons, Sem Manual, Caixa",
+          "categoryName": "Game Boy Color Jogos",
+          "sellPrice": 82,
+          "cashPrice": 45,
+          "exchangePrice": 55,
+          "availability": [],
+          "stores": [],
+          "score": 105,
+          "titleScore": 0.75,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBCG202B"
+        },
+        {
+          "boxId": "SGBCG202AB",
+          "boxName": "Legend Of Zelda, The: Oracle Of Seasons, + Manual, Caixa",
+          "categoryName": "Game Boy Color Jogos",
+          "sellPrice": 135,
+          "cashPrice": 85,
+          "exchangePrice": 98,
+          "availability": [],
+          "stores": [],
+          "score": 105,
+          "titleScore": 0.75,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBCG202AB"
+        },
+        {
+          "boxId": "SGBCG202A",
+          "boxName": "Legend Of Zelda, The: Oracle Of Seasons, Perfeito",
+          "categoryName": "Game Boy Color Jogos",
+          "sellPrice": 195,
+          "cashPrice": 122,
+          "exchangePrice": 142,
+          "availability": [],
+          "stores": [],
+          "score": 105,
+          "titleScore": 0.75,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBCG202A"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|||zelda link s awakening": {
+      "fetchedAt": "2026-12-15T12:24:25.678Z",
+      "query": "Zelda: Link's Awakening",
+      "platform": null,
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "045496424473",
+          "boxName": "Legend of Zelda: Link's Awakening",
+          "categoryName": "Switch Jogos",
+          "sellPrice": 50,
+          "cashPrice": 24,
+          "exchangePrice": 30,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Santa Catarina",
+            "Vila Nova de Gaia Republica",
+            "Lisboa Almirante",
+            "Porto Alameda",
+            "Estacao Viana",
+            "Almada Forum",
+            "Rio Sul Shopping",
+            "Avenida Sao Joao Da Madeira",
+            "Maia Shopping",
+            "Torres Vedras Arena Shopping",
+            "Serra Shopping",
+            "Forum Algarve",
+            "Oeiras Parque"
+          ],
+          "score": 100.7,
+          "titleScore": 0.857,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496424473"
+        },
+        {
+          "boxId": "SGBOS204C",
+          "boxName": "Legend of Zelda: Link's Awakening, The, Sem Caixa",
+          "categoryName": "Game Boy Jogos",
+          "sellPrice": 38,
+          "cashPrice": 17,
+          "exchangePrice": 22,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Olhao Algarve Outlet",
+            "Lisboa Chiado",
+            "Aveiro"
+          ],
+          "score": 100.7,
+          "titleScore": 0.857,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBOS204C"
+        },
+        {
+          "boxId": "SGBOS204B",
+          "boxName": "Legend of Zelda: Link's Awakening, The, Sem Manual, Caixa",
+          "categoryName": "Game Boy Jogos",
+          "sellPrice": 80,
+          "cashPrice": 44,
+          "exchangePrice": 54,
+          "availability": [],
+          "stores": [],
+          "score": 90,
+          "titleScore": 0.75,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBOS204B"
+        },
+        {
+          "boxId": "SGBOS204AB",
+          "boxName": "Legend of Zelda: Link's Awakening, The, + Manual, Caixa",
+          "categoryName": "Game Boy Jogos",
+          "sellPrice": 95,
+          "cashPrice": 52,
+          "exchangePrice": 64,
+          "availability": [],
+          "stores": [],
+          "score": 90,
+          "titleScore": 0.75,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SGBOS204AB"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|||zelda the minish cap": {
+      "fetchedAt": "2026-12-15T12:24:26.495Z",
+      "query": "Zelda The Minish Cap",
+      "platform": null,
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SNINGBAG056C",
+          "boxName": "Legend of Zelda - The Minish Cap, Sem Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 58,
+          "cashPrice": 31,
+          "exchangePrice": 39,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aveiro",
+            "Avenida Sao Joao Da Madeira",
+            "Forum Castelo Branco",
+            "Barra Shopping"
+          ],
+          "score": 100.7,
+          "titleScore": 0.857,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056C"
+        },
+        {
+          "boxId": "SNINGBAG056B",
+          "boxName": "Legend of Zelda - The Minish Cap, Sem Manual, Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 155,
+          "cashPrice": 97,
+          "exchangePrice": 113,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Loures Shopping"
+          ],
+          "score": 90,
+          "titleScore": 0.75,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056B"
+        },
+        {
+          "boxId": "SNINGBAG056AB",
+          "boxName": "Legend of Zelda - The Minish Cap, + Manual, Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 195,
+          "cashPrice": 122,
+          "exchangePrice": 142,
+          "availability": [],
+          "stores": [],
+          "score": 90,
+          "titleScore": 0.75,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056AB"
+        },
+        {
+          "boxId": "SNINGBAG056A",
+          "boxName": "Legend of Zelda - The Minish Cap, Perfeito",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 210,
+          "cashPrice": 132,
+          "exchangePrice": 153,
+          "availability": [],
+          "stores": [],
+          "score": 90,
+          "titleScore": 0.75,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG056A"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|||legend of zelda link to the past four swords": {
+      "fetchedAt": "2026-12-15T12:24:26.915Z",
+      "query": "Legend of Zelda: - Link to the Past - Four Swords",
+      "platform": null,
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SNINGBAG055C",
+          "boxName": "Legend Of Zelda: Link to the Past/Four Swords, Sem Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 52,
+          "cashPrice": 28,
+          "exchangePrice": 35,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama",
+            "Madeira Shopping",
+            "Lisboa Chiado",
+            "La Vie Funchal",
+            "Lisboa Almirante"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG055C"
+        },
+        {
+          "boxId": "SNINGBAG055B",
+          "boxName": "Legend Of Zelda: Link to the Past/Four Swords, Sem Manual, Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 110,
+          "cashPrice": 60,
+          "exchangePrice": 74,
+          "availability": [],
+          "stores": [],
+          "score": 108.3,
+          "titleScore": 0.933,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG055B"
+        },
+        {
+          "boxId": "SNINGBAG055AB",
+          "boxName": "Legend Of Zelda: Link to the Past/Four Swords, + Manual, Caixa",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 160,
+          "cashPrice": 100,
+          "exchangePrice": 116,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Parque Nascente"
+          ],
+          "score": 108.3,
+          "titleScore": 0.933,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG055AB"
+        },
+        {
+          "boxId": "SNINGBAG055A",
+          "boxName": "Legend Of Zelda: Link to the Past/Four Swords, Perfeito",
+          "categoryName": "GBA Jogos",
+          "sellPrice": 195,
+          "cashPrice": 122,
+          "exchangePrice": 142,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Oeiras Parque",
+            "Aveiro"
+          ],
+          "score": 108.3,
+          "titleScore": 0.933,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBAG055A"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|switch|game|zelda ocarina of time switch 2 jeu et bonus": {
+      "fetchedAt": "2026-12-15T12:24:29.144Z",
+      "query": "Zelda ocarina of time switch 2 : jeu et bonus",
+      "platform": "Switch",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [],
+      "error": "HTTP 429: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1015/\",\"title\":\"Error 1015: You are being rate limited\",\"status\":429,\"detail\":\"You are being rate-limited by the website owner's configuration.\",\"instance\":\"a6a56cee1e4a88d7\",\"error_code",
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|av to hdmi adapter": {
+      "fetchedAt": "2026-12-15T12:24:31.377Z",
+      "query": "AV to HDMI Adapter",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SACCSURHDMIAV",
+          "boxName": "Microsoft Surface Mini Display Port HDMI AV Adapter For Surface Pro",
+          "categoryName": "Tablet Acessórios",
+          "sellPrice": 3,
+          "cashPrice": 0.7,
+          "exchangePrice": 1.1,
+          "availability": [],
+          "stores": [],
+          "score": 42.9,
+          "titleScore": 0.429,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SACCSURHDMIAV"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|gamecube power supply and cables": {
+      "fetchedAt": "2026-12-15T12:24:36.159Z",
+      "query": "GameCube Power Supply and Cables",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "889842008722",
+          "boxName": "Microsoft Surface 65W Power Supply",
+          "categoryName": "PC Acessórios",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [],
+          "stores": [],
+          "score": 50,
+          "titleScore": 0.5,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=889842008722"
+        },
+        {
+          "boxId": "5056561803401",
+          "boxName": "Raspberry Pi 27W USB-C Power Supply - Branco",
+          "categoryName": "PC Acessórios",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [],
+          "stores": [],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5056561803401"
+        },
+        {
+          "boxId": "5056561801179",
+          "boxName": "Raspberry Pi 15W USB-C Power Supply - Preto",
+          "categoryName": "PC Acessórios",
+          "sellPrice": 5,
+          "cashPrice": 1.2,
+          "exchangePrice": 1.9,
+          "availability": [],
+          "stores": [],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5056561801179"
+        },
+        {
+          "boxId": "0765756931236",
+          "boxName": "Raspberry Pi 15W USB-C Power Supply - Branco",
+          "categoryName": "PC Acessórios",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [],
+          "stores": [],
+          "score": 40,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=0765756931236"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|fifa 06": {
+      "fetchedAt": "2026-12-15T12:24:36.557Z",
+      "query": "FIFA 06",
+      "platform": "GameCube",
+      "confidence": "high",
+      "match": {
+        "boxId": "5030934045766",
+        "boxName": "Fifa 06",
+        "categoryName": "GameCube Jogos",
+        "sellPrice": 5,
+        "cashPrice": 1.2,
+        "exchangePrice": 1.9,
+        "availability": [],
+        "stores": [],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "06"
+        ],
+        "resultNumbering": [
+          "06"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5030934045766"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5030944051955",
+          "boxName": "FIFA 06",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 2,
+          "cashPrice": 0.1,
+          "exchangePrice": 0.2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Lisboa Almirante",
+            "Vila Real Nosso",
+            "Estacao Viana",
+            "Guimaraes Shopping",
+            "Almada Forum",
+            "Forum Montijo",
+            "Barreiro B Planet",
+            "Avenida Sao Joao Da Madeira",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Serra Shopping",
+            "Forum Algarve",
+            "Centro Vasco Da Gama",
+            "Barra Shopping",
+            "Leiria Shopping",
+            "Oeiras Parque",
+            "Forum Castelo Branco"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "06"
+          ],
+          "resultNumbering": [
+            "06"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030944051955"
+        },
+        {
+          "boxId": "5030944047194",
+          "boxName": "FIFA 06",
+          "categoryName": "PSP Jogos",
+          "sellPrice": 2.5,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Leiria Shopping",
+            "Vila Nova de Gaia Republica",
+            "Guimaraes Shopping",
+            "Barreiro B Planet",
+            "Loures Shopping",
+            "Maia Shopping",
+            "Telheiras"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "06"
+          ],
+          "resultNumbering": [
+            "06"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030944047194"
+        },
+        {
+          "boxId": "5030935046762",
+          "boxName": "Fifa 06",
+          "categoryName": "DS Jogos",
+          "sellPrice": 8,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Santa Catarina"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "06"
+          ],
+          "resultNumbering": [
+            "06"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030935046762"
+        },
+        {
+          "boxId": "5030944045756",
+          "boxName": "Fifa 06",
+          "categoryName": "Xbox Jogos",
+          "sellPrice": 2,
+          "cashPrice": 0.3,
+          "exchangePrice": 0.6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Castelo Branco"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "06"
+          ],
+          "resultNumbering": [
+            "06"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5030944045756"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|hardware|nintendo gamecube console violet": {
+      "fetchedAt": "2026-12-15T12:24:37.489Z",
+      "query": "Nintendo GameCube Console Violet",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "0454969500WYC",
+          "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, C",
+          "categoryName": "GameCube Comandos",
+          "sellPrice": 135,
+          "cashPrice": 85,
+          "exchangePrice": 98,
+          "availability": [],
+          "stores": [],
+          "score": 110,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "gamecube"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=0454969500WYC"
+        },
+        {
+          "boxId": "0454969500WYA",
+          "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, A",
+          "categoryName": "GameCube Comandos",
+          "sellPrice": 165,
+          "cashPrice": 103,
+          "exchangePrice": 120,
+          "availability": [],
+          "stores": [],
+          "score": 110,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "gamecube"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=0454969500WYA"
+        },
+        {
+          "boxId": "0454969500WY",
+          "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, B",
+          "categoryName": "GameCube Comandos",
+          "sellPrice": 150,
+          "cashPrice": 94,
+          "exchangePrice": 109,
+          "availability": [],
+          "stores": [],
+          "score": 110,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "gamecube"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=0454969500WY"
+        },
+        {
+          "boxId": "0454969500WBC",
+          "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, C",
+          "categoryName": "GameCube Comandos",
+          "sellPrice": 135,
+          "cashPrice": 85,
+          "exchangePrice": 98,
+          "availability": [],
+          "stores": [],
+          "score": 110,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "gamecube"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=0454969500WBC"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gamecube|game|warioware inc mega party game": {
+      "fetchedAt": "2026-12-15T12:24:38.413Z",
+      "query": "WarioWare, Inc.: Mega Party Game!",
+      "platform": "GameCube",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SLEGGCS343C",
+          "boxName": "Wario Ware Inc. Mega Party Games, Sem Manual, Caixa",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 45,
+          "cashPrice": 20,
+          "exchangePrice": 26,
+          "availability": [],
+          "stores": [],
+          "score": 84.5,
+          "titleScore": 0.545,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS343C"
+        },
+        {
+          "boxId": "SLEGGCS343B",
+          "boxName": "Wario Ware Inc. Mega Party Games, + Manual, Caixa",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 55,
+          "cashPrice": 24,
+          "exchangePrice": 31,
+          "availability": [],
+          "stores": [],
+          "score": 84.5,
+          "titleScore": 0.545,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS343B"
+        },
+        {
+          "boxId": "SLEGGCS343A",
+          "boxName": "Wario Ware Inc. Mega Party Games, Perfeito",
+          "categoryName": "GameCube Raridades",
+          "sellPrice": 70,
+          "cashPrice": 38,
+          "exchangePrice": 47,
+          "availability": [],
+          "stores": [],
+          "score": 84.5,
+          "titleScore": 0.545,
+          "platformMatch": true,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGGCS343A"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "6b4e56ba-fce2-47aa-a6b7-8bae8d701130"
+  "generationId": "eb6e092c-81d8-4e35-96d0-293138b6a569"
 }
