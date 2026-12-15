@@ -1,11 +1,11 @@
 # CeX Portugal vs PriceCharting value scout
 
-Generated: 2026-12-15T13:35:17.434Z
+Generated: 2026-12-15T13:48:57.638Z
 CeX category source: live-facet
 CeX fetch completeness: 16616/16616 (complete)
 CeX online-stock games: 5227
 CeX local catalog: refreshed
-CeX local catalog changes: +3 / -7 / 95 changed products
+CeX local catalog changes: +1 / -1 / 9 changed products
 PriceCharting source: local PAL catalog
 PriceCharting local matches: 3920
 PriceCharting local misses: 1307
