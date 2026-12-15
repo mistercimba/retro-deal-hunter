@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-15T17:49:10.000Z",
-    "catalogGeneratedAt": "2026-12-15T17:49:07.591Z",
+    "generatedAt": "2026-12-15T21:48:57.671Z",
+    "catalogGeneratedAt": "2026-12-15T21:48:56.358Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5228,
+    "currentOnlineCount": 5224,
     "trackedProductCount": 16540,
-    "eventCount": 19,
+    "eventCount": 12,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 10,
-      "OUT_OF_STOCK": 9,
+      "RESTOCK": 4,
+      "OUT_OF_STOCK": 8,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -24,108 +24,48 @@
   "events": [
     {
       "type": "OUT_OF_STOCK",
-      "key": "3DS|045496475178",
-      "at": "2026-12-15T17:49:10.000Z",
+      "key": "DS|5030917082405",
+      "at": "2026-12-15T21:48:57.671Z",
       "freshnessState": "live-confirmed",
-      "platform": "3DS",
-      "boxId": "045496475178",
-      "boxName": "Fire Emblem Echoes: Shadows of Valentia",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496475178"
+      "platform": "DS",
+      "boxId": "5030917082405",
+      "boxName": "Transformers - War For Cybertron, Autobo",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917082405"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "N64|045496870478AB",
+      "at": "2026-12-15T21:48:57.671Z",
+      "freshnessState": "live-confirmed",
+      "platform": "N64",
+      "boxId": "045496870478AB",
+      "boxName": "Pokemon Snap, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496870478AB"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "N64|045496870508AB",
+      "at": "2026-12-15T21:48:57.671Z",
+      "freshnessState": "live-confirmed",
+      "platform": "N64",
+      "boxId": "045496870508AB",
+      "boxName": "Pokemon Stadium - W/ Transfer Pak, + Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=045496870508AB"
     },
     {
       "type": "RESTOCK",
-      "key": "3DS|5603625283954",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "3DS",
-      "boxId": "5603625283954",
-      "boxName": "SpongeBob SquigglePants",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5603625283954"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "GBC|SGBCG085C",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG085C",
-      "boxName": "Crazy Bikers, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG085C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "GBC|SGBCG398C",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "GBC",
-      "boxId": "SGBCG398C",
-      "boxName": "Toca Touring Car Championship, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBCG398C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "NES|013388110162C",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "NES",
-      "boxId": "013388110162C",
-      "boxName": "Duck Tales, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=013388110162C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "NES|045496630423B",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "NES",
-      "boxId": "045496630423B",
-      "boxName": "Donkey Kong Classics, Sem Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496630423B"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS1|SPS1G1383AB",
-      "at": "2026-12-15T17:49:10.000Z",
+      "key": "PS1|SPS1G1270B",
+      "at": "2026-12-15T21:48:57.671Z",
       "freshnessState": "live-confirmed",
       "platform": "PS1",
-      "boxId": "SPS1G1383AB",
-      "boxName": "Final Fantasy VIII (4 Discos), Platinum Ed., + Manual, Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1383AB"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|3455192323210",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "3455192323210",
-      "boxName": "Alias",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3455192323210"
+      "boxId": "SPS1G1270B",
+      "boxName": "Digimon: Digimon World 2003, Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SPS1G1270B"
     },
     {
       "type": "OUT_OF_STOCK",
-      "key": "PS2|5021290035874",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5021290035874",
-      "boxName": "Doctor Who: Top Trumps",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5021290035874"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "PS2|5037930071522",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5037930071522",
-      "boxName": "Midway Arcade Treasures",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5037930071522"
-    },
-    {
-      "type": "RESTOCK",
       "key": "PS2|5055060922873",
-      "at": "2026-12-15T17:49:10.000Z",
+      "at": "2026-12-15T21:48:57.671Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
       "boxId": "5055060922873",
@@ -134,78 +74,68 @@
     },
     {
       "type": "RESTOCK",
-      "key": "PS2|5060050940904",
-      "at": "2026-12-15T17:49:10.000Z",
+      "key": "PS2|SLEGPS2S1669C",
+      "at": "2026-12-15T21:48:57.671Z",
       "freshnessState": "live-confirmed",
       "platform": "PS2",
-      "boxId": "5060050940904",
-      "boxName": "KOF - Maximum Impact",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060050940904"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5060125481936",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5060125481936",
-      "boxName": "Covert Command",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5060125481936"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|5450270007653",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "5450270007653",
-      "boxName": "World Racing",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5450270007653"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|711719277620",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "711719277620",
-      "boxName": "Dark Cloud",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=711719277620"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "PS2|SLEGPS2S1445A",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "PS2",
-      "boxId": "SLEGPS2S1445A",
-      "boxName": "Project Zero 3, Perfeito",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1445A"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Switch|045496429980",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "045496429980",
-      "boxName": "Fire Emblem Warriors: Three Hopes",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=045496429980"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Wii|5055060951248",
-      "at": "2026-12-15T17:49:10.000Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Wii",
-      "boxId": "5055060951248",
-      "boxName": "Moto GP 08",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5055060951248"
+      "boxId": "SLEGPS2S1669C",
+      "boxName": "Silent Hill 2 Directors Cut Platinum Edition (Sem DLC), Sem Manual, Caixa",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=SLEGPS2S1669C"
     },
     {
       "type": "OUT_OF_STOCK",
+      "key": "Switch|0045496426798",
+      "at": "2026-12-15T21:48:57.671Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "0045496426798",
+      "boxName": "Pokemon Sword + Expansion Pass",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=0045496426798"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Switch|3499550376760",
+      "at": "2026-12-15T21:48:57.671Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "3499550376760",
+      "boxName": "Overpass",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=3499550376760"
+    },
+    {
+      "type": "RESTOCK",
+      "key": "Switch|5056635605481",
+      "at": "2026-12-15T21:48:57.671Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Switch",
+      "boxId": "5056635605481",
+      "boxName": "Star Wars Heritage Pack (Sem DLC)",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5056635605481"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii U|45496331528",
+      "at": "2026-12-15T21:48:57.671Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii U",
+      "boxId": "45496331528",
+      "boxName": "Monster Hunter 3 Ultimate",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=45496331528"
+    },
+    {
+      "type": "OUT_OF_STOCK",
+      "key": "Wii|5060034557043",
+      "at": "2026-12-15T21:48:57.671Z",
+      "freshnessState": "live-confirmed",
+      "platform": "Wii",
+      "boxId": "5060034557043",
+      "boxName": "Smiley World Island Challenge",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5060034557043"
+    },
+    {
+      "type": "RESTOCK",
       "key": "Wii|SWIISPOE003",
-      "at": "2026-12-15T17:49:10.000Z",
+      "at": "2026-12-15T21:48:57.671Z",
       "freshnessState": "live-confirmed",
       "platform": "Wii",
       "boxId": "SWIISPOE003",
