@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T09:23:10.728Z
+Generated: 2026-12-15T10:22:32.031Z
 Detail provider: direct-browser
-New candidates received: 98
+New candidates received: 108
 Carried from previous queue: 299
-Review queue considered: 397
-Uncached candidates before retention: 397
+Review queue considered: 407
+Uncached candidates before retention: 407
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 97 (0 stale + 97 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 107 (0 stale + 107 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GBA | 2 jeux Zelda sur Gameboy advance | 195.00 EUR | — | GBA confirmed | 2 jeux Zelda sur Gameboy advance - Le lot comprends 2 jeux ZELDA sortis sur Game boy Advance de Nintendo au Japon : ZELDA FOUR SWORDS + A LINK TO THE PAST ZELDA THE MINISH CAP Langue japonaise mais u… | — | [Open on Vinted](https://www.vinted.pt/items/11186284080-2-jeux-zelda-sur-gameboy-advance) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -36,7 +34,6 @@ Terminal detail failures evicted: 0
 - Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
-- 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot zelda gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 4 Juegos The Legend of Zelda (Nintendo ds y 3ds) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -247,12 +244,12 @@ Terminal detail failures evicted: 0
 - Lot Notice Livret sécurité GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot accessoires et notice - Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot notices GameCube – DK Bongos, Need for Speed Most Wanted, Les Sims Permis de sortir — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu console Nintendo gamecube micro machines — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 manettes filaires compatibles Nintendo GameCube (Mad Catz MicroCON + bleue) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux Nintendo game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot notices GameCube – DK Bongos, Need for Speed Most Wanted, Les Sims Permis de sortir — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Sims Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack dos mandos Bigben compatible Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +322,8 @@ Terminal detail failures evicted: 0
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Sacoche pochette housse transport Switch 2 Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- 2 jeux Zelda sur Gameboy advance — Vinted public item returned HTTP 404; removed from persistent queue

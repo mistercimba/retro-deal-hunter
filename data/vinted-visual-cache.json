@@ -1,6 +1,84 @@
 {
   "version": 1,
   "entries": {
+    "cae66252a5cf3189ffbec9fe59a357e6b54332460b54679eff8e9edad12d3fdb": {
+      "createdAt": "2026-12-15T10:24:10.635Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Tom Clancy's Splinter Cell: Double Agent",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "ad8b34e8752ed75edce17b62f7318a2044f1e0ff916a489ab0d2d03b99b73122": {
+      "createdAt": "2026-12-15T10:24:03.503Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Resident Evil 4",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "91a11d1cb285b9965e196edc27f9d582c083fe99ea707c7bc207270823a6f25c": {
+      "createdAt": "2026-12-15T10:23:56.493Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Nintendo Wii Console",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo Wii Remote",
+          "platform": "Wii",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "e7865623aadf26d3cb7f6516280592273ca72a576436141f6cd08b050e5bf2c5": {
       "createdAt": "2026-12-15T09:24:25.142Z",
       "model": "gemini-3.5-flash-lite",
@@ -88678,5 +88756,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-15T09:24:25.142Z"
+  "updatedAt": "2026-12-15T10:24:10.635Z"
 }
