@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T20:25:48.635Z",
+    "generatedAt": "2026-12-15T23:25:37.950Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 257,
+    "feedbackSuppressedCount": 260,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 165,
-      "terminal-card:per-item-catalogue": 13,
-      "terminal-card:standalone-accessory": 77,
+      "terminal-card:unsupported-platform": 162,
+      "terminal-card:per-item-catalogue": 15,
+      "terminal-card:standalone-accessory": 81,
       "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1589,
+    "directLinksFound": 1559,
     "candidates": 2,
-    "eligible": 100,
+    "eligible": 75,
     "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19745,
-    "reviewQueueRemaining": 19745,
+    "detailDeferred": 19749,
+    "reviewQueueRemaining": 19749,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -51,12 +51,12 @@
           "label": "Zelda NES",
           "query": "zelda nes",
           "pageCap": 4,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 2,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 81,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -129,7 +129,7 @@
           "query": "lote ps1",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 78,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -140,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 81,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -251,7 +251,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -262,7 +262,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -273,7 +273,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -284,7 +284,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 81,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -304,11 +304,11 @@
           "label": "Console Lead",
           "query": "nintendo wii consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
+          "pagesFetched": 2,
+          "uniqueIds": 81,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
@@ -317,7 +317,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -327,7 +327,7 @@
           "query": "zelda jogo nintendo",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 42,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -339,7 +339,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -350,7 +350,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -372,7 +372,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 43,
-          "seenStreak": 1,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -416,7 +416,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -437,7 +437,7 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -448,7 +448,7 @@
           "query": "jogos playstation 1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 52,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -459,7 +459,7 @@
           "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 52,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,45 +469,44 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 94,
-      "attemptedListings": 4,
-      "completedThisRun": 82,
-      "cacheHitsThisRun": 78,
+      "queuedForVisual": 96,
+      "attemptedListings": 6,
+      "completedThisRun": 95,
+      "cacheHitsThisRun": 89,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 12,
+      "deferredThisRun": 1,
       "noImagesThisRun": 0,
-      "imagesSelected": 24,
+      "imagesSelected": 28,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 46866,
+      "elapsedMs": 54714,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 1,
-        "fallbackApiRequests": 7,
-        "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 3,
-        "transientRetries": 3,
+        "primaryApiRequests": 2,
+        "fallbackApiRequests": 6,
+        "primaryTransientRetries": 1,
+        "fallbackTransientRetries": 0,
+        "transientRetries": 1,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 219,
-        "deferred": 12,
-        "no-images": 1
+        "completed": 224,
+        "deferred": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
@@ -518,307 +517,6 @@
     }
   },
   "items": [
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLjPv",
-      "url": "https://www.olx.pt/d/anuncio/lote-8-jogos-nintendo-3ds-mario-kart-7-animal-crossing-e-mais-IDJLjPv.html",
-      "title": "Lote 8 jogos Nintendo 3DS: Mario Kart 7, Animal Crossing e mais",
-      "description": "Lote de 8 jogos originais para Nintendo 3DS/DS, incluindo Mario Kart 7, Animal Crossing New Leaf, Luigi's Mansion 2, New Super Mario Bros 2 e Donkey Kong Country Returns 3D (lista completa nas fotos). Todos testados e a funcionar. Barcelos. Entrego em mão ou envio. Aceito propostas razoáveis.",
-      "price": 119,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/joynltump24p3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/joynltump24p3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/1z3ttspyycaf2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ojp84n8j0urj-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/k43te8zpr37r-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/p0zpf09eo5st1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/joynltump24p3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-15T20:33:02.342Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote 8 jogos Nintendo 3DS: Mario Kart 7, Animal Crossing e mais",
-        "advertisedPlatform": "3DS",
-        "advertisedPrice": 119,
-        "currency": "EUR",
-        "description": "Lote de 8 jogos originais para Nintendo 3DS/DS, incluindo Mario Kart 7, Animal Crossing New Leaf, Luigi's Mansion 2, New Super Mario Bros 2 e Donkey Kong Country Returns 3D (lista completa nas fotos). Todos testados e a funcionar. Barcelos. Entrego em mão ou envio. Aceito propostas razoáveis.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/joynltump24p3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/1z3ttspyycaf2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ojp84n8j0urj-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/k43te8zpr37r-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/p0zpf09eo5st1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/joynltump24p3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 8,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "New Super Mario Bros. 2",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Donkey Kong Country Returns 3D",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mario Kart 7",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Luigi's Mansion 2",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Animal Crossing: New Leaf",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Tomodachi Life",
-            "platform": "3DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "New Super Mario Bros.",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Mario Party DS",
-            "platform": "DS",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote 8 jogos Nintendo 3DS: Mario Kart 7, Animal Crossing e mais",
-          "advertisedPlatform": "3DS",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "3DS",
-      "identifiedTarget": "3DS",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo 3ds",
-          "overlapTerms": [
-            "lote",
-            "3ds"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "overlapTerms": [
-            "3ds"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 90,
-      "effectivePrice": 119,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 119,
-        "effectivePrice": 119,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo ds"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo 3ds"
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds"
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 119,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 119,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-13T23:25:46.614Z",
-        "detailSelectedAt": "2026-12-15T20:30:57.405Z",
-        "detailFetchedAt": "2026-12-15T20:33:02.342Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 15
-      }
-    },
     {
       "detailSchemaVersion": 5,
       "id": "IDAKbZM",
@@ -865,7 +563,53 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "accessory",
+            "label": "Game Boy Battery Cover",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Game Boy Color Battery Cover",
+            "platform": "GBC",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Game Boy Advance Battery Cover",
+            "platform": "GBA",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -892,9 +636,8 @@
             "message": "Description states 7.5 EUR per item; advertised price is not a whole-lot price."
           }
         ],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "GBA",
       "identifiedTarget": "GBA",
@@ -908,15 +651,6 @@
           "query": "game boy advance sp",
           "overlapTerms": [
             "boy",
-            "advance"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
-          "overlapTerms": [
-            "gameboy",
             "advance"
           ],
           "confidenceBonus": 5
@@ -939,10 +673,6 @@
         {
           "label": "Console Lead",
           "query": "game boy advance sp"
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp"
         }
       ],
       "verdict": "REVIEW",
@@ -978,7 +708,172 @@
         "recommendationBlocked": false,
         "blockerReason": null
       }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLpqX",
+      "url": "https://www.olx.pt/d/anuncio/legend-of-zelda-ocarina-of-time-IDJLpqX.html",
+      "title": "Legend of Zelda - Ocarina of Time",
+      "description": "Jogo da série The Legend of Zelda para a consola Nintendo Switch 2, comprado novo no primeiro dia e vendo em excelente estado. Vendo em mãos na zona da Figueira da Foz. Não estou interessado em trocas.",
+      "price": 50,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-15T20:32:38.384Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Legend of Zelda - Ocarina of Time",
+        "advertisedPlatform": null,
+        "advertisedPrice": 50,
+        "currency": "EUR",
+        "description": "Jogo da série The Legend of Zelda para a consola Nintendo Switch 2, comprado novo no primeiro dia e vendo em excelente estado. Vendo em mãos na zona da Figueira da Foz. Não estou interessado em trocas.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Ocarina of Time",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.5,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": true,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: Ocarina of Time",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.5,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": true,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Legend of Zelda - Ocarina of Time",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 125,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 40,
+      "effectivePrice": 50,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 50,
+        "effectivePrice": 50,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 50,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 50,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-15T11:25:31.503Z",
+        "detailSelectedAt": "2026-12-15T11:31:32.461Z",
+        "detailFetchedAt": "2026-12-15T20:32:38.384Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
     }
   ],
-  "generationId": "13d9e7b9-bce3-4ab7-adcd-16abfbe0661c"
+  "generationId": "b988a17a-c86a-43d2-9779-74dc1ac62bb5"
 }
