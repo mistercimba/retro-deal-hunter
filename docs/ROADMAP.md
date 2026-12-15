@@ -453,10 +453,29 @@ This repair adds no marketplace queries or source-side budget and does not alter
 
 ## NEXT ACTION
 
-### Avaliação de cada anúncio nos alertas do Discord (#30) — passo 3 de 3
+### Discord: só Wishlist, acompanhados e muito baratos (#40)
+
+**Priority:** P1 — pedido do owner (15/12)
+**State:** PR em revisão; depois do merge, confirmar as próximas runs Vinted (:20), OLX (:23) e CeX (:40)
+
+**Factos (15/12):** 35 resumos nas últimas 24 h (Vinted 17×/dia, OLX 8×, CeX 6×; cada um até 3 mensagens). O resumo Vinted das 12:21 tinha 17 destaques (9 Zelda, 4 lotes, 3 consolas, 1 jogo) e 4 328 caracteres. Alertas imediatos 🔥: 8 entregues desde 22/10. O owner deixou de ler os resumos e pediu para tirar as preferências fixas.
+
+**Mudança (`scripts/discord-digest.mjs`):**
+- saem do resumo ⭐ Zelda, ⭐ Lotes, 🕹️ Consolas, «⭐ Alvos prioritários» CeX, os negócios do shortlist, as linhas «↳» de avaliação (#30) e o rodapé de contagens;
+- ficam, uma linha por jogo com o título como link: 👀 «Acompanhar», 🎯 Wishlist até ao teto (e as suas descidas de preço), 🔥 alertas CeX com veredicto BUY (não WATCH);
+- «muito barato» no Vinted/OLX continua a ser só o alerta imediato (Strong Deal / GRANDA BLAST), sem repetição no resumo;
+- run sem nada disto → nenhuma mensagem (`QUIET_WHEN_EMPTY`).
+
+**Hipóteses:** o volume passa a depender só do tamanho e dos tetos da Wishlist (não medido: a Wishlist é privada). Os vários «Zelda A Link to the Past GBA» a 9,99 € classificados GRANDA BLAST a 15/12 parecem reproduções; um filtro anti-repro pode ser preciso antes de confiar nos 🔥.
+
+**Fora deste passo:** as pesquisas Zelda/lotes/consolas (`scripts/targets/`) e a valorização dos destaques (`vintedHighlightsToValue`) continuam iguais; retirá-las é um passo separado, com o teste dourado.
+
+---
+
+**Concluído — Avaliação de cada anúncio nos alertas do Discord (#30).** A linha «↳» deixou de ir para o Discord em #40; `listing-evaluation.mjs` e a avaliação no shortlist ficam. Histórico abaixo.
 
 **Priority:** P1 — pedido do owner (10/12)
-**State:** passos 1 (#31), 2 (#32) e 2b (#33) integrados; passo 3 (origem do shortlist) em revisão
+**State:** passos 1 (#31), 2 (#32), 2b (#33) e 3 integrados
 
 Facto: o Discord só mostra avaliação na secção «🔥 Negócios»; Wishlist e alvos prioritários vão sem veredicto. No `deal-shortlist.json` de 10/12, 4 dos 10 «negócios» eram falsos (só o manual, pack com bolsa de exposição, duas edições japonesas). Decisão do owner: avaliação determinística com os dados existentes (opção 1), sem IA por agora.
 
