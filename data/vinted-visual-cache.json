@@ -1,6 +1,84 @@
 {
   "version": 1,
   "entries": {
+    "a40cc5fc7a49e3971872650802429d41555e09ceedbaa2adededeb0b640ca116": {
+      "createdAt": "2026-12-15T16:23:18.256Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "accessory",
+          "label": "Nintendo GameCube Microphone",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "3ca2206e153b60a9b1d5b3411efc5a2c1e189122911825fb30fd749849c39d11": {
+      "createdAt": "2026-12-15T16:23:06.344Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Ocarina of Time 3D",
+          "platform": "Nintendo 3DS",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "0129e1acc2e44f3c41dc5830a14a8bf74cec9fa69936af4f3242adc07968df48": {
+      "createdAt": "2026-12-15T16:23:04.070Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Zelda II: The Adventure of Link",
+          "platform": "NES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "Nintendo NES Official Dust Sleeve",
+          "platform": "NES",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "db2d3695633ca82484f85c3ee7d72a3a0d171d1a88b1a0af607a283c83f3bbd0": {
       "createdAt": "2026-12-15T15:24:00.029Z",
       "model": "gemini-3.5-flash-lite",
@@ -90226,5 +90304,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-15T15:24:00.029Z"
+  "updatedAt": "2026-12-15T16:23:18.256Z"
 }
