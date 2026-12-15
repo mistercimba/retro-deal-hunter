@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T22:23:50.893Z",
-    "sourceReviewGeneratedAt": "2026-12-15T22:22:56.876Z",
-    "sourceCandidatesGeneratedAt": "2026-12-15T22:21:27.535Z",
+    "generatedAt": "2026-12-15T23:23:28.943Z",
+    "sourceReviewGeneratedAt": "2026-12-15T23:22:48.345Z",
+    "sourceCandidatesGeneratedAt": "2026-12-15T23:21:27.652Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 81,
-    "visualInputCount": 82,
+    "freshCandidateInputCount": 58,
+    "visualInputCount": 59,
     "enabled": true,
-    "eligibleCount": 82,
+    "eligibleCount": 59,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 75,
-      "bundle": 4,
-      "other": 2
+      "zelda-nes": 1,
+      "zelda-other": 2,
+      "gamecube": 1,
+      "ps1-ps2": 55,
+      "bundle": 0,
+      "other": 0
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 0,
-      "ps1-ps2": 4,
-      "bundle": 1,
+      "zelda-nes": 1,
+      "zelda-other": 2,
+      "gamecube": 1,
+      "ps1-ps2": 2,
+      "bundle": 0,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 71,
-      "bundle": 3,
-      "other": 2
+      "ps1-ps2": 53,
+      "bundle": 0,
+      "other": 0
     },
     "completedCount": 6,
     "failedCount": 0,
     "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 76,
+    "deferredByBudget": 53,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 3,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 2,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,511 +75,57 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 6,
+    "promotedVisualOnlyReviewCount": 5
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "10595323103",
-      "title": "Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve",
-      "price": "220.00",
+      "listingId": "11223397381",
+      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
+      "price": "34.99",
       "currency": "EUR",
-      "platform": "GBA SP",
-      "url": "https://www.vinted.pt/items/10595323103-pack-nintendo-game-boy-advance-sp-edition-zelda-triforce-jeu-zelda-the-minish-cap-batterie-neuve",
-      "components": [
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11223397381-the-legend-of-zelda-collection-gba-7-jeux-en-1",
+      "components": [],
+      "risks": [
         {
-          "label": "Bigben AC Adaptor for Game Boy Advance SP",
-          "type": "accessory",
-          "platform": "GBA",
+          "type": "fake-risk",
+          "label": "Unofficial bootleg / reproduction multi-game cartridge",
+          "platform": null,
           "edition": null,
           "region": null,
-          "confidence": 0.99,
+          "confidence": 0.95,
           "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "Game Boy Advance SP Zelda Edition",
-          "type": "console",
-          "platform": "GBA",
-          "edition": "Zelda Edition",
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "sourceImageIndexes": [
-            1
-          ]
-        },
-        {
-          "label": "The Legend of Zelda: The Minish Cap",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 5,
-          "sourceImageIndexes": [
-            5
-          ]
+          "count": 0,
+          "excluded": false,
+          "blocksAutomatedValuation": true,
+          "reproRisk": true,
+          "fakeRisk": true,
+          "packagingOnly": false
         }
       ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve - Vend cet ensemble rétro Nintendo authentique comprenant :",
-            "quantity": 1,
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Console Game Boy Advance SP (Modèle AGS-001) - Édition Limitée Zelda / Triforce : Version originale européenne (Code C/AGS-EUR à l'arrière). La console fonctionne parfaitement. La coque dorée d'origine présente des rayures d'usage visibles sur le dessus et l'arrière (voir photos), mais l'intérieur (touches, écran, logo Triforce) est propre.",
-            "quantity": 1,
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Batterie Neuve : La batterie d'origine qui ne tenait plus la charge a été remplacée par une batterie neuve. La console dispose ainsi d'une excellente autonomie pour jouer de longues heures sans coupure.",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Jeu \"The Legend of Zelda : The Minish Cap\" (Cartouche seule) : Version officielle et authentique européenne (Code de sécurité AGB-BZMP-EUR). L'étiquette est en très bon état. Le jeu se lance parfaitement.",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Chargeur secteur : De la marque Bigben Interactive, parfaitement fonctionnel et compatible avec la console.",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Bigben AC Adaptor for Game Boy Advance SP",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "Game Boy Advance SP Zelda Edition",
-            "platform": "GBA",
-            "edition": "Zelda Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 1,
-            "sourceImageIndexes": [
-              1
-            ]
-          },
-          {
-            "title": "The Legend of Zelda: The Minish Cap",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 5,
-            "sourceImageIndexes": [
-              5
-            ]
-          }
-        ],
-        "parsedComponentCount": 8,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "bullet",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 220,
-        "signals": {
-          "totalUnits": 8,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 27.5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0364
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 220,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GBA SP",
-        "category": "gba-sp",
-        "label": "GBA SP",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "7e1a97ebca54216da92c02ad911be6a40c43521207368e02f510b41c4f92fde5"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11230696829",
-      "title": "Lot 11 jeux PlayStation (PS1, PS2, PSP) + Manette sans fil PS3",
-      "price": "50.00",
-      "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11230696829-lot-11-jeux-playstation-ps1-ps2-psp-manette-sans-fil-ps3",
-      "components": [
-        {
-          "label": "PlayStation 3 Wireless Controller",
-          "type": "accessory",
-          "platform": "PS3",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Ace Combat X: Skies of Deception",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Air Conflicts",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Crash Bandicoot: The Wrath of Cortex",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Platinum",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Driver 2",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "LocoRoco",
-          "type": "game",
-          "platform": "PSP",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "MediEvil II",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Onimusha 3: Demon Siege",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Sonic Unleashed",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Tomb Raider III",
-          "type": "game",
-          "platform": "PlayStation",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "PlayStation 3 Wireless Controller",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Ace Combat X: Skies of Deception",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Air Conflicts",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Crash Bandicoot: The Wrath of Cortex",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Driver 2",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "LocoRoco",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "MediEvil II",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Onimusha 3: Demon Siege",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Sonic Unleashed",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Tomb Raider III",
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 10,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 50,
-        "signals": {
-          "totalUnits": 10,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
+      "blockingAutomatedValuation": true,
+      "visualBundleValuable": false,
+      "visualBundleParse": null,
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d99f496a882029b5c8282c6a6c28c457148f7f275f3f4760b1a47df2589ef851"
+      "visualInputFingerprint": "decdc5c26195d726e519b34a548552e99201231f021882fcdf6b4f6996125062"
     },
     {
       "source": "vinted",
-      "listingId": "11230645868",
-      "title": "PS2 Buzz! Le quizz Musical complet",
-      "price": "3.00",
+      "listingId": "11230991446",
+      "title": "The Legend of Zelda – Nintendo NES – Cartouche dorée FRA + étui Nintendo",
+      "price": "89.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11230645868-ps2-buzz-le-quizz-musical-complet",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11230991446-the-legend-of-zelda-nintendo-nes-cartouche-doree-fra-etui-nintendo",
       "components": [
         {
-          "label": "Buzz! Le Quizz Musical",
+          "label": "The Legend of Zelda",
           "type": "game",
-          "platform": "PS2",
+          "platform": "NES",
           "edition": null,
-          "region": null,
+          "region": "FRA",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -593,8 +139,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Buzz! Le Quizz Musical",
-            "platform": "PS2",
+            "title": "The Legend of Zelda",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -618,13 +164,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 3,
+        "effectiveListingPrice": 89,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3,
+          "bundleUnitPrice": 89,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
+          "identifiedValueDensity": 0.0112
         },
         "evidence": {
           "positive": {
@@ -633,7 +179,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3,
+            "listingWideAskingPrice": 89,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -641,35 +187,59 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c710db0d5aafbda936de06d893379c7ddd9b2dec499ddd2c6ea82077922c3952"
+      "visualInputFingerprint": "31a8232ecc9606730ccb35f529c9aaca4c5655286f125ae88c59269a3684ad8a"
     },
     {
       "source": "vinted",
-      "listingId": "11230616374",
-      "title": "PlayStation 2 slim",
-      "price": "30.00",
+      "listingId": "11213412873",
+      "title": "Lot 4 jeux PS2 – Tekken 4, Metal Gear Solid 2, Rayman, Truck Me Harder",
+      "price": "15.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11230616374-playstation-2-slim",
+      "url": "https://www.vinted.pt/items/11213412873-lot-4-jeux-ps2-tekken-4-metal-gear-solid-2-rayman-truck-me-harder",
       "components": [
         {
-          "label": "PlayStation 2 Slim AC Adapter",
-          "type": "accessory",
+          "label": "Metal Gear Solid 2: Sons of Liberty",
+          "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "PlayStation 2 Slim",
-          "type": "console",
+          "label": "Rayman Contre les Lapins Cretins",
+          "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tekken 4",
+          "type": "game",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Truck Me Harder",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -683,21 +253,50 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 Slim AC Adapter",
+            "title": "Metal Gear Solid 2: Sons of Liberty",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "PlayStation 2 Slim",
+            "title": "Rayman Contre les Lapins Cretins",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tekken 4",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Truck Me Harder",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -711,16 +310,298 @@
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 4,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 30,
+        "effectiveListingPrice": 15,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 3.75,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2667
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 15,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "d7fe6b8f11c6f1b3aa5e21324d4361ef9b0cbb8a0d90e25fff91113de4d2eca2"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11231082326",
+      "title": "Catalogo Originale Nintendo 2001 GiG – Game Boy Color, Pokémon, Zelda, N64",
+      "price": "20.00",
+      "currency": "EUR",
+      "platform": "GBC",
+      "url": "https://www.vinted.pt/items/11231082326-catalogo-originale-nintendo-2001-gig-game-boy-color-pokemon-zelda-n64",
+      "components": [
+        {
+          "label": "Nintendo Catalogo 2001",
+          "type": "accessory",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo Catalogo 2001",
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 20,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.05
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "1a6093b1e99011701411ac08b16ca9b038281e4bda93a46a8b276ae4e49563c4"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11230837723",
+      "title": "Fifa 07 : à saisir pour console PS2 !",
+      "price": "2.90",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11230837723-fifa-07-a-saisir-pour-console-ps2",
+      "components": [
+        {
+          "label": "FIFA 07",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "FIFA 07",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 2.9,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 2.9,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.3448
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 2.9,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "174e2a116ae13b621da07fdccb97f3d2b95a650dc549460462f3e8f3249bb584"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11231252457",
+      "title": "Console Nintendo GameCube Viola DOL-001 PAL + 2 Giochi + Cavo AV (Non Testata)",
+      "price": "45.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11231252457-console-nintendo-gamecube-viola-dol-001-pal-2-giochi-cavo-av-non-testata",
+      "components": [
+        {
+          "label": "AV Cable",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Super Mario Strikers",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "AV Cable",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Super Mario Strikers",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 45,
+        "signals": {
+          "totalUnits": 3,
           "boxedUnits": 0,
           "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
@@ -733,7 +614,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
+            "listingWideAskingPrice": 45,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -741,90 +622,12 @@
         }
       },
       "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
+        "platform": "GameCube",
+        "category": "gamecube",
+        "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "2d9e0104b7e0ca6f65573645376d98cc85dd0980779e3d95f0ffd0230737ad53"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11185689825",
-      "title": "24 The Game PS2 PlayStation 2 complete with manual tested (129)",
-      "price": "3.95",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11185689825",
-      "components": [
-        {
-          "label": "24 The Game",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "24 The Game",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 3.95,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 3.95,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2532
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.95,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "b6bb3594f8af2602ca5f5e857e65dc0c4463b4d9120a0703f060d20ca054b6f4"
+      "visualInputFingerprint": "ad884b6869419b98675b5548fa911e7772ed378f29d92fc7bb60c3314864d2ed"
     }
   ]
 }

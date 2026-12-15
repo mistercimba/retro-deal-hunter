@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T22:22:56.876Z
+Generated: 2026-12-15T23:22:48.345Z
 Detail provider: direct-browser
-New candidates received: 102
+New candidates received: 65
 Carried from previous queue: 299
-Review queue considered: 401
-Uncached candidates before retention: 401
+Review queue considered: 364
+Uncached candidates before retention: 364
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 101 (0 stale + 101 over capacity)
+Evicted by queue retention: 64 (0 stale + 64 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA SP | Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve | 220.00 EUR | — | GBA SP explicit/inferred in search listing | Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve - Vend cet ensemble rétro Nintendo authentique comprenant : • Console Game Boy Advance SP (Modèle … | — | [Open on Vinted](https://www.vinted.pt/items/10595323103-pack-nintendo-game-boy-advance-sp-edition-zelda-triforce-jeu-zelda-the-minish-cap-batterie-neuve) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette compilation. Une cartouche unique. Cette compilation Zelda réunit le plus grand nombre de titres jamais publiés sur GBA … | — | [Open on Vinted](https://www.vinted.pt/items/11223397381-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Dépliant Nintendo Power nes américain vintage - Zelda et Blaster Master — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Power nes usa - Insert Castlevania 2 Zelda - pmg-qu-usa - Vintage 1989 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -75,6 +74,7 @@ Terminal detail failures evicted: 0
 - 🇪🇸 Caja original The Legend of Zelda NES España — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR — remains in bounded persistent queue; detail budget exhausted for this run
 - zelda II the adventure of link nes – cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda – Nintendo NES – Cartouche dorée FRA + étui Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Gold Cartridge Nintendo Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,4 +324,4 @@ Terminal detail failures evicted: 0
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo console Game Cube Violette (DOL-001 EUR) — remains in bounded persistent queue; detail budget exhausted for this run
-- PlayStation 2 slim — remains in bounded persistent queue; detail budget exhausted for this run
+- Catalogo Originale Nintendo 2001 GiG – Game Boy Color, Pokémon, Zelda, N64 — remains in bounded persistent queue; detail budget exhausted for this run
