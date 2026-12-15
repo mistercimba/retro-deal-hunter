@@ -1,18 +1,18 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-15T05:48:51.550Z",
-    "catalogGeneratedAt": "2026-12-15T05:48:50.100Z",
+    "generatedAt": "2026-12-15T09:49:03.025Z",
+    "catalogGeneratedAt": "2026-12-15T09:49:01.214Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
-    "currentOnlineCount": 5230,
+    "currentOnlineCount": 5231,
     "trackedProductCount": 16539,
-    "eventCount": 0,
+    "eventCount": 1,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 0,
+      "RESTOCK": 1,
       "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
@@ -21,5 +21,16 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": []
+  "events": [
+    {
+      "type": "RESTOCK",
+      "key": "DS|5030917096648",
+      "at": "2026-12-15T09:49:03.025Z",
+      "freshnessState": "live-confirmed",
+      "platform": "DS",
+      "boxId": "5030917096648",
+      "boxName": "Call Of Duty Modern Warfare 3",
+      "cexUrl": "https://pt.webuy.com/product-detail?id=5030917096648"
+    }
+  ]
 }

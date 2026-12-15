@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T05:48:50.100Z",
+  "generatedAt": "2026-12-15T09:49:01.214Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -29895,10 +29895,15 @@
       "sellPrice": 18,
       "cashPrice": 6,
       "exchangePrice": 8,
-      "online": false,
-      "inStore": false,
-      "availability": [],
-      "stores": [],
+      "online": true,
+      "inStore": true,
+      "availability": [
+        "Disponível em loja",
+        "Disponível online"
+      ],
+      "stores": [
+        "Telheiras"
+      ],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5030917096648"
     },
     {
@@ -738155,24 +738160,23 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-15T01:48:55.761Z",
-    "addedOnlineCount": 0,
+    "previousGeneratedAt": "2026-12-15T05:48:50.100Z",
+    "addedOnlineCount": 1,
     "removedOnlineCount": 0,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 4,
-    "changedProductCount": 4,
-    "addedOnlineKeys": [],
+    "availabilityChangedCount": 1,
+    "changedProductCount": 1,
+    "addedOnlineKeys": [
+      "DS|5030917096648"
+    ],
     "removedOnlineKeys": [],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "PS2|5030917047855",
-      "PS2|5060138435841",
-      "Switch|045496429065",
-      "Wii|4012927091678"
+      "DS|5030917096648"
     ]
   }
 }
