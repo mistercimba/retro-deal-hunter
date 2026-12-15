@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T21:22:29.569Z
+Generated: 2026-12-15T22:22:56.876Z
 Detail provider: direct-browser
-New candidates received: 79
+New candidates received: 102
 Carried from previous queue: 299
-Review queue considered: 378
-Uncached candidates before retention: 378
+Review queue considered: 401
+Uncached candidates before retention: 401
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 78 (0 stale + 78 over capacity)
+Evicted by queue retention: 101 (0 stale + 101 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | The Legend of Zelda: Collector's Edition - Nintendo GameCube (Mario Kart Bundle, PAL) | 25.00 EUR | — | GameCube explicit/inferred in search listing | The Legend of Zelda: Collector's Edition - Nintendo GameCube (Mario Kart Bundle, PAL) - Nintendo GameCube bonus disc The Legend of Zelda: Collector's Edition with its own manual, complete as supplied… | — | [Open on Vinted](https://www.vinted.pt/items/11193596774-the-legend-of-zelda-collectors-edition-nintendo-gamecube-mario-kart-bundle-pal) |
+| Zelda GBA SP | Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve | 220.00 EUR | — | GBA SP explicit/inferred in search listing | Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve - Vend cet ensemble rétro Nintendo authentique comprenant : • Console Game Boy Advance SP (Modèle … | — | [Open on Vinted](https://www.vinted.pt/items/10595323103-pack-nintendo-game-boy-advance-sp-edition-zelda-triforce-jeu-zelda-the-minish-cap-batterie-neuve) |
 
 ## Deferred
 
@@ -46,7 +46,6 @@ Terminal detail failures evicted: 0
 - Wii U pack premium the legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - lot game boy advance coque et vitre neuve jeux Pokémon émeraude, vert feuille et Zelda. — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack Nintendo Game Boy Advance SP Édition Zelda Triforce + Jeu Zelda The Minish Cap + Batterie Neuve — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,4 @@ Terminal detail failures evicted: 0
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo console Game Cube Violette (DOL-001 EUR) — remains in bounded persistent queue; detail budget exhausted for this run
+- PlayStation 2 slim — remains in bounded persistent queue; detail budget exhausted for this run
