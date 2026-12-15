@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T02:23:58.407Z",
+    "generatedAt": "2026-12-15T05:23:51.458Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 242,
+    "feedbackSuppressedCount": 243,
     "feedbackSuppressedReasons": {
       "terminal-card:unsupported-platform": 161,
       "terminal-card:per-item-catalogue": 9,
-      "terminal-card:standalone-accessory": 70,
+      "terminal-card:standalone-accessory": 71,
       "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1519,
-    "candidates": 0,
-    "eligible": 92,
-    "newCandidates": 0,
+    "directLinksFound": 1523,
+    "candidates": 3,
+    "eligible": 112,
+    "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19666,
-    "reviewQueueRemaining": 19666,
+    "detailDeferred": 19657,
+    "reviewQueueRemaining": 19657,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -338,7 +338,7 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
+          "uniqueIds": 52,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
@@ -360,7 +360,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 82,
+          "uniqueIds": 81,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -371,7 +371,7 @@
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 96,
+          "uniqueIds": 93,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -469,28 +469,28 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 101,
+      "queuedForVisual": 96,
       "attemptedListings": 7,
-      "completedThisRun": 95,
-      "cacheHitsThisRun": 89,
+      "completedThisRun": 84,
+      "cacheHitsThisRun": 77,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 6,
+      "deferredThisRun": 12,
       "noImagesThisRun": 0,
-      "imagesSelected": 32,
+      "imagesSelected": 35,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 100294,
+      "elapsedMs": 46494,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 5,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
@@ -500,23 +500,751 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 233,
+        "completed": 240,
         "no-images": 1,
-        "deferred": 6
+        "deferred": 12
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 0,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
-  "items": [],
-  "generationId": "f66bc5b3-434d-41f3-9a5c-b139c3de69f5"
+  "items": [
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJdCJv",
+      "url": "https://www.olx.pt/d/anuncio/lote-1-de-jogos-ps2-IDJdCJv.html",
+      "title": "Lote 1 de Jogos PS2",
+      "description": "Lote de Jogos da PlayStation 2: - Narnia - 2€ - Tourist Trophy - 2,5€ - The Golden Compass - 2€ - Championship Manager - 1,5€ - Pirates of the Caribbean - VENDIDO Todos com caixa e manual de instruções originais. Tenho mais jogos para PS2 anunciados. Entrego em mãos na zona de Lisboa. Envio para todo o país por correio normal ou registado. Portes a cargo do comprador.",
+      "price": 2,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/3a13kitgui7v3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3a13kitgui7v3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/m9j6hzuu4d0d2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/1repabvzmcos2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dw3cz9wkcds62-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/c95csg72s6d11-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3a13kitgui7v3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-15T05:31:50.581Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote 1 de Jogos PS2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 2,
+        "currency": "EUR",
+        "description": "Lote de Jogos da PlayStation 2: - Narnia - 2€ - Tourist Trophy - 2,5€ - The Golden Compass - 2€ - Championship Manager - 1,5€ - Pirates of the Caribbean - VENDIDO Todos com caixa e manual de instruções originais. Tenho mais jogos para PS2 anunciados. Entrego em mãos na zona de Lisboa. Envio para todo o país por correio normal ou registado. Portes a cargo do comprador.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3a13kitgui7v3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/m9j6hzuu4d0d2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/1repabvzmcos2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dw3cz9wkcds62-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/c95csg72s6d11-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3a13kitgui7v3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tourist Trophy",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Golden Compass",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Championship Manager 5",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Pirates of the Caribbean: At World's End",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "PS2 games lot",
+            "platform": "PS2",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 5,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote 1 de Jogos PS2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote ps2",
+          "overlapTerms": [
+            "lote",
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote ps1",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 2,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 2,
+        "effectivePrice": 2,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote ps2"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote ps1"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 2,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 2,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 2,
+            "status": "unknown",
+            "evidence": "Lote de Jogos da PlayStation 2: - Narnia - 2€ - Tourist Trophy - 2,5€ - The Golden Compass - 2€ - Championship Manager - 1,5€ - Pirates of the Caribbean - VENDIDO Todos com caixa e manual de instruções originais. Tenho m"
+          },
+          {
+            "priceEur": 2.5,
+            "status": "unknown",
+            "evidence": "Lote de Jogos da PlayStation 2: - Narnia - 2€ - Tourist Trophy - 2,5€ - The Golden Compass - 2€ - Championship Manager - 1,5€ - Pirates of the Caribbean - VENDIDO Todos com caixa e manual de instruções originais. Tenho m"
+          },
+          {
+            "priceEur": 2,
+            "status": "unknown",
+            "evidence": "Lote de Jogos da PlayStation 2: - Narnia - 2€ - Tourist Trophy - 2,5€ - The Golden Compass - 2€ - Championship Manager - 1,5€ - Pirates of the Caribbean - VENDIDO Todos com caixa e manual de instruções originais. Tenho m"
+          },
+          {
+            "priceEur": 1.5,
+            "status": "unknown",
+            "evidence": "Lote de Jogos da PlayStation 2: - Narnia - 2€ - Tourist Trophy - 2,5€ - The Golden Compass - 2€ - Championship Manager - 1,5€ - Pirates of the Caribbean - VENDIDO Todos com caixa e manual de instruções originais. Tenho m"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-12T14:25:40.163Z",
+        "detailSelectedAt": "2026-12-12T17:30:52.470Z",
+        "detailFetchedAt": "2026-12-15T05:31:50.581Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJdCMf",
+      "url": "https://www.olx.pt/d/anuncio/lote-2-de-jogos-ps2-IDJdCMf.html",
+      "title": "Lote 2 de Jogos PS2",
+      "description": "Lote de Jogos para PlayStation 2: - King Kong - VENDIDO - Ben 10 Protector - 5€ - Ben 10 Cosmic Destruction - 5€ - Medal of Honor - 4€ - Turtles - 6€ - Spider-Man 2 - VENDIDO - Gran Turismo 4 - 8€ - Tomb Raider - 6€ Todos com caixa e manual de instruções originais. Tenho mais jogos para PS2 anunciados. Entrego em mãos na zona de Lisboa. Envio para todo o país por correio normal ou registado. Portes a cargo do comprador.",
+      "price": 6,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gzgj73bgv9o81-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gzgj73bgv9o81-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ave8ohuu0mtu1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vwnyd18zmfhg1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d5oqae9l72f03-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/asvces4phck1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gzgj73bgv9o81-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-15T05:31:52.024Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote 2 de Jogos PS2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 6,
+        "currency": "EUR",
+        "description": "Lote de Jogos para PlayStation 2: - King Kong - VENDIDO - Ben 10 Protector - 5€ - Ben 10 Cosmic Destruction - 5€ - Medal of Honor - 4€ - Turtles - 6€ - Spider-Man 2 - VENDIDO - Gran Turismo 4 - 8€ - Tomb Raider - 6€ Todos com caixa e manual de instruções originais. Tenho mais jogos para PS2 anunciados. Entrego em mãos na zona de Lisboa. Envio para todo o país por correio normal ou registado. Portes a cargo do comprador.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gzgj73bgv9o81-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ave8ohuu0mtu1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vwnyd18zmfhg1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d5oqae9l72f03-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/asvces4phck1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gzgj73bgv9o81-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Peter Jackson's King Kong: The Official Game of the Movie",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ben 10 Protector of Earth",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ben 10 Ultimate Alien: Cosmic Destruction",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Medal of Honor European Assault",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Teenage Mutant Ninja Turtles: Smash-Up",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Spider-Man 2",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gran Turismo 4",
+            "platform": "PS2",
+            "edition": "Platinum",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tomb Raider Legend",
+            "platform": "PS2",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote 2 de Jogos PS2",
+          "advertisedPlatform": "PS2",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote ps2",
+          "overlapTerms": [
+            "lote",
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 6,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 6,
+        "effectivePrice": 6,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 6,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 6,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Lote de Jogos para PlayStation 2: - King Kong - VENDIDO - Ben 10 Protector - 5€ - Ben 10 Cosmic Destruction - 5€ - Medal of Honor - 4€ - Turtles - 6€ - Spider-Man 2 - VENDIDO - Gran Turismo 4 - 8€ - Tomb Raider - 6€ Todo"
+          },
+          {
+            "priceEur": 5,
+            "status": "unknown",
+            "evidence": "Lote de Jogos para PlayStation 2: - King Kong - VENDIDO - Ben 10 Protector - 5€ - Ben 10 Cosmic Destruction - 5€ - Medal of Honor - 4€ - Turtles - 6€ - Spider-Man 2 - VENDIDO - Gran Turismo 4 - 8€ - Tomb Raider - 6€ Todo"
+          },
+          {
+            "priceEur": 4,
+            "status": "unknown",
+            "evidence": "Lote de Jogos para PlayStation 2: - King Kong - VENDIDO - Ben 10 Protector - 5€ - Ben 10 Cosmic Destruction - 5€ - Medal of Honor - 4€ - Turtles - 6€ - Spider-Man 2 - VENDIDO - Gran Turismo 4 - 8€ - Tomb Raider - 6€ Todo"
+          },
+          {
+            "priceEur": 6,
+            "status": "unknown",
+            "evidence": "Lote de Jogos para PlayStation 2: - King Kong - VENDIDO - Ben 10 Protector - 5€ - Ben 10 Cosmic Destruction - 5€ - Medal of Honor - 4€ - Turtles - 6€ - Spider-Man 2 - VENDIDO - Gran Turismo 4 - 8€ - Tomb Raider - 6€ Todo"
+          },
+          {
+            "priceEur": 8,
+            "status": "unknown",
+            "evidence": "Lote de Jogos para PlayStation 2: - King Kong - VENDIDO - Ben 10 Protector - 5€ - Ben 10 Cosmic Destruction - 5€ - Medal of Honor - 4€ - Turtles - 6€ - Spider-Man 2 - VENDIDO - Gran Turismo 4 - 8€ - Tomb Raider - 6€ Todo"
+          },
+          {
+            "priceEur": 6,
+            "status": "unknown",
+            "evidence": "Lote de Jogos para PlayStation 2: - King Kong - VENDIDO - Ben 10 Protector - 5€ - Ben 10 Cosmic Destruction - 5€ - Medal of Honor - 4€ - Turtles - 6€ - Spider-Man 2 - VENDIDO - Gran Turismo 4 - 8€ - Tomb Raider - 6€ Todo"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-12T14:25:40.163Z",
+        "detailSelectedAt": "2026-12-12T17:30:52.470Z",
+        "detailFetchedAt": "2026-12-15T05:31:52.024Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLn01",
+      "url": "https://www.olx.pt/d/anuncio/estufa-trash-pack-skylanders-giants-wii-u-IDJLn01.html",
+      "title": "Estufa - Trash pack - Skylanders (GIANTS-WII U)",
+      "description": "Vendo KIT didático - A Ciência na Estufa - Clementoni Kit composto: estufa, termômetro, sistema de rega, manual didático, vasos, pipetas - pouco usado Valor: 10,00€ Vendo Trash Pack - O escorrega no esgoto - Concentra Falta bonecos e massa viscosa Valor: 10,00€ Vendo Conjunto WII U Caixa com: 3 bonecos+ base (nova)+ jogo-Giants (pouco uso) Valor: 25,00€ Entrego em mão em Lisboa (metro) Para outras localidades, envio por CTT. Portes por conta do comprador",
+      "price": 10,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/9qsskk9x8mt71-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9qsskk9x8mt71-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/50bqa4ccao953-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mfj5ovw0tfec-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/s0jjd7fensdl2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5mms3j4c1tx33-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9qsskk9x8mt71-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-15T05:31:03.997Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Estufa - Trash pack - Skylanders (GIANTS-WII U)",
+        "advertisedPlatform": "Wii U",
+        "advertisedPrice": 10,
+        "currency": "EUR",
+        "description": "Vendo KIT didático - A Ciência na Estufa - Clementoni Kit composto: estufa, termômetro, sistema de rega, manual didático, vasos, pipetas - pouco usado Valor: 10,00€ Vendo Trash Pack - O escorrega no esgoto - Concentra Falta bonecos e massa viscosa Valor: 10,00€ Vendo Conjunto WII U Caixa com: 3 bonecos+ base (nova)+ jogo-Giants (pouco uso) Valor: 25,00€ Entrego em mão em Lisboa (metro) Para outras localidades, envio por CTT. Portes por conta do comprador",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9qsskk9x8mt71-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/50bqa4ccao953-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mfj5ovw0tfec-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/s0jjd7fensdl2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5mms3j4c1tx33-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9qsskk9x8mt71-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Estufa - Trash pack - Skylanders (GIANTS-WII U)",
+          "advertisedPlatform": "Wii U",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Wii U",
+      "identifiedTarget": "Wii U",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 45,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Wii U",
+          "query": "jogos wii u",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 75,
+      "effectivePrice": 10,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Wii U",
+          "query": "jogos wii u"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 10,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo KIT didático - A Ciência na Estufa - Clementoni Kit composto: estufa, termômetro, sistema de rega, manual didático, vasos, pipetas - pouco usado Valor: 10,00€ Vendo Trash Pack - O escorrega no esgoto - Concentra Fa"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo KIT didático - A Ciência na Estufa - Clementoni Kit composto: estufa, termômetro, sistema de rega, manual didático, vasos, pipetas - pouco usado Valor: 10,00€ Vendo Trash Pack - O escorrega no esgoto - Concentra Fa"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo KIT didático - A Ciência na Estufa - Clementoni Kit composto: estufa, termômetro, sistema de rega, manual didático, vasos, pipetas - pouco usado Valor: 10,00€ Vendo Trash Pack - O escorrega no esgoto - Concentra Fa"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-15T02:23:58.407Z",
+        "detailSelectedAt": "2026-12-15T05:29:38.905Z",
+        "detailFetchedAt": "2026-12-15T05:31:03.997Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    }
+  ],
+  "generationId": "9aacc4f3-a04d-4d7c-8825-508f42c1cded"
 }
