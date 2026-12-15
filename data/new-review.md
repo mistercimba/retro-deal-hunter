@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T17:22:46.769Z
+Generated: 2026-12-15T18:23:03.135Z
 Detail provider: direct-browser
-New candidates received: 89
+New candidates received: 113
 Carried from previous queue: 299
-Review queue considered: 388
-Uncached candidates before retention: 387
+Review queue considered: 412
+Uncached candidates before retention: 411
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 87 (0 stale + 87 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 111 (0 stale + 111 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBA SP | Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) | 200.00 EUR | — | GBA SP explicit/inferred in search listing | Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) - Vends lot complet Nintendo Game Boy Advance SP (GBA SP) en édition limitée Tribal (gris argenté avec motifs noirs… | — | [Open on Vinted](https://www.vinted.pt/items/11196175141-lot-nintendo-game-boy-advance-sp-edition-tribal-4-jeux-pokemon-rouge-feu-zelda) |
 
 ## Deferred
 
@@ -31,8 +33,8 @@ No queued candidates have item details available yet.
 - The Legend of Zelda NES handleiding — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux de console Nintendo gamecube zelda four swords adventures — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 the adventure of link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot Nintendo Game Boy Advance SP Édition Tribal + 4 jeux (Pokémon Rouge Feu, Zelda) — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,13 +323,9 @@ No queued candidates have item details available yet.
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo console Game Cube Violette (DOL-001 EUR) — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot GameCube + Manettes + Câbles + Jeu Resident Evil — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda / Game boy Color — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Ocarina of Time 3D 3ds - cart only — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- 2 jeux Zelda sur Gameboy advance — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Lot 2 manettes ps3 — Obvious non-game/accessory/packaging listing
+- Accessoires Nintendo 64 transfert pak — Obvious non-game/accessory/packaging listing
