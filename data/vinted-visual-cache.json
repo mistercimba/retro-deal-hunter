@@ -1,6 +1,69 @@
 {
   "version": 1,
   "entries": {
+    "f3c5c3abfb3956dab466babfeb6aba6549d6bfa853569e0d3cb630fd25816eb3": {
+      "createdAt": "2026-12-15T19:23:43.103Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Sonic Mega Collection Plus",
+          "platform": "PS2",
+          "edition": "Platinum",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "a7a7617610ae7a45b694a6a038bd09a70076b21c4aed56b669a730819e9b7609": {
+      "createdAt": "2026-12-15T19:23:21.160Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "New Nintendo 3DS XL",
+          "platform": "3DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "ce6a3867a5a8fea80b3e28af26c98e9aef757c2df02cfd2ee5363a20a16f69cd": {
+      "createdAt": "2026-12-15T19:23:19.321Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Zelda II: The Adventure of Link",
+          "platform": "NES",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "cc3d5286d6d641fb2f1d4e28a8fc89beed6d2b852e47bb6848d551ad6a105bec": {
       "createdAt": "2026-12-15T18:23:48.205Z",
       "model": "gemini-3.5-flash-lite",
@@ -90706,5 +90769,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-15T18:23:48.205Z"
+  "updatedAt": "2026-12-15T19:23:43.103Z"
 }
