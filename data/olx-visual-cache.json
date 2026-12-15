@@ -1,6 +1,118 @@
 {
   "version": 1,
   "entries": {
+    "3ed8bc1d283a07a6f97cbfdb83817f155b486a4c38a0eef4600b8a11d92f1e13": {
+      "createdAt": "2026-12-15T17:33:59.795Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "87ca796c465ab37fdcffc5f7e1199990189dfac75a6e48690da8df1205cbbcb9": {
+      "createdAt": "2026-12-15T17:33:55.217Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": []
+    },
+    "9e2d3e0ba94d92a4a5dc4a951f070d9898a75f6870b7721e66577c98a2bbc06e": {
+      "createdAt": "2026-12-15T17:33:50.908Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "item-count",
+          "label": "Tintim Box Set VHS 10",
+          "platform": null,
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": 10,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "dfddc8a41914a45963cb512dfe160fdb5bcd7f23aaaa4d0ee717c65d53d18227": {
+      "createdAt": "2026-12-15T17:33:37.317Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "007: Tomorrow Never Dies",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": true,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Gran Turismo",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "Viva Football",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "FIFA Football 2002",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "FIFA 96",
+          "platform": "PlayStation",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 2,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "ca0a7d4799c1b64212ac5d731d8127bc14be1d42f480d13e4b312df9231b47ed": {
       "createdAt": "2026-12-15T11:34:49.281Z",
       "model": "gemini-3.5-flash-lite",
@@ -116680,240 +116792,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "187d976b6a60ed2f87aa5f357ad9a3619ccfa97e37b4bac28ff6624d27b52a02": {
-      "createdAt": "2026-09-14T15:37:26.734Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "SW2 Controller Steering Wheel & Grip",
-          "platform": "Nintendo Switch",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "Pack of 2 Steering Wheels and 2 Grips",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 2,
-          "count": 2,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "febd13ec1dd403f6f69fef88ef98a87a6f93078640c010492da1af61b6188a6a": {
-      "createdAt": "2026-09-14T13:43:11.938Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Myth Makers: Trixie in Toyland",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Super Fruit Fall",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "PES 2010 Pro Evolution Soccer",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Combat of Giants: Dinosaurs Strike",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Cooking Mama",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Big Brain Academy for Wii",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "MySims Kingdom",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Just Dance 4",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Games Island - 100 jeux festifs",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Disney Epic Mickey",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Sonic Unleashed",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "ff08e8634251c9a0b7b738f70e354224f85e408b5cf329ab8456b4b199341cc6": {
-      "createdAt": "2026-09-14T13:43:03.712Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "item-count",
-          "label": "Coleção Completa História Mundial da Arte",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 6,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "9915e37bdb981ba5867fd4364303ec22ed513b73566c06ce1afe9e4d54c4374e": {
-      "createdAt": "2026-09-14T13:42:55.601Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": []
     }
   },
-  "updatedAt": "2026-12-15T11:34:49.281Z"
+  "updatedAt": "2026-12-15T17:33:59.795Z"
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T14:26:29.267Z",
+    "generatedAt": "2026-12-15T17:26:11.705Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 241,
+    "feedbackSuppressedCount": 247,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 151,
+      "terminal-card:unsupported-platform": 155,
       "terminal-card:per-item-catalogue": 9,
-      "terminal-card:standalone-accessory": 79,
+      "terminal-card:standalone-accessory": 81,
       "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1520,
-    "candidates": 1,
-    "eligible": 77,
-    "newCandidates": 1,
+    "directLinksFound": 1534,
+    "candidates": 3,
+    "eligible": 98,
+    "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19729,
-    "reviewQueueRemaining": 19729,
+    "detailDeferred": 19727,
+    "reviewQueueRemaining": 19727,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -75,7 +75,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -108,7 +108,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 77,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -140,8 +140,8 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 82,
-          "seenStreak": 1,
+          "uniqueIds": 83,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 87,
+          "uniqueIds": 88,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -218,7 +218,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -240,7 +240,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -251,7 +251,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -273,7 +273,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 43,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -295,7 +295,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -306,7 +306,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -316,8 +316,8 @@
           "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 46,
-          "seenStreak": 1,
+          "uniqueIds": 45,
+          "seenStreak": 8,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -338,7 +338,7 @@
           "query": "jogos nintendo wii",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 42,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -350,7 +350,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -360,7 +360,7 @@
           "query": "jogos nintendo switch",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 50,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -385,15 +385,15 @@
           "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Console Lead",
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 94,
+          "uniqueIds": 92,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -427,7 +427,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -449,7 +449,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,40 +469,39 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 93,
-      "attemptedListings": 1,
-      "completedThisRun": 84,
-      "cacheHitsThisRun": 84,
+      "queuedForVisual": 96,
+      "attemptedListings": 5,
+      "completedThisRun": 76,
+      "cacheHitsThisRun": 72,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 1,
-      "deferredThisRun": 7,
-      "noImagesThisRun": 1,
-      "imagesSelected": 4,
+      "failedThisRun": 0,
+      "deferredThisRun": 20,
+      "noImagesThisRun": 0,
+      "imagesSelected": 17,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 18345,
+      "elapsedMs": 51829,
       "provider": {
-        "apiRequests": 4,
+        "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
         "primaryApiRequests": 1,
-        "fallbackApiRequests": 3,
+        "fallbackApiRequests": 7,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 2,
-        "transientRetries": 2,
+        "fallbackTransientRetries": 3,
+        "transientRetries": 3,
         "fallbackActive": true,
         "fallbackActivations": 1,
-        "circuitBreakerOpen": true,
-        "resilienceCircuitBreakerOpen": true
+        "circuitBreakerOpen": false,
+        "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 218,
-        "deferred": 7,
-        "failed": 1,
+        "completed": 227,
+        "deferred": 20,
         "no-images": 1
       }
     },
@@ -510,15 +509,200 @@
     "observedQualityVersion": 6,
     "qualityRefresh": 0,
     "qualityRejected": 0,
-    "priceDropCount": 0,
-    "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "priceDropCount": 1,
+    "notifiablePriceDropCount": 1,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
     }
   },
   "items": [
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLnAf",
+      "url": "https://www.olx.pt/d/anuncio/cartucho-retro-game-boy-super-14-in-1-14-jogos-clssicos-IDJLnAf.html",
+      "title": "Cartucho Retro Game Boy – Super 14 in 1 – 14 Jogos Clássicos",
+      "description": "Vendo cartucho vintage para Nintendo Game Boy, edição Super 14 in 1, uma compilação antiga não oficial que reúne vários dos grandes êxitos dos videojogos num único cartucho. Jogos incluídos: Lost World – Jurassic Park Hugo 2 Die Maus Tazmania 2 Buster Bros Os Estrumpfes 2 Mario 4 Asterix Road Rash RoboCop 2 Contra 2 Tetris Mario Land Hyper Lode Runner Cartucho pouco comum e difícil de encontrar, ideal para colecionadores, fãs de videojogos retro e nostálgicos da Nintendo Game Boy. Testado e a funcionar.",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-15T17:32:58.060Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Cartucho Retro Game Boy – Super 14 in 1 – 14 Jogos Clássicos",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "Vendo cartucho vintage para Nintendo Game Boy, edição Super 14 in 1, uma compilação antiga não oficial que reúne vários dos grandes êxitos dos videojogos num único cartucho. Jogos incluídos: Lost World – Jurassic Park Hugo 2 Die Maus Tazmania 2 Buster Bros Os Estrumpfes 2 Mario 4 Asterix Road Rash RoboCop 2 Contra 2 Tetris Mario Land Hyper Lode Runner Cartucho pouco comum e difícil de encontrar, ideal para colecionadores, fãs de videojogos retro e nostálgicos da Nintendo Game Boy. Testado e a funcionar.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h8z9h5ixq9ae-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Super 14 in 1",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super 14 in 1",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Cartucho Retro Game Boy – Super 14 in 1 – 14 Jogos Clássicos",
+          "advertisedPlatform": "Game Boy",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Game Boy",
+      "identifiedTarget": "Game Boy",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 55,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy",
+          "overlapTerms": [
+            "boy"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 20,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 20,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 20,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-14T20:25:23.445Z",
+        "detailSelectedAt": "2026-12-14T20:30:31.494Z",
+        "detailFetchedAt": "2026-12-15T17:32:58.060Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      },
+      "marketplaceEvent": {
+        "type": "PRICE_DROP",
+        "previousPrice": 25,
+        "currentPrice": 20,
+        "dropAmount": 5,
+        "dropPercent": 20,
+        "detectedAt": "2026-12-15T17:26:11.705Z"
+      },
+      "notification": {
+        "shouldNotify": true,
+        "key": "olx:IDJLnAf",
+        "deltas": [
+          "new-listing"
+        ],
+        "surface": "olx-price-drop",
+        "reason": "price-drop",
+        "notifiedAt": "2026-12-15T17:26:11.705Z",
+        "buyerProfile": {
+          "allow": true,
+          "reason": "games-or-non-hardware",
+          "kind": "game",
+          "specialHardware": false
+        }
+      }
+    },
     {
       "detailSchemaVersion": 5,
       "id": "IDICXP9",
@@ -561,7 +745,83 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "007: Tomorrow Never Dies",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": true,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Gran Turismo",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Viva Football",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA Football 2002",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 96",
+            "platform": "PlayStation",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -581,10 +841,15 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "failed",
-        "visualEvidenceError": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "PS1",
       "identifiedTarget": "PS1",
@@ -654,7 +919,128 @@
         "firstBlastAt": null,
         "detailDeferredRunsBeforeSelection": 2
       }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIPhcq",
+      "url": "https://www.olx.pt/d/anuncio/nintendo-wii-manual-da-consola-multilngua-IDIPhcq.html",
+      "title": "nintendo wii manual da consola multilíngua",
+      "description": "nada de errado aqui aceito transferência bancaria ou dinheiro o preço ja tem portes incluídos ou entrego no alto famoes",
+      "price": 8,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/mtl7dyp1bpfp3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mtl7dyp1bpfp3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3z4ldt883jnl-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mtl7dyp1bpfp3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-15T17:33:20.331Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "nintendo wii manual da consola multilíngua",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 8,
+        "currency": "EUR",
+        "description": "nada de errado aqui aceito transferência bancaria ou dinheiro o preço ja tem portes incluídos ou entrego no alto famoes",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mtl7dyp1bpfp3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3z4ldt883jnl-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mtl7dyp1bpfp3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "nintendo wii manual da consola multilíngua",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 100,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Console lead",
+      "priority": 105,
+      "dealScore": 70,
+      "effectivePrice": 8,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 8,
+        "effectivePrice": 8,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 8,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 8,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      }
     }
   ],
-  "generationId": "b9c4ec1e-5f92-4d26-927d-41b5825b3fca"
+  "generationId": "33a23c04-8312-424f-8fa5-5ec9c4dd9f94"
 }
