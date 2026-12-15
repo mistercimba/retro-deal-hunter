@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T07:23:49.110Z
+Generated: 2026-12-15T08:22:40.320Z
 Detail provider: direct-browser
-New candidates received: 261
+New candidates received: 80
 Carried from previous queue: 299
-Review queue considered: 560
-Uncached candidates before retention: 559
+Review queue considered: 379
+Uncached candidates before retention: 378
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 259 (0 stale + 259 over capacity)
+Evicted by queue retention: 78 (0 stale + 78 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
@@ -40,7 +40,6 @@ No queued candidates have item details available yet.
 - Pack 4 Juegos The Legend of Zelda (Nintendo ds y 3ds) — remains in bounded persistent queue; detail budget exhausted for this run
 - New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Nintendo Wii complète en boîte + 23 jeux Pokémon, Zelda, Mario Galaxy 1 & 2 Resident Evil — remains in bounded persistent queue; detail budget exhausted for this run
 - Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Wii U pack premium the legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Zelda sur Gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
@@ -122,8 +121,8 @@ No queued candidates have item details available yet.
 - Zelda II the adventure of Link NES palmattel con scatola — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo Funzionante ed originale — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The adventure of Link Zelda 2 sur Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo Funzionante ed originale — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -132,6 +131,7 @@ No queued candidates have item details available yet.
 - Jeu Nes The Legend Of Zelda - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES avec le jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeu nes the legend of Zelda player choice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES versión española completo con mapa — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo nes zelda 2 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gioco Zelda nes Mattel — remains in bounded persistent queue; detail budget exhausted for this run
@@ -199,7 +199,6 @@ No queued candidates have item details available yet.
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu nes the legend of Zelda player choice — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PC, Nintendo GameCube et PlayStation — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - lot 3 caches ports nintendo gamecube originaux — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +322,12 @@ No queued candidates have item details available yet.
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Console game cube et rogue leader — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Consola Game Boy Advance SP edición Zelda — Vinted public item returned HTTP 404; removed from persistent queue
+- Console Nintendo Wii complète en boîte + 23 jeux Pokémon, Zelda, Mario Galaxy 1 & 2 Resident Evil — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Chargeur Nintendo 3dS — Obvious non-game/accessory/packaging listing
+- Lot 2 Manettes officielles super famicom Nintendo snes très bon etat (35) — Obvious non-game/accessory/packaging listing
