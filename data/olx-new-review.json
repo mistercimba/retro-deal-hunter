@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T23:25:37.950Z",
+    "generatedAt": "2026-12-16T02:23:57.840Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83211,
-      "rotationOffset": 9,
+      "rotationSlot": 83212,
+      "rotationOffset": 28,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 260,
+    "feedbackSuppressedCount": 250,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 162,
-      "terminal-card:per-item-catalogue": 15,
-      "terminal-card:standalone-accessory": 81,
-      "terminal-card:wanted-only": 2
+      "terminal-card:unsupported-platform": 152,
+      "terminal-card:per-item-catalogue": 10,
+      "terminal-card:standalone-accessory": 87,
+      "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1559,
-    "candidates": 2,
-    "eligible": 75,
-    "newCandidates": 2,
+    "directLinksFound": 1509,
+    "candidates": 3,
+    "eligible": 99,
+    "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19749,
-    "reviewQueueRemaining": 19749,
+    "detailDeferred": 19752,
+    "reviewQueueRemaining": 19752,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -51,12 +51,12 @@
           "label": "Zelda NES",
           "query": "zelda nes",
           "pageCap": 4,
-          "pagesFetched": 1,
-          "uniqueIds": 39,
-          "seenStreak": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -107,7 +107,7 @@
           "query": "lote gamecube",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 77,
+          "uniqueIds": 76,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
@@ -141,7 +141,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 84,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -184,11 +184,11 @@
           "query": "lote snes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
@@ -207,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -218,7 +218,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -251,80 +251,201 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
+          "label": "NES",
+          "query": "jogos nes",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 1,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance sp",
+          "label": "SNES",
+          "query": "jogos snes",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 1,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo ds consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo 3ds consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 81,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola",
+          "label": "N64",
+          "query": "jogos nintendo 64",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBC",
+          "query": "jogos game boy color",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBA",
+          "query": "jogos gameboy advance",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 44,
           "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 44,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii U",
+          "query": "jogos wii u",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 50,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 88,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 92,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
@@ -334,132 +455,11 @@
           "truncated": true
         },
         {
-          "label": "GameCube",
-          "query": "jogos gamecube",
+          "label": "Console Lead",
+          "query": "nintendo nes consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "gamecube jogo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "consola sega",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 43,
-          "seenStreak": 4,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos master system",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 37,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega cd",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos sega saturn",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos dreamcast",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos ps1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos playstation 1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 52,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,30 +469,30 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 96,
-      "attemptedListings": 6,
-      "completedThisRun": 95,
-      "cacheHitsThisRun": 89,
+      "queuedForVisual": 92,
+      "attemptedListings": 8,
+      "completedThisRun": 87,
+      "cacheHitsThisRun": 83,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 0,
-      "deferredThisRun": 1,
-      "noImagesThisRun": 0,
-      "imagesSelected": 28,
+      "failedThisRun": 4,
+      "deferredThisRun": 0,
+      "noImagesThisRun": 1,
+      "imagesSelected": 26,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 54714,
+      "elapsedMs": 81674,
       "provider": {
-        "apiRequests": 8,
+        "apiRequests": 5,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 2,
-        "fallbackApiRequests": 6,
-        "primaryTransientRetries": 1,
-        "fallbackTransientRetries": 0,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 4,
+        "primaryTransientRetries": 0,
+        "fallbackTransientRetries": 1,
         "transientRetries": 1,
         "fallbackActive": true,
         "fallbackActivations": 1,
@@ -500,17 +500,18 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 224,
-        "deferred": 1
+        "completed": 242,
+        "failed": 4,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 1,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,58 +520,52 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDAKbZM",
-      "url": "https://www.olx.pt/d/anuncio/gameboy-pocket-color-advance-tampa-carregador-clssico-game-boy-gba-gb-IDAKbZM.html",
-      "title": "Gameboy pocket Color Advance tampa carregador clássico game boy gba gb",
-      "description": "Tampa para GB color. Cada 3,80eu. Exceto a azul e roxo transparente por 4eu. Tampa para game boy Advance. Cada 3,5eu. Exceto roxo e roxo transparente por 4eu. Tampas gb pocket. Cada 4eu. Tampa para gb clássico cor creme. 3,80eu. Disponibilidade sob consulta. Visor para gbcolor e advance. 3,80eu cada unidade. Caneta para Nintendo DS. 2e cada. Carregador para Nintendo DS lite 3ds 2ds. 7,5€ cada. 100% a funcionar. Carregador para gbadvance SP ou nintendo DS. 7,50€. 100% a funcionar. Entrega em mão preferencial no Norte shopping ou Jumbo Maia. Envio por correio a cargo do comprador",
-      "price": 3.8,
+      "id": "IDJLsb3",
+      "url": "https://www.olx.pt/d/anuncio/consola-sega-mega-drive-1-16-bit-original-para-coleo-peas-IDJLsb3.html",
+      "title": "Consola Sega Mega Drive 1 (16-Bit) Original - Para Coleção / Peças",
+      "description": "Vendo consola clássica Sega Mega Drive (Modelo 1 original, versão europeia PAL 16-Bit). Estado e detalhes: • Inclui apenas a consola (sem cabos, transformador, comandos ou jogos). • Não foi testada por falta de cabos, pelo que é vendida no estado em que se encontra (ideal para colecionadores, restauro ou peças). • Bom estado estético geral, com marcas normais de uso e passagem do tempo (ver fotos). Entrega / Envio: • Envio rápido e bem protegido (via CTT). • Possibilidade de entrega em mão na zona de Setúbal (a combinar). Preço pouco negociável. Qualquer dúvida, disponha",
+      "price": 40,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/01lrvxnyhg3y-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/bwc91hgnxh313-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/01lrvxnyhg3y-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/18o2pa3l5bg4-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/eodxv15avjgk1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/yq0bmboinqis2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4n7ncghk7pfc2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/01lrvxnyhg3y-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bwc91hgnxh313-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bwc91hgnxh313-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-15T20:33:03.426Z",
+      "fetchedAt": "2026-12-16T02:30:18.342Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Gameboy pocket Color Advance tampa carregador clássico game boy gba gb",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 3.8,
+        "advertisedTitle": "Consola Sega Mega Drive 1 (16-Bit) Original - Para Coleção / Peças",
+        "advertisedPlatform": "Mega Drive",
+        "advertisedPrice": 40,
         "currency": "EUR",
-        "description": "Tampa para GB color. Cada 3,80eu. Exceto a azul e roxo transparente por 4eu. Tampa para game boy Advance. Cada 3,5eu. Exceto roxo e roxo transparente por 4eu. Tampas gb pocket. Cada 4eu. Tampa para gb clássico cor creme. 3,80eu. Disponibilidade sob consulta. Visor para gbcolor e advance. 3,80eu cada unidade. Caneta para Nintendo DS. 2e cada. Carregador para Nintendo DS lite 3ds 2ds. 7,5€ cada. 100% a funcionar. Carregador para gbadvance SP ou nintendo DS. 7,50€. 100% a funcionar. Entrega em mão preferencial no Norte shopping ou Jumbo Maia. Envio por correio a cargo do comprador",
+        "description": "Vendo consola clássica Sega Mega Drive (Modelo 1 original, versão europeia PAL 16-Bit). Estado e detalhes: • Inclui apenas a consola (sem cabos, transformador, comandos ou jogos). • Não foi testada por falta de cabos, pelo que é vendida no estado em que se encontra (ideal para colecionadores, restauro ou peças). • Bom estado estético geral, com marcas normais de uso e passagem do tempo (ver fotos). Entrega / Envio: • Envio rápido e bem protegido (via CTT). • Possibilidade de entrega em mão na zona de Setúbal (a combinar). Preço pouco negociável. Qualquer dúvida, disponha",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/01lrvxnyhg3y-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/18o2pa3l5bg4-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/eodxv15avjgk1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/yq0bmboinqis2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4n7ncghk7pfc2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/01lrvxnyhg3y-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bwc91hgnxh313-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bwc91hgnxh313-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
-          "perItemPrice": 7.5,
+          "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
+          "soldSignal": true,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "cabos transformador comandos ou jogos"
+          ]
         },
         "visualEvidence": [
           {
-            "type": "accessory",
-            "label": "Game Boy Battery Cover",
-            "platform": "Game Boy",
+            "type": "console",
+            "label": "Sega Mega Drive 1",
+            "platform": "Mega Drive",
             "edition": null,
-            "region": null,
-            "confidence": 0.95,
+            "region": "PAL",
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -580,28 +575,13 @@
             "packagingOnly": false
           },
           {
-            "type": "accessory",
-            "label": "Game Boy Color Battery Cover",
-            "platform": "GBC",
+            "type": "console",
+            "label": "Sega Mega Drive 1",
+            "platform": "Mega Drive",
             "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Game Boy Advance Battery Cover",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -610,69 +590,81 @@
             "packagingOnly": false
           }
         ],
-        "visualTitle": null,
-        "visualPlatform": null,
+        "visualTitle": "Sega Mega Drive 1",
+        "visualPlatform": "Mega Drive",
         "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Gameboy pocket Color Advance tampa carregador clássico game boy gba gb",
-          "advertisedPlatform": "GBA",
-          "visualTitle": null,
-          "visualPlatform": null,
+          "advertisedTitle": "Consola Sega Mega Drive 1 (16-Bit) Original - Para Coleção / Peças",
+          "advertisedPlatform": "Mega Drive",
+          "visualTitle": "Sega Mega Drive 1",
+          "visualPlatform": "Mega Drive",
           "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
           "reasons": []
         },
         "conflicts": [
           {
-            "type": "price-per-item",
+            "type": "excluded-item-visible",
             "severity": "high",
-            "message": "Description states 7.5 EUR per item; advertised price is not a whole-lot price."
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
           }
         ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
+      "platform": "Mega Drive",
+      "identifiedTarget": "Mega Drive",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 108,
-      "identifiedTargetPriority": 60,
+      "discoveryPriority": 72,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Console Lead",
-          "query": "game boy advance sp",
+          "label": "Sega",
+          "query": "consola sega",
           "overlapTerms": [
-            "boy",
-            "advance"
+            "sega"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega drive",
+          "overlapTerms": [
+            "mega",
+            "drive"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 60,
-      "dealScore": 45,
-      "effectivePrice": 3.8,
-      "priceNote": "Descrição indica 7.5 EUR cada",
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 135,
+      "effectivePrice": 40,
+      "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 3.8,
-        "effectivePrice": null,
-        "saleMode": "per-item",
-        "note": "Descrição indica 7.5 EUR cada"
+        "advertisedPrice": 40,
+        "effectivePrice": 40,
+        "saleMode": "advertised",
+        "note": null
       },
-      "skipAutomatedValuation": true,
+      "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Console Lead",
-          "query": "game boy advance sp"
+          "label": "Sega",
+          "query": "consola sega"
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega drive"
         }
       ],
       "verdict": "REVIEW",
@@ -685,63 +677,74 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 3.8,
+        "headlinePriceEur": 40,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 3.8,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 7.5,
-            "status": "unknown",
-            "evidence": "Tampa para GB color. Cada 3,80eu. Exceto a azul e roxo transparente por 4eu. Tampa para game boy Advance. Cada 3,5eu. Exceto roxo e roxo transparente por 4eu. Tampas gb pocket. Cada 4eu. Tampa para gb clássico cor creme."
-          },
-          {
-            "priceEur": 7.5,
-            "status": "unknown",
-            "evidence": "Tampa para GB color. Cada 3,80eu. Exceto a azul e roxo transparente por 4eu. Tampa para game boy Advance. Cada 3,5eu. Exceto roxo e roxo transparente por 4eu. Tampas gb pocket. Cada 4eu. Tampa para gb clássico cor creme."
-          }
+        "effectivePriceEur": 40,
+        "completeness": "missing-accessories",
+        "missingAccessories": [
+          "cables"
         ],
+        "priceVariants": [],
         "conditionNotes": [
-          "multiple-price-variants"
+          "missing-cables"
         ],
         "recommendationBlocked": false,
         "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-15T23:25:37.950Z",
+        "detailSelectedAt": "2026-12-16T02:28:55.558Z",
+        "detailFetchedAt": "2026-12-16T02:30:18.342Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLpqX",
-      "url": "https://www.olx.pt/d/anuncio/legend-of-zelda-ocarina-of-time-IDJLpqX.html",
-      "title": "Legend of Zelda - Ocarina of Time",
-      "description": "Jogo da série The Legend of Zelda para a consola Nintendo Switch 2, comprado novo no primeiro dia e vendo em excelente estado. Vendo em mãos na zona da Figueira da Foz. Não estou interessado em trocas.",
-      "price": 50,
+      "id": "IDJlTTN",
+      "url": "https://www.olx.pt/d/anuncio/lote-de-5-jogos-nintendo-wii-IDJlTTN.html",
+      "title": "Lote de 5 Jogos Nintendo Wii",
+      "description": "Lote de 5 Jogos Nintendo Wii Jogos Wii PAL Incluídos: - Samba De Amigo, - Boogie, - Academy Of Champions Football, - Smack Down vs Raw 2008 WWE, - Rayman Raving Rabbids 2. Veja os meus outros anúncios. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mesmo é feito pelos correios/CTT. Não são aceites devoluções, exceto em casos pontuais.",
+      "price": 15.5,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/2ujasresjksl1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2ujasresjksl1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/w3rh111uy1d43-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yrrnvumqh6cn-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/iwszrq9drv2l1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u35cctvufgq03-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2ujasresjksl1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-15T20:32:38.384Z",
+      "fetchedAt": "2026-12-16T02:29:17.122Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Legend of Zelda - Ocarina of Time",
-        "advertisedPlatform": null,
-        "advertisedPrice": 50,
+        "advertisedTitle": "Lote de 5 Jogos Nintendo Wii",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 15.5,
         "currency": "EUR",
-        "description": "Jogo da série The Legend of Zelda para a consola Nintendo Switch 2, comprado novo no primeiro dia e vendo em excelente estado. Vendo em mãos na zona da Figueira da Foz. Não estou interessado em trocas.",
+        "description": "Lote de 5 Jogos Nintendo Wii Jogos Wii PAL Incluídos: - Samba De Amigo, - Boogie, - Academy Of Champions Football, - Smack Down vs Raw 2008 WWE, - Rayman Raving Rabbids 2. Veja os meus outros anúncios. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mesmo é feito pelos correios/CTT. Não são aceites devoluções, exceto em casos pontuais.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/q20vqrx3huuu3-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2ujasresjksl1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/w3rh111uy1d43-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yrrnvumqh6cn-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/iwszrq9drv2l1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u35cctvufgq03-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2ujasresjksl1-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 5,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -750,32 +753,92 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "The Legend of Zelda: Ocarina of Time",
-            "platform": "Switch",
+            "label": "Samba De Amigo",
+            "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.5,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
-            "blocksAutomatedValuation": true,
+            "blocksAutomatedValuation": false,
             "reproRisk": false,
-            "fakeRisk": true,
+            "fakeRisk": false,
             "packagingOnly": false
           },
           {
             "type": "game",
-            "label": "The Legend of Zelda: Ocarina of Time",
-            "platform": "Switch",
+            "label": "Boogie",
+            "platform": "Wii",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.5,
-            "sourceImageIndex": 1,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
-            "blocksAutomatedValuation": true,
+            "blocksAutomatedValuation": false,
             "reproRisk": false,
-            "fakeRisk": true,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Academy Of Champions Football",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "WWE SmackDown vs. Raw 2008",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Rayman Raving Rabbids 2",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Lote de 5 Jogos Nintendo Wii",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 5,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
             "packagingOnly": false
           }
         ],
@@ -788,8 +851,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Legend of Zelda - Ocarina of Time",
-          "advertisedPlatform": null,
+          "advertisedTitle": "Lote de 5 Jogos Nintendo Wii",
+          "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -802,30 +865,48 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 125,
-      "identifiedTargetPriority": 105,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
+          "label": "Bundle",
+          "query": "lote jogos nintendo",
           "overlapTerms": [
-            "zelda"
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "overlapTerms": [
+            "lote",
+            "wii"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 50,
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 15.5,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 50,
-        "effectivePrice": 50,
+        "advertisedPrice": 15.5,
+        "effectivePrice": 15.5,
         "saleMode": "advertised",
         "note": null
       },
@@ -833,12 +914,16 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii"
         },
         {
           "label": "Bundle",
-          "query": "consola nintendo jogos"
+          "query": "lote nintendo wii"
         }
       ],
       "verdict": "REVIEW",
@@ -851,9 +936,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 50,
+        "headlinePriceEur": 15.5,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 50,
+        "effectivePriceEur": 15.5,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -863,9 +948,198 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-15T11:25:31.503Z",
-        "detailSelectedAt": "2026-12-15T11:31:32.461Z",
-        "detailFetchedAt": "2026-12-15T20:32:38.384Z",
+        "firstDirectObservedAt": "2026-12-15T23:25:37.950Z",
+        "detailSelectedAt": "2026-12-16T02:28:55.558Z",
+        "detailFetchedAt": "2026-12-16T02:29:17.122Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJKWSH",
+      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-switch-luigis-mansion-e-all-star-brawl-2-unitrio-ou-em-conjunto-negocivel-IDJKWSH.html",
+      "title": "Jogos Nintendo Switch (Luigi’s Mansion e All-Star Brawl 2) – Unitário ou em conjunto - NEGOCIÁVEL",
+      "description": "Vendo os seguintes jogos para Nintendo Switch: • Luigi’s Mansion 2 HD → 35 € • Nickelodeon All-Star Brawl 2 → 18 € Preço do lote dos 2 jogos: 50 € (poupança em relação à compra separada) Todos os jogos estão em bom estado e a funcionar perfeitamente. Possibilidade de vender separadamente ou em conjunto. Só negócio presencial Interessados, enviem mensagem",
+      "price": 18,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/w6kvxfu3m19e-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/w6kvxfu3m19e-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/haiabwgt1wo3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/w6kvxfu3m19e-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-16T02:29:46.190Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Nintendo Switch (Luigi’s Mansion e All-Star Brawl 2) – Unitário ou em conjunto - NEGOCIÁVEL",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 18,
+        "currency": "EUR",
+        "description": "Vendo os seguintes jogos para Nintendo Switch: • Luigi’s Mansion 2 HD → 35 € • Nickelodeon All-Star Brawl 2 → 18 € Preço do lote dos 2 jogos: 50 € (poupança em relação à compra separada) Todos os jogos estão em bom estado e a funcionar perfeitamente. Possibilidade de vender separadamente ou em conjunto. Só negócio presencial Interessados, enviem mensagem",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/w6kvxfu3m19e-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/haiabwgt1wo3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/w6kvxfu3m19e-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 2,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Nickelodeon All-Star Brawl 2",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Luigi's Mansion 2 HD",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Nickelodeon All-Star Brawl 2",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Nintendo Switch (Luigi’s Mansion e All-Star Brawl 2) – Unitário ou em conjunto - NEGOCIÁVEL",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 125,
+      "identifiedTargetPriority": 120,
+      "matchedQueryEvidence": [],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 120,
+      "dealScore": 105,
+      "effectivePrice": 18,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 18,
+        "effectivePrice": 18,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote jogos nintendo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "functional",
+        "headlinePriceEur": 18,
+        "headlineVariantStatus": "functional",
+        "effectivePriceEur": 18,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "Luigi’s Mansion 2 HD → 35 €"
+          },
+          {
+            "priceEur": 18,
+            "status": "functional",
+            "evidence": "Nickelodeon All-Star Brawl 2 → 18 € Preço do lote dos 2 jogos: 50 € (poupança em relação à compra separada) Todos os jogos estão em bom estado e a funcionar perfeitamente. Possibilidade de vender separadamente ou em conj"
+          },
+          {
+            "priceEur": 50,
+            "status": "functional",
+            "evidence": "Nickelodeon All-Star Brawl 2 → 18 € Preço do lote dos 2 jogos: 50 € (poupança em relação à compra separada) Todos os jogos estão em bom estado e a funcionar perfeitamente. Possibilidade de vender separadamente ou em conj"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-10T02:24:10.063Z",
+        "detailSelectedAt": "2026-12-10T02:29:38.327Z",
+        "detailFetchedAt": "2026-12-16T02:29:46.190Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -875,5 +1149,5 @@
       }
     }
   ],
-  "generationId": "b988a17a-c86a-43d2-9779-74dc1ac62bb5"
+  "generationId": "4e48deb7-3fc1-4966-ba9f-59f74c3a3d40"
 }
