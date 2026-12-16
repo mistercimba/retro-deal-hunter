@@ -1,34 +1,31 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T14:22:42.642Z
+Generated: 2026-12-16T15:22:50.611Z
 Detail provider: direct-browser
-New candidates received: 102
+New candidates received: 103
 Carried from previous queue: 299
-Review queue considered: 401
-Uncached candidates before retention: 401
+Review queue considered: 402
+Uncached candidates before retention: 402
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 101 (0 stale + 101 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 102 (0 stale + 102 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 Nintendo nes | 70.00 EUR | — | NES confirmed | Zelda 2 Nintendo nes - Je vends le jeu Zelda II : The Adventure of Link sur Nintendo NES, un classique incontournable qui plaira aux amateurs de jeux rétro et d'aventure. - Titre : Zelda II - The Adv… | — | [Open on Vinted](https://www.vinted.pt/items/11228673255-zelda-2-nintendo-nes) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - Dépliant Nintendo Power nes américain vintage - Zelda et Blaster Master — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Power nes usa - Insert Castlevania 2 Zelda - pmg-qu-usa - Vintage 1989 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
@@ -38,6 +35,7 @@ Terminal detail failures evicted: 0
 - Wii U pack premium the legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
+- GameBoy advance sp zelda pack pokemon jaune — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +323,7 @@ Terminal detail failures evicted: 0
 - Catalogo Originale Nintendo 2001 GiG – Game Boy Color, Pokémon, Zelda, N64 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy Advance - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo GBA — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — Vinted public item returned HTTP 404; removed from persistent queue

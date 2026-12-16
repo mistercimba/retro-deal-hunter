@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T14:34:50.578Z",
+    "generatedAt": "2026-12-16T15:23:34.195Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,28 +13,28 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 213,
-    "queryCount": 7,
-    "newRequestCount": 0,
-    "cacheHitCount": 7,
+    "listingCount": 212,
+    "queryCount": 1,
+    "newRequestCount": 1,
+    "cacheHitCount": 0,
     "errorCount": 0,
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 2,
-      "selectedCount": 2,
-      "currentRunPriorityEligible": 0,
-      "currentRunPrioritySelected": 0,
+      "eligibleCount": 1,
+      "selectedCount": 1,
+      "currentRunPriorityEligible": 1,
+      "currentRunPrioritySelected": 1,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 0,
+      "neverAttemptedSelected": 1,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 2,
-      "retrySelectedShare": 1,
+      "retrySelectedTotal": 0,
+      "retrySelectedShare": 0,
       "byRetryState": {
-        "partial-bundle-coverage": 2
+        "pending": 1
       },
       "bySource": {
-        "vinted": 2
+        "vinted": 1
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -44,7 +44,9 @@
       "pricechartingRetryOverflowSelected": 0,
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
-      "cexHttpRequestsByRetryState": {},
+      "cexHttpRequestsByRetryState": {
+        "pending": 1
+      },
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
         "retry": 0
@@ -56,7 +58,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 6,
+      "candidateCount": 1,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -65,8 +67,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 6,
-      "cacheSkips": 6,
+      "httpAttemptsSaved": 1,
+      "cacheSkips": 1,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -133948,906 +133950,50 @@
     },
     {
       "source": "vinted",
-      "id": "11236275588",
-      "url": "https://www.vinted.pt/items/11236275588-lot-de-cartes-vip-grattees-nintendo-gamecube",
-      "title": "Lot de cartes VIP grattées Nintendo Gamecube",
-      "description": "Lote completo confirmado por análise visual\n• Nintendo VIP Card Animal Crossing\n• Nintendo VIP Card Baten Kaitos\n• Nintendo VIP Card Resident Evil 4\n• Nintendo VIP Card Super Mario 64 DS",
-      "platform": "GameCube",
-      "price": 20,
+      "id": "11237111098",
+      "url": "https://www.vinted.pt/items/11237111098-zelda-oracle-of-ages-game-boy-color-version-freur-sauvegarde-ok",
+      "title": "Zelda Oracle of Ages – Game Boy Color – Version FR/EUR – Sauvegarde OK",
+      "description": "",
+      "platform": "GBC",
+      "price": 35,
       "currency": "EUR",
-      "isBundle": true,
+      "isBundle": false,
       "sourceTriage": {
-        "category": "bundle",
+        "category": "Zelda GBC",
         "confidence": "high",
-        "score": 140,
-        "isBundle": true,
+        "score": null,
+        "isBundle": false,
         "isConsoleLead": false,
-        "reasons": [
-          "Matched bundle/lot search",
-          "GameCube is explicit in title"
-        ],
+        "reasons": [],
         "warnings": []
       },
-      "bundleParse": {
-        "components": [
-          {
-            "title": "Nintendo VIP Card Animal Crossing",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Nintendo VIP Card Baten Kaitos",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Nintendo VIP Card Resident Evil 4",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Nintendo VIP Card Super Mario 64 DS",
-            "quantity": 1,
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "bullet",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 20,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 5,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
-            "componentListMatchesTitle": true
-          },
-          "negative": []
-        }
-      },
-      "queueKey": "vinted:11236275588",
+      "bundleParse": null,
+      "queueKey": "vinted:11237111098",
       "availability": null,
       "lookups": [
         {
-          "query": "Nintendo VIP Card Animal Crossing",
-          "platform": "GameCube",
+          "query": "Zelda Oracle of Ages – Game Boy Color – Version FR/EUR – Sauvegarde OK",
+          "platform": "GBC",
           "expectedProductKind": "game",
           "quantity": 1,
-          "fetchedAt": "2026-12-16T14:23:34.797Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "SLEGGCS008C",
-              "boxName": "Animal Crossing, w/o Animal Crossing Memory Card, Sem Manual, Caixa",
-              "categoryName": "GameCube Raridades",
-              "sellPrice": 80,
-              "cashPrice": 44,
-              "exchangePrice": 54,
-              "availability": [],
-              "stores": [],
-              "score": 96.7,
-              "titleScore": 0.667,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed-no-manual",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS008C"
-            },
-            {
-              "boxId": "SLEGGCS008B",
-              "boxName": "Animal Crossing, w/o Animal Crossing Memory Card, + Manual, Caixa",
-              "categoryName": "GameCube Raridades",
-              "sellPrice": 100,
-              "cashPrice": 55,
-              "exchangePrice": 68,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Oeiras Parque"
-              ],
-              "score": 96.7,
-              "titleScore": 0.667,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS008B"
-            },
-            {
-              "boxId": "SLEGGCS008A",
-              "boxName": "Animal Crossing, w/o Animal Crossing Memory Card, Perfeito",
-              "categoryName": "GameCube Raridades",
-              "sellPrice": 130,
-              "cashPrice": 81,
-              "exchangePrice": 94,
-              "availability": [],
-              "stores": [],
-              "score": 96.7,
-              "titleScore": 0.667,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS008A"
-            },
-            {
-              "boxId": "SLEGGCS0008C",
-              "boxName": "Animal Crossing, w/Animal Crossing Memory Card, Sem Manual, Caixa",
-              "categoryName": "GameCube Raridades",
-              "sellPrice": 110,
-              "cashPrice": 60,
-              "exchangePrice": 74,
-              "availability": [],
-              "stores": [],
-              "score": 96.7,
-              "titleScore": 0.667,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed-no-manual",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS0008C"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Nintendo VIP Card Baten Kaitos",
-          "platform": "GameCube",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-16T14:23:35.605Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "SLEGGCS013C",
-              "boxName": "Baten Kaitos, Sem Manual, Caixa",
-              "categoryName": "GameCube Raridades",
-              "sellPrice": 40,
-              "cashPrice": 18,
-              "exchangePrice": 23,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Braga Parque"
-              ],
-              "score": 87.1,
-              "titleScore": 0.571,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed-no-manual",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013C"
-            },
-            {
-              "boxId": "SLEGGCS013B",
-              "boxName": "Baten Kaitos, + Manual, Caixa",
-              "categoryName": "GameCube Raridades",
-              "sellPrice": 60,
-              "cashPrice": 27,
-              "exchangePrice": 34,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Forum Montijo"
-              ],
-              "score": 87.1,
-              "titleScore": 0.571,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013B"
-            },
-            {
-              "boxId": "SLEGGCS013A",
-              "boxName": "Baten Kaitos, Perfeito",
-              "categoryName": "GameCube Raridades",
-              "sellPrice": 70,
-              "cashPrice": 38,
-              "exchangePrice": 47,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Guimaraes Shopping"
-              ],
-              "score": 87.1,
-              "titleScore": 0.571,
-              "platformMatch": true,
-              "productKind": null,
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SLEGGCS013A"
-            },
-            {
-              "boxId": "873124006209",
-              "boxName": "Hori Nintendo Switch 24 Game Card Case",
-              "categoryName": "Switch Acessorios",
-              "sellPrice": 10,
-              "cashPrice": 2,
-              "exchangePrice": 3,
-              "availability": [],
-              "stores": [],
-              "score": 22.2,
-              "titleScore": 0.222,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=873124006209"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Nintendo VIP Card Resident Evil 4",
-          "platform": "GameCube",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-16T14:23:36.432Z",
-          "confidence": "high",
+          "fetchedAt": "2026-12-16T15:23:33.442Z",
+          "confidence": "low",
           "match": {
-            "boxId": "045496393564",
-            "boxName": "Resident Evil 4",
-            "categoryName": "GameCube Jogos",
-            "sellPrice": 42,
-            "cashPrice": 18,
-            "exchangePrice": 24,
-            "availability": [],
-            "stores": [],
-            "score": 120,
-            "titleScore": 0.75,
-            "platformMatch": true,
-            "productKind": "game",
-            "productKindMatch": true,
-            "hardwareModelMatch": true,
-            "mediumIdentityCoherent": true,
-            "editionExact": true,
-            "baselineOnly": false,
-            "missingEditionTerms": [],
-            "unexpectedEditionTerms": [],
-            "cameraVariantExact": true,
-            "cameraVariantReason": null,
-            "numberingExact": true,
-            "wantedNumbering": [
-              "4"
-            ],
-            "resultNumbering": [
-              "4"
-            ],
-            "variantSignals": {
-              "version": 1,
-              "edition": {
-                "flags": {
-                  "limited": false,
-                  "collector": false,
-                  "steel": false,
-                  "platinum": false,
-                  "playersChoice": false,
-                  "nintendoSelects": false,
-                  "essentials": false,
-                  "greatestHits": false,
-                  "nesClassics": false,
-                  "dayOne": false
-                },
-                "branded": [],
-                "premium": [],
-                "isStandard": true
-              },
-              "packaging": "standard",
-              "accessory": {
-                "camera": "unspecified",
-                "withoutGame": false
-              },
-              "hardwareModel": null
-            },
-            "url": "https://pt.webuy.com/product-detail?id=045496393564"
-          },
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "841897072431C",
-              "boxName": "Chainsaw Controller Resident Evil 4, C",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 170,
-              "cashPrice": 107,
-              "exchangePrice": 124,
-              "availability": [],
-              "stores": [],
-              "score": 90,
-              "titleScore": 0.6,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=841897072431C"
-            },
-            {
-              "boxId": "841897072431A",
-              "boxName": "Chainsaw Controller Resident Evil 4, A",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 210,
-              "cashPrice": 132,
-              "exchangePrice": 153,
-              "availability": [],
-              "stores": [],
-              "score": 90,
-              "titleScore": 0.6,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=841897072431A"
-            },
-            {
-              "boxId": "841897072431",
-              "boxName": "Chainsaw Controller Resident Evil 4, B",
-              "categoryName": "GameCube Comandos",
-              "sellPrice": 190,
-              "cashPrice": 119,
-              "exchangePrice": 138,
-              "availability": [],
-              "stores": [],
-              "score": 90,
-              "titleScore": 0.6,
-              "platformMatch": true,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=841897072431"
-            },
-            {
-              "boxId": "5055060923320",
-              "boxName": "Resident Evil 4",
-              "categoryName": "Playstation2 Jogos",
-              "sellPrice": 40,
-              "cashPrice": 9,
-              "exchangePrice": 15,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Serra Shopping",
-                "Rio Sul Shopping",
-                "La Vie Funchal",
-                "Forum Viseu",
-                "Forum Montijo",
-                "Aveiro",
-                "Vila Nova de Gaia Republica",
-                "Braga Avenida Central"
-              ],
-              "score": 90,
-              "titleScore": 0.75,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "4"
-              ],
-              "resultNumbering": [
-                "4"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=5055060923320"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Nintendo VIP Card Super Mario 64 DS",
-          "platform": "DS",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-16T14:23:37.222Z",
-          "confidence": "high",
-          "match": {
-            "boxId": "45496734992",
-            "boxName": "Super Mario 64 DS",
-            "categoryName": "DS Jogos",
-            "sellPrice": 30,
-            "cashPrice": 10,
-            "exchangePrice": 14,
+            "boxId": "SGBCG201C",
+            "boxName": "Legend Of Zelda, The: Oracle Of Ages, Sem Caixa",
+            "categoryName": "Game Boy Color Jogos",
+            "sellPrice": 38,
+            "cashPrice": 17,
+            "exchangePrice": 22,
             "availability": [
               "Disponível em loja",
               "Disponível online"
             ],
             "stores": [
-              "Parque Nascente",
-              "Porto Santa Catarina",
-              "Braga Avenida Central",
-              "Porto Alameda",
-              "Almada Forum",
-              "Forum Montijo",
-              "Forum Viseu",
-              "Ubbo",
-              "Rio Sul Shopping",
-              "Forum Madeira",
-              "Maia Shopping",
-              "Braga Parque",
-              "Glicínias Plaza",
-              "Telheiras",
-              "Forum Coimbra",
-              "Centro Vasco Da Gama",
-              "Barra Shopping",
               "Oeiras Parque"
             ],
-            "score": 120,
-            "titleScore": 0.75,
+            "score": 80,
+            "titleScore": 0.5,
             "platformMatch": true,
             "productKind": "game",
             "productKindMatch": true,
@@ -134860,12 +134006,8 @@
             "cameraVariantExact": true,
             "cameraVariantReason": null,
             "numberingExact": true,
-            "wantedNumbering": [
-              "64"
-            ],
-            "resultNumbering": [
-              "64"
-            ],
+            "wantedNumbering": [],
+            "resultNumbering": [],
             "variantSignals": {
               "version": 1,
               "edition": {
@@ -134885,47 +134027,29 @@
                 "premium": [],
                 "isStandard": true
               },
-              "packaging": "standard",
+              "packaging": "loose",
               "accessory": {
                 "camera": "unspecified",
                 "withoutGame": false
               },
               "hardwareModel": null
             },
-            "url": "https://pt.webuy.com/product-detail?id=45496734992"
+            "url": "https://pt.webuy.com/product-detail?id=SGBCG201C"
           },
           "baseline": null,
           "alternatives": [
             {
-              "boxId": "045496870010C",
-              "boxName": "Super Mario 64, Sem Caixa",
-              "categoryName": "Nintendo 64 Jogos",
-              "sellPrice": 28,
-              "cashPrice": 12,
-              "exchangePrice": 16,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Parque Nascente",
-                "Oeiras Parque",
-                "Avenida Sao Joao Da Madeira",
-                "Estacao Viana",
-                "Forum Castelo Branco",
-                "Barreiro B Planet",
-                "La Vie Funchal",
-                "Ubbo",
-                "Forum Viseu",
-                "Leiria Shopping",
-                "Barra Shopping",
-                "Braga Parque",
-                "Almada Forum",
-                "Forum Montijo"
-              ],
-              "score": 75,
-              "titleScore": 0.75,
-              "platformMatch": false,
+              "boxId": "SGBCG201B",
+              "boxName": "Legend Of Zelda, The: Oracle Of Ages, Sem Manual, Caixa",
+              "categoryName": "Game Boy Color Jogos",
+              "sellPrice": 110,
+              "cashPrice": 60,
+              "exchangePrice": 74,
+              "availability": [],
+              "stores": [],
+              "score": 76.2,
+              "titleScore": 0.462,
+              "platformMatch": true,
               "productKind": "game",
               "productKindMatch": true,
               "hardwareModelMatch": true,
@@ -134937,69 +134061,8 @@
               "cameraVariantExact": true,
               "cameraVariantReason": null,
               "numberingExact": true,
-              "wantedNumbering": [
-                "64"
-              ],
-              "resultNumbering": [
-                "64"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496870010C"
-            },
-            {
-              "boxId": "045496870010B",
-              "boxName": "Super Mario 64, Sem Manual, Caixa",
-              "categoryName": "Nintendo 64 Jogos",
-              "sellPrice": 75,
-              "cashPrice": 41,
-              "exchangePrice": 51,
-              "availability": [],
-              "stores": [],
-              "score": 36.7,
-              "titleScore": 0.667,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "64"
-              ],
-              "resultNumbering": [
-                "64"
-              ],
+              "wantedNumbering": [],
+              "resultNumbering": [],
               "variantSignals": {
                 "version": 1,
                 "edition": {
@@ -135026,1227 +134089,22 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=045496870010B"
+              "url": "https://pt.webuy.com/product-detail?id=SGBCG201B"
             },
             {
-              "boxId": "045496870010AB",
-              "boxName": "Super Mario 64, + Manual, Caixa",
-              "categoryName": "Nintendo 64 Jogos",
-              "sellPrice": 95,
-              "cashPrice": 52,
-              "exchangePrice": 64,
-              "availability": [],
-              "stores": [],
-              "score": 36.7,
-              "titleScore": 0.667,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "64"
-              ],
-              "resultNumbering": [
-                "64"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "boxed",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496870010AB"
-            },
-            {
-              "boxId": "045496870010A",
-              "boxName": "Super Mario 64, Perfeito",
-              "categoryName": "Nintendo 64 Jogos",
-              "sellPrice": 165,
-              "cashPrice": 103,
-              "exchangePrice": 120,
-              "availability": [],
-              "stores": [],
-              "score": 36.7,
-              "titleScore": 0.667,
-              "platformMatch": false,
-              "productKind": "game",
-              "productKindMatch": true,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": false,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [
-                "64"
-              ],
-              "resultNumbering": [
-                "64"
-              ],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496870010A"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        }
-      ],
-      "cexTargetCount": 4,
-      "cexMatchedCount": 2,
-      "cexSellTotal": 72,
-      "cexCashTotal": 28,
-      "cexVoucherTotal": 38,
-      "cexBaselineSellTotal": 72,
-      "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 1,
-      "valuationQueueState": "partial-bundle-coverage",
-      "cexHttpAttempts": 0,
-      "pricechartingNeededForDealDetection": false,
-      "valuation": {
-        "askPrice": 20,
-        "currency": "EUR",
-        "inferredCondition": "Unknown",
-        "pricecharting": {
-          "mode": "local-first",
-          "looseEur": null,
-          "cibEur": null,
-          "newEur": null,
-          "selectedCondition": "Mixed",
-          "selectedReferenceEur": null,
-          "localReferenceCount": 1,
-          "remoteFallbackCount": 0,
-          "references": [
-            {
-              "key": null,
-              "source": "local-pal-catalog",
-              "identitySource": "cex-high",
-              "title": "Super Mario 64 DS",
-              "url": "https://www.pricecharting.com/game/pal-nintendo-ds/super-mario-64-ds",
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "looseEur": 9.76,
-              "cibEur": 12.07,
-              "newEur": 165.67,
-              "selectedCondition": "Loose"
-            }
-          ],
-          "fxRate": 0.93171
-        },
-        "pricechartingLocalShadow": {
-          "mode": "local-first-comparison",
-          "catalogSource": "pricecharting-pal-local-snapshot",
-          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 4,
-          "matchedCount": 2,
-          "usableCount": 1,
-          "fullMatchCoverage": false,
-          "fullPriceCoverage": false,
-          "selectedCondition": "Mixed",
-          "selectedReferenceEur": null,
-          "currentSelectedReferenceEur": null,
-          "differencePct": null,
-          "references": [
-            {
-              "platform": "GameCube",
-              "queryTitle": "Nintendo VIP Card Animal Crossing",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "GameCube",
-              "queryTitle": "Nintendo VIP Card Baten Kaitos",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "GameCube",
-              "queryTitle": "Resident Evil 4",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "Resident Evil 4",
-              "localUrl": "https://www.pricecharting.com/game/pal-gamecube/resident-evil-4",
-              "looseUsd": 19.95,
-              "cibUsd": 32.27,
-              "newUsd": 216.07,
-              "looseEur": 18.59,
-              "cibEur": 30.07,
-              "newEur": 201.31,
-              "selectedCondition": "Unknown",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "DS",
-              "queryTitle": "Super Mario 64 DS",
-              "identitySource": "cex-high",
-              "matchFound": true,
-              "matchConfidence": "high",
-              "matchedBy": "title",
-              "localTitle": "Super Mario 64 DS",
-              "localUrl": "https://www.pricecharting.com/game/pal-nintendo-ds/super-mario-64-ds",
-              "looseUsd": 10.47,
-              "cibUsd": 12.96,
-              "newUsd": 177.81,
-              "looseEur": 9.76,
-              "cibEur": 12.07,
-              "newEur": 165.67,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": 9.76,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            }
-          ]
-        },
-        "cex": {
-          "sellTotal": 30,
-          "cashTotal": 10,
-          "voucherTotal": 14,
-          "identitySellTotal": 72,
-          "identityCashTotal": 28,
-          "identityVoucherTotal": 38
-        },
-        "coverage": {
-          "targetCount": 4,
-          "cexIdentityExactCount": 2,
-          "cexExactCount": 1,
-          "cexConditionCompatibleCount": 1,
-          "cexConditionMismatchCount": 1,
-          "cexAllHighConfidence": false,
-          "pricechartingUsableCount": 1,
-          "pricechartingFullCoverage": false,
-          "pricechartingLocalCount": 1,
-          "pricechartingRemoteFallbackCount": 0
-        },
-        "safety": {
-          "mediaType": "optical",
-          "conditionVerificationRequired": true,
-          "componentConditions": [
-            {
-              "query": "Nintendo VIP Card Animal Crossing",
-              "platform": "GameCube",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Nintendo VIP Card Baten Kaitos",
-              "platform": "GameCube",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Nintendo VIP Card Resident Evil 4",
-              "platform": "GameCube",
-              "condition": "Unknown",
-              "mediaType": "optical",
-              "pricechartingCondition": "Unknown"
-            },
-            {
-              "query": "Nintendo VIP Card Super Mario 64 DS",
-              "platform": "DS",
-              "condition": "Unknown",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "Loose"
-            }
-          ],
-          "cexConditionMismatchCount": 1,
-          "cexConditionMismatches": [
-            {
-              "query": "Nintendo VIP Card Resident Evil 4",
-              "boxName": "Resident Evil 4",
-              "condition": "Unknown",
-              "variant": "standard",
-              "reason": "optical-condition-unknown"
-            }
-          ],
-          "provisionalReferenceEur": null,
-          "provisionalReferenceSource": null
-        },
-        "conservativeReferenceEur": null,
-        "conservativeReferenceSource": null,
-        "marketValue": {
-          "referenceEur": null,
-          "source": null,
-          "askSpreadEur": null,
-          "channel": "market",
-          "dealScoreReference": true
-        },
-        "liquidationValue": {
-          "source": "CeX condition-compatible buyback",
-          "channel": "liquidation",
-          "status": "unavailable",
-          "advisoryOnly": true,
-          "targetCount": 4,
-          "compatibleCount": 1,
-          "fullCompatibleCoverage": false,
-          "allHighConfidence": false,
-          "cashEur": null,
-          "voucherEur": null,
-          "cashSpreadEur": null,
-          "voucherSpreadEur": null,
-          "cashAboveAskObserved": false,
-          "voucherAboveAskObserved": false,
-          "cashArbitrageCandidate": false,
-          "voucherArbitrageCandidate": false
-        }
-      },
-      "dealScore": {
-        "score": 0,
-        "class": "Pass",
-        "askReferenceRatio": null,
-        "absoluteSpreadEur": null,
-        "components": {
-          "economics": 0,
-          "identification": 8,
-          "valuationCoverage": -16,
-          "cexMatchConfidence": -3,
-          "pricechartingCoverage": 0,
-          "pricechartingMatchConfidence": 0,
-          "liquidity": 0,
-          "condition": -3,
-          "bundle": -5,
-          "targetPriority": 4,
-          "explicitFakeRisk": 0
-        },
-        "reasons": [
-          "GameCube priority contributes 4 points.",
-          "Identification confidence: high.",
-          "Identity confirmation: not-explicit."
-        ],
-        "warnings": [
-          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust.",
-          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-          "1 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
-          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
-        ],
-        "buyerProfile": {
-          "version": "games-only-v1",
-          "kind": "game",
-          "specialHardware": false,
-          "allowAlert": true,
-          "reason": "games-or-non-hardware",
-          "gamesOnlyClass": null
-        },
-        "signals": {
-          "conservativeReferenceAvailable": false,
-          "realizableReference": false,
-          "identificationConfidence": "high",
-          "identityStatus": "not-explicit",
-          "identityConfirmed": false,
-          "identityConfirmationSource": "unresolved",
-          "identityMismatch": false,
-          "targetPriority": "GameCube",
-          "inferredCondition": "Unknown",
-          "mediaType": "optical",
-          "conditionCompatible": false,
-          "conditionVerificationRequired": true,
-          "hardConstraintBlocked": true,
-          "blastEconomics": false,
-          "strongEconomics": false,
-          "blastMaxRatio": 0.25,
-          "blastMinSpreadEur": 25,
-          "strongMaxRatio": 0.6,
-          "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "1/4",
-          "cexIdentityMatchCoverage": "2/4",
-          "cexConditionMismatchCount": 1,
-          "pricechartingCoverage": "1/4",
-          "pricechartingMatchConfidence": "unknown",
-          "cexMatchesAllHighConfidence": false,
-          "cexCashSupportsAsk": false,
-          "realBundle": true,
-          "fullyValuedBundle": false,
-          "explicitFakeRisk": false,
-          "opticalDiscOnly": false,
-          "opticalDiscOnlyExceptional": false,
-          "provisionalConditionWatch": false,
-          "foreignLanguageEdition": false,
-          "tinyAbsoluteSpread": false,
-          "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "game",
-          "buyerProfileAllowsAlert": true,
-          "listingContents": "complete"
-        }
-      },
-      "pricechartingDeferred": false,
-      "pricechartingError": false,
-      "pricechartingHttpAttempts": 0
-    },
-    {
-      "source": "vinted",
-      "id": "11235676434",
-      "url": "https://www.vinted.pt/items/11235676434-lot-consoles-nintendo-game-boy-advance-sp-ds-jeux-ds-accessoires",
-      "title": "Lot consoles Nintendo (Game Boy Advance SP + DS) + jeux DS & accessoires",
-      "description": "Lote completo confirmado por análise visual\n• AC Adapter\n• Nintendo DS\n• Game Boy Advance SP",
-      "platform": "GBA SP",
-      "price": 120,
-      "currency": "EUR",
-      "isBundle": true,
-      "sourceTriage": {
-        "category": "gba-sp",
-        "confidence": "high",
-        "score": 108,
-        "isBundle": true,
-        "isConsoleLead": false,
-        "reasons": [
-          "GBA SP is explicit in title",
-          "Bundle/lot signal in title"
-        ],
-        "warnings": []
-      },
-      "bundleParse": {
-        "components": [
-          {
-            "title": "AC Adapter",
-            "quantity": 1,
-            "platform": null,
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Nintendo DS",
-            "quantity": 1,
-            "platform": "DS",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          },
-          {
-            "title": "Game Boy Advance SP",
-            "quantity": 1,
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "confidence": "low"
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "bullet",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 120,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 40,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 120,
-            "componentListMatchesTitle": true
-          },
-          "negative": []
-        }
-      },
-      "queueKey": "vinted:11235676434",
-      "availability": null,
-      "lookups": [
-        {
-          "query": "AC Adapter",
-          "platform": "GBA SP",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-16T13:24:47.321Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "045496321352",
-              "boxName": "Oficial Nintendo Switch 2 AC Adapter",
-              "categoryName": "Switch 2 Acessorios",
-              "sellPrice": 22,
-              "cashPrice": 9,
-              "exchangePrice": 12,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Coimbra",
-                "Leiria Shopping",
-                "Glicínias Plaza",
-                "Avenida Sao Joao Da Madeira",
-                "LA Vie Guarda"
-              ],
-              "score": 72.1,
-              "titleScore": 0.571,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496321352"
-            },
-            {
-              "boxId": "711719220336",
-              "boxName": "PS Vita Official AC Adapter + USB Cable",
-              "categoryName": "PS Vita Acessórios",
-              "sellPrice": 25,
-              "cashPrice": 11,
-              "exchangePrice": 14,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Porto Alameda",
-                "Guimaraes Shopping",
-                "Forum Viseu",
-                "Ubbo",
-                "Braga Parque",
-                "Glicínias Plaza"
-              ],
-              "score": 65,
-              "titleScore": 0.5,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=711719220336"
-            },
-            {
-              "boxId": "045496886080",
-              "boxName": "Official Nintendo Switch 2 Dock Set w/AC Adapter & HDMI",
-              "categoryName": "Switch 2 Acessorios",
+              "boxId": "SGBCG201AB",
+              "boxName": "Legend Of Zelda, The: Oracle Of Ages, + Manual, Caixa",
+              "categoryName": "Game Boy Color Jogos",
               "sellPrice": 130,
-              "cashPrice": 71,
-              "exchangePrice": 88,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Vila Nova de Gaia Republica",
-                "Forum Viseu"
-              ],
-              "score": 59.4,
-              "titleScore": 0.444,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496886080"
-            },
-            {
-              "boxId": "SACCPSVSACADUSB",
-              "boxName": "PS Vita Slim Official AC Adapter + USB Cable",
-              "categoryName": "PS Vita Acessórios",
-              "sellPrice": 30,
-              "cashPrice": 13,
-              "exchangePrice": 17,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Madeira Shopping",
-                "Loures Shopping",
-                "Guimaraes Shopping",
-                "Lisboa Almirante"
-              ],
-              "score": 59.4,
-              "titleScore": 0.444,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SACCPSVSACADUSB"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Nintendo DS",
-          "platform": "DS",
-          "expectedProductKind": "hardware",
-          "quantity": 1,
-          "fetchedAt": "2026-12-16T13:24:47.755Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "045496463403",
-              "boxName": "Nintendo DS Browser",
-              "categoryName": "DS Jogos",
-              "sellPrice": 1,
-              "cashPrice": 0.1,
-              "exchangePrice": 0.3,
+              "cashPrice": 81,
+              "exchangePrice": 94,
               "availability": [],
               "stores": [],
-              "score": 125,
-              "titleScore": 0.8,
+              "score": 76.2,
+              "titleScore": 0.462,
               "platformMatch": true,
               "productKind": "game",
-              "productKindMatch": false,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "ds"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=045496463403"
-            },
-            {
-              "boxId": "SDSCNINE003",
-              "boxName": "DS (Original) Cinzento, Descontada",
-              "categoryName": "DS Consolas",
-              "sellPrice": 110,
-              "cashPrice": 49,
-              "exchangePrice": 63,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "LA Vie Guarda",
-                "Aveiro",
-                "Porto Santa Catarina"
-              ],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "hardware",
               "productKindMatch": true,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "ds"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SDSCNINE003"
-            },
-            {
-              "boxId": "SNINDSLITNEGRB",
-              "boxName": "DS Lite Preto, Descontada",
-              "categoryName": "DS Consolas",
-              "sellPrice": 120,
-              "cashPrice": 54,
-              "exchangePrice": 69,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Centro Vasco Da Gama",
-                "Vila Nova de Gaia Republica",
-                "Lisboa Almirante",
-                "Vila Real Nosso",
-                "Porto Alameda",
-                "Forum Viseu",
-                "Lisboa Chiado",
-                "Barreiro B Planet",
-                "Braga Parque",
-                "Glicínias Plaza",
-                "Telheiras",
-                "Forum Algarve",
-                "Rio Sul Shopping",
-                "Oeiras Parque"
-              ],
-              "score": 110,
-              "titleScore": 0.8,
-              "platformMatch": true,
-              "productKind": "hardware",
-              "productKindMatch": true,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "ds"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNINDSLITNEGRB"
-            },
-            {
-              "boxId": "SNDSACC3",
-              "boxName": "Cargador Nintendo DS Lite (Official)",
-              "categoryName": "DS Acessórios",
-              "sellPrice": 20,
-              "cashPrice": 4,
-              "exchangePrice": 7,
-              "availability": [
-                "Disponível em loja",
-                "Disponível online"
-              ],
-              "stores": [
-                "Parque Nascente",
-                "Rio Sul Shopping",
-                "Guimaraes Shopping",
-                "Porto Alameda",
-                "Vila Nova de Gaia Republica"
-              ],
-              "score": 95,
-              "titleScore": 0.8,
-              "platformMatch": false,
-              "productKind": "accessory",
-              "productKindMatch": false,
-              "hardwareModelMatch": false,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "standard",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": "ds"
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNDSACC3"
-            }
-          ],
-          "error": null,
-          "deferred": false
-        },
-        {
-          "query": "Game Boy Advance SP",
-          "platform": "GBA",
-          "expectedProductKind": "game",
-          "quantity": 1,
-          "fetchedAt": "2026-12-16T13:24:48.193Z",
-          "confidence": "none",
-          "match": null,
-          "baseline": null,
-          "alternatives": [
-            {
-              "boxId": "SNINGBACSPCS002",
-              "boxName": "Gameboy Advance, SP AGS-001, Prateado, Sem Caixa",
-              "categoryName": "GBA Consolas",
-              "sellPrice": 180,
-              "cashPrice": 99,
-              "exchangePrice": 122,
-              "availability": [],
-              "stores": [],
-              "score": 40,
-              "titleScore": 0.4,
-              "platformMatch": false,
-              "productKind": "hardware",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPCS002"
-            },
-            {
-              "boxId": "SNINGBACSPPP002",
-              "boxName": "Gameboy Advance, SP AGS-001, Rosa, Sem Caixa",
-              "categoryName": "GBA Consolas",
-              "sellPrice": 120,
-              "cashPrice": 66,
-              "exchangePrice": 81,
-              "availability": [],
-              "stores": [],
-              "score": 40,
-              "titleScore": 0.4,
-              "platformMatch": false,
-              "productKind": "hardware",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPPP002"
-            },
-            {
-              "boxId": "SNINGBACSPSB002",
-              "boxName": "Gameboy Advance, SP AGS-001, Preto, Sem Caixa",
-              "categoryName": "GBA Consolas",
-              "sellPrice": 170,
-              "cashPrice": 93,
-              "exchangePrice": 115,
-              "availability": [],
-              "stores": [],
-              "score": 40,
-              "titleScore": 0.4,
-              "platformMatch": false,
-              "productKind": "hardware",
-              "productKindMatch": false,
-              "hardwareModelMatch": true,
-              "mediumIdentityCoherent": true,
-              "editionExact": true,
-              "baselineOnly": false,
-              "missingEditionTerms": [],
-              "unexpectedEditionTerms": [],
-              "cameraVariantExact": true,
-              "cameraVariantReason": null,
-              "numberingExact": true,
-              "wantedNumbering": [],
-              "resultNumbering": [],
-              "variantSignals": {
-                "version": 1,
-                "edition": {
-                  "flags": {
-                    "limited": false,
-                    "collector": false,
-                    "steel": false,
-                    "platinum": false,
-                    "playersChoice": false,
-                    "nintendoSelects": false,
-                    "essentials": false,
-                    "greatestHits": false,
-                    "nesClassics": false,
-                    "dayOne": false
-                  },
-                  "branded": [],
-                  "premium": [],
-                  "isStandard": true
-                },
-                "packaging": "loose",
-                "accessory": {
-                  "camera": "unspecified",
-                  "withoutGame": false
-                },
-                "hardwareModel": null
-              },
-              "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPSB002"
-            },
-            {
-              "boxId": "SNINGBACSPSB001",
-              "boxName": "Gameboy Advance, SP AGS-001, Preto, Caixa",
-              "categoryName": "GBA Consolas",
-              "sellPrice": 220,
-              "cashPrice": 138,
-              "exchangePrice": 160,
-              "availability": [],
-              "stores": [],
-              "score": 40,
-              "titleScore": 0.4,
-              "platformMatch": false,
-              "productKind": "hardware",
-              "productKindMatch": false,
               "hardwareModelMatch": true,
               "mediumIdentityCoherent": true,
               "editionExact": true,
@@ -136284,27 +134142,139 @@
                 },
                 "hardwareModel": null
               },
-              "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPSB001"
+              "url": "https://pt.webuy.com/product-detail?id=SGBCG201AB"
+            },
+            {
+              "boxId": "SGBCG201A",
+              "boxName": "Legend Of Zelda, The: Oracle Of Ages, Perfeito",
+              "categoryName": "Game Boy Color Jogos",
+              "sellPrice": 195,
+              "cashPrice": 122,
+              "exchangePrice": 142,
+              "availability": [],
+              "stores": [],
+              "score": 76.2,
+              "titleScore": 0.462,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBCG201A"
+            },
+            {
+              "boxId": "SGBCG202C",
+              "boxName": "Legend Of Zelda, The: Oracle Of Seasons, Sem Caixa",
+              "categoryName": "Game Boy Color Jogos",
+              "sellPrice": 45,
+              "cashPrice": 20,
+              "exchangePrice": 26,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Lisboa Almirante",
+                "Almada Forum"
+              ],
+              "score": 63.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBCG202C"
             }
           ],
           "error": null,
           "deferred": false
         }
       ],
-      "cexTargetCount": 3,
+      "cexTargetCount": 1,
       "cexMatchedCount": 0,
       "cexSellTotal": null,
       "cexCashTotal": null,
       "cexVoucherTotal": null,
-      "cexBaselineSellTotal": 0,
+      "cexBaselineSellTotal": 38,
       "cexDiscountPct": null,
-      "cexBaselineDiscountPct": null,
-      "valuationQueueAttempts": 1,
-      "valuationQueueState": "partial-bundle-coverage",
-      "cexHttpAttempts": 0,
+      "cexBaselineDiscountPct": 7.9,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 1,
       "pricechartingNeededForDealDetection": true,
       "valuation": {
-        "askPrice": 120,
+        "askPrice": 35,
         "currency": "EUR",
         "inferredCondition": "Unknown",
         "pricecharting": {
@@ -136323,7 +134293,7 @@
           "mode": "local-first-comparison",
           "catalogSource": "pricecharting-pal-local-snapshot",
           "catalogGeneratedAt": "2026-12-02T21:20:02Z",
-          "targetCount": 3,
+          "targetCount": 1,
           "matchedCount": 0,
           "usableCount": 0,
           "fullMatchCoverage": false,
@@ -136334,48 +134304,8 @@
           "differencePct": null,
           "references": [
             {
-              "platform": "GBA SP",
-              "queryTitle": "AC Adapter",
-              "identitySource": null,
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "DS",
-              "queryTitle": "Nintendo DS",
-              "identitySource": "marketplace-query",
-              "matchFound": false,
-              "matchConfidence": null,
-              "matchedBy": null,
-              "localTitle": null,
-              "localUrl": null,
-              "looseUsd": null,
-              "cibUsd": null,
-              "newUsd": null,
-              "looseEur": null,
-              "cibEur": null,
-              "newEur": null,
-              "selectedCondition": "Loose",
-              "selectedLocalEur": null,
-              "selectedCurrentEur": null,
-              "selectedDifferencePct": null
-            },
-            {
-              "platform": "GBA",
-              "queryTitle": "Game Boy Advance SP",
+              "platform": "GBC",
+              "queryTitle": "Zelda Oracle of Ages – Game Boy Color – Version FR/EUR – Sauvegarde OK",
               "identitySource": "marketplace-query",
               "matchFound": false,
               "matchConfidence": null,
@@ -136404,7 +134334,7 @@
           "identityVoucherTotal": null
         },
         "coverage": {
-          "targetCount": 3,
+          "targetCount": 1,
           "cexIdentityExactCount": 0,
           "cexExactCount": 0,
           "cexConditionCompatibleCount": 0,
@@ -136420,22 +134350,8 @@
           "conditionVerificationRequired": false,
           "componentConditions": [
             {
-              "query": "AC Adapter",
-              "platform": "GBA SP",
-              "condition": "Unknown",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "Loose"
-            },
-            {
-              "query": "Nintendo DS",
-              "platform": "DS",
-              "condition": "Unknown",
-              "mediaType": "cartridge",
-              "pricechartingCondition": "Loose"
-            },
-            {
-              "query": "Game Boy Advance SP",
-              "platform": "GBA",
+              "query": "Zelda Oracle of Ages – Game Boy Color – Version FR/EUR – Sauvegarde OK",
+              "platform": "GBC",
               "condition": "Unknown",
               "mediaType": "cartridge",
               "pricechartingCondition": "Loose"
@@ -136460,7 +134376,7 @@
           "channel": "liquidation",
           "status": "unavailable",
           "advisoryOnly": true,
-          "targetCount": 3,
+          "targetCount": 1,
           "compatibleCount": 0,
           "fullCompatibleCoverage": false,
           "allHighConfidence": false,
@@ -136488,28 +134404,26 @@
           "pricechartingMatchConfidence": 0,
           "liquidity": 0,
           "condition": -3,
-          "bundle": -5,
-          "targetPriority": 1,
+          "bundle": 0,
+          "targetPriority": 6,
           "explicitFakeRisk": 0
         },
         "reasons": [
-          "supported Nintendo priority contributes 1 point.",
+          "other Zelda priority contributes 6 points.",
           "Identification confidence: high.",
           "Identity confirmation: not-explicit."
         ],
         "warnings": [
           "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-          "Condition is inferred as Unknown and receives less trust.",
-          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-          "Games-only buyer profile suppresses this ordinary mixed console bundle because the included games alone do not clear the normal deal threshold."
+          "Condition is inferred as Unknown and receives less trust."
         ],
         "buyerProfile": {
           "version": "games-only-v1",
-          "kind": "mixed-bundle",
+          "kind": "game",
           "specialHardware": false,
-          "allowAlert": false,
-          "reason": "mixed-console-bundle-games-insufficient",
-          "gamesOnlyClass": "Pass"
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
         },
         "signals": {
           "conservativeReferenceAvailable": false,
@@ -136519,7 +134433,7 @@
           "identityConfirmed": false,
           "identityConfirmationSource": "unresolved",
           "identityMismatch": false,
-          "targetPriority": "supported Nintendo",
+          "targetPriority": "other Zelda",
           "inferredCondition": "Unknown",
           "mediaType": "cartridge",
           "conditionCompatible": true,
@@ -136531,14 +134445,14 @@
           "blastMinSpreadEur": 25,
           "strongMaxRatio": 0.6,
           "strongMinSpreadEur": 10,
-          "cexMatchCoverage": "0/3",
-          "cexIdentityMatchCoverage": "0/3",
+          "cexMatchCoverage": "0/1",
+          "cexIdentityMatchCoverage": "0/1",
           "cexConditionMismatchCount": 0,
-          "pricechartingCoverage": "0/3",
+          "pricechartingCoverage": "0/1",
           "pricechartingMatchConfidence": "unknown",
           "cexMatchesAllHighConfidence": false,
           "cexCashSupportsAsk": false,
-          "realBundle": true,
+          "realBundle": false,
           "fullyValuedBundle": false,
           "explicitFakeRisk": false,
           "opticalDiscOnly": false,
@@ -136547,9 +134461,9 @@
           "foreignLanguageEdition": false,
           "tinyAbsoluteSpread": false,
           "gameCubeCollectorWatch": false,
-          "buyerProfileKind": "mixed-bundle",
-          "buyerProfileAllowsAlert": false,
-          "listingContents": "complete"
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "unknown"
         }
       },
       "pricechartingDeferred": false,
@@ -136558,5 +134472,5 @@
     }
   ],
   "errors": [],
-  "generationId": "7aa5a09a-3ae5-4ece-865a-7e4856a79037"
+  "generationId": "7a4df532-e7e4-42bb-bf72-3444757c02ff"
 }

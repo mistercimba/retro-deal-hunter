@@ -1,27 +1,27 @@
 {
   "version": 6,
-  "generatedAt": "2026-12-16T14:34:50.578Z",
+  "generatedAt": "2026-12-16T15:23:34.195Z",
   "scheduleIntervalHours": 2,
   "runContext": {
     "githubEventName": "workflow_dispatch",
     "cexHttpBudget": 40,
     "pricechartingBudget": 0,
-    "queueCapacity": 80,
+    "queueCapacity": 40,
     "queueSelection": {
-      "eligibleCount": 2,
-      "selectedCount": 2,
-      "currentRunPriorityEligible": 0,
-      "currentRunPrioritySelected": 0,
+      "eligibleCount": 1,
+      "selectedCount": 1,
+      "currentRunPriorityEligible": 1,
+      "currentRunPrioritySelected": 1,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 0,
+      "neverAttemptedSelected": 1,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 2,
-      "retrySelectedShare": 1,
+      "retrySelectedTotal": 0,
+      "retrySelectedShare": 0,
       "byRetryState": {
-        "partial-bundle-coverage": 2
+        "pending": 1
       },
       "bySource": {
-        "vinted": 2
+        "vinted": 1
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -47,11 +47,11 @@
     "persistedTimingHistory": "Completed instrumented timelines are read from the valuation queue snapshots/snapshotHistory for aggregate timing only; current run backlog/selection metrics continue to use only the current eligible queue population."
   },
   "metrics": {
-    "eligible_total": 2,
-    "selected_total": 2,
+    "eligible_total": 1,
+    "selected_total": 1,
     "deferred_total": 0,
-    "fresh_unattempted_total": 0,
-    "fresh_unattempted_selected": 0,
+    "fresh_unattempted_total": 1,
+    "fresh_unattempted_selected": 1,
     "fresh_unattempted_deferred_by_capacity": 0,
     "never_attempted_deferred_total": 0,
     "never_attempted_deferred_zeldas": 0,
@@ -65,13 +65,13 @@
     "first_valuation_gt_2_runs": 0,
     "cex_deferred": 0,
     "pricecharting_deferred": 0,
-    "bundle_deferred": 2,
+    "bundle_deferred": 0,
     "eligible_retry_state_cex_deferred": 0,
     "eligible_retry_state_pricecharting_deferred": 0,
-    "eligible_retry_state_partial_bundle": 2,
+    "eligible_retry_state_partial_bundle": 0,
     "pc_only_incomplete_but_already_alertable": 0,
-    "retry_selected_total": 2,
-    "retry_selected_share": 1
+    "retry_selected_total": 0,
+    "retry_selected_share": 0
   },
   "latencyDistributionsHours": {
     "discovery_to_queue": {
@@ -82,11 +82,11 @@
       "max": 0
     },
     "queue_to_first_valuation_attempt": {
-      "count": 2,
-      "p50": 0.001049,
-      "p75": 0.001699,
-      "p90": 0.001699,
-      "max": 0.001699
+      "count": 1,
+      "p50": 0.000341,
+      "p75": 0.000341,
+      "p90": 0.000341,
+      "max": 0.000341
     },
     "discovery_to_first_reference_found": {
       "count": 91,
@@ -103,14 +103,14 @@
       "max": 77.039637
     },
     "t0_to_t1_detail_selection": {
-      "count": 737,
+      "count": 738,
       "p50": 6.108994,
-      "p75": 22.197671,
+      "p75": 23.491755,
       "p90": 75.042606,
       "max": 1752.083848
     },
     "t1_to_t2_detail_fetch": {
-      "count": 737,
+      "count": 738,
       "p50": 0.031328,
       "p75": 0.04815,
       "p90": 0.064476,
@@ -211,39 +211,39 @@
   },
   "records": [
     {
-      "key": "vinted:11235676434",
-      "id": "11235676434",
-      "listingId": "11235676434",
-      "url": "https://www.vinted.pt/items/11235676434-lot-consoles-nintendo-game-boy-advance-sp-ds-jeux-ds-accessoires",
-      "title": "Lot consoles Nintendo (Game Boy Advance SP + DS) + jeux DS & accessoires",
+      "key": "vinted:11237111098",
+      "id": "11237111098",
+      "listingId": "11237111098",
+      "url": "https://www.vinted.pt/items/11237111098-zelda-oracle-of-ages-game-boy-color-version-freur-sauvegarde-ok",
+      "title": "Zelda Oracle of Ages – Game Boy Color – Version FR/EUR – Sauvegarde OK",
       "marketplace": "vinted",
-      "platform": "GBA SP",
-      "category": "gba-sp",
-      "ask": 120,
-      "askingPrice": 120,
+      "platform": "GBC",
+      "category": "Zelda GBC",
+      "ask": 35,
+      "askingPrice": 35,
       "currency": "EUR",
-      "discoveryAt": "2026-12-16T13:24:45.072Z",
-      "firstQueuedAt": "2026-12-16T13:24:45.072Z",
-      "firstAttemptAt": "2026-12-16T13:24:51.187Z",
-      "ageHours": 1.168196,
+      "discoveryAt": "2026-12-16T15:23:32.967Z",
+      "firstQueuedAt": "2026-12-16T15:23:32.967Z",
+      "firstAttemptAt": "2026-12-16T15:23:34.195Z",
+      "ageHours": 0.000341,
       "estimatedRunsWaited": 0,
       "capacityDeferralCountBeforeFirstAttempt": 0,
-      "valuationAttemptCount": 2,
-      "unattemptedBeforeThisRun": false,
-      "retryState": "partial-bundle-coverage",
-      "runOutcome": "partial-bundle-coverage",
-      "schedulingLane": "partial-bundle-coverage",
-      "queueLane": "partial-bundle-coverage",
-      "baseQueueRank": 2,
-      "target": "GBA SP",
+      "valuationAttemptCount": 1,
+      "unattemptedBeforeThisRun": true,
+      "retryState": "pending",
+      "runOutcome": "deliberately-unknown",
+      "schedulingLane": "never-attempted",
+      "queueLane": "never-attempted",
+      "baseQueueRank": 1,
+      "target": "GBC",
       "discoveryPriority": 0,
       "identifiedTargetPriority": 0,
       "selectedThisRun": true,
-      "deferReason": "partial-bundle-coverage",
+      "deferReason": null,
       "cex": {
         "status": "no-reference",
         "exactCount": 0,
-        "targetCount": 3,
+        "targetCount": 1,
         "sellEur": null,
         "cashEur": null,
         "discountVsAskPct": null,
@@ -252,29 +252,27 @@
       "pricecharting": {
         "status": "no-reference",
         "usableCount": 0,
-        "targetCount": 3,
+        "targetCount": 1,
         "selectedReferenceEur": null
       },
       "bundle": {
-        "isBundle": true,
-        "targetCount": 3,
+        "isBundle": false,
+        "targetCount": 1,
         "cexExactCount": 0,
         "pricechartingUsableCount": 0,
-        "status": "partial-or-unknown"
+        "status": "not-a-bundle"
       },
-      "bundleStatus": "partial-or-unknown",
+      "bundleStatus": "not-a-bundle",
       "lastDealScore": 0,
       "lastConservativeReferenceEur": null,
       "lastDealReasons": [
-        "supported Nintendo priority contributes 1 point.",
+        "other Zelda priority contributes 6 points.",
         "Identification confidence: high.",
         "Identity confirmation: not-explicit."
       ],
       "lastDealWarnings": [
         "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-        "Games-only buyer profile suppresses this ordinary mixed console bundle because the included games alone do not clear the normal deal threshold."
+        "Condition is inferred as Unknown and receives less trust."
       ],
       "lastDealSignals": {
         "conservativeReferenceAvailable": false,
@@ -284,7 +282,7 @@
         "identityConfirmed": false,
         "identityConfirmationSource": "unresolved",
         "identityMismatch": false,
-        "targetPriority": "supported Nintendo",
+        "targetPriority": "other Zelda",
         "inferredCondition": "Unknown",
         "mediaType": "cartridge",
         "conditionCompatible": true,
@@ -296,128 +294,14 @@
         "blastMinSpreadEur": 25,
         "strongMaxRatio": 0.6,
         "strongMinSpreadEur": 10,
-        "cexMatchCoverage": "0/3",
-        "cexIdentityMatchCoverage": "0/3",
+        "cexMatchCoverage": "0/1",
+        "cexIdentityMatchCoverage": "0/1",
         "cexConditionMismatchCount": 0,
-        "pricechartingCoverage": "0/3",
+        "pricechartingCoverage": "0/1",
         "pricechartingMatchConfidence": "unknown",
         "cexMatchesAllHighConfidence": false,
         "cexCashSupportsAsk": false,
-        "realBundle": true,
-        "fullyValuedBundle": false,
-        "explicitFakeRisk": false,
-        "opticalDiscOnly": false,
-        "opticalDiscOnlyExceptional": false,
-        "provisionalConditionWatch": false,
-        "foreignLanguageEdition": false,
-        "tinyAbsoluteSpread": false,
-        "gameCubeCollectorWatch": false,
-        "buyerProfileKind": "mixed-bundle",
-        "buyerProfileAllowsAlert": false,
-        "listingContents": "complete"
-      },
-      "lastDealAbsoluteSpreadEur": null,
-      "alreadyAlertableWithoutCompleteValuation": false,
-      "alertableClass": "Pass",
-      "dealTiming": null,
-      "timingComplete": false,
-      "timingStrata": []
-    },
-    {
-      "key": "vinted:11236275588",
-      "id": "11236275588",
-      "listingId": "11236275588",
-      "url": "https://www.vinted.pt/items/11236275588-lot-de-cartes-vip-grattees-nintendo-gamecube",
-      "title": "Lot de cartes VIP grattées Nintendo Gamecube",
-      "marketplace": "vinted",
-      "platform": "GameCube",
-      "category": "bundle",
-      "ask": 20,
-      "askingPrice": 20,
-      "currency": "EUR",
-      "discoveryAt": "2026-12-16T14:34:50.254Z",
-      "firstQueuedAt": "2026-12-16T14:23:34.153Z",
-      "firstAttemptAt": "2026-12-16T14:23:37.928Z",
-      "ageHours": 0.187896,
-      "estimatedRunsWaited": 0,
-      "capacityDeferralCountBeforeFirstAttempt": 0,
-      "valuationAttemptCount": 2,
-      "unattemptedBeforeThisRun": false,
-      "retryState": "partial-bundle-coverage",
-      "runOutcome": "partial-bundle-coverage",
-      "schedulingLane": "partial-bundle-coverage",
-      "queueLane": "partial-bundle-coverage",
-      "baseQueueRank": 1,
-      "target": "GameCube",
-      "discoveryPriority": 0,
-      "identifiedTargetPriority": 0,
-      "selectedThisRun": true,
-      "deferReason": "partial-bundle-coverage",
-      "cex": {
-        "status": "reference-found",
-        "exactCount": 1,
-        "targetCount": 4,
-        "sellEur": 30,
-        "cashEur": 10,
-        "discountVsAskPct": 33.3,
-        "allHighConfidence": false
-      },
-      "pricecharting": {
-        "status": "reference-found",
-        "usableCount": 1,
-        "targetCount": 4,
-        "selectedReferenceEur": null
-      },
-      "bundle": {
-        "isBundle": true,
-        "targetCount": 4,
-        "cexExactCount": 1,
-        "pricechartingUsableCount": 1,
-        "status": "partial-or-unknown"
-      },
-      "bundleStatus": "partial-or-unknown",
-      "lastDealScore": 0,
-      "lastConservativeReferenceEur": null,
-      "lastDealReasons": [
-        "GameCube priority contributes 4 points.",
-        "Identification confidence: high.",
-        "Identity confirmation: not-explicit."
-      ],
-      "lastDealWarnings": [
-        "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
-        "Condition is inferred as Unknown and receives less trust.",
-        "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
-        "1 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
-        "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
-      ],
-      "lastDealSignals": {
-        "conservativeReferenceAvailable": false,
-        "realizableReference": false,
-        "identificationConfidence": "high",
-        "identityStatus": "not-explicit",
-        "identityConfirmed": false,
-        "identityConfirmationSource": "unresolved",
-        "identityMismatch": false,
-        "targetPriority": "GameCube",
-        "inferredCondition": "Unknown",
-        "mediaType": "optical",
-        "conditionCompatible": false,
-        "conditionVerificationRequired": true,
-        "hardConstraintBlocked": true,
-        "blastEconomics": false,
-        "strongEconomics": false,
-        "blastMaxRatio": 0.25,
-        "blastMinSpreadEur": 25,
-        "strongMaxRatio": 0.6,
-        "strongMinSpreadEur": 10,
-        "cexMatchCoverage": "1/4",
-        "cexIdentityMatchCoverage": "2/4",
-        "cexConditionMismatchCount": 1,
-        "pricechartingCoverage": "1/4",
-        "pricechartingMatchConfidence": "unknown",
-        "cexMatchesAllHighConfidence": false,
-        "cexCashSupportsAsk": false,
-        "realBundle": true,
+        "realBundle": false,
         "fullyValuedBundle": false,
         "explicitFakeRisk": false,
         "opticalDiscOnly": false,
@@ -428,7 +312,7 @@
         "gameCubeCollectorWatch": false,
         "buyerProfileKind": "game",
         "buyerProfileAllowsAlert": true,
-        "listingContents": "complete"
+        "listingContents": "unknown"
       },
       "lastDealAbsoluteSpreadEur": null,
       "alreadyAlertableWithoutCompleteValuation": false,
@@ -444,11 +328,11 @@
     "sampleStartAt": "2026-09-14T14:06:35.000Z",
     "currentKnownTimingRows": 0,
     "currentInstrumentedTimelines": 0,
-    "persistedSnapshotRowsConsidered": 1164,
-    "persistedPostDeployTimelines": 1094,
-    "knownTimingTimelines": 801,
+    "persistedSnapshotRowsConsidered": 1165,
+    "persistedPostDeployTimelines": 1095,
+    "knownTimingTimelines": 802,
     "excludedPreDeployTimelines": 64,
-    "instrumentedTimelines": 737,
+    "instrumentedTimelines": 738,
     "completeT0T4Timelines": 91,
     "minimumCompleteTimelinesForVerdict": 30,
     "volumeGateMet": true,
@@ -456,20 +340,20 @@
   },
   "timingStrata": {
     "All eligible": {
-      "count": 737,
+      "count": 738,
       "completeTimelines": 91,
-      "sameRunDetailSelectionRate": 0.2741,
+      "sameRunDetailSelectionRate": 0.2737,
       "sameRunSelected": 202,
-      "selectedWithTiming": 737,
+      "selectedWithTiming": 738,
       "t0_to_t1": {
-        "count": 737,
+        "count": 738,
         "p50": 6.108994,
-        "p75": 22.197671,
+        "p75": 23.491755,
         "p90": 75.042606,
         "max": 1752.083848
       },
       "t1_to_t2": {
-        "count": 737,
+        "count": 738,
         "p50": 0.031328,
         "p75": 0.04815,
         "p90": 0.064476,
@@ -498,22 +382,22 @@
       }
     },
     "High Priority": {
-      "count": 655,
+      "count": 656,
       "completeTimelines": 69,
-      "sameRunDetailSelectionRate": 0.2885,
+      "sameRunDetailSelectionRate": 0.2881,
       "sameRunSelected": 189,
-      "selectedWithTiming": 655,
+      "selectedWithTiming": 656,
       "t0_to_t1": {
-        "count": 655,
+        "count": 656,
         "p50": 6.106491,
         "p75": 12.133985,
         "p90": 63.971843,
         "max": 1725.123094
       },
       "t1_to_t2": {
-        "count": 655,
+        "count": 656,
         "p50": 0.030344,
-        "p75": 0.046926,
+        "p75": 0.046915,
         "p90": 0.06367,
         "max": 329.991549
       },
@@ -666,20 +550,20 @@
       }
     },
     "PS1/PS2": {
-      "count": 217,
+      "count": 218,
       "completeTimelines": 0,
-      "sameRunDetailSelectionRate": 0.1889,
+      "sameRunDetailSelectionRate": 0.1881,
       "sameRunSelected": 41,
-      "selectedWithTiming": 217,
+      "selectedWithTiming": 218,
       "t0_to_t1": {
-        "count": 217,
+        "count": 218,
         "p50": 9.192348,
-        "p75": 49.564939,
+        "p75": 50.031254,
         "p90": 80.056437,
         "max": 1725.123094
       },
       "t1_to_t2": {
-        "count": 217,
+        "count": 218,
         "p50": 0.036101,
         "p75": 0.050224,
         "p90": 0.06567,
@@ -708,21 +592,21 @@
       }
     },
     "Bundles": {
-      "count": 458,
+      "count": 459,
       "completeTimelines": 14,
-      "sameRunDetailSelectionRate": 0.2009,
+      "sameRunDetailSelectionRate": 0.2004,
       "sameRunSelected": 92,
-      "selectedWithTiming": 458,
+      "selectedWithTiming": 459,
       "t0_to_t1": {
-        "count": 458,
+        "count": 459,
         "p50": 6.124612,
         "p75": 21.587373,
         "p90": 72.084533,
         "max": 1725.123094
       },
       "t1_to_t2": {
-        "count": 458,
-        "p50": 0.031922,
+        "count": 459,
+        "p50": 0.031964,
         "p75": 0.048189,
         "p90": 0.065037,
         "max": 329.991549
@@ -2001,6 +1885,24 @@
       "finalDecision": null,
       "deferReason": "detail-queue-capacity",
       "url": "https://www.olx.pt/d/anuncio/lote-tomb-raider-playstation-2-clssicos-IDJxoLk.html"
+    },
+    {
+      "key": "olx:IDJLkWJ",
+      "listingId": "IDJLkWJ",
+      "title": "Lote 8 Jogos Originais PS1 / PlayStation 1 PAL (Kurushi, Epidemic, Colony Wars)",
+      "platform": "PS1",
+      "strata": [
+        "PS1/PS2",
+        "Bundles",
+        "High Priority"
+      ],
+      "firstDirectObservedAt": "2026-12-14T11:25:57.318Z",
+      "detailSelectedAt": "2026-12-16T14:31:23.549Z",
+      "waitHours": 51.09062,
+      "runsMissed": 17,
+      "finalDecision": null,
+      "deferReason": "detail-queue-capacity",
+      "url": "https://www.olx.pt/d/anuncio/lote-8-jogos-originais-ps1-playstation-1-pal-kurushi-epidemic-colony-wars-IDJLkWJ.html"
     },
     {
       "key": "olx:IDIwBju",
@@ -42999,6 +42901,59 @@
       ]
     },
     {
+      "key": "olx:IDJLkWJ",
+      "id": "IDJLkWJ",
+      "listingId": "IDJLkWJ",
+      "url": "https://www.olx.pt/d/anuncio/lote-8-jogos-originais-ps1-playstation-1-pal-kurushi-epidemic-colony-wars-IDJLkWJ.html",
+      "title": "Lote 8 Jogos Originais PS1 / PlayStation 1 PAL (Kurushi, Epidemic, Colony Wars)",
+      "marketplace": "olx",
+      "platform": "PS1",
+      "category": "Bundle",
+      "ask": 110,
+      "askingPrice": 110,
+      "currency": "EUR",
+      "target": "PS1",
+      "bundle": {
+        "isBundle": true
+      },
+      "alertableClass": null,
+      "deferReason": null,
+      "source": "persisted-snapshot",
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-14T11:25:57.318Z",
+        "detailSelectedAt": "2026-12-16T14:31:23.549Z",
+        "detailFetchedAt": "2026-12-16T14:34:07.238Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 17
+      },
+      "firstDirectObservedAt": "2026-12-14T11:25:57.318Z",
+      "detailSelectedAt": "2026-12-16T14:31:23.549Z",
+      "detailFetchedAt": "2026-12-16T14:34:07.238Z",
+      "firstReferenceFoundAt": null,
+      "firstDecisionAt": null,
+      "firstWatchOrBetterAt": null,
+      "firstStrongAt": null,
+      "firstBlastAt": null,
+      "detailDeferredRunsBeforeSelection": 17,
+      "t0ToT1Hours": 51.09062,
+      "t1ToT2Hours": 0.045469,
+      "t2ToT3Hours": null,
+      "t3ToT4Hours": null,
+      "t0ToT4Hours": null,
+      "timingComplete": false,
+      "timingStrata": [
+        "All eligible",
+        "PS1/PS2",
+        "Bundles",
+        "High Priority"
+      ]
+    },
+    {
       "key": "olx:IDJlC2v",
       "id": "IDJlC2v",
       "listingId": "IDJlC2v",
@@ -47226,5 +47181,5 @@
       ]
     }
   ],
-  "generationId": "7aa5a09a-3ae5-4ece-865a-7e4856a79037"
+  "generationId": "7a4df532-e7e4-42bb-bf72-3444757c02ff"
 }
