@@ -1,35 +1,32 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T09:22:46.941Z
+Generated: 2026-12-16T10:22:44.660Z
 Detail provider: direct-browser
-New candidates received: 114
+New candidates received: 90
 Carried from previous queue: 299
-Review queue considered: 413
-Uncached candidates before retention: 412
+Review queue considered: 389
+Uncached candidates before retention: 389
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 112 (0 stale + 112 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 89 (0 stale + 89 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | The Legend of Zelda NES handleiding | 6.95 EUR | — | NES confirmed | The Legend of Zelda NES handleiding - Missing the cover pages. Platform: Nintendo NES Type: Handleiding Genre: Actie-avontuur Leeftijd: Onbekend voor de oorspronkelijke Europese uitgave Uitgever: Nin… | — | [Open on Vinted](https://www.vinted.pt/items/11224807827-the-legend-of-zelda-nes-handleiding) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Dépliant Nintendo Power nes américain vintage - Zelda et Blaster Master — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Power nes usa - Insert Castlevania 2 Zelda - pmg-qu-usa - Vintage 1989 — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -121,6 +118,7 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda NES Nintendo Funzionante ed originale — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda nes, nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nes The Legend Of Zelda - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,8 +322,8 @@ Terminal detail failures evicted: 0
 - Catalogo Originale Nintendo 2001 GiG – Game Boy Color, Pokémon, Zelda, N64 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda : Echoes of Wisdom – Nintendo Switch – NEUF sous blister — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda : Echoes of Wisdom – Nintendo Switch – NEUF sous blister — remains in bounded persistent queue; detail budget exhausted for this run
-- 070913 - Nintendo 64 Con Expansion Pak - Vinilo The Legend Of Zelda Ocarina Of Time — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda switch — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Skipped before details
+## Detail errors
 
-- Accessoires gameboy micro — Obvious non-game/accessory/packaging listing
+- Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — Vinted public item returned HTTP 404; removed from persistent queue
