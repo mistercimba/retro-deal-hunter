@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T13:24:43.517Z",
-    "sourceReviewGeneratedAt": "2026-12-16T13:23:25.740Z",
-    "sourceCandidatesGeneratedAt": "2026-12-16T13:21:39.365Z",
+    "generatedAt": "2026-12-16T14:23:32.035Z",
+    "sourceReviewGeneratedAt": "2026-12-16T14:22:42.642Z",
+    "sourceCandidatesGeneratedAt": "2026-12-16T14:21:23.336Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 98,
-    "visualInputCount": 99,
+    "freshCandidateInputCount": 74,
+    "visualInputCount": 75,
     "enabled": true,
-    "eligibleCount": 99,
+    "eligibleCount": 75,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 2,
-      "gamecube": 1,
-      "ps1-ps2": 90,
-      "bundle": 2,
-      "other": 3
+      "zelda-other": 0,
+      "gamecube": 3,
+      "ps1-ps2": 65,
+      "bundle": 4,
+      "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 2,
+      "zelda-other": 0,
       "gamecube": 1,
-      "ps1-ps2": 1,
+      "ps1-ps2": 3,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 0,
-      "ps1-ps2": 89,
-      "bundle": 1,
-      "other": 3
+      "gamecube": 2,
+      "ps1-ps2": 62,
+      "bundle": 3,
+      "other": 2
     },
     "completedCount": 4,
     "failedCount": 0,
     "deferredCount": 2,
     "notConfiguredCount": 0,
-    "deferredByBudget": 93,
+    "deferredByBudget": 69,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 10,
+      "apiRequests": 7,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 4,
+      "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
-      "primaryTransientRetries": 2,
+      "primaryTransientRetries": 0,
       "fallbackTransientRetries": 2,
-      "transientRetries": 4,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,94 +73,70 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 0
     },
-    "itemCount": 3,
+    "itemCount": 4,
     "promotedVisualOnlyReviewCount": 3
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11235310079",
-      "title": "Juegos Zelda GBA",
-      "price": "12.50",
+      "listingId": "11228673255",
+      "title": "Zelda 2 Nintendo nes",
+      "price": "70.00",
       "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11235310079-juegos-zelda-gba",
+      "platform": "NES",
+      "url": "https://www.vinted.pt/items/11228673255-zelda-2-nintendo-nes",
       "components": [
         {
-          "label": "The Legend of Zelda: A Link to the Past / Four Swords",
+          "label": "Zelda II: The Adventure of Link",
           "type": "game",
-          "platform": "GBA",
+          "platform": "NES",
           "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
+          "region": "FAH",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
           "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Legend of Zelda: The Minish Cap",
-          "type": "game",
-          "platform": "GBA",
-          "edition": null,
-          "region": "EUR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
+            1
           ]
         }
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
+      "visualBundleValuable": false,
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: A Link to the Past / Four Swords",
-            "platform": "GBA",
+            "title": "Zelda II: The Adventure of Link",
+            "platform": "NES",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
+            "confidence": "0.99",
+            "sourceImageIndex": 1,
             "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Legend of Zelda: The Minish Cap",
-            "platform": "GBA",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
+              1
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 1,
         "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
+        "saleMode": "unknown",
+        "confidence": "medium",
+        "format": "newline",
+        "warnings": [
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 12.5,
+        "effectiveListingPrice": 70,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 6.25,
+          "bundleUnitPrice": 70,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.16
+          "identifiedValueDensity": 0.0143
         },
         "evidence": {
           "positive": {
@@ -169,29 +145,29 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 12.5,
+            "listingWideAskingPrice": 70,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
+            "visualDerivedWholeLot": false
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "64c3ca3cf5b153cda99f47e4952b43dd7a9752633bb5389d9cc43d8e07aef855"
+      "visualInputFingerprint": "8a324f8f4ff1872107c490c0bb970381956b61b7ab4dd35f7a51baf7fa44da5d"
     },
     {
       "source": "vinted",
-      "listingId": "11235676434",
-      "title": "Lot consoles Nintendo (Game Boy Advance SP + DS) + jeux DS & accessoires",
-      "price": "120.00",
+      "listingId": "11236275588",
+      "title": "Lot de cartes VIP grattées Nintendo Gamecube",
+      "price": "20.00",
       "currency": "EUR",
-      "platform": "GBA SP",
-      "url": "https://www.vinted.pt/items/11235676434-lot-consoles-nintendo-game-boy-advance-sp-ds-jeux-ds-accessoires",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11236275588-lot-de-cartes-vip-grattees-nintendo-gamecube",
       "components": [
         {
-          "label": "AC Adapter",
+          "label": "Nintendo VIP Card Animal Crossing",
           "type": "accessory",
-          "platform": null,
+          "platform": "GameCube",
           "edition": null,
           "region": null,
           "confidence": 0.9,
@@ -201,24 +177,36 @@
           ]
         },
         {
-          "label": "Nintendo DS",
-          "type": "console",
-          "platform": "DS",
+          "label": "Nintendo VIP Card Baten Kaitos",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Game Boy Advance SP",
-          "type": "console",
-          "platform": "GBA",
+          "label": "Nintendo VIP Card Resident Evil 4",
+          "type": "accessory",
+          "platform": "GameCube",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo VIP Card Super Mario 64 DS",
+          "type": "accessory",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -231,8 +219,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "AC Adapter",
-            "platform": null,
+            "title": "Nintendo VIP Card Animal Crossing",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -245,28 +233,168 @@
             ]
           },
           {
-            "title": "Nintendo DS",
-            "platform": "DS",
+            "title": "Nintendo VIP Card Baten Kaitos",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Game Boy Advance SP",
-            "platform": "GBA",
+            "title": "Nintendo VIP Card Resident Evil 4",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo VIP Card Super Mario 64 DS",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 4,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 4,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 5,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.2
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "4022b18c35edf609f1b3c5c49975a7fe1c1423db44a7381d2ee22163c8fb8b25"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11236201832",
+      "title": "Lote jogos Playstation 2",
+      "price": "25.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11236201832-lote-jogos-playstation-2",
+      "components": [
+        {
+          "label": "Noddy e o Livro Mágico",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Shrek le Troisième",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Sonic Unleashed",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.9,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Noddy e o Livro Mágico",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Shrek le Troisième",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Sonic Unleashed",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.9",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -280,22 +408,22 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 120,
+        "effectiveListingPrice": 25,
         "signals": {
           "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 40,
+          "bundleUnitPrice": 8.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.025
+          "identifiedValueDensity": 0.12
         },
         "evidence": {
           "positive": {
-            "titleLedLot": false,
+            "titleLedLot": true,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 120,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -303,24 +431,24 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c2f6508bd188bfe118a9d90fcdb025fdbb473559ef4f70832e1f3b8a584f36de"
+      "visualInputFingerprint": "4525f7f193d009a08c94260fd530f21a9a090ecdd39c46e8ad3fad5a6c4f49e2"
     },
     {
       "source": "vinted",
-      "listingId": "11233051055",
-      "title": "🇯🇵 Zoids Full Metal Crash Jeu GameCube Version japonaise – Ref JV15573 RS",
-      "price": "22.40",
+      "listingId": "11236088698",
+      "title": "Jeu gameboy advance pac-man collection nintendo",
+      "price": "27.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11233051055-zoids-full-metal-crash-jeu-gamecube-version-japonaise-ref-jv15573-rs",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11236088698-jeu-gameboy-advance-pac-man-collection-nintendo",
       "components": [
         {
-          "label": "Zoids Full Metal Crash",
+          "label": "Pac-Man Collection",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "GBA",
           "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.99,
+          "region": "NTSC-U",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -333,14 +461,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Zoids Full Metal Crash",
-            "platform": "GameCube",
+            "title": "Pac-Man Collection",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -358,13 +486,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 22.4,
+        "effectiveListingPrice": 27,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 22.4,
+          "bundleUnitPrice": 27,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0446
+          "identifiedValueDensity": 0.037
         },
         "evidence": {
           "positive": {
@@ -373,7 +501,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 22.4,
+            "listingWideAskingPrice": 27,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -381,7 +509,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "78b0ac601e734bc720f37eb7ba2f065da06cc0ec6b785d31b6d1d545cb258543"
+      "visualInputFingerprint": "af9eda8cb25eb6290cfbac8af09668168d4fd2ab423dc52a7dbbef7b8802c724"
     }
   ]
 }

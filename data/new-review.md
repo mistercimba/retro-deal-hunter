@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T13:23:25.740Z
+Generated: 2026-12-16T14:22:42.642Z
 Detail provider: direct-browser
-New candidates received: 127
+New candidates received: 102
 Carried from previous queue: 299
-Review queue considered: 426
-Uncached candidates before retention: 426
+Review queue considered: 401
+Uncached candidates before retention: 401
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 126 (0 stale + 126 over capacity)
+Evicted by queue retention: 101 (0 stale + 101 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda 2 the adventure of link nes | 45.00 EUR | — | NES confirmed | Zelda 2 the adventure of link nes - Jeu Nintendo NES Zelda 2 the adventure of link | — | [Open on Vinted](https://www.vinted.pt/items/11227777524-zelda-2-the-adventure-of-link-nes) |
+| Zelda NES | Zelda 2 Nintendo nes | 70.00 EUR | — | NES confirmed | Zelda 2 Nintendo nes - Je vends le jeu Zelda II : The Adventure of Link sur Nintendo NES, un classique incontournable qui plaira aux amateurs de jeux rétro et d'aventure. - Titre : Zelda II - The Adv… | — | [Open on Vinted](https://www.vinted.pt/items/11228673255-zelda-2-nintendo-nes) |
 
 ## Deferred
 
 - Dépliant Nintendo Power nes américain vintage - Zelda et Blaster Master — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Power nes usa - Insert Castlevania 2 Zelda - pmg-qu-usa - Vintage 1989 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
@@ -262,6 +261,7 @@ Terminal detail failures evicted: 0
 - Lot de 9 jeux Nintendo Gc gamecube game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jaquette Nintendo Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
