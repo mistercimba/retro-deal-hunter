@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T05:23:52.717Z",
+    "generatedAt": "2026-12-16T08:25:53.516Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,8 +16,8 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83212,
-      "rotationOffset": 28,
+      "rotationSlot": 83213,
+      "rotationOffset": 7,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
@@ -26,20 +26,20 @@
     "disabledByAcquiredTargetCount": 21,
     "feedbackSuppressedCount": 244,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 146,
-      "terminal-card:per-item-catalogue": 10,
-      "terminal-card:standalone-accessory": 87,
-      "terminal-card:wanted-only": 1
+      "terminal-card:unsupported-platform": 154,
+      "terminal-card:per-item-catalogue": 13,
+      "terminal-card:standalone-accessory": 75,
+      "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1503,
-    "candidates": 2,
-    "eligible": 107,
-    "newCandidates": 2,
+    "directLinksFound": 1566,
+    "candidates": 4,
+    "eligible": 79,
+    "newCandidates": 4,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19746,
-    "reviewQueueRemaining": 19746,
+    "detailDeferred": 19828,
+    "reviewQueueRemaining": 19828,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -53,7 +53,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -74,7 +74,7 @@
           "query": "lote ps2",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -86,7 +86,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 81,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -97,7 +97,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 81,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -257,173 +257,8 @@
           "truncated": true
         },
         {
-          "label": "NES",
-          "query": "jogos nes",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "SNES",
-          "query": "jogos snes",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "N64",
-          "query": "jogos nintendo 64",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBC",
-          "query": "jogos game boy color",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 2,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii U",
-          "query": "jogos wii u",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 50,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
           "label": "Console Lead",
-          "query": "consola ps2",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 87,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "playstation 1 consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 89,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
+          "query": "game boy consola",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
@@ -434,33 +269,198 @@
         },
         {
           "label": "Console Lead",
-          "query": "consola nintendo 64",
+          "query": "game boy color consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 6,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "super nintendo consola",
+          "label": "GameCube",
+          "query": "gamecube jogo",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 42,
+          "uniqueIds": 40,
+          "seenStreak": 2,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "lote jogos sega",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo nes consola",
+          "label": "Sega",
+          "query": "consola sega",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 43,
+          "seenStreak": 4,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega drive",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos master system",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 37,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega cd",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
           "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos dreamcast",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 51,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,39 +469,39 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 91,
-      "attemptedListings": 5,
-      "completedThisRun": 91,
+      "queuedForVisual": 90,
+      "attemptedListings": 4,
+      "completedThisRun": 89,
       "cacheHitsThisRun": 86,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 0,
+      "deferredThisRun": 1,
       "noImagesThisRun": 0,
-      "imagesSelected": 22,
+      "imagesSelected": 16,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 32366,
+      "elapsedMs": 102781,
       "provider": {
-        "apiRequests": 6,
+        "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 1,
-        "fallbackApiRequests": 5,
-        "primaryTransientRetries": 0,
+        "primaryApiRequests": 5,
+        "fallbackApiRequests": 3,
+        "primaryTransientRetries": 3,
         "fallbackTransientRetries": 0,
-        "transientRetries": 0,
+        "transientRetries": 3,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 246,
-        "no-images": 1
+        "completed": 173,
+        "deferred": 1
       }
     },
     "qualityFilterVersion": 5,
@@ -510,7 +510,7 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 4,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,39 +519,31 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDI26zP",
-      "url": "https://www.olx.pt/d/anuncio/jogo-antigo-nintendo-skylanders-giants-booster-pack-nintendo-3ds-IDI26zP.html",
-      "title": "Jogo antigo nintendo Skylanders Giants Booster Pack Nintendo 3DS",
-      "description": "Jogo antigo nintendo Skylanders Giants Booster Pack Nintendo 3DS Bom estado de conservação com caixa de origem Portes 4,20 correio registado",
+      "id": "IDGZ4Pw",
+      "url": "https://www.olx.pt/d/anuncio/jogos-para-consola-wii-u-IDGZ4Pw.html",
+      "title": "Jogos Para Consola Wii U",
+      "description": "Jogos Disponíveis de Momento: - Lego Jurassic World. -",
       "price": 20,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gm8hj8km13eb3-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/qaz042ijmwxz-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gm8hj8km13eb3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/oj6gyk7mo5nq3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/x3yhrvo18gp63-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/x7db95phkofn-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/u156zcmx9jxr1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gm8hj8km13eb3-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qaz042ijmwxz-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/qaz042ijmwxz-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-16T05:29:27.371Z",
+      "fetchedAt": "2026-12-16T08:32:39.534Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogo antigo nintendo Skylanders Giants Booster Pack Nintendo 3DS",
-        "advertisedPlatform": "3DS",
+        "advertisedTitle": "Jogos Para Consola Wii U",
+        "advertisedPlatform": "Wii U",
         "advertisedPrice": 20,
         "currency": "EUR",
-        "description": "Jogo antigo nintendo Skylanders Giants Booster Pack Nintendo 3DS Bom estado de conservação com caixa de origem Portes 4,20 correio registado",
+        "description": "Jogos Disponíveis de Momento: - Lego Jurassic World. -",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gm8hj8km13eb3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/oj6gyk7mo5nq3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/x3yhrvo18gp63-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/x7db95phkofn-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/u156zcmx9jxr1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gm8hj8km13eb3-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qaz042ijmwxz-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/qaz042ijmwxz-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -566,12 +558,12 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Skylanders Giants",
-            "platform": "3DS",
+            "label": "Lego Star Wars: The Force Awakens",
+            "platform": "Wii U",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 4,
+            "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -580,13 +572,43 @@
             "packagingOnly": false
           },
           {
-            "type": "accessory",
-            "label": "Skylanders Giants Tree Rex Figure",
-            "platform": "3DS",
+            "type": "game",
+            "label": "Lego Jurassic World",
+            "platform": "Wii U",
             "edition": null,
-            "region": null,
+            "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 4,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego Star Wars: The Force Awakens",
+            "platform": "Wii U",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego Jurassic World",
+            "platform": "Wii U",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -595,41 +617,41 @@
             "packagingOnly": false
           }
         ],
-        "visualTitle": "Skylanders Giants",
-        "visualPlatform": "3DS",
+        "visualTitle": null,
+        "visualPlatform": null,
         "visualEdition": null,
         "visualRegion": null,
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo antigo nintendo Skylanders Giants Booster Pack Nintendo 3DS",
-          "advertisedPlatform": "3DS",
-          "visualTitle": "Skylanders Giants",
-          "visualPlatform": "3DS",
+          "advertisedTitle": "Jogos Para Consola Wii U",
+          "advertisedPlatform": "Wii U",
+          "visualTitle": null,
+          "visualPlatform": null,
           "visualEdition": null,
           "visualRegion": null,
-          "visualConfidence": 0.99,
-          "status": "confirmed",
+          "visualConfidence": null,
+          "status": "unresolved",
           "reasons": []
         },
         "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "3DS",
-      "identifiedTarget": "3DS",
+      "platform": "Wii U",
+      "identifiedTarget": "Wii U",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 50,
+      "discoveryPriority": 45,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
+          "label": "Wii U",
+          "query": "jogos wii u",
           "overlapTerms": [
-            "3ds"
+            "wii"
           ],
           "confidenceBonus": 5
         }
@@ -637,7 +659,7 @@
       "dealType": "Bundle",
       "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 105,
+      "dealScore": 100,
       "effectivePrice": 20,
       "priceNote": null,
       "priceInterpretation": {
@@ -650,12 +672,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "DS",
-          "query": "jogos nintendo ds"
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds"
+          "label": "Wii U",
+          "query": "jogos wii u"
         }
       ],
       "verdict": "REVIEW",
@@ -680,9 +698,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-15T14:26:29.267Z",
-        "detailSelectedAt": "2026-12-15T17:31:15.423Z",
-        "detailFetchedAt": "2026-12-16T05:29:27.371Z",
+        "firstDirectObservedAt": "2026-12-14T14:25:22.984Z",
+        "detailSelectedAt": "2026-12-14T17:30:55.267Z",
+        "detailFetchedAt": "2026-12-16T08:32:39.534Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -693,37 +711,45 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJIcsN",
-      "url": "https://www.olx.pt/d/anuncio/assassins-creed-colecao-de-jogos-para-nintendo-switch-IDJIcsN.html",
-      "title": "Assassins creed colecao de jogos para nintendo switch",
-      "description": "Coleção de videojogos Assassin’s Creed, 3 caixas individuais, 6 jogos + DLCs Tambem vendo individualmente , veja os meus anuncios. Novos e selados.",
-      "price": 45,
+      "id": "IDJLn01",
+      "url": "https://www.olx.pt/d/anuncio/estufa-trash-pack-skylanders-giants-wii-u-IDJLn01.html",
+      "title": "Estufa - Trash pack - Skylanders (GIANTS-WII U)",
+      "description": "Vendo KIT didático - A Ciência na Estufa - Clementoni Kit composto: estufa, termômetro, sistema de rega, manual didático, vasos, pipetas - pouco usado Valor: 10,00€ Vendo Trash Pack - O escorrega no esgoto - Concentra Falta bonecos e massa viscosa Valor: 10,00€ Vendo Conjunto WII U Caixa com: 3 bonecos+ base (nova)+ jogo-Giants (pouco uso) Valor: 25,00€ Entrego em mão em Lisboa (metro) Para outras localidades, envio por CTT. Portes por conta do comprador",
+      "price": 10,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/r904souf3qnu-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/9qsskk9x8mt71-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/r904souf3qnu-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/r904souf3qnu-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9qsskk9x8mt71-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/50bqa4ccao953-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mfj5ovw0tfec-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/s0jjd7fensdl2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5mms3j4c1tx33-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9qsskk9x8mt71-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-16T05:30:02.223Z",
+      "fetchedAt": "2026-12-16T08:32:24.873Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Assassins creed colecao de jogos para nintendo switch",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 45,
+        "advertisedTitle": "Estufa - Trash pack - Skylanders (GIANTS-WII U)",
+        "advertisedPlatform": "Wii U",
+        "advertisedPrice": 10,
         "currency": "EUR",
-        "description": "Coleção de videojogos Assassin’s Creed, 3 caixas individuais, 6 jogos + DLCs Tambem vendo individualmente , veja os meus anuncios. Novos e selados.",
+        "description": "Vendo KIT didático - A Ciência na Estufa - Clementoni Kit composto: estufa, termômetro, sistema de rega, manual didático, vasos, pipetas - pouco usado Valor: 10,00€ Vendo Trash Pack - O escorrega no esgoto - Concentra Falta bonecos e massa viscosa Valor: 10,00€ Vendo Conjunto WII U Caixa com: 3 bonecos+ base (nova)+ jogo-Giants (pouco uso) Valor: 25,00€ Entrego em mão em Lisboa (metro) Para outras localidades, envio por CTT. Portes por conta do comprador",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/r904souf3qnu-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/r904souf3qnu-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9qsskk9x8mt71-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/50bqa4ccao953-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mfj5ovw0tfec-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/s0jjd7fensdl2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5mms3j4c1tx33-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9qsskk9x8mt71-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 6,
+          "statedCount": null,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -732,87 +758,27 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Assassin's Creed: The Rebel Collection",
-            "platform": "Switch",
+            "label": "Skylanders Giants",
+            "platform": "Wii U",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Skylanders Portal of Power",
+            "platform": "Wii U",
             "edition": null,
             "region": null,
             "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Assassin's Creed III Remastered",
-            "platform": "Switch",
-            "edition": "Remastered",
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Assassin's Creed: The Ezio Collection",
-            "platform": "Switch",
-            "edition": "The Ezio Collection",
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Assassin's Creed: The Rebel Collection",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Assassin's Creed III Remastered",
-            "platform": "Switch",
-            "edition": "Remastered",
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Assassin's Creed: The Ezio Collection",
-            "platform": "Switch",
-            "edition": "The Ezio Collection",
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 4,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -830,8 +796,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Assassins creed colecao de jogos para nintendo switch",
-          "advertisedPlatform": "Switch",
+          "advertisedTitle": "Estufa - Trash pack - Skylanders (GIANTS-WII U)",
+          "advertisedPlatform": "Wii U",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -844,18 +810,18 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
+      "platform": "Wii U",
+      "identifiedTarget": "Wii U",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 40,
+      "discoveryPriority": 45,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
+          "label": "Wii U",
+          "query": "jogos wii u",
           "overlapTerms": [
-            "switch"
+            "wii"
           ],
           "confidenceBonus": 5
         }
@@ -863,12 +829,12 @@
       "dealType": "Bundle",
       "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 100,
-      "effectivePrice": 45,
+      "dealScore": 75,
+      "effectivePrice": 10,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 45,
-        "effectivePrice": 45,
+        "advertisedPrice": 10,
+        "effectivePrice": 10,
         "saleMode": "advertised",
         "note": null
       },
@@ -876,8 +842,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch"
+          "label": "Wii U",
+          "query": "jogos wii u"
         }
       ],
       "verdict": "REVIEW",
@@ -890,9 +856,162 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 45,
+        "headlinePriceEur": 10,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 45,
+        "effectivePriceEur": 10,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo KIT didático - A Ciência na Estufa - Clementoni Kit composto: estufa, termômetro, sistema de rega, manual didático, vasos, pipetas - pouco usado Valor: 10,00€ Vendo Trash Pack - O escorrega no esgoto - Concentra Fa"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo KIT didático - A Ciência na Estufa - Clementoni Kit composto: estufa, termômetro, sistema de rega, manual didático, vasos, pipetas - pouco usado Valor: 10,00€ Vendo Trash Pack - O escorrega no esgoto - Concentra Fa"
+          },
+          {
+            "priceEur": 25,
+            "status": "unknown",
+            "evidence": "Vendo KIT didático - A Ciência na Estufa - Clementoni Kit composto: estufa, termômetro, sistema de rega, manual didático, vasos, pipetas - pouco usado Valor: 10,00€ Vendo Trash Pack - O escorrega no esgoto - Concentra Fa"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-15T02:23:58.407Z",
+        "detailSelectedAt": "2026-12-15T05:29:38.905Z",
+        "detailFetchedAt": "2026-12-16T08:32:24.873Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJqsvN",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-de-4-quadros-super-mario-e-zelda-IDJqsvN.html",
+      "title": "Conjunto de 4 Quadros Super Mario e Zelda",
+      "description": "Conjunto de quatro quadros Nintendo. - Quadro 3D Super Mario Odyssey 28x23cm - Quadro de Madeira Super Mario Bros. NES 28x19cm - Quadro Tela Handmade The Legend of Zelda Triforce 20x29cm - Quadro 3D The Legend of Zelda Breath of the Wild 28x23cm",
+      "price": 35,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vq3pd9058msy-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vq3pd9058msy-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u0yuk3pvpg3e1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bfr4bmpvv71w-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vq3pd9058msy-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-16T08:31:51.708Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Conjunto de 4 Quadros Super Mario e Zelda",
+        "advertisedPlatform": null,
+        "advertisedPrice": 35,
+        "currency": "EUR",
+        "description": "Conjunto de quatro quadros Nintendo. - Quadro 3D Super Mario Odyssey 28x23cm - Quadro de Madeira Super Mario Bros. NES 28x19cm - Quadro Tela Handmade The Legend of Zelda Triforce 20x29cm - Quadro 3D The Legend of Zelda Breath of the Wild 28x23cm",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vq3pd9058msy-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u0yuk3pvpg3e1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bfr4bmpvv71w-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vq3pd9058msy-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Conjunto de 4 Quadros Super Mario e Zelda",
+          "advertisedPlatform": null,
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: per-listing wall-clock cap exceeded (45000 ms)"
+      },
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 150,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Zelda NES",
+          "query": "zelda nes",
+          "overlapTerms": [
+            "zelda"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 70,
+      "effectivePrice": 35,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 35,
+        "effectivePrice": 35,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Zelda NES",
+          "query": "zelda nes"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 35,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 35,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -902,17 +1021,179 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-16T02:23:57.840Z",
-        "detailSelectedAt": "2026-12-16T05:29:06.749Z",
-        "detailFetchedAt": "2026-12-16T05:30:02.223Z",
+        "firstDirectObservedAt": "2026-12-02T11:10:56.349Z",
+        "detailSelectedAt": "2026-12-02T11:16:00.055Z",
+        "detailFetchedAt": "2026-12-16T08:31:51.708Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJiVyj",
+      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-the-wind-waker-gamecube-limited-edition-IDJiVyj.html",
+      "title": "The Legend of Zelda: The Wind Waker (GameCube) - LIMITED EDITION",
+      "description": "jogo gamecube do wind waker, limited edition, inclui o jogo ocarina of time. o preço nao é negociavel.",
+      "price": 100,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/6a28vl56ujri2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6a28vl56ujri2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/f41qiolgwxyi-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/jcjtimq2ssu71-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/6a28vl56ujri2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-16T08:33:20.662Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "The Legend of Zelda: The Wind Waker (GameCube) - LIMITED EDITION",
+        "advertisedPlatform": "GameCube",
+        "advertisedPrice": 100,
+        "currency": "EUR",
+        "description": "jogo gamecube do wind waker, limited edition, inclui o jogo ocarina of time. o preço nao é negociavel.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6a28vl56ujri2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/f41qiolgwxyi-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/jcjtimq2ssu71-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/6a28vl56ujri2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Legend of Zelda: The Wind Waker",
+            "platform": "GameCube",
+            "edition": "Limited Edition",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": "The Legend of Zelda: The Wind Waker",
+        "visualPlatform": "GameCube",
+        "visualEdition": "Limited Edition",
+        "visualRegion": "PAL",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "The Legend of Zelda: The Wind Waker (GameCube) - LIMITED EDITION",
+          "advertisedPlatform": "GameCube",
+          "visualTitle": "The Legend of Zelda: The Wind Waker",
+          "visualPlatform": "GameCube",
+          "visualEdition": "Limited Edition",
+          "visualRegion": "PAL",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "GameCube",
+      "identifiedTarget": "GameCube",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 80,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube",
+          "overlapTerms": [
+            "gamecube"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo",
+          "overlapTerms": [
+            "gamecube"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 30,
+      "effectivePrice": 100,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 100,
+        "effectivePrice": 100,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube"
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 100,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 100,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-15T20:25:48.635Z",
+        "detailSelectedAt": "2026-12-15T20:30:57.405Z",
+        "detailFetchedAt": "2026-12-16T08:33:20.662Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
       }
     }
   ],
-  "generationId": "4b3b1bde-32c6-4455-8da3-33d77c3d88b7"
+  "generationId": "e0186ad2-8c42-4112-b123-268b63319f83"
 }
