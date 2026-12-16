@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T11:26:09.832Z",
+    "generatedAt": "2026-12-16T14:25:44.680Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,31 +16,38 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83213,
-      "rotationOffset": 7,
+      "rotationSlot": 83214,
+      "rotationOffset": 26,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 249,
+    "feedbackSuppressedCount": 261,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 157,
-      "terminal-card:per-item-catalogue": 11,
-      "terminal-card:standalone-accessory": 79,
-      "terminal-card:wanted-only": 2
+      "terminal-card:unsupported-platform": 155,
+      "terminal-card:per-item-catalogue": 13,
+      "terminal-card:standalone-accessory": 92,
+      "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1589,
-    "candidates": 1,
-    "eligible": 61,
-    "newCandidates": 1,
+    "directLinksFound": 1547,
+    "candidates": 3,
+    "eligible": 97,
+    "newCandidates": 3,
     "detailAttempts": 90,
-    "detailSuccesses": 90,
-    "detailFailures": 0,
-    "detailDeferred": 19839,
-    "reviewQueueRemaining": 19839,
-    "detailFailureDetails": [],
+    "detailSuccesses": 88,
+    "detailFailures": 1,
+    "detailDeferred": 19800,
+    "reviewQueueRemaining": 19800,
+    "detailFailureDetails": [
+      {
+        "id": "IDJJHdc",
+        "status": 410,
+        "retryable": false,
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-de-jogos-nintendo-3ds-pokemon-playstation-gameboy-e-mais-IDJJHdc.html"
+      }
+    ],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -53,7 +60,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -73,19 +80,19 @@
           "label": "Bundle",
           "query": "lote ps2",
           "pageCap": 4,
-          "pagesFetched": 2,
-          "uniqueIds": 79,
-          "seenStreak": 1,
+          "pagesFetched": 1,
+          "uniqueIds": 39,
+          "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,7 +103,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 83,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -130,7 +137,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 79,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -140,7 +147,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 88,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -162,8 +169,8 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
-          "seenStreak": 1,
+          "uniqueIds": 86,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -218,7 +225,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -257,107 +264,74 @@
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy consola",
+          "label": "PS1",
+          "query": "jogos playstation 1",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy color consola",
+          "label": "PS2",
+          "query": "jogos ps2",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 0,
+          "pagesFetched": 1,
+          "uniqueIds": 50,
+          "seenStreak": 1,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance consola",
+          "label": "NES",
+          "query": "jogos nes",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "page-cap",
+          "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "game boy advance sp",
+          "label": "SNES",
+          "query": "jogos snes",
           "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "N64",
+          "query": "jogos nintendo 64",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
           "seenStreak": 6,
           "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo ds consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Console Lead",
-          "query": "nintendo 3ds consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii u consola",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GameCube",
-          "query": "jogos gamecube",
+          "label": "GBC",
+          "query": "jogos game boy color",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -367,19 +341,8 @@
           "truncated": true
         },
         {
-          "label": "GameCube",
-          "query": "gamecube jogo",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega",
+          "label": "GBA",
+          "query": "jogos gameboy advance",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
@@ -389,119 +352,166 @@
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "consola sega",
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 43,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 44,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 44,
+          "seenStreak": 8,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
           "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos mega drive",
+          "label": "Wii U",
+          "query": "jogos wii u",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 40,
+          "seenStreak": 4,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 51,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos master system",
+          "label": "Bundle",
+          "query": "lote nintendo wii",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 37,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
         },
         {
-          "label": "Sega",
-          "query": "jogos mega cd",
+          "label": "Console Lead",
+          "query": "playstation 1 consola",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 92,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola gamecube",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 1,
           "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         },
         {
-          "label": "Sega",
-          "query": "jogos sega saturn",
+          "label": "Console Lead",
+          "query": "consola nintendo 64",
           "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Sega",
-          "query": "jogos dreamcast",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS1",
-          "query": "jogos ps1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 3,
-          "errors": [],
-          "stopReason": "request-budget",
+          "stopReason": "page-cap",
           "truncated": true
         }
       ]
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 91,
-      "attemptedListings": 6,
-      "completedThisRun": 89,
-      "cacheHitsThisRun": 85,
+      "queuedForVisual": 90,
+      "attemptedListings": 1,
+      "completedThisRun": 82,
+      "cacheHitsThisRun": 82,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 0,
-      "deferredThisRun": 2,
-      "noImagesThisRun": 0,
-      "imagesSelected": 20,
+      "failedThisRun": 1,
+      "deferredThisRun": 6,
+      "noImagesThisRun": 1,
+      "imagesSelected": 4,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 114399,
+      "elapsedMs": 20046,
       "provider": {
-        "apiRequests": 7,
+        "apiRequests": 4,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 3,
-        "fallbackApiRequests": 4,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 3,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 0,
-        "transientRetries": 0,
+        "fallbackTransientRetries": 2,
+        "transientRetries": 2,
         "fallbackActive": true,
         "fallbackActivations": 1,
-        "circuitBreakerOpen": false,
-        "resilienceCircuitBreakerOpen": false
+        "circuitBreakerOpen": true,
+        "resilienceCircuitBreakerOpen": true
       },
       "statusCounts": {
-        "completed": 170,
-        "deferred": 2
+        "completed": 237,
+        "deferred": 6,
+        "no-images": 1,
+        "failed": 1,
+        "missing": 1
       }
     },
     "qualityFilterVersion": 5,
@@ -510,7 +520,7 @@
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 1,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,146 +529,102 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLsRT",
-      "url": "https://www.olx.pt/d/anuncio/legend-of-zelda-breath-of-the-wild-nintendo-switch-IDJLsRT.html",
-      "title": "Legend of Zelda - Breath of the Wild // Nintendo Switch",
-      "description": "O jogo está como novo, em perfeito estado.",
-      "price": 40,
+      "id": "IDG9TiK",
+      "url": "https://www.olx.pt/d/anuncio/7-jogos-gameboy-advance-nintendon-IDG9TiK.html",
+      "title": "7 Jogos Gameboy Advance Nintendon",
+      "description": "7 Jogos para Gamboy Advance - Nintendo Vendo o lote de 7 jogos por: 35€ O valor anunciado é o valor mínimo de venda Acrescem portes de envio 2,00€ correio normal 4,50€ correio registado",
+      "price": 35,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gdz7ix3dspgs-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/k4r9mxzuvexd-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gdz7ix3dspgs-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/4n7wxhjup3vt1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gdz7ix3dspgs-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/k4r9mxzuvexd-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ejn73b6im8st1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/k4r9mxzuvexd-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-16T11:33:35.169Z",
+      "fetchedAt": "2026-12-16T14:32:16.442Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Legend of Zelda - Breath of the Wild // Nintendo Switch",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 40,
+        "advertisedTitle": "7 Jogos Gameboy Advance Nintendon",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 35,
         "currency": "EUR",
-        "description": "O jogo está como novo, em perfeito estado.",
+        "description": "7 Jogos para Gamboy Advance - Nintendo Vendo o lote de 7 jogos por: 35€ O valor anunciado é o valor mínimo de venda Acrescem portes de envio 2,00€ correio normal 4,50€ correio registado",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gdz7ix3dspgs-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/4n7wxhjup3vt1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gdz7ix3dspgs-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/k4r9mxzuvexd-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ejn73b6im8st1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/k4r9mxzuvexd-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": null,
+          "statedCount": 7,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Breath of the Wild",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Breath of the Wild",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Breath of the Wild",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda: Breath of the Wild",
-        "visualPlatform": "Switch",
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
         "visualEdition": null,
         "visualRegion": null,
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Legend of Zelda - Breath of the Wild // Nintendo Switch",
-          "advertisedPlatform": "Switch",
-          "visualTitle": "The Legend of Zelda: Breath of the Wild",
-          "visualPlatform": "Switch",
+          "advertisedTitle": "7 Jogos Gameboy Advance Nintendon",
+          "advertisedPlatform": "GBA",
+          "visualTitle": null,
+          "visualPlatform": null,
           "visualEdition": null,
           "visualRegion": null,
-          "visualConfidence": 0.99,
-          "status": "confirmed",
+          "visualConfidence": null,
+          "status": "unresolved",
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
       },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 105,
+      "discoveryPriority": 120,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes",
+          "label": "Bundle",
+          "query": "lote gameboy",
           "overlapTerms": [
-            "zelda"
+            "gameboy"
           ],
           "confidenceBonus": 5
         },
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
+          "label": "Bundle",
+          "query": "lote gameboy advance",
           "overlapTerms": [
-            "zelda"
+            "gameboy",
+            "advance"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 40,
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 35,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
+        "advertisedPrice": 35,
+        "effectivePrice": 35,
         "saleMode": "advertised",
         "note": null
       },
@@ -666,12 +632,12 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Zelda NES",
-          "query": "zelda nes"
+          "label": "Bundle",
+          "query": "lote gameboy"
         },
         {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
+          "label": "Bundle",
+          "query": "lote gameboy advance"
         }
       ],
       "verdict": "REVIEW",
@@ -684,9 +650,165 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
+        "headlinePriceEur": 35,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
+        "effectivePriceEur": 35,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 35,
+            "status": "unknown",
+            "evidence": "7 Jogos para Gamboy Advance - Nintendo Vendo o lote de 7 jogos por: 35€ O valor anunciado é o valor mínimo de venda Acrescem portes de envio 2,00€ correio normal 4,50€ correio registado"
+          },
+          {
+            "priceEur": 2,
+            "status": "unknown",
+            "evidence": "7 Jogos para Gamboy Advance - Nintendo Vendo o lote de 7 jogos por: 35€ O valor anunciado é o valor mínimo de venda Acrescem portes de envio 2,00€ correio normal 4,50€ correio registado"
+          },
+          {
+            "priceEur": 4.5,
+            "status": "unknown",
+            "evidence": "7 Jogos para Gamboy Advance - Nintendo Vendo o lote de 7 jogos por: 35€ O valor anunciado é o valor mínimo de venda Acrescem portes de envio 2,00€ correio normal 4,50€ correio registado"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-15T08:25:55.491Z",
+        "detailSelectedAt": "2026-12-15T14:31:47.600Z",
+        "detailFetchedAt": "2026-12-16T14:32:16.442Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 2
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDIhi5o",
+      "url": "https://www.olx.pt/d/anuncio/jogos-gameboy-pokemon-zelda-mario-dragon-ball-gba-color-advance-IDIhi5o.html",
+      "title": "Jogos gameboy pokemon zelda mario dragon ball gba color advance",
+      "description": "Vários jogos para a gameboy color, advance, SP. Tenho pokemon, dragon ball, zelda, harry potter, mario, final fantasy... Todos os jogos foram testados",
+      "price": 14,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/auxaofrmhaqy-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/auxaofrmhaqy-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pkdyvlk1eqfz1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/derwf411d4vj-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xinfrs79ktu83-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/auxaofrmhaqy-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-16T14:32:36.459Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos gameboy pokemon zelda mario dragon ball gba color advance",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 14,
+        "currency": "EUR",
+        "description": "Vários jogos para a gameboy color, advance, SP. Tenho pokemon, dragon ball, zelda, harry potter, mario, final fantasy... Todos os jogos foram testados",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/auxaofrmhaqy-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pkdyvlk1eqfz1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/derwf411d4vj-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xinfrs79ktu83-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/auxaofrmhaqy-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos gameboy pokemon zelda mario dragon ball gba color advance",
+          "advertisedPlatform": "GBA",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
+      },
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 55,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "GBA SP",
+          "query": "gameboy advance sp",
+          "overlapTerms": [
+            "gameboy",
+            "advance"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 75,
+      "effectivePrice": 14,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 14,
+        "effectivePrice": 14,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "GBA SP",
+          "query": "gameboy advance sp"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 14,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 14,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -696,9 +818,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-16T11:26:09.832Z",
-        "detailSelectedAt": "2026-12-16T11:31:36.866Z",
-        "detailFetchedAt": "2026-12-16T11:33:35.169Z",
+        "firstDirectObservedAt": "2026-12-10T20:25:29.976Z",
+        "detailSelectedAt": "2026-12-10T20:31:35.981Z",
+        "detailFetchedAt": "2026-12-16T14:32:36.459Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -706,7 +828,231 @@
         "firstBlastAt": null,
         "detailDeferredRunsBeforeSelection": 0
       }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLkWJ",
+      "url": "https://www.olx.pt/d/anuncio/lote-8-jogos-originais-ps1-playstation-1-pal-kurushi-epidemic-colony-wars-IDJLkWJ.html",
+      "title": "Lote 8 Jogos Originais PS1 / PlayStation 1 PAL (Kurushi, Epidemic, Colony Wars)",
+      "description": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Marca de lista Namco Museum Vol. 3 – 22 € Marca de lista Colony Wars (caixa dupla) – 15 € Marca de lista Destruction Derby 2 – 12 € Marca de lista Spice World – 10 € Marca de lista Formula 1 – 8 € Marca de lista Adidas Power Soccer – 7 € Preço pelo lote completo (os 8 jogos): 110 €",
+      "price": 110,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/z7tah6cas2q62-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/z7tah6cas2q62-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/mvl5y1ktbsoe-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/49iv9nfz0qd2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/z7tah6cas2q62-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-16T14:34:07.238Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Lote 8 Jogos Originais PS1 / PlayStation 1 PAL (Kurushi, Epidemic, Colony Wars)",
+        "advertisedPlatform": "PS1",
+        "advertisedPrice": 110,
+        "currency": "EUR",
+        "description": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Marca de lista Namco Museum Vol. 3 – 22 € Marca de lista Colony Wars (caixa dupla) – 15 € Marca de lista Destruction Derby 2 – 12 € Marca de lista Spice World – 10 € Marca de lista Formula 1 – 8 € Marca de lista Adidas Power Soccer – 7 € Preço pelo lote completo (os 8 jogos): 110 €",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/z7tah6cas2q62-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/mvl5y1ktbsoe-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/49iv9nfz0qd2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/z7tah6cas2q62-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 8,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Lote 8 Jogos Originais PS1 / PlayStation 1 PAL (Kurushi, Epidemic, Colony Wars)",
+          "advertisedPlatform": "PS1",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "failed",
+        "visualEvidenceError": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+      },
+      "platform": "PS1",
+      "identifiedTarget": "PS1",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote ps2",
+          "overlapTerms": [
+            "lote"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote ps1",
+          "overlapTerms": [
+            "lote",
+            "ps1"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1",
+          "overlapTerms": [
+            "ps1"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1",
+          "overlapTerms": [
+            "playstation"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 60,
+      "effectivePrice": 110,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 110,
+        "effectivePrice": 110,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote ps2"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote ps1"
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1"
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1"
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 110,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 110,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 32,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 28,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 22,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 15,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 8,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          },
+          {
+            "priceEur": 110,
+            "status": "unknown",
+            "evidence": "Vendo lote de 8 jogos originais para PlayStation 1 (PS1), versão europeia PAL, todos em edição original (Black Label). Lista de jogos e preços individuais: Marca de lista Kurushi – 32 € Marca de lista Epidemic – 28 € Mar"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-14T11:25:57.318Z",
+        "detailSelectedAt": "2026-12-16T14:31:23.549Z",
+        "detailFetchedAt": "2026-12-16T14:34:07.238Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 17
+      }
     }
   ],
-  "generationId": "342a9a38-a42c-4849-8af2-e2cc60b0640b"
+  "generationId": "f42e864d-e156-4c6a-a051-dbc620139f95"
 }
