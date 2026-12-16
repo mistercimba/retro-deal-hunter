@@ -1,35 +1,33 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T17:22:55.004Z
+Generated: 2026-12-16T18:22:50.552Z
 Detail provider: direct-browser
-New candidates received: 96
+New candidates received: 121
 Carried from previous queue: 299
-Review queue considered: 395
-Uncached candidates before retention: 395
+Review queue considered: 420
+Uncached candidates before retention: 420
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 95 (0 stale + 95 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 120 (0 stale + 120 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | Nintendo Power nes usa - Insert Castlevania 2 Zelda - pmg-qu-usa - Vintage 1989 | 5.00 EUR | — | NES confirmed | Nintendo Power nes usa - Insert Castlevania 2 Zelda - pmg-qu-usa - Vintage 1989 - Rare document publicitaire Nintendo Power d'époque, destiné au marché américain. • Insert Nintendo NES vintage • Réfé… | — | [Open on Vinted](https://www.vinted.pt/items/11229589446-nintendo-power-nes-usa-insert-castlevania-2-zelda-pmg-qu-usa-vintage-1989) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
+- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche NES The Legend of Zelda GOLD — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 4 Juegos The Legend of Zelda (Nintendo ds y 3ds) — remains in bounded persistent queue; detail budget exhausted for this run
 - New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
 - Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -66,8 +64,8 @@ Terminal detail failures evicted: 0
 - Zelda 2 the adventure of link jeu NES — remains in bounded persistent queue; detail budget exhausted for this run
 - 🇪🇸 Caja original The Legend of Zelda NES España — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link Mattel Nintendo NES Pal A GBR — remains in bounded persistent queue; detail budget exhausted for this run
-- zelda II the adventure of link nes – cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda – Nintendo NES – Cartouche dorée FRA + étui Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- zelda II the adventure of link nes – cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Gold Cartridge Nintendo Nes Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda e punch-out per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +323,7 @@ Terminal detail failures evicted: 0
 - Juegos Zelda GBA — remains in bounded persistent queue; detail budget exhausted for this run
 - Catalogo Originale Nintendo 2001 GiG – Game Boy Color, Pokémon, Zelda, N64 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy Advance - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — Vinted public item returned HTTP 404; removed from persistent queue
