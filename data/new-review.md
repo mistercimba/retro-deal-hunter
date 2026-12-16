@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T07:22:46.571Z
+Generated: 2026-12-16T08:22:41.995Z
 Detail provider: direct-browser
-New candidates received: 162
+New candidates received: 56
 Carried from previous queue: 299
-Review queue considered: 461
-Uncached candidates before retention: 460
+Review queue considered: 355
+Uncached candidates before retention: 355
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 160 (0 stale + 160 over capacity)
+Evicted by queue retention: 55 (0 stale + 55 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 1
 
@@ -40,7 +40,6 @@ No queued candidates have item details available yet.
 - New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
 - Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Wii U pack premium the legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- lot game boy advance coque et vitre neuve jeux Pokémon émeraude, vert feuille et Zelda. — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,11 +322,8 @@ No queued candidates have item details available yet.
 - Nintendo console Game Cube Violette (DOL-001 EUR) — remains in bounded persistent queue; detail budget exhausted for this run
 - Catalogo Originale Nintendo 2001 GiG – Game Boy Color, Pokémon, Zelda, N64 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda : Echoes of Wisdom – Nintendo Switch – NEUF sous blister — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda : Echoes of Wisdom – Nintendo Switch – NEUF sous blister — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- Lot zelda gameboy advance — Vinted public item returned HTTP 404; removed from persistent queue
-
-## Skipped before details
-
-- Support stand présentoir GameBoy color — Obvious non-game/accessory/packaging listing
+- lot game boy advance coque et vitre neuve jeux Pokémon émeraude, vert feuille et Zelda. — Vinted public item returned HTTP 404; removed from persistent queue
