@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T18:22:50.552Z
+Generated: 2026-12-16T19:23:06.167Z
 Detail provider: direct-browser
-New candidates received: 121
+New candidates received: 124
 Carried from previous queue: 299
-Review queue considered: 420
-Uncached candidates before retention: 420
+Review queue considered: 423
+Uncached candidates before retention: 423
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 120 (0 stale + 120 over capacity)
+Evicted by queue retention: 123 (0 stale + 123 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
@@ -24,6 +24,7 @@ No queued candidates have item details available yet.
 
 ## Deferred
 
+- Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche NES The Legend of Zelda GOLD — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
@@ -32,7 +33,6 @@ No queued candidates have item details available yet.
 - New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
 - Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Wii U pack premium the legend of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - GameBoy advance sp zelda pack pokemon jaune — remains in bounded persistent queue; detail budget exhausted for this run
 - Console - Game Boy Advance SP Zelda Limited Edition - Nintendo - 2004 Vintage — remains in bounded persistent queue; detail budget exhausted for this run
@@ -262,6 +262,7 @@ No queued candidates have item details available yet.
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Nintendo GameCube – Les Sims, Seigneur des Anneaux — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Nintendo GameCube PAL FR : Rocky + Need for Speed Underground — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jaquette Nintendo Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,7 +323,6 @@ No queued candidates have item details available yet.
 - Nintendo console Game Cube Violette (DOL-001 EUR) — remains in bounded persistent queue; detail budget exhausted for this run
 - Juegos Zelda GBA — remains in bounded persistent queue; detail budget exhausted for this run
 - Catalogo Originale Nintendo 2001 GiG – Game Boy Color, Pokémon, Zelda, N64 — remains in bounded persistent queue; detail budget exhausted for this run
-- Gameboy Advance - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
