@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T22:22:48.600Z
+Generated: 2026-12-16T23:22:33.331Z
 Detail provider: direct-browser
-New candidates received: 90
+New candidates received: 92
 Carried from previous queue: 299
-Review queue considered: 389
-Uncached candidates before retention: 389
+Review queue considered: 391
+Uncached candidates before retention: 391
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 89 (0 stale + 89 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 91 (0 stale + 91 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda DS | Pack 2 Juegos The Legend of Zelda (Nintendo ds y 3ds) | 360.00 EUR | — | DS explicit/inferred in search listing | Pack 2 Juegos The Legend of Zelda (Nintendo ds y 3ds) - Pack 2 Juegos The Legend of Zelda (Nintendo DS y 3DS) Lote con 2 juegos originales. 🏣PRECIO ENVÍO!! (✅SE PRIORIZA EN PERSONA!!) •Zelda: Majora… | — | [Open on Vinted](https://www.vinted.pt/items/10981267928-pack-2-juegos-the-legend-of-zelda-nintendo-ds-y-3ds) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -33,7 +31,6 @@ Terminal detail failures evicted: 0
 - Cartouche NES The Legend of Zelda GOLD — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
-- New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
 - Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - GameBoy advance sp zelda pack pokemon jaune — remains in bounded persistent queue; detail budget exhausted for this run
 - Console - Game Boy Advance SP Zelda Limited Edition - Nintendo - 2004 Vintage — remains in bounded persistent queue; detail budget exhausted for this run
@@ -46,9 +43,9 @@ Terminal detail failures evicted: 0
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda sur Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES cartouche dorée PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - Jeu Nintendo Nes FRA - Avec Fourreau - 100% Authentique & Fonctionnel — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda sur Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -305,6 +302,7 @@ Terminal detail failures evicted: 0
 - Sonic Mega Collection Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 13 boîtes de jeu gamecube officielles Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
@@ -320,8 +318,12 @@ Terminal detail failures evicted: 0
 - Lot jeux game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube lot — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo console Game Cube Violette (DOL-001 EUR) — remains in bounded persistent queue; detail budget exhausted for this run
-- Juegos Zelda GBA — remains in bounded persistent queue; detail budget exhausted for this run
-- Catalogo Originale Nintendo 2001 GiG – Game Boy Color, Pokémon, Zelda, N64 — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot de 3 jeux gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- New 3DS XL Zelda écran IPS + 60 jeux installés — Vinted public item returned HTTP 404; removed from persistent queue

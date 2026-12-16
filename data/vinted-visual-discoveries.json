@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T22:23:30.314Z",
-    "sourceReviewGeneratedAt": "2026-12-16T22:22:48.600Z",
-    "sourceCandidatesGeneratedAt": "2026-12-16T22:21:27.738Z",
+    "generatedAt": "2026-12-16T23:23:12.593Z",
+    "sourceReviewGeneratedAt": "2026-12-16T23:22:33.331Z",
+    "sourceCandidatesGeneratedAt": "2026-12-16T23:21:22.643Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 74,
-    "visualInputCount": 75,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 78,
+    "visualInputCount": 78,
     "enabled": true,
-    "eligibleCount": 75,
+    "eligibleCount": 78,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 1,
-      "ps1-ps2": 72,
-      "bundle": 0,
-      "other": 0
+      "zelda-other": 1,
+      "gamecube": 3,
+      "ps1-ps2": 71,
+      "bundle": 2,
+      "other": 1
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 1,
-      "gamecube": 1,
-      "ps1-ps2": 4,
-      "bundle": 0,
+      "gamecube": 3,
+      "ps1-ps2": 1,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
+      "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 68,
-      "bundle": 0,
-      "other": 0
+      "ps1-ps2": 70,
+      "bundle": 1,
+      "other": 1
     },
-    "completedCount": 6,
+    "completedCount": 5,
     "failedCount": 0,
-    "deferredCount": 0,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 69,
+    "deferredByBudget": 72,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,21 +75,45 @@
       "listingCalls": 6,
       "listingTimeouts": 0
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11241617199",
-      "title": "Lot 3 jeux Nintendo GameCube Les Sims",
-      "price": "7.00",
+      "listingId": "11241961441",
+      "title": "Lot de 3 jeux gamecube Nintendo",
+      "price": "110.00",
       "currency": "EUR",
       "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11241617199-lot-3-jeux-nintendo-gamecube-les-sims",
+      "url": "https://www.vinted.pt/items/11241961441-lot-de-3-jeux-gamecube-nintendo",
       "components": [
         {
-          "label": "Les Sims 2 Animaux & Cie",
+          "label": "Ikaruga",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Resident Evil 4",
+          "type": "game",
+          "platform": "GameCube",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Star Wars Rogue Leader: Rogue Squadron II",
           "type": "game",
           "platform": "GameCube",
           "edition": null,
@@ -103,11 +127,39 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Les Sims 2 Animaux & Cie",
+            "title": "Ikaruga",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Resident Evil 4",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Star Wars Rogue Leader: Rogue Squadron II",
             "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -121,24 +173,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 7,
+        "effectiveListingPrice": 110,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 7,
+          "bundleUnitPrice": 36.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1429
+          "identifiedValueDensity": 0.0273
         },
         "evidence": {
           "positive": {
@@ -147,32 +195,32 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 7,
+            "listingWideAskingPrice": 110,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7dd42052268959a58a7f00cff99227510d9b6fb5f8e8dd3812d058999286b4d9"
+      "visualInputFingerprint": "f9797ae3beb575d7fcd026c7323c8b5fbf14488540e217a31b39729619a3be05"
     },
     {
       "source": "vinted",
-      "listingId": "11241535959",
-      "title": "Sonic Mega Collection Plus, PS2 (PAL)",
-      "price": "18.00",
+      "listingId": "11241845552",
+      "title": "Jeu The legend of Zelda - the minish cap - gba - gameboy advance",
+      "price": "55.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11241535959-sonic-mega-collection-plus-ps2-pal",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11241845552-jeu-the-legend-of-zelda-the-minish-cap-gba-gameboy-advance",
       "components": [
         {
-          "label": "Sonic Mega Collection Plus",
+          "label": "The Legend of Zelda: The Minish Cap",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GBA",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
+          "region": "EUR",
+          "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -185,14 +233,14 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Sonic Mega Collection Plus",
-            "platform": "PS2",
+            "title": "The Legend of Zelda: The Minish Cap",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.99",
+            "confidence": "0.95",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -210,13 +258,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 18,
+        "effectiveListingPrice": 55,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 18,
+          "bundleUnitPrice": 55,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0556
+          "identifiedValueDensity": 0.0182
         },
         "evidence": {
           "positive": {
@@ -225,7 +273,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 18,
+            "listingWideAskingPrice": 55,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -233,126 +281,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1275fb258e0d3725508327739e9e5bf50316bdc994cfeada89c02a72240dab50"
+      "visualInputFingerprint": "3be96167bb511f21246a31c10f3983a55d73f050c02aff2234803c70749d59f3"
     },
     {
       "source": "vinted",
-      "listingId": "11241771195",
-      "title": "Lote 3 Jogos WWE SmackDown vs Raw (2006, 2008, 2011) - PS2 PAL",
-      "price": "30.00",
+      "listingId": "11241982934",
+      "title": "PS2 game lot of 6",
+      "price": "6.99",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11241771195-lote-3-jogos-wwe-smackdown-vs-raw-2006-2008-2011-ps2-pal",
+      "url": "https://www.vinted.pt/items/11241982934-ps2-game-lot-of-6",
       "components": [
         {
-          "label": "WWE SmackDown vs. Raw 2008",
+          "label": "FIFA 06",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "WWE SmackDown vs. Raw 2008",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Parsed component count is inconsistent with the declared quantity (3).",
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 30,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 30,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": 3,
-            "titleQuantityInventory": 3,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 30,
-            "componentListMatchesTitle": false,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "67c6371b042ae54c88680008ee1d1f805082ac9b9b3efba7a0fd4b2b222d050e"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11241505698",
-      "title": "Lot Ps2 + 17 jeux",
-      "price": "120.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11241505698-lot-ps2-17-jeux",
-      "components": [
-        {
-          "label": "DualShock 2 Controller",
-          "type": "accessory",
-          "platform": "PS2",
-          "edition": null,
           "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "PlayStation 2 Slim Console",
-          "type": "console",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "The Legend of Spyro: A New Beginning",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -360,11 +305,47 @@
           ]
         },
         {
-          "label": "Spyro: A Hero's Tail",
+          "label": "FIFA 12",
           "type": "game",
           "platform": "PS2",
           "edition": null,
-          "region": "PAL",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Sims",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Sims 2",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Sims Bustin' Out",
+          "type": "game",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -378,35 +359,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "DualShock 2 Controller",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "PlayStation 2 Slim Console",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "The Legend of Spyro: A New Beginning",
+            "title": "FIFA 06",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -420,7 +373,49 @@
             ]
           },
           {
-            "title": "Spyro: A Hero's Tail",
+            "title": "FIFA 12",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Sims",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Sims 2",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Sims Bustin' Out",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -434,20 +429,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 4,
+        "parsedComponentCount": 5,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 120,
+        "effectiveListingPrice": 6.99,
         "signals": {
-          "totalUnits": 4,
+          "totalUnits": 5,
           "boxedUnits": 0,
-          "bundleUnitPrice": 30,
+          "bundleUnitPrice": 1.4,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0333
+          "identifiedValueDensity": 0.7153
         },
         "evidence": {
           "positive": {
@@ -456,36 +451,55 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 120,
+            "listingWideAskingPrice": 6.99,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "1753a9a7f7ac75f91e44a4bd676eee041f46c75a8adbd6e55e0bfeab121f37e4"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "ec7293a6bc746060d501df8f9eb05aa5f828ce5ca8c08828339ff7f9b16824b3"
     },
     {
       "source": "vinted",
-      "listingId": "11241472459",
-      "title": "The Silent Hill Collection Sony PlayStation 2 PS2 PAL Italiano Completo Limitata",
-      "price": "290.00",
+      "listingId": "11242001059",
+      "title": "Lot 3 jeux Game Boy – Yu-Gi-Oh! Duel des Ténèbres, Bugs Bunny Crazy Castle, Titi et Grosminet – FR",
+      "price": "14.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11241472459-the-silent-hill-collection-sony-playstation-2-ps2-pal-italiano-completo-limitata",
+      "platform": "Game Boy",
+      "url": "https://www.vinted.pt/items/11242001059-lot-3-jeux-game-boy-yu-gi-oh-duel-des-tenebres-bugs-bunny-crazy-castle-titi-et-grosminet-fr",
       "components": [
         {
-          "label": "The Silent Hill Collection",
+          "label": "Bugs Bunny Crazy Castle",
           "type": "game",
-          "platform": "PS2",
-          "edition": "Limited Edition",
-          "region": "PAL",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Titi et Grosminet",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "FR",
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Yu-Gi-Oh! Duel des Ténèbres",
+          "type": "game",
+          "platform": "Game Boy",
+          "edition": null,
+          "region": "FR",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -495,13 +509,40 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Silent Hill Collection",
-            "platform": "PS2",
-            "edition": "Limited Edition",
+            "title": "Bugs Bunny Crazy Castle",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Titi et Grosminet",
+            "platform": "Game Boy",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Yu-Gi-Oh! Duel des Ténèbres",
+            "platform": "Game Boy",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -514,24 +555,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 290,
+        "effectiveListingPrice": 14,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 290,
+          "bundleUnitPrice": 4.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0034
+          "identifiedValueDensity": 0.2143
         },
         "evidence": {
           "positive": {
@@ -540,15 +577,15 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 290,
+            "listingWideAskingPrice": 14,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "3a42c53709af929b46b165ed8ddd3ab812171464af0be6f1cbf7a17cdd21cd29"
+      "visualInputFingerprint": "67282aacc55e810dfac3440616167a0c793078e0d4244660cf43ff64dd3bf6a6"
     }
   ]
 }
