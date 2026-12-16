@@ -1,6 +1,6 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T15:22:50.611Z
+Generated: 2026-12-16T16:22:54.417Z
 Detail provider: direct-browser
 New candidates received: 103
 Carried from previous queue: 299
@@ -8,23 +8,24 @@ Review queue considered: 402
 Uncached candidates before retention: 402
 Retained for detail queue: 300/300 max
 Evicted by queue retention: 102 (0 stale + 102 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | Dépliant Nintendo Power nes américain vintage - Zelda et Blaster Master | 5.00 EUR | — | NES confirmed | Dépliant Nintendo Power nes américain vintage - Zelda et Blaster Master - Ancien dépliant publicitaire Nintendo Power destiné au marché américain. • Document d'époque en anglais • Dépliant à trois vo… | — | [Open on Vinted](https://www.vinted.pt/items/11229652283-depliant-nintendo-power-nes-americain-vintage-zelda-et-blaster-master) |
 
 ## Deferred
 
-- Dépliant Nintendo Power nes américain vintage - Zelda et Blaster Master — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Power nes usa - Insert Castlevania 2 Zelda - pmg-qu-usa - Vintage 1989 — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
@@ -121,6 +122,7 @@ No queued candidates have item details available yet.
 - Jeu Nes The Legend Of Zelda - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo NES avec le jeu Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 the adventure of Link nes neuf scellé pal fah — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu nes the legend of Zelda player choice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES versión española completo con mapa — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo nes zelda 2 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -189,7 +191,6 @@ No queued candidates have item details available yet.
 - Zelda II: The Adventure of Link (NES) — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nintendo / Nes The legend of Zelda avec notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda 2 the adventure of Link nes neuf scellé pal fah — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux PC, Nintendo GameCube et PlayStation — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes mémoire gamecube non officielle — remains in bounded persistent queue; detail budget exhausted for this run
 - lot de plaques de blindage internes en métal dol-001 nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +324,4 @@ No queued candidates have item details available yet.
 - Catalogo Originale Nintendo 2001 GiG – Game Boy Color, Pokémon, Zelda, N64 — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy Advance - Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Nintendo GBA — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — Vinted public item returned HTTP 404; removed from persistent queue
+- Sega Manx tT superbike gamecube — remains in bounded persistent queue; detail budget exhausted for this run

@@ -21615,78 +21615,6 @@
       "error": null,
       "deferred": false
     },
-    "m23|prod_cex_pt|ps1|game|le monde des bleus": {
-      "fetchedAt": "2026-12-09T15:23:35.635Z",
-      "query": "Le Monde des Bleus",
-      "platform": "PS1",
-      "confidence": "none",
-      "match": null,
-      "baseline": null,
-      "alternatives": [
-        {
-          "boxId": "711719292029",
-          "boxName": "Le Monde Des Bleus 2002",
-          "categoryName": "Playstation2 Jogos",
-          "sellPrice": 6,
-          "cashPrice": 1.4,
-          "exchangePrice": 2,
-          "availability": [
-            "Disponível em loja",
-            "Disponível online"
-          ],
-          "stores": [
-            "Forum Castelo Branco"
-          ],
-          "score": 63.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": false,
-          "wantedNumbering": [],
-          "resultNumbering": [
-            "2002"
-          ],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=711719292029"
-        }
-      ],
-      "error": null,
-      "deferred": false
-    },
     "m23|prod_cex_pt|ps2|game|super robot wars alpha 2": {
       "fetchedAt": "2026-12-09T16:23:30.012Z",
       "query": "Super Robot Wars Alpha 2",
@@ -347122,7 +347050,573 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|hardware|consola playstation 2": {
+      "fetchedAt": "2026-12-16T16:24:01.621Z",
+      "query": "Consola Playstation 2",
+      "platform": "PS2",
+      "confidence": "high",
+      "match": {
+        "boxId": "01272031513821984",
+        "boxName": "PS2, Sem Caixa",
+        "categoryName": "Playstation2 Consolas",
+        "sellPrice": 145,
+        "cashPrice": 65,
+        "exchangePrice": 84,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Avenida Sao Joao Da Madeira",
+          "Braga Avenida Central",
+          "Vila Nova de Gaia Republica",
+          "Aveiro",
+          "LA Vie Guarda",
+          "Alegro Sintra",
+          "Almada Forum",
+          "Forum Montijo",
+          "Ubbo",
+          "La Vie Funchal",
+          "Madeira Shopping",
+          "Maia Shopping",
+          "Forum Coimbra",
+          "Forum Algarve",
+          "Centro Vasco Da Gama",
+          "Barra Shopping",
+          "Leiria Shopping",
+          "Oeiras Parque",
+          "Parque Nascente"
+        ],
+        "score": 110,
+        "titleScore": 0.8,
+        "platformMatch": true,
+        "productKind": "hardware",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "loose",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": "ps2"
+        },
+        "url": "https://pt.webuy.com/product-detail?id=01272031513821984"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "711719105701C",
+          "boxName": "PS2, Descontada",
+          "categoryName": "Playstation2 Consolas",
+          "sellPrice": 95,
+          "cashPrice": 42,
+          "exchangePrice": 55,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Lisboa Chiado",
+            "Avenida Sao Joao Da Madeira",
+            "Vila Nova de Gaia Republica",
+            "Aveiro",
+            "Coimbra",
+            "Vila Real Nosso",
+            "Estacao Viana",
+            "Olhao Algarve Outlet",
+            "LA Vie Guarda",
+            "Guimaraes Shopping",
+            "Almada Forum",
+            "Ubbo",
+            "Barreiro B Planet",
+            "Rio Sul Shopping",
+            "Parque Nascente",
+            "Forum Madeira",
+            "Loures Shopping",
+            "Forum Castelo Branco",
+            "Maia Shopping",
+            "Braga Parque",
+            "Torres Vedras Arena Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Serra Shopping",
+            "Forum Coimbra",
+            "Leiria Shopping",
+            "Oeiras Parque"
+          ],
+          "score": 110,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "ps2"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719105701C"
+        },
+        {
+          "boxId": "711719105701",
+          "boxName": "PS2, Caixa",
+          "categoryName": "Playstation2 Consolas",
+          "sellPrice": 190,
+          "cashPrice": 85,
+          "exchangePrice": 110,
+          "availability": [],
+          "stores": [],
+          "score": 110,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "ps2"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719105701"
+        },
+        {
+          "boxId": "SPS2PLASINCAJ",
+          "boxName": "PS2, Prateada Sem Caixa",
+          "categoryName": "Playstation2 Consolas",
+          "sellPrice": 170,
+          "cashPrice": 76,
+          "exchangePrice": 98,
+          "availability": [],
+          "stores": [],
+          "score": 110,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "ps2"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS2PLASINCAJ"
+        },
+        {
+          "boxId": "SSONPS2PLAC",
+          "boxName": "PS2, Prateada Descontada",
+          "categoryName": "Playstation2 Consolas",
+          "sellPrice": 120,
+          "cashPrice": 54,
+          "exchangePrice": 69,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Coimbra",
+            "Leiria Shopping",
+            "Telheiras",
+            "Madeira Shopping",
+            "Loures Shopping",
+            "Ubbo",
+            "Guimaraes Shopping",
+            "Porto Alameda",
+            "Vila Real Nosso"
+          ],
+          "score": 110,
+          "titleScore": 0.8,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "ps2"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SSONPS2PLAC"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|gba|hardware|gameboy advance sp": {
+      "fetchedAt": "2026-12-16T16:24:02.074Z",
+      "query": "GameBoy advance sp",
+      "platform": "GBA",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SNINGBACSPCS002",
+          "boxName": "Gameboy Advance, SP AGS-001, Prateado, Sem Caixa",
+          "categoryName": "GBA Consolas",
+          "sellPrice": 180,
+          "cashPrice": 99,
+          "exchangePrice": 122,
+          "availability": [],
+          "stores": [],
+          "score": 55,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPCS002"
+        },
+        {
+          "boxId": "SNINGBACSPPP002",
+          "boxName": "Gameboy Advance, SP AGS-001, Rosa, Sem Caixa",
+          "categoryName": "GBA Consolas",
+          "sellPrice": 120,
+          "cashPrice": 66,
+          "exchangePrice": 81,
+          "availability": [],
+          "stores": [],
+          "score": 55,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPPP002"
+        },
+        {
+          "boxId": "SNINGBACSPSB002",
+          "boxName": "Gameboy Advance, SP AGS-001, Preto, Sem Caixa",
+          "categoryName": "GBA Consolas",
+          "sellPrice": 170,
+          "cashPrice": 93,
+          "exchangePrice": 115,
+          "availability": [],
+          "stores": [],
+          "score": 55,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPSB002"
+        },
+        {
+          "boxId": "SNINGBACSPSB001",
+          "boxName": "Gameboy Advance, SP AGS-001, Preto, Caixa",
+          "categoryName": "GBA Consolas",
+          "sellPrice": 220,
+          "cashPrice": 138,
+          "exchangePrice": 160,
+          "availability": [],
+          "stores": [],
+          "score": 55,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": "hardware",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPSB001"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "7a4df532-e7e4-42bb-bf72-3444757c02ff"
+  "generationId": "9b2dd5dc-3c56-45ea-b570-3330707489a9"
 }
