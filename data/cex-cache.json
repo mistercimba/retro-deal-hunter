@@ -253092,9 +253092,14 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|dragon ball z budokai 2": {
-      "fetchedAt": "2026-12-13T23:33:13.791Z",
+      "fetchedAt": "2026-12-16T09:23:47.825Z",
       "query": "Dragon Ball Z: Budokai 2",
       "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-16T06:54:12.401Z",
+      "catalogAgeMinutesAtSeed": 149.59,
+      "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
         "boxId": "3546430108147",
@@ -253108,20 +253113,21 @@
           "Disponível online"
         ],
         "stores": [
-          "Leiria Shopping",
-          "Parque Nascente",
-          "Centro Vasco Da Gama",
-          "Vila Nova de Gaia Republica",
-          "Forum Algarve",
-          "Telheiras",
+          "Aveiro",
           "Braga Parque",
-          "Maia Shopping",
+          "Centro Vasco Da Gama",
+          "Forum Algarve",
+          "Forum Castelo Branco",
+          "Forum Coimbra",
           "Forum Madeira",
           "Guimaraes Shopping",
-          "Aveiro",
+          "Leiria Shopping",
           "Lisboa Almirante",
+          "Maia Shopping",
+          "Parque Nascente",
           "Porto Santa Catarina",
-          "Forum Castelo Branco"
+          "Telheiras",
+          "Vila Nova de Gaia Republica"
         ],
         "score": 145,
         "titleScore": 1,
@@ -253174,66 +253180,9 @@
       "baseline": null,
       "alternatives": [
         {
-          "boxId": "3296580805365",
-          "boxName": "Dragon Ball Z Budokai 2",
-          "categoryName": "GameCube Jogos",
-          "sellPrice": 18,
-          "cashPrice": 4,
-          "exchangePrice": 6,
-          "availability": [],
-          "stores": [],
-          "score": 115,
-          "titleScore": 1,
-          "platformMatch": false,
-          "productKind": "game",
-          "productKindMatch": true,
-          "hardwareModelMatch": true,
-          "mediumIdentityCoherent": true,
-          "editionExact": true,
-          "baselineOnly": false,
-          "missingEditionTerms": [],
-          "unexpectedEditionTerms": [],
-          "cameraVariantExact": true,
-          "cameraVariantReason": null,
-          "numberingExact": true,
-          "wantedNumbering": [
-            "2"
-          ],
-          "resultNumbering": [
-            "2"
-          ],
-          "variantSignals": {
-            "version": 1,
-            "edition": {
-              "flags": {
-                "limited": false,
-                "collector": false,
-                "steel": false,
-                "platinum": false,
-                "playersChoice": false,
-                "nintendoSelects": false,
-                "essentials": false,
-                "greatestHits": false,
-                "nesClassics": false,
-                "dayOne": false
-              },
-              "branded": [],
-              "premium": [],
-              "isStandard": true
-            },
-            "packaging": "standard",
-            "accessory": {
-              "camera": "unspecified",
-              "withoutGame": false
-            },
-            "hardwareModel": null
-          },
-          "url": "https://pt.webuy.com/product-detail?id=3296580805365"
-        },
-        {
-          "boxId": "3391891955591",
-          "boxName": "Dragon Ball Z Shin Budokai 2",
-          "categoryName": "PSP Jogos",
+          "boxId": "3296580800841",
+          "boxName": "Dragon Ball Z Budokai",
+          "categoryName": "Playstation2 Jogos",
           "sellPrice": 15,
           "cashPrice": 3,
           "exchangePrice": 5,
@@ -253242,28 +253191,16 @@
             "Disponível online"
           ],
           "stores": [
-            "Ubbo",
-            "Parque Nascente",
-            "Oeiras Parque",
-            "Centro Vasco Da Gama",
-            "Braga Avenida Central",
-            "Forum Coimbra",
-            "Vila Real Nosso",
-            "Porto Alameda",
-            "Estacao Viana",
-            "Olhao Algarve Outlet",
-            "Alegro Sintra",
-            "Forum Montijo",
-            "Glicínias Plaza",
-            "Lisboa Chiado",
-            "Maia Shopping",
+            "Barreiro B Planet",
             "Braga Parque",
-            "Serra Shopping",
-            "Forum Viseu"
+            "Centro Vasco Da Gama",
+            "Guimaraes Shopping",
+            "Leiria Shopping",
+            "Oeiras Parque"
           ],
-          "score": 88.9,
-          "titleScore": 0.889,
-          "platformMatch": false,
+          "score": 90.7,
+          "titleScore": 0.857,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -253274,13 +253211,11 @@
           "unexpectedEditionTerms": [],
           "cameraVariantExact": true,
           "cameraVariantReason": null,
-          "numberingExact": true,
+          "numberingExact": false,
           "wantedNumbering": [
             "2"
           ],
-          "resultNumbering": [
-            "2"
-          ],
+          "resultNumbering": [],
           "variantSignals": {
             "version": 1,
             "edition": {
@@ -253307,7 +253242,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=3391891955591"
+          "url": "https://pt.webuy.com/product-detail?id=3296580800841"
         },
         {
           "boxId": "3296580802869",
@@ -253321,13 +253256,13 @@
             "Disponível online"
           ],
           "stores": [
-            "Telheiras",
-            "Maia Shopping",
+            "Alegro Sintra",
+            "Braga Avenida Central",
             "Forum Castelo Branco",
             "Guimaraes Shopping",
-            "Alegro Sintra",
-            "Vila Nova de Gaia Republica",
-            "Braga Avenida Central"
+            "Maia Shopping",
+            "Telheiras",
+            "Vila Nova de Gaia Republica"
           ],
           "score": 80,
           "titleScore": 0.5,
@@ -253378,25 +253313,99 @@
           "url": "https://pt.webuy.com/product-detail?id=3296580802869"
         },
         {
-          "boxId": "3296580803262",
-          "boxName": "Dragonball Z Budokai Tenkaichi 2",
-          "categoryName": "Wii Jogos",
-          "sellPrice": 12,
-          "cashPrice": 4,
-          "exchangePrice": 5,
+          "boxId": "3296580802739",
+          "boxName": "Dragon Ball Z Budokai 3",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 22,
+          "cashPrice": 5,
+          "exchangePrice": 8,
           "availability": [
             "Disponível em loja",
             "Disponível online"
           ],
           "stores": [
-            "Maia Shopping",
+            "Braga Parque",
+            "Estacao Viana",
             "Forum Castelo Branco",
-            "Almada Forum",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "LA Vie Guarda",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Maia Shopping",
+            "Porto Alameda",
+            "Porto Santa Catarina",
+            "Telheiras",
+            "Vila Nova de Gaia Republica",
             "Vila Real Nosso"
           ],
-          "score": 50,
-          "titleScore": 0.5,
-          "platformMatch": false,
+          "score": 65,
+          "titleScore": 0.75,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "2"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3296580802739"
+        },
+        {
+          "boxId": "5021290020733",
+          "boxName": "Aqua Aqua 2",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Centro Vasco Da Gama",
+            "Glicínias Plaza",
+            "Guimaraes Shopping"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
           "productKind": "game",
           "productKindMatch": true,
           "hardwareModelMatch": true,
@@ -253440,7 +253449,7 @@
             },
             "hardwareModel": null
           },
-          "url": "https://pt.webuy.com/product-detail?id=3296580803262"
+          "url": "https://pt.webuy.com/product-detail?id=5021290020733"
         }
       ],
       "error": null,
@@ -319065,13 +319074,13 @@
       "deferred": false
     },
     "m23|prod_cex_pt|ps2|game|grand theft auto san andreas": {
-      "fetchedAt": "2026-12-16T07:23:26.783Z",
+      "fetchedAt": "2026-12-16T09:23:47.825Z",
       "query": "Grand Theft Auto: San Andreas",
       "platform": "PS2",
       "source": "local-catalog",
       "freshnessState": "fresh-local",
       "catalogGeneratedAt": "2026-12-16T06:54:12.401Z",
-      "catalogAgeMinutesAtSeed": 29.24,
+      "catalogAgeMinutesAtSeed": 149.59,
       "catalogMaxAgeMinutes": 240,
       "confidence": "high",
       "match": {
@@ -350232,7 +350241,2130 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|nes|game|the legend of zelda nes handleiding": {
+      "fetchedAt": "2026-12-16T09:23:47.825Z",
+      "query": "The Legend of Zelda NES handleiding",
+      "platform": "NES",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-16T06:54:12.401Z",
+      "catalogAgeMinutesAtSeed": 149.59,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "045496630324C",
+        "boxName": "Legend Of Zelda, The, Sem Caixa",
+        "categoryName": "NES Jogos",
+        "sellPrice": 70,
+        "cashPrice": 38,
+        "exchangePrice": 47,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Aveiro",
+          "Forum Algarve"
+        ],
+        "score": 110,
+        "titleScore": 0.8,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "loose",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496630324C"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5013156610264C",
+          "boxName": "Legend Of Prince Valiant, The, Sem Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 35,
+          "cashPrice": 15,
+          "exchangePrice": 20,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Leiria Shopping"
+          ],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5013156610264C"
+        },
+        {
+          "boxId": "0132520021596C",
+          "boxName": "Barbie, Sem Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 30,
+          "cashPrice": 13,
+          "exchangePrice": 17,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=0132520021596C"
+        },
+        {
+          "boxId": "083717110156C",
+          "boxName": "Blades of Steel, Sem Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Leiria Shopping"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": false,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [
+            "steel"
+          ],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": true,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [
+                "steel"
+              ],
+              "isStandard": false
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=083717110156C"
+        },
+        {
+          "boxId": "045496430061C",
+          "boxName": "Burai Fighter, Sem Caixa",
+          "categoryName": "NES Jogos",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aveiro"
+          ],
+          "score": 30,
+          "titleScore": 0,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496430061C"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|dragon ball z budokai 3": {
+      "fetchedAt": "2026-12-16T09:23:47.825Z",
+      "query": "Dragon Ball Z: Budokai 3",
+      "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-16T06:54:12.401Z",
+      "catalogAgeMinutesAtSeed": 149.59,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "3296580802739",
+        "boxName": "Dragon Ball Z Budokai 3",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 22,
+        "cashPrice": 5,
+        "exchangePrice": 8,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Braga Parque",
+          "Estacao Viana",
+          "Forum Castelo Branco",
+          "Guimaraes Shopping",
+          "La Vie Funchal",
+          "LA Vie Guarda",
+          "Lisboa Almirante",
+          "Loures Shopping",
+          "Maia Shopping",
+          "Porto Alameda",
+          "Porto Santa Catarina",
+          "Telheiras",
+          "Vila Nova de Gaia Republica",
+          "Vila Real Nosso"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "3"
+        ],
+        "resultNumbering": [
+          "3"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=3296580802739"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "3296580800841",
+          "boxName": "Dragon Ball Z Budokai",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 15,
+          "cashPrice": 3,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Barreiro B Planet",
+            "Braga Parque",
+            "Centro Vasco Da Gama",
+            "Guimaraes Shopping",
+            "Leiria Shopping",
+            "Oeiras Parque"
+          ],
+          "score": 90.7,
+          "titleScore": 0.857,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=3296580800841"
+        },
+        {
+          "boxId": "SLEGPS2S501B",
+          "boxName": "Dragonball Z Budokai Tenkaichi 3, + Manual, Caixa",
+          "categoryName": "Playstation2 Raridades",
+          "sellPrice": 45,
+          "cashPrice": 20,
+          "exchangePrice": 26,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aveiro",
+            "Avenida Sao Joao Da Madeira",
+            "Barra Shopping",
+            "Barreiro B Planet",
+            "Braga Parque",
+            "Coimbra",
+            "Forum Castelo Branco",
+            "Forum Coimbra",
+            "Forum Madeira",
+            "Forum Montijo",
+            "Glicínias Plaza",
+            "Leiria Shopping",
+            "Loures Shopping",
+            "Oeiras Parque",
+            "Rio Sul Shopping",
+            "Serra Shopping",
+            "Telheiras",
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 74.4,
+          "titleScore": 0.444,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGPS2S501B"
+        },
+        {
+          "boxId": "SLEGPS2S501A",
+          "boxName": "Dragonball Z Budokai Tenkaichi 3, Perfeito",
+          "categoryName": "Playstation2 Raridades",
+          "sellPrice": 55,
+          "cashPrice": 30,
+          "exchangePrice": 37,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Coimbra",
+            "LA Vie Guarda",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Oeiras Parque"
+          ],
+          "score": 74.4,
+          "titleScore": 0.444,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGPS2S501A"
+        },
+        {
+          "boxId": "SLEGPS2S501C",
+          "boxName": "Dragonball Z Budokai Tenkaichi 3, Sem Manual, Caixa",
+          "categoryName": "Playstation2 Raridades",
+          "sellPrice": 42,
+          "cashPrice": 10,
+          "exchangePrice": 15,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aqua Portimao Shopping Centre",
+            "Aveiro",
+            "Barreiro B Planet",
+            "Forum Castelo Branco",
+            "Forum Coimbra",
+            "Forum Montijo",
+            "Guimaraes Shopping",
+            "La Vie Funchal",
+            "LA Vie Guarda",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Rio Sul Shopping",
+            "Serra Shopping",
+            "Torres Vedras Arena Shopping",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 74.4,
+          "titleScore": 0.444,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "3"
+          ],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed-no-manual",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SLEGPS2S501C"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|wwe smackdown here comes the pain": {
+      "fetchedAt": "2026-12-16T09:23:47.825Z",
+      "query": "WWE SmackDown! Here Comes the Pain",
+      "platform": "PS2",
+      "source": "local-catalog",
+      "freshnessState": "fresh-local",
+      "catalogGeneratedAt": "2026-12-16T06:54:12.401Z",
+      "catalogAgeMinutesAtSeed": 149.59,
+      "catalogMaxAgeMinutes": 240,
+      "confidence": "high",
+      "match": {
+        "boxId": "4005209050340",
+        "boxName": "WWE Smackdown! Here Comes The Pain",
+        "categoryName": "Playstation2 Jogos",
+        "sellPrice": 12,
+        "cashPrice": 2,
+        "exchangePrice": 4,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Avenida Sao Joao Da Madeira",
+          "Barra Shopping",
+          "Braga Parque",
+          "Coimbra",
+          "Forum Coimbra",
+          "Leiria Shopping",
+          "Lisboa Almirante",
+          "Lisboa Chiado",
+          "Oeiras Parque"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=4005209050340"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "4005209065061",
+          "boxName": "WWE: Smackdown vs Raw",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 2,
+          "cashPrice": 0.3,
+          "exchangePrice": 0.6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Alegro Sintra",
+            "Aqua Portimao Shopping Centre",
+            "Avenida Sao Joao Da Madeira",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Forum Coimbra",
+            "Forum Madeira",
+            "Forum Montijo",
+            "Forum Viseu",
+            "La Vie Funchal",
+            "Lisboa Almirante",
+            "Loures Shopping",
+            "Madeira Shopping",
+            "Oeiras Parque",
+            "Porto Alameda",
+            "Serra Shopping"
+          ],
+          "score": 74.4,
+          "titleScore": 0.444,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4005209065061"
+        },
+        {
+          "boxId": "4005209030441",
+          "boxName": "WWE Smackdown - Just Bring It!",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 18,
+          "cashPrice": 4,
+          "exchangePrice": 6,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aveiro",
+            "Avenida Sao Joao Da Madeira",
+            "Vila Real Nosso"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4005209030441"
+        },
+        {
+          "boxId": "4005209046510",
+          "boxName": "WWE Smackdown - Shut Your Mouth!",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aveiro",
+            "Avenida Sao Joao Da Madeira",
+            "Centro Vasco Da Gama",
+            "Coimbra",
+            "Madeira Shopping",
+            "Olhao Algarve Outlet",
+            "Serra Shopping",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 70,
+          "titleScore": 0.4,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4005209046510"
+        },
+        {
+          "boxId": "4005209142991",
+          "boxName": "WWE All Stars",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 8,
+          "cashPrice": 1.9,
+          "exchangePrice": 3,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Aveiro",
+            "Forum Coimbra",
+            "Forum Montijo",
+            "Guimaraes Shopping",
+            "Leiria Shopping",
+            "Oeiras Parque",
+            "Parque Nascente",
+            "Rio Sul Shopping",
+            "Telheiras",
+            "Torres Vedras Arena Shopping"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4005209142991"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|hardware|funda consola playstation 2 fat g pak ps2": {
+      "fetchedAt": "2026-12-16T09:23:50.945Z",
+      "query": "Funda Consola PlayStation 2 Fat - G-Pak PS2",
+      "platform": "PS2",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "4948872800204",
+          "boxName": "Playstation 2 Memory Card",
+          "categoryName": "Playstation2 Acessórios",
+          "sellPrice": 12,
+          "cashPrice": 2,
+          "exchangePrice": 4,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Rio Sul Shopping",
+            "Parque Nascente",
+            "Barreiro B Planet",
+            "Lisboa Chiado",
+            "La Vie Funchal",
+            "Ubbo",
+            "Forum Viseu",
+            "Forum Montijo",
+            "Guimaraes Shopping",
+            "Alegro Sintra",
+            "LA Vie Guarda",
+            "Olhao Algarve Outlet",
+            "Estacao Viana",
+            "Vila Real Nosso",
+            "Coimbra",
+            "Aveiro",
+            "Lisboa Almirante",
+            "Vila Nova de Gaia Republica",
+            "Braga Avenida Central",
+            "Forum Madeira",
+            "Oeiras Parque",
+            "Leiria Shopping",
+            "Barra Shopping",
+            "Centro Vasco Da Gama",
+            "Forum Algarve",
+            "Forum Coimbra",
+            "Telheiras",
+            "Glicínias Plaza",
+            "Serra Shopping",
+            "Aqua Portimao Shopping Centre",
+            "Torres Vedras Arena Shopping",
+            "Braga Parque",
+            "Maia Shopping",
+            "Madeira Shopping",
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Avenida Sao Joao Da Madeira"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "ps2"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4948872800204"
+        },
+        {
+          "boxId": "SPS2SVIE001",
+          "boxName": "Playstation 2 S-Video Cable",
+          "categoryName": "Playstation2 Acessórios",
+          "sellPrice": 6,
+          "cashPrice": 1.4,
+          "exchangePrice": 2,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Alameda",
+            "Leiria Shopping"
+          ],
+          "score": 55,
+          "titleScore": 0.25,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "ps2"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS2SVIE001"
+        },
+        {
+          "boxId": "SPS2DUASHOCONP",
+          "boxName": "Official Sony PlayStation 2 DualShock 2 Controller - Prateado, B",
+          "categoryName": "Playstation2 Comandos",
+          "sellPrice": 55,
+          "cashPrice": 24,
+          "exchangePrice": 31,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Telheiras",
+            "Coimbra",
+            "Porto Alameda",
+            "LA Vie Guarda",
+            "Ubbo",
+            "Maia Shopping",
+            "Forum Algarve",
+            "Leiria Shopping",
+            "Parque Nascente"
+          ],
+          "score": 52.2,
+          "titleScore": 0.222,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "ps2"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SPS2DUASHOCONP"
+        },
+        {
+          "boxId": "711719706304",
+          "boxName": "Official Sony PlayStation 2 DualShock 2 Controller - Azul, B",
+          "categoryName": "Playstation2 Comandos",
+          "sellPrice": 58,
+          "cashPrice": 26,
+          "exchangePrice": 33,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Telheiras",
+            "Ubbo",
+            "Alegro Sintra"
+          ],
+          "score": 52.2,
+          "titleScore": 0.222,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": false,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": "ps2"
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719706304"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|playstation 2 ac power adapter": {
+      "fetchedAt": "2026-12-16T09:23:51.321Z",
+      "query": "PlayStation 2 AC Power Adapter",
+      "platform": "PS2",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "711719123903",
+          "boxName": "Pistola Namco G-CON 2 (com adapter)",
+          "categoryName": "Playstation2 Acessórios",
+          "sellPrice": 48,
+          "cashPrice": 21,
+          "exchangePrice": 27,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "La Vie Funchal",
+            "Vila Real Nosso",
+            "Porto Alameda",
+            "Forum Madeira"
+          ],
+          "score": 74.4,
+          "titleScore": 0.444,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=711719123903"
+        },
+        {
+          "boxId": "6941565904157",
+          "boxName": "DJI FPV AC Power Adapter",
+          "categoryName": "Robots",
+          "sellPrice": 10,
+          "cashPrice": 2,
+          "exchangePrice": 3,
+          "availability": [],
+          "stores": [],
+          "score": 66.7,
+          "titleScore": 0.667,
+          "platformMatch": false,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=6941565904157"
+        },
+        {
+          "boxId": "4948872801300",
+          "boxName": "Official Sony PlayStation 2 AV Multi Out S-Video Adapter (SCPH-10130)",
+          "categoryName": "Playstation2 Acessórios",
+          "sellPrice": 35,
+          "cashPrice": 15,
+          "exchangePrice": 20,
+          "availability": [],
+          "stores": [],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "accessory",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4948872801300"
+        },
+        {
+          "boxId": "8717774870907",
+          "boxName": "Power Volleyball",
+          "categoryName": "Playstation2 Jogos",
+          "sellPrice": 3,
+          "cashPrice": 0.4,
+          "exchangePrice": 0.9,
+          "availability": [],
+          "stores": [],
+          "score": 63.3,
+          "titleScore": 0.333,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=8717774870907"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|n64|game|070913 nintendo 64 con expansion pak vinilo the legend of zelda ocarina of time": {
+      "fetchedAt": "2026-12-16T09:23:51.682Z",
+      "query": "070913 - Nintendo 64 Con Expansion Pak - Vinilo The Legend Of Zelda Ocarina Of Time",
+      "platform": "N64",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "SNIN64SE002",
+          "boxName": "Nintendo 64, Gris Humo (con Expansion Pak), Sem Caixa",
+          "categoryName": "Nintendo 64 Consolas",
+          "sellPrice": 375,
+          "cashPrice": 236,
+          "exchangePrice": 273,
+          "availability": [],
+          "stores": [],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNIN64SE002"
+        },
+        {
+          "boxId": "SNIN64SE001",
+          "boxName": "Nintendo 64, Gris Humo (con Expansion Pak), Caixa",
+          "categoryName": "Nintendo 64 Consolas",
+          "sellPrice": 590,
+          "cashPrice": 371,
+          "exchangePrice": 430,
+          "availability": [],
+          "stores": [],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNIN64SE001"
+        },
+        {
+          "boxId": "SNIN64FOE002",
+          "boxName": "Nintendo 64, Naranja Fuego (con Expansion Pak), Sem Caixa",
+          "categoryName": "Nintendo 64 Consolas",
+          "sellPrice": 260,
+          "cashPrice": 163,
+          "exchangePrice": 189,
+          "availability": [],
+          "stores": [],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "loose",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNIN64FOE002"
+        },
+        {
+          "boxId": "SNIN64FOE001",
+          "boxName": "Nintendo 64, Naranja Fuego (con Expansion Pak), Caixa",
+          "categoryName": "Nintendo 64 Consolas",
+          "sellPrice": 415,
+          "cashPrice": 261,
+          "exchangePrice": 302,
+          "availability": [],
+          "stores": [],
+          "score": 80,
+          "titleScore": 0.5,
+          "platformMatch": true,
+          "productKind": "hardware",
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "boxed",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=SNIN64FOE001"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|accessory|playstation 2 av cable": {
+      "fetchedAt": "2026-12-16T09:23:52.042Z",
+      "query": "PlayStation 2 AV Cable",
+      "platform": "PS2",
+      "confidence": "medium",
+      "match": {
+        "boxId": "8436018300801",
+        "boxName": "Official Composite AV Cable (PS2/PS3)",
+        "categoryName": "Playstation2 Acessórios",
+        "sellPrice": 12,
+        "cashPrice": 2,
+        "exchangePrice": 4,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Braga Avenida Central",
+          "Vila Nova de Gaia Republica",
+          "Lisboa Almirante",
+          "Aveiro",
+          "Coimbra",
+          "Vila Real Nosso",
+          "Porto Alameda",
+          "Estacao Viana",
+          "Alegro Sintra",
+          "Guimaraes Shopping",
+          "Almada Forum",
+          "Forum Montijo",
+          "Madeira Shopping",
+          "Forum Viseu",
+          "Ubbo",
+          "La Vie Funchal",
+          "Avenida Sao Joao Da Madeira",
+          "Rio Sul Shopping",
+          "Parque Nascente",
+          "Barra Shopping",
+          "Centro Vasco Da Gama",
+          "Forum Algarve",
+          "Forum Coimbra",
+          "Telheiras",
+          "Glicínias Plaza",
+          "Aqua Portimao Shopping Centre",
+          "Torres Vedras Arena Shopping",
+          "Braga Parque",
+          "Maia Shopping",
+          "Forum Castelo Branco",
+          "Loures Shopping",
+          "Serra Shopping"
+        ],
+        "score": 87.1,
+        "titleScore": 0.571,
+        "platformMatch": true,
+        "productKind": "accessory",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=8436018300801"
+      },
+      "baseline": null,
+      "alternatives": [],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|ps2|game|ratatouille": {
+      "fetchedAt": "2026-12-16T09:23:52.403Z",
+      "query": "Ratatouille",
+      "platform": "PS2",
+      "confidence": "none",
+      "match": null,
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "4005209090605",
+          "boxName": "Ratatouille",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 18,
+          "cashPrice": 6,
+          "exchangePrice": 8,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Telheiras",
+            "Glicínias Plaza",
+            "Braga Parque",
+            "Porto Santa Catarina"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4005209090605"
+        },
+        {
+          "boxId": "4005209090537",
+          "boxName": "Ratatouille",
+          "categoryName": "DS Jogos",
+          "sellPrice": 18,
+          "cashPrice": 6,
+          "exchangePrice": 8,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Almada Forum",
+            "La Vie Funchal",
+            "Forum Coimbra",
+            "Leiria Shopping"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4005209090537"
+        },
+        {
+          "boxId": "4005209130950",
+          "boxName": "Ratatouille",
+          "categoryName": "PC Jogos",
+          "sellPrice": 1,
+          "cashPrice": 0.01,
+          "exchangePrice": 0.1,
+          "availability": [],
+          "stores": [],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=4005209130950"
+        },
+        {
+          "boxId": "8717418150341",
+          "boxName": "Ratatouille (2007) Sem Sub PT",
+          "categoryName": "Blu-Ray Filmes",
+          "sellPrice": 8,
+          "cashPrice": 3,
+          "exchangePrice": 4,
+          "availability": [],
+          "stores": [],
+          "score": 55,
+          "titleScore": 0.4,
+          "platformMatch": false,
+          "productKind": null,
+          "productKindMatch": false,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=8717418150341"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "291a9ba5-7eac-455c-858e-9aba0a70a06e"
+  "generationId": "67c8447e-239f-4d11-877a-7bc9957fb71c"
 }

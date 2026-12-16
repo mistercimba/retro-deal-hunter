@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-16T08:35:50.535Z
+Generated: 2026-12-16T09:23:53.148Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 80
-Queue selection: eligible 3; selected 3; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 40
+Queue selection: eligible 5; selected 5; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -440,7 +440,7 @@ Reconciled: eligible true; selected true; deferred true
 | [Excelente coleção jogos PlayStation 2 (PS2)](https://www.olx.pt/d/anuncio/excelente-coleo-jogos-playstation-2-ps2-IDHrHwP.html) | PS1/PS2, High Priority | 2026-12-13T20:24:35.057Z | 2026-12-13T23:30:43.919Z | 3.102 | 1 | Pass | detail-queue-capacity |
 | [Consola Master System e 6 jogos](https://www.olx.pt/d/anuncio/consola-master-system-e-6-jogos-IDJKHdx.html) | Bundles, High Priority | 2026-12-08T02:23:58.600Z | 2026-12-08T05:29:43.973Z | 3.096 | 1 | — | detail-queue-capacity |
 | [Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos](https://www.olx.pt/d/anuncio/consola-super-nintendo-classic-mini-2-comandos-21-jogos-IDJKk9A.html) | Bundles, High Priority | 2026-12-02T20:24:45.494Z | 2026-12-02T23:30:27.321Z | 3.095 | 1 | — | detail-queue-capacity |
-| [Estufa - Trash pack - Skylanders (GIANTS-WII U)](https://www.olx.pt/d/anuncio/estufa-trash-pack-skylanders-giants-wii-u-IDJLn01.html) | Bundles, High Priority | 2026-12-15T02:23:58.407Z | 2026-12-15T05:29:38.905Z | 3.095 | 1 | Pass | partial-bundle-coverage |
+| [Estufa - Trash pack - Skylanders (GIANTS-WII U)](https://www.olx.pt/d/anuncio/estufa-trash-pack-skylanders-giants-wii-u-IDJLn01.html) | Bundles, High Priority | 2026-12-15T02:23:58.407Z | 2026-12-15T05:29:38.905Z | 3.095 | 1 | — | detail-queue-capacity |
 | [Coleção Nintendo Switch Colecionador \| Zelda, Metroid, Amiibos, Edições Especiais](https://www.olx.pt/d/anuncio/coleo-nintendo-switch-colecionador-zelda-metroid-amiibos-edies-especiais-IDJpcXp.html) | Zelda, Bundles, High Priority | 2026-12-14T14:25:22.984Z | 2026-12-14T17:30:55.267Z | 3.092 | 1 | Pass | detail-queue-capacity |
 | [Pack 2 Cartuchos Mega Games 6 – SEGA Mega Drive – 12 Jogos](https://www.olx.pt/d/anuncio/pack-2-cartuchos-mega-games-6-sega-mega-drive-12-jogos-IDJLeZz.html) | Bundles, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | — | detail-queue-capacity |
 | [Conjunto Buzz PS2 (comandos + jogo)](https://www.olx.pt/d/anuncio/conjunto-buzz-ps2-comandos-jogo-IDJLfC6.html) | PS1/PS2, Bundles, High Priority | 2026-12-12T17:25:25.600Z | 2026-12-12T20:30:53.780Z | 3.091 | 1 | — | detail-queue-capacity |
@@ -482,9 +482,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 2
-- **Current post-deploy instrumented rows:** 2
-- **Persisted snapshot/history rows considered:** 1161
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1162
 - **Known timing timelines (historical + rigorous):** 800
 - **Excluded pre-deploy timing timelines:** 64
 - **Unique post-deploy instrumented timelines:** 736
@@ -504,11 +504,11 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 3
-- **selected_total:** 3
+- **eligible_total:** 5
+- **selected_total:** 5
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 3
-- **fresh_unattempted_selected:** 3
+- **fresh_unattempted_total:** 4
+- **fresh_unattempted_selected:** 4
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -522,20 +522,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 2
+- **bundle_deferred:** 1
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 0
+- **eligible_retry_state_partial_bundle:** 1
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 0
-- **retry_selected_share:** 0
+- **retry_selected_total:** 1
+- **retry_selected_share:** 0.2
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 3 | 0.05 | 0.06 | 0.06 | 0.06 |
-| queue_to_first_valuation_attempt | 3 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 5 | 0 | 0.02 | 0.04 | 0.04 |
+| queue_to_first_valuation_attempt | 5 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 90 | 4.13 | 12.17 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 17 | 6.19 | 24.2 | 45.14 | 77.04 |
 | t0_to_t1_detail_selection | 736 | 6.11 | 22.2 | 75.04 | 1752.08 |
