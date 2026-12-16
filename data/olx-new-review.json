@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T17:26:06.551Z",
+    "generatedAt": "2026-12-16T20:25:44.335Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -16,30 +16,30 @@
       "secondaryEligibleCount": 40,
       "secondaryCapacity": 19,
       "alwaysOnPriority": 120,
-      "rotationSlot": 83214,
-      "rotationOffset": 26,
+      "rotationSlot": 83215,
+      "rotationOffset": 5,
       "rotationCycles": 3,
       "rotationIntervalMs": 21600000,
       "requestBudget": 60,
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 272,
+    "feedbackSuppressedCount": 235,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 167,
-      "terminal-card:per-item-catalogue": 13,
-      "terminal-card:standalone-accessory": 91,
-      "terminal-card:wanted-only": 1
+      "terminal-card:unsupported-platform": 135,
+      "terminal-card:per-item-catalogue": 10,
+      "terminal-card:standalone-accessory": 88,
+      "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1530,
-    "candidates": 10,
-    "eligible": 97,
-    "newCandidates": 10,
+    "directLinksFound": 1581,
+    "candidates": 5,
+    "eligible": 115,
+    "newCandidates": 5,
     "detailAttempts": 90,
-    "detailSuccesses": 89,
+    "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19853,
-    "reviewQueueRemaining": 19853,
+    "detailDeferred": 19831,
+    "reviewQueueRemaining": 19831,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -85,7 +85,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -96,8 +96,8 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
-          "seenStreak": 0,
+          "uniqueIds": 85,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -140,7 +140,7 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 86,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -207,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -257,176 +257,11 @@
           "truncated": true
         },
         {
-          "label": "PS1",
-          "query": "jogos playstation 1",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 50,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "NES",
-          "query": "jogos nes",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "SNES",
-          "query": "jogos snes",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "N64",
-          "query": "jogos nintendo 64",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Game Boy",
-          "query": "jogos game boy",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBC",
-          "query": "jogos game boy color",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA",
-          "query": "jogos gameboy advance",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "3DS",
-          "query": "jogos nintendo 3ds",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 44,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 41,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Wii U",
-          "query": "jogos wii u",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "pageCap": 2,
-          "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 4,
-          "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 1,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
           "label": "Console Lead",
-          "query": "consola ps2",
+          "query": "super nintendo consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 81,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -434,18 +269,7 @@
         },
         {
           "label": "Console Lead",
-          "query": "playstation 1 consola",
-          "pageCap": 2,
-          "pagesFetched": 2,
-          "uniqueIds": 90,
-          "seenStreak": 0,
-          "errors": [],
-          "stopReason": "page-cap",
-          "truncated": true
-        },
-        {
-          "label": "Console Lead",
-          "query": "consola gamecube",
+          "query": "nintendo nes consola",
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
@@ -456,10 +280,186 @@
         },
         {
           "label": "Console Lead",
-          "query": "consola nintendo 64",
+          "query": "game boy consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy color consola",
+          "pageCap": 2,
+          "pagesFetched": 2,
+          "uniqueIds": 80,
+          "seenStreak": 3,
+          "errors": [],
+          "stopReason": "page-cap",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "game boy advance sp",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo ds consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 42,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo 3ds consola",
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii u consola",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Zelda",
+          "query": "zelda jogo nintendo",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 43,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "jogos gamecube",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "GameCube",
+          "query": "gamecube jogo",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "lote jogos sega",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "consola sega",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 43,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega drive",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 41,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos master system",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 35,
+          "seenStreak": 0,
+          "errors": [],
+          "stopReason": "short-page",
+          "truncated": false
+        },
+        {
+          "label": "Sega",
+          "query": "jogos mega cd",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
+          "seenStreak": 1,
+          "errors": [],
+          "stopReason": "request-budget",
+          "truncated": true
+        },
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn",
+          "pageCap": 2,
+          "pagesFetched": 1,
+          "uniqueIds": 40,
           "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
@@ -469,51 +469,49 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 94,
-      "attemptedListings": 1,
-      "completedThisRun": 75,
-      "cacheHitsThisRun": 75,
+      "queuedForVisual": 107,
+      "attemptedListings": 6,
+      "completedThisRun": 90,
+      "cacheHitsThisRun": 85,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 1,
-      "deferredThisRun": 18,
+      "failedThisRun": 0,
+      "deferredThisRun": 17,
       "noImagesThisRun": 0,
-      "imagesSelected": 6,
+      "imagesSelected": 27,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 19897,
+      "elapsedMs": 51548,
       "provider": {
-        "apiRequests": 4,
+        "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
         "primaryApiRequests": 1,
-        "fallbackApiRequests": 3,
+        "fallbackApiRequests": 7,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 2,
         "transientRetries": 2,
         "fallbackActive": true,
         "fallbackActivations": 1,
-        "circuitBreakerOpen": true,
-        "resilienceCircuitBreakerOpen": true
+        "circuitBreakerOpen": false,
+        "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 175,
-        "deferred": 18,
-        "no-images": 1,
-        "failed": 1,
-        "missing": 1
+        "completed": 221,
+        "deferred": 17,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 8,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 10,
+    "reviewCount": 5,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -560,7 +558,173 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Myth Makers: Trixie in Toyland",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Fruit Fall",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "PES 2010 Pro Evolution Soccer",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Combat of Giants: Dinosaurs Strike",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Cooking Mama",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Big Brain Academy for Wii",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "MySims Kingdom",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Just Dance 4",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Games Island",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney Epic Mickey",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sonic Unleashed",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -581,9 +745,8 @@
           "reasons": []
         },
         "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Wii",
       "identifiedTarget": "Wii",
@@ -593,8 +756,8 @@
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
+          "label": "Console Lead",
+          "query": "nintendo wii consola",
           "overlapTerms": [
             "wii"
           ],
@@ -602,6 +765,7 @@
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 105,
       "effectivePrice": 4,
@@ -620,8 +784,12 @@
           "query": "consola nintendo jogos"
         },
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii"
+          "label": "Console Lead",
+          "query": "super nintendo consola"
+        },
+        {
+          "label": "Console Lead",
+          "query": "nintendo wii consola"
         }
       ],
       "verdict": "REVIEW",
@@ -742,43 +910,130 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLtSj",
-      "url": "https://www.olx.pt/d/anuncio/ps2-lote-de-jogos-IDJLtSj.html",
-      "title": "PS2 lote de jogos",
-      "description": "Lote jogos PS2 bem conservados. Todos com Manual excepto Superman. 10 euros cada jogo. 100 euros o lote dos 12 jogos. Testados ok. Entrego mão zona Sintra.",
-      "price": 10,
+      "id": "IDIKGoQ",
+      "url": "https://www.olx.pt/d/anuncio/8-jogos-sega-saturn-black-fire-daytona-usa-virtua-cop-2-IDIKGoQ.html",
+      "title": "8 Jogos Sega Saturn - Black Fire - Daytona USA - Virtua Cop 2",
+      "description": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) Completo e em muito bom estado estado geral, com o cd a apresentar 2 riscos ligeiros e com 2 dentes que seguram o cd partidos na caixa. + International Victory Goal , 5€ Completo e com o cd a apresentar bastantes riscos no geral. + Virtua Cop 2(vendido) , 28€ Completo , com os 2 manuais e em excelente estado geral. + Firestorm Thunderhawk 2 , 15€ Completo e em excelente estado geral. + Fighting Vipers (vendido), 10€ Sem manuais e com o cd bastante riscado. + Break Point , 22€(vendido) Completo e em bom estado estado geral. + Daytona USA(vendido), 30€ Como Novo e completo, tudo top e a única coisa que têm é um único e pequeno risco no cd. + Black Fire (vendido), 35€ Completo e em muito bom estado geral, com micro riscos no geral e com defeito na lombada. + Virtua Fighter 2(vendido) , 16€ Completo e em muito bom estado geral, com micro riscos no geral. + Tomb Raider (vendido), 18€ Completo e em excelente estado geral, com alguns dentes que seguram o cd partidos. Imagens reais do que está a comprar. Envio em correio normal por 3€. Qualquer questão, não hesitem em contactar. ps1/psx/psone/ps2/ps3/sega/nintendo/xbox/saturn/wii/wii",
+      "price": 18,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/kei4h1i4gwg83-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/yuebouevv8fp3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/kei4h1i4gwg83-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/kei4h1i4gwg83-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yuebouevv8fp3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yr2vzww0xfjb-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/olgnwpn9t2i82-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uxlhul2bkn3u2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/s10wzo5flbxu2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/yuebouevv8fp3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-16T17:34:21.974Z",
+      "fetchedAt": "2026-12-16T20:31:11.862Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "PS2 lote de jogos",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 10,
+        "advertisedTitle": "8 Jogos Sega Saturn - Black Fire - Daytona USA - Virtua Cop 2",
+        "advertisedPlatform": "Saturn",
+        "advertisedPrice": 18,
         "currency": "EUR",
-        "description": "Lote jogos PS2 bem conservados. Todos com Manual excepto Superman. 10 euros cada jogo. 100 euros o lote dos 12 jogos. Testados ok. Entrego mão zona Sintra.",
+        "description": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) Completo e em muito bom estado estado geral, com o cd a apresentar 2 riscos ligeiros e com 2 dentes que seguram o cd partidos na caixa. + International Victory Goal , 5€ Completo e com o cd a apresentar bastantes riscos no geral. + Virtua Cop 2(vendido) , 28€ Completo , com os 2 manuais e em excelente estado geral. + Firestorm Thunderhawk 2 , 15€ Completo e em excelente estado geral. + Fighting Vipers (vendido), 10€ Sem manuais e com o cd bastante riscado. + Break Point , 22€(vendido) Completo e em bom estado estado geral. + Daytona USA(vendido), 30€ Como Novo e completo, tudo top e a única coisa que têm é um único e pequeno risco no cd. + Black Fire (vendido), 35€ Completo e em muito bom estado geral, com micro riscos no geral e com defeito na lombada. + Virtua Fighter 2(vendido) , 16€ Completo e em muito bom estado geral, com micro riscos no geral. + Tomb Raider (vendido), 18€ Completo e em excelente estado geral, com alguns dentes que seguram o cd partidos. Imagens reais do que está a comprar. Envio em correio normal por 3€. Qualquer questão, não hesitem em contactar. ps1/psx/psone/ps2/ps3/sega/nintendo/xbox/saturn/wii/wii",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/kei4h1i4gwg83-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/kei4h1i4gwg83-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yuebouevv8fp3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yr2vzww0xfjb-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/olgnwpn9t2i82-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uxlhul2bkn3u2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/s10wzo5flbxu2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/yuebouevv8fp3-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 12,
-          "soldSignal": false,
-          "exclusionSignal": false,
+          "statedCount": null,
+          "soldSignal": true,
+          "exclusionSignal": true,
           "positiveVisualInclusion": false,
-          "exclusions": []
+          "exclusions": [
+            "manuais e com o cd a apresentar riscos gerais",
+            "manuais e com o cd bastante riscado"
+          ]
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Firestorm Thunderhawk 2",
+            "platform": "Saturn",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Independence Day",
+            "platform": "Saturn",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Break Point",
+            "platform": "Saturn",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Sega Worldwide Soccer 97",
+            "platform": "Saturn",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Robo Pit",
+            "platform": "Saturn",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -788,8 +1043,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "PS2 lote de jogos",
-          "advertisedPlatform": "PS2",
+          "advertisedTitle": "8 Jogos Sega Saturn - Black Fire - Daytona USA - Virtua Cop 2",
+          "advertisedPlatform": "Saturn",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -798,32 +1053,29 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
+      "platform": "Saturn",
+      "identifiedTarget": "Saturn",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 130,
+      "discoveryPriority": 70,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "PS2",
-          "query": "jogos ps2",
+          "label": "Sega",
+          "query": "jogos sega saturn",
           "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote ps2",
-          "overlapTerms": [
-            "lote",
-            "ps2"
+            "sega",
+            "saturn"
           ],
           "confidenceBonus": 5
         }
@@ -831,15 +1083,15 @@
       "dealType": "Bundle",
       "priority": 125,
       "dealScore": 105,
-      "effectivePrice": 10,
+      "effectivePrice": 18,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
+        "advertisedPrice": 18,
+        "effectivePrice": 18,
         "saleMode": "advertised",
         "note": null
       },
-      "skipAutomatedValuation": false,
+      "skipAutomatedValuation": true,
       "triageVersion": 4,
       "searchMatches": [
         {
@@ -847,8 +1099,12 @@
           "query": "jogos ps2"
         },
         {
-          "label": "Bundle",
-          "query": "lote ps2"
+          "label": "Wii",
+          "query": "jogos nintendo wii"
+        },
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn"
         }
       ],
       "verdict": "REVIEW",
@@ -860,305 +1116,103 @@
       "descriptionEvidence": {
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
+        "functionalStatus": "broken",
+        "headlinePriceEur": 18,
+        "headlineVariantStatus": "broken",
+        "effectivePriceEur": 18,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
+        "priceVariants": [
+          {
+            "priceEur": 12,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 6,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 12,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 22,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 5,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 28,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 15,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 10,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 22,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 30,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 35,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 16,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 18,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          },
+          {
+            "priceEur": 3,
+            "status": "broken",
+            "evidence": "Jogos Sega Saturn: + SWWS 98 , 12€ Completo e rigorosamente como novo. + SWWS 97 , 6€ Completo e em bom estado geral. + Robo Pit , 12€ Sem manuais e com o cd a apresentar riscos gerais. + Independence Day , 22€(vendido) "
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants",
+          "headline-price-unit-broken"
+        ],
+        "recommendationBlocked": true,
+        "blockerReason": "headline-price-unit-broken"
       },
+      "automatedValuationBlocker": "description:headline-price-unit-broken",
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-16T14:25:44.680Z",
-        "detailSelectedAt": "2026-12-16T17:32:36.993Z",
-        "detailFetchedAt": "2026-12-16T17:34:21.974Z",
+        "firstDirectObservedAt": "2026-12-16T17:26:06.551Z",
+        "detailSelectedAt": "2026-12-16T20:31:07.604Z",
+        "detailFetchedAt": "2026-12-16T20:31:11.862Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
         "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLtTZ",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-jogos-ps2-IDJLtTZ.html",
-      "title": "Lote de jogos Ps2",
-      "description": "Todos bem conservados e com manual excepto Ractchet que não têm manual. 15 euros cada jogo. 75 euros o lote. Entrego em mão zona Sintra.",
-      "price": 15,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/qnhykvfqyux7-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qnhykvfqyux7-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qnhykvfqyux7-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-16T17:34:23.668Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote de jogos Ps2",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 15,
-        "currency": "EUR",
-        "description": "Todos bem conservados e com manual excepto Ractchet que não têm manual. 15 euros cada jogo. 75 euros o lote. Entrego em mão zona Sintra.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qnhykvfqyux7-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qnhykvfqyux7-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de jogos Ps2",
-          "advertisedPlatform": "PS2",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
-      },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 130,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote ps2",
-          "overlapTerms": [
-            "lote",
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "overlapTerms": [
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 15,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 15,
-        "effectivePrice": 15,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote ps2"
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 15,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-16T14:25:44.680Z",
-        "detailSelectedAt": "2026-12-16T17:32:36.993Z",
-        "detailFetchedAt": "2026-12-16T17:34:23.668Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDIJBg7",
-      "url": "https://www.olx.pt/d/anuncio/nintendo-143-jogos-em-1-nes-IDIJBg7.html",
-      "title": "Nintendo - 143 jogos em 1 - NES",
-      "description": "Os Melhores Jogos da NES num só cartucho Compatível com todas as versões da NES Adventure Island 1,2,3, 4 Adventures of Lolo 1, 2 Astyanax Balloon Fight Baseball Stars Batman Batman Returns Bionic Commando Blades of Steel Blaster Master Bomberman Bomberman2 Bubble Bobble 1 et 2 Castlevania 1 et 2 Chip n Dale Clu Clu Land Contra Contra Force Super Contra Crystalis Deja Vu Devil World Donkey Kong Donkey Kong Jr Double Dragon 1 2 3 4 Dr Mario Ducktales 1 et 2 Earthbound Excitebike Faxanadu Final Fantasy 1 2 3 Flintstones Friday the 13th Galaga Gargoyles Quest 2 Ghost n Goblins Goonies Games Name Goonies 2 Gradius Guardian Legend Ice Climber Ice Hockey Ikari 1,2,3 Jackal Kickle Cubicle Kid Icarus Kings of the Beach Kirbys Adventure Kung Fu Legendary Wings Life Force Little Nemo Little Samson Lode Runner Magician Maniac Mansion MegaMan 1,2,3,4,5,6 Metal Gear Metal Storm Metroid Mickey Mousecapade Might and Magic Mighty Final Fight Millipede Moon Crystal Ninja Gaiden 1,2,3 Over Horizon Pac-Man Paperboy Parodius Power Blade 1,2 Rad Racer Rainbow Islands Rampage Ring King River City Ransom Rush n Attack Games Name Rygar Samurai Pizza Cats Sansara Naga Section-Z Shadowgate Silver Surfer Skate or Die Smash T.V. SpiderMan Spy Hunter Super Spy Hunter Star Wars Star Wars Empire Strikes Back Startropics 1,2 Stinger Mario Bros 1,2 Super Mario B. 1,2,3 Sweet Home Tecmo Super Bowl Turtles 1,2,3 Turtles Tournament Fighters Terminator 1,2 Tetris 1,2 Time Diver Eon Man Tiny Toon Adventures 1,2 Totally Rad Uninvited Vice Project Doom Willow Wily & Light no Rockboard Zanac Zelda 1 Zelda 2 Zen Intergalactic Ninja Zombie Nation Posso entregar em mãos na cidade de Lisboa ou no Seixal . Posso enviar por ctt em correio registado. Portes a cargo do comprador",
-      "price": 38,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/60f94854elku3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/60f94854elku3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/yzum6azxqepi-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/60f94854elku3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-16T17:33:36.439Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Nintendo - 143 jogos em 1 - NES",
-        "advertisedPlatform": "NES",
-        "advertisedPrice": 38,
-        "currency": "EUR",
-        "description": "Os Melhores Jogos da NES num só cartucho Compatível com todas as versões da NES Adventure Island 1,2,3, 4 Adventures of Lolo 1, 2 Astyanax Balloon Fight Baseball Stars Batman Batman Returns Bionic Commando Blades of Steel Blaster Master Bomberman Bomberman2 Bubble Bobble 1 et 2 Castlevania 1 et 2 Chip n Dale Clu Clu Land Contra Contra Force Super Contra Crystalis Deja Vu Devil World Donkey Kong Donkey Kong Jr Double Dragon 1 2 3 4 Dr Mario Ducktales 1 et 2 Earthbound Excitebike Faxanadu Final Fantasy 1 2 3 Flintstones Friday the 13th Galaga Gargoyles Quest 2 Ghost n Goblins Goonies Games Name Goonies 2 Gradius Guardian Legend Ice Climber Ice Hockey Ikari 1,2,3 Jackal Kickle Cubicle Kid Icarus Kings of the Beach Kirbys Adventure Kung Fu Legendary Wings Life Force Little Nemo Little Samson Lode Runner Magician Maniac Mansion MegaMan 1,2,3,4,5,6 Metal Gear Metal Storm Metroid Mickey Mousecapade Might and Magic Mighty Final Fight Millipede Moon Crystal Ninja Gaiden 1,2,3 Over Horizon Pac-Man Paperboy Parodius Power Blade 1,2 Rad Racer Rainbow Islands Rampage Ring King River City Ransom Rush n Attack Games Name Rygar Samurai Pizza Cats Sansara Naga Section-Z Shadowgate Silver Surfer Skate or Die Smash T.V. SpiderMan Spy Hunter Super Spy Hunter Star Wars Star Wars Empire Strikes Back Startropics 1,2 Stinger Mario Bros 1,2 Super Mario B. 1,2,3 Sweet Home Tecmo Super Bowl Turtles 1,2,3 Turtles Tournament Fighters Terminator 1,2 Tetris 1,2 Time Diver Eon Man Tiny Toon Adventures 1,2 Totally Rad Uninvited Vice Project Doom Willow Wily & Light no Rockboard Zanac Zelda 1 Zelda 2 Zen Intergalactic Ninja Zombie Nation Posso entregar em mãos na cidade de Lisboa ou no Seixal . Posso enviar por ctt em correio registado. Portes a cargo do comprador",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/60f94854elku3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/yzum6azxqepi-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/60f94854elku3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo - 143 jogos em 1 - NES",
-          "advertisedPlatform": "NES",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
-      },
-      "platform": "NES",
-      "identifiedTarget": "NES",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 150,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda NES",
-          "query": "zelda nes",
-          "overlapTerms": [
-            "nes"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 100,
-      "effectivePrice": 38,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 38,
-        "effectivePrice": 38,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Zelda NES",
-          "query": "zelda nes"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 38,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 38,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-14T08:26:30.231Z",
-        "detailSelectedAt": "2026-12-14T14:31:13.234Z",
-        "detailFetchedAt": "2026-12-16T17:33:36.439Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 2
       }
     },
     {
@@ -1209,7 +1263,83 @@
             "cartao de jogo incluido e os codigos devem ser usados para os descarregar"
           ]
         },
-        "visualEvidence": [],
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "FIFA 20 Legacy Edition",
+            "platform": "Switch",
+            "edition": "Édition Essentielle",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 21 Legacy Edition",
+            "platform": "Switch",
+            "edition": "Édition Essentielle",
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Saga of Sins",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "game",
+            "label": "Kids vs Parents",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          },
+          {
+            "type": "game",
+            "label": "Snow Moto Racing Freedom",
+            "platform": "Switch",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": true
+          }
+        ],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -1229,10 +1359,20 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "failed",
-        "visualEvidenceError": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          },
+          {
+            "type": "visual-blocking-risk",
+            "severity": "high",
+            "message": "High-confidence visual evidence blocks automated valuation."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
       "platform": "Switch",
       "identifiedTarget": "Switch",
@@ -1244,14 +1384,6 @@
         {
           "label": "Bundle",
           "query": "lote jogos nintendo",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega",
           "overlapTerms": [
             "lote"
           ],
@@ -1287,10 +1419,6 @@
         {
           "label": "Bundle",
           "query": "consola nintendo jogos"
-        },
-        {
-          "label": "Sega",
-          "query": "lote jogos sega"
         },
         {
           "label": "Bundle",
@@ -1332,34 +1460,42 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLtot",
-      "url": "https://www.olx.pt/d/anuncio/jogos-para-consola-nintendo-ds-fifa-mario-sonic-garfield-madagascar-spectrobe-toon-doku-nintendogs-IDJLtot.html",
-      "title": "Jogos para Consola Nintendo DS - fifa ,mario sonic , garfield , madagascar , spectrobe , toon doku , nintendogs",
-      "description": "Vendo Jogos para Consola Nintendo DS Lite : -FIFA 09 -Mário & Sonic nos jogos olimpicos -Madagascar Kartz -Garfield Gets real -Nintendogs Chihuahua & Friends -Spectrobs -Toon-Doku Desde 10 eur Estao a funcionar bem",
-      "price": 10,
+      "id": "IDJLb1k",
+      "url": "https://www.olx.pt/d/anuncio/bundle-5-jogos-game-boy-advance-e-game-boy-color-IDJLb1k.html",
+      "title": "Bundle 5 jogos Game Boy Advance e Game Boy Color",
+      "description": "Bundle com 5 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color - Ronaldo V-Football - Game Boy Color Preço pelo conjunto: 27€. Também estão anunciados individualmente noutra plataforma; a disponibilidade é confirmada por mensagem antes da venda. Estado conforme as fotografias. Não afirmo que estejam testados porque isso ainda não foi confirmado. Entrega em mão possível na zona do Grande Porto, em local e horário a combinar. Envio a combinar.",
+      "price": 27,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ed9docxbn5dr1-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ed9docxbn5dr1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ed9docxbn5dr1-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dqcym1hrgbr2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ixe5eo1uipj22-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lvz6apxbdxyu3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/99igb8ngu278-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-16T17:34:40.612Z",
+      "fetchedAt": "2026-12-16T20:31:18.493Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos para Consola Nintendo DS - fifa ,mario sonic , garfield , madagascar , spectrobe , toon doku , nintendogs",
-        "advertisedPlatform": "DS",
-        "advertisedPrice": 10,
+        "advertisedTitle": "Bundle 5 jogos Game Boy Advance e Game Boy Color",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 27,
         "currency": "EUR",
-        "description": "Vendo Jogos para Consola Nintendo DS Lite : -FIFA 09 -Mário & Sonic nos jogos olimpicos -Madagascar Kartz -Garfield Gets real -Nintendogs Chihuahua & Friends -Spectrobs -Toon-Doku Desde 10 eur Estao a funcionar bem",
+        "description": "Bundle com 5 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color - Ronaldo V-Football - Game Boy Color Preço pelo conjunto: 27€. Também estão anunciados individualmente noutra plataforma; a disponibilidade é confirmada por mensagem antes da venda. Estado conforme as fotografias. Não afirmo que estejam testados porque isso ainda não foi confirmado. Entrega em mão possível na zona do Grande Porto, em local e horário a combinar. Envio a combinar.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ed9docxbn5dr1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ed9docxbn5dr1-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dqcym1hrgbr2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ixe5eo1uipj22-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lvz6apxbdxyu3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/99igb8ngu278-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -1378,8 +1514,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos para Consola Nintendo DS - fifa ,mario sonic , garfield , madagascar , spectrobe , toon doku , nintendogs",
-          "advertisedPlatform": "DS",
+          "advertisedTitle": "Bundle 5 jogos Game Boy Advance e Game Boy Color",
+          "advertisedPlatform": "GBA",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1391,51 +1527,47 @@
         "conflicts": [],
         "confidence": "text-only",
         "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
       },
-      "platform": "DS",
-      "identifiedTarget": "DS",
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 105,
+      "discoveryPriority": 120,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "DS",
-          "query": "jogos nintendo ds",
+          "label": "Bundle",
+          "query": "lote game boy color",
           "overlapTerms": [
-            "ds"
+            "boy",
+            "color"
           ],
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Console lead",
-      "priority": 105,
-      "dealScore": 100,
-      "effectivePrice": 10,
-      "priceNote": "Descrição indica preços desde 10 EUR",
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 75,
+      "effectivePrice": 27,
+      "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
-        "saleMode": "advertised",
-        "note": "Descrição indica preços desde 10 EUR"
+        "advertisedPrice": 27,
+        "effectivePrice": 27,
+        "saleMode": "whole-lot",
+        "note": null
       },
-      "skipAutomatedValuation": true,
+      "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "consola nintendo jogos"
-        },
-        {
-          "label": "DS",
-          "query": "jogos nintendo ds"
+          "query": "lote game boy color"
         }
       ],
       "verdict": "REVIEW",
       "rejectReasons": [],
       "qualityFilterVersion": 5,
-      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
       "observedQualityVersion": 6,
       "detailStatus": "available",
       "evaluationConfidence": "description-aware",
@@ -1443,21 +1575,27 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
+        "headlinePriceEur": 27,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
+        "effectivePriceEur": 27,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [],
+        "priceVariants": [
+          {
+            "priceEur": 27,
+            "status": "unknown",
+            "evidence": "Bundle com 5 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color - Ronaldo V-Football - Game Boy Col"
+          }
+        ],
         "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-16T14:25:44.680Z",
-        "detailSelectedAt": "2026-12-16T17:32:36.993Z",
-        "detailFetchedAt": "2026-12-16T17:34:40.612Z",
+        "firstDirectObservedAt": "2026-12-11T20:25:35.124Z",
+        "detailSelectedAt": "2026-12-11T23:30:37.852Z",
+        "detailFetchedAt": "2026-12-16T20:31:18.493Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1468,34 +1606,38 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLsSM",
-      "url": "https://www.olx.pt/d/anuncio/pack-20-cds-sega-saturn-playstation-IDJLsSM.html",
-      "title": "Pack 20 CDs (sega saturn/ PlayStation)",
-      "description": "Vendo 2 packs de 10CDR (20 unidades) da marca MEMOREX recomendados para utilização nas consolas RETRO Sony Playstation e Sega Saturn. NOTA: aconselhadas gravações a baixas velocidades Entrega em mãos na zona de Lisboa/ Oeiras",
-      "price": 10,
+      "id": "IDJqsvN",
+      "url": "https://www.olx.pt/d/anuncio/conjunto-de-4-quadros-super-mario-e-zelda-IDJqsvN.html",
+      "title": "Conjunto de 4 Quadros Super Mario e Zelda",
+      "description": "Conjunto de quatro quadros Nintendo. - Quadro 3D Super Mario Odyssey 28x23cm - Quadro de Madeira Super Mario Bros. NES 28x19cm - Quadro Tela Handmade The Legend of Zelda Triforce 20x29cm - Quadro 3D The Legend of Zelda Breath of the Wild 28x23cm",
+      "price": 35,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/30w6ads0cyrf2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/vq3pd9058msy-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/30w6ads0cyrf2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/30w6ads0cyrf2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vq3pd9058msy-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u0yuk3pvpg3e1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/bfr4bmpvv71w-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/vq3pd9058msy-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-16T17:32:56.289Z",
+      "fetchedAt": "2026-12-16T17:33:31.322Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Pack 20 CDs (sega saturn/ PlayStation)",
-        "advertisedPlatform": "Saturn",
-        "advertisedPrice": 10,
+        "advertisedTitle": "Conjunto de 4 Quadros Super Mario e Zelda",
+        "advertisedPlatform": null,
+        "advertisedPrice": 35,
         "currency": "EUR",
-        "description": "Vendo 2 packs de 10CDR (20 unidades) da marca MEMOREX recomendados para utilização nas consolas RETRO Sony Playstation e Sega Saturn. NOTA: aconselhadas gravações a baixas velocidades Entrega em mãos na zona de Lisboa/ Oeiras",
+        "description": "Conjunto de quatro quadros Nintendo. - Quadro 3D Super Mario Odyssey 28x23cm - Quadro de Madeira Super Mario Bros. NES 28x19cm - Quadro Tela Handmade The Legend of Zelda Triforce 20x29cm - Quadro 3D The Legend of Zelda Breath of the Wild 28x23cm",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/30w6ads0cyrf2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/30w6ads0cyrf2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vq3pd9058msy-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u0yuk3pvpg3e1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/bfr4bmpvv71w-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/vq3pd9058msy-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -1504,140 +1646,23 @@
           "positiveVisualInclusion": false,
           "exclusions": []
         },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Pack 20 CDs (sega saturn/ PlayStation)",
-          "advertisedPlatform": "Saturn",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
-      },
-      "platform": "Saturn",
-      "identifiedTarget": "Saturn",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 72,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "consola sega",
-          "overlapTerms": [
-            "sega"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 75,
-      "effectivePrice": 10,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 10,
-        "effectivePrice": 10,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "consola sega"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 10,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 10,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-16T11:26:09.832Z",
-        "detailSelectedAt": "2026-12-16T17:32:36.993Z",
-        "detailFetchedAt": "2026-12-16T17:32:56.289Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 2
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJAteh",
-      "url": "https://www.olx.pt/d/anuncio/lote-2-volantesps2-pc-com-pedais-40-o-pc-e-a-ps2-no-esto-includos-IDJAteh.html",
-      "title": "Lote 2 volantesPS2 / PC COM PEDAIS-40€ -o pc e a ps2 NÃO ESTÃO INCLUÍDOS",
-      "description": "Vendo 2 volantes antigos a funcionar: volante cinza + pedaleira cinza (2 pedais) - conexão PS2, e volante preto/cinza + pedaleira preta (2 pedais) + manete de mudanças - conexão PS2. Testados e a funcionarem no PS2. No PC funcionam com adaptador USB para PS2. Ideal para jogos como Gran Turismo, Need for Speed, Euro Truck Simulator, F1. Preço: 70€ o lote todo ou 40€ cada separadamente. Negociável - aceito propostas. Levantamento em Lisboa.",
-      "price": 40,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/0xpoxjv2rrw71-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0xpoxjv2rrw71-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/x9xycr1ag24j-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0xpoxjv2rrw71-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-16T17:32:41.259Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote 2 volantesPS2 / PC COM PEDAIS-40€ -o pc e a ps2 NÃO ESTÃO INCLUÍDOS",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 40,
-        "currency": "EUR",
-        "description": "Vendo 2 volantes antigos a funcionar: volante cinza + pedaleira cinza (2 pedais) - conexão PS2, e volante preto/cinza + pedaleira preta (2 pedais) + manete de mudanças - conexão PS2. Testados e a funcionarem no PS2. No PC funcionam com adaptador USB para PS2. Ideal para jogos como Gran Turismo, Need for Speed, Euro Truck Simulator, F1. Preço: 70€ o lote todo ou 40€ cada separadamente. Negociável - aceito propostas. Levantamento em Lisboa.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0xpoxjv2rrw71-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/x9xycr1ag24j-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0xpoxjv2rrw71-PT/image;s=1200x0"
+        "visualEvidence": [
+          {
+            "type": "item-count",
+            "label": "Conjunto de 4 Quadros Super Mario e Zelda",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 4,
+            "excluded": false,
+            "blocksAutomatedValuation": true,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
         ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": 40,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
         "visualTitle": null,
         "visualPlatform": null,
         "visualEdition": null,
@@ -1647,8 +1672,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote 2 volantesPS2 / PC COM PEDAIS-40€ -o pc e a ps2 NÃO ESTÃO INCLUÍDOS",
-          "advertisedPlatform": "PS2",
+          "advertisedTitle": "Conjunto de 4 Quadros Super Mario e Zelda",
+          "advertisedPlatform": null,
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1659,212 +1684,38 @@
         },
         "conflicts": [
           {
-            "type": "price-per-item",
+            "type": "visual-blocking-risk",
             "severity": "high",
-            "message": "Description states 40 EUR per item; advertised price is not a whole-lot price."
+            "message": "High-confidence visual evidence blocks automated valuation."
           }
         ],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
       },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
+      "platform": "Zelda",
+      "identifiedTarget": "Zelda",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 130,
+      "discoveryPriority": 150,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote ps2",
+          "label": "Zelda NES",
+          "query": "zelda nes",
           "overlapTerms": [
-            "lote",
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote ps1",
-          "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "overlapTerms": [
-            "ps2"
+            "zelda"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
       "priority": 125,
-      "dealScore": 65,
-      "effectivePrice": 40,
-      "priceNote": "Descrição indica 40 EUR cada",
-      "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": null,
-        "saleMode": "per-item",
-        "note": "Descrição indica 40 EUR cada"
-      },
-      "skipAutomatedValuation": true,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote ps2"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote ps1"
-        },
-        {
-          "label": "PS1",
-          "query": "jogos ps1"
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 70,
-            "status": "unknown",
-            "evidence": "Vendo 2 volantes antigos a funcionar: volante cinza + pedaleira cinza (2 pedais) - conexão PS2, e volante preto/cinza + pedaleira preta (2 pedais) + manete de mudanças - conexão PS2. Testados e a funcionarem no PS2. No P"
-          },
-          {
-            "priceEur": 40,
-            "status": "unknown",
-            "evidence": "Vendo 2 volantes antigos a funcionar: volante cinza + pedaleira cinza (2 pedais) - conexão PS2, e volante preto/cinza + pedaleira preta (2 pedais) + manete de mudanças - conexão PS2. Testados e a funcionarem no PS2. No P"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-09-16T05:35:27.409Z",
-        "detailSelectedAt": "2026-12-16T17:32:36.993Z",
-        "detailFetchedAt": "2026-12-16T17:32:41.259Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 406
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLtNm",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-echoes-of-wisdom-nintendo-switch-jogo-24h-envio-IDJLtNm.html",
-      "title": "The legend of Zelda Echoes of Wisdom - Nintendo Switch - Jogo - 24H Envio",
-      "description": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal - 1.60€ (2-4 dias - Transferência Bancaria/MBWAY ) Verde/Azul - 2.10€ (1-2 dias - Transferência Bancaria/MBWAY) Registado - 460€ (1-2 dias - Transferência Bancaria/MBWAY- Tracking) Cobrança - 7.34€ (1 dias - Pagamento na entrega - Serviço Entregas OLX para casa - Tracking ) Entregas OLX: (Levantar no posto CTT) Normal - 3.51 (1 dia - Transferência Bancaria/MBWAY - Tracking) Cobrança - 5.16 (1 dia - Pagamento ao levantar - Tracking) Cobrança + Verificação - 6.78€ (1 dia - Pagamento ao levantar - Permite abrir a encomenda e verificar - Tracking) -- Valor não negociável. Não pretendo fazer Retomas. Se o anúncio se encontra online, artigo esta disponível",
-      "price": 35.99,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/sz4qlkb9qrec2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sz4qlkb9qrec2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sz4qlkb9qrec2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-16T17:33:13.759Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "The legend of Zelda Echoes of Wisdom - Nintendo Switch - Jogo - 24H Envio",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 35.99,
-        "currency": "EUR",
-        "description": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal - 1.60€ (2-4 dias - Transferência Bancaria/MBWAY ) Verde/Azul - 2.10€ (1-2 dias - Transferência Bancaria/MBWAY) Registado - 460€ (1-2 dias - Transferência Bancaria/MBWAY- Tracking) Cobrança - 7.34€ (1 dias - Pagamento na entrega - Serviço Entregas OLX para casa - Tracking ) Entregas OLX: (Levantar no posto CTT) Normal - 3.51 (1 dia - Transferência Bancaria/MBWAY - Tracking) Cobrança - 5.16 (1 dia - Pagamento ao levantar - Tracking) Cobrança + Verificação - 6.78€ (1 dia - Pagamento ao levantar - Permite abrir a encomenda e verificar - Tracking) -- Valor não negociável. Não pretendo fazer Retomas. Se o anúncio se encontra online, artigo esta disponível",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sz4qlkb9qrec2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sz4qlkb9qrec2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "The legend of Zelda Echoes of Wisdom - Nintendo Switch - Jogo - 24H Envio",
-          "advertisedPlatform": "Switch",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
-      },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 40,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch",
-          "overlapTerms": [
-            "switch"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 35.99,
+      "dealScore": 70,
+      "effectivePrice": 35,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 35.99,
-        "effectivePrice": 35.99,
+        "advertisedPrice": 35,
+        "effectivePrice": 35,
         "saleMode": "advertised",
         "note": null
       },
@@ -1872,8 +1723,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Switch",
-          "query": "jogos nintendo switch"
+          "label": "Zelda NES",
+          "query": "zelda nes"
         }
       ],
       "verdict": "REVIEW",
@@ -1886,161 +1737,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 35.99,
+        "headlinePriceEur": 35,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 35.99,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 1.6,
-            "status": "unknown",
-            "evidence": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal -"
-          },
-          {
-            "priceEur": 2.1,
-            "status": "unknown",
-            "evidence": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal -"
-          },
-          {
-            "priceEur": 460,
-            "status": "unknown",
-            "evidence": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal -"
-          },
-          {
-            "priceEur": 7.34,
-            "status": "unknown",
-            "evidence": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal -"
-          },
-          {
-            "priceEur": 6.78,
-            "status": "unknown",
-            "evidence": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal -"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-16T14:25:44.680Z",
-        "detailSelectedAt": "2026-12-16T17:32:36.993Z",
-        "detailFetchedAt": "2026-12-16T17:33:13.759Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLuwQ",
-      "url": "https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJLuwQ.html",
-      "title": "Zelda Breath of The Wild",
-      "description": "The Legend of Zelda: Breath of the Wild para Nintendo Switch, em formato de cartão de jogo. Tenho a capa do jogo. Entrega em rio tinto ou paranhos-salgueiros",
-      "price": 40,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/35h41lz2rhc83-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/35h41lz2rhc83-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/a7fpdssagvl02-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/35h41lz2rhc83-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-16T17:34:37.922Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Zelda Breath of The Wild",
-        "advertisedPlatform": null,
-        "advertisedPrice": 40,
-        "currency": "EUR",
-        "description": "The Legend of Zelda: Breath of the Wild para Nintendo Switch, em formato de cartão de jogo. Tenho a capa do jogo. Entrega em rio tinto ou paranhos-salgueiros",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/35h41lz2rhc83-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/a7fpdssagvl02-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/35h41lz2rhc83-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Zelda Breath of The Wild",
-          "advertisedPlatform": null,
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "text-only",
-        "visualEvidenceStatus": "deferred",
-        "visualEvidenceError": "OLX visual analysis deferred: visual provider unavailable for the remainder of this run"
-      },
-      "platform": "Zelda",
-      "identifiedTarget": "Zelda",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 40,
-      "identifiedTargetPriority": 100,
-      "matchedQueryEvidence": [],
-      "dealType": "Single",
-      "priority": 100,
-      "dealScore": 40,
-      "effectivePrice": 40,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Switch",
-          "query": "jogos nintendo switch"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
+        "effectivePriceEur": 35,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -2052,7 +1751,7 @@
         "version": 1,
         "firstDirectObservedAt": "2026-12-16T17:26:06.551Z",
         "detailSelectedAt": "2026-12-16T17:32:36.993Z",
-        "detailFetchedAt": "2026-12-16T17:34:37.922Z",
+        "detailFetchedAt": "2026-12-16T17:33:31.322Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -2062,5 +1761,5 @@
       }
     }
   ],
-  "generationId": "560b82b0-e49e-4460-a0f3-eb44269f0f7a"
+  "generationId": "c56a7979-e463-43f3-a296-825c3f483e7d"
 }
