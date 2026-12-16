@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T10:22:44.660Z
+Generated: 2026-12-16T11:22:48.934Z
 Detail provider: direct-browser
-New candidates received: 90
+New candidates received: 92
 Carried from previous queue: 299
-Review queue considered: 389
+Review queue considered: 391
 Uncached candidates before retention: 389
 Retained for detail queue: 300/300 max
 Evicted by queue retention: 89 (0 stale + 89 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBC | Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color | 270.00 EUR | — | GBC confirmed | Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color - Intégrale des jeux Zelda sur Gameboy et Gameboy color Le lot comprends les 4 jeux ZELDA sortis sur Game boy et Game boy color de Nintendo … | — | [Open on Vinted](https://www.vinted.pt/items/11186460411-lot-de-4-jeux-zelda-sur-nintendo-gameboy-et-game-boy-color) |
 
 ## Deferred
 
@@ -30,7 +32,6 @@ No queued candidates have item details available yet.
 - Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 the adventure of link nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
@@ -51,6 +52,7 @@ No queued candidates have item details available yet.
 - Zelda Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES cartouche dorée PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - Jeu Nintendo Nes FRA - Avec Fourreau - 100% Authentique & Fonctionnel — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda sur Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link per Nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II: The Adventure of Link Nintendo nes versione ita Mattel — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda Nintendo Nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -324,6 +326,7 @@ No queued candidates have item details available yet.
 - The Legend of Zelda : Echoes of Wisdom – Nintendo Switch – NEUF sous blister — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda switch — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
+## Skipped before details
 
-- Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — Vinted public item returned HTTP 404; removed from persistent queue
+- Wii remote wii u noir neuf — Obvious non-game/accessory/packaging listing
+- Soporte Ps1 play station PSX Sony — Obvious non-game/accessory/packaging listing

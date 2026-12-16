@@ -1,24 +1,24 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T10:24:26.907Z",
-    "sourceReviewGeneratedAt": "2026-12-16T10:22:44.660Z",
-    "sourceCandidatesGeneratedAt": "2026-12-16T10:21:26.870Z",
+    "generatedAt": "2026-12-16T11:24:34.100Z",
+    "sourceReviewGeneratedAt": "2026-12-16T11:22:48.934Z",
+    "sourceCandidatesGeneratedAt": "2026-12-16T11:21:28.262Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 39,
-    "visualInputCount": 39,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 46,
+    "visualInputCount": 47,
     "enabled": true,
-    "eligibleCount": 39,
+    "eligibleCount": 47,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
       "zelda-other": 1,
       "gamecube": 0,
-      "ps1-ps2": 27,
-      "bundle": 7,
-      "other": 3
+      "ps1-ps2": 39,
+      "bundle": 4,
+      "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 1,
@@ -32,20 +32,20 @@
       "zelda-nes": 0,
       "zelda-other": 0,
       "gamecube": 0,
-      "ps1-ps2": 24,
-      "bundle": 6,
-      "other": 3
+      "ps1-ps2": 36,
+      "bundle": 3,
+      "other": 2
     },
     "completedCount": 3,
     "failedCount": 0,
     "deferredCount": 3,
     "notConfiguredCount": 0,
-    "deferredByBudget": 33,
+    "deferredByBudget": 41,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 6,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,18 +55,18 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.7-flash",
-      "primaryApiRequests": 6,
-      "fallbackApiRequests": 0,
+      "activeModel": "gemini-3.5-flash-lite",
+      "primaryApiRequests": 4,
+      "fallbackApiRequests": 5,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "fallbackTransientRetries": 2,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": false,
-      "fallbackActivations": 0,
-      "primaryCircuitBreakerOpen": false,
+      "fallbackActive": true,
+      "fallbackActivations": 1,
+      "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
@@ -81,174 +81,99 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11233957894",
-      "title": "The legend of Zelda nes, nintendo nes",
-      "price": "140.00",
-      "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/11233957894-the-legend-of-zelda-nes-nintendo-nes",
-      "components": [
-        {
-          "label": "The Legend of Zelda",
-          "type": "game",
-          "platform": "NES",
-          "edition": "Classic Series",
-          "region": "PAL",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
-            "edition": "Classic Series",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 140,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 140,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0071
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 140,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "37b05f914bdbfb4398d10d7d731be453b9c3dcd19239242ca464f683622f58a8"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11233690849",
-      "title": "Zelda switch",
-      "price": "55.00",
-      "currency": "EUR",
-      "platform": "Switch",
-      "url": "https://www.vinted.pt/items/11233690849-zelda-switch",
-      "components": [
-        {
-          "label": "Hyrule Warriors: Definitive Edition",
-          "type": "game",
-          "platform": "Switch",
-          "edition": "Definitive Edition",
-          "region": "PAL",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Hyrule Warriors: Definitive Edition",
-            "platform": "Switch",
-            "edition": "Definitive Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 55,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 55,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0182
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 55,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "a2b6084ea02867e24125e55a9c386ffaf29e119199b92249cd1fbd0d80cea5ad"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11234028138",
-      "title": "Console PlayStation 2 Fat Satin Silver ,Câbles , Jeu Need for Speed",
-      "price": "40.00",
+      "listingId": "11234080674",
+      "title": "Ps2 slim",
+      "price": "20.00",
       "currency": "EUR",
       "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11234028138-console-playstation-2-fat-satin-silver-cables-jeu-need-for-speed",
+      "url": "https://www.vinted.pt/items/11234080674-ps2-slim",
       "components": [
         {
-          "label": "PlayStation 2 Satin Silver",
+          "label": "PlayStation 2 Slim Console",
           "type": "console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation 2 Slim Console",
+            "platform": "PS2",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 20,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 20,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.05
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 20,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "PS2",
+        "category": "ps2",
+        "label": "PS2",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "0c290793150176b4bf5121a17dc20a3033ebd18ccc018ad7515adffdc60f86a2"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11229707696",
+      "title": "Console PlayStation 2 PS2 Silver testée et fonctionnelle 2 manettes 2 cartes mémoire 8MB câbles",
+      "price": "85.00",
+      "currency": "EUR",
+      "platform": "PS2",
+      "url": "https://www.vinted.pt/items/11229707696-console-playstation-2-ps2-silver-testee-et-fonctionnelle-2-manettes-2-cartes-memoire-8mb-cables",
+      "components": [
+        {
+          "label": "PlayStation 2 Memory Card",
+          "type": "accessory",
           "platform": "PS2",
           "edition": null,
           "region": null,
@@ -259,12 +184,24 @@
           ]
         },
         {
-          "label": "Need for Speed: Undercover",
-          "type": "game",
+          "label": "PlayStation 2 Silver Controller",
+          "type": "accessory",
           "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.98,
+          "edition": "Silver",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation 2 Console Silver",
+          "type": "console",
+          "platform": "PS2",
+          "edition": "Silver",
+          "region": null,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -277,7 +214,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "PlayStation 2 Satin Silver",
+            "title": "PlayStation 2 Memory Card",
             "platform": "PS2",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -291,34 +228,50 @@
             ]
           },
           {
-            "title": "Need for Speed: Undercover",
+            "title": "PlayStation 2 Silver Controller",
             "platform": "PS2",
+            "edition": "Silver",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.98",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation 2 Console Silver",
+            "platform": "PS2",
+            "edition": "Silver",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 2,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 40,
+        "effectiveListingPrice": 85,
         "signals": {
-          "totalUnits": 2,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 20,
+          "bundleUnitPrice": 28.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
+          "identifiedValueDensity": 0.0353
         },
         "evidence": {
           "positive": {
@@ -327,7 +280,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 40,
+            "listingWideAskingPrice": 85,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -340,7 +293,91 @@
         "label": "PS2",
         "source": "visual"
       },
-      "visualInputFingerprint": "3588728a6f7abf579589503f307239a128c7c7e16462b2ac0b422a90335b702e"
+      "visualInputFingerprint": "5044c3c61e971a2c6e446767c6fd2092e65995af681886bafcedae59978b08f3"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11234318165",
+      "title": "Game Boy Advance transparent + 5 jeux",
+      "price": "93.00",
+      "currency": "EUR",
+      "platform": "GBA",
+      "url": "https://www.vinted.pt/items/11234318165-game-boy-advance-transparent-5-jeux",
+      "components": [
+        {
+          "label": "Game Boy Advance",
+          "type": "console",
+          "platform": "GBA",
+          "edition": "Transparent",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Game Boy Advance",
+            "platform": "GBA",
+            "edition": "Transparent",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 93,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 93,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0108
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 93,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "GBA",
+        "category": "gba",
+        "label": "GBA",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "4d8679ae705fe7c6b62ffc96bd3e70baa6766fb2b7306f5c3dc554039f38a6af"
     }
   ]
 }

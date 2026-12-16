@@ -1,6 +1,99 @@
 {
   "version": 1,
   "entries": {
+    "ecd8cd248e8d319eac972ff5c7be99ffdc9aa808600d27df4403d172cfadb84b": {
+      "createdAt": "2026-12-16T11:24:34.062Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "PlayStation 2 Slim Console",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "a0617ac9c2a6cadf5e6f66ed85188b9f81e631e0b7bb86df9482358a8e18b42b": {
+      "createdAt": "2026-12-16T11:24:13.922Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "PlayStation 2 Console Silver",
+          "platform": "PS2",
+          "edition": "Silver",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "PlayStation 2 Silver Controller",
+          "platform": "PS2",
+          "edition": "Silver",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "accessory",
+          "label": "PlayStation 2 Memory Card",
+          "platform": "PS2",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "741e15278c9d66ff7cdca3aa383ea98e9efb69d3aeddf1eb0a7e603f4fa19092": {
+      "createdAt": "2026-12-16T11:24:07.203Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "console",
+          "label": "Game Boy Advance",
+          "platform": "Game Boy Advance",
+          "edition": "Transparent",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "65fce934c75b54ad0e501e5b3f8bfd276e801cc1122cf225c5b18364acffb31c": {
       "createdAt": "2026-12-16T10:24:26.856Z",
       "model": "gemini-3.7-flash",
@@ -90494,130 +90587,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "0755946bc1f3bf6d35fa00eecde37167ed0b4681b6631759f9f40cc04d147f6f": {
-      "createdAt": "2026-09-07T19:22:19.411Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "Les Sims",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Spyro: Enter the Dragonfly",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "ddab421414a4c42a22e7b85ef6d63e211ee37bf4c37cfc3764422a5ce27850c2": {
-      "createdAt": "2026-09-07T19:22:12.314Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Hyrule Fantasy: Zelda no Densetsu",
-          "platform": "Famicom Disk System",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "The Hyrule Fantasy: Zelda no Densetsu",
-          "platform": "Famicom Disk System",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.98,
-          "sourceImageIndex": 1,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "9e4885856f215bc25a0fec2d9ce68e81b8596e87f37977a593567da4d3808690": {
-      "createdAt": "2026-09-07T19:22:06.187Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: Ocarina of Time",
-          "platform": "Nintendo 64",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "The Legend of Zelda: Majora's Mask",
-          "platform": "Nintendo 64",
-          "edition": null,
-          "region": "NTSC-J",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "2 N64 cartridges",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": 2,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-16T10:24:26.856Z"
+  "updatedAt": "2026-12-16T11:24:34.062Z"
 }
