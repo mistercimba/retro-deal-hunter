@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T11:22:48.934Z
+Generated: 2026-12-16T12:23:05.807Z
 Detail provider: direct-browser
-New candidates received: 92
+New candidates received: 125
 Carried from previous queue: 299
-Review queue considered: 391
-Uncached candidates before retention: 389
+Review queue considered: 424
+Uncached candidates before retention: 423
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 89 (0 stale + 89 over capacity)
+Evicted by queue retention: 123 (0 stale + 123 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBC | Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color | 270.00 EUR | — | GBC confirmed | Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color - Intégrale des jeux Zelda sur Gameboy et Gameboy color Le lot comprends les 4 jeux ZELDA sortis sur Game boy et Game boy color de Nintendo … | — | [Open on Vinted](https://www.vinted.pt/items/11186460411-lot-de-4-jeux-zelda-sur-nintendo-gameboy-et-game-boy-color) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette collection. Une cartouche unique. Cette compilation Zelda rassemble le plus grand nombre de titres jamais publiés sur GB… | — | [Open on Vinted](https://www.vinted.pt/items/11227274382-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Dépliant Nintendo Power nes américain vintage - Zelda et Blaster Master — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo Power nes usa - Insert Castlevania 2 Zelda - pmg-qu-usa - Vintage 1989 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Zelda Switch NEUFS sous blister – Ocarina of Time (Switch 2) + Echoes of Wisdom — remains in bounded persistent queue; detail budget exhausted for this run
@@ -304,6 +303,7 @@ Terminal detail failures evicted: 0
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
@@ -320,13 +320,12 @@ Terminal detail failures evicted: 0
 - Lot de 2 cartes mémoire Officielle GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 carte mémoire gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
+- Jeux gamecube lot — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo console Game Cube Violette (DOL-001 EUR) — remains in bounded persistent queue; detail budget exhausted for this run
 - Catalogo Originale Nintendo 2001 GiG – Game Boy Color, Pokémon, Zelda, N64 — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda Nintendo GBA — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda : Echoes of Wisdom – Nintendo Switch – NEUF sous blister — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda : Echoes of Wisdom – Nintendo Switch – NEUF sous blister — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda switch — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Wii remote wii u noir neuf — Obvious non-game/accessory/packaging listing
-- Soporte Ps1 play station PSX Sony — Obvious non-game/accessory/packaging listing
+- Lot de 2 Manettes Gamecube pour Nintendo Switch 2 — Obvious non-game/accessory/packaging listing
