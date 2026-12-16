@@ -1,28 +1,26 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-15T23:22:48.345Z
+Generated: 2026-12-16T07:22:46.571Z
 Detail provider: direct-browser
-New candidates received: 65
+New candidates received: 162
 Carried from previous queue: 299
-Review queue considered: 364
-Uncached candidates before retention: 364
+Review queue considered: 461
+Uncached candidates before retention: 460
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 64 (0 stale + 64 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 160 (0 stale + 160 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes réunies dans cette compilation. Une cartouche unique. Cette compilation Zelda réunit le plus grand nombre de titres jamais publiés sur GBA … | — | [Open on Vinted](https://www.vinted.pt/items/11223397381-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
@@ -38,7 +36,6 @@ Terminal detail failures evicted: 0
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Zelda sur Nintendo Gameboy et Game boy color — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot zelda gameboy advance — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack 4 Juegos The Legend of Zelda (Nintendo ds y 3ds) — remains in bounded persistent queue; detail budget exhausted for this run
 - New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
 - Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +322,12 @@ Terminal detail failures evicted: 0
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Nintendo console Game Cube Violette (DOL-001 EUR) — remains in bounded persistent queue; detail budget exhausted for this run
 - Catalogo Originale Nintendo 2001 GiG – Game Boy Color, Pokémon, Zelda, N64 — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda : Echoes of Wisdom – Nintendo Switch – NEUF sous blister — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Detail errors
+
+- Lot zelda gameboy advance — Vinted public item returned HTTP 404; removed from persistent queue
+
+## Skipped before details
+
+- Support stand présentoir GameBoy color — Obvious non-game/accessory/packaging listing
