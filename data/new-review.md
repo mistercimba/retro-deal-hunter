@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T21:23:00.348Z
+Generated: 2026-12-16T22:22:48.600Z
 Detail provider: direct-browser
-New candidates received: 112
+New candidates received: 90
 Carried from previous queue: 299
-Review queue considered: 411
-Uncached candidates before retention: 411
+Review queue considered: 389
+Uncached candidates before retention: 389
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 111 (0 stale + 111 over capacity)
+Evicted by queue retention: 89 (0 stale + 89 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
@@ -22,7 +22,7 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda Wii U | Wii U pack premium the legend of Zelda | 290.00 EUR | — | Wii U explicit/inferred in search listing | Wii U pack premium the legend of Zelda - Wii U Zelda (Édition Limitée) Console Zelda avec le jeux Présente des légères traces d’usures Contactez-moi pour plus dinformations ! | — | [Open on Vinted](https://www.vinted.pt/items/10750435889-wii-u-pack-premium-the-legend-of-zelda) |
+| Zelda DS | Pack 2 Juegos The Legend of Zelda (Nintendo ds y 3ds) | 360.00 EUR | — | DS explicit/inferred in search listing | Pack 2 Juegos The Legend of Zelda (Nintendo ds y 3ds) - Pack 2 Juegos The Legend of Zelda (Nintendo DS y 3DS) Lote con 2 juegos originales. 🏣PRECIO ENVÍO!! (✅SE PRIORIZA EN PERSONA!!) •Zelda: Majora… | — | [Open on Vinted](https://www.vinted.pt/items/10981267928-pack-2-juegos-the-legend-of-zelda-nintendo-ds-y-3ds) |
 
 ## Deferred
 
@@ -33,7 +33,6 @@ Terminal detail failures evicted: 0
 - Cartouche NES The Legend of Zelda GOLD — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
-- Pack 4 Juegos The Legend of Zelda (Nintendo ds y 3ds) — remains in bounded persistent queue; detail budget exhausted for this run
 - New 3DS XL Zelda écran IPS + 60 jeux installés — remains in bounded persistent queue; detail budget exhausted for this run
 - Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - GameBoy advance sp zelda pack pokemon jaune — remains in bounded persistent queue; detail budget exhausted for this run
@@ -114,10 +113,10 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda NES Nintendo Funzionante ed originale — remains in bounded persistent queue; detail budget exhausted for this run
 - The adventure of Link Zelda 2 sur Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
+- The legend of Zelda nes, nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo Funzionante ed originale — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda NES Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux Zelda NES — remains in bounded persistent queue; detail budget exhausted for this run
-- The legend of Zelda nes, nintendo nes — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES avec boîte — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu Nes The Legend Of Zelda - Tbe — remains in bounded persistent queue; detail budget exhausted for this run
@@ -218,6 +217,7 @@ Terminal detail failures evicted: 0
 - Lot 2 jeux GameCube : FIFA Football 2003 & FIFA 06 — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Nintendo game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 3 jeux Nintendo GameCube Les Sims — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de deux jeux gamecube gang de requins et Winnie — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de deux manettes GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Documents Notice GameCube Nintendo Eur — remains in bounded persistent queue; detail budget exhausted for this run
