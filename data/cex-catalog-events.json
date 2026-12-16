@@ -1,19 +1,19 @@
 {
   "version": 1,
   "meta": {
-    "generatedAt": "2026-12-16T01:48:59.258Z",
-    "catalogGeneratedAt": "2026-12-16T01:48:57.341Z",
+    "generatedAt": "2026-12-16T05:48:40.325Z",
+    "catalogGeneratedAt": "2026-12-16T05:48:38.788Z",
     "freshnessState": "live-confirmed",
     "bootstrap": false,
     "availabilityBaselineReset": false,
     "currentOnlineCount": 5221,
     "trackedProductCount": 16540,
-    "eventCount": 5,
+    "eventCount": 0,
     "dealAlertCount": 0,
     "countsByType": {
       "NEW_ONLINE": 0,
-      "RESTOCK": 1,
-      "OUT_OF_STOCK": 4,
+      "RESTOCK": 0,
+      "OUT_OF_STOCK": 0,
       "SELL_PRICE_DROP": 0,
       "CASH_PRICE_INCREASE": 0,
       "VOUCHER_PRICE_INCREASE": 0
@@ -21,56 +21,5 @@
     "status": "ok"
   },
   "dealAlerts": [],
-  "events": [
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Game Boy|SGBOS403C",
-      "at": "2026-12-16T01:48:59.258Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Game Boy",
-      "boxId": "SGBOS403C",
-      "boxName": "Tennis, Sem Caixa",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=SGBOS403C"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|3499550381313",
-      "at": "2026-12-16T01:48:59.258Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "3499550381313",
-      "boxName": "Bee Simulator",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=3499550381313"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|4020628582067",
-      "at": "2026-12-16T01:48:59.258Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "4020628582067",
-      "boxName": "Let's Sing 2025 (So Jogo)",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=4020628582067"
-    },
-    {
-      "type": "RESTOCK",
-      "key": "Switch|5030944125519",
-      "at": "2026-12-16T01:48:59.258Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "5030944125519",
-      "boxName": "EA Sports FC 27",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=5030944125519"
-    },
-    {
-      "type": "OUT_OF_STOCK",
-      "key": "Switch|8721161648093",
-      "at": "2026-12-16T01:48:59.258Z",
-      "freshnessState": "live-confirmed",
-      "platform": "Switch",
-      "boxId": "8721161648093",
-      "boxName": "Dog Man: Mission Impawsible",
-      "cexUrl": "https://pt.webuy.com/product-detail?id=8721161648093"
-    }
-  ]
+  "events": []
 }

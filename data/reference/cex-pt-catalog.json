@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T01:48:57.341Z",
+  "generatedAt": "2026-12-16T05:48:38.788Z",
   "source": "cex-pt-live-catalog",
   "searchIndex": "prod_cex_pt",
   "categorySource": "live-facet",
@@ -406544,7 +406544,6 @@
       "stores": [
         "Almada Forum",
         "Centro Vasco Da Gama",
-        "Forum Viseu",
         "Leiria Shopping",
         "Oeiras Parque",
         "Ubbo"
@@ -418921,7 +418920,6 @@
         "Braga Avenida Central",
         "Coimbra",
         "Forum Madeira",
-        "Forum Viseu",
         "Guimaraes Shopping",
         "Maia Shopping",
         "Oeiras Parque",
@@ -478247,7 +478245,6 @@
         "Forum Algarve",
         "Forum Castelo Branco",
         "Forum Coimbra",
-        "Forum Viseu",
         "Glicínias Plaza",
         "La Vie Funchal",
         "Lisboa Chiado",
@@ -483565,13 +483562,9 @@
       "cashPrice": 18,
       "exchangePrice": 24,
       "online": false,
-      "inStore": true,
-      "availability": [
-        "Disponível em loja"
-      ],
-      "stores": [
-        "Rio Sul Shopping"
-      ],
+      "inStore": false,
+      "availability": [],
+      "stores": [],
       "cexUrl": "https://pt.webuy.com/product-detail?id=5055060922873"
     },
     {
@@ -729649,7 +729642,6 @@
       "stores": [
         "Almada Forum",
         "Avenida Sao Joao Da Madeira",
-        "Centro Vasco Da Gama",
         "Coimbra",
         "Forum Montijo",
         "Forum Viseu",
@@ -738068,63 +738060,25 @@
     }
   ],
   "changes": {
-    "previousGeneratedAt": "2026-12-15T21:48:56.358Z",
-    "addedOnlineCount": 1,
-    "removedOnlineCount": 4,
+    "previousGeneratedAt": "2026-12-16T01:48:57.341Z",
+    "addedOnlineCount": 0,
+    "removedOnlineCount": 0,
     "sellPriceChangedCount": 0,
     "cashPriceChangedCount": 0,
     "voucherPriceChangedCount": 0,
-    "availabilityChangedCount": 36,
-    "changedProductCount": 36,
-    "addedOnlineKeys": [
-      "Switch|5030944125519"
-    ],
-    "removedOnlineKeys": [
-      "Game Boy|SGBOS403C",
-      "Switch|3499550381313",
-      "Switch|4020628582067",
-      "Switch|8721161648093"
-    ],
+    "availabilityChangedCount": 5,
+    "changedProductCount": 5,
+    "addedOnlineKeys": [],
+    "removedOnlineKeys": [],
     "sellPriceChangedKeys": [],
     "cashPriceChangedKeys": [],
     "voucherPriceChangedKeys": [],
     "availabilityChangedKeys": [
-      "3DS|3307212811347",
-      "DS|23272002428",
-      "DS|4005209079099",
-      "DS|4012927084304",
-      "Game Boy|SGBOS403C",
-      "Game Boy|SGBOS410C",
-      "NES|045496630386C",
-      "PS2|3307210163097",
-      "PS2|3307210220240",
-      "PS2|3348542190955",
-      "PS2|5030930032180",
-      "PS2|5030930057619",
-      "PS2|5030944027288",
-      "PS2|5030944046050",
-      "PS2|711719656395",
-      "PS2|711719675280",
-      "PS2|711719793854",
-      "SNES|091493041595AB",
-      "Switch|0045496426354",
-      "Switch|045496420642",
-      "Switch|045496421489",
-      "Switch|045496429133",
-      "Switch|045496512446",
-      "Switch|3391892037975",
-      "Switch|3499550381313",
-      "Switch|4020628554972",
-      "Switch|4020628582067",
-      "Switch|4020628780753",
-      "Switch|5030944123508",
-      "Switch|5030944125519",
-      "Switch|5051890324030",
-      "Switch|5055277033591",
-      "Switch|5060146467285",
-      "Switch|811949035431",
-      "Switch|8721161648093",
-      "Wii|3307215594117"
+      "PS2|3307210146533",
+      "PS2|5030917038488",
+      "PS2|5030944032398",
+      "PS2|5055060922873",
+      "Wii|5060288220267"
     ]
   }
 }
