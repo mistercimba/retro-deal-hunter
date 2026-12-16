@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T02:23:57.840Z",
+    "generatedAt": "2026-12-16T05:23:52.717Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,22 +24,22 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 250,
+    "feedbackSuppressedCount": 244,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 152,
+      "terminal-card:unsupported-platform": 146,
       "terminal-card:per-item-catalogue": 10,
       "terminal-card:standalone-accessory": 87,
       "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1509,
-    "candidates": 3,
-    "eligible": 99,
-    "newCandidates": 3,
+    "directLinksFound": 1503,
+    "candidates": 2,
+    "eligible": 107,
+    "newCandidates": 2,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19752,
-    "reviewQueueRemaining": 19752,
+    "detailDeferred": 19746,
+    "reviewQueueRemaining": 19746,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -74,7 +74,7 @@
           "query": "lote ps2",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -86,7 +86,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 81,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -140,8 +140,8 @@
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
-          "seenStreak": 1,
+          "uniqueIds": 85,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -218,7 +218,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -262,7 +262,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -273,7 +273,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -383,7 +383,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 50,
-          "seenStreak": 3,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -394,7 +394,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 3,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -404,18 +404,18 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 88,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "page-cap",
+          "truncated": true
         },
         {
           "label": "Console Lead",
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 92,
+          "uniqueIds": 89,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -469,49 +469,48 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 92,
-      "attemptedListings": 8,
-      "completedThisRun": 87,
-      "cacheHitsThisRun": 83,
+      "queuedForVisual": 91,
+      "attemptedListings": 5,
+      "completedThisRun": 91,
+      "cacheHitsThisRun": 86,
       "cacheReadFailuresThisRun": 0,
-      "failedThisRun": 4,
+      "failedThisRun": 0,
       "deferredThisRun": 0,
-      "noImagesThisRun": 1,
-      "imagesSelected": 26,
+      "noImagesThisRun": 0,
+      "imagesSelected": 22,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 81674,
+      "elapsedMs": 32366,
       "provider": {
-        "apiRequests": 5,
+        "apiRequests": 6,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
         "primaryApiRequests": 1,
-        "fallbackApiRequests": 4,
+        "fallbackApiRequests": 5,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 1,
-        "transientRetries": 1,
+        "fallbackTransientRetries": 0,
+        "transientRetries": 0,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 242,
-        "failed": 4,
+        "completed": 246,
         "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
+    "qualityRefresh": 0,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 3,
+    "reviewCount": 2,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -520,231 +519,45 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJLsb3",
-      "url": "https://www.olx.pt/d/anuncio/consola-sega-mega-drive-1-16-bit-original-para-coleo-peas-IDJLsb3.html",
-      "title": "Consola Sega Mega Drive 1 (16-Bit) Original - Para Coleção / Peças",
-      "description": "Vendo consola clássica Sega Mega Drive (Modelo 1 original, versão europeia PAL 16-Bit). Estado e detalhes: • Inclui apenas a consola (sem cabos, transformador, comandos ou jogos). • Não foi testada por falta de cabos, pelo que é vendida no estado em que se encontra (ideal para colecionadores, restauro ou peças). • Bom estado estético geral, com marcas normais de uso e passagem do tempo (ver fotos). Entrega / Envio: • Envio rápido e bem protegido (via CTT). • Possibilidade de entrega em mão na zona de Setúbal (a combinar). Preço pouco negociável. Qualquer dúvida, disponha",
-      "price": 40,
+      "id": "IDI26zP",
+      "url": "https://www.olx.pt/d/anuncio/jogo-antigo-nintendo-skylanders-giants-booster-pack-nintendo-3ds-IDI26zP.html",
+      "title": "Jogo antigo nintendo Skylanders Giants Booster Pack Nintendo 3DS",
+      "description": "Jogo antigo nintendo Skylanders Giants Booster Pack Nintendo 3DS Bom estado de conservação com caixa de origem Portes 4,20 correio registado",
+      "price": 20,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/bwc91hgnxh313-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/gm8hj8km13eb3-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bwc91hgnxh313-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bwc91hgnxh313-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gm8hj8km13eb3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/oj6gyk7mo5nq3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/x3yhrvo18gp63-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/x7db95phkofn-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/u156zcmx9jxr1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/gm8hj8km13eb3-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-16T02:30:18.342Z",
+      "fetchedAt": "2026-12-16T05:29:27.371Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Consola Sega Mega Drive 1 (16-Bit) Original - Para Coleção / Peças",
-        "advertisedPlatform": "Mega Drive",
-        "advertisedPrice": 40,
+        "advertisedTitle": "Jogo antigo nintendo Skylanders Giants Booster Pack Nintendo 3DS",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": 20,
         "currency": "EUR",
-        "description": "Vendo consola clássica Sega Mega Drive (Modelo 1 original, versão europeia PAL 16-Bit). Estado e detalhes: • Inclui apenas a consola (sem cabos, transformador, comandos ou jogos). • Não foi testada por falta de cabos, pelo que é vendida no estado em que se encontra (ideal para colecionadores, restauro ou peças). • Bom estado estético geral, com marcas normais de uso e passagem do tempo (ver fotos). Entrega / Envio: • Envio rápido e bem protegido (via CTT). • Possibilidade de entrega em mão na zona de Setúbal (a combinar). Preço pouco negociável. Qualquer dúvida, disponha",
+        "description": "Jogo antigo nintendo Skylanders Giants Booster Pack Nintendo 3DS Bom estado de conservação com caixa de origem Portes 4,20 correio registado",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bwc91hgnxh313-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bwc91hgnxh313-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gm8hj8km13eb3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/oj6gyk7mo5nq3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/x3yhrvo18gp63-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/x7db95phkofn-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/u156zcmx9jxr1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/gm8hj8km13eb3-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
-          "soldSignal": true,
-          "exclusionSignal": true,
-          "positiveVisualInclusion": false,
-          "exclusions": [
-            "cabos transformador comandos ou jogos"
-          ]
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Sega Mega Drive 1",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "console",
-            "label": "Sega Mega Drive 1",
-            "platform": "Mega Drive",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "Sega Mega Drive 1",
-        "visualPlatform": "Mega Drive",
-        "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Consola Sega Mega Drive 1 (16-Bit) Original - Para Coleção / Peças",
-          "advertisedPlatform": "Mega Drive",
-          "visualTitle": "Sega Mega Drive 1",
-          "visualPlatform": "Mega Drive",
-          "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Mega Drive",
-      "identifiedTarget": "Mega Drive",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 72,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Sega",
-          "query": "consola sega",
-          "overlapTerms": [
-            "sega"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive",
-          "overlapTerms": [
-            "mega",
-            "drive"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 135,
-      "effectivePrice": 40,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Sega",
-          "query": "consola sega"
-        },
-        {
-          "label": "Sega",
-          "query": "jogos mega drive"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
-        "completeness": "missing-accessories",
-        "missingAccessories": [
-          "cables"
-        ],
-        "priceVariants": [],
-        "conditionNotes": [
-          "missing-cables"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-15T23:25:37.950Z",
-        "detailSelectedAt": "2026-12-16T02:28:55.558Z",
-        "detailFetchedAt": "2026-12-16T02:30:18.342Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJlTTN",
-      "url": "https://www.olx.pt/d/anuncio/lote-de-5-jogos-nintendo-wii-IDJlTTN.html",
-      "title": "Lote de 5 Jogos Nintendo Wii",
-      "description": "Lote de 5 Jogos Nintendo Wii Jogos Wii PAL Incluídos: - Samba De Amigo, - Boogie, - Academy Of Champions Football, - Smack Down vs Raw 2008 WWE, - Rayman Raving Rabbids 2. Veja os meus outros anúncios. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mesmo é feito pelos correios/CTT. Não são aceites devoluções, exceto em casos pontuais.",
-      "price": 15.5,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/2ujasresjksl1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2ujasresjksl1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/w3rh111uy1d43-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/yrrnvumqh6cn-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/iwszrq9drv2l1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/u35cctvufgq03-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/2ujasresjksl1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-16T02:29:17.122Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Lote de 5 Jogos Nintendo Wii",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 15.5,
-        "currency": "EUR",
-        "description": "Lote de 5 Jogos Nintendo Wii Jogos Wii PAL Incluídos: - Samba De Amigo, - Boogie, - Academy Of Champions Football, - Smack Down vs Raw 2008 WWE, - Rayman Raving Rabbids 2. Veja os meus outros anúncios. O pagamento deve ser feito em mão ou via transferência bancaria. No caso de envio, o mesmo é feito pelos correios/CTT. Não são aceites devoluções, exceto em casos pontuais.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2ujasresjksl1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/w3rh111uy1d43-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/yrrnvumqh6cn-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/iwszrq9drv2l1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/u35cctvufgq03-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/2ujasresjksl1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 5,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -753,88 +566,28 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Samba De Amigo",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Boogie",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Academy Of Champions Football",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "WWE SmackDown vs. Raw 2008",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Rayman Raving Rabbids 2",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Lote de 5 Jogos Nintendo Wii",
-            "platform": "Wii",
+            "label": "Skylanders Giants",
+            "platform": "3DS",
             "edition": null,
             "region": null,
             "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 5,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "accessory",
+            "label": "Skylanders Giants Tree Rex Figure",
+            "platform": "3DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 4,
+            "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -842,58 +595,41 @@
             "packagingOnly": false
           }
         ],
-        "visualTitle": null,
-        "visualPlatform": null,
+        "visualTitle": "Skylanders Giants",
+        "visualPlatform": "3DS",
         "visualEdition": null,
         "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
+        "visualConfidence": 0.99,
+        "identityStatus": "confirmed",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote de 5 Jogos Nintendo Wii",
-          "advertisedPlatform": "Wii",
-          "visualTitle": null,
-          "visualPlatform": null,
+          "advertisedTitle": "Jogo antigo nintendo Skylanders Giants Booster Pack Nintendo 3DS",
+          "advertisedPlatform": "3DS",
+          "visualTitle": "Skylanders Giants",
+          "visualPlatform": "3DS",
           "visualEdition": null,
           "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
+          "visualConfidence": 0.99,
+          "status": "confirmed",
           "reasons": []
         },
         "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
+      "platform": "3DS",
+      "identifiedTarget": "3DS",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
+      "discoveryPriority": 50,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote jogos nintendo",
+          "label": "3DS",
+          "query": "jogos nintendo 3ds",
           "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Wii",
-          "query": "jogos nintendo wii",
-          "overlapTerms": [
-            "wii"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "overlapTerms": [
-            "lote",
-            "wii"
+            "3ds"
           ],
           "confidenceBonus": 5
         }
@@ -902,11 +638,11 @@
       "bundleEvidence": "visual-high-confidence",
       "priority": 125,
       "dealScore": 105,
-      "effectivePrice": 15.5,
+      "effectivePrice": 20,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 15.5,
-        "effectivePrice": 15.5,
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
         "saleMode": "advertised",
         "note": null
       },
@@ -914,16 +650,12 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
+          "label": "DS",
+          "query": "jogos nintendo ds"
         },
         {
-          "label": "Wii",
-          "query": "jogos nintendo wii"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii"
+          "label": "3DS",
+          "query": "jogos nintendo 3ds"
         }
       ],
       "verdict": "REVIEW",
@@ -936,9 +668,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 15.5,
+        "headlinePriceEur": 20,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 15.5,
+        "effectivePriceEur": 20,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -948,9 +680,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-15T23:25:37.950Z",
-        "detailSelectedAt": "2026-12-16T02:28:55.558Z",
-        "detailFetchedAt": "2026-12-16T02:29:17.122Z",
+        "firstDirectObservedAt": "2026-12-15T14:26:29.267Z",
+        "detailSelectedAt": "2026-12-15T17:31:15.423Z",
+        "detailFetchedAt": "2026-12-16T05:29:27.371Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -961,39 +693,37 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJKWSH",
-      "url": "https://www.olx.pt/d/anuncio/jogos-nintendo-switch-luigis-mansion-e-all-star-brawl-2-unitrio-ou-em-conjunto-negocivel-IDJKWSH.html",
-      "title": "Jogos Nintendo Switch (Luigi’s Mansion e All-Star Brawl 2) – Unitário ou em conjunto - NEGOCIÁVEL",
-      "description": "Vendo os seguintes jogos para Nintendo Switch: • Luigi’s Mansion 2 HD → 35 € • Nickelodeon All-Star Brawl 2 → 18 € Preço do lote dos 2 jogos: 50 € (poupança em relação à compra separada) Todos os jogos estão em bom estado e a funcionar perfeitamente. Possibilidade de vender separadamente ou em conjunto. Só negócio presencial Interessados, enviem mensagem",
-      "price": 18,
+      "id": "IDJIcsN",
+      "url": "https://www.olx.pt/d/anuncio/assassins-creed-colecao-de-jogos-para-nintendo-switch-IDJIcsN.html",
+      "title": "Assassins creed colecao de jogos para nintendo switch",
+      "description": "Coleção de videojogos Assassin’s Creed, 3 caixas individuais, 6 jogos + DLCs Tambem vendo individualmente , veja os meus anuncios. Novos e selados.",
+      "price": 45,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/w6kvxfu3m19e-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/r904souf3qnu-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/w6kvxfu3m19e-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/haiabwgt1wo3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/w6kvxfu3m19e-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/r904souf3qnu-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/r904souf3qnu-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-16T02:29:46.190Z",
+      "fetchedAt": "2026-12-16T05:30:02.223Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos Nintendo Switch (Luigi’s Mansion e All-Star Brawl 2) – Unitário ou em conjunto - NEGOCIÁVEL",
+        "advertisedTitle": "Assassins creed colecao de jogos para nintendo switch",
         "advertisedPlatform": "Switch",
-        "advertisedPrice": 18,
+        "advertisedPrice": 45,
         "currency": "EUR",
-        "description": "Vendo os seguintes jogos para Nintendo Switch: • Luigi’s Mansion 2 HD → 35 € • Nickelodeon All-Star Brawl 2 → 18 € Preço do lote dos 2 jogos: 50 € (poupança em relação à compra separada) Todos os jogos estão em bom estado e a funcionar perfeitamente. Possibilidade de vender separadamente ou em conjunto. Só negócio presencial Interessados, enviem mensagem",
+        "description": "Coleção de videojogos Assassin’s Creed, 3 caixas individuais, 6 jogos + DLCs Tambem vendo individualmente , veja os meus anuncios. Novos e selados.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/w6kvxfu3m19e-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/haiabwgt1wo3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/w6kvxfu3m19e-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/r904souf3qnu-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/r904souf3qnu-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 2,
+          "statedCount": 6,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -1002,10 +732,10 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Nickelodeon All-Star Brawl 2",
+            "label": "Assassin's Creed: The Rebel Collection",
             "platform": "Switch",
             "edition": null,
-            "region": "PAL",
+            "region": null,
             "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
@@ -1017,10 +747,40 @@
           },
           {
             "type": "game",
-            "label": "Luigi's Mansion 2 HD",
+            "label": "Assassin's Creed III Remastered",
+            "platform": "Switch",
+            "edition": "Remastered",
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Assassin's Creed: The Ezio Collection",
+            "platform": "Switch",
+            "edition": "The Ezio Collection",
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Assassin's Creed: The Rebel Collection",
             "platform": "Switch",
             "edition": null,
-            "region": "PAL",
+            "region": null,
             "confidence": 0.99,
             "sourceImageIndex": 1,
             "count": 0,
@@ -1032,12 +792,27 @@
           },
           {
             "type": "game",
-            "label": "Nickelodeon All-Star Brawl 2",
+            "label": "Assassin's Creed III Remastered",
             "platform": "Switch",
-            "edition": null,
-            "region": "PAL",
+            "edition": "Remastered",
+            "region": null,
             "confidence": 0.99,
-            "sourceImageIndex": 2,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Assassin's Creed: The Ezio Collection",
+            "platform": "Switch",
+            "edition": "The Ezio Collection",
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -1055,7 +830,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos Nintendo Switch (Luigi’s Mansion e All-Star Brawl 2) – Unitário ou em conjunto - NEGOCIÁVEL",
+          "advertisedTitle": "Assassins creed colecao de jogos para nintendo switch",
           "advertisedPlatform": "Switch",
           "visualTitle": null,
           "visualPlatform": null,
@@ -1073,81 +848,71 @@
       "identifiedTarget": "Switch",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 120,
-      "matchedQueryEvidence": [],
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
       "dealType": "Bundle",
       "bundleEvidence": "visual-high-confidence",
-      "priority": 120,
-      "dealScore": 105,
-      "effectivePrice": 18,
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 45,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 18,
-        "effectivePrice": 18,
+        "advertisedPrice": 45,
+        "effectivePrice": 45,
         "saleMode": "advertised",
         "note": null
       },
-      "skipAutomatedValuation": true,
+      "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
+          "label": "Switch",
+          "query": "jogos nintendo switch"
         }
       ],
       "verdict": "REVIEW",
       "rejectReasons": [],
       "qualityFilterVersion": 5,
-      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
       "observedQualityVersion": 6,
       "detailStatus": "available",
       "evaluationConfidence": "description-aware",
       "descriptionEvidence": {
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
-        "functionalStatus": "functional",
-        "headlinePriceEur": 18,
-        "headlineVariantStatus": "functional",
-        "effectivePriceEur": 18,
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 45,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 45,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 35,
-            "status": "unknown",
-            "evidence": "Luigi’s Mansion 2 HD → 35 €"
-          },
-          {
-            "priceEur": 18,
-            "status": "functional",
-            "evidence": "Nickelodeon All-Star Brawl 2 → 18 € Preço do lote dos 2 jogos: 50 € (poupança em relação à compra separada) Todos os jogos estão em bom estado e a funcionar perfeitamente. Possibilidade de vender separadamente ou em conj"
-          },
-          {
-            "priceEur": 50,
-            "status": "functional",
-            "evidence": "Nickelodeon All-Star Brawl 2 → 18 € Preço do lote dos 2 jogos: 50 € (poupança em relação à compra separada) Todos os jogos estão em bom estado e a funcionar perfeitamente. Possibilidade de vender separadamente ou em conj"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
+        "priceVariants": [],
+        "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-10T02:24:10.063Z",
-        "detailSelectedAt": "2026-12-10T02:29:38.327Z",
-        "detailFetchedAt": "2026-12-16T02:29:46.190Z",
+        "firstDirectObservedAt": "2026-12-16T02:23:57.840Z",
+        "detailSelectedAt": "2026-12-16T05:29:06.749Z",
+        "detailFetchedAt": "2026-12-16T05:30:02.223Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
       }
     }
   ],
-  "generationId": "4e48deb7-3fc1-4966-ba9f-59f74c3a3d40"
+  "generationId": "4b3b1bde-32c6-4455-8da3-33d77c3d88b7"
 }
