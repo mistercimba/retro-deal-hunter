@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-16T17:24:03.073Z
+Generated: 2026-12-16T17:35:43.139Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 6; selected 6; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 2; selected 2; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -438,6 +438,7 @@ Reconciled: eligible true; selected true; deferred true
 | [lote de jogos ps2](https://www.olx.pt/d/anuncio/lote-de-jogos-ps2-IDAG8eu.html) | PS1/PS2, Bundles, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Zelda breath of the wild](https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJCqs3.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Zelda " The legend of breath of the wild"](https://www.olx.pt/d/anuncio/zelda-the-legend-of-breath-of-the-wild-IDJEwWM.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
+| [The legend of Zelda Echoes of Wisdom - Nintendo Switch - Jogo - 24H Envio](https://www.olx.pt/d/anuncio/the-legend-of-zelda-echoes-of-wisdom-nintendo-switch-jogo-24h-envio-IDJLtNm.html) | Zelda, High Priority | 2026-12-16T14:25:44.680Z | 2026-12-16T17:32:36.993Z | 3.115 | 1 | Pass | detail-queue-capacity |
 | [Excelente coleção jogos PlayStation 2 (PS2)](https://www.olx.pt/d/anuncio/excelente-coleo-jogos-playstation-2-ps2-IDHrHwP.html) | PS1/PS2, High Priority | 2026-12-13T20:24:35.057Z | 2026-12-13T23:30:43.919Z | 3.102 | 1 | Pass | detail-queue-capacity |
 | [Consola Master System e 6 jogos](https://www.olx.pt/d/anuncio/consola-master-system-e-6-jogos-IDJKHdx.html) | Bundles, High Priority | 2026-12-08T02:23:58.600Z | 2026-12-08T05:29:43.973Z | 3.096 | 1 | — | detail-queue-capacity |
 | [Consola Super Nintendo Classic Mini + 2 comandos - 21 jogos](https://www.olx.pt/d/anuncio/consola-super-nintendo-classic-mini-2-comandos-21-jogos-IDJKk9A.html) | Bundles, High Priority | 2026-12-02T20:24:45.494Z | 2026-12-02T23:30:27.321Z | 3.095 | 1 | — | detail-queue-capacity |
@@ -483,33 +484,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 2
+- **Current post-deploy instrumented rows:** 2
 - **Persisted snapshot/history rows considered:** 1165
-- **Known timing timelines (historical + rigorous):** 802
+- **Known timing timelines (historical + rigorous):** 804
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 738
-- **Complete T0 → T4 timelines:** 91 / 30 minimum
+- **Unique post-deploy instrumented timelines:** 740
+- **Complete T0 → T4 timelines:** 92 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 738 | 91 | 27.4% | 75.043 | 77.04 |
-| High Priority | 656 | 69 | 28.8% | 63.972 | 50.142 |
+| All eligible | 740 | 92 | 27.4% | 74.011 | 77.04 |
+| High Priority | 658 | 70 | 28.9% | 63.972 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
-| Zelda | 191 | 58 | 55.0% | 6.219 | 12.167 |
+| Zelda | 193 | 59 | 54.9% | 6.219 | 12.167 |
 | GameCube | 6 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 218 | 0 | 18.8% | 80.056 | 126.312 |
 | Bundles | 459 | 14 | 20.0% | 72.085 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 6
-- **selected_total:** 6
+- **eligible_total:** 2
+- **selected_total:** 2
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 5
-- **fresh_unattempted_selected:** 5
+- **fresh_unattempted_total:** 2
+- **fresh_unattempted_selected:** 2
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -523,27 +524,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 1
+- **bundle_deferred:** 0
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 1
+- **eligible_retry_state_partial_bundle:** 0
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 1
-- **retry_selected_share:** 0.1667
+- **retry_selected_total:** 0
+- **retry_selected_share:** 0
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 6 | 0 | 0 | 0.02 | 0.02 |
-| queue_to_first_valuation_attempt | 6 | 0 | 0 | 0 | 0 |
-| discovery_to_first_reference_found | 91 | 4.13 | 12.17 | 44.11 | 213.19 |
+| discovery_to_queue | 2 | 0.02 | 0.04 | 0.04 | 0.04 |
+| queue_to_first_valuation_attempt | 2 | 0 | 0 | 0 | 0 |
+| discovery_to_first_reference_found | 92 | 3.29 | 9.11 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 17 | 6.19 | 24.2 | 45.14 | 77.04 |
-| t0_to_t1_detail_selection | 738 | 6.11 | 23.49 | 75.04 | 1752.08 |
-| t1_to_t2_detail_fetch | 738 | 0.03 | 0.05 | 0.06 | 329.99 |
-| t2_to_t3_first_reference | 91 | 0.06 | 0.09 | 0.11 | 99.04 |
-| t3_to_t4_final_decision | 91 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 296 | 6.19 | 40.08 | 77.04 | 1752.13 |
+| t0_to_t1_detail_selection | 740 | 6.11 | 22.2 | 74.01 | 1752.08 |
+| t1_to_t2_detail_fetch | 740 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t2_to_t3_first_reference | 92 | 0.06 | 0.08 | 0.11 | 99.04 |
+| t3_to_t4_final_decision | 92 | 0 | 0 | 0 | 0 |
+| t0_to_t4_time_to_deal | 298 | 6.19 | 40.08 | 77.04 | 1752.13 |
 
 ## PriceCharting backlog / debt
 
