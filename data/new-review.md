@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-17T21:23:15.413Z
+Generated: 2026-12-17T22:23:17.550Z
 Detail provider: direct-browser
-New candidates received: 139
+New candidates received: 128
 Carried from previous queue: 299
-Review queue considered: 438
-Uncached candidates before retention: 438
+Review queue considered: 427
+Uncached candidates before retention: 427
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 138 (0 stale + 138 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 127 (0 stale + 127 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda NES | Jeu Nintendo Nes Zelda | 75.00 EUR | — | NES confirmed | Jeu Nintendo Nes Zelda - Vend jeu Nintendo Nes THE LEGEND OF ZELDA (non testé) | — | [Open on Vinted](https://www.vinted.pt/items/10770392931-jeu-nintendo-nes-zelda) |
 
 ## Deferred
 
@@ -28,7 +30,6 @@ No queued candidates have item details available yet.
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection edition game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) — remains in bounded persistent queue; detail budget exhausted for this run
-- Jeu Nintendo Nes Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,8 +323,5 @@ No queued candidates have item details available yet.
 - Console de jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda: The Minish Cap gba 🇪🇸 — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Game Boy Color - Zelda : Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
-- Leia bem a descrição! Lote de 12 Jogos PlayStation 2 (PS2) Originais PAL — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Zelda II The Adventure of Link – Nintendo NES – Version Française PAL FRA — Vinted public item returned HTTP 404; removed from persistent queue
+- Zelda Ocarina of Time 3D Nintendo 3DS – cartouche EUR + boîtier d’un autre Zelda — remains in bounded persistent queue; detail budget exhausted for this run
+- Gameboy Zelda link’s Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
