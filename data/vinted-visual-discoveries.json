@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T19:24:32.817Z",
-    "sourceReviewGeneratedAt": "2026-12-17T19:23:24.400Z",
-    "sourceCandidatesGeneratedAt": "2026-12-17T19:21:38.558Z",
+    "generatedAt": "2026-12-17T20:23:56.405Z",
+    "sourceReviewGeneratedAt": "2026-12-17T20:22:47.872Z",
+    "sourceCandidatesGeneratedAt": "2026-12-17T20:21:33.687Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
@@ -14,27 +14,27 @@
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 4,
+      "zelda-other": 3,
       "gamecube": 1,
-      "ps1-ps2": 81,
-      "bundle": 0,
-      "other": 0
+      "ps1-ps2": 68,
+      "bundle": 8,
+      "other": 6
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 3,
+      "zelda-other": 1,
       "gamecube": 1,
-      "ps1-ps2": 1,
-      "bundle": 0,
+      "ps1-ps2": 2,
+      "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
+      "zelda-other": 2,
       "gamecube": 0,
-      "ps1-ps2": 80,
-      "bundle": 0,
-      "other": 0
+      "ps1-ps2": 66,
+      "bundle": 7,
+      "other": 6
     },
     "completedCount": 5,
     "failedCount": 0,
@@ -45,7 +45,7 @@
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 9,
+      "apiRequests": 8,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 4,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 2,
-      "fallbackTransientRetries": 0,
-      "transientRetries": 2,
+      "primaryApiRequests": 2,
+      "fallbackApiRequests": 6,
+      "primaryTransientRetries": 0,
+      "fallbackTransientRetries": 1,
+      "transientRetries": 1,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -81,32 +81,32 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "11249737492",
-      "title": "Legend of Zelda: The Minish Cap gba 🇪🇸",
-      "price": "14.50",
+      "listingId": "11250601104",
+      "title": "Lot manette PS1 + carte mémoire officielles Sony PlayStation",
+      "price": "30.00",
       "currency": "EUR",
-      "platform": "GBA SP",
-      "url": "https://www.vinted.pt/items/11249737492-legend-of-zelda-the-minish-cap-gba",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11250601104-lot-manette-ps1-carte-memoire-officielles-sony-playstation",
       "components": [
         {
-          "label": "Game Boy Advance SP",
-          "type": "console",
-          "platform": "GBA",
+          "label": "Sony PlayStation Controller",
+          "type": "accessory",
+          "platform": "PS1",
           "edition": null,
           "region": null,
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "The Legend of Zelda: The Minish Cap",
-          "type": "game",
-          "platform": "GBA",
+          "label": "Sony PlayStation Memory Card",
+          "type": "accessory",
+          "platform": "PS1",
           "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "region": null,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -119,28 +119,28 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Game Boy Advance SP",
-            "platform": "GBA",
+            "title": "Sony PlayStation Controller",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "The Legend of Zelda: The Minish Cap",
-            "platform": "GBA",
+            "title": "Sony PlayStation Memory Card",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
@@ -154,13 +154,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 14.5,
+        "effectiveListingPrice": 30,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 7.25,
+          "bundleUnitPrice": 15,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.1379
+          "identifiedValueDensity": 0.0667
         },
         "evidence": {
           "positive": {
@@ -169,34 +169,234 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 14.5,
+            "listingWideAskingPrice": 30,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GBA SP",
-        "category": "gba-sp",
-        "label": "GBA SP",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "f2436a09e76571d8dc6cc5cccf2a7cbe866d01416bd4fac9e988a8eed7933a53"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "1a9af2d4753db75e86a8ed6ac6e2a6fab9e736efa1042b69620b9fb10605e1b6"
     },
     {
       "source": "vinted",
-      "listingId": "11249506994",
-      "title": "Zelda Ocarina of Time Nintendo 3Ds",
-      "price": "25.00",
+      "listingId": "11250506968",
+      "title": "Lot playstation 1",
+      "price": "72.00",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11249506994-zelda-ocarina-of-time-nintendo-3ds",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11250506968-lot-playstation-1",
       "components": [
         {
-          "label": "The Legend of Zelda: Ocarina of Time 3D",
+          "label": "PlayStation controller",
+          "type": "accessory",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "PlayStation console",
+          "type": "console",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Le Monde des Bleus",
           "type": "game",
-          "platform": "3DS",
+          "platform": "PS1",
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "PlayStation controller",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "PlayStation console",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Le Monde des Bleus",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 72,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 24,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0417
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 72,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "ea04671b44af944b789432ebafac94e58351119680c2e1d038d866514477dd38"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11250622162",
+      "title": "Console Nintendo Game & Watch: The Legend of Zelda - Edizione Limitata",
+      "price": "45.00",
+      "currency": "EUR",
+      "platform": "Zelda platform unconfirmed",
+      "url": "https://www.vinted.pt/items/11250622162-console-nintendo-game-watch-the-legend-of-zelda-edizione-limitata",
+      "components": [
+        {
+          "label": "Game & Watch: The Legend of Zelda",
+          "type": "console",
+          "platform": "Game & Watch",
+          "edition": "Limited Edition",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Game & Watch: The Legend of Zelda",
+            "platform": null,
+            "edition": "Limited Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 45,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 45,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0222
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 45,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "8113c198ea60427f5e926e7c89354c705eb249a32f716942b3dd6f4049517a5e"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11250227080",
+      "title": "Tom Clancy’s Rainbow Six: Lockdown para Nintendo GameCube",
+      "price": "18.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11250227080-tom-clancys-rainbow-six-lockdown-para-nintendo-gamecube",
+      "components": [
+        {
+          "label": "Tom Clancy's Rainbow Six: Lockdown",
+          "type": "game",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
@@ -212,8 +412,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda: Ocarina of Time 3D",
-            "platform": "3DS",
+            "title": "Tom Clancy's Rainbow Six: Lockdown",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -237,13 +437,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 25,
+        "effectiveListingPrice": 18,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 25,
+          "bundleUnitPrice": 18,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.04
+          "identifiedValueDensity": 0.0556
         },
         "evidence": {
           "positive": {
@@ -252,7 +452,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 25,
+            "listingWideAskingPrice": 18,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -260,222 +460,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "7e68e840e47e90b190a43549b483a4456bfaab9f656fbb483b6e2dca9c87bf19"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11249661431",
-      "title": "New Nintendo 3DS XL Édition Collector Zelda Hyrule + Boîte d'origine",
-      "price": "450.00",
-      "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11249661431-new-nintendo-3ds-xl-edition-collector-zelda-hyrule-boite-dorigine",
-      "components": [
-        {
-          "label": "New Nintendo 3DS XL Hyrule Edition",
-          "type": "console",
-          "platform": "3DS",
-          "edition": "Hyrule Edition",
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "New Nintendo 3DS XL Hyrule Edition",
-            "platform": "3DS",
-            "edition": "Hyrule Edition",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 450,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 450,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0022
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 450,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "3DS",
-        "category": "3ds",
-        "label": "3DS",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "ecea28fabcd4d2602adf6cf2af02ef7d27bd61695ce8f5be6a2b5f70023d365b"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11249886347",
-      "title": "Game cube en boite",
-      "price": "100.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11249886347-game-cube-en-boite",
-      "components": [
-        {
-          "label": "Nintendo GameCube Controller",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Power Supply and AV Cable",
-          "type": "accessory",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo GameCube Controller",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Power Supply and AV Cable",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.99",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 3,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 100,
-        "signals": {
-          "totalUnits": 3,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 33.33,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.03
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 100,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "7d9f2e56f6cbd061a90a6dd7682eafae139195e1b3977e2e578065e06fb5a0ca"
+      "visualInputFingerprint": "9515d69856b7c1291e90fee31031d4adf04f18fba1226b4fcea44146f1bfcb84"
     }
   ]
 }
