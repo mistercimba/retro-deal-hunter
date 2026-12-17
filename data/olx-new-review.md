@@ -1,12 +1,11 @@
 # New OLX retro candidates
 
-Generated: 2026-12-17T05:24:06.171Z
-Candidates: 3
+Generated: 2026-12-17T08:25:54.063Z
+Candidates: 2
 
 > New/re-evaluated deal-hunter leads after quality filtering. Explicit unsupported-platform titles and non-game/accessory noise are removed.
 
 | Tipo | Plataforma | Título | Preço interpretado | Localização | Triage | Link direto |
 |---|---|---|---:|---|---|---|
-| Bundle | DS | Jogos para Consola Nintendo DS - fifa ,mario sonic , garfield , madagascar , spectrobe , toon doku , nintendogs | 10,00 EUR (Descrição indica preços desde 10 EUR) | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-para-consola-nintendo-ds-fifa-mario-sonic-garfield-madagascar-spectrobe-toon-doku-nintendogs-IDJLtot.html) |
-| Bundle | Wii | Consola Nintendo Wii Branca c/ 200 Jogos + EXTRAS | 95,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/consola-nintendo-wii-branca-c-200-jogos-extras-IDJLv8D.html) |
-| Bundle | GBA | Jogos gameboy pokemon zelda mario dragon ball gba color advance | 14,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/jogos-gameboy-pokemon-zelda-mario-dragon-ball-gba-color-advance-IDIhi5o.html) |
+| Single | GBA | Castlevania: Circle of the Moon GBA | 60,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/castlevania-circle-of-the-moon-gba-IDJIgvU.html) |
+| Single | GameCube | The Legend of Zelda: The Wind Waker \| Player's Choice [GameCube, 2004] | 100,00 EUR | — | REVIEW | [Abrir anúncio](https://www.olx.pt/d/anuncio/the-legend-of-zelda-the-wind-waker-players-choice-gamecube-2004-IDIV928.html) |

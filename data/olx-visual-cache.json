@@ -1,6 +1,63 @@
 {
   "version": 1,
   "entries": {
+    "16cefc03f6ade0bd946f65273c4f031152f26544ae4c08a3ccd25ab698d3f0ec": {
+      "createdAt": "2026-12-17T08:34:17.336Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: The Wind Waker",
+          "platform": "GameCube",
+          "edition": "Player's Choice",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        },
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: The Wind Waker",
+          "platform": "GameCube",
+          "edition": "Player's Choice",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 3,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "84af1ad0b84e07157eaa3a107dd5f3fee405db28a3ec09a351bec65d6e73ab07": {
+      "createdAt": "2026-12-17T08:34:03.624Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "Castlevania: Circle of the Moon",
+          "platform": "Game Boy Advance",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "136c18b4f360a10664cd319410a33af12ee9e97080c2f9081c41823a2a6be802": {
       "createdAt": "2026-12-17T05:32:54.380Z",
       "model": "gemini-3.5-flash-lite",
@@ -114988,49 +115045,7 @@
       "createdAt": "2026-09-15T21:41:29.806Z",
       "model": "gemini-3.5-flash-lite",
       "findings": []
-    },
-    "440ef24fe92d9d218127b85bc4c72620ba2d3a851102286ceebf973355b86350": {
-      "createdAt": "2026-09-15T21:41:02.686Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "item-count",
-          "label": "Lote de carrinhos e brinquedos variados",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 50,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "5944c45e97c237aa4951bce021d7e2fa487170154124120d29ec70e579198b9e": {
-      "createdAt": "2026-09-15T21:40:58.272Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "console",
-          "label": "Consola X6 Emulador",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-17T05:32:54.380Z"
+  "updatedAt": "2026-12-17T08:34:17.336Z"
 }
