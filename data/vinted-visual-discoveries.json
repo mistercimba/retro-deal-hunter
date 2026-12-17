@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T18:24:54.554Z",
-    "sourceReviewGeneratedAt": "2026-12-17T18:23:53.201Z",
-    "sourceCandidatesGeneratedAt": "2026-12-17T18:22:10.410Z",
+    "generatedAt": "2026-12-17T19:24:32.817Z",
+    "sourceReviewGeneratedAt": "2026-12-17T19:23:24.400Z",
+    "sourceCandidatesGeneratedAt": "2026-12-17T19:21:38.558Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 101,
-    "visualInputCount": 102,
+    "freshCandidateInputCount": 86,
+    "visualInputCount": 87,
     "enabled": true,
-    "eligibleCount": 102,
+    "eligibleCount": 87,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 0,
-      "zelda-other": 5,
-      "gamecube": 2,
-      "ps1-ps2": 74,
-      "bundle": 4,
-      "other": 17
+      "zelda-nes": 1,
+      "zelda-other": 4,
+      "gamecube": 1,
+      "ps1-ps2": 81,
+      "bundle": 0,
+      "other": 0
     },
     "selectedByBucket": {
-      "zelda-nes": 0,
+      "zelda-nes": 1,
       "zelda-other": 3,
       "gamecube": 1,
       "ps1-ps2": 1,
-      "bundle": 1,
+      "bundle": 0,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 2,
-      "gamecube": 1,
-      "ps1-ps2": 73,
-      "bundle": 3,
-      "other": 17
+      "zelda-other": 1,
+      "gamecube": 0,
+      "ps1-ps2": 80,
+      "bundle": 0,
+      "other": 0
     },
     "completedCount": 5,
     "failedCount": 0,
     "deferredCount": 1,
     "notConfiguredCount": 0,
-    "deferredByBudget": 96,
+    "deferredByBudget": 81,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -56,11 +56,11 @@
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
+      "primaryApiRequests": 4,
       "fallbackApiRequests": 5,
-      "primaryTransientRetries": 0,
+      "primaryTransientRetries": 2,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -75,25 +75,37 @@
       "listingCalls": 6,
       "listingTimeouts": 1
     },
-    "itemCount": 5,
-    "promotedVisualOnlyReviewCount": 5
+    "itemCount": 4,
+    "promotedVisualOnlyReviewCount": 4
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11249258320",
-      "title": "Monster collection",
-      "price": "3.99",
+      "listingId": "11249737492",
+      "title": "Legend of Zelda: The Minish Cap gba 🇪🇸",
+      "price": "14.50",
       "currency": "EUR",
-      "platform": "Retro bundle",
-      "url": "https://www.vinted.pt/items/11249258320-monster-collection",
+      "platform": "GBA SP",
+      "url": "https://www.vinted.pt/items/11249737492-legend-of-zelda-the-minish-cap-gba",
       "components": [
         {
-          "label": "Monster Collection: Kamen no Madoushi",
-          "type": "game",
-          "platform": "PlayStation",
+          "label": "Game Boy Advance SP",
+          "type": "console",
+          "platform": "GBA",
           "edition": null,
-          "region": "NTSC-J",
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "The Legend of Zelda: The Minish Cap",
+          "type": "game",
+          "platform": "GBA",
+          "edition": null,
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -103,12 +115,26 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Monster Collection: Kamen no Madoushi",
-            "platform": null,
+            "title": "Game Boy Advance SP",
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "The Legend of Zelda: The Minish Cap",
+            "platform": "GBA",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -121,24 +147,20 @@
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 3.99,
+        "effectiveListingPrice": 14.5,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3.99,
+          "bundleUnitPrice": 7.25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.2506
+          "identifiedValueDensity": 0.1379
         },
         "evidence": {
           "positive": {
@@ -147,178 +169,36 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 3.99,
+            "listingWideAskingPrice": 14.5,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "f0a33b6a6228da9cf624b26a2bf93258c49f1618a02f59535595821a0dd0c277"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11248534672",
-      "title": "Reproduction Game Boy Color - Zelda : Link's Awakening DX",
-      "price": "15.00",
-      "currency": "EUR",
-      "platform": "GBC",
-      "url": "https://www.vinted.pt/items/11248534672-reproduction-game-boy-color-zelda-links-awakening-dx",
-      "components": [],
-      "risks": [
-        {
-          "type": "repro-risk",
-          "label": "Reproduction Game Boy Color cartridge",
-          "platform": "GBC",
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "53beb34026a570b721dd42b729f9b93cb370e9a81d0714189a2ab8f9fa3ee553"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11249242421",
-      "title": "The Legend of Zelda Collection GBA 7 jeux en 1",
-      "price": "34.99",
-      "currency": "EUR",
-      "platform": "GBA",
-      "url": "https://www.vinted.pt/items/11249242421-the-legend-of-zelda-collection-gba-7-jeux-en-1",
-      "components": [],
-      "risks": [
-        {
-          "type": "fake-risk",
-          "label": "Unofficial multi-game cartridge and custom case",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": 0,
-          "excluded": false,
-          "blocksAutomatedValuation": true,
-          "reproRisk": true,
-          "fakeRisk": true,
-          "packagingOnly": false
-        }
-      ],
-      "blockingAutomatedValuation": true,
-      "visualBundleValuable": false,
-      "visualBundleParse": null,
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "515e4e777b83cacce6420a94ed748962b5acae9e3bd587ee292de4579e1d6cc7"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11249145272",
-      "title": "Sony PlayStation 2 Slim Console - Noire - loose - b98",
-      "price": "35.00",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11249145272-sony-playstation-2-slim-console-noire-loose-b98",
-      "components": [
-        {
-          "label": "Sony PlayStation 2 Slim",
-          "type": "console",
-          "platform": "PS2",
-          "edition": null,
-          "region": null,
-          "confidence": 0.98,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Sony PlayStation 2 Slim",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.98",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 35,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 35,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0286
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 35,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "PS2",
-        "category": "ps2",
-        "label": "PS2",
+        "platform": "GBA SP",
+        "category": "gba-sp",
+        "label": "GBA SP",
         "source": "visual"
       },
-      "visualInputFingerprint": "e4ba782601866462f1b15353af56e42682335c62720e84c948010dddebb7119f"
+      "visualInputFingerprint": "f2436a09e76571d8dc6cc5cccf2a7cbe866d01416bd4fac9e988a8eed7933a53"
     },
     {
       "source": "vinted",
-      "listingId": "11249219996",
-      "title": "Consola Nintendo Gamecube original leer",
-      "price": "50.00",
+      "listingId": "11249506994",
+      "title": "Zelda Ocarina of Time Nintendo 3Ds",
+      "price": "25.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11249219996-consola-nintendo-gamecube-original-leer",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11249506994-zelda-ocarina-of-time-nintendo-3ds",
       "components": [
         {
-          "label": "Nintendo GameCube Console",
-          "type": "console",
-          "platform": "GameCube",
+          "label": "The Legend of Zelda: Ocarina of Time 3D",
+          "type": "game",
+          "platform": "3DS",
           "edition": null,
-          "region": null,
+          "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -332,8 +212,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube Console",
-            "platform": "GameCube",
+            "title": "The Legend of Zelda: Ocarina of Time 3D",
+            "platform": "3DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -357,13 +237,13 @@
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 50,
+        "effectiveListingPrice": 25,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 50,
+          "bundleUnitPrice": 25,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
+          "identifiedValueDensity": 0.04
         },
         "evidence": {
           "positive": {
@@ -372,9 +252,219 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 50,
+            "listingWideAskingPrice": 25,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "7e68e840e47e90b190a43549b483a4456bfaab9f656fbb483b6e2dca9c87bf19"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11249661431",
+      "title": "New Nintendo 3DS XL Édition Collector Zelda Hyrule + Boîte d'origine",
+      "price": "450.00",
+      "currency": "EUR",
+      "platform": "3DS",
+      "url": "https://www.vinted.pt/items/11249661431-new-nintendo-3ds-xl-edition-collector-zelda-hyrule-boite-dorigine",
+      "components": [
+        {
+          "label": "New Nintendo 3DS XL Hyrule Edition",
+          "type": "console",
+          "platform": "3DS",
+          "edition": "Hyrule Edition",
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": false,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "New Nintendo 3DS XL Hyrule Edition",
+            "platform": "3DS",
+            "edition": "Hyrule Edition",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 1,
+        "truncated": false,
+        "saleMode": "unknown",
+        "confidence": "low",
+        "format": null,
+        "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
+          "No unambiguous whole-lot or per-item sale signal was found."
+        ],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 450,
+        "signals": {
+          "totalUnits": 1,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 450,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.0022
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 450,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": false
+          },
+          "negative": []
+        }
+      },
+      "visualPlatformCorrection": {
+        "platform": "3DS",
+        "category": "3ds",
+        "label": "3DS",
+        "source": "visual"
+      },
+      "visualInputFingerprint": "ecea28fabcd4d2602adf6cf2af02ef7d27bd61695ce8f5be6a2b5f70023d365b"
+    },
+    {
+      "source": "vinted",
+      "listingId": "11249886347",
+      "title": "Game cube en boite",
+      "price": "100.00",
+      "currency": "EUR",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11249886347-game-cube-en-boite",
+      "components": [
+        {
+          "label": "Nintendo GameCube Controller",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Power Supply and AV Cable",
+          "type": "accessory",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Nintendo GameCube Console",
+          "type": "console",
+          "platform": "GameCube",
+          "edition": null,
+          "region": null,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        }
+      ],
+      "risks": [],
+      "blockingAutomatedValuation": false,
+      "visualBundleValuable": true,
+      "visualBundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Power Supply and AV Cable",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.95",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 100,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 33.33,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.03
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 100,
+            "componentListMatchesTitle": true,
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
@@ -385,7 +475,7 @@
         "label": "GameCube",
         "source": "visual"
       },
-      "visualInputFingerprint": "32b211fa8eaa3839b7ed29236391860af163fb0141296f162f32789ec0df7823"
+      "visualInputFingerprint": "7d9f2e56f6cbd061a90a6dd7682eafae139195e1b3977e2e578065e06fb5a0ca"
     }
   ]
 }
