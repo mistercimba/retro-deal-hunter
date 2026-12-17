@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T20:26:00.052Z",
+    "generatedAt": "2026-12-17T23:25:43.736Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,27 +24,28 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 277,
+    "feedbackSuppressedCount": 278,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 162,
-      "terminal-card:per-item-catalogue": 8,
-      "terminal-card:standalone-accessory": 105,
-      "terminal-card:wanted-only": 2
+      "terminal-card:unsupported-platform": 168,
+      "terminal-card:per-item-catalogue": 7,
+      "terminal-card:standalone-accessory": 102,
+      "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1498,
-    "candidates": 6,
-    "eligible": 83,
-    "newCandidates": 6,
+    "directLinksFound": 1506,
+    "candidates": 3,
+    "eligible": 104,
+    "newCandidates": 3,
     "detailAttempts": 90,
-    "detailSuccesses": 88,
+    "detailSuccesses": 89,
     "detailFailures": 1,
-    "detailDeferred": 19942,
-    "reviewQueueRemaining": 19943,
+    "detailDeferred": 19917,
+    "reviewQueueRemaining": 19917,
     "detailFailureDetails": [
       {
-        "id": "IDDak7H",
-        "retryable": true,
-        "error": "OLX HTTP attempt budget exhausted for https://www.olx.pt/d/anuncio/lote-2-sweats-menino-3-anos-IDDak7H.html"
+        "id": "IDJqDWy",
+        "status": 410,
+        "retryable": false,
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/lote-de-galhardetes-IDJqDWy.html"
       }
     ],
     "searchErrors": [],
@@ -81,7 +82,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -91,7 +92,7 @@
           "query": "ps2 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -102,7 +103,7 @@
           "query": "consola ps2 com jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 83,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -135,18 +136,18 @@
           "query": "lote ps1",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "request-budget",
+          "truncated": true
         },
         {
           "label": "Bundle",
           "query": "playstation 1 consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 85,
+          "uniqueIds": 84,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -168,7 +169,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 86,
+          "uniqueIds": 87,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -190,11 +191,11 @@
           "query": "lote snes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
@@ -267,7 +268,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 88,
+          "uniqueIds": 90,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -289,11 +290,11 @@
           "query": "consola gamecube",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 79,
+          "uniqueIds": 80,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "short-page",
-          "truncated": false
+          "stopReason": "page-cap",
+          "truncated": true
         },
         {
           "label": "Console Lead",
@@ -312,7 +313,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -367,7 +368,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -400,7 +401,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 42,
-          "seenStreak": 2,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -421,8 +422,8 @@
           "query": "zelda jogo nintendo",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 40,
-          "seenStreak": 6,
+          "uniqueIds": 41,
+          "seenStreak": 5,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -455,7 +456,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -475,28 +476,28 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 91,
-      "attemptedListings": 7,
+      "queuedForVisual": 90,
+      "attemptedListings": 5,
       "completedThisRun": 90,
-      "cacheHitsThisRun": 83,
+      "cacheHitsThisRun": 85,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 1,
+      "deferredThisRun": 0,
       "noImagesThisRun": 0,
-      "imagesSelected": 31,
+      "imagesSelected": 24,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 51836,
+      "elapsedMs": 31213,
       "provider": {
-        "apiRequests": 8,
+        "apiRequests": 6,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
         "primaryApiRequests": 1,
-        "fallbackApiRequests": 7,
+        "fallbackApiRequests": 5,
         "primaryTransientRetries": 0,
         "fallbackTransientRetries": 0,
         "transientRetries": 0,
@@ -506,18 +507,17 @@
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 201,
-        "deferred": 1,
+        "completed": 233,
         "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 1,
-    "qualityRejected": 0,
+    "qualityRefresh": 0,
+    "qualityRejected": 1,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 6,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -526,45 +526,45 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDIIa6y",
-      "url": "https://www.olx.pt/d/anuncio/conjunto-de-5-jogos-para-nintendo-wii-IDIIa6y.html",
-      "title": "Conjunto de 5 jogos para Nintendo Wii",
-      "description": "Vendo conjunto de 5 jogos para Nintendo Wii , jogos completos incluindo os livros de instruções. Jogos testados e funcionais. Vendo o conjunto por 40eu ou em separado. Entrega em mãos na minha zona de residência ou envio em correio registado. Portes de envio 5eu. Tenho outros anúncios de consolas e jogos retrogaming disponíveis para: Sony PlayStation 2 , Atari 2600 , Nintendo Gameboy Advance SP , Sega Mega Drive , Wii , Super Nintendo SNES , NES , Nintendo Pokemon Mini , PS1 , Sega Gamegear , Sinclair Spectrum 48k 128k",
-      "price": 25,
+      "id": "IDJAI5F",
+      "url": "https://www.olx.pt/d/anuncio/jogos-consola-ps2-IDJAI5F.html",
+      "title": "Jogos consola ps2",
+      "description": "Jogos para a consola PlayStation 2 em bom estado de funcionamento. Aproveite para jogar os seus títulos favoritos e reviver a nostalgia dos clássicos da era da PS2.SR comprador pergunte valor cada jogo sf",
+      "price": 15,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/cn2jcda4h1423-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ew4umoclfp743-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/cn2jcda4h1423-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ukcme6p7jg7n3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/rjl7cu6i1t4k2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/306jg9mmpbye-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/hg5ki0fps59g-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/cn2jcda4h1423-PT/image;s=1200x0;r=90"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ew4umoclfp743-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/sc79hbyak4xj3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j3jq4row6ten-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/odw44e3aqcmx1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/90eioln8vecr-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ew4umoclfp743-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-17T20:32:12.433Z",
+      "fetchedAt": "2026-12-17T23:33:13.535Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Conjunto de 5 jogos para Nintendo Wii",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 25,
+        "advertisedTitle": "Jogos consola ps2",
+        "advertisedPlatform": "PS2",
+        "advertisedPrice": 15,
         "currency": "EUR",
-        "description": "Vendo conjunto de 5 jogos para Nintendo Wii , jogos completos incluindo os livros de instruções. Jogos testados e funcionais. Vendo o conjunto por 40eu ou em separado. Entrega em mãos na minha zona de residência ou envio em correio registado. Portes de envio 5eu. Tenho outros anúncios de consolas e jogos retrogaming disponíveis para: Sony PlayStation 2 , Atari 2600 , Nintendo Gameboy Advance SP , Sega Mega Drive , Wii , Super Nintendo SNES , NES , Nintendo Pokemon Mini , PS1 , Sega Gamegear , Sinclair Spectrum 48k 128k",
+        "description": "Jogos para a consola PlayStation 2 em bom estado de funcionamento. Aproveite para jogar os seus títulos favoritos e reviver a nostalgia dos clássicos da era da PS2.SR comprador pergunte valor cada jogo sf",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/cn2jcda4h1423-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ukcme6p7jg7n3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/rjl7cu6i1t4k2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/306jg9mmpbye-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/hg5ki0fps59g-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/cn2jcda4h1423-PT/image;s=1200x0;r=90"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ew4umoclfp743-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/sc79hbyak4xj3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j3jq4row6ten-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/odw44e3aqcmx1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/90eioln8vecr-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ew4umoclfp743-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 5,
+          "statedCount": null,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -573,11 +573,11 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Lego Star Wars III: The Clone Wars",
-            "platform": "Wii",
-            "edition": null,
+            "label": "SSX Tricky",
+            "platform": "PS2",
+            "edition": "Platinum",
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -588,11 +588,11 @@
           },
           {
             "type": "game",
-            "label": "Lego The Lord of the Rings",
-            "platform": "Wii",
+            "label": "Smash Court Tennis Pro Tournament 2",
+            "platform": "PS2",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -603,11 +603,11 @@
           },
           {
             "type": "game",
-            "label": "Where the Wild Things Are",
-            "platform": "Wii",
-            "edition": null,
+            "label": "Rugby 08",
+            "platform": "PS2",
+            "edition": "Platinum",
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -618,11 +618,11 @@
           },
           {
             "type": "game",
-            "label": "Let's Sing 2015",
-            "platform": "Wii",
-            "edition": null,
+            "label": "Tony Hawk's Pro Skater 4",
+            "platform": "PS2",
+            "edition": "Platinum",
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -633,11 +633,11 @@
           },
           {
             "type": "game",
-            "label": "Shaun White Snowboarding: Road Trip",
-            "platform": "Wii",
-            "edition": null,
+            "label": "SSX On Tour",
+            "platform": "PS2",
+            "edition": "Platinum",
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -647,14 +647,14 @@
             "packagingOnly": false
           },
           {
-            "type": "item-count",
-            "label": "5 Wii games",
-            "platform": "Wii",
+            "type": "game",
+            "label": "NHL 2004",
+            "platform": "PS2",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 5,
-            "count": 5,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -671,8 +671,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Conjunto de 5 jogos para Nintendo Wii",
-          "advertisedPlatform": "Wii",
+          "advertisedTitle": "Jogos consola ps2",
+          "advertisedPlatform": "PS2",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -685,22 +685,233 @@
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
+      "platform": "PS2",
+      "identifiedTarget": "PS2",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 108,
-      "identifiedTargetPriority": 120,
-      "matchedQueryEvidence": [],
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2",
+          "overlapTerms": [
+            "ps2"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
       "dealType": "Bundle",
       "bundleEvidence": "visual-high-confidence",
-      "priority": 120,
-      "dealScore": 105,
-      "effectivePrice": 25,
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 15,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": 25,
+        "advertisedPrice": 15,
+        "effectivePrice": 15,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos"
+        },
+        {
+          "label": "Console Lead",
+          "query": "consola ps2"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 15,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 15,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-17T20:26:00.052Z",
+        "detailSelectedAt": "2026-12-17T23:31:30.377Z",
+        "detailFetchedAt": "2026-12-17T23:33:13.535Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJmfHm",
+      "url": "https://www.olx.pt/d/anuncio/inazuma-eleven-1-2-firestorm-nintendo-ds-pack-IDJmfHm.html",
+      "title": "Inazuma Eleven 1 + 2 Firestorm Nintendo DS (Pack)",
+      "description": "Vendo pack de jogos Inazuma Eleven para Nintendo DS: Inazuma Eleven Inazuma Eleven 2: Firestorm Jogos originais Ambos completos (caixa, manual e cartucho) Em bom estado geral Totalmente funcionais Nota: O Inazuma Eleven (1) apresenta desgaste estético na etiqueta do cartucho, sem afetar o funcionamento. Pack ideal para fãs da série. Entrego em mãos na zona de Coimbra ou envio por correio registado. Qualquer dúvida, disponha.",
+      "price": 55,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/9pkwjii6clbi3-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9pkwjii6clbi3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/0e510xyzw74t3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n1rpg5dus8831-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h1l5fxfapqsd1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/uj6awddw0tlr1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9pkwjii6clbi3-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-17T23:31:51.294Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Inazuma Eleven 1 + 2 Firestorm Nintendo DS (Pack)",
+        "advertisedPlatform": "DS",
+        "advertisedPrice": 55,
+        "currency": "EUR",
+        "description": "Vendo pack de jogos Inazuma Eleven para Nintendo DS: Inazuma Eleven Inazuma Eleven 2: Firestorm Jogos originais Ambos completos (caixa, manual e cartucho) Em bom estado geral Totalmente funcionais Nota: O Inazuma Eleven (1) apresenta desgaste estético na etiqueta do cartucho, sem afetar o funcionamento. Pack ideal para fãs da série. Entrego em mãos na zona de Coimbra ou envio por correio registado. Qualquer dúvida, disponha.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9pkwjii6clbi3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/0e510xyzw74t3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n1rpg5dus8831-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h1l5fxfapqsd1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/uj6awddw0tlr1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9pkwjii6clbi3-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": true,
+          "positiveVisualInclusion": false,
+          "exclusions": [
+            "afetar o funcionamento"
+          ]
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Inazuma Eleven",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Inazuma Eleven 2: Firestorm",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Inazuma Eleven 1 + 2 Firestorm Nintendo DS (Pack)",
+          "advertisedPlatform": "DS",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [
+          {
+            "type": "excluded-item-visible",
+            "severity": "high",
+            "message": "An item visible in photos may be explicitly excluded by the listing text."
+          }
+        ],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "DS",
+      "identifiedTarget": "DS",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 50,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds",
+          "overlapTerms": [
+            "ds"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 100,
+      "effectivePrice": 55,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 55,
+        "effectivePrice": 55,
         "saleMode": "advertised",
         "note": null
       },
@@ -708,24 +919,8 @@
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "NES",
-          "query": "jogos nes"
-        },
-        {
-          "label": "SNES",
-          "query": "jogos snes"
-        },
-        {
-          "label": "GBA",
-          "query": "jogos gameboy advance"
-        },
-        {
-          "label": "GBA SP",
-          "query": "gameboy advance sp"
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo nes consola"
+          "label": "DS",
+          "query": "jogos nintendo ds"
         }
       ],
       "verdict": "REVIEW",
@@ -738,9 +933,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
+        "headlinePriceEur": 55,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
+        "effectivePriceEur": 55,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -750,44 +945,46 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-14T20:25:23.445Z",
-        "detailSelectedAt": "2026-12-14T20:30:31.494Z",
-        "detailFetchedAt": "2026-12-17T20:32:12.433Z",
+        "firstDirectObservedAt": "2026-12-17T17:26:55.154Z",
+        "detailSelectedAt": "2026-12-17T23:31:30.377Z",
+        "detailFetchedAt": "2026-12-17T23:31:51.294Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 2
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDIdeTy",
-      "url": "https://www.olx.pt/d/anuncio/jogo-nintendo-swith-the-legend-of-zelda-breath-of-the-wild-IDIdeTy.html",
-      "title": "Jogo Nintendo Swith The Legend of Zelda: Breath of the wild",
-      "description": "Jogo Nintendo Swith The Legend of Zelda: Breath of the wild",
+      "id": "IDJLuwQ",
+      "url": "https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJLuwQ.html",
+      "title": "Zelda Breath of The Wild",
+      "description": "The Legend of Zelda: Breath of the Wild para Nintendo Switch, em formato de cartão de jogo. Tenho a capa do jogo. Entrega em rio tinto ou paranhos-salgueiros",
       "price": 40,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/7aidre1en84d3-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/35h41lz2rhc83-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7aidre1en84d3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/7aidre1en84d3-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/35h41lz2rhc83-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/a7fpdssagvl02-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/35h41lz2rhc83-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-17T20:31:59.161Z",
+      "fetchedAt": "2026-12-17T23:31:38.912Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogo Nintendo Swith The Legend of Zelda: Breath of the wild",
+        "advertisedTitle": "Zelda Breath of The Wild",
         "advertisedPlatform": null,
         "advertisedPrice": 40,
         "currency": "EUR",
-        "description": "Jogo Nintendo Swith The Legend of Zelda: Breath of the wild",
+        "description": "The Legend of Zelda: Breath of the Wild para Nintendo Switch, em formato de cartão de jogo. Tenho a capa do jogo. Entrega em rio tinto ou paranhos-salgueiros",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7aidre1en84d3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/7aidre1en84d3-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/35h41lz2rhc83-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/a7fpdssagvl02-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/35h41lz2rhc83-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": false,
@@ -805,8 +1002,8 @@
             "label": "The Legend of Zelda: Breath of the Wild",
             "platform": "Switch",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
+            "region": "EUR",
+            "confidence": 1,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -820,39 +1017,9 @@
             "label": "The Legend of Zelda: Breath of the Wild",
             "platform": "Switch",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "console",
-            "label": "Nintendo Switch Console",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "console",
-            "label": "Nintendo Switch Console",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
+            "region": "EUR",
+            "confidence": 1,
+            "sourceImageIndex": 2,
             "count": 0,
             "excluded": false,
             "blocksAutomatedValuation": false,
@@ -861,23 +1028,23 @@
             "packagingOnly": false
           }
         ],
-        "visualTitle": null,
-        "visualPlatform": null,
+        "visualTitle": "The Legend of Zelda: Breath of the Wild",
+        "visualPlatform": "Switch",
         "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
+        "visualRegion": "EUR",
+        "visualConfidence": 1,
+        "identityStatus": "confirmed",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo Nintendo Swith The Legend of Zelda: Breath of the wild",
+          "advertisedTitle": "Zelda Breath of The Wild",
           "advertisedPlatform": null,
-          "visualTitle": null,
-          "visualPlatform": null,
+          "visualTitle": "The Legend of Zelda: Breath of the Wild",
+          "visualPlatform": "Switch",
           "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
+          "visualRegion": "EUR",
+          "visualConfidence": 1,
+          "status": "confirmed",
           "reasons": []
         },
         "conflicts": [],
@@ -889,7 +1056,7 @@
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 100,
-      "identifiedTargetPriority": 125,
+      "identifiedTargetPriority": 105,
       "matchedQueryEvidence": [
         {
           "label": "Zelda",
@@ -901,9 +1068,8 @@
         }
       ],
       "dealType": "Single",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 0,
+      "priority": 105,
+      "dealScore": 40,
       "effectivePrice": 40,
       "priceNote": null,
       "priceInterpretation": {
@@ -942,739 +1108,17 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-17T20:26:00.052Z",
-        "detailSelectedAt": "2026-12-17T20:31:46.675Z",
-        "detailFetchedAt": "2026-12-17T20:31:59.161Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLtNm",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-echoes-of-wisdom-nintendo-switch-jogo-24h-envio-IDJLtNm.html",
-      "title": "The legend of Zelda Echoes of Wisdom - Nintendo Switch - Jogo - 24H Envio",
-      "description": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal - 1.60€ (2-4 dias - Transferência Bancaria/MBWAY ) Verde/Azul - 2.10€ (1-2 dias - Transferência Bancaria/MBWAY) Registado - 460€ (1-2 dias - Transferência Bancaria/MBWAY- Tracking) Cobrança - 7.34€ (1 dias - Pagamento na entrega - Serviço Entregas OLX para casa - Tracking ) Entregas OLX: (Levantar no posto CTT) Normal - 3.51 (1 dia - Transferência Bancaria/MBWAY - Tracking) Cobrança - 5.16 (1 dia - Pagamento ao levantar - Tracking) Cobrança + Verificação - 6.78€ (1 dia - Pagamento ao levantar - Permite abrir a encomenda e verificar - Tracking) -- Valor não negociável. Não pretendo fazer Retomas. Se o anúncio se encontra online, artigo esta disponível",
-      "price": 35.99,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/sz4qlkb9qrec2-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sz4qlkb9qrec2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/sz4qlkb9qrec2-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-17T20:32:03.653Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "The legend of Zelda Echoes of Wisdom - Nintendo Switch - Jogo - 24H Envio",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 35.99,
-        "currency": "EUR",
-        "description": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal - 1.60€ (2-4 dias - Transferência Bancaria/MBWAY ) Verde/Azul - 2.10€ (1-2 dias - Transferência Bancaria/MBWAY) Registado - 460€ (1-2 dias - Transferência Bancaria/MBWAY- Tracking) Cobrança - 7.34€ (1 dias - Pagamento na entrega - Serviço Entregas OLX para casa - Tracking ) Entregas OLX: (Levantar no posto CTT) Normal - 3.51 (1 dia - Transferência Bancaria/MBWAY - Tracking) Cobrança - 5.16 (1 dia - Pagamento ao levantar - Tracking) Cobrança + Verificação - 6.78€ (1 dia - Pagamento ao levantar - Permite abrir a encomenda e verificar - Tracking) -- Valor não negociável. Não pretendo fazer Retomas. Se o anúncio se encontra online, artigo esta disponível",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sz4qlkb9qrec2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/sz4qlkb9qrec2-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Echoes of Wisdom",
-            "platform": "Switch",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Echoes of Wisdom",
-            "platform": "Switch",
-            "edition": null,
-            "region": "EUR",
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda: Echoes of Wisdom",
-        "visualPlatform": "Switch",
-        "visualEdition": null,
-        "visualRegion": "EUR",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "The legend of Zelda Echoes of Wisdom - Nintendo Switch - Jogo - 24H Envio",
-          "advertisedPlatform": "Switch",
-          "visualTitle": "The Legend of Zelda: Echoes of Wisdom",
-          "visualPlatform": "Switch",
-          "visualEdition": null,
-          "visualRegion": "EUR",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 100,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 35.99,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 35.99,
-        "effectivePrice": 35.99,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 35.99,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 35.99,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 1.6,
-            "status": "unknown",
-            "evidence": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal -"
-          },
-          {
-            "priceEur": 2.1,
-            "status": "unknown",
-            "evidence": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal -"
-          },
-          {
-            "priceEur": 460,
-            "status": "unknown",
-            "evidence": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal -"
-          },
-          {
-            "priceEur": 7.34,
-            "status": "unknown",
-            "evidence": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal -"
-          },
-          {
-            "priceEur": 6.78,
-            "status": "unknown",
-            "evidence": "Jogo Nintendo Switch como novo. Em perfeito estado. Zelda Echoes of Wisdom NOTA:APENAS O CARTUCHO DO JOGO por isso o preço mais baixo. Não tem a caixa. Enviou para todo o país. Entrego em mão Viseu. -- Correios: Normal -"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-16T14:25:44.680Z",
+        "firstDirectObservedAt": "2026-12-16T17:26:06.551Z",
         "detailSelectedAt": "2026-12-16T17:32:36.993Z",
-        "detailFetchedAt": "2026-12-17T20:32:03.653Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJktYC",
-      "url": "https://www.olx.pt/d/anuncio/jogo-zelda-nintendo-wii-IDJktYC.html",
-      "title": "Jogo Zelda Nintendo Wii",
-      "description": "Clássico jogo Zelda para a consola Nintendo Wii. Explore um mundo mágico repleto de aventuras e desafios emocionantes. Divirta-se por horas a fio com este fantástico título.",
-      "price": 40,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/olofkorc9snl1-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/olofkorc9snl1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/mgfkcz3xedab2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/loezxfh1rxu41-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/y7gobnnehzha3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/olofkorc9snl1-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-17T20:32:02.518Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Jogo Zelda Nintendo Wii",
-        "advertisedPlatform": "Wii",
-        "advertisedPrice": 40,
-        "currency": "EUR",
-        "description": "Clássico jogo Zelda para a consola Nintendo Wii. Explore um mundo mágico repleto de aventuras e desafios emocionantes. Divirta-se por horas a fio com este fantástico título.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/olofkorc9snl1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/mgfkcz3xedab2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/loezxfh1rxu41-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/y7gobnnehzha3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/olofkorc9snl1-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Twilight Princess",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Twilight Princess",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.99,
-            "sourceImageIndex": 2,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda: Twilight Princess",
-        "visualPlatform": "Wii",
-        "visualEdition": null,
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogo Zelda Nintendo Wii",
-          "advertisedPlatform": "Wii",
-          "visualTitle": "The Legend of Zelda: Twilight Princess",
-          "visualPlatform": "Wii",
-          "visualEdition": null,
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 125,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola",
-          "overlapTerms": [
-            "wii"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 40,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 40,
-        "effectivePrice": 40,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "consola nintendo jogos"
-        },
-        {
-          "label": "Console Lead",
-          "query": "nintendo wii consola"
-        },
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 40,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 40,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-17T20:26:00.052Z",
-        "detailSelectedAt": "2026-12-17T20:31:46.675Z",
-        "detailFetchedAt": "2026-12-17T20:32:02.518Z",
+        "detailFetchedAt": "2026-12-17T23:31:38.912Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
         "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJLyco",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-IDJLyco.html",
-      "title": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2",
-      "description": "Jogo The Legend of Zelda: Breath of the Wild para Nintendo Switch 2. Em perfeito estado, como novo. Caixa e cartucho em excelente estado. Jogo totalmente funcional. Vendo porque já não jogo. Entrego em mãos no Funchal.",
-      "price": 60,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/h47ukyb26b421-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/h47ukyb26b421-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/333yiysxgcjn-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/hwhl9sooofml3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/h47ukyb26b421-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-17T17:34:19.094Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 60,
-        "currency": "EUR",
-        "description": "Jogo The Legend of Zelda: Breath of the Wild para Nintendo Switch 2. Em perfeito estado, como novo. Caixa e cartucho em excelente estado. Jogo totalmente funcional. Vendo porque já não jogo. Entrego em mãos no Funchal.",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/h47ukyb26b421-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/333yiysxgcjn-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/hwhl9sooofml3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/h47ukyb26b421-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Breath of the Wild",
-            "platform": "Switch",
-            "edition": "Nintendo Switch 2 Edition",
-            "region": "FR",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": "The Legend of Zelda: Breath of the Wild",
-        "visualPlatform": "Switch",
-        "visualEdition": "Nintendo Switch 2 Edition",
-        "visualRegion": "FR",
-        "visualConfidence": 0.95,
-        "identityStatus": "confirmed",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2",
-          "advertisedPlatform": "Switch",
-          "visualTitle": "The Legend of Zelda: Breath of the Wild",
-          "visualPlatform": "Switch",
-          "visualEdition": "Nintendo Switch 2 Edition",
-          "visualRegion": "FR",
-          "visualConfidence": 0.95,
-          "status": "confirmed",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 100,
-      "identifiedTargetPriority": 105,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 60,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 60,
-        "effectivePrice": 60,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "functional",
-        "headlinePriceEur": 60,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 60,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-17T17:26:55.154Z",
-        "detailSelectedAt": "2026-12-17T17:32:47.130Z",
-        "detailFetchedAt": "2026-12-17T17:34:19.094Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
-      }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDJEvaZ",
-      "url": "https://www.olx.pt/d/anuncio/nintendo-switch-oled-como-nova-com-caixa-the-legend-of-zelda-breath-of-the-wild-IDJEvaZ.html",
-      "title": "Nintendo Switch OLED como nova com caixa + The Legend of Zelda Breath of the Wild",
-      "description": "Vendo Nintendo Switch OLED em excelente estado, com caixa original e o jogo The Legend of Zelda Breath of the Wild. Como novo! Inclui todos os acessórios na caixa da Switch OLED: - Dock V2 - Fitas para segurar os Joy-Cons aos pulsos - Comando para encaixar os Joy-Cons - Carregador - Cabo HDMI oficial da Nintendo",
-      "price": 250,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/43oxx17bup6g3-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/43oxx17bup6g3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/406oxtbxat5u2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/m7aft1wqznbo3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/gj8yfcjfmeva3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/9gwjwl2x74d03-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/43oxx17bup6g3-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-17T17:34:34.424Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "Nintendo Switch OLED como nova com caixa + The Legend of Zelda Breath of the Wild",
-        "advertisedPlatform": "Switch",
-        "advertisedPrice": 250,
-        "currency": "EUR",
-        "description": "Vendo Nintendo Switch OLED em excelente estado, com caixa original e o jogo The Legend of Zelda Breath of the Wild. Como novo! Inclui todos os acessórios na caixa da Switch OLED: - Dock V2 - Fitas para segurar os Joy-Cons aos pulsos - Comando para encaixar os Joy-Cons - Carregador - Cabo HDMI oficial da Nintendo",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/43oxx17bup6g3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/406oxtbxat5u2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/m7aft1wqznbo3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/gj8yfcjfmeva3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/9gwjwl2x74d03-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/43oxx17bup6g3-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": false,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": null,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "console",
-            "label": "Nintendo Switch OLED Model",
-            "platform": "Switch",
-            "edition": "OLED Model",
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "The Legend of Zelda: Breath of the Wild",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "console",
-            "label": "Nintendo Switch OLED Console",
-            "platform": "Switch",
-            "edition": "OLED Model",
-            "region": null,
-            "confidence": 0.99,
-            "sourceImageIndex": 3,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "accessory",
-            "label": "Joy-Con Grip",
-            "platform": "Switch",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 4,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "Nintendo Switch OLED como nova com caixa + The Legend of Zelda Breath of the Wild",
-          "advertisedPlatform": "Switch",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "Switch",
-      "identifiedTarget": "Switch",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 100,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo",
-          "overlapTerms": [
-            "zelda"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Single",
-      "bundleEvidence": "visual-high-confidence",
-      "priority": 125,
-      "dealScore": 0,
-      "effectivePrice": 250,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 250,
-        "effectivePrice": 250,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Zelda",
-          "query": "zelda jogo nintendo"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 250,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 250,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [],
-        "conditionNotes": [],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-17T14:25:48.638Z",
-        "detailSelectedAt": "2026-12-17T17:32:47.130Z",
-        "detailFetchedAt": "2026-12-17T17:34:34.424Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 1
       }
     }
   ],
-  "generationId": "04162271-61cc-46b7-89a4-c8d2124919c6"
+  "generationId": "fcd851cb-a5d5-4733-9053-84559725223c"
 }
