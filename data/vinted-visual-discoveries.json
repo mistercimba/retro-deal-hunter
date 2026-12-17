@@ -1,51 +1,51 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T07:24:22.710Z",
-    "sourceReviewGeneratedAt": "2026-12-17T07:23:25.538Z",
-    "sourceCandidatesGeneratedAt": "2026-12-17T07:21:33.421Z",
+    "generatedAt": "2026-12-17T08:23:53.525Z",
+    "sourceReviewGeneratedAt": "2026-12-17T08:22:37.829Z",
+    "sourceCandidatesGeneratedAt": "2026-12-17T08:21:24.773Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 0,
-    "freshCandidateInputCount": 157,
-    "visualInputCount": 157,
+    "detailBackedInputCount": 1,
+    "freshCandidateInputCount": 34,
+    "visualInputCount": 35,
     "enabled": true,
-    "eligibleCount": 157,
+    "eligibleCount": 35,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 10,
-      "gamecube": 52,
-      "ps1-ps2": 62,
-      "bundle": 11,
-      "other": 22
+      "zelda-other": 2,
+      "gamecube": 6,
+      "ps1-ps2": 16,
+      "bundle": 9,
+      "other": 2
     },
     "selectedByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 1,
-      "gamecube": 3,
+      "zelda-other": 2,
+      "gamecube": 2,
       "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 9,
-      "gamecube": 49,
-      "ps1-ps2": 61,
-      "bundle": 10,
-      "other": 22
+      "zelda-other": 0,
+      "gamecube": 4,
+      "ps1-ps2": 15,
+      "bundle": 8,
+      "other": 2
     },
-    "completedCount": 5,
+    "completedCount": 0,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 6,
     "notConfiguredCount": 0,
-    "deferredByBudget": 151,
+    "deferredByBudget": 29,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 7,
+      "apiRequests": 6,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
@@ -55,469 +55,28 @@
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
-      "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 5,
-      "primaryTransientRetries": 0,
+      "activeModel": "gemini-3.7-flash",
+      "primaryApiRequests": 6,
+      "fallbackApiRequests": 0,
+      "primaryTransientRetries": 3,
       "fallbackTransientRetries": 0,
-      "transientRetries": 0,
+      "transientRetries": 3,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
-      "fallbackActive": true,
-      "fallbackActivations": 1,
-      "primaryCircuitBreakerOpen": true,
+      "fallbackActive": false,
+      "fallbackActivations": 0,
+      "primaryCircuitBreakerOpen": false,
       "fallbackCircuitBreakerOpen": false,
       "circuitBreakerReason": null,
       "resilienceCircuitBreakerOpen": false,
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 1
+      "listingTimeouts": 3
     },
-    "itemCount": 3,
-    "promotedVisualOnlyReviewCount": 3
+    "itemCount": 0,
+    "promotedVisualOnlyReviewCount": 0
   },
-  "items": [
-    {
-      "source": "vinted",
-      "listingId": "11215899119",
-      "title": "Lote 6 Jogos Originais PS1 PAL Completos com Manual (Warpath Jurassic Park, Midas, FIFA)",
-      "price": "65.00",
-      "currency": "EUR",
-      "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11215899119-lote-6-jogos-originais-ps1-pal-completos-com-manual-warpath-jurassic-park-midas-fifa",
-      "components": [
-        {
-          "label": "Chris Kamara's Street Soccer",
-          "type": "game",
-          "platform": "PS1",
-          "edition": "Value Series",
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "FIFA 2001",
-          "type": "game",
-          "platform": "PS1",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Nice Cats",
-          "type": "game",
-          "platform": "PS1",
-          "edition": "Value Series",
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Pinball Power",
-          "type": "game",
-          "platform": "PS1",
-          "edition": "Value Series",
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Prism Land",
-          "type": "game",
-          "platform": "PS1",
-          "edition": "Value Series",
-          "region": "PAL",
-          "confidence": 0.9,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Warpath: Jurassic Park",
-          "type": "game",
-          "platform": "PS1",
-          "edition": "Value Series",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Chris Kamara's Street Soccer",
-            "platform": "PS1",
-            "edition": "Value Series",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "FIFA 2001",
-            "platform": "PS1",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Nice Cats",
-            "platform": "PS1",
-            "edition": "Value Series",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Pinball Power",
-            "platform": "PS1",
-            "edition": "Value Series",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Prism Land",
-            "platform": "PS1",
-            "edition": "Value Series",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.9",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Warpath: Jurassic Park",
-            "platform": "PS1",
-            "edition": "Value Series",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 6,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 65,
-        "signals": {
-          "totalUnits": 6,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 10.83,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0923
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": true,
-            "explicitQuantityInventory": 6,
-            "titleQuantityInventory": 6,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 65,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "1d2933d71f29a6a70e72f3aed70a562039461d164b1e00407276d0459d8110ef"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11241749236",
-      "title": "Mario Kart Double Dash! - GameCube - PAL FR - Version Pack - Boîte + Disque - Sans notice",
-      "price": "20.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11241749236-mario-kart-double-dash-gamecube-pal-fr-version-pack-boite-disque-sans-notice",
-      "components": [
-        {
-          "label": "Mario Kart: Double Dash!!",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": "Version Pack",
-          "region": "FR",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Mario Kart: Double Dash!!",
-            "platform": "GameCube",
-            "edition": "Version Pack",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 20,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 20,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.05
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 20,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "bcd1db0035a2c323e549e93aee61b89b58e567ba837e3fb4c7cdce4aa03d3e36"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11243815072",
-      "title": "Pas de Locker. Lot de jeux pour console Nintendo gamecube",
-      "price": "200.00",
-      "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11243815072-pas-de-locker-lot-de-jeux-pour-console-nintendo-gamecube",
-      "components": [
-        {
-          "label": "2 Games in 1: Les Indestructibles + Le Monde de Nemo",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Animaniacs: The Great Edgar Hunt",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Cocoto Platform Jumper",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "Harvest Moon: A Wonderful Life",
-          "type": "game",
-          "platform": "GameCube",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": true,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "2 Games in 1: Les Indestructibles + Le Monde de Nemo",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Animaniacs: The Great Edgar Hunt",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Cocoto Platform Jumper",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "Harvest Moon: A Wonderful Life",
-            "platform": "GameCube",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 4,
-        "truncated": false,
-        "saleMode": "whole-lot",
-        "confidence": "high",
-        "format": "visual-evidence",
-        "warnings": [],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 200,
-        "signals": {
-          "totalUnits": 4,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 50,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.02
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 200,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": true
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "396de12c5e9d16b106653fd70b00e7c5d6673856dc047ddb94d107a9238513fa"
-    }
-  ]
+  "items": []
 }

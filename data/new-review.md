@@ -1,26 +1,28 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-17T07:23:25.538Z
+Generated: 2026-12-17T08:22:37.829Z
 Detail provider: direct-browser
-New candidates received: 198
+New candidates received: 66
 Carried from previous queue: 299
-Review queue considered: 497
-Uncached candidates before retention: 497
+Review queue considered: 365
+Uncached candidates before retention: 360
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 197 (0 stale + 197 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 60 (0 stale + 60 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 5
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda Switch | 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom | 800.00 EUR | — | Switch explicit/inferred in search listing | 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom - Avis aux fans et collectionneurs de The Legend of Zelda ! 🗡️ Je propose à la vente un magnifique lot composé … | — | [Open on Vinted](https://www.vinted.pt/items/11144571384-videogame-pack-collector-zelda-nintendo-switch-2-40-eme-anniversaire-tears-of-the-kingdom) |
 
 ## Deferred
 
@@ -29,7 +31,6 @@ No queued candidates have item details available yet.
 - Zelda II The Adventure of Link NES Game — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES Game — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche NES The Legend of Zelda GOLD — remains in bounded persistent queue; detail budget exhausted for this run
-- 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
 - GameBoy advance sp zelda pack pokemon jaune — remains in bounded persistent queue; detail budget exhausted for this run
 - Console - Game Boy Advance SP Zelda Limited Edition - Nintendo - 2004 Vintage — remains in bounded persistent queue; detail budget exhausted for this run
@@ -323,7 +324,12 @@ No queued candidates have item details available yet.
 - Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube lot — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda collector gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Detail errors
+## Skipped before details
 
-- Console complète Game Boy Advance Zelda — Vinted public item returned HTTP 404; removed from persistent queue
+- Pack accessoires Nintendo 3DS violet Bigben Interactive "Natura housse, stylets, chargeur.. — Obvious non-game/accessory/packaging listing
+- Pack accessoires Nintendo 3DS rouge Bigben Interactive Natural housse, stylets, chargeur.. — Obvious non-game/accessory/packaging listing
+- Pack accessoires Nintendo 3DS gris Bigben Interactive Natural housse, stylets, chargeur.. — Obvious non-game/accessory/packaging listing
+- Pack accessoires Nintendo 3DS Turquoise Bigben Interactive Natural housse, stylets, chargeur.. — Obvious non-game/accessory/packaging listing
+- Pack accessoires Nintendo 3DS gris Bigben Interactive Natural housse, stylets, chargeur.. — Obvious non-game/accessory/packaging listing
