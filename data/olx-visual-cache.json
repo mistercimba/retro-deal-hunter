@@ -1,6 +1,48 @@
 {
   "version": 1,
   "entries": {
+    "d0924a8e6e12fee4390a809f347530f7d3e4c0253e4c3220ece6a10be7d0d907": {
+      "createdAt": "2026-12-17T14:34:29.531Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Ocarina of Time 3D",
+          "platform": "Nintendo 3DS",
+          "edition": "Nintendo Selects",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
+    "5df66626c586dc22f481b193aa70927ee2572074cc90a80de34c66e0dd715a28": {
+      "createdAt": "2026-12-17T14:34:05.439Z",
+      "model": "gemini-3.5-flash-lite",
+      "findings": [
+        {
+          "type": "game",
+          "label": "The Legend of Zelda: Ocarina of Time 3D",
+          "platform": "3DS",
+          "edition": "Nintendo Selects",
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 1,
+          "count": null,
+          "excluded": false,
+          "blocksAutomatedValuation": false,
+          "reproRisk": false,
+          "fakeRisk": false,
+          "packagingOnly": false
+        }
+      ]
+    },
     "bc4034231b5de7ef27bf0648ef48a2a15f4000dde9f98fb5d0a96d6c5552e866": {
       "createdAt": "2026-12-17T11:35:19.371Z",
       "model": "gemini-3.5-flash-lite",
@@ -115064,139 +115106,7 @@
           "packagingOnly": false
         }
       ]
-    },
-    "0b55995119f1640a919531889aee78138ed1c8d8646c485b4017d0ea2af466c3": {
-      "createdAt": "2026-09-16T05:40:17.886Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "game",
-          "label": "LEGO Star Wars III: The Clone Wars",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 5,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "LEGO The Lord of the Rings",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 5,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Where the Wild Things Are",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 5,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Let's Sing 2015",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 5,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Shaun White Snowboarding: Road Trip",
-          "platform": "Wii",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.99,
-          "sourceImageIndex": 5,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "item-count",
-          "label": "5 Wii games",
-          "platform": null,
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 5,
-          "count": 5,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
-    },
-    "75b88bdc3612cbe67031fecd52a2d1dc6d79babbb82bc6905e184d8c4a1fc36d": {
-      "createdAt": "2026-09-16T05:40:10.498Z",
-      "model": "gemini-3.5-flash-lite",
-      "findings": [
-        {
-          "type": "accessory",
-          "label": "Suporte para 12 Jogos Game Boy",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": null,
-          "confidence": 0.99,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": false,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        },
-        {
-          "type": "game",
-          "label": "Donkey Kong Country 3",
-          "platform": "Game Boy Advance",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "count": null,
-          "excluded": true,
-          "blocksAutomatedValuation": false,
-          "reproRisk": false,
-          "fakeRisk": false,
-          "packagingOnly": false
-        }
-      ]
     }
   },
-  "updatedAt": "2026-12-17T11:35:19.371Z"
+  "updatedAt": "2026-12-17T14:34:29.531Z"
 }
