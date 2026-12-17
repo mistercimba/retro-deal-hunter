@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-17T15:23:34.938Z
+Generated: 2026-12-17T16:23:15.888Z
 Detail provider: direct-browser
-New candidates received: 142
+New candidates received: 143
 Carried from previous queue: 299
-Review queue considered: 441
-Uncached candidates before retention: 441
+Review queue considered: 442
+Uncached candidates before retention: 438
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 141 (0 stale + 141 over capacity)
+Evicted by queue retention: 138 (0 stale + 138 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 4
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid | 29.99 EUR | — | GBA confirmed | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid - Cartouche de jeu grand format prévue pour la Game Boy Advance (GBA) — 150 jeux NES classiques sur cartouche GBA. Type : cart… | — | [Open on Vinted](https://www.vinted.pt/items/11239200856-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid) |
+| Zelda NES | Zelda II The Adventure of Link NES Game | 40.00 EUR | — | NES confirmed | Zelda II The Adventure of Link NES Game - Verkoop van Zelda II: The Adventure of Link voor de Nintendo Entertainment System (NES). Dit klassieke avonturenspel is een must-have voor verzamelaars en li… | — | [Open on Vinted](https://www.vinted.pt/items/11240237481-zelda-ii-the-adventure-of-link-nes-game) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection edition game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II The Adventure of Link NES Game — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES Game — remains in bounded persistent queue; detail budget exhausted for this run
 - Console - Game Boy Advance SP Zelda Limited Edition - Nintendo - 2004 Vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -68,6 +67,7 @@ Terminal detail failures evicted: 0
 - Jeu NES - Zelda II: The Adventure of Link — remains in bounded persistent queue; detail budget exhausted for this run
 - The leyend of zelda,primera versión de esta saga para la Nintendo nes(precio a convenir) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda (met handleiding) - Nintendo Entertainment System (NES) — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda nintendo nes + notice — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +325,10 @@ Terminal detail failures evicted: 0
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube lot — remains in bounded persistent queue; detail budget exhausted for this run
 - Console de jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Pack accessoires Nintendo 3DS — Obvious non-game/accessory/packaging listing
+- Pack accessoires Nintendo 3DS — Obvious non-game/accessory/packaging listing
+- Pack accessoires Nintendo 3DS – Violet – Bigben Traveller — Obvious non-game/accessory/packaging listing
+- Custodia Metal Slug 3 PS2 — Obvious non-game/accessory/packaging listing
