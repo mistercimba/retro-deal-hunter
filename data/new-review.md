@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-17T22:23:17.550Z
+Generated: 2026-12-17T23:23:08.345Z
 Detail provider: direct-browser
-New candidates received: 128
+New candidates received: 101
 Carried from previous queue: 299
-Review queue considered: 427
-Uncached candidates before retention: 427
+Review queue considered: 400
+Uncached candidates before retention: 399
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 127 (0 stale + 127 over capacity)
+Evicted by queue retention: 99 (0 stale + 99 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Jeu Nintendo Nes Zelda | 75.00 EUR | — | NES confirmed | Jeu Nintendo Nes Zelda - Vend jeu Nintendo Nes THE LEGEND OF ZELDA (non testé) | — | [Open on Vinted](https://www.vinted.pt/items/10770392931-jeu-nintendo-nes-zelda) |
+| Zelda GameCube | Zelda collection edition game cube | 78.00 EUR | — | GameCube explicit/inferred in search listing | Zelda collection edition game cube - Juego de Zelda de la game cube en buen estado | — | [Open on Vinted](https://www.vinted.pt/items/11245143285-zelda-collection-edition-game-cube) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda collection edition game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -305,9 +304,9 @@ Terminal detail failures evicted: 0
 - Lot 5 jeux game cube complet fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 12 boîtes vides gamecube Nintendo officielles — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
+- Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
-- Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +324,8 @@ Terminal detail failures evicted: 0
 - Reproduction Game Boy Color - Zelda : Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Ocarina of Time 3D Nintendo 3DS – cartouche EUR + boîtier d’un autre Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy Zelda link’s Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
+- New Nintendo 3DS XL Édition Collector Zelda Hyrule + Boîte d'origine — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Chargeur pour Ds (ds lite / 2ds / 3ds /Dsi) — Obvious non-game/accessory/packaging listing

@@ -1,46 +1,46 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T22:23:57.588Z",
-    "sourceReviewGeneratedAt": "2026-12-17T22:23:17.550Z",
-    "sourceCandidatesGeneratedAt": "2026-12-17T22:21:58.314Z",
+    "generatedAt": "2026-12-17T23:23:47.441Z",
+    "sourceReviewGeneratedAt": "2026-12-17T23:23:08.345Z",
+    "sourceCandidatesGeneratedAt": "2026-12-17T23:21:26.153Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 82,
-    "visualInputCount": 83,
+    "freshCandidateInputCount": 83,
+    "visualInputCount": 84,
     "enabled": true,
-    "eligibleCount": 83,
+    "eligibleCount": 84,
     "selectedCount": 6,
     "cachedReuseCount": 0,
     "rankedByBucket": {
-      "zelda-nes": 1,
-      "zelda-other": 4,
+      "zelda-nes": 0,
+      "zelda-other": 2,
       "gamecube": 0,
-      "ps1-ps2": 73,
-      "bundle": 3,
-      "other": 2
+      "ps1-ps2": 81,
+      "bundle": 1,
+      "other": 0
     },
     "selectedByBucket": {
-      "zelda-nes": 1,
+      "zelda-nes": 0,
       "zelda-other": 1,
       "gamecube": 0,
-      "ps1-ps2": 3,
+      "ps1-ps2": 4,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 3,
+      "zelda-other": 1,
       "gamecube": 0,
-      "ps1-ps2": 70,
-      "bundle": 2,
-      "other": 2
+      "ps1-ps2": 77,
+      "bundle": 0,
+      "other": 0
     },
-    "completedCount": 5,
+    "completedCount": 6,
     "failedCount": 0,
-    "deferredCount": 1,
+    "deferredCount": 0,
     "notConfiguredCount": 0,
-    "deferredByBudget": 77,
+    "deferredByBudget": 78,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
@@ -59,8 +59,8 @@
       "primaryApiRequests": 1,
       "fallbackApiRequests": 6,
       "primaryTransientRetries": 0,
-      "fallbackTransientRetries": 1,
-      "transientRetries": 1,
+      "fallbackTransientRetries": 0,
+      "transientRetries": 0,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -81,18 +81,18 @@
   "items": [
     {
       "source": "vinted",
-      "listingId": "10770392931",
-      "title": "Jeu Nintendo Nes Zelda",
-      "price": "75.00",
+      "listingId": "11245143285",
+      "title": "Zelda collection edition game cube",
+      "price": "78.00",
       "currency": "EUR",
-      "platform": "NES",
-      "url": "https://www.vinted.pt/items/10770392931-jeu-nintendo-nes-zelda",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11245143285-zelda-collection-edition-game-cube",
       "components": [
         {
-          "label": "The Legend of Zelda",
+          "label": "The Legend of Zelda: Collector's Edition",
           "type": "game",
-          "platform": "NES",
-          "edition": null,
+          "platform": "GameCube",
+          "edition": "Collector's Edition",
           "region": "PAL",
           "confidence": 0.99,
           "sourceImageIndex": 1,
@@ -107,8 +107,9 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "The Legend of Zelda",
-            "platform": "NES",
+            "title": "The Legend of Zelda: Collector's Edition",
+            "platform": "GameCube",
+            "edition": "Collector's Edition",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -124,19 +125,21 @@
         "parsedComponentCount": 1,
         "truncated": false,
         "saleMode": "unknown",
-        "confidence": "medium",
-        "format": "newline",
+        "confidence": "low",
+        "format": null,
         "warnings": [
+          "Fewer than two reliable bundle components were extracted.",
+          "No supported component delimiter was found.",
           "No unambiguous whole-lot or per-item sale signal was found."
         ],
         "marketplace": "vinted",
-        "effectiveListingPrice": 75,
+        "effectiveListingPrice": 78,
         "signals": {
           "totalUnits": 1,
           "boxedUnits": 0,
-          "bundleUnitPrice": 75,
+          "bundleUnitPrice": 78,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0133
+          "identifiedValueDensity": 0.0128
         },
         "evidence": {
           "positive": {
@@ -145,7 +148,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 75,
+            "listingWideAskingPrice": 78,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": false
           },
@@ -153,19 +156,19 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d9bdbe67d0d592034e69949a1651608d9169ae46da4975b514585f11c78e52c6"
+      "visualInputFingerprint": "1bbb4f604f7a30dad8bf3cd004ea34d1427c763900e7c7cf5b7a693e68ea1d6f"
     },
     {
       "source": "vinted",
-      "listingId": "11251353358",
-      "title": "Lot need for speed ps1",
+      "listingId": "11251817954",
+      "title": "Lot jeux ps1",
       "price": "20.00",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11251353358-lot-need-for-speed-ps1",
+      "url": "https://www.vinted.pt/items/11251817954-lot-jeux-ps1",
       "components": [
         {
-          "label": "Need for Speed III: Hot Pursuit",
+          "label": "The Amazing Virtual Sea-Monkeys",
           "type": "game",
           "platform": "PS1",
           "edition": null,
@@ -177,7 +180,7 @@
           ]
         },
         {
-          "label": "Need for Speed: Porsche 2000",
+          "label": "Les Razmoket: A la Recherche de Reptar",
           "type": "game",
           "platform": "PS1",
           "edition": null,
@@ -195,7 +198,7 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Need for Speed III: Hot Pursuit",
+            "title": "The Amazing Virtual Sea-Monkeys",
             "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -209,7 +212,7 @@
             ]
           },
           {
-            "title": "Need for Speed: Porsche 2000",
+            "title": "Les Razmoket: A la Recherche de Reptar",
             "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
@@ -253,23 +256,23 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "20d1eb79831029f986aa7b6116cafcdfeef7d0f17946ca0283fe0572aa20b894"
+      "visualInputFingerprint": "3dd6aaeb1b804b536a773caab5d9d63e40865bbab9599f374f3ecf44aac4d74f"
     },
     {
       "source": "vinted",
-      "listingId": "11251334558",
-      "title": "Lot Harry Potter Ps1 Complets",
-      "price": "22.00",
+      "listingId": "11251827504",
+      "title": "Lot jeux ps1",
+      "price": "24.00",
       "currency": "EUR",
       "platform": "PS1",
-      "url": "https://www.vinted.pt/items/11251334558-lot-harry-potter-ps1-complets",
+      "url": "https://www.vinted.pt/items/11251827504-lot-jeux-ps1",
       "components": [
         {
-          "label": "Harry Potter à l'école des sorciers",
+          "label": "Celebrity Deathmatch",
           "type": "game",
-          "platform": "PS1",
+          "platform": "PlayStation",
           "edition": null,
-          "region": "FR",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -277,11 +280,11 @@
           ]
         },
         {
-          "label": "Harry Potter et la Chambre des Secrets",
+          "label": "Worms Pinball",
           "type": "game",
-          "platform": "PS1",
+          "platform": "PlayStation",
           "edition": null,
-          "region": "FR",
+          "region": "PAL",
           "confidence": 0.95,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
@@ -295,8 +298,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Harry Potter à l'école des sorciers",
-            "platform": "PS1",
+            "title": "Celebrity Deathmatch",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -309,8 +312,8 @@
             ]
           },
           {
-            "title": "Harry Potter et la Chambre des Secrets",
-            "platform": "PS1",
+            "title": "Worms Pinball",
+            "platform": null,
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -330,13 +333,13 @@
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 22,
+        "effectiveListingPrice": 24,
         "signals": {
           "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 11,
+          "bundleUnitPrice": 12,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0909
+          "identifiedValueDensity": 0.0833
         },
         "evidence": {
           "positive": {
@@ -345,7 +348,7 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 22,
+            "listingWideAskingPrice": 24,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -353,24 +356,48 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "17cde6636c008ba0c1d4e41a5dc2b3ef4a6074b2629d1bb11dc6556c7bd6b936"
+      "visualInputFingerprint": "1865e55decb0d741350f0946d3b7a9cdc755e173482432e6b0c0102fcc935792"
     },
     {
       "source": "vinted",
-      "listingId": "11251737535",
-      "title": "nintendo gamecube edition zelda",
-      "price": "399.00",
+      "listingId": "11251795184",
+      "title": "Lot 3 jeux Tomb Raider PS1 PAL FR avec notices",
+      "price": "52.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11251737535-nintendo-gamecube-edition-zelda",
+      "platform": "PS1",
+      "url": "https://www.vinted.pt/items/11251795184-lot-3-jeux-tomb-raider-ps1-pal-fr-avec-notices",
       "components": [
         {
-          "label": "Nintendo GameCube The Legend of Zelda: The Wind Waker Pak",
-          "type": "console",
-          "platform": "GameCube",
-          "edition": "Limited Edition",
+          "label": "Tomb Raider",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tomb Raider III: Adventures of Lara Croft",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Tomb Raider: Sur les Traces de Lara Croft",
+          "type": "game",
+          "platform": "PS1",
+          "edition": null,
+          "region": "PAL",
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -379,43 +406,66 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo GameCube The Legend of Zelda: The Wind Waker Pak",
-            "platform": "GameCube",
-            "edition": "Limited Edition",
+            "title": "Tomb Raider",
+            "platform": "PS1",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tomb Raider III: Adventures of Lara Croft",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
+          },
+          {
+            "title": "Tomb Raider: Sur les Traces de Lara Croft",
+            "platform": "PS1",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 3,
         "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 399,
+        "effectiveListingPrice": 52,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 399,
+          "bundleUnitPrice": 17.33,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0025
+          "identifiedValueDensity": 0.0577
         },
         "evidence": {
           "positive": {
@@ -424,37 +474,44 @@
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 399,
+            "listingWideAskingPrice": 52,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
-      "visualPlatformCorrection": {
-        "platform": "GameCube",
-        "category": "gamecube",
-        "label": "GameCube",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "4e058659694158ba03ec7e66b8668efd7a1cac32c3d927fe47a8f1f485a5a6a8"
+      "visualPlatformCorrection": null,
+      "visualInputFingerprint": "79996a02f0b144d59d0d7407c479837bd294869e330330a497c54b3da95eb8c6"
     },
     {
       "source": "vinted",
-      "listingId": "11251375213",
-      "title": "Pack Nintendo 3DS XL Special Edition Animal Crossing",
-      "price": "38.00",
+      "listingId": "11251986215",
+      "title": "Grand lot de jeux sur Carte R4 avec + de 220 jeux compatible toutes Nintendo ds",
+      "price": "25.99",
       "currency": "EUR",
-      "platform": "3DS",
-      "url": "https://www.vinted.pt/items/11251375213-pack-nintendo-3ds-xl-special-edition-animal-crossing",
+      "platform": "DS",
+      "url": "https://www.vinted.pt/items/11251986215-grand-lot-de-jeux-sur-carte-r4-avec-de-220-jeux-compatible-toutes-nintendo-ds",
       "components": [
         {
-          "label": "Nintendo 3DS XL Special Edition Animal Crossing",
+          "label": "Nintendo DS Lite",
           "type": "console",
-          "platform": "3DS",
-          "edition": "Animal Crossing Special Edition",
-          "region": "PAL",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
           "confidence": 0.95,
+          "sourceImageIndex": 0,
+          "sourceImageIndexes": [
+            0
+          ]
+        },
+        {
+          "label": "Metal Slug",
+          "type": "game",
+          "platform": "DS",
+          "edition": null,
+          "region": null,
+          "confidence": 0.85,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -463,13 +520,12 @@
       ],
       "risks": [],
       "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
+      "visualBundleValuable": true,
       "visualBundleParse": {
         "components": [
           {
-            "title": "Nintendo 3DS XL Special Edition Animal Crossing",
-            "platform": "3DS",
-            "edition": "Animal Crossing Special Edition",
+            "title": "Nintendo DS Lite",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -480,47 +536,58 @@
             "sourceImageIndexes": [
               0
             ]
+          },
+          {
+            "title": "Metal Slug",
+            "platform": "DS",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "quantity": 1,
+            "evidence": "visual",
+            "confidence": "0.85",
+            "sourceImageIndex": 0,
+            "sourceImageIndexes": [
+              0
+            ]
           }
         ],
-        "parsedComponentCount": 1,
+        "parsedComponentCount": 2,
         "truncated": false,
         "saleMode": "whole-lot",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found."
-        ],
+        "confidence": "high",
+        "format": "visual-evidence",
+        "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 38,
+        "effectiveListingPrice": 25.99,
         "signals": {
-          "totalUnits": 1,
+          "totalUnits": 2,
           "boxedUnits": 0,
-          "bundleUnitPrice": 38,
+          "bundleUnitPrice": 12.99,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0263
+          "identifiedValueDensity": 0.077
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 38,
+            "listingWideAskingPrice": 25.99,
             "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
+            "visualDerivedWholeLot": true
           },
           "negative": []
         }
       },
       "visualPlatformCorrection": {
-        "platform": "3DS",
-        "category": "3ds",
-        "label": "3DS",
+        "platform": "DS",
+        "category": "ds",
+        "label": "DS",
         "source": "visual"
       },
-      "visualInputFingerprint": "790c435892b6bfc3210ccb0e42ded6b2641704f37c19a4e85026ec729c68a337"
+      "visualInputFingerprint": "c322adcfb699ecae065149eb8a17858dbf5286f58c4cc3668a244b609416cb33"
     }
   ]
 }
