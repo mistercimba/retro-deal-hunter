@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T14:25:48.638Z",
+    "generatedAt": "2026-12-17T17:26:55.154Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -26,20 +26,20 @@
     "disabledByAcquiredTargetCount": 21,
     "feedbackSuppressedCount": 263,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 159,
+      "terminal-card:unsupported-platform": 164,
       "terminal-card:per-item-catalogue": 13,
-      "terminal-card:standalone-accessory": 90,
+      "terminal-card:standalone-accessory": 85,
       "terminal-card:wanted-only": 1
     },
-    "directLinksFound": 1665,
-    "candidates": 2,
-    "eligible": 107,
-    "newCandidates": 2,
+    "directLinksFound": 1661,
+    "candidates": 7,
+    "eligible": 115,
+    "newCandidates": 7,
     "detailAttempts": 90,
     "detailSuccesses": 90,
     "detailFailures": 0,
-    "detailDeferred": 19892,
-    "reviewQueueRemaining": 19892,
+    "detailDeferred": 19934,
+    "reviewQueueRemaining": 19934,
     "detailFailureDetails": [],
     "searchErrors": [],
     "searchPagination": {
@@ -52,7 +52,7 @@
           "query": "zelda nes",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -63,11 +63,11 @@
           "query": "lote jogos retro",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
@@ -75,7 +75,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -118,7 +118,7 @@
           "query": "gamecube consola jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
+          "uniqueIds": 79,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -141,7 +141,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 84,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -152,7 +152,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -162,7 +162,7 @@
           "query": "consola nintendo jogos",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 84,
+          "uniqueIds": 85,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -207,7 +207,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -217,11 +217,11 @@
           "query": "lote game boy color",
           "pageCap": 4,
           "pagesFetched": 2,
-          "uniqueIds": 80,
-          "seenStreak": 2,
+          "uniqueIds": 79,
+          "seenStreak": 1,
           "errors": [],
-          "stopReason": "request-budget",
-          "truncated": true
+          "stopReason": "short-page",
+          "truncated": false
         },
         {
           "label": "Bundle",
@@ -229,7 +229,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 78,
-          "seenStreak": 0,
+          "seenStreak": 4,
           "errors": [],
           "stopReason": "short-page",
           "truncated": false
@@ -262,7 +262,7 @@
           "pageCap": 2,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "page-cap",
           "truncated": true
@@ -294,8 +294,8 @@
           "query": "jogos ps1",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 51,
-          "seenStreak": 0,
+          "uniqueIds": 52,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -316,8 +316,8 @@
           "query": "jogos ps2",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 50,
-          "seenStreak": 2,
+          "uniqueIds": 52,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -328,7 +328,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 3,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -361,7 +361,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -372,7 +372,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 1,
+          "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -383,7 +383,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 3,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -404,8 +404,8 @@
           "query": "jogos nintendo ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 43,
-          "seenStreak": 0,
+          "uniqueIds": 44,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -415,7 +415,7 @@
           "query": "jogos nintendo 3ds",
           "pageCap": 2,
           "pagesFetched": 1,
-          "uniqueIds": 41,
+          "uniqueIds": 43,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "request-budget",
@@ -427,7 +427,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 4,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -438,7 +438,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -469,48 +469,49 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 92,
-      "attemptedListings": 3,
-      "completedThisRun": 91,
-      "cacheHitsThisRun": 89,
+      "queuedForVisual": 91,
+      "attemptedListings": 7,
+      "completedThisRun": 84,
+      "cacheHitsThisRun": 77,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 1,
-      "noImagesThisRun": 0,
-      "imagesSelected": 10,
+      "deferredThisRun": 6,
+      "noImagesThisRun": 1,
+      "imagesSelected": 30,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 81223,
+      "elapsedMs": 52412,
       "provider": {
-        "apiRequests": 7,
+        "apiRequests": 8,
         "maxListings": 8,
         "primaryModel": "gemini-3.7-flash",
         "fallbackModel": "gemini-3.5-flash-lite",
         "activeModel": "gemini-3.5-flash-lite",
-        "primaryApiRequests": 2,
-        "fallbackApiRequests": 5,
+        "primaryApiRequests": 1,
+        "fallbackApiRequests": 7,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 3,
-        "transientRetries": 3,
+        "fallbackTransientRetries": 0,
+        "transientRetries": 0,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 242,
-        "deferred": 1
+        "completed": 205,
+        "deferred": 6,
+        "no-images": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
+    "qualityRefresh": 2,
     "qualityRejected": 0,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 2,
+    "reviewCount": 7,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -519,36 +520,214 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDHqzgd",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-ocarina-of-time-3ds-IDHqzgd.html",
-      "title": "The Legend of Zelda: Ocarina of Time 3Ds",
-      "description": "Jogo Nintendo 3ds The Legend of Zelda: Ocarina of Time Não negociável, não faço negócio em mãos por falha dos compradores. envio por ctt registado. Pagamento por Mbway ou transferência bancaria",
-      "price": 50,
+      "id": "IDJuTu2",
+      "url": "https://www.olx.pt/d/anuncio/jogo-51-worldwide-games-para-nintendo-switch-uma-coleo-diversificada-de-jogos-de-tabuleiro-e-outros-passatempos-inclui-51-jogos-difere-IDJuTu2.html",
+      "title": "Jogo 51 Worldwide Games para Nintendo Switch. Uma coleção diversificada de jogos de tabuleiro e outros passatempos. - Inclui 51 jogos difere",
+      "description": "Jogo 51 Worldwide Games para Nintendo Switch. Uma coleção diversificada de jogos de tabuleiro e outros passatempos. - Inclui 51 jogos diferentes. - Ideal para jogar em família ou com amigos. - Jogos de tabuleiro, cartas, desporto e muito mais.",
+      "price": 15,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/qyoab8g1tq1y-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/pyca7obphquo2-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qyoab8g1tq1y-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/k9ordznyk6k91-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qyoab8g1tq1y-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pyca7obphquo2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/zobc512fy54j2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pyca7obphquo2-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-17T11:32:53.713Z",
+      "fetchedAt": "2026-12-17T17:33:42.500Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda: Ocarina of Time 3Ds",
-        "advertisedPlatform": "3DS",
-        "advertisedPrice": 50,
+        "advertisedTitle": "Jogo 51 Worldwide Games para Nintendo Switch. Uma coleção diversificada de jogos de tabuleiro e outros passatempos. - Inclui 51 jogos difere",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 15,
         "currency": "EUR",
-        "description": "Jogo Nintendo 3ds The Legend of Zelda: Ocarina of Time Não negociável, não faço negócio em mãos por falha dos compradores. envio por ctt registado. Pagamento por Mbway ou transferência bancaria",
+        "description": "Jogo 51 Worldwide Games para Nintendo Switch. Uma coleção diversificada de jogos de tabuleiro e outros passatempos. - Inclui 51 jogos diferentes. - Ideal para jogar em família ou com amigos. - Jogos de tabuleiro, cartas, desporto e muito mais.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qyoab8g1tq1y-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/k9ordznyk6k91-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qyoab8g1tq1y-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pyca7obphquo2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/zobc512fy54j2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pyca7obphquo2-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": 51,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "51 Worldwide Games",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "51 Worldwide Games",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "51 Worldwide Games",
+            "platform": "Switch",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogo 51 Worldwide Games para Nintendo Switch. Uma coleção diversificada de jogos de tabuleiro e outros passatempos. - Inclui 51 jogos difere",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 15,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 15,
+        "effectivePrice": 15,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 15,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 15,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-17T14:25:48.638Z",
+        "detailSelectedAt": "2026-12-17T17:32:47.130Z",
+        "detailFetchedAt": "2026-12-17T17:33:42.500Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLycU",
+      "url": "https://www.olx.pt/d/anuncio/5-jogos-nintendo-wii-por-apenas-15-IDJLycU.html",
+      "title": "5 jogos Nintendo Wii por apenas 15€",
+      "description": "Conjunto de cinco jogos para a consola Nintendo Wii por apenas 15: - Ninja Reflex - Call of Duty: Modern Warfare 3 - The Lapins Crétins: Retour vers le Passé - MySims Agents - FIFA 15 Irei colocar mais jogos, consolas e acessórios da Sega (Mega Drive, Dreamcast e Sega Saturn) Nintendo, Gameboy, Microsoft (Xbox One e Xbox 360) Playstation (PS1, PS2, PS3, PS4 e PS5).",
+      "price": 15,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/g0vs2c57e1863-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/g0vs2c57e1863-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/j1m4m6j56tsk1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/g0vs2c57e1863-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-17T17:34:53.848Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "5 jogos Nintendo Wii por apenas 15€",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 15,
+        "currency": "EUR",
+        "description": "Conjunto de cinco jogos para a consola Nintendo Wii por apenas 15: - Ninja Reflex - Call of Duty: Modern Warfare 3 - The Lapins Crétins: Retour vers le Passé - MySims Agents - FIFA 15 Irei colocar mais jogos, consolas e acessórios da Sega (Mega Drive, Dreamcast e Sega Saturn) Nintendo, Gameboy, Microsoft (Xbox One e Xbox 360) Playstation (PS1, PS2, PS3, PS4 e PS5).",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/g0vs2c57e1863-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/j1m4m6j56tsk1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/g0vs2c57e1863-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -560,13 +739,88 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "The Legend of Zelda: Ocarina of Time 3D",
-            "platform": "3DS",
-            "edition": "Nintendo Selects",
+            "label": "Ninja Reflex",
+            "platform": "Wii",
+            "edition": null,
             "region": "PAL",
             "confidence": 0.99,
-            "sourceImageIndex": 1,
+            "sourceImageIndex": 0,
             "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Call of Duty: Modern Warfare 3",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Lapins Crétins: Retour vers le Passé",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "MySims Agents",
+            "platform": "Wii",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA 15",
+            "platform": "Wii",
+            "edition": "Édition Essentielle",
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Nintendo Wii Games Bundle",
+            "platform": "Wii",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 5,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -574,23 +828,271 @@
             "packagingOnly": false
           }
         ],
-        "visualTitle": "The Legend of Zelda: Ocarina of Time 3D",
-        "visualPlatform": "3DS",
-        "visualEdition": "Nintendo Selects",
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda: Ocarina of Time 3Ds",
+          "advertisedTitle": "5 jogos Nintendo Wii por apenas 15€",
+          "advertisedPlatform": "Wii",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 130,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii",
+          "overlapTerms": [
+            "wii"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 15,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 15,
+        "effectivePrice": 15,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "ps2 consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola ps2 com jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "playstation 1 consola jogos"
+        },
+        {
+          "label": "Bundle",
+          "query": "consola nintendo jogos"
+        },
+        {
+          "label": "Sega",
+          "query": "jogos sega saturn"
+        },
+        {
+          "label": "Sega",
+          "query": "jogos dreamcast"
+        },
+        {
+          "label": "PS1",
+          "query": "jogos ps1"
+        },
+        {
+          "label": "PS1",
+          "query": "jogos playstation 1"
+        },
+        {
+          "label": "PS2",
+          "query": "jogos ps2"
+        },
+        {
+          "label": "Wii",
+          "query": "jogos nintendo wii"
+        },
+        {
+          "label": "Bundle",
+          "query": "lote nintendo wii"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 15,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 15,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-17T17:26:55.154Z",
+        "detailSelectedAt": "2026-12-17T17:32:47.130Z",
+        "detailFetchedAt": "2026-12-17T17:34:53.848Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJbA9s",
+      "url": "https://www.olx.pt/d/anuncio/3-jogos-nintendo-3ds-posso-vender-os-jogos-em-separado-tbm-IDJbA9s.html",
+      "title": "3 jogos nintendo 3ds.(posso vender os jogos em separado tbm)",
+      "description": "Jogos impecáveis(quase nao foram tocados) Nintendogs+cats Inazuma eleven go chronostones wildfire Ridge racer 3D",
+      "price": 20,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/enb1s938rtei-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/enb1s938rtei-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3o5siv1382nl-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/m49hhks2u4p72-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xdzi7vrc72hv1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/9dkrqpezzyat1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/enb1s938rtei-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-17T17:33:37.568Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "3 jogos nintendo 3ds.(posso vender os jogos em separado tbm)",
+        "advertisedPlatform": "3DS",
+        "advertisedPrice": 20,
+        "currency": "EUR",
+        "description": "Jogos impecáveis(quase nao foram tocados) Nintendogs+cats Inazuma eleven go chronostones wildfire Ridge racer 3D",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/enb1s938rtei-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3o5siv1382nl-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/m49hhks2u4p72-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xdzi7vrc72hv1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/9dkrqpezzyat1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/enb1s938rtei-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Inazuma Eleven GO Chrono Stones: Wildfire",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Nintendogs + Cats: Golden Retriever & New Friends",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ridge Racer 3D",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "3 jogos nintendo 3ds",
+            "platform": "3DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 3,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "3 jogos nintendo 3ds.(posso vender os jogos em separado tbm)",
           "advertisedPlatform": "3DS",
-          "visualTitle": "The Legend of Zelda: Ocarina of Time 3D",
-          "visualPlatform": "3DS",
-          "visualEdition": "Nintendo Selects",
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
           "reasons": []
         },
         "conflicts": [],
@@ -602,7 +1104,7 @@
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 50,
-      "identifiedTargetPriority": 105,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "3DS",
@@ -613,14 +1115,15 @@
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 50,
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 20,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 50,
-        "effectivePrice": 50,
+        "advertisedPrice": 20,
+        "effectivePrice": 20,
         "saleMode": "advertised",
         "note": null
       },
@@ -646,9 +1149,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 50,
+        "headlinePriceEur": 20,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 50,
+        "effectivePriceEur": 20,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -658,49 +1161,47 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-17T11:26:41.243Z",
-        "detailSelectedAt": "2026-12-17T11:31:43.478Z",
-        "detailFetchedAt": "2026-12-17T11:32:53.713Z",
+        "firstDirectObservedAt": "2026-12-17T14:25:48.638Z",
+        "detailSelectedAt": "2026-12-17T17:32:47.130Z",
+        "detailFetchedAt": "2026-12-17T17:33:37.568Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDIUchk",
-      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-ocarina-of-time-3d-nintendo-3ds-IDIUchk.html",
-      "title": "The Legend of Zelda: Ocarina of Time 3d - Nintendo 3DS",
-      "description": "Vendo edição portuguesa do jogo de legend of zelda. Na caixa em otimo estado. Lançado em Portugal para a Nintendo 3DS. Inclui o selo IGAC. Prefiro entrega em mão em odivelas/Lisboa",
-      "price": 55,
+      "id": "IDzTSCZ",
+      "url": "https://www.olx.pt/d/anuncio/6-jogos-nintendo-3ds-e-2ds-IDzTSCZ.html",
+      "title": "6 jogos Nintendo 3DS e 2DS",
+      "description": "25 eur o conjunto Ghost Recon Shadow Wars Mario Tennis Open Code S.T.E.A.M. Disney Violetta Ao Ritmo da Música Lego Lord of the Rings Como Treinares o teu Dragão 2 A funcionar perfeitamente. Envio por correio ou entrego em mãos em Guimarães.",
+      "price": 25,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/fxi8ngxknlln-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/5ksevporkgjn1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/fxi8ngxknlln-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ynb8p78ydgzo2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/fxi8ngxknlln-PT/image;s=1200x0;r=270"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5ksevporkgjn1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/5ksevporkgjn1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-17T08:31:35.958Z",
+      "fetchedAt": "2026-12-17T17:35:04.924Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "The Legend of Zelda: Ocarina of Time 3d - Nintendo 3DS",
+        "advertisedTitle": "6 jogos Nintendo 3DS e 2DS",
         "advertisedPlatform": "3DS",
-        "advertisedPrice": 55,
+        "advertisedPrice": 25,
         "currency": "EUR",
-        "description": "Vendo edição portuguesa do jogo de legend of zelda. Na caixa em otimo estado. Lançado em Portugal para a Nintendo 3DS. Inclui o selo IGAC. Prefiro entrega em mão em odivelas/Lisboa",
+        "description": "25 eur o conjunto Ghost Recon Shadow Wars Mario Tennis Open Code S.T.E.A.M. Disney Violetta Ao Ritmo da Música Lego Lord of the Rings Como Treinares o teu Dragão 2 A funcionar perfeitamente. Envio por correio ou entrego em mãos em Guimarães.",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/fxi8ngxknlln-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ynb8p78ydgzo2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/fxi8ngxknlln-PT/image;s=1200x0;r=270"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5ksevporkgjn1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/5ksevporkgjn1-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": false,
+          "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
           "statedCount": null,
@@ -712,11 +1213,11 @@
         "visualEvidence": [
           {
             "type": "game",
-            "label": "The Legend of Zelda: Ocarina of Time 3D",
+            "label": "How to Train Your Dragon 2",
             "platform": "3DS",
-            "edition": "Nintendo Selects",
+            "edition": null,
             "region": "PAL",
-            "confidence": 0.99,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -724,25 +1225,115 @@
             "reproRisk": false,
             "fakeRisk": false,
             "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Code Name: S.T.E.A.M.",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Disney Violetta Ao Ritmo da Música",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Mario Tennis Open",
+            "platform": "3DS",
+            "edition": "Nintendo Selects",
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Lego Lord of the Rings",
+            "platform": "3DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ghost Recon Shadow Wars",
+            "platform": "3DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "6 jogos Nintendo 3DS",
+            "platform": "3DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 6,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
           }
         ],
-        "visualTitle": "The Legend of Zelda: Ocarina of Time 3D",
-        "visualPlatform": "3DS",
-        "visualEdition": "Nintendo Selects",
-        "visualRegion": "PAL",
-        "visualConfidence": 0.99,
-        "identityStatus": "confirmed",
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "The Legend of Zelda: Ocarina of Time 3d - Nintendo 3DS",
+          "advertisedTitle": "6 jogos Nintendo 3DS e 2DS",
           "advertisedPlatform": "3DS",
-          "visualTitle": "The Legend of Zelda: Ocarina of Time 3D",
-          "visualPlatform": "3DS",
-          "visualEdition": "Nintendo Selects",
-          "visualRegion": "PAL",
-          "visualConfidence": 0.99,
-          "status": "confirmed",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
           "reasons": []
         },
         "conflicts": [],
@@ -754,7 +1345,7 @@
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 50,
-      "identifiedTargetPriority": 105,
+      "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
           "label": "3DS",
@@ -765,20 +1356,25 @@
           "confidenceBonus": 5
         }
       ],
-      "dealType": "Single",
-      "priority": 105,
-      "dealScore": 40,
-      "effectivePrice": 55,
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 105,
+      "effectivePrice": 25,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 55,
-        "effectivePrice": 55,
+        "advertisedPrice": 25,
+        "effectivePrice": 25,
         "saleMode": "advertised",
         "note": null
       },
       "skipAutomatedValuation": false,
       "triageVersion": 4,
       "searchMatches": [
+        {
+          "label": "DS",
+          "query": "jogos nintendo ds"
+        },
         {
           "label": "3DS",
           "query": "jogos nintendo 3ds"
@@ -793,10 +1389,10 @@
       "descriptionEvidence": {
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 55,
+        "functionalStatus": "functional",
+        "headlinePriceEur": 25,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 55,
+        "effectivePriceEur": 25,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -806,9 +1402,726 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-16T17:26:06.551Z",
-        "detailSelectedAt": "2026-12-16T17:32:36.993Z",
-        "detailFetchedAt": "2026-12-17T08:31:35.958Z",
+        "firstDirectObservedAt": "2026-12-17T17:26:55.154Z",
+        "detailSelectedAt": "2026-12-17T17:32:47.130Z",
+        "detailFetchedAt": "2026-12-17T17:35:04.924Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLb1k",
+      "url": "https://www.olx.pt/d/anuncio/bundle-5-jogos-game-boy-advance-e-game-boy-color-IDJLb1k.html",
+      "title": "Bundle 5 jogos Game Boy Advance e Game Boy Color",
+      "description": "Bundle com 5 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color - Ronaldo V-Football - Game Boy Color Preço pelo conjunto: 27€. Também estão anunciados individualmente noutra plataforma; a disponibilidade é confirmada por mensagem antes da venda. Estado conforme as fotografias. Não afirmo que estejam testados porque isso ainda não foi confirmado. Entrega em mão possível na zona do Grande Porto, em local e horário a combinar. Envio a combinar.",
+      "price": 27,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/dqcym1hrgbr2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ixe5eo1uipj22-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/lvz6apxbdxyu3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/99igb8ngu278-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-17T17:33:45.518Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Bundle 5 jogos Game Boy Advance e Game Boy Color",
+        "advertisedPlatform": "GBA",
+        "advertisedPrice": 27,
+        "currency": "EUR",
+        "description": "Bundle com 5 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color - Ronaldo V-Football - Game Boy Color Preço pelo conjunto: 27€. Também estão anunciados individualmente noutra plataforma; a disponibilidade é confirmada por mensagem antes da venda. Estado conforme as fotografias. Não afirmo que estejam testados porque isso ainda não foi confirmado. Entrega em mão possível na zona do Grande Porto, em local e horário a combinar. Envio a combinar.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/dqcym1hrgbr2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ixe5eo1uipj22-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/lvz6apxbdxyu3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/99igb8ngu278-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h0kajh4uxk2g-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "Beyblade GRevolution",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Beyblade VForce",
+            "platform": "GBA",
+            "edition": null,
+            "region": "NTSC-U",
+            "confidence": 0.99,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "FIFA Football 2004",
+            "platform": "GBA",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Game & Watch Gallery 3",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 3,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Ronaldo V-Football",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 4,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Bundle 5 jogos Game Boy Advance e Game Boy Color",
+          "advertisedPlatform": "GBA",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "GBA",
+      "identifiedTarget": "GBA",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 120,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Bundle",
+          "query": "lote game boy color",
+          "overlapTerms": [
+            "boy",
+            "color"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 75,
+      "effectivePrice": 27,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 27,
+        "effectivePrice": 27,
+        "saleMode": "whole-lot",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Bundle",
+          "query": "lote game boy color"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 27,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 27,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 27,
+            "status": "unknown",
+            "evidence": "Bundle com 5 cartuchos: - Beyblade GRevolution - Game Boy Advance - Beyblade VForce - Game Boy Advance - FIFA Football 2004 - Game Boy Advance - Game & Watch Gallery 3 - Game Boy Color - Ronaldo V-Football - Game Boy Col"
+          }
+        ],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-11T20:25:35.124Z",
+        "detailSelectedAt": "2026-12-11T23:30:37.852Z",
+        "detailFetchedAt": "2026-12-17T17:33:45.518Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 1
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJxzzz",
+      "url": "https://www.olx.pt/d/anuncio/jogos-game-boy-jogos-pc-dvd-coleo-retro-IDJxzzz.html",
+      "title": "Jogos Game Boy + Jogos PC + DVD (coleção retro)",
+      "description": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto: 32€ (oferta Catrap) Jogos PC / DVD: Sims 2 Glamour Acessórios — 3€ Football Manager 2010 — 3€ Harry Potter PC — 10€ NBA Street Series DVD — 8€ Sims 2 Quatro Estações (duplo) — 7€ Warcraft III Frozen Throne — 12€ Guitar Hero — 7€ Conjunto: 44 €(oferta SIMs+ Football)",
+      "price": 2,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/b2vdozk8rlzb2-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/b2vdozk8rlzb2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/2gr9srfbejde3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/up527doa4ro3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/b2vdozk8rlzb2-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-17T17:35:03.233Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "Jogos Game Boy + Jogos PC + DVD (coleção retro)",
+        "advertisedPlatform": "Game Boy",
+        "advertisedPrice": 2,
+        "currency": "EUR",
+        "description": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto: 32€ (oferta Catrap) Jogos PC / DVD: Sims 2 Glamour Acessórios — 3€ Football Manager 2010 — 3€ Harry Potter PC — 10€ NBA Street Series DVD — 8€ Sims 2 Quatro Estações (duplo) — 7€ Warcraft III Frozen Throne — 12€ Guitar Hero — 7€ Conjunto: 44 €(oferta SIMs+ Football)",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/b2vdozk8rlzb2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/2gr9srfbejde3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/up527doa4ro3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/b2vdozk8rlzb2-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": true,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [
+          {
+            "type": "game",
+            "label": "The Sims 2: Glamour Life Stuff",
+            "platform": "PC",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Football Manager 2010",
+            "platform": "PC",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Harry Potter PC game",
+            "platform": "PC",
+            "edition": null,
+            "region": null,
+            "confidence": 0.9,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "NBA Street Series",
+            "platform": null,
+            "edition": null,
+            "region": null,
+            "confidence": 0.85,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Rayman",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.9,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Tintin in Tibet",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.9,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Super Mario Land 3: Wario Land",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.9,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Catrap",
+            "platform": "Game Boy",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.9,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Multi-in-1 cartridge",
+            "platform": "GBC",
+            "edition": null,
+            "region": null,
+            "confidence": 0.85,
+            "sourceImageIndex": 1,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "The Sims 2: 4 Seasons",
+            "platform": "PC",
+            "edition": null,
+            "region": null,
+            "confidence": 0.95,
+            "sourceImageIndex": 2,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          }
+        ],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "Jogos Game Boy + Jogos PC + DVD (coleção retro)",
+          "advertisedPlatform": "Game Boy",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "medium",
+        "visualEvidenceStatus": "completed"
+      },
+      "platform": "Game Boy",
+      "identifiedTarget": "Game Boy",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 55,
+      "identifiedTargetPriority": 125,
+      "matchedQueryEvidence": [
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy",
+          "overlapTerms": [
+            "boy"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
+      "priority": 125,
+      "dealScore": 70,
+      "effectivePrice": 32,
+      "priceNote": "OLX mostra 2 EUR; descrição indica 32 EUR pelo lote",
+      "priceInterpretation": {
+        "advertisedPrice": 2,
+        "effectivePrice": 32,
+        "saleMode": "whole-lot",
+        "note": "OLX mostra 2 EUR; descrição indica 32 EUR pelo lote"
+      },
+      "skipAutomatedValuation": true,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Game Boy",
+          "query": "jogos game boy"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "valuationSkipReason": "Generic multi-game catalogue with unit pricing; no single listing-wide valuation target is safe",
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "unknown",
+        "headlinePriceEur": 2,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 2,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 2,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 32,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 3,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 10,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 8,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 12,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 7,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          },
+          {
+            "priceEur": 44,
+            "status": "unknown",
+            "evidence": "Vendo vários jogos clássicos, originais e em bom estado. Ideal para colecionadores ou quem aprecia retro‑gaming: Pokémon Pinball — 10€ Tintin in Tibet — 10€ Super Mario Land — 10 € Catrap — 7€ multi‑jogos — 2 € Conjunto:"
+          }
+        ],
+        "conditionNotes": [
+          "multiple-price-variants"
+        ],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-17T17:26:55.154Z",
+        "detailSelectedAt": "2026-12-17T17:32:47.130Z",
+        "detailFetchedAt": "2026-12-17T17:35:03.233Z",
+        "firstReferenceFoundAt": null,
+        "firstDecisionAt": null,
+        "firstWatchOrBetterAt": null,
+        "firstStrongAt": null,
+        "firstBlastAt": null,
+        "detailDeferredRunsBeforeSelection": 0
+      }
+    },
+    {
+      "detailSchemaVersion": 5,
+      "id": "IDJLyco",
+      "url": "https://www.olx.pt/d/anuncio/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-IDJLyco.html",
+      "title": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2",
+      "description": "Jogo The Legend of Zelda: Breath of the Wild para Nintendo Switch 2. Em perfeito estado, como novo. Caixa e cartucho em excelente estado. Jogo totalmente funcional. Vendo porque já não jogo. Entrego em mãos no Funchal.",
+      "price": 60,
+      "currency": "EUR",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/h47ukyb26b421-PT/image",
+      "images": [
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h47ukyb26b421-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/333yiysxgcjn-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/hwhl9sooofml3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/h47ukyb26b421-PT/image;s=1200x0"
+      ],
+      "availability": "https://schema.org/InStock",
+      "location": "",
+      "publishedAt": null,
+      "fetchedAt": "2026-12-17T17:34:19.094Z",
+      "listingEvidence": {
+        "schemaVersion": 5,
+        "advertisedTitle": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2",
+        "advertisedPlatform": "Switch",
+        "advertisedPrice": 60,
+        "currency": "EUR",
+        "description": "Jogo The Legend of Zelda: Breath of the Wild para Nintendo Switch 2. Em perfeito estado, como novo. Caixa e cartucho em excelente estado. Jogo totalmente funcional. Vendo porque já não jogo. Entrego em mãos no Funchal.",
+        "images": [
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h47ukyb26b421-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/333yiysxgcjn-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/hwhl9sooofml3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/h47ukyb26b421-PT/image;s=1200x0"
+        ],
+        "textEvidence": {
+          "bundle": false,
+          "perItemPrice": null,
+          "materialFromPhotos": false,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
+          "positiveVisualInclusion": false,
+          "exclusions": []
+        },
+        "visualEvidence": [],
+        "visualTitle": null,
+        "visualPlatform": null,
+        "visualEdition": null,
+        "visualRegion": null,
+        "visualConfidence": null,
+        "identityStatus": "unresolved",
+        "identityReasons": [],
+        "identity": {
+          "policyVersion": "identity-v1",
+          "advertisedTitle": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2",
+          "advertisedPlatform": "Switch",
+          "visualTitle": null,
+          "visualPlatform": null,
+          "visualEdition": null,
+          "visualRegion": null,
+          "visualConfidence": null,
+          "status": "unresolved",
+          "reasons": []
+        },
+        "conflicts": [],
+        "confidence": "text-only",
+        "visualEvidenceStatus": "deferred",
+        "visualEvidenceError": "OLX visual analysis deferred: Gemini API request budget exhausted for this run"
+      },
+      "platform": "Switch",
+      "identifiedTarget": "Switch",
+      "identificationConfidence": "high",
+      "identificationEvidence": "title",
+      "discoveryPriority": 40,
+      "identifiedTargetPriority": 105,
+      "matchedQueryEvidence": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch",
+          "overlapTerms": [
+            "switch"
+          ],
+          "confidenceBonus": 5
+        }
+      ],
+      "dealType": "Single",
+      "priority": 105,
+      "dealScore": 40,
+      "effectivePrice": 60,
+      "priceNote": null,
+      "priceInterpretation": {
+        "advertisedPrice": 60,
+        "effectivePrice": 60,
+        "saleMode": "advertised",
+        "note": null
+      },
+      "skipAutomatedValuation": false,
+      "triageVersion": 4,
+      "searchMatches": [
+        {
+          "label": "Switch",
+          "query": "jogos nintendo switch"
+        }
+      ],
+      "verdict": "REVIEW",
+      "rejectReasons": [],
+      "qualityFilterVersion": 5,
+      "observedQualityVersion": 6,
+      "detailStatus": "available",
+      "evaluationConfidence": "description-aware",
+      "descriptionEvidence": {
+        "detailStatus": "available",
+        "evaluationConfidence": "description-aware",
+        "functionalStatus": "functional",
+        "headlinePriceEur": 60,
+        "headlineVariantStatus": "unknown",
+        "effectivePriceEur": 60,
+        "completeness": "not-explicit",
+        "missingAccessories": [],
+        "priceVariants": [],
+        "conditionNotes": [],
+        "recommendationBlocked": false,
+        "blockerReason": null
+      },
+      "dealTiming": {
+        "version": 1,
+        "firstDirectObservedAt": "2026-12-17T17:26:55.154Z",
+        "detailSelectedAt": "2026-12-17T17:32:47.130Z",
+        "detailFetchedAt": "2026-12-17T17:34:19.094Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -818,5 +2131,5 @@
       }
     }
   ],
-  "generationId": "da05565d-4057-48ca-b4f0-24de826a6766"
+  "generationId": "d0ca20df-3d49-492d-95ac-48818a9930ec"
 }

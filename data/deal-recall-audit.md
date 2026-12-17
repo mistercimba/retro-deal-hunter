@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-17T17:24:58.338Z
+Generated: 2026-12-17T17:36:17.024Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 13; selected 13; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 4; selected 4; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -440,6 +440,7 @@ Reconciled: eligible true; selected true; deferred true
 | [lote de jogos ps2](https://www.olx.pt/d/anuncio/lote-de-jogos-ps2-IDAG8eu.html) | PS1/PS2, Bundles, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Zelda breath of the wild](https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJCqs3.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Zelda " The legend of breath of the wild"](https://www.olx.pt/d/anuncio/zelda-the-legend-of-breath-of-the-wild-IDJEwWM.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
+| [3 jogos nintendo 3ds.(posso vender os jogos em separado tbm)](https://www.olx.pt/d/anuncio/3-jogos-nintendo-3ds-posso-vender-os-jogos-em-separado-tbm-IDJbA9s.html) | Bundles, High Priority | 2026-12-17T14:25:48.638Z | 2026-12-17T17:32:47.130Z | 3.116 | 1 | 🔥 Strong Deal | detail-queue-capacity |
 | [The legend of Zelda Echoes of Wisdom - Nintendo Switch - Jogo - 24H Envio](https://www.olx.pt/d/anuncio/the-legend-of-zelda-echoes-of-wisdom-nintendo-switch-jogo-24h-envio-IDJLtNm.html) | Zelda, High Priority | 2026-12-16T14:25:44.680Z | 2026-12-16T17:32:36.993Z | 3.115 | 1 | Pass | detail-queue-capacity |
 | [PS2 lote de jogos](https://www.olx.pt/d/anuncio/ps2-lote-de-jogos-IDJLtSj.html) | PS1/PS2, Bundles, High Priority | 2026-12-16T14:25:44.680Z | 2026-12-16T17:32:36.993Z | 3.115 | 1 | — | detail-queue-capacity |
 | [Lote de jogos Ps2](https://www.olx.pt/d/anuncio/lote-de-jogos-ps2-IDJLtTZ.html) | PS1/PS2, Bundles, High Priority | 2026-12-16T14:25:44.680Z | 2026-12-16T17:32:36.993Z | 3.115 | 1 | — | detail-queue-capacity |
@@ -489,33 +490,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 0
-- **Current post-deploy instrumented rows:** 0
+- **Current known timing rows:** 4
+- **Current post-deploy instrumented rows:** 4
 - **Persisted snapshot/history rows considered:** 1182
-- **Known timing timelines (historical + rigorous):** 815
+- **Known timing timelines (historical + rigorous):** 819
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 751
-- **Complete T0 → T4 timelines:** 95 / 30 minimum
+- **Unique post-deploy instrumented timelines:** 755
+- **Complete T0 → T4 timelines:** 97 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 751 | 95 | 27.8% | 74.011 | 77.04 |
-| High Priority | 668 | 73 | 29.2% | 63.972 | 50.142 |
+| All eligible | 755 | 97 | 28.1% | 74.011 | 77.04 |
+| High Priority | 672 | 75 | 29.5% | 62.005 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
-| Zelda | 197 | 62 | 55.8% | 6.219 | 12.229 |
+| Zelda | 198 | 63 | 56.1% | 6.219 | 12.229 |
 | GameCube | 6 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 221 | 0 | 19.0% | 78.009 | 126.312 |
-| Bundles | 465 | 14 | 20.0% | 71.959 | 144.226 |
+| Bundles | 468 | 15 | 20.3% | 71.959 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 13
-- **selected_total:** 13
+- **eligible_total:** 4
+- **selected_total:** 4
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 5
-- **fresh_unattempted_selected:** 5
+- **fresh_unattempted_total:** 4
+- **fresh_unattempted_selected:** 4
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -529,27 +530,27 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 3
+- **bundle_deferred:** 2
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 8
+- **eligible_retry_state_partial_bundle:** 0
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 8
-- **retry_selected_share:** 0.6154
+- **retry_selected_total:** 0
+- **retry_selected_share:** 0
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 11 | 0 | 0 | 0 | 0.02 |
-| queue_to_first_valuation_attempt | 13 | 0 | 0 | 0.01 | 0.01 |
-| discovery_to_first_reference_found | 95 | 3.29 | 12.17 | 44.11 | 213.19 |
-| discovery_to_shortlist_watch_or_better | 17 | 6.19 | 24.2 | 45.14 | 77.04 |
-| t0_to_t1_detail_selection | 751 | 6.11 | 21.59 | 74.01 | 1752.08 |
-| t1_to_t2_detail_fetch | 751 | 0.03 | 0.05 | 0.06 | 329.99 |
-| t2_to_t3_first_reference | 95 | 0.06 | 0.09 | 3.02 | 99.04 |
-| t3_to_t4_final_decision | 95 | 0 | 0 | 0 | 0 |
-| t0_to_t4_time_to_deal | 303 | 6.19 | 36.17 | 77.04 | 1752.13 |
+| discovery_to_queue | 4 | 0.02 | 0.03 | 0.04 | 0.04 |
+| queue_to_first_valuation_attempt | 4 | 0 | 0 | 0 | 0 |
+| discovery_to_first_reference_found | 97 | 3.17 | 9.11 | 44.11 | 213.19 |
+| discovery_to_shortlist_watch_or_better | 18 | 6.14 | 24.2 | 45.14 | 77.04 |
+| t0_to_t1_detail_selection | 755 | 6.11 | 21.59 | 74.01 | 1752.08 |
+| t1_to_t2_detail_fetch | 755 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t2_to_t3_first_reference | 97 | 0.06 | 0.09 | 3.02 | 99.04 |
+| t3_to_t4_final_decision | 97 | 0 | 0 | 0 | 0 |
+| t0_to_t4_time_to_deal | 305 | 6.19 | 36.16 | 77.04 | 1752.13 |
 
 ## PriceCharting backlog / debt
 
