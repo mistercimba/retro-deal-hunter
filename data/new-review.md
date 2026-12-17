@@ -1,35 +1,37 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-17T09:22:50.079Z
+Generated: 2026-12-17T11:23:24.008Z
 Detail provider: direct-browser
-New candidates received: 76
+New candidates received: 169
 Carried from previous queue: 299
-Review queue considered: 375
-Uncached candidates before retention: 374
+Review queue considered: 468
+Uncached candidates before retention: 467
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 74 (0 stale + 74 over capacity)
-Reviewed with item details: 0
-Enriched now: 0
+Evicted by queue retention: 167 (0 stale + 167 over capacity)
+Reviewed with item details: 1
+Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
 Skipped before detail request: 1
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 1
+Terminal detail failures evicted: 0
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-No queued candidates have item details available yet.
+| Target | Title | Price | Category | Platform check | Description | Seller | Link |
+|---|---|---:|---|---|---|---|---|
+| Zelda GBA SP | GameBoy advance sp zelda pack pokemon jaune | 200.00 EUR | — | GBA SP explicit/inferred in search listing | GameBoy advance sp zelda pack pokemon jaune - Bonjour je vend ce pack avec console zelda+ chargeur et pokemon jaune. quelques rayures sur la coque mais l'écran est en parfait état.vous pouvez contrôl… | — | [Open on Vinted](https://www.vinted.pt/items/11237017923-gameboy-advance-sp-zelda-pack-pokemon-jaune) |
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda collection edition game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES Game — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES Game — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche NES The Legend of Zelda GOLD — remains in bounded persistent queue; detail budget exhausted for this run
-- GameBoy advance sp zelda pack pokemon jaune — remains in bounded persistent queue; detail budget exhausted for this run
 - Console - Game Boy Advance SP Zelda Limited Edition - Nintendo - 2004 Vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -298,6 +300,7 @@ No queued candidates have item details available yet.
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- lot jeux game cube naruto 4 et bloody roar etreme hs gamecube japan — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
 - Mario Kart Double Dash! - GameCube - PAL FR - Version Pack - Boîte + Disque - Sans notice — remains in bounded persistent queue; detail budget exhausted for this run
@@ -310,6 +313,7 @@ No queued candidates have item details available yet.
 - Lot 2 jeux GameCube Japonais (NTSC-J) complets : Naruto 4 & Bleach GC — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot James bond 007 Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 2 jeux Nintendo GameCube : Bob l'Éponge le Film + Tetris Worlds (PAL FR) — remains in bounded persistent queue; detail budget exhausted for this run
+- Sonic Mega Collection – GameCube PAL complet – TBE — remains in bounded persistent queue; detail budget exhausted for this run
 - The légend of Zelda collection en us — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 5 jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jeux Seigneur des anneaux Gamecube PAL FR🇫🇷 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,13 +325,7 @@ No queued candidates have item details available yet.
 - Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube lot — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda collector gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda Twilight princess GameCube PAL FR — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Detail errors
-
-- Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — Vinted public item returned HTTP 404; removed from persistent queue
 
 ## Skipped before details
 
-- Custodia per gioco PlayStation 1 — Obvious non-game/accessory/packaging listing
+- Chargeur secteur pour Nintendo ds lite — Obvious non-game/accessory/packaging listing
