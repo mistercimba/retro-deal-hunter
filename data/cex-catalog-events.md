@@ -1,6 +1,6 @@
 # CeX Portugal live catalog events
 
-Generated: 2026-12-17T13:41:24.809Z
+Generated: 2026-12-17T17:41:26.023Z
 Status: skipped
 Freshness: unavailable
 Catalog: 2026-12-16T06:54:12.401Z

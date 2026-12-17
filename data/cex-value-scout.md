@@ -1,6 +1,6 @@
 # CeX Portugal vs PriceCharting value scout
 
-Generated: 2026-12-17T13:41:24.099Z
+Generated: 2026-12-17T17:41:25.121Z
 CeX category source: live-facet
 CeX fetch completeness: 0/2159 (incomplete)
 CeX online-stock games: 0
@@ -11,13 +11,13 @@ PriceCharting local matches: 0
 PriceCharting local misses: 0
 PriceCharting HTTP requests: 0
 Marketplace reality policy: market-reality-v2
-Marketplace current observations: 742
+Marketplace current observations: 736
 Marketplace suppressed CeX opportunities: 0
 Marketplace suppressed for missing comparable coverage: 0
 Marketplace suppressed because a cheaper Vinted/OLX alternative exists: 0
 Marketplace HTTP requests: 0
 BUY: 0 | WATCH: 0
-USD→EUR: 0.93423
+USD→EUR: 0.93362
 
 > PriceCharting is only a theoretical PAL reference. A CeX BUY/WATCH is actionable only after at least one current exact, variant-safe Vinted/OLX comparable is validated. Zero comparables fail closed, and any cheaper comparable suppresses the CeX opportunity.
 
