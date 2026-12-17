@@ -1,13 +1,13 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-16T23:22:33.331Z
+Generated: 2026-12-17T07:23:25.538Z
 Detail provider: direct-browser
-New candidates received: 92
+New candidates received: 198
 Carried from previous queue: 299
-Review queue considered: 391
-Uncached candidates before retention: 391
+Review queue considered: 497
+Uncached candidates before retention: 497
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 91 (0 stale + 91 over capacity)
+Evicted by queue retention: 197 (0 stale + 197 over capacity)
 Reviewed with item details: 0
 Enriched now: 0
 Reused cached details: 0
@@ -31,7 +31,6 @@ No queued candidates have item details available yet.
 - Cartouche NES The Legend of Zelda GOLD — remains in bounded persistent queue; detail budget exhausted for this run
 - 🎮 pack collector zelda – nintendo switch 2 40 eme anniversaire + tears of the kingdom — remains in bounded persistent queue; detail budget exhausted for this run
 - Pack Console Nintendo Switch 2 Zelda 40e Anniversaire — remains in bounded persistent queue; detail budget exhausted for this run
-- Console complète Game Boy Advance Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - GameBoy advance sp zelda pack pokemon jaune — remains in bounded persistent queue; detail budget exhausted for this run
 - Console - Game Boy Advance SP Zelda Limited Edition - Nintendo - 2004 Vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel — remains in bounded persistent queue; detail budget exhausted for this run
@@ -274,6 +273,7 @@ No queued candidates have item details available yet.
 - Jeu sonic mega collection 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Carte mémoire game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version américaine — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote retro GameCube para piezas, Genius PC y juegos PSP — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Gamecube version USA — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 3 Jeux Nintendo GameCube (Rayman 3, Spyro A Hero's Tail, Harry Potter) — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR (Star Wars, NFS Underground 2, Medal of Honor) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -299,8 +299,10 @@ No queued candidates have item details available yet.
 - 2 cartes mémoires pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux Nintendo GameCube PAL FR - Puyo Pop Fever, Prince of Persia, Bilbo — remains in bounded persistent queue; detail budget exhausted for this run
+- 2 cartes mémoire pour Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Sonic Mega Collection Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux gamecube en loose Résident Evil + Tales of symphonia — remains in bounded persistent queue; detail budget exhausted for this run
+- Mario Kart Double Dash! - GameCube - PAL FR - Version Pack - Boîte + Disque - Sans notice — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot Biohazard 1 & Biohazard 0 GameCube Japon NTSC-J Archicomplets CIB Goodies — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 13 boîtes de jeu gamecube officielles Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 jeux Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
@@ -321,9 +323,7 @@ No queued candidates have item details available yet.
 - Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube lot — remains in bounded persistent queue; detail budget exhausted for this run
-- Nintendo console Game Cube Violette (DOL-001 EUR) — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot de 3 jeux gamecube Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Detail errors
 
-- New 3DS XL Zelda écran IPS + 60 jeux installés — Vinted public item returned HTTP 404; removed from persistent queue
+- Console complète Game Boy Advance Zelda — Vinted public item returned HTTP 404; removed from persistent queue
