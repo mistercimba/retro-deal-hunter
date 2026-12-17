@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T14:37:41.184Z",
+    "generatedAt": "2026-12-17T15:24:25.094Z",
     "valuationReportPolicyVersion": "cexMatcher:m23|bundleParser:v5|pricechartingMatcher:pc3-local-first|pricechartingLocalMatcher:pc-local-7|valuation:v6|dealScore:v4",
     "valuationReportPolicyComponents": {
       "cexMatcher": "m23",
@@ -13,28 +13,29 @@
     "searchApi": "https://search.webuy.io/1/indexes/*/queries",
     "searchIndex": "prod_cex_pt",
     "matcherVersion": "m23",
-    "listingCount": 228,
-    "queryCount": 4,
-    "newRequestCount": 4,
-    "cacheHitCount": 0,
+    "listingCount": 233,
+    "queryCount": 11,
+    "newRequestCount": 0,
+    "cacheHitCount": 11,
     "errorCount": 0,
     "maxNewQueries": 40,
     "cacheTtlHours": 24,
     "queueSelection": {
-      "eligibleCount": 1,
-      "selectedCount": 1,
-      "currentRunPriorityEligible": 1,
-      "currentRunPrioritySelected": 1,
+      "eligibleCount": 5,
+      "selectedCount": 5,
+      "currentRunPriorityEligible": 2,
+      "currentRunPrioritySelected": 2,
       "currentRunPriorityDeferred": 0,
-      "neverAttemptedSelected": 1,
+      "neverAttemptedSelected": 2,
       "olderNeverAttemptedSelected": 0,
-      "retrySelectedTotal": 0,
-      "retrySelectedShare": 0,
+      "retrySelectedTotal": 3,
+      "retrySelectedShare": 0.6,
       "byRetryState": {
-        "pending": 1
+        "pending": 2,
+        "partial-bundle-coverage": 3
       },
       "bySource": {
-        "vinted": 1
+        "vinted": 5
       },
       "deferredByQueueCapacity": 0,
       "pricechartingRetryEligible": 0,
@@ -44,9 +45,7 @@
       "pricechartingRetryOverflowSelected": 0,
       "pricechartingRetryDeferredBySchedulingCap": 0,
       "nonBundleTargetRepairs": 0,
-      "cexHttpRequestsByRetryState": {
-        "pending": 4
-      },
+      "cexHttpRequestsByRetryState": {},
       "pricechartingHttpRequestsByQueueWork": {
         "new": 0,
         "retry": 0
@@ -58,7 +57,7 @@
       "mode": "local-first-readonly-legacy-cache-fallback",
       "configuredBudget": 0,
       "httpAttempts": 0,
-      "candidateCount": 4,
+      "candidateCount": 10,
       "localCatalogSkips": 0,
       "cacheHits": 0,
       "freshCacheHits": 0,
@@ -67,8 +66,8 @@
       "canonicalDirectFastPathHits": 0,
       "lowOpportunitySkips": 0,
       "dealDetectionNecessary": 0,
-      "httpAttemptsSaved": 4,
-      "cacheSkips": 4,
+      "httpAttemptsSaved": 10,
+      "cacheSkips": 10,
       "unsupportedSkips": 0,
       "successfulFills": 0,
       "completedNegatives": 0,
@@ -143359,8 +143358,4823 @@
       "pricechartingDeferred": false,
       "pricechartingError": false,
       "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11245093409",
+      "url": "https://www.vinted.pt/items/11245093409-lot-jeux-nintendo-3ds-et-ds-en-loose-2097-2098",
+      "title": "Lot jeux Nintendo 3ds et ds en loose #2097 #2098",
+      "description": "Lote completo confirmado por análise visual\n• 100 Livres Classiques\n• Professor Layton et le Masque des Miracles",
+      "platform": "3DS",
+      "price": 8,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "3ds",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "3DS is explicit in title",
+          "Bundle/lot signal in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot",
+          "May be loose/incomplete"
+        ]
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "100 Livres Classiques",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Professor Layton et le Masque des Miracles",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 8,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.25
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 8,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11245093409",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "100 Livres Classiques",
+          "platform": "3DS",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-17T11:24:40.654Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SNOK100LIVA",
+              "boxName": "Nokia 100, Livre A",
+              "categoryName": "Telemóveis - Livre",
+              "sellPrice": 28,
+              "cashPrice": 6,
+              "exchangePrice": 10,
+              "availability": [],
+              "stores": [],
+              "score": 33.3,
+              "titleScore": 0.333,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNOK100LIVA"
+            },
+            {
+              "boxId": "SNOK100LIBC",
+              "boxName": "Nokia 100, Livre C",
+              "categoryName": "Telemóveis - Livre",
+              "sellPrice": 22,
+              "cashPrice": 5,
+              "exchangePrice": 8,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Torres Vedras Arena Shopping"
+              ],
+              "score": 33.3,
+              "titleScore": 0.333,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNOK100LIBC"
+            },
+            {
+              "boxId": "SNOK100LIBB",
+              "boxName": "Nokia 100, Livre B",
+              "categoryName": "Telemóveis - Livre",
+              "sellPrice": 25,
+              "cashPrice": 6,
+              "exchangePrice": 9,
+              "availability": [],
+              "stores": [],
+              "score": 33.3,
+              "titleScore": 0.333,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNOK100LIBB"
+            },
+            {
+              "boxId": "SSPCF2PEPLIVA",
+              "boxName": "SPC Fortune 2 Pocket Edition Preto, Livre A",
+              "categoryName": "Telemóveis - Livre",
+              "sellPrice": 40,
+              "cashPrice": 22,
+              "exchangePrice": 27,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Almada Forum"
+              ],
+              "score": 0,
+              "titleScore": 0,
+              "platformMatch": false,
+              "productKind": null,
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SSPCF2PEPLIVA"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Professor Layton et le Masque des Miracles",
+          "platform": "3DS",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-17T11:24:42.213Z",
+          "confidence": "low",
+          "match": {
+            "boxId": "045496522704",
+            "boxName": "Professor Layton & The Miracle Mask",
+            "categoryName": "3DS Jogos",
+            "sellPrice": 32,
+            "cashPrice": 11,
+            "exchangePrice": 15,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Parque Nascente"
+            ],
+            "score": 66.4,
+            "titleScore": 0.364,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=045496522704"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "045496524753",
+              "boxName": "Professor Layton & The Azran Legacy",
+              "categoryName": "3DS Jogos",
+              "sellPrice": 60,
+              "cashPrice": 21,
+              "exchangePrice": 28,
+              "availability": [],
+              "stores": [],
+              "score": 66.4,
+              "titleScore": 0.364,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496524753"
+            },
+            {
+              "boxId": "0045496525255",
+              "boxName": "Professor Layton vs. Phoenix Wright",
+              "categoryName": "3DS Jogos",
+              "sellPrice": 85,
+              "cashPrice": 46,
+              "exchangePrice": 57,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Vila Real Nosso",
+                "Madeira Shopping",
+                "Forum Coimbra"
+              ],
+              "score": 63.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0045496525255"
+            },
+            {
+              "boxId": "045496740399",
+              "boxName": "Professor Layton & Pandora's Box",
+              "categoryName": "DS Jogos",
+              "sellPrice": 32,
+              "cashPrice": 11,
+              "exchangePrice": 15,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Ubbo",
+                "Rio Sul Shopping",
+                "Porto Santa Catarina",
+                "Aveiro",
+                "Coimbra",
+                "Porto Alameda",
+                "Olhao Algarve Outlet",
+                "Alegro Sintra",
+                "Almada Forum",
+                "Forum Viseu",
+                "Forum Coimbra",
+                "Glicínias Plaza",
+                "Braga Parque",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Avenida Sao Joao Da Madeira"
+              ],
+              "score": 40,
+              "titleScore": 0.4,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496740399"
+            },
+            {
+              "boxId": "045496741075",
+              "boxName": "Professor Layton & The Lost Future",
+              "categoryName": "DS Jogos",
+              "sellPrice": 25,
+              "cashPrice": 8,
+              "exchangePrice": 12,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Ubbo",
+                "Porto Alameda"
+              ],
+              "score": 36.4,
+              "titleScore": 0.364,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=045496741075"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 2,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 32,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 2,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 8,
+        "currency": "EUR",
+        "inferredCondition": "Loose",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93423
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 2,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "3DS",
+              "queryTitle": "100 Livres Classiques",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "3DS",
+              "queryTitle": "Professor Layton et le Masque des Miracles",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 2,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "100 Livres Classiques",
+              "platform": "3DS",
+              "condition": "Loose",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Professor Layton et le Masque des Miracles",
+              "platform": "3DS",
+              "condition": "Loose",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 2,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": 2,
+          "bundle": -5,
+          "targetPriority": 1,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "supported Nintendo priority contributes 1 point.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "supported Nintendo",
+          "inferredCondition": "Loose",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/2",
+          "cexIdentityMatchCoverage": "0/2",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/2",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11245054843",
+      "url": "https://www.vinted.pt/items/11245054843-lote-3-juegos-pro-evolution-soccer-ps2",
+      "title": "Lote 3 Juegos Pro Evolution Soccer (PS2)",
+      "description": "Lote completo confirmado por análise visual\n• PES 2010: Pro Evolution Soccer\n• Pro Evolution Soccer 2008\n• Pro Evolution Soccer 4",
+      "platform": "PS2",
+      "price": 12,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "bundle",
+        "confidence": "high",
+        "score": 140,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "Matched bundle/lot search",
+          "PS2 is explicit in title"
+        ],
+        "warnings": [
+          "Very low price: verify that this is the full game/lot"
+        ]
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "PES 2010: Pro Evolution Soccer",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Pro Evolution Soccer 2008",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Pro Evolution Soccer 4",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 12,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 4,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.25
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": true,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 12,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11245054843",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "PES 2010: Pro Evolution Soccer",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-17T11:24:41.046Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "4012927123218",
+            "boxName": "Pro Evolution Soccer 2010",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 10,
+            "cashPrice": 2,
+            "exchangePrice": 3,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Parque Nascente",
+              "Vila Real Nosso",
+              "Porto Alameda",
+              "Estacao Viana",
+              "Alegro Sintra",
+              "Forum Viseu",
+              "Ubbo",
+              "La Vie Funchal",
+              "Lisboa Chiado",
+              "Rio Sul Shopping",
+              "Avenida Sao Joao Da Madeira",
+              "Loures Shopping",
+              "Maia Shopping",
+              "Torres Vedras Arena Shopping",
+              "Aqua Portimao Shopping Centre",
+              "Forum Algarve",
+              "Barra Shopping",
+              "Leiria Shopping"
+            ],
+            "score": 118.9,
+            "titleScore": 0.889,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "2010"
+            ],
+            "resultNumbering": [
+              "2010"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=4012927123218"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "4012927051696",
+              "boxName": "Pro Evolution Soccer 2010",
+              "categoryName": "Playstation3 Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.1,
+              "exchangePrice": 0.2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Lisboa Chiado",
+                "La Vie Funchal",
+                "Ubbo",
+                "Forum Viseu",
+                "Forum Montijo",
+                "Almada Forum",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Olhao Algarve Outlet",
+                "Porto Alameda",
+                "Coimbra",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Vila Nova de Gaia Republica",
+                "Braga Avenida Central",
+                "Parque Nascente",
+                "Avenida Sao Joao Da Madeira",
+                "Barreiro B Planet",
+                "Oeiras Parque",
+                "Leiria Shopping",
+                "Barra Shopping",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Telheiras",
+                "Glicínias Plaza",
+                "Serra Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Torres Vedras Arena Shopping",
+                "Maia Shopping",
+                "Forum Castelo Branco",
+                "Loures Shopping",
+                "Forum Madeira"
+              ],
+              "score": 88.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2010"
+              ],
+              "resultNumbering": [
+                "2010"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927051696"
+            },
+            {
+              "boxId": "4012927064672",
+              "boxName": "Pro Evolution Soccer 2010",
+              "categoryName": "PSP Jogos",
+              "sellPrice": 4,
+              "cashPrice": 0.2,
+              "exchangePrice": 0.4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Guimaraes Shopping",
+                "Braga Avenida Central",
+                "Vila Nova de Gaia Republica",
+                "Aveiro",
+                "Porto Alameda",
+                "LA Vie Guarda",
+                "Alegro Sintra",
+                "Almada Forum",
+                "Lisboa Chiado",
+                "Barreiro B Planet",
+                "Avenida Sao Joao Da Madeira",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Madeira Shopping",
+                "Maia Shopping",
+                "Braga Parque",
+                "Torres Vedras Arena Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Leiria Shopping",
+                "Oeiras Parque",
+                "Rio Sul Shopping"
+              ],
+              "score": 88.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2010"
+              ],
+              "resultNumbering": [
+                "2010"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927064672"
+            },
+            {
+              "boxId": "4012927073438",
+              "boxName": "Pro Evolution Soccer 2010",
+              "categoryName": "PC Jogos",
+              "sellPrice": 5,
+              "cashPrice": 1.2,
+              "exchangePrice": 1.9,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Braga Avenida Central",
+                "LA Vie Guarda",
+                "Avenida Sao Joao Da Madeira",
+                "Barra Shopping"
+              ],
+              "score": 88.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2010"
+              ],
+              "resultNumbering": [
+                "2010"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927073438"
+            },
+            {
+              "boxId": "4012927092408",
+              "boxName": "Pro Evolution Soccer 2010",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 4,
+              "cashPrice": 0.9,
+              "exchangePrice": 1.5,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Coimbra",
+                "La Vie Funchal",
+                "Centro Vasco Da Gama"
+              ],
+              "score": 88.9,
+              "titleScore": 0.889,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2010"
+              ],
+              "resultNumbering": [
+                "2010"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927092408"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Pro Evolution Soccer 2008",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-16T18:23:39.494Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "4012927121085",
+            "boxName": "Pro Evolution Soccer 2008",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 3,
+            "cashPrice": 0.4,
+            "exchangePrice": 0.9,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Forum Castelo Branco",
+              "Serra Shopping",
+              "Telheiras",
+              "Forum Algarve",
+              "Centro Vasco Da Gama",
+              "Barra Shopping",
+              "Oeiras Parque",
+              "Parque Nascente",
+              "Torres Vedras Arena Shopping",
+              "Braga Parque",
+              "Maia Shopping",
+              "Avenida Sao Joao Da Madeira",
+              "Rio Sul Shopping",
+              "Ubbo",
+              "Almada Forum",
+              "Alegro Sintra",
+              "Estacao Viana",
+              "Vila Real Nosso",
+              "Lisboa Almirante",
+              "Braga Avenida Central"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "2008"
+            ],
+            "resultNumbering": [
+              "2008"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=4012927121085"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "4012927062821",
+              "boxName": "Pro Evolution Soccer 2008",
+              "categoryName": "PSP Jogos",
+              "sellPrice": 1,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Leiria Shopping",
+                "Forum Viseu",
+                "Ubbo",
+                "Barreiro B Planet",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Braga Parque"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2008"
+              ],
+              "resultNumbering": [
+                "2008"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927062821"
+            },
+            {
+              "boxId": "4012927090701",
+              "boxName": "Pro Evolution Soccer 2008",
+              "categoryName": "Wii Jogos",
+              "sellPrice": 1.5,
+              "cashPrice": 0.2,
+              "exchangePrice": 0.4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Oeiras Parque",
+                "Telheiras",
+                "Avenida Sao Joao Da Madeira",
+                "Almada Forum",
+                "Vila Real Nosso",
+                "Coimbra",
+                "Lisboa Almirante",
+                "Braga Avenida Central",
+                "Porto Santa Catarina"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2008"
+              ],
+              "resultNumbering": [
+                "2008"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927090701"
+            },
+            {
+              "boxId": "4012927082393",
+              "boxName": "Pro Evolution Soccer 2008",
+              "categoryName": "DS Jogos",
+              "sellPrice": 6,
+              "cashPrice": 2,
+              "exchangePrice": 2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Rio Sul Shopping",
+                "Parque Nascente",
+                "Glicínias Plaza",
+                "Aqua Portimao Shopping Centre",
+                "Vila Nova de Gaia Republica",
+                "Maia Shopping",
+                "Coimbra",
+                "Ubbo"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2008"
+              ],
+              "resultNumbering": [
+                "2008"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927082393"
+            },
+            {
+              "boxId": "4012927032732",
+              "boxName": "Pro Evolution Soccer 2008",
+              "categoryName": "Xbox 360 Jogos",
+              "sellPrice": 1,
+              "cashPrice": 0.01,
+              "exchangePrice": 0.1,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Coimbra",
+                "Braga Avenida Central",
+                "Oeiras Parque"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "2008"
+              ],
+              "resultNumbering": [
+                "2008"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927032732"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Pro Evolution Soccer 4",
+          "platform": "PS2",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-17T11:24:43.004Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "4012927026854",
+            "boxName": "Pro Evolution Soccer 4",
+            "categoryName": "Playstation2 Jogos",
+            "sellPrice": 3,
+            "cashPrice": 0.4,
+            "exchangePrice": 0.9,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Forum Madeira",
+              "Forum Viseu",
+              "Rio Sul Shopping",
+              "Barreiro B Planet",
+              "La Vie Funchal",
+              "Ubbo",
+              "Forum Montijo",
+              "Almada Forum",
+              "Alegro Sintra",
+              "LA Vie Guarda",
+              "Olhao Algarve Outlet",
+              "Vila Real Nosso",
+              "Aveiro",
+              "Forum Castelo Branco",
+              "Loures Shopping",
+              "Parque Nascente",
+              "Oeiras Parque",
+              "Leiria Shopping",
+              "Centro Vasco Da Gama",
+              "Forum Algarve",
+              "Telheiras",
+              "Serra Shopping",
+              "Aqua Portimao Shopping Centre",
+              "Torres Vedras Arena Shopping",
+              "Braga Parque",
+              "Maia Shopping",
+              "Madeira Shopping"
+            ],
+            "score": 145,
+            "titleScore": 1,
+            "platformMatch": true,
+            "productKind": "game",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [
+              "4"
+            ],
+            "resultNumbering": [
+              "4"
+            ],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "standard",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": null
+            },
+            "url": "https://pt.webuy.com/product-detail?id=4012927026854"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "4012927071199",
+              "boxName": "Pro Evolution Soccer 4",
+              "categoryName": "PC Jogos",
+              "sellPrice": 2,
+              "cashPrice": 0.3,
+              "exchangePrice": 0.6,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Loures Shopping",
+                "Oeiras Parque"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "4"
+              ],
+              "resultNumbering": [
+                "4"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927071199"
+            },
+            {
+              "boxId": "4012927031131",
+              "boxName": "Pro Evolution Soccer 4",
+              "categoryName": "Xbox Jogos",
+              "sellPrice": 1,
+              "cashPrice": 0.1,
+              "exchangePrice": 0.3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Barra Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Torres Vedras Arena Shopping"
+              ],
+              "score": 115,
+              "titleScore": 1,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [
+                "4"
+              ],
+              "resultNumbering": [
+                "4"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927031131"
+            },
+            {
+              "boxId": "4012927021521",
+              "boxName": "Pro Evolution Soccer",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 6,
+              "cashPrice": 0.9,
+              "exchangePrice": 1.8,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Porto Alameda",
+                "Alegro Sintra",
+                "Forum Montijo",
+                "Barreiro B Planet"
+              ],
+              "score": 90.7,
+              "titleScore": 0.857,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "4"
+              ],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927021521"
+            },
+            {
+              "boxId": "4012927120088",
+              "boxName": "Pro Evolution Soccer 6",
+              "categoryName": "Playstation2 Jogos",
+              "sellPrice": 10,
+              "cashPrice": 2,
+              "exchangePrice": 3,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Ubbo",
+                "Glicínias Plaza",
+                "Forum Viseu",
+                "Almada Forum",
+                "Guimaraes Shopping",
+                "Alegro Sintra",
+                "LA Vie Guarda",
+                "Olhao Algarve Outlet",
+                "Estacao Viana",
+                "Vila Real Nosso",
+                "Coimbra",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Braga Avenida Central",
+                "Porto Santa Catarina",
+                "Rio Sul Shopping",
+                "Parque Nascente",
+                "Oeiras Parque",
+                "Centro Vasco Da Gama",
+                "Forum Algarve",
+                "Forum Coimbra",
+                "Telheiras",
+                "Serra Shopping",
+                "Torres Vedras Arena Shopping",
+                "Braga Parque",
+                "Madeira Shopping",
+                "Forum Castelo Branco",
+                "Avenida Sao Joao Da Madeira",
+                "Barreiro B Planet",
+                "Aqua Portimao Shopping Centre"
+              ],
+              "score": 65,
+              "titleScore": 0.75,
+              "platformMatch": true,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": false,
+              "wantedNumbering": [
+                "4"
+              ],
+              "resultNumbering": [
+                "6"
+              ],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4012927120088"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 3,
+      "cexMatchedCount": 3,
+      "cexSellTotal": 16,
+      "cexCashTotal": 2.8,
+      "cexVoucherTotal": 4.8,
+      "cexBaselineSellTotal": 16,
+      "cexDiscountPct": 25,
+      "cexBaselineDiscountPct": 25,
+      "valuationQueueAttempts": 2,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 12,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93423
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 3,
+          "matchedCount": 3,
+          "usableCount": 0,
+          "fullMatchCoverage": true,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "PS2",
+              "queryTitle": "Pro Evolution Soccer 2010",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Pro Evolution Soccer 2010",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/pro-evolution-soccer-2010",
+              "looseUsd": 6.95,
+              "cibUsd": 8.47,
+              "newUsd": 30.3,
+              "looseEur": 6.49,
+              "cibEur": 7.91,
+              "newEur": 28.31,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Pro Evolution Soccer 2008",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Pro Evolution Soccer 2008",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/pro-evolution-soccer-2008",
+              "looseUsd": 3.32,
+              "cibUsd": 3.43,
+              "newUsd": 22.7,
+              "looseEur": 3.1,
+              "cibEur": 3.2,
+              "newEur": 21.21,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "PS2",
+              "queryTitle": "Pro Evolution Soccer 4",
+              "identitySource": "cex-high",
+              "matchFound": true,
+              "matchConfidence": "high",
+              "matchedBy": "title",
+              "localTitle": "Pro Evolution Soccer 4",
+              "localUrl": "https://www.pricecharting.com/game/pal-playstation-2/pro-evolution-soccer-4",
+              "looseUsd": 3.67,
+              "cibUsd": 3.89,
+              "newUsd": 9.93,
+              "looseEur": 3.43,
+              "cibEur": 3.63,
+              "newEur": 9.28,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": 16,
+          "identityCashTotal": 2.8,
+          "identityVoucherTotal": 4.8
+        },
+        "coverage": {
+          "targetCount": 3,
+          "cexIdentityExactCount": 3,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 3,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
+          "componentConditions": [
+            {
+              "query": "PES 2010: Pro Evolution Soccer",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Pro Evolution Soccer 2008",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Pro Evolution Soccer 4",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            }
+          ],
+          "cexConditionMismatchCount": 3,
+          "cexConditionMismatches": [
+            {
+              "query": "PES 2010: Pro Evolution Soccer",
+              "boxName": "Pro Evolution Soccer 2010",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            },
+            {
+              "query": "Pro Evolution Soccer 2008",
+              "boxName": "Pro Evolution Soccer 2008",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            },
+            {
+              "query": "Pro Evolution Soccer 4",
+              "boxName": "Pro Evolution Soccer 4",
+              "condition": "Unknown",
+              "variant": "standard",
+              "reason": "optical-condition-unknown"
+            }
+          ],
+          "provisionalReferenceEur": 16,
+          "provisionalReferenceSource": "CeX sell identity-only; condition verification required"
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 3,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 2,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "PS1/PS2 priority contributes 2 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "3 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "PS1/PS2",
+          "inferredCondition": "Unknown",
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/3",
+          "cexIdentityMatchCoverage": "3/3",
+          "cexConditionMismatchCount": 3,
+          "pricechartingCoverage": "0/3",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11247293719",
+      "url": "https://www.vinted.pt/items/11247293719-playstation-2",
+      "title": "PlayStation 2",
+      "description": "",
+      "platform": "PS2",
+      "price": 35,
+      "currency": "EUR",
+      "isBundle": false,
+      "sourceTriage": {
+        "category": "PS2 cheap console lead",
+        "confidence": "high",
+        "score": null,
+        "isBundle": false,
+        "isConsoleLead": true,
+        "reasons": [],
+        "warnings": []
+      },
+      "bundleParse": null,
+      "queueKey": "vinted:11247293719",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "PlayStation 2",
+          "platform": "PS2",
+          "expectedProductKind": "hardware",
+          "quantity": 1,
+          "fetchedAt": "2026-12-16T19:23:49.543Z",
+          "confidence": "high",
+          "match": {
+            "boxId": "01272031513821984",
+            "boxName": "PS2, Sem Caixa",
+            "categoryName": "Playstation2 Consolas",
+            "sellPrice": 145,
+            "cashPrice": 65,
+            "exchangePrice": 84,
+            "availability": [
+              "Disponível em loja",
+              "Disponível online"
+            ],
+            "stores": [
+              "Avenida Sao Joao Da Madeira",
+              "Braga Avenida Central",
+              "Vila Nova de Gaia Republica",
+              "Aveiro",
+              "LA Vie Guarda",
+              "Alegro Sintra",
+              "Almada Forum",
+              "Forum Montijo",
+              "Ubbo",
+              "La Vie Funchal",
+              "Madeira Shopping",
+              "Maia Shopping",
+              "Forum Coimbra",
+              "Forum Algarve",
+              "Centro Vasco Da Gama",
+              "Barra Shopping",
+              "Leiria Shopping",
+              "Oeiras Parque",
+              "Parque Nascente"
+            ],
+            "score": 110,
+            "titleScore": 0.8,
+            "platformMatch": true,
+            "productKind": "hardware",
+            "productKindMatch": true,
+            "hardwareModelMatch": true,
+            "mediumIdentityCoherent": true,
+            "editionExact": true,
+            "baselineOnly": false,
+            "missingEditionTerms": [],
+            "unexpectedEditionTerms": [],
+            "cameraVariantExact": true,
+            "cameraVariantReason": null,
+            "numberingExact": true,
+            "wantedNumbering": [],
+            "resultNumbering": [],
+            "variantSignals": {
+              "version": 1,
+              "edition": {
+                "flags": {
+                  "limited": false,
+                  "collector": false,
+                  "steel": false,
+                  "platinum": false,
+                  "playersChoice": false,
+                  "nintendoSelects": false,
+                  "essentials": false,
+                  "greatestHits": false,
+                  "nesClassics": false,
+                  "dayOne": false
+                },
+                "branded": [],
+                "premium": [],
+                "isStandard": true
+              },
+              "packaging": "loose",
+              "accessory": {
+                "camera": "unspecified",
+                "withoutGame": false
+              },
+              "hardwareModel": "ps2"
+            },
+            "url": "https://pt.webuy.com/product-detail?id=01272031513821984"
+          },
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SPS2SVIE001",
+              "boxName": "Playstation 2 S-Video Cable",
+              "categoryName": "Playstation2 Acessórios",
+              "sellPrice": 6,
+              "cashPrice": 1.4,
+              "exchangePrice": 2,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Leiria Shopping"
+              ],
+              "score": 125,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps2"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SPS2SVIE001"
+            },
+            {
+              "boxId": "4948872800204",
+              "boxName": "Playstation 2 Memory Card",
+              "categoryName": "Playstation2 Acessórios",
+              "sellPrice": 12,
+              "cashPrice": 2,
+              "exchangePrice": 4,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Forum Coimbra",
+                "Guimaraes Shopping",
+                "Forum Algarve",
+                "Centro Vasco Da Gama",
+                "Barra Shopping",
+                "Leiria Shopping",
+                "Oeiras Parque",
+                "LA Vie Guarda",
+                "Olhao Algarve Outlet",
+                "Estacao Viana",
+                "Vila Real Nosso",
+                "Coimbra",
+                "Aveiro",
+                "Lisboa Almirante",
+                "Vila Nova de Gaia Republica",
+                "Braga Avenida Central",
+                "Parque Nascente",
+                "Glicínias Plaza",
+                "Forum Viseu",
+                "Telheiras",
+                "Forum Montijo",
+                "Alegro Sintra",
+                "Ubbo",
+                "La Vie Funchal",
+                "Lisboa Chiado",
+                "Barreiro B Planet",
+                "Rio Sul Shopping",
+                "Avenida Sao Joao Da Madeira",
+                "Loures Shopping",
+                "Forum Castelo Branco",
+                "Madeira Shopping",
+                "Maia Shopping",
+                "Braga Parque",
+                "Torres Vedras Arena Shopping",
+                "Aqua Portimao Shopping Centre",
+                "Forum Madeira",
+                "Serra Shopping"
+              ],
+              "score": 125,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps2"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=4948872800204"
+            },
+            {
+              "boxId": "SPS2DUASHOCONP",
+              "boxName": "Official Sony PlayStation 2 DualShock 2 Controller - Prateado, B",
+              "categoryName": "Playstation2 Comandos",
+              "sellPrice": 55,
+              "cashPrice": 24,
+              "exchangePrice": 31,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Telheiras",
+                "Coimbra",
+                "Porto Alameda",
+                "LA Vie Guarda",
+                "Ubbo",
+                "Maia Shopping",
+                "Forum Algarve",
+                "Leiria Shopping",
+                "Parque Nascente"
+              ],
+              "score": 125,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps2"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SPS2DUASHOCONP"
+            },
+            {
+              "boxId": "711719706304",
+              "boxName": "Official Sony PlayStation 2 DualShock 2 Controller - Azul, B",
+              "categoryName": "Playstation2 Comandos",
+              "sellPrice": 58,
+              "cashPrice": 26,
+              "exchangePrice": 33,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Telheiras",
+                "Ubbo",
+                "Alegro Sintra"
+              ],
+              "score": 125,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "ps2"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=711719706304"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 1,
+      "cexMatchedCount": 1,
+      "cexSellTotal": 145,
+      "cexCashTotal": 65,
+      "cexVoucherTotal": 84,
+      "cexBaselineSellTotal": 145,
+      "cexDiscountPct": 75.9,
+      "cexBaselineDiscountPct": 75.9,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 0,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 35,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93423
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 1,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "PS2",
+              "queryTitle": "PS2, Sem Caixa",
+              "identitySource": "cex-high",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": 145,
+          "identityCashTotal": 65,
+          "identityVoucherTotal": 84
+        },
+        "coverage": {
+          "targetCount": 1,
+          "cexIdentityExactCount": 1,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 1,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
+          "componentConditions": [
+            {
+              "query": "PlayStation 2",
+              "platform": "PS2",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            }
+          ],
+          "cexConditionMismatchCount": 1,
+          "cexConditionMismatches": [
+            {
+              "query": "PlayStation 2",
+              "boxName": "PS2, Sem Caixa",
+              "condition": "Unknown",
+              "variant": "loose",
+              "reason": "optical-condition-unknown"
+            }
+          ],
+          "provisionalReferenceEur": 145,
+          "provisionalReferenceSource": "CeX sell identity-only; condition verification required"
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 1,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": 0,
+          "targetPriority": 2,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "PS1/PS2 priority contributes 2 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit.",
+          "Identity-only CeX economics justify a condition-verification Watch, not an automated buy recommendation."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "1 CeX identity match(es) were excluded because the listing condition is incompatible with the CeX packaging variant.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified.",
+          "Games-only buyer profile suppresses ordinary console hardware."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "console",
+          "specialHardware": false,
+          "allowAlert": false,
+          "reason": "ordinary-console-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "PS1/PS2",
+          "inferredCondition": "Unknown",
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/1",
+          "cexIdentityMatchCoverage": "1/1",
+          "cexConditionMismatchCount": 1,
+          "pricechartingCoverage": "0/1",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": false,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": true,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "console",
+          "buyerProfileAllowsAlert": false,
+          "listingContents": "unknown"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11247047745",
+      "url": "https://www.vinted.pt/items/11247047745-console-de-jeux-game-cube",
+      "title": "Console de jeux Game Cube",
+      "description": "Lote completo confirmado por análise visual\n• Nintendo GameCube Controller\n• Nintendo GameCube Console",
+      "platform": "GameCube",
+      "price": 100,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "gamecube",
+        "confidence": "high",
+        "score": 108,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "GameCube is explicit in title",
+          "Bundle/lot signal in title",
+          "GameCube is explicit in visual evidence"
+        ],
+        "warnings": []
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Nintendo GameCube Controller",
+            "quantity": 1,
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Nintendo GameCube Console",
+            "quantity": 1,
+            "platform": "GameCube",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 2,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 100,
+        "signals": {
+          "totalUnits": 2,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 50,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.02
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 100,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11247047745",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Nintendo GameCube Controller",
+          "platform": "GameCube",
+          "expectedProductKind": "accessory",
+          "quantity": 1,
+          "fetchedAt": "2026-12-17T13:24:05.463Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "0454969500WBC",
+              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, C",
+              "categoryName": "GameCube Comandos",
+              "sellPrice": 135,
+              "cashPrice": 85,
+              "exchangePrice": 98,
+              "availability": [],
+              "stores": [],
+              "score": 63.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0454969500WBC"
+            },
+            {
+              "boxId": "0454969500WBA",
+              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, A",
+              "categoryName": "GameCube Comandos",
+              "sellPrice": 165,
+              "cashPrice": 103,
+              "exchangePrice": 120,
+              "availability": [],
+              "stores": [],
+              "score": 63.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0454969500WBA"
+            },
+            {
+              "boxId": "0454969500WB",
+              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, B",
+              "categoryName": "GameCube Comandos",
+              "sellPrice": 150,
+              "cashPrice": 94,
+              "exchangePrice": 109,
+              "availability": [],
+              "stores": [],
+              "score": 63.3,
+              "titleScore": 0.333,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0454969500WB"
+            },
+            {
+              "boxId": "0454969500WYC",
+              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, C",
+              "categoryName": "GameCube Comandos",
+              "sellPrice": 135,
+              "cashPrice": 85,
+              "exchangePrice": 98,
+              "availability": [],
+              "stores": [],
+              "score": 58.6,
+              "titleScore": 0.286,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0454969500WYC"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Nintendo GameCube Console",
+          "platform": "GameCube",
+          "expectedProductKind": "hardware",
+          "quantity": 1,
+          "fetchedAt": "2026-12-17T13:24:06.339Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "0454969500WYC",
+              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, C",
+              "categoryName": "GameCube Comandos",
+              "sellPrice": 135,
+              "cashPrice": 85,
+              "exchangePrice": 98,
+              "availability": [],
+              "stores": [],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "gamecube"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0454969500WYC"
+            },
+            {
+              "boxId": "0454969500WYA",
+              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, A",
+              "categoryName": "GameCube Comandos",
+              "sellPrice": 165,
+              "cashPrice": 103,
+              "exchangePrice": 120,
+              "availability": [],
+              "stores": [],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "gamecube"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0454969500WYA"
+            },
+            {
+              "boxId": "0454969500WY",
+              "boxName": "Oficial Gamecube Club Nintendo Wario Amarelo/Purpura Controller, B",
+              "categoryName": "GameCube Comandos",
+              "sellPrice": 150,
+              "cashPrice": 94,
+              "exchangePrice": 109,
+              "availability": [],
+              "stores": [],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "gamecube"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0454969500WY"
+            },
+            {
+              "boxId": "0454969500WBC",
+              "boxName": "Oficial Gamecube Club Nintendo Branco/Azul Controller, C",
+              "categoryName": "GameCube Comandos",
+              "sellPrice": 135,
+              "cashPrice": 85,
+              "exchangePrice": 98,
+              "availability": [],
+              "stores": [],
+              "score": 110,
+              "titleScore": 0.8,
+              "platformMatch": true,
+              "productKind": "accessory",
+              "productKindMatch": false,
+              "hardwareModelMatch": false,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": "gamecube"
+              },
+              "url": "https://pt.webuy.com/product-detail?id=0454969500WBC"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 2,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 0,
+      "valuationQueueState": "pending",
+      "cexHttpAttempts": 0,
+      "pricechartingNeededForDealDetection": false,
+      "valuation": {
+        "askPrice": 100,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 0,
+          "remoteFallbackCount": 0,
+          "references": [],
+          "fxRate": 0.93423
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 2,
+          "matchedCount": 0,
+          "usableCount": 0,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Unknown",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "GameCube",
+              "queryTitle": "Nintendo GameCube Controller",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "GameCube",
+              "queryTitle": "Nintendo GameCube Console",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Unknown",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 2,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 0,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 0,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "optical",
+          "conditionVerificationRequired": true,
+          "componentConditions": [
+            {
+              "query": "Nintendo GameCube Controller",
+              "platform": "GameCube",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            },
+            {
+              "query": "Nintendo GameCube Console",
+              "platform": "GameCube",
+              "condition": "Unknown",
+              "mediaType": "optical",
+              "pricechartingCondition": "Unknown"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 2,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": -1,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 4,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "GameCube priority contributes 4 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded.",
+          "Optical-media condition is Unknown; Strong/GRANDA BLAST is blocked until completeness is verified.",
+          "Games-only buyer profile suppresses this ordinary mixed console bundle because the included games alone do not clear the normal deal threshold."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "mixed-bundle",
+          "specialHardware": false,
+          "allowAlert": false,
+          "reason": "mixed-console-bundle-games-insufficient",
+          "gamesOnlyClass": "Pass"
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "GameCube",
+          "inferredCondition": "Unknown",
+          "mediaType": "optical",
+          "conditionCompatible": false,
+          "conditionVerificationRequired": true,
+          "hardConstraintBlocked": true,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/2",
+          "cexIdentityMatchCoverage": "0/2",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "0/2",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "mixed-bundle",
+          "buyerProfileAllowsAlert": false,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
+    },
+    {
+      "source": "vinted",
+      "id": "11237017923",
+      "url": "https://www.vinted.pt/items/11237017923-gameboy-advance-sp-zelda-pack-pokemon-jaune",
+      "title": "GameBoy advance sp zelda pack pokemon jaune",
+      "description": "Lote completo confirmado por análise visual\n• Game Boy Advance SP AC Charger\n• Game Boy Advance SP Zelda Edition\n• Pokemon Yellow",
+      "platform": "GBA SP",
+      "price": 200,
+      "currency": "EUR",
+      "isBundle": true,
+      "sourceTriage": {
+        "category": "zelda-gba-sp",
+        "confidence": "high",
+        "score": 122,
+        "isBundle": true,
+        "isConsoleLead": false,
+        "reasons": [
+          "GBA SP is explicit in title",
+          "GBA SP is explicit in title evidence",
+          "GBA SP is explicit in visual evidence"
+        ],
+        "warnings": []
+      },
+      "bundleParse": {
+        "components": [
+          {
+            "title": "Game Boy Advance SP AC Charger",
+            "quantity": 1,
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Game Boy Advance SP Zelda Edition",
+            "quantity": 1,
+            "platform": "GBA",
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          },
+          {
+            "title": "Pokemon Yellow",
+            "quantity": 1,
+            "platform": null,
+            "completeness": "Unknown",
+            "mediaCondition": "unknown",
+            "condition": "Unknown",
+            "confidence": "low"
+          }
+        ],
+        "parsedComponentCount": 3,
+        "truncated": false,
+        "saleMode": "whole-lot",
+        "confidence": "high",
+        "format": "bullet",
+        "warnings": [],
+        "marketplace": "vinted",
+        "effectiveListingPrice": 200,
+        "signals": {
+          "totalUnits": 3,
+          "boxedUnits": 0,
+          "bundleUnitPrice": 66.67,
+          "boxedUnitPrice": null,
+          "identifiedValueDensity": 0.015
+        },
+        "evidence": {
+          "positive": {
+            "titleLedLot": false,
+            "explicitQuantityInventory": null,
+            "titleQuantityInventory": null,
+            "descriptionQuantityInventory": null,
+            "quantitySignalsConflict": false,
+            "listingWideAskingPrice": 200,
+            "componentListMatchesTitle": true
+          },
+          "negative": []
+        }
+      },
+      "queueKey": "vinted:11237017923",
+      "availability": null,
+      "lookups": [
+        {
+          "query": "Game Boy Advance SP AC Charger",
+          "platform": "GBA",
+          "expectedProductKind": "accessory",
+          "quantity": 1,
+          "fetchedAt": "2026-12-17T11:24:41.824Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SNINGBAAC001",
+              "boxName": "Game Boy Advance AC-DC Adaptador",
+              "categoryName": "GBA Acessórios",
+              "sellPrice": 25,
+              "cashPrice": 11,
+              "exchangePrice": 14,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Centro Vasco Da Gama"
+              ],
+              "score": 33.3,
+              "titleScore": 0.333,
+              "platformMatch": false,
+              "productKind": "accessory",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBAAC001"
+            },
+            {
+              "boxId": "SNINGBACSPCS002",
+              "boxName": "Gameboy Advance, SP AGS-001, Prateado, Sem Caixa",
+              "categoryName": "GBA Consolas",
+              "sellPrice": 180,
+              "cashPrice": 99,
+              "exchangePrice": 122,
+              "availability": [],
+              "stores": [],
+              "score": 28.6,
+              "titleScore": 0.286,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPCS002"
+            },
+            {
+              "boxId": "SNINGBACSPPP002",
+              "boxName": "Gameboy Advance, SP AGS-001, Rosa, Sem Caixa",
+              "categoryName": "GBA Consolas",
+              "sellPrice": 120,
+              "cashPrice": 66,
+              "exchangePrice": 81,
+              "availability": [],
+              "stores": [],
+              "score": 28.6,
+              "titleScore": 0.286,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPPP002"
+            },
+            {
+              "boxId": "SNINGBACSPSB002",
+              "boxName": "Gameboy Advance, SP AGS-001, Preto, Sem Caixa",
+              "categoryName": "GBA Consolas",
+              "sellPrice": 170,
+              "cashPrice": 93,
+              "exchangePrice": 115,
+              "availability": [],
+              "stores": [],
+              "score": 28.6,
+              "titleScore": 0.286,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPSB002"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Game Boy Advance SP Zelda Edition",
+          "platform": "GBA",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-17T11:24:42.620Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SNINGBACSPZG002",
+              "boxName": "Gameboy Advance, SP AGS-001, Zelda Ed. Limitada (Sin Juego), Sem Caixa",
+              "categoryName": "GBA Consolas",
+              "sellPrice": 165,
+              "cashPrice": 90,
+              "exchangePrice": 112,
+              "availability": [],
+              "stores": [],
+              "score": 40,
+              "titleScore": 0.4,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPZG002"
+            },
+            {
+              "boxId": "SNINGBACSPZG001",
+              "boxName": "Gameboy Advance, SP AGS-001, Zelda Ed. Limitada (Sin Juego), Caixa",
+              "categoryName": "GBA Consolas",
+              "sellPrice": 290,
+              "cashPrice": 182,
+              "exchangePrice": 211,
+              "availability": [],
+              "stores": [],
+              "score": 40,
+              "titleScore": 0.4,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPZG001"
+            },
+            {
+              "boxId": "SNINGBACSPZG003",
+              "boxName": "Gameboy Advance, SP AGS-001, Zelda Ed. Limitada (Sin Juego), Descontada",
+              "categoryName": "GBA Consolas",
+              "sellPrice": 155,
+              "cashPrice": 85,
+              "exchangePrice": 105,
+              "availability": [],
+              "stores": [],
+              "score": 36.4,
+              "titleScore": 0.364,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPZG003"
+            },
+            {
+              "boxId": "SNINGBACSPCS002",
+              "boxName": "Gameboy Advance, SP AGS-001, Prateado, Sem Caixa",
+              "categoryName": "GBA Consolas",
+              "sellPrice": 180,
+              "cashPrice": 99,
+              "exchangePrice": 122,
+              "availability": [],
+              "stores": [],
+              "score": 33.3,
+              "titleScore": 0.333,
+              "platformMatch": false,
+              "productKind": "hardware",
+              "productKindMatch": false,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SNINGBACSPCS002"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        },
+        {
+          "query": "Pokemon Yellow",
+          "platform": "GBA SP",
+          "expectedProductKind": "game",
+          "quantity": 1,
+          "fetchedAt": "2026-12-17T11:24:43.399Z",
+          "confidence": "none",
+          "match": null,
+          "baseline": null,
+          "alternatives": [
+            {
+              "boxId": "SGBOS308C",
+              "boxName": "Pokemon: Yellow Version: Special Pikachu Edition, Sem Caixa",
+              "categoryName": "Game Boy Jogos",
+              "sellPrice": 48,
+              "cashPrice": 21,
+              "exchangePrice": 27,
+              "availability": [
+                "Disponível em loja",
+                "Disponível online"
+              ],
+              "stores": [
+                "Barra Shopping",
+                "Forum Algarve"
+              ],
+              "score": 72.1,
+              "titleScore": 0.571,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "loose",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBOS308C"
+            },
+            {
+              "boxId": "SGBOS308B",
+              "boxName": "Pokemon: Yellow Version: Special Pikachu Edition, Sem Manual, Caixa",
+              "categoryName": "Game Boy Jogos",
+              "sellPrice": 130,
+              "cashPrice": 81,
+              "exchangePrice": 94,
+              "availability": [],
+              "stores": [],
+              "score": 65,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed-no-manual",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBOS308B"
+            },
+            {
+              "boxId": "SGBOS308AB",
+              "boxName": "Pokemon: Yellow Version: Special Pikachu Edition, + Manual, Caixa",
+              "categoryName": "Game Boy Jogos",
+              "sellPrice": 210,
+              "cashPrice": 132,
+              "exchangePrice": 153,
+              "availability": [],
+              "stores": [],
+              "score": 65,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "boxed",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBOS308AB"
+            },
+            {
+              "boxId": "SGBOS308A",
+              "boxName": "Pokemon: Yellow Version: Special Pikachu Edition, Perfeito",
+              "categoryName": "Game Boy Jogos",
+              "sellPrice": 275,
+              "cashPrice": 173,
+              "exchangePrice": 200,
+              "availability": [],
+              "stores": [],
+              "score": 65,
+              "titleScore": 0.5,
+              "platformMatch": false,
+              "productKind": "game",
+              "productKindMatch": true,
+              "hardwareModelMatch": true,
+              "mediumIdentityCoherent": true,
+              "editionExact": true,
+              "baselineOnly": false,
+              "missingEditionTerms": [],
+              "unexpectedEditionTerms": [],
+              "cameraVariantExact": true,
+              "cameraVariantReason": null,
+              "numberingExact": true,
+              "wantedNumbering": [],
+              "resultNumbering": [],
+              "variantSignals": {
+                "version": 1,
+                "edition": {
+                  "flags": {
+                    "limited": false,
+                    "collector": false,
+                    "steel": false,
+                    "platinum": false,
+                    "playersChoice": false,
+                    "nintendoSelects": false,
+                    "essentials": false,
+                    "greatestHits": false,
+                    "nesClassics": false,
+                    "dayOne": false
+                  },
+                  "branded": [],
+                  "premium": [],
+                  "isStandard": true
+                },
+                "packaging": "standard",
+                "accessory": {
+                  "camera": "unspecified",
+                  "withoutGame": false
+                },
+                "hardwareModel": null
+              },
+              "url": "https://pt.webuy.com/product-detail?id=SGBOS308A"
+            }
+          ],
+          "error": null,
+          "deferred": false
+        }
+      ],
+      "cexTargetCount": 3,
+      "cexMatchedCount": 0,
+      "cexSellTotal": null,
+      "cexCashTotal": null,
+      "cexVoucherTotal": null,
+      "cexBaselineSellTotal": 0,
+      "cexDiscountPct": null,
+      "cexBaselineDiscountPct": null,
+      "valuationQueueAttempts": 2,
+      "valuationQueueState": "partial-bundle-coverage",
+      "cexHttpAttempts": 0,
+      "pricechartingNeededForDealDetection": true,
+      "valuation": {
+        "askPrice": 200,
+        "currency": "EUR",
+        "inferredCondition": "Unknown",
+        "pricecharting": {
+          "mode": "local-first",
+          "looseEur": null,
+          "cibEur": null,
+          "newEur": null,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "localReferenceCount": 1,
+          "remoteFallbackCount": 0,
+          "references": [
+            {
+              "key": null,
+              "source": "local-pal-catalog",
+              "identitySource": "marketplace-query",
+              "title": "Gameboy Advance SP [Zelda Edition]",
+              "url": "https://www.pricecharting.com/game/pal-gameboy-advance/gameboy-advance-sp-zelda-edition",
+              "matchConfidence": "medium",
+              "matchedBy": "token-boundary-equivalent",
+              "looseEur": 130.91,
+              "cibEur": 818.36,
+              "newEur": 4194.08,
+              "selectedCondition": "Loose"
+            }
+          ],
+          "fxRate": 0.93423
+        },
+        "pricechartingLocalShadow": {
+          "mode": "local-first-comparison",
+          "catalogSource": "pricecharting-pal-local-snapshot",
+          "catalogGeneratedAt": "2026-12-02T21:20:02Z",
+          "targetCount": 3,
+          "matchedCount": 1,
+          "usableCount": 1,
+          "fullMatchCoverage": false,
+          "fullPriceCoverage": false,
+          "selectedCondition": "Loose",
+          "selectedReferenceEur": null,
+          "currentSelectedReferenceEur": null,
+          "differencePct": null,
+          "references": [
+            {
+              "platform": "GBA",
+              "queryTitle": "Game Boy Advance SP AC Charger",
+              "identitySource": "marketplace-query",
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "GBA",
+              "queryTitle": "Game Boy Advance SP Zelda Edition",
+              "identitySource": "marketplace-query",
+              "matchFound": true,
+              "matchConfidence": "medium",
+              "matchedBy": "token-boundary-equivalent",
+              "localTitle": "Gameboy Advance SP [Zelda Edition]",
+              "localUrl": "https://www.pricecharting.com/game/pal-gameboy-advance/gameboy-advance-sp-zelda-edition",
+              "looseUsd": 140.13,
+              "cibUsd": 875.97,
+              "newUsd": 4489.34,
+              "looseEur": 130.91,
+              "cibEur": 818.36,
+              "newEur": 4194.08,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": 130.91,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            },
+            {
+              "platform": "GBA SP",
+              "queryTitle": "Pokemon Yellow",
+              "identitySource": null,
+              "matchFound": false,
+              "matchConfidence": null,
+              "matchedBy": null,
+              "localTitle": null,
+              "localUrl": null,
+              "looseUsd": null,
+              "cibUsd": null,
+              "newUsd": null,
+              "looseEur": null,
+              "cibEur": null,
+              "newEur": null,
+              "selectedCondition": "Loose",
+              "selectedLocalEur": null,
+              "selectedCurrentEur": null,
+              "selectedDifferencePct": null
+            }
+          ]
+        },
+        "cex": {
+          "sellTotal": null,
+          "cashTotal": null,
+          "voucherTotal": null,
+          "identitySellTotal": null,
+          "identityCashTotal": null,
+          "identityVoucherTotal": null
+        },
+        "coverage": {
+          "targetCount": 3,
+          "cexIdentityExactCount": 0,
+          "cexExactCount": 0,
+          "cexConditionCompatibleCount": 0,
+          "cexConditionMismatchCount": 0,
+          "cexAllHighConfidence": false,
+          "pricechartingUsableCount": 1,
+          "pricechartingFullCoverage": false,
+          "pricechartingLocalCount": 1,
+          "pricechartingRemoteFallbackCount": 0
+        },
+        "safety": {
+          "mediaType": "cartridge",
+          "conditionVerificationRequired": false,
+          "componentConditions": [
+            {
+              "query": "Game Boy Advance SP AC Charger",
+              "platform": "GBA",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Game Boy Advance SP Zelda Edition",
+              "platform": "GBA",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            },
+            {
+              "query": "Pokemon Yellow",
+              "platform": "GBA SP",
+              "condition": "Unknown",
+              "mediaType": "cartridge",
+              "pricechartingCondition": "Loose"
+            }
+          ],
+          "cexConditionMismatchCount": 0,
+          "cexConditionMismatches": [],
+          "provisionalReferenceEur": null,
+          "provisionalReferenceSource": null
+        },
+        "conservativeReferenceEur": null,
+        "conservativeReferenceSource": null,
+        "marketValue": {
+          "referenceEur": null,
+          "source": null,
+          "askSpreadEur": null,
+          "channel": "market",
+          "dealScoreReference": true
+        },
+        "liquidationValue": {
+          "source": "CeX condition-compatible buyback",
+          "channel": "liquidation",
+          "status": "unavailable",
+          "advisoryOnly": true,
+          "targetCount": 3,
+          "compatibleCount": 0,
+          "fullCompatibleCoverage": false,
+          "allHighConfidence": false,
+          "cashEur": null,
+          "voucherEur": null,
+          "cashSpreadEur": null,
+          "voucherSpreadEur": null,
+          "cashAboveAskObserved": false,
+          "voucherAboveAskObserved": false,
+          "cashArbitrageCandidate": false,
+          "voucherArbitrageCandidate": false
+        }
+      },
+      "dealScore": {
+        "score": 0,
+        "class": "Pass",
+        "askReferenceRatio": null,
+        "absoluteSpreadEur": null,
+        "components": {
+          "economics": 0,
+          "identification": 8,
+          "valuationCoverage": -16,
+          "cexMatchConfidence": -3,
+          "pricechartingCoverage": 0,
+          "pricechartingMatchConfidence": 0,
+          "liquidity": 0,
+          "condition": -3,
+          "bundle": -5,
+          "targetPriority": 6,
+          "explicitFakeRisk": 0
+        },
+        "reasons": [
+          "other Zelda priority contributes 6 points.",
+          "Identification confidence: high.",
+          "Identity confirmation: not-explicit."
+        ],
+        "warnings": [
+          "No realizable conservative reference; PriceCharting-only or condition-incompatible information cannot qualify as a deal reference.",
+          "Condition is inferred as Unknown and receives less trust.",
+          "Bundle coverage is partial or uncertain; no full-lot bonus was awarded."
+        ],
+        "buyerProfile": {
+          "version": "games-only-v1",
+          "kind": "game",
+          "specialHardware": false,
+          "allowAlert": true,
+          "reason": "games-or-non-hardware",
+          "gamesOnlyClass": null
+        },
+        "signals": {
+          "conservativeReferenceAvailable": false,
+          "realizableReference": false,
+          "identificationConfidence": "high",
+          "identityStatus": "not-explicit",
+          "identityConfirmed": false,
+          "identityConfirmationSource": "unresolved",
+          "identityMismatch": false,
+          "targetPriority": "other Zelda",
+          "inferredCondition": "Unknown",
+          "mediaType": "cartridge",
+          "conditionCompatible": true,
+          "conditionVerificationRequired": false,
+          "hardConstraintBlocked": false,
+          "blastEconomics": false,
+          "strongEconomics": false,
+          "blastMaxRatio": 0.25,
+          "blastMinSpreadEur": 25,
+          "strongMaxRatio": 0.6,
+          "strongMinSpreadEur": 10,
+          "cexMatchCoverage": "0/3",
+          "cexIdentityMatchCoverage": "0/3",
+          "cexConditionMismatchCount": 0,
+          "pricechartingCoverage": "1/3",
+          "pricechartingMatchConfidence": "unknown",
+          "cexMatchesAllHighConfidence": false,
+          "cexCashSupportsAsk": false,
+          "realBundle": true,
+          "fullyValuedBundle": false,
+          "explicitFakeRisk": false,
+          "opticalDiscOnly": false,
+          "opticalDiscOnlyExceptional": false,
+          "provisionalConditionWatch": false,
+          "foreignLanguageEdition": false,
+          "tinyAbsoluteSpread": false,
+          "gameCubeCollectorWatch": false,
+          "buyerProfileKind": "game",
+          "buyerProfileAllowsAlert": true,
+          "listingContents": "complete"
+        }
+      },
+      "pricechartingDeferred": false,
+      "pricechartingError": false,
+      "pricechartingHttpAttempts": 0
     }
   ],
   "errors": [],
-  "generationId": "0727e4d7-48a5-4697-871b-3bebc920e7c2"
+  "generationId": "76ec6a21-519f-4235-8aac-cad454602095"
 }

@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-17T14:36:03.392Z
+Generated: 2026-12-17T15:23:34.938Z
 Detail provider: direct-browser
-New candidates received: 156
+New candidates received: 142
 Carried from previous queue: 299
-Review queue considered: 455
-Uncached candidates before retention: 454
+Review queue considered: 441
+Uncached candidates before retention: 441
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 154 (0 stale + 154 over capacity)
+Evicted by queue retention: 141 (0 stale + 141 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,11 +22,10 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées ici. Une cartouche gardée de côté. Cette compilation Zelda est la plus complète jamais sortie sur GBA — de la NES originale aux… | — | [Open on Vinted](https://www.vinted.pt/items/11238732808-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
+| Zelda GBA | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid | 29.99 EUR | — | GBA confirmed | Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid - Cartouche de jeu grand format prévue pour la Game Boy Advance (GBA) — 150 jeux NES classiques sur cartouche GBA. Type : cart… | — | [Open on Vinted](https://www.vinted.pt/items/11239200856-cartouche-gba-multi-jeux-nes-classic-150-games-zelda-mario-metroid) |
 
 ## Deferred
 
-- Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection edition game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -253,6 +252,7 @@ Terminal detail failures evicted: 0
 - 2 cartes mémoire Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - 2 cartes mémoires Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de jeux de gamecube — remains in bounded persistent queue; detail budget exhausted for this run
+- Lot 2 jeux Nintendo GameCube PAL FR : Rocky + Need for Speed Underground — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 4 jeux Nintendo GameCube – Les Sims, Seigneur des Anneaux — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 5 jeux vidéo PC et Nintendo GameCube (rétro) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -260,7 +260,6 @@ Terminal detail failures evicted: 0
 - Lot de 2 jeux Nintendo GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de cartes VIP grattées Nintendo Gamecube — remains in bounded persistent queue; detail budget exhausted for this run
-- Lot 2 jeux Nintendo GameCube PAL FR : Rocky + Need for Speed Underground — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot de 2 jaquette Nintendo Game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot 3 jeux gamecube jap — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,7 +324,4 @@ Terminal detail failures evicted: 0
 - Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube lot — remains in bounded persistent queue; detail budget exhausted for this run
-
-## Skipped before details
-
-- Chargeur compatible toutes console Nintendo ds 2ds 3ds New 2ds New 3ds lite ou xl — Obvious non-game/accessory/packaging listing
+- Console de jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
