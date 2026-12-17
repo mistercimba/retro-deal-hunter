@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-17T13:23:08.686Z
+Generated: 2026-12-17T14:36:03.392Z
 Detail provider: direct-browser
-New candidates received: 167
+New candidates received: 156
 Carried from previous queue: 299
-Review queue considered: 466
-Uncached candidates before retention: 466
+Review queue considered: 455
+Uncached candidates before retention: 454
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 166 (0 stale + 166 over capacity)
+Evicted by queue retention: 154 (0 stale + 154 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 0
+Skipped before detail request: 1
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,12 +22,11 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Cartouche NES The Legend of Zelda GOLD | 50.00 EUR | — | NES confirmed | Cartouche NES The Legend of Zelda GOLD - version ok et fonctionne | — | [Open on Vinted](https://www.vinted.pt/items/11238331977-cartouche-nes-the-legend-of-zelda-gold) |
+| Zelda GBA | The Legend of Zelda Collection GBA 7 jeux en 1 | 34.99 EUR | — | GBA confirmed | The Legend of Zelda Collection GBA 7 jeux en 1 - 7 légendes rassemblées ici. Une cartouche gardée de côté. Cette compilation Zelda est la plus complète jamais sortie sur GBA — de la NES originale aux… | — | [Open on Vinted](https://www.vinted.pt/items/11238732808-the-legend-of-zelda-collection-gba-7-jeux-en-1) |
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
-- The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection edition game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) — remains in bounded persistent queue; detail budget exhausted for this run
@@ -73,6 +72,7 @@ Terminal detail failures evicted: 0
 - The Legend of Zelda gioco per NES Nintendo Entertainment System Pal A Ita — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda - NES — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda link Nintendo NES — remains in bounded persistent queue; detail budget exhausted for this run
+- Zelda 2 Nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu The Legend of Zelda-NES — remains in bounded persistent queue; detail budget exhausted for this run
 - the legend of zelda nes – magnifique cartouche dorée FRA / FAH avec étui nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda 2 nes — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,3 +325,7 @@ Terminal detail failures evicted: 0
 - Lot de 7 jeux gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube lot — remains in bounded persistent queue; detail budget exhausted for this run
+
+## Skipped before details
+
+- Chargeur compatible toutes console Nintendo ds 2ds 3ds New 2ds New 3ds lite ou xl — Obvious non-game/accessory/packaging listing

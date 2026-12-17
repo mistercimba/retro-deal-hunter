@@ -283824,7 +283824,7 @@
       "deferred": false
     },
     "m23|prod_cex_pt|3ds|game|mario kart 7": {
-      "fetchedAt": "2026-12-15T20:33:53.671Z",
+      "fetchedAt": "2026-12-17T14:37:40.209Z",
       "query": "Mario Kart 7",
       "platform": "3DS",
       "confidence": "high",
@@ -283840,12 +283840,24 @@
           "Disponível online"
         ],
         "stores": [
-          "Braga Avenida Central",
-          "Lisboa Almirante",
-          "Coimbra",
-          "Porto Santa Catarina",
-          "Parque Nascente",
           "Rio Sul Shopping",
+          "Lisboa Almirante",
+          "La Vie Funchal",
+          "Ubbo",
+          "Forum Viseu",
+          "Forum Montijo",
+          "LA Vie Guarda",
+          "Olhao Algarve Outlet",
+          "Estacao Viana",
+          "Porto Alameda",
+          "Vila Real Nosso",
+          "Coimbra",
+          "Braga Avenida Central",
+          "Porto Santa Catarina",
+          "Forum Madeira",
+          "Parque Nascente",
+          "Oeiras Parque",
+          "Avenida Sao Joao Da Madeira",
           "Leiria Shopping",
           "Centro Vasco Da Gama",
           "Forum Algarve",
@@ -283855,19 +283867,7 @@
           "Braga Parque",
           "Maia Shopping",
           "Forum Castelo Branco",
-          "Loures Shopping",
-          "Forum Madeira",
-          "Avenida Sao Joao Da Madeira",
-          "Oeiras Parque",
-          "La Vie Funchal",
-          "Ubbo",
-          "Forum Viseu",
-          "Forum Montijo",
-          "LA Vie Guarda",
-          "Olhao Algarve Outlet",
-          "Estacao Viana",
-          "Porto Alameda",
-          "Vila Real Nosso"
+          "Loures Shopping"
         ],
         "score": 145,
         "titleScore": 1,
@@ -337357,7 +337357,811 @@
       ],
       "error": null,
       "deferred": false
+    },
+    "m23|prod_cex_pt|3ds|game|beyblade evolution": {
+      "fetchedAt": "2026-12-17T14:37:39.472Z",
+      "query": "Beyblade Evolution",
+      "platform": "3DS",
+      "confidence": "high",
+      "match": {
+        "boxId": "5060102953692",
+        "boxName": "Beyblade - Evolution",
+        "categoryName": "3DS Jogos",
+        "sellPrice": 8,
+        "cashPrice": 2,
+        "exchangePrice": 3,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Coimbra",
+          "Aveiro",
+          "Alegro Sintra",
+          "Almada Forum",
+          "Leiria Shopping",
+          "Barra Shopping",
+          "Serra Shopping",
+          "Aqua Portimao Shopping Centre",
+          "Rio Sul Shopping",
+          "La Vie Funchal"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5060102953692"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5060102953685",
+          "boxName": "Beyblade Evolution Limited Collectors Edition",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 6,
+          "cashPrice": 2,
+          "exchangePrice": 2,
+          "availability": [],
+          "stores": [],
+          "score": 111.7,
+          "titleScore": 0.667,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": false,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [
+            "limited",
+            "collector"
+          ],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": true,
+                "collector": true,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [
+                "limited",
+                "collector"
+              ],
+              "isStandard": false
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5060102953685"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|3ds|game|lego harry potter years 5 7": {
+      "fetchedAt": "2026-12-17T14:37:39.840Z",
+      "query": "LEGO Harry Potter: Years 5-7",
+      "platform": "3DS",
+      "confidence": "high",
+      "match": {
+        "boxId": "5051892069281",
+        "boxName": "LEGO Harry Potter Years 5-7",
+        "categoryName": "3DS Jogos",
+        "sellPrice": 8,
+        "cashPrice": 2,
+        "exchangePrice": 3,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Rio Sul Shopping",
+          "Parque Nascente",
+          "Porto Alameda",
+          "Barra Shopping"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [
+          "5",
+          "7"
+        ],
+        "resultNumbering": [
+          "5",
+          "7"
+        ],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=5051892069281"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "5051892051538",
+          "boxName": "Lego Harry Potter: Years 5-7",
+          "categoryName": "Playstation3 Jogos",
+          "sellPrice": 10,
+          "cashPrice": 4,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Parque Nascente",
+            "Lisboa Almirante",
+            "Coimbra",
+            "Forum Montijo",
+            "Ubbo",
+            "Barreiro B Planet",
+            "Rio Sul Shopping",
+            "Forum Castelo Branco",
+            "Madeira Shopping",
+            "Torres Vedras Arena Shopping",
+            "Forum Algarve",
+            "Leiria Shopping",
+            "Oeiras Parque"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "5",
+            "7"
+          ],
+          "resultNumbering": [
+            "5",
+            "7"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892051538"
+        },
+        {
+          "boxId": "5051892071505",
+          "boxName": "LEGO Harry Potter: Years 5-7",
+          "categoryName": "PSP Jogos",
+          "sellPrice": 3.5,
+          "cashPrice": 0.5,
+          "exchangePrice": 1,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Porto Santa Catarina",
+            "Barreiro B Planet",
+            "Parque Nascente",
+            "Oeiras Parque",
+            "Leiria Shopping",
+            "Telheiras",
+            "Aqua Portimao Shopping Centre",
+            "Torres Vedras Arena Shopping",
+            "Forum Castelo Branco",
+            "Loures Shopping",
+            "Rio Sul Shopping",
+            "Ubbo",
+            "LA Vie Guarda",
+            "Estacao Viana",
+            "Coimbra",
+            "Aveiro",
+            "Vila Nova de Gaia Republica"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "5",
+            "7"
+          ],
+          "resultNumbering": [
+            "5",
+            "7"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892071505"
+        },
+        {
+          "boxId": "5051892051514",
+          "boxName": "Lego Harry Potter: Years 5 7",
+          "categoryName": "Wii Jogos",
+          "sellPrice": 12,
+          "cashPrice": 4,
+          "exchangePrice": 5,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Serra Shopping",
+            "Rio Sul Shopping",
+            "Alegro Sintra",
+            "Coimbra"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "5",
+            "7"
+          ],
+          "resultNumbering": [
+            "5",
+            "7"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892051514"
+        },
+        {
+          "boxId": "5051892051569",
+          "boxName": "Lego Harry Potter Years 5-7",
+          "categoryName": "DS Jogos",
+          "sellPrice": 15,
+          "cashPrice": 5,
+          "exchangePrice": 7,
+          "availability": [
+            "Disponível em loja",
+            "Disponível online"
+          ],
+          "stores": [
+            "Forum Castelo Branco"
+          ],
+          "score": 115,
+          "titleScore": 1,
+          "platformMatch": false,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [
+            "5",
+            "7"
+          ],
+          "resultNumbering": [
+            "5",
+            "7"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=5051892051569"
+        }
+      ],
+      "error": null,
+      "deferred": false
+    },
+    "m23|prod_cex_pt|3ds|game|yo kai watch": {
+      "fetchedAt": "2026-12-17T14:37:40.560Z",
+      "query": "Yo-Kai Watch",
+      "platform": "3DS",
+      "confidence": "high",
+      "match": {
+        "boxId": "045496472313",
+        "boxName": "Yo-Kai Watch",
+        "categoryName": "3DS Jogos",
+        "sellPrice": 22,
+        "cashPrice": 7,
+        "exchangePrice": 10,
+        "availability": [
+          "Disponível em loja",
+          "Disponível online"
+        ],
+        "stores": [
+          "Leiria Shopping",
+          "Centro Vasco Da Gama",
+          "Serra Shopping",
+          "Torres Vedras Arena Shopping",
+          "Braga Parque",
+          "Maia Shopping",
+          "Loures Shopping",
+          "Forum Madeira",
+          "Ubbo",
+          "Forum Montijo",
+          "Almada Forum",
+          "Guimaraes Shopping",
+          "Parque Nascente",
+          "Alegro Sintra",
+          "Olhao Algarve Outlet",
+          "Porto Alameda",
+          "Oeiras Parque",
+          "Vila Nova de Gaia Republica"
+        ],
+        "score": 145,
+        "titleScore": 1,
+        "platformMatch": true,
+        "productKind": "game",
+        "productKindMatch": true,
+        "hardwareModelMatch": true,
+        "mediumIdentityCoherent": true,
+        "editionExact": true,
+        "baselineOnly": false,
+        "missingEditionTerms": [],
+        "unexpectedEditionTerms": [],
+        "cameraVariantExact": true,
+        "cameraVariantReason": null,
+        "numberingExact": true,
+        "wantedNumbering": [],
+        "resultNumbering": [],
+        "variantSignals": {
+          "version": 1,
+          "edition": {
+            "flags": {
+              "limited": false,
+              "collector": false,
+              "steel": false,
+              "platinum": false,
+              "playersChoice": false,
+              "nintendoSelects": false,
+              "essentials": false,
+              "greatestHits": false,
+              "nesClassics": false,
+              "dayOne": false
+            },
+            "branded": [],
+            "premium": [],
+            "isStandard": true
+          },
+          "packaging": "standard",
+          "accessory": {
+            "camera": "unspecified",
+            "withoutGame": false
+          },
+          "hardwareModel": null
+        },
+        "url": "https://pt.webuy.com/product-detail?id=045496472313"
+      },
+      "baseline": null,
+      "alternatives": [
+        {
+          "boxId": "045496477530",
+          "boxName": "Yo-Kai Watch Blasters: Red Cat Corps",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 42,
+          "cashPrice": 14,
+          "exchangePrice": 20,
+          "availability": [],
+          "stores": [],
+          "score": 105,
+          "titleScore": 0.6,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496477530"
+        },
+        {
+          "boxId": "045496477622",
+          "boxName": "Yo-Kai Watch Blasters: White Dog Squad",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 35,
+          "cashPrice": 12,
+          "exchangePrice": 16,
+          "availability": [],
+          "stores": [],
+          "score": 105,
+          "titleScore": 0.6,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": true,
+          "wantedNumbering": [],
+          "resultNumbering": [],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496477622"
+        },
+        {
+          "boxId": "045496478148",
+          "boxName": "Yo-Kai Watch 3",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 190,
+          "cashPrice": 104,
+          "exchangePrice": 129,
+          "availability": [],
+          "stores": [],
+          "score": 90.7,
+          "titleScore": 0.857,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [],
+          "resultNumbering": [
+            "3"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496478148"
+        },
+        {
+          "boxId": "045496475864",
+          "boxName": "Yo-Kai Watch 2: Mentespectros",
+          "categoryName": "3DS Jogos",
+          "sellPrice": 30,
+          "cashPrice": 10,
+          "exchangePrice": 14,
+          "availability": [],
+          "stores": [],
+          "score": 80,
+          "titleScore": 0.75,
+          "platformMatch": true,
+          "productKind": "game",
+          "productKindMatch": true,
+          "hardwareModelMatch": true,
+          "mediumIdentityCoherent": true,
+          "editionExact": true,
+          "baselineOnly": false,
+          "missingEditionTerms": [],
+          "unexpectedEditionTerms": [],
+          "cameraVariantExact": true,
+          "cameraVariantReason": null,
+          "numberingExact": false,
+          "wantedNumbering": [],
+          "resultNumbering": [
+            "2"
+          ],
+          "variantSignals": {
+            "version": 1,
+            "edition": {
+              "flags": {
+                "limited": false,
+                "collector": false,
+                "steel": false,
+                "platinum": false,
+                "playersChoice": false,
+                "nintendoSelects": false,
+                "essentials": false,
+                "greatestHits": false,
+                "nesClassics": false,
+                "dayOne": false
+              },
+              "branded": [],
+              "premium": [],
+              "isStandard": true
+            },
+            "packaging": "standard",
+            "accessory": {
+              "camera": "unspecified",
+              "withoutGame": false
+            },
+            "hardwareModel": null
+          },
+          "url": "https://pt.webuy.com/product-detail?id=045496475864"
+        }
+      ],
+      "error": null,
+      "deferred": false
     }
   },
-  "generationId": "4a313398-17ce-4f42-b91b-2d1bf64fcfc5"
+  "generationId": "0727e4d7-48a5-4697-871b-3bebc920e7c2"
 }
