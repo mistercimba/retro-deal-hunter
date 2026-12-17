@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-17T20:24:02.725Z
+Generated: 2026-12-17T20:35:24.015Z
 Trigger: workflow_dispatch
-Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 9; selected 9; deferred 0
+Budgets/capacity: CeX 40; PriceCharting 0; queue 80
+Queue selection: eligible 6; selected 6; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -440,6 +440,7 @@ Reconciled: eligible true; selected true; deferred true
 | [lote de jogos ps2](https://www.olx.pt/d/anuncio/lote-de-jogos-ps2-IDAG8eu.html) | PS1/PS2, Bundles, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Zelda breath of the wild](https://www.olx.pt/d/anuncio/zelda-breath-of-the-wild-IDJCqs3.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
 | [Zelda " The legend of breath of the wild"](https://www.olx.pt/d/anuncio/zelda-the-legend-of-breath-of-the-wild-IDJEwWM.html) | Zelda, High Priority | 2026-10-21T08:20:39.256Z | 2026-10-21T11:32:08.970Z | 3.192 | 1 | Pass | detail-queue-capacity |
+| [Nintendo Switch OLED como nova com caixa + The Legend of Zelda Breath of the Wild](https://www.olx.pt/d/anuncio/nintendo-switch-oled-como-nova-com-caixa-the-legend-of-zelda-breath-of-the-wild-IDJEvaZ.html) | Zelda, Bundles, High Priority | 2026-12-17T14:25:48.638Z | 2026-12-17T17:32:47.130Z | 3.116 | 1 | Pass | partial-bundle-coverage |
 | [Jogo 51 Worldwide Games para Nintendo Switch. Uma coleção diversificada de jogos de tabuleiro e outros passatempos. - Inclui 51 jogos difere](https://www.olx.pt/d/anuncio/jogo-51-worldwide-games-para-nintendo-switch-uma-coleo-diversificada-de-jogos-de-tabuleiro-e-outros-passatempos-inclui-51-jogos-difere-IDJuTu2.html) | Bundles, High Priority | 2026-12-17T14:25:48.638Z | 2026-12-17T17:32:47.130Z | 3.116 | 1 | — | detail-queue-capacity |
 | [3 jogos nintendo 3ds.(posso vender os jogos em separado tbm)](https://www.olx.pt/d/anuncio/3-jogos-nintendo-3ds-posso-vender-os-jogos-em-separado-tbm-IDJbA9s.html) | Bundles, High Priority | 2026-12-17T14:25:48.638Z | 2026-12-17T17:32:47.130Z | 3.116 | 1 | 🔥 Strong Deal | detail-queue-capacity |
 | [The legend of Zelda Echoes of Wisdom - Nintendo Switch - Jogo - 24H Envio](https://www.olx.pt/d/anuncio/the-legend-of-zelda-echoes-of-wisdom-nintendo-switch-jogo-24h-envio-IDJLtNm.html) | Zelda, High Priority | 2026-12-16T14:25:44.680Z | 2026-12-16T17:32:36.993Z | 3.115 | 1 | Pass | detail-queue-capacity |
@@ -491,33 +492,33 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
+- **Current known timing rows:** 4
+- **Current post-deploy instrumented rows:** 4
 - **Persisted snapshot/history rows considered:** 1186
-- **Known timing timelines (historical + rigorous):** 819
+- **Known timing timelines (historical + rigorous):** 820
 - **Excluded pre-deploy timing timelines:** 64
-- **Unique post-deploy instrumented timelines:** 755
+- **Unique post-deploy instrumented timelines:** 756
 - **Complete T0 → T4 timelines:** 97 / 30 minimum
 - **Volume gate:** MET
 - **Normal Heavy run gate:** tracked separately; do not infer scheduled-run count from listing timestamps
 
 | Stratum | timed | complete | same-run detail | T0→T1 p90 h | T0→T4 p90 h |
 |---|---:|---:|---:|---:|---:|
-| All eligible | 755 | 97 | 28.0% | 74.011 | 77.04 |
-| High Priority | 672 | 75 | 29.3% | 62.005 | 50.142 |
+| All eligible | 756 | 97 | 27.9% | 74.011 | 77.04 |
+| High Priority | 673 | 75 | 29.3% | 62.005 | 50.142 |
 | Zelda NES | 4 | 1 | 0.0% | 12.135 | 12.229 |
-| Zelda | 198 | 63 | 56.1% | 6.219 | 12.229 |
+| Zelda | 200 | 63 | 56.0% | 6.144 | 12.229 |
 | GameCube | 6 | 0 | 50.0% | 15.607 | 15.674 |
 | PS1/PS2 | 221 | 0 | 19.0% | 78.009 | 126.312 |
-| Bundles | 468 | 15 | 20.1% | 71.959 | 144.226 |
+| Bundles | 469 | 15 | 20.0% | 71.959 | 144.226 |
 
 ## Run metrics
 
-- **eligible_total:** 9
-- **selected_total:** 9
+- **eligible_total:** 6
+- **selected_total:** 6
 - **deferred_total:** 0
-- **fresh_unattempted_total:** 5
-- **fresh_unattempted_selected:** 5
+- **fresh_unattempted_total:** 6
+- **fresh_unattempted_selected:** 6
 - **fresh_unattempted_deferred_by_capacity:** 0
 - **never_attempted_deferred_total:** 0
 - **never_attempted_deferred_zeldas:** 0
@@ -534,21 +535,21 @@ Reconciled: eligible true; selected true; deferred true
 - **bundle_deferred:** 3
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 4
+- **eligible_retry_state_partial_bundle:** 0
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 4
-- **retry_selected_share:** 0.4444
+- **retry_selected_total:** 0
+- **retry_selected_share:** 0
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 9 | 0 | 0 | 0.02 | 0.02 |
-| queue_to_first_valuation_attempt | 9 | 0 | 0 | 0 | 0 |
+| discovery_to_queue | 6 | 0.05 | 3.01 | 3.02 | 3.02 |
+| queue_to_first_valuation_attempt | 6 | 0 | 0 | 0 | 0 |
 | discovery_to_first_reference_found | 97 | 3.17 | 9.11 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 18 | 6.14 | 24.2 | 45.14 | 77.04 |
-| t0_to_t1_detail_selection | 755 | 6.11 | 21.59 | 74.01 | 1752.08 |
-| t1_to_t2_detail_fetch | 755 | 0.03 | 0.05 | 0.06 | 329.99 |
+| t0_to_t1_detail_selection | 756 | 6.11 | 21.59 | 74.01 | 1752.08 |
+| t1_to_t2_detail_fetch | 756 | 0.03 | 0.05 | 0.06 | 329.99 |
 | t2_to_t3_first_reference | 97 | 0.06 | 0.09 | 3.02 | 99.04 |
 | t3_to_t4_final_decision | 97 | 0 | 0 | 0 | 0 |
 | t0_to_t4_time_to_deal | 305 | 6.19 | 36.16 | 77.04 | 1752.13 |
