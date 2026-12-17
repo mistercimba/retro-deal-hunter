@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T21:41:15.549Z",
+  "generatedAt": "2026-12-17T01:41:13.439Z",
   "catalogs": {
     "cexPortugal": {
       "source": "cex-pt-live-catalog",
       "generatedAt": "2026-12-16T06:54:12.401Z",
       "lastSuccessfulRefresh": "2026-12-16T06:54:12.401Z",
-      "ageHours": 14.784208,
+      "ageHours": 18.783622,
       "freshnessState": "stale",
       "freshnessLimitHours": 4,
       "productCount": 16535,
@@ -36,7 +36,7 @@
         "changedProducts": 0
       },
       "latestEventScan": {
-        "generatedAt": "2026-12-16T21:41:14.999Z",
+        "generatedAt": "2026-12-17T01:41:13.119Z",
         "freshnessState": "unavailable",
         "bootstrap": false,
         "eventCount": 0,
@@ -44,18 +44,18 @@
         "countsByType": {}
       },
       "latestMarketplaceWorkload": {
-        "generatedAt": "2026-12-16T21:23:43.279Z",
-        "queryCount": 9,
-        "liveApiRequests": 7,
-        "liveApiRequestRate": 0.7778,
-        "cacheHits": 2,
-        "cacheHitRate": 0.2222,
+        "generatedAt": "2026-12-16T23:32:46.594Z",
+        "queryCount": 8,
+        "liveApiRequests": 1,
+        "liveApiRequestRate": 0.125,
+        "cacheHits": 7,
+        "cacheHitRate": 0.875,
         "localReplay": {
           "scope": "current-catalog-vs-latest-review-queries",
-          "targetCount": 243,
+          "targetCount": 244,
           "localHits": 0,
           "localMisses": 0,
-          "staleTargets": 243,
+          "staleTargets": 244,
           "unavailableTargets": 0,
           "localHitRate": 0
         }
@@ -65,7 +65,7 @@
       "source": "pricecharting-pal-local-snapshot",
       "generatedAt": "2026-12-02T21:20:02.000Z",
       "lastSuccessfulRefresh": "2026-12-02T21:20:02.000Z",
-      "ageHours": 336.353764,
+      "ageHours": 340.353178,
       "freshnessState": "age-observed-no-expiry-policy",
       "productCount": 17034,
       "perPlatformCount": {
@@ -354,10 +354,10 @@
         }
       },
       "latestMarketplaceWorkload": {
-        "generatedAt": "2026-12-16T21:23:43.279Z",
-        "candidateCount": 9,
+        "generatedAt": "2026-12-16T23:32:46.594Z",
+        "candidateCount": 7,
         "httpAttempts": 0,
-        "httpAttemptsSaved": 9,
+        "httpAttemptsSaved": 7,
         "cacheHits": 0,
         "successfulFills": 0,
         "completedNegatives": 0,
@@ -368,46 +368,46 @@
     }
   },
   "timeToDeal": {
-    "latestMarketplaceRunGeneratedAt": "2026-12-16T21:23:43.279Z",
+    "latestMarketplaceRunGeneratedAt": "2026-12-16T23:32:46.594Z",
     "freshListingToFirstValuationAttemptHours": {
-      "count": 6,
-      "p50": 0.000982,
-      "p75": 0.000982,
-      "p90": 0.000982,
-      "max": 0.000982
+      "count": 2,
+      "p50": 0.000864,
+      "p75": 0.047516,
+      "p90": 0.047516,
+      "max": 0.047516
     },
     "valuationQueueWaitHours": {
-      "count": 6,
-      "p50": 0.000982,
-      "p75": 0.000982,
-      "p90": 0.000982,
-      "max": 0.000982
+      "count": 3,
+      "p50": 0.000864,
+      "p75": 0.0014,
+      "p90": 0.0014,
+      "max": 0.0014
     },
     "discoveryToQueueHours": {
-      "count": 6,
+      "count": 2,
       "p50": 0,
-      "p75": 0,
-      "p90": 0,
-      "max": 0
+      "p75": 0.047304,
+      "p90": 0.047304,
+      "max": 0.047304
     },
     "historicalTimeline": {
       "trackedListings": 30000,
       "firstObservationToReferenceHours": {
-        "count": 213,
+        "count": 214,
         "p50": 1.053583,
         "p75": 2.202079,
         "p90": 44.016753,
         "max": 986.032261
       },
       "firstObservationToWatchOrBetterHours": {
-        "count": 102,
+        "count": 103,
         "p50": 1.191335,
         "p75": 3.866751,
         "p90": 149.69133,
         "max": 906.023109
       },
       "firstObservationToNotificationHours": {
-        "count": 29581,
+        "count": 29578,
         "p50": 0,
         "p75": 0,
         "p90": 0,
