@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-17T16:23:15.888Z
+Generated: 2026-12-17T17:23:58.044Z
 Detail provider: direct-browser
-New candidates received: 143
+New candidates received: 164
 Carried from previous queue: 299
-Review queue considered: 442
-Uncached candidates before retention: 438
+Review queue considered: 463
+Uncached candidates before retention: 460
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 138 (0 stale + 138 over capacity)
+Evicted by queue retention: 160 (0 stale + 160 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 4
+Skipped before detail request: 3
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,14 +22,13 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda NES | Zelda II The Adventure of Link NES Game | 40.00 EUR | — | NES confirmed | Zelda II The Adventure of Link NES Game - Verkoop van Zelda II: The Adventure of Link voor de Nintendo Entertainment System (NES). Dit klassieke avonturenspel is een must-have voor verzamelaars en li… | — | [Open on Vinted](https://www.vinted.pt/items/11240237481-zelda-ii-the-adventure-of-link-nes-game) |
+| Zelda NES | Zelda II The Adventure of Link NES Game | 40.00 EUR | — | NES confirmed | Zelda II The Adventure of Link NES Game - Verkoop van Zelda II: The Adventure of Link voor de Nintendo Entertainment System (NES). Dit klassieke avonturenspel is een must-have voor verzamelaars en li… | — | [Open on Vinted](https://www.vinted.pt/items/11241188343-zelda-ii-the-adventure-of-link-nes-game) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection edition game cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II The Adventure of Link NES Game — remains in bounded persistent queue; detail budget exhausted for this run
 - Console - Game Boy Advance SP Zelda Limited Edition - Nintendo - 2004 Vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,10 +324,10 @@ Terminal detail failures evicted: 0
 - Lot jeux GameCube — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeux gamecube lot — remains in bounded persistent queue; detail budget exhausted for this run
 - Console de jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Game boy advance sp edition Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Pack accessoires Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Pack accessoires Nintendo 3DS — Obvious non-game/accessory/packaging listing
-- Pack accessoires Nintendo 3DS – Violet – Bigben Traveller — Obvious non-game/accessory/packaging listing
-- Custodia Metal Slug 3 PS2 — Obvious non-game/accessory/packaging listing
+- Lot de 2 Manettes PlayStation 2 PS2 Rose Pink — Obvious non-game/accessory/packaging listing
+- Chargeur secteur compatible Nintendo 3DS DSi — Obvious non-game/accessory/packaging listing
+- Chargeur secteur pour Nintendo dsi, 2ds, 2dsxl, 3ds, 3 ds xl, New 3ds — Obvious non-game/accessory/packaging listing
