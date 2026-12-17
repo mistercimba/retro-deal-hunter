@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-17T11:23:24.008Z
+Generated: 2026-12-17T12:23:12.435Z
 Detail provider: direct-browser
-New candidates received: 169
+New candidates received: 197
 Carried from previous queue: 299
-Review queue considered: 468
-Uncached candidates before retention: 467
+Review queue considered: 496
+Uncached candidates before retention: 494
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 167 (0 stale + 167 over capacity)
+Evicted by queue retention: 194 (0 stale + 194 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,18 +22,18 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GBA SP | GameBoy advance sp zelda pack pokemon jaune | 200.00 EUR | — | GBA SP explicit/inferred in search listing | GameBoy advance sp zelda pack pokemon jaune - Bonjour je vend ce pack avec console zelda+ chargeur et pokemon jaune. quelques rayures sur la coque mais l'écran est en parfait état.vous pouvez contrôl… | — | [Open on Vinted](https://www.vinted.pt/items/11237017923-gameboy-advance-sp-zelda-pack-pokemon-jaune) |
+| Zelda NES | Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel | 75.00 EUR | — | NES confirmed | Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel - À vendre, Zelda II: The Adventure of Link sur Nintendo NES, sorti en Europe en 1988. Édition franç… | — | [Open on Vinted](https://www.vinted.pt/items/11164859034-zelda-ii-the-adventure-of-link-nintendo-nes-cartouche-doree-fra-notice-fourreau-officiel) |
 
 ## Deferred
 
 - Cartouche GBA Multi-jeux – NES Classic 150 Games – Zelda, Mario, Metroid — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda collection edition game cube — remains in bounded persistent queue; detail budget exhausted for this run
+- Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES Game — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES Game — remains in bounded persistent queue; detail budget exhausted for this run
 - Cartouche NES The Legend of Zelda GOLD — remains in bounded persistent queue; detail budget exhausted for this run
 - Console - Game Boy Advance SP Zelda Limited Edition - Nintendo - 2004 Vintage — remains in bounded persistent queue; detail budget exhausted for this run
-- Zelda II – The Adventure of Link – Nintendo NES – Cartouche dorée FRA + Notice + Fourreau officiel — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Jeu NES The legende of Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link – Nintendo NES – Version Française PAL FRA — remains in bounded persistent queue; detail budget exhausted for this run
@@ -328,4 +328,5 @@ Terminal detail failures evicted: 0
 
 ## Skipped before details
 
-- Chargeur secteur pour Nintendo ds lite — Obvious non-game/accessory/packaging listing
+- Chargeur pour Nintendo dsi, 2ds, 2ds xl, 3ds, 3ds xl, New 3ds — Obvious non-game/accessory/packaging listing
+- Action replay pour nintendo 2ds, 3ds — Obvious non-game/accessory/packaging listing
