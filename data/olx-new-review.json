@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T02:23:53.949Z",
+    "generatedAt": "2026-12-17T05:24:06.171Z",
     "triageVersion": 4,
     "detailStrategy": "deal-hunter-weighted-round-robin-with-unseen-first",
     "detailConcurrency": 2,
@@ -24,23 +24,30 @@
       "paginationRequestCapacity": 22
     },
     "disabledByAcquiredTargetCount": 21,
-    "feedbackSuppressedCount": 278,
+    "feedbackSuppressedCount": 275,
     "feedbackSuppressedReasons": {
-      "terminal-card:unsupported-platform": 175,
-      "terminal-card:per-item-catalogue": 16,
-      "terminal-card:standalone-accessory": 85,
+      "terminal-card:unsupported-platform": 171,
+      "terminal-card:per-item-catalogue": 14,
+      "terminal-card:standalone-accessory": 88,
       "terminal-card:wanted-only": 2
     },
-    "directLinksFound": 1579,
-    "candidates": 4,
-    "eligible": 112,
-    "newCandidates": 4,
+    "directLinksFound": 1578,
+    "candidates": 3,
+    "eligible": 110,
+    "newCandidates": 3,
     "detailAttempts": 90,
     "detailSuccesses": 89,
-    "detailFailures": 0,
-    "detailDeferred": 19829,
-    "reviewQueueRemaining": 19829,
-    "detailFailureDetails": [],
+    "detailFailures": 1,
+    "detailDeferred": 19830,
+    "reviewQueueRemaining": 19830,
+    "detailFailureDetails": [
+      {
+        "id": "IDJLrIR",
+        "status": 410,
+        "retryable": false,
+        "error": "OLX headful browser response failed validation for https://www.olx.pt/d/anuncio/consola-nintendo-2ds-3-jogos-e-acessrios-IDJLrIR.html"
+      }
+    ],
     "searchErrors": [],
     "searchPagination": {
       "requests": 60,
@@ -163,7 +170,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 86,
-          "seenStreak": 0,
+          "seenStreak": 2,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -196,7 +203,7 @@
           "pageCap": 4,
           "pagesFetched": 2,
           "uniqueIds": 80,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -295,7 +302,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 51,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -416,7 +423,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 40,
-          "seenStreak": 2,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -427,7 +434,7 @@
           "pageCap": 2,
           "pagesFetched": 1,
           "uniqueIds": 50,
-          "seenStreak": 0,
+          "seenStreak": 1,
           "errors": [],
           "stopReason": "request-budget",
           "truncated": true
@@ -448,7 +455,7 @@
           "query": "consola ps2",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 89,
+          "uniqueIds": 88,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -459,7 +466,7 @@
           "query": "playstation 1 consola",
           "pageCap": 2,
           "pagesFetched": 2,
-          "uniqueIds": 90,
+          "uniqueIds": 91,
           "seenStreak": 0,
           "errors": [],
           "stopReason": "page-cap",
@@ -469,20 +476,20 @@
     },
     "visualAnalysis": {
       "enabled": true,
-      "queuedForVisual": 91,
+      "queuedForVisual": 95,
       "attemptedListings": 6,
-      "completedThisRun": 84,
-      "cacheHitsThisRun": 79,
+      "completedThisRun": 92,
+      "cacheHitsThisRun": 86,
       "cacheReadFailuresThisRun": 0,
       "failedThisRun": 0,
-      "deferredThisRun": 6,
-      "noImagesThisRun": 1,
-      "imagesSelected": 26,
+      "deferredThisRun": 3,
+      "noImagesThisRun": 0,
+      "imagesSelected": 28,
       "phaseBudgetMs": 180000,
       "listingBudgetMs": 45000,
       "maxImagesPerListing": 6,
       "phaseBudgetExhausted": false,
-      "elapsedMs": 49554,
+      "elapsedMs": 48336,
       "provider": {
         "apiRequests": 8,
         "maxListings": 8,
@@ -492,27 +499,27 @@
         "primaryApiRequests": 1,
         "fallbackApiRequests": 7,
         "primaryTransientRetries": 0,
-        "fallbackTransientRetries": 2,
-        "transientRetries": 2,
+        "fallbackTransientRetries": 1,
+        "transientRetries": 1,
         "fallbackActive": true,
         "fallbackActivations": 1,
         "circuitBreakerOpen": false,
         "resilienceCircuitBreakerOpen": false
       },
       "statusCounts": {
-        "completed": 246,
-        "deferred": 6,
+        "completed": 247,
         "no-images": 1,
+        "deferred": 3,
         "missing": 1
       }
     },
     "qualityFilterVersion": 5,
     "observedQualityVersion": 6,
-    "qualityRefresh": 0,
-    "qualityRejected": 0,
+    "qualityRefresh": 1,
+    "qualityRejected": 2,
     "priceDropCount": 0,
     "notifiablePriceDropCount": 0,
-    "reviewCount": 4,
+    "reviewCount": 3,
     "priceDropThreshold": {
       "minDropAmount": 5,
       "minDropPercent": 20
@@ -521,54 +528,50 @@
   "items": [
     {
       "detailSchemaVersion": 5,
-      "id": "IDJA33T",
-      "url": "https://www.olx.pt/d/anuncio/jogos-infantis-para-wii-lote-ou-individual-IDJA33T.html",
-      "title": "Jogos Infantis para Wii - Lote ou Individual",
-      "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - Vendido - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey - Vendido - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
+      "id": "IDJLtot",
+      "url": "https://www.olx.pt/d/anuncio/jogos-para-consola-nintendo-ds-fifa-mario-sonic-garfield-madagascar-spectrobe-toon-doku-nintendogs-IDJLtot.html",
+      "title": "Jogos para Consola Nintendo DS - fifa ,mario sonic , garfield , madagascar , spectrobe , toon doku , nintendogs",
+      "description": "Vendo Jogos para Consola Nintendo DS Lite : -FIFA 09 -Mário & Sonic nos jogos olimpicos -Madagascar Kartz -Garfield Gets real -Nintendogs Chihuahua & Friends -Spectrobs -Toon-Doku Desde 10 eur Estao a funcionar bem",
       "price": 10,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ed9docxbn5dr1-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/i3yvv0lzujtf3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/qz1rvaa74tfn3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ed9docxbn5dr1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/ed9docxbn5dr1-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-17T02:30:14.991Z",
+      "fetchedAt": "2026-12-17T05:30:10.712Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Jogos Infantis para Wii - Lote ou Individual",
-        "advertisedPlatform": "Wii",
+        "advertisedTitle": "Jogos para Consola Nintendo DS - fifa ,mario sonic , garfield , madagascar , spectrobe , toon doku , nintendogs",
+        "advertisedPlatform": "DS",
         "advertisedPrice": 10,
         "currency": "EUR",
-        "description": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - Vendido - Dora's Big Birthday Adventure 7€ - Disney Princess: Enchanted Journey - Vendido - Rayman Raving Rabbids: Return to the Past 7€ Preços ajustados caso compre mais do que 1 jogo. Também vendo comandos, consolas, e outros jogos. Veja os meus outros anúncios e se tiver algum pedido específico envie mensagem para lhe enviar novo preço. Tudo testado e a funcionar. Entrego em mão na zona de Entrecampos, ou envio por CTT correio registado, mediante o pagamento antecipado dos jogos e portes de envio.",
+        "description": "Vendo Jogos para Consola Nintendo DS Lite : -FIFA 09 -Mário & Sonic nos jogos olimpicos -Madagascar Kartz -Garfield Gets real -Nintendogs Chihuahua & Friends -Spectrobs -Toon-Doku Desde 10 eur Estao a funcionar bem",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/i3yvv0lzujtf3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/qz1rvaa74tfn3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/c9orkbcqbn5c2-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ed9docxbn5dr1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/ed9docxbn5dr1-PT/image;s=1200x0"
         ],
         "textEvidence": {
-          "bundle": true,
+          "bundle": false,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 6,
-          "soldSignal": true,
-          "exclusionSignal": true,
+          "statedCount": null,
+          "soldSignal": false,
+          "exclusionSignal": false,
           "positiveVisualInclusion": false,
           "exclusions": []
         },
         "visualEvidence": [
           {
             "type": "game",
-            "label": "Asterix at the Olympic Games",
-            "platform": "Wii",
+            "label": "Mario & Sonic nos Jogos Olímpicos",
+            "platform": "DS",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -579,41 +582,11 @@
           },
           {
             "type": "game",
-            "label": "Harry Potter and the Order of the Phoenix",
-            "platform": "Wii",
+            "label": "FIFA 09",
+            "platform": "DS",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Wii Party",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": true,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Dora's Big Birthday Adventure",
-            "platform": "Wii",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -624,14 +597,14 @@
           },
           {
             "type": "game",
-            "label": "Disney Princess: Enchanted Journey",
-            "platform": "Wii",
+            "label": "Garfield Gets Real",
+            "platform": "DS",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
-            "excluded": true,
+            "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
             "fakeRisk": false,
@@ -639,13 +612,73 @@
           },
           {
             "type": "game",
-            "label": "Rayman Raving Rabbids: Return to the Past",
-            "platform": "Wii",
+            "label": "Madagascar Kartz",
+            "platform": "DS",
             "edition": null,
             "region": "PAL",
-            "confidence": 0.95,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Nintendogs: Chihuahua & Friends",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Spectrobes",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "game",
+            "label": "Toon-Doku",
+            "platform": "DS",
+            "edition": null,
+            "region": "PAL",
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 0,
+            "excluded": false,
+            "blocksAutomatedValuation": false,
+            "reproRisk": false,
+            "fakeRisk": false,
+            "packagingOnly": false
+          },
+          {
+            "type": "item-count",
+            "label": "Nintendo DS Games Lot",
+            "platform": "DS",
+            "edition": null,
+            "region": null,
+            "confidence": 0.99,
+            "sourceImageIndex": 0,
+            "count": 7,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -662,8 +695,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Jogos Infantis para Wii - Lote ou Individual",
-          "advertisedPlatform": "Wii",
+          "advertisedTitle": "Jogos para Consola Nintendo DS - fifa ,mario sonic , garfield , madagascar , spectrobe , toon doku , nintendogs",
+          "advertisedPlatform": "DS",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -672,62 +705,48 @@
           "status": "unresolved",
           "reasons": []
         },
-        "conflicts": [
-          {
-            "type": "excluded-item-visible",
-            "severity": "high",
-            "message": "An item visible in photos may be explicitly excluded by the listing text."
-          }
-        ],
+        "conflicts": [],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "Wii",
-      "identifiedTarget": "Wii",
+      "platform": "DS",
+      "identifiedTarget": "DS",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
       "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote jogos nintendo",
+          "label": "DS",
+          "query": "jogos nintendo ds",
           "overlapTerms": [
-            "lote"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote nintendo wii",
-          "overlapTerms": [
-            "lote",
-            "wii"
+            "ds"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
+      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 105,
+      "dealScore": 100,
       "effectivePrice": 10,
-      "priceNote": null,
+      "priceNote": "Descrição indica preços desde 10 EUR",
       "priceInterpretation": {
         "advertisedPrice": 10,
         "effectivePrice": 10,
         "saleMode": "advertised",
-        "note": null
+        "note": "Descrição indica preços desde 10 EUR"
       },
       "skipAutomatedValuation": true,
       "triageVersion": 4,
       "searchMatches": [
         {
-          "label": "Bundle",
-          "query": "lote jogos nintendo"
+          "label": "DS",
+          "query": "jogos nintendo ds"
         },
         {
           "label": "Bundle",
-          "query": "lote nintendo wii"
+          "query": "consola nintendo jogos"
         }
       ],
       "verdict": "REVIEW",
@@ -746,34 +765,16 @@
         "effectivePriceEur": 10,
         "completeness": "not-explicit",
         "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 7,
-            "status": "unknown",
-            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - Vendido - Dora's Big Birthday Adventure 7€ - Disney Princ"
-          },
-          {
-            "priceEur": 7,
-            "status": "unknown",
-            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - Vendido - Dora's Big Birthday Adventure 7€ - Disney Princ"
-          },
-          {
-            "priceEur": 7,
-            "status": "unknown",
-            "evidence": "Conjunto de 6 jogos para Nintendo Wii, ideais para toda a família. - Asterix: Olympic Games 7€ - Harry Potter and the Order of the Phoenix - Vendido - Wii Party - Vendido - Dora's Big Birthday Adventure 7€ - Disney Princ"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
+        "priceVariants": [],
+        "conditionNotes": [],
         "recommendationBlocked": false,
         "blockerReason": null
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-10T14:25:18.582Z",
-        "detailSelectedAt": "2026-12-10T17:32:26.446Z",
-        "detailFetchedAt": "2026-12-17T02:30:14.991Z",
+        "firstDirectObservedAt": "2026-12-16T14:25:44.680Z",
+        "detailSelectedAt": "2026-12-16T17:32:36.993Z",
+        "detailFetchedAt": "2026-12-17T05:30:10.712Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -784,37 +785,45 @@
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDJIirt",
-      "url": "https://www.olx.pt/d/anuncio/lote-6-jogos-ps2-singstar-wall-e-madagascar-pes-e-mais-IDJIirt.html",
-      "title": "Lote 6 Jogos PS2 | SingStar, WALL-E, Madagascar, PES e mais",
-      "description": "Lote de jogos para PlayStation 2 em bom estado. Inclui: SingStar ABBA SingStar Summer Party Disney Pixar WALL-E Madagascar Enter The Matrix Pro Evolution Soccer 2008 Jogos com caixa original e em bom estado geral para a idade. Ideal para colecionadores, fãs de PS2 ou para aumentar a coleção de jogos.",
-      "price": 20,
+      "id": "IDJLv8D",
+      "url": "https://www.olx.pt/d/anuncio/consola-nintendo-wii-branca-c-200-jogos-extras-IDJLv8D.html",
+      "title": "Consola Nintendo Wii Branca c/ 200 Jogos + EXTRAS",
+      "description": "Consola Nintendo Wii na cor Branca com o cabo de Tv, barra sensor e transformador Original EU. A consola está a Funcionar Bem e os comandos também. Os Jogos correm directamente do Disco Externo. ** O DVD lê os jogos mas acho que faz mais ruído do que devia. Através do Disco os jogos carregam mais rápido e não faz barulho** A consola vai acompanhada também com seguintes artigos: - 2x Comandos Wii Brancos - 2x Capas p/ Comando em Silicone Transparente - 2x Nunchuck Brancos - 1 Volante Branco para o comando - 1 Disco Externo 2.5” de 320Gb com OFERTA de 200 Jogos no seu interior. (Super Mario Bros, Mario Kart, Vários Just Dance , Just Dance Kids, Fifa, Prince of Persia, Rally, Kirby´s, Wii Party, Homem Aranha, Sonic, WWE, Zumba entre muitos outros Bons Jogos) - O Disco Externo vem acompanhado com cabo USB para ligar à consola. Não vendo nenhum dos artigos em separado. Aos interessados contactar anunciante. Consulte os outros artigos que tenho para venda",
+      "price": 95,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/ih2ne8wccxpn-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/7zpqv7j4g8m43-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ih2ne8wccxpn-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ih2ne8wccxpn-PT/image;s=1200x0;r=90"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7zpqv7j4g8m43-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/8t5sm5nr7g7f2-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/n1jrfv4w1x6a3-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/3982rdgkzo783-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/d1p3w3iwqt9w1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/7zpqv7j4g8m43-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-17T02:31:56.969Z",
+      "fetchedAt": "2026-12-17T05:30:11.953Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Lote 6 Jogos PS2 | SingStar, WALL-E, Madagascar, PES e mais",
-        "advertisedPlatform": "PS2",
-        "advertisedPrice": 20,
+        "advertisedTitle": "Consola Nintendo Wii Branca c/ 200 Jogos + EXTRAS",
+        "advertisedPlatform": "Wii",
+        "advertisedPrice": 95,
         "currency": "EUR",
-        "description": "Lote de jogos para PlayStation 2 em bom estado. Inclui: SingStar ABBA SingStar Summer Party Disney Pixar WALL-E Madagascar Enter The Matrix Pro Evolution Soccer 2008 Jogos com caixa original e em bom estado geral para a idade. Ideal para colecionadores, fãs de PS2 ou para aumentar a coleção de jogos.",
+        "description": "Consola Nintendo Wii na cor Branca com o cabo de Tv, barra sensor e transformador Original EU. A consola está a Funcionar Bem e os comandos também. Os Jogos correm directamente do Disco Externo. ** O DVD lê os jogos mas acho que faz mais ruído do que devia. Através do Disco os jogos carregam mais rápido e não faz barulho** A consola vai acompanhada também com seguintes artigos: - 2x Comandos Wii Brancos - 2x Capas p/ Comando em Silicone Transparente - 2x Nunchuck Brancos - 1 Volante Branco para o comando - 1 Disco Externo 2.5” de 320Gb com OFERTA de 200 Jogos no seu interior. (Super Mario Bros, Mario Kart, Vários Just Dance , Just Dance Kids, Fifa, Prince of Persia, Rally, Kirby´s, Wii Party, Homem Aranha, Sonic, WWE, Zumba entre muitos outros Bons Jogos) - O Disco Externo vem acompanhado com cabo USB para ligar à consola. Não vendo nenhum dos artigos em separado. Aos interessados contactar anunciante. Consulte os outros artigos que tenho para venda",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ih2ne8wccxpn-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ih2ne8wccxpn-PT/image;s=1200x0;r=90"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7zpqv7j4g8m43-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/8t5sm5nr7g7f2-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/n1jrfv4w1x6a3-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/3982rdgkzo783-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/d1p3w3iwqt9w1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/7zpqv7j4g8m43-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
           "perItemPrice": null,
           "materialFromPhotos": false,
-          "statedCount": 2008,
+          "statedCount": 200,
           "soldSignal": false,
           "exclusionSignal": false,
           "positiveVisualInclusion": false,
@@ -822,12 +831,12 @@
         },
         "visualEvidence": [
           {
-            "type": "game",
-            "label": "Enter The Matrix",
-            "platform": "PS2",
+            "type": "console",
+            "label": "Nintendo Wii Console",
+            "platform": "Wii",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
+            "region": null,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -837,12 +846,12 @@
             "packagingOnly": false
           },
           {
-            "type": "game",
-            "label": "WALL-E",
-            "platform": "PS2",
+            "type": "accessory",
+            "label": "Nintendo Wii Remote",
+            "platform": "Wii",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
+            "region": null,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -852,12 +861,12 @@
             "packagingOnly": false
           },
           {
-            "type": "game",
-            "label": "SingStar Summer Party",
-            "platform": "PS2",
+            "type": "accessory",
+            "label": "Nintendo Wii Nunchuk",
+            "platform": "Wii",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
+            "region": null,
+            "confidence": 0.99,
             "sourceImageIndex": 0,
             "count": 0,
             "excluded": false,
@@ -867,41 +876,11 @@
             "packagingOnly": false
           },
           {
-            "type": "game",
-            "label": "Madagascar",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SingStar ABBA",
-            "platform": "PS2",
+            "type": "accessory",
+            "label": "Nintendo Wii Steering Wheel",
+            "platform": "Wii",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pro Evolution Soccer 2008",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
+            "region": null,
             "confidence": 0.95,
             "sourceImageIndex": 0,
             "count": 0,
@@ -913,118 +892,13 @@
           },
           {
             "type": "item-count",
-            "label": "Lote 6 Jogos PS2",
-            "platform": "PS2",
+            "label": "Wii Bundle Overview",
+            "platform": "Wii",
             "edition": null,
             "region": null,
-            "confidence": 0.98,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
-            "count": 6,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "WALL-E",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Madagascar",
-            "platform": "PS2",
-            "edition": "Platinum",
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Pro Evolution Soccer 2008",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Enter The Matrix",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SingStar Summer Party",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "SingStar ABBA",
-            "platform": "PS2",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.95,
-            "sourceImageIndex": 1,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "Lote 6 Jogos PS2",
-            "platform": "PS2",
-            "edition": null,
-            "region": null,
-            "confidence": 0.98,
-            "sourceImageIndex": 1,
-            "count": 6,
+            "count": 13,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -1041,8 +915,8 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Lote 6 Jogos PS2 | SingStar, WALL-E, Madagascar, PES e mais",
-          "advertisedPlatform": "PS2",
+          "advertisedTitle": "Consola Nintendo Wii Branca c/ 200 Jogos + EXTRAS",
+          "advertisedPlatform": "Wii",
           "visualTitle": null,
           "visualPlatform": null,
           "visualEdition": null,
@@ -1055,47 +929,38 @@
           {
             "type": "text-visual-count",
             "severity": "high",
-            "textCount": 2008,
-            "visibleCount": 6,
+            "textCount": 200,
+            "visibleCount": 13,
             "message": "Photos and listing text disagree on the advertised item count."
           }
         ],
         "confidence": "medium",
         "visualEvidenceStatus": "completed"
       },
-      "platform": "PS2",
-      "identifiedTarget": "PS2",
+      "platform": "Wii",
+      "identifiedTarget": "Wii",
       "identificationConfidence": "high",
       "identificationEvidence": "title",
-      "discoveryPriority": 130,
+      "discoveryPriority": 125,
       "identifiedTargetPriority": 125,
       "matchedQueryEvidence": [
         {
-          "label": "Bundle",
-          "query": "lote ps2",
+          "label": "Wii",
+          "query": "jogos nintendo wii",
           "overlapTerms": [
-            "lote",
-            "ps2"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "PS2",
-          "query": "jogos ps2",
-          "overlapTerms": [
-            "ps2"
+            "wii"
           ],
           "confidenceBonus": 5
         }
       ],
       "dealType": "Bundle",
       "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 20,
+      "dealScore": 90,
+      "effectivePrice": 95,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 20,
-        "effectivePrice": 20,
+        "advertisedPrice": 95,
+        "effectivePrice": 95,
         "saleMode": "advertised",
         "note": null
       },
@@ -1104,11 +969,11 @@
       "searchMatches": [
         {
           "label": "Bundle",
-          "query": "lote ps2"
+          "query": "consola nintendo jogos"
         },
         {
-          "label": "PS2",
-          "query": "jogos ps2"
+          "label": "Wii",
+          "query": "jogos nintendo wii"
         }
       ],
       "verdict": "REVIEW",
@@ -1121,9 +986,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 20,
+        "headlinePriceEur": 95,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 20,
+        "effectivePriceEur": 95,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1134,51 +999,49 @@
       "dealTiming": {
         "version": 1,
         "firstDirectObservedAt": "2026-12-17T02:23:53.949Z",
-        "detailSelectedAt": "2026-12-17T02:29:50.794Z",
-        "detailFetchedAt": "2026-12-17T02:31:56.969Z",
+        "detailSelectedAt": "2026-12-17T05:29:44.525Z",
+        "detailFetchedAt": "2026-12-17T05:30:11.953Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
         "firstStrongAt": null,
         "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 0
+        "detailDeferredRunsBeforeSelection": 1
       }
     },
     {
       "detailSchemaVersion": 5,
-      "id": "IDIHSwm",
-      "url": "https://www.olx.pt/d/anuncio/conjunto-de-2-jogos-completos-gameboy-advance-IDIHSwm.html",
-      "title": "Conjunto de 2 jogos completos Gameboy Advance",
-      "description": "Vendo conjunto de dois jogos completos para Nintendo Gameboy Advance. Jogos completos em caixa original. - Spiderman 3 - 25eu - Ponq , Asteroids , Yars Revenge - 12eu Entrega em mãos na minha zona de residência ou envio por CTT. Portes de envio 3,50eu. Pagamentos por Mbway ou transferência bancária. Tenho outros anúncios de consolas e jogos retrogaming disponíveis para: Sony PlayStation 2 , Atari , Nintendo Gameboy Advance SP , Sega Mega Drive , Wii , Super Nintendo SNES , NES , Nintendo Pokemon Mini",
-      "price": 25,
+      "id": "IDIhi5o",
+      "url": "https://www.olx.pt/d/anuncio/jogos-gameboy-pokemon-zelda-mario-dragon-ball-gba-color-advance-IDIhi5o.html",
+      "title": "Jogos gameboy pokemon zelda mario dragon ball gba color advance",
+      "description": "Vários jogos para a gameboy color, advance, SP. Tenho pokemon, dragon ball, zelda, harry potter, mario, final fantasy... Todos os jogos foram testados",
+      "price": 14,
       "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/bppk92ls2ctf3-PT/image",
+      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/auxaofrmhaqy-PT/image",
       "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bppk92ls2ctf3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/71ei6qvhyfk11-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/to6tlx90tpfx-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/0y5ra1zgcirh3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/xj5i3gwfe1ds3-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/bppk92ls2ctf3-PT/image;s=1200x0"
+        "https://ireland.apollo.olxcdn.com:443/v1/files/auxaofrmhaqy-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/pkdyvlk1eqfz1-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/derwf411d4vj-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/xinfrs79ktu83-PT/image",
+        "https://ireland.apollo.olxcdn.com:443/v1/files/auxaofrmhaqy-PT/image;s=1200x0"
       ],
       "availability": "https://schema.org/InStock",
       "location": "",
       "publishedAt": null,
-      "fetchedAt": "2026-12-17T02:31:31.952Z",
+      "fetchedAt": "2026-12-17T02:29:57.923Z",
       "listingEvidence": {
         "schemaVersion": 5,
-        "advertisedTitle": "Conjunto de 2 jogos completos Gameboy Advance",
+        "advertisedTitle": "Jogos gameboy pokemon zelda mario dragon ball gba color advance",
         "advertisedPlatform": "GBA",
-        "advertisedPrice": 25,
+        "advertisedPrice": 14,
         "currency": "EUR",
-        "description": "Vendo conjunto de dois jogos completos para Nintendo Gameboy Advance. Jogos completos em caixa original. - Spiderman 3 - 25eu - Ponq , Asteroids , Yars Revenge - 12eu Entrega em mãos na minha zona de residência ou envio por CTT. Portes de envio 3,50eu. Pagamentos por Mbway ou transferência bancária. Tenho outros anúncios de consolas e jogos retrogaming disponíveis para: Sony PlayStation 2 , Atari , Nintendo Gameboy Advance SP , Sega Mega Drive , Wii , Super Nintendo SNES , NES , Nintendo Pokemon Mini",
+        "description": "Vários jogos para a gameboy color, advance, SP. Tenho pokemon, dragon ball, zelda, harry potter, mario, final fantasy... Todos os jogos foram testados",
         "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bppk92ls2ctf3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/71ei6qvhyfk11-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/to6tlx90tpfx-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/0y5ra1zgcirh3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/xj5i3gwfe1ds3-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/bppk92ls2ctf3-PT/image;s=1200x0"
+          "https://ireland.apollo.olxcdn.com:443/v1/files/auxaofrmhaqy-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/pkdyvlk1eqfz1-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/derwf411d4vj-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/xinfrs79ktu83-PT/image",
+          "https://ireland.apollo.olxcdn.com:443/v1/files/auxaofrmhaqy-PT/image;s=1200x0"
         ],
         "textEvidence": {
           "bundle": true,
@@ -1192,29 +1055,14 @@
         },
         "visualEvidence": [
           {
-            "type": "game",
-            "label": "Pong & Asteroids & Yars Revenge",
-            "platform": "GBA",
+            "type": "item-count",
+            "label": "Game Boy cartridge lot",
+            "platform": "Game Boy",
             "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
+            "region": null,
+            "confidence": 0.95,
             "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Spider-Man 3",
-            "platform": "GBA",
-            "edition": null,
-            "region": "PAL",
-            "confidence": 0.98,
-            "sourceImageIndex": 2,
-            "count": 0,
+            "count": 55,
             "excluded": false,
             "blocksAutomatedValuation": false,
             "reproRisk": false,
@@ -1231,7 +1079,7 @@
         "identityReasons": [],
         "identity": {
           "policyVersion": "identity-v1",
-          "advertisedTitle": "Conjunto de 2 jogos completos Gameboy Advance",
+          "advertisedTitle": "Jogos gameboy pokemon zelda mario dragon ball gba color advance",
           "advertisedPlatform": "GBA",
           "visualTitle": null,
           "visualPlatform": null,
@@ -1263,14 +1111,13 @@
         }
       ],
       "dealType": "Bundle",
-      "bundleEvidence": "visual-high-confidence",
       "priority": 125,
-      "dealScore": 105,
-      "effectivePrice": 25,
+      "dealScore": 75,
+      "effectivePrice": 14,
       "priceNote": null,
       "priceInterpretation": {
-        "advertisedPrice": 25,
-        "effectivePrice": 25,
+        "advertisedPrice": 14,
+        "effectivePrice": 14,
         "saleMode": "advertised",
         "note": null
       },
@@ -1292,9 +1139,9 @@
         "detailStatus": "available",
         "evaluationConfidence": "description-aware",
         "functionalStatus": "unknown",
-        "headlinePriceEur": 25,
+        "headlinePriceEur": 14,
         "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 25,
+        "effectivePriceEur": 14,
         "completeness": "not-explicit",
         "missingAccessories": [],
         "priceVariants": [],
@@ -1304,9 +1151,9 @@
       },
       "dealTiming": {
         "version": 1,
-        "firstDirectObservedAt": "2026-12-11T11:25:32.663Z",
-        "detailSelectedAt": "2026-12-11T11:32:17.301Z",
-        "detailFetchedAt": "2026-12-17T02:31:31.952Z",
+        "firstDirectObservedAt": "2026-12-10T20:25:29.976Z",
+        "detailSelectedAt": "2026-12-10T20:31:35.981Z",
+        "detailFetchedAt": "2026-12-17T02:29:57.923Z",
         "firstReferenceFoundAt": null,
         "firstDecisionAt": null,
         "firstWatchOrBetterAt": null,
@@ -1314,282 +1161,7 @@
         "firstBlastAt": null,
         "detailDeferredRunsBeforeSelection": 0
       }
-    },
-    {
-      "detailSchemaVersion": 5,
-      "id": "IDG9TiK",
-      "url": "https://www.olx.pt/d/anuncio/7-jogos-gameboy-advance-nintendon-IDG9TiK.html",
-      "title": "7 Jogos Gameboy Advance Nintendon",
-      "description": "7 Jogos para Gamboy Advance - Nintendo Vendo o lote de 7 jogos por: 35€ O valor anunciado é o valor mínimo de venda Acrescem portes de envio 2,00€ correio normal 4,50€ correio registado",
-      "price": 35,
-      "currency": "EUR",
-      "image": "https://ireland.apollo.olxcdn.com:443/v1/files/k4r9mxzuvexd-PT/image",
-      "images": [
-        "https://ireland.apollo.olxcdn.com:443/v1/files/k4r9mxzuvexd-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/ejn73b6im8st1-PT/image",
-        "https://ireland.apollo.olxcdn.com:443/v1/files/k4r9mxzuvexd-PT/image;s=1200x0"
-      ],
-      "availability": "https://schema.org/InStock",
-      "location": "",
-      "publishedAt": null,
-      "fetchedAt": "2026-12-17T02:31:04.087Z",
-      "listingEvidence": {
-        "schemaVersion": 5,
-        "advertisedTitle": "7 Jogos Gameboy Advance Nintendon",
-        "advertisedPlatform": "GBA",
-        "advertisedPrice": 35,
-        "currency": "EUR",
-        "description": "7 Jogos para Gamboy Advance - Nintendo Vendo o lote de 7 jogos por: 35€ O valor anunciado é o valor mínimo de venda Acrescem portes de envio 2,00€ correio normal 4,50€ correio registado",
-        "images": [
-          "https://ireland.apollo.olxcdn.com:443/v1/files/k4r9mxzuvexd-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/ejn73b6im8st1-PT/image",
-          "https://ireland.apollo.olxcdn.com:443/v1/files/k4r9mxzuvexd-PT/image;s=1200x0"
-        ],
-        "textEvidence": {
-          "bundle": true,
-          "perItemPrice": null,
-          "materialFromPhotos": false,
-          "statedCount": 7,
-          "soldSignal": false,
-          "exclusionSignal": false,
-          "positiveVisualInclusion": false,
-          "exclusions": []
-        },
-        "visualEvidence": [
-          {
-            "type": "game",
-            "label": "Disney's Lilo & Stitch 2: Hamsterveil Havoc",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "FIFA 07 Soccer",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": true,
-            "reproRisk": false,
-            "fakeRisk": true,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Codename: Kids Next Door - Operation: S.O.D.A.R.",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Shrek: Hassle at the Castle",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Power Rangers Wild Force",
-            "platform": "GBA",
-            "edition": null,
-            "region": "NTSC-U",
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "game",
-            "label": "Nicktoons Unite!",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 0,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          },
-          {
-            "type": "item-count",
-            "label": "7 Jogos Gameboy Advance",
-            "platform": "GBA",
-            "edition": null,
-            "region": null,
-            "confidence": 0.95,
-            "sourceImageIndex": 0,
-            "count": 7,
-            "excluded": false,
-            "blocksAutomatedValuation": false,
-            "reproRisk": false,
-            "fakeRisk": false,
-            "packagingOnly": false
-          }
-        ],
-        "visualTitle": null,
-        "visualPlatform": null,
-        "visualEdition": null,
-        "visualRegion": null,
-        "visualConfidence": null,
-        "identityStatus": "unresolved",
-        "identityReasons": [],
-        "identity": {
-          "policyVersion": "identity-v1",
-          "advertisedTitle": "7 Jogos Gameboy Advance Nintendon",
-          "advertisedPlatform": "GBA",
-          "visualTitle": null,
-          "visualPlatform": null,
-          "visualEdition": null,
-          "visualRegion": null,
-          "visualConfidence": null,
-          "status": "unresolved",
-          "reasons": []
-        },
-        "conflicts": [
-          {
-            "type": "visual-blocking-risk",
-            "severity": "high",
-            "message": "High-confidence visual evidence blocks automated valuation."
-          }
-        ],
-        "confidence": "medium",
-        "visualEvidenceStatus": "completed"
-      },
-      "platform": "GBA",
-      "identifiedTarget": "GBA",
-      "identificationConfidence": "high",
-      "identificationEvidence": "title",
-      "discoveryPriority": 120,
-      "identifiedTargetPriority": 125,
-      "matchedQueryEvidence": [
-        {
-          "label": "Bundle",
-          "query": "lote gameboy",
-          "overlapTerms": [
-            "gameboy"
-          ],
-          "confidenceBonus": 5
-        },
-        {
-          "label": "Bundle",
-          "query": "lote gameboy advance",
-          "overlapTerms": [
-            "gameboy",
-            "advance"
-          ],
-          "confidenceBonus": 5
-        }
-      ],
-      "dealType": "Bundle",
-      "priority": 125,
-      "dealScore": 100,
-      "effectivePrice": 35,
-      "priceNote": null,
-      "priceInterpretation": {
-        "advertisedPrice": 35,
-        "effectivePrice": 35,
-        "saleMode": "advertised",
-        "note": null
-      },
-      "skipAutomatedValuation": false,
-      "triageVersion": 4,
-      "searchMatches": [
-        {
-          "label": "Bundle",
-          "query": "lote gameboy"
-        },
-        {
-          "label": "Bundle",
-          "query": "lote gameboy advance"
-        }
-      ],
-      "verdict": "REVIEW",
-      "rejectReasons": [],
-      "qualityFilterVersion": 5,
-      "observedQualityVersion": 6,
-      "detailStatus": "available",
-      "evaluationConfidence": "description-aware",
-      "descriptionEvidence": {
-        "detailStatus": "available",
-        "evaluationConfidence": "description-aware",
-        "functionalStatus": "unknown",
-        "headlinePriceEur": 35,
-        "headlineVariantStatus": "unknown",
-        "effectivePriceEur": 35,
-        "completeness": "not-explicit",
-        "missingAccessories": [],
-        "priceVariants": [
-          {
-            "priceEur": 35,
-            "status": "unknown",
-            "evidence": "7 Jogos para Gamboy Advance - Nintendo Vendo o lote de 7 jogos por: 35€ O valor anunciado é o valor mínimo de venda Acrescem portes de envio 2,00€ correio normal 4,50€ correio registado"
-          },
-          {
-            "priceEur": 2,
-            "status": "unknown",
-            "evidence": "7 Jogos para Gamboy Advance - Nintendo Vendo o lote de 7 jogos por: 35€ O valor anunciado é o valor mínimo de venda Acrescem portes de envio 2,00€ correio normal 4,50€ correio registado"
-          },
-          {
-            "priceEur": 4.5,
-            "status": "unknown",
-            "evidence": "7 Jogos para Gamboy Advance - Nintendo Vendo o lote de 7 jogos por: 35€ O valor anunciado é o valor mínimo de venda Acrescem portes de envio 2,00€ correio normal 4,50€ correio registado"
-          }
-        ],
-        "conditionNotes": [
-          "multiple-price-variants"
-        ],
-        "recommendationBlocked": false,
-        "blockerReason": null
-      },
-      "dealTiming": {
-        "version": 1,
-        "firstDirectObservedAt": "2026-12-15T08:25:55.491Z",
-        "detailSelectedAt": "2026-12-15T14:31:47.600Z",
-        "detailFetchedAt": "2026-12-17T02:31:04.087Z",
-        "firstReferenceFoundAt": null,
-        "firstDecisionAt": null,
-        "firstWatchOrBetterAt": null,
-        "firstStrongAt": null,
-        "firstBlastAt": null,
-        "detailDeferredRunsBeforeSelection": 2
-      }
     }
   ],
-  "generationId": "900ba4cf-6245-4695-aa20-f701592f01c8"
+  "generationId": "72fff582-b2ae-4b6c-84c3-92372c2764e1"
 }
