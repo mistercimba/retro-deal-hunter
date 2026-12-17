@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T08:23:53.525Z",
-    "sourceReviewGeneratedAt": "2026-12-17T08:22:37.829Z",
-    "sourceCandidatesGeneratedAt": "2026-12-17T08:21:24.773Z",
+    "generatedAt": "2026-12-17T09:24:31.052Z",
+    "sourceReviewGeneratedAt": "2026-12-17T09:22:50.079Z",
+    "sourceCandidatesGeneratedAt": "2026-12-17T09:21:31.020Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
-    "detailBackedInputCount": 1,
-    "freshCandidateInputCount": 34,
+    "detailBackedInputCount": 0,
+    "freshCandidateInputCount": 35,
     "visualInputCount": 35,
     "enabled": true,
     "eligibleCount": 35,
@@ -15,26 +15,26 @@
     "rankedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 2,
-      "gamecube": 6,
-      "ps1-ps2": 16,
-      "bundle": 9,
-      "other": 2
+      "gamecube": 7,
+      "ps1-ps2": 17,
+      "bundle": 6,
+      "other": 3
     },
     "selectedByBucket": {
       "zelda-nes": 0,
       "zelda-other": 2,
-      "gamecube": 2,
-      "ps1-ps2": 1,
+      "gamecube": 1,
+      "ps1-ps2": 2,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
       "zelda-other": 0,
-      "gamecube": 4,
+      "gamecube": 6,
       "ps1-ps2": 15,
-      "bundle": 8,
-      "other": 2
+      "bundle": 5,
+      "other": 3
     },
     "completedCount": 0,
     "failedCount": 0,
@@ -58,9 +58,9 @@
       "activeModel": "gemini-3.7-flash",
       "primaryApiRequests": 6,
       "fallbackApiRequests": 0,
-      "primaryTransientRetries": 3,
+      "primaryTransientRetries": 2,
       "fallbackTransientRetries": 0,
-      "transientRetries": 3,
+      "transientRetries": 2,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -73,7 +73,7 @@
       "resilienceCircuitBreakerReason": null,
       "listingBudgetMs": 25000,
       "listingCalls": 6,
-      "listingTimeouts": 3
+      "listingTimeouts": 4
     },
     "itemCount": 0,
     "promotedVisualOnlyReviewCount": 0
