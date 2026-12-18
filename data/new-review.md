@@ -1,32 +1,29 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-18T21:22:42.568Z
+Generated: 2026-12-18T22:50:13.638Z
 Detail provider: direct-browser
-New candidates received: 96
+New candidates received: 100
 Carried from previous queue: 299
-Review queue considered: 395
-Uncached candidates before retention: 393
+Review queue considered: 399
+Uncached candidates before retention: 399
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 93 (0 stale + 93 over capacity)
-Reviewed with item details: 1
-Enriched now: 1
+Evicted by queue retention: 99 (0 stale + 99 over capacity)
+Reviewed with item details: 0
+Enriched now: 0
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 2
+Skipped before detail request: 0
 Non-terminal detail failures retained: 0
-Terminal detail failures evicted: 0
+Terminal detail failures evicted: 1
 
 > Bounded persistent deal-hunter queue: Zelda, GameCube, strong bundles and high-value console leads are protected; lower-EV stale candidates expire and capacity pruning keeps the best remaining targets.
 
-| Target | Title | Price | Category | Platform check | Description | Seller | Link |
-|---|---|---:|---|---|---|---|---|
-| Zelda NES | The legend of zelda NES | 80.00 EUR | — | NES confirmed | The legend of zelda NES - Vend jeu the legend of zelda sur console NES. Jeu en classic séries en bon etat , boîte en mauvaise etat ( édition standard). Fonctionne parfaitement et 100% authentique | — | [Open on Vinted](https://www.vinted.pt/items/10802388272-the-legend-of-zelda-nes) |
+No queued candidates have item details available yet.
 
 ## Deferred
 
-- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
@@ -325,8 +322,8 @@ Terminal detail failures evicted: 0
 - Lot boîtes vides et notices Nintendo gamecube — remains in bounded persistent queue; detail budget exhausted for this run
 - Links Crossbow Training Zelda Nintendo Wii pal Multilingua Completo — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Four Swords - GBA — remains in bounded persistent queue; detail budget exhausted for this run
+- Lote 2 Juegos Brothers in Arms: Road to Hill 30 y Earned in Blood - PS2 (PAL) — remains in bounded persistent queue; detail budget exhausted for this run
 
-## Skipped before details
+## Detail errors
 
-- Wiimote noire Wii MotionPlus Inside + Nunchuk noir + housse — Obvious non-game/accessory/packaging listing
-- Gamepad Wii u — Obvious non-game/accessory/packaging listing
+- The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — Vinted public item returned HTTP 404; removed from persistent queue

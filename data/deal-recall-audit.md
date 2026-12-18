@@ -1,9 +1,9 @@
 # Deal recall / time-to-deal audit
 
-Generated: 2026-12-18T21:24:53.187Z
-Trigger: workflow_dispatch
+Generated: 2026-12-18T22:51:28.154Z
+Trigger: schedule
 Budgets/capacity: CeX 40; PriceCharting 0; queue 40
-Queue selection: eligible 12; selected 12; deferred 0
+Queue selection: eligible 13; selected 13; deferred 0
 Reconciled: eligible true; selected true; deferred true
 
 ## 🚨 Strategic same-run SLO violations
@@ -498,9 +498,9 @@ Reconciled: eligible true; selected true; deferred true
 ## Monotonic T0 → T4 timing sample
 
 - **Rigorous sample starts at:** 2026-09-14T14:06:35.000Z
-- **Current known timing rows:** 1
-- **Current post-deploy instrumented rows:** 1
-- **Persisted snapshot/history rows considered:** 1201
+- **Current known timing rows:** 0
+- **Current post-deploy instrumented rows:** 0
+- **Persisted snapshot/history rows considered:** 1202
 - **Known timing timelines (historical + rigorous):** 830
 - **Excluded pre-deploy timing timelines:** 64
 - **Unique post-deploy instrumented timelines:** 766
@@ -520,8 +520,8 @@ Reconciled: eligible true; selected true; deferred true
 
 ## Run metrics
 
-- **eligible_total:** 12
-- **selected_total:** 12
+- **eligible_total:** 13
+- **selected_total:** 13
 - **deferred_total:** 0
 - **fresh_unattempted_total:** 7
 - **fresh_unattempted_selected:** 7
@@ -538,20 +538,20 @@ Reconciled: eligible true; selected true; deferred true
 - **first_valuation_gt_2_runs:** 0
 - **cex_deferred:** 0
 - **pricecharting_deferred:** 0
-- **bundle_deferred:** 4
+- **bundle_deferred:** 7
 - **eligible_retry_state_cex_deferred:** 0
 - **eligible_retry_state_pricecharting_deferred:** 0
-- **eligible_retry_state_partial_bundle:** 5
+- **eligible_retry_state_partial_bundle:** 4
 - **pc_only_incomplete_but_already_alertable:** 0
-- **retry_selected_total:** 5
-- **retry_selected_share:** 0.4167
+- **retry_selected_total:** 6
+- **retry_selected_share:** 0.4615
 
 ## Latency distributions (hours)
 
 | Path | count | p50 | p75 | p90 | max |
 |---|---:|---:|---:|---:|---:|
-| discovery_to_queue | 9 | 0 | 0.03 | 0.04 | 0.04 |
-| queue_to_first_valuation_attempt | 12 | 0.01 | 0.01 | 0.01 | 0.01 |
+| discovery_to_queue | 13 | 0 | 0 | 0 | 0.02 |
+| queue_to_first_valuation_attempt | 13 | 0.01 | 0.01 | 0.01 | 0.01 |
 | discovery_to_first_reference_found | 98 | 3.17 | 9.11 | 44.11 | 213.19 |
 | discovery_to_shortlist_watch_or_better | 18 | 6.14 | 24.2 | 45.14 | 77.04 |
 | t0_to_t1_detail_selection | 766 | 6.11 | 21.59 | 72.12 | 1752.08 |
