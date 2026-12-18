@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T14:23:39.432Z",
-    "sourceReviewGeneratedAt": "2026-12-18T14:22:31.360Z",
-    "sourceCandidatesGeneratedAt": "2026-12-18T14:21:20.790Z",
+    "generatedAt": "2026-12-18T15:23:39.252Z",
+    "sourceReviewGeneratedAt": "2026-12-18T15:22:29.360Z",
+    "sourceCandidatesGeneratedAt": "2026-12-18T15:21:18.868Z",
     "phaseBudgetMs": 180000,
     "listingBudgetMs": 25000,
     "detailBackedInputCount": 1,
@@ -14,53 +14,53 @@
     "cachedReuseCount": 0,
     "rankedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 83,
-      "bundle": 2,
-      "other": 1
+      "zelda-other": 5,
+      "gamecube": 2,
+      "ps1-ps2": 79,
+      "bundle": 1,
+      "other": 0
     },
     "selectedByBucket": {
       "zelda-nes": 1,
-      "zelda-other": 0,
-      "gamecube": 1,
-      "ps1-ps2": 3,
+      "zelda-other": 1,
+      "gamecube": 2,
+      "ps1-ps2": 1,
       "bundle": 1,
       "other": 0
     },
     "deferredByBucket": {
       "zelda-nes": 0,
-      "zelda-other": 0,
+      "zelda-other": 4,
       "gamecube": 0,
-      "ps1-ps2": 80,
-      "bundle": 1,
-      "other": 1
+      "ps1-ps2": 78,
+      "bundle": 0,
+      "other": 0
     },
-    "completedCount": 4,
-    "failedCount": 0,
-    "deferredCount": 2,
+    "completedCount": 2,
+    "failedCount": 3,
+    "deferredCount": 1,
     "notConfiguredCount": 0,
     "deferredByBudget": 82,
     "maxListings": 6,
     "maxImages": 6,
     "provider": "gemini-vinted-visual-resilient",
     "providerStats": {
-      "apiRequests": 8,
+      "apiRequests": 9,
       "maxListings": 6,
       "model": "gemini-3.7-flash",
       "thinkingLevel": "low",
       "cachePath": "D:\\a\\retro-deal-hunter\\retro-deal-hunter\\data\\vinted-visual-cache.json",
       "minRequestIntervalMs": 7000,
-      "circuitBreakerOpen": false,
+      "circuitBreakerOpen": true,
       "maxApiRequests": 10,
       "primaryModel": "gemini-3.7-flash",
       "fallbackModel": "gemini-3.5-flash-lite",
       "activeModel": "gemini-3.5-flash-lite",
-      "primaryApiRequests": 2,
-      "fallbackApiRequests": 6,
-      "primaryTransientRetries": 0,
+      "primaryApiRequests": 4,
+      "fallbackApiRequests": 5,
+      "primaryTransientRetries": 2,
       "fallbackTransientRetries": 2,
-      "transientRetries": 2,
+      "transientRetries": 4,
       "maxTransientRetries": 2,
       "retryBaseMs": 1500,
       "fallbackOn429": true,
@@ -68,81 +68,57 @@
       "fallbackActivations": 1,
       "primaryCircuitBreakerOpen": true,
       "fallbackCircuitBreakerOpen": false,
-      "circuitBreakerReason": null,
-      "resilienceCircuitBreakerOpen": false,
-      "resilienceCircuitBreakerReason": null,
+      "circuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "resilienceCircuitBreakerOpen": true,
+      "resilienceCircuitBreakerReason": "Gemini visual provider HTTP 503: UNAVAILABLE: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "listingBudgetMs": 25000,
       "listingCalls": 6,
       "listingTimeouts": 1
     },
-    "itemCount": 4,
-    "promotedVisualOnlyReviewCount": 4
+    "itemCount": 2,
+    "promotedVisualOnlyReviewCount": 2
   },
   "items": [
     {
       "source": "vinted",
-      "listingId": "11256368107",
-      "title": "Lote 5 Juegos PS2 (PlayStation 2)",
-      "price": "15.00",
+      "listingId": "11256863464",
+      "title": "Lot de 3 jeux GameCube",
+      "price": "80.00",
       "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11256368107-lote-5-juegos-ps2-playstation-2",
+      "platform": "GameCube",
+      "url": "https://www.vinted.pt/items/11256863464-lot-de-3-jeux-gamecube",
       "components": [
         {
-          "label": "Buzz! The Sports Quiz",
+          "label": "Resident Evil",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "Dance Factory",
+          "label": "Resident Evil Zero",
           "type": "game",
-          "platform": "PS2",
+          "platform": "GameCube",
           "edition": null,
           "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
           ]
         },
         {
-          "label": "EyeToy: Play",
+          "label": "Super Mario Sunshine",
           "type": "game",
-          "platform": "PS2",
-          "edition": null,
+          "platform": "GameCube",
+          "edition": "Player's Choice",
           "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "High School Musical 3: Senior Year Dance!",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        },
-        {
-          "label": "SingStar",
-          "type": "game",
-          "platform": "PS2",
-          "edition": null,
-          "region": "PAL",
-          "confidence": 0.95,
+          "confidence": 0.99,
           "sourceImageIndex": 0,
           "sourceImageIndexes": [
             0
@@ -155,99 +131,72 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Buzz! The Sports Quiz",
-            "platform": "PS2",
+            "title": "Resident Evil",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "Dance Factory",
-            "platform": "PS2",
+            "title": "Resident Evil Zero",
+            "platform": "GameCube",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           },
           {
-            "title": "EyeToy: Play",
-            "platform": "PS2",
+            "title": "Super Mario Sunshine",
+            "platform": "GameCube",
+            "edition": "Player's Choice",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
             "quantity": 1,
             "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "High School Musical 3: Senior Year Dance!",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          },
-          {
-            "title": "SingStar",
-            "platform": "PS2",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
+            "confidence": "0.99",
             "sourceImageIndex": 0,
             "sourceImageIndexes": [
               0
             ]
           }
         ],
-        "parsedComponentCount": 5,
+        "parsedComponentCount": 3,
         "truncated": false,
         "saleMode": "whole-lot",
         "confidence": "high",
         "format": "visual-evidence",
         "warnings": [],
         "marketplace": "vinted",
-        "effectiveListingPrice": 15,
+        "effectiveListingPrice": 80,
         "signals": {
-          "totalUnits": 5,
+          "totalUnits": 3,
           "boxedUnits": 0,
-          "bundleUnitPrice": 3,
+          "bundleUnitPrice": 26.67,
           "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.3333
+          "identifiedValueDensity": 0.0375
         },
         "evidence": {
           "positive": {
-            "titleLedLot": true,
+            "titleLedLot": false,
             "explicitQuantityInventory": null,
             "titleQuantityInventory": null,
             "descriptionQuantityInventory": null,
             "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 15,
+            "listingWideAskingPrice": 80,
             "componentListMatchesTitle": true,
             "visualDerivedWholeLot": true
           },
@@ -255,184 +204,21 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "8ebfe337d8f6fd0569ba804319fc8257ee1ccac8014fe2b1199b602f1e3e532e"
+      "visualInputFingerprint": "d69720acd2144aba7865f12e84e0e3358e1dd5411fed6462e1f46c7b5ef7f76c"
     },
     {
       "source": "vinted",
-      "listingId": "11253654867",
-      "title": "collection Harry potter - playstation 2",
-      "price": "59.99",
-      "currency": "EUR",
-      "platform": "PS2",
-      "url": "https://www.vinted.pt/items/11253654867",
-      "components": [
-        {
-          "label": "Harry Potter Collection",
-          "type": "game",
-          "platform": "PS2",
-          "edition": "Collection",
-          "region": "PAL",
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Harry Potter Collection",
-            "platform": "PS2",
-            "edition": "Collection",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 59.99,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 59.99,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0167
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 59.99,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": null,
-      "visualInputFingerprint": "c9f1c2432cb5f016fe07694dd4c76c429143f0a05f420af29979f97560c4138b"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11256208220",
-      "title": "Consola Nintendo Wii preta Sports Resort Pack + caixa + 2 comandos + 5 jogos + uDraw + extras",
-      "price": "170.00",
-      "currency": "EUR",
-      "platform": "Wii",
-      "url": "https://www.vinted.pt/items/11256208220-consola-nintendo-wii-preta-sports-resort-pack-caixa-2-comandos-5-jogos-udraw-extras",
-      "components": [
-        {
-          "label": "Nintendo Wii Console",
-          "type": "console",
-          "platform": "Wii",
-          "edition": "Sports Resort Pack",
-          "region": null,
-          "confidence": 0.95,
-          "sourceImageIndex": 0,
-          "sourceImageIndexes": [
-            0
-          ]
-        }
-      ],
-      "risks": [],
-      "blockingAutomatedValuation": false,
-      "visualBundleValuable": false,
-      "visualBundleParse": {
-        "components": [
-          {
-            "title": "Nintendo Wii Console",
-            "platform": "Wii",
-            "edition": "Sports Resort Pack",
-            "completeness": "Unknown",
-            "mediaCondition": "unknown",
-            "condition": "Unknown",
-            "quantity": 1,
-            "evidence": "visual",
-            "confidence": "0.95",
-            "sourceImageIndex": 0,
-            "sourceImageIndexes": [
-              0
-            ]
-          }
-        ],
-        "parsedComponentCount": 1,
-        "truncated": false,
-        "saleMode": "unknown",
-        "confidence": "low",
-        "format": null,
-        "warnings": [
-          "Fewer than two reliable bundle components were extracted.",
-          "No supported component delimiter was found.",
-          "No unambiguous whole-lot or per-item sale signal was found."
-        ],
-        "marketplace": "vinted",
-        "effectiveListingPrice": 170,
-        "signals": {
-          "totalUnits": 1,
-          "boxedUnits": 0,
-          "bundleUnitPrice": 170,
-          "boxedUnitPrice": null,
-          "identifiedValueDensity": 0.0059
-        },
-        "evidence": {
-          "positive": {
-            "titleLedLot": false,
-            "explicitQuantityInventory": null,
-            "titleQuantityInventory": null,
-            "descriptionQuantityInventory": null,
-            "quantitySignalsConflict": false,
-            "listingWideAskingPrice": 170,
-            "componentListMatchesTitle": true,
-            "visualDerivedWholeLot": false
-          },
-          "negative": []
-        }
-      },
-      "visualPlatformCorrection": {
-        "platform": "Wii",
-        "category": "wii",
-        "label": "Wii",
-        "source": "visual"
-      },
-      "visualInputFingerprint": "ee80da217448153f8147a2f24c88c4c4357a9013f07dba44369a974a2a15d332"
-    },
-    {
-      "source": "vinted",
-      "listingId": "11256333689",
-      "title": "Baldur's Gate Dark Alliance cube complet jeux vidéo GameCube",
+      "listingId": "10805871540",
+      "title": "Zelda phantom hourglass DS",
       "price": "45.00",
       "currency": "EUR",
-      "platform": "GameCube",
-      "url": "https://www.vinted.pt/items/11256333689-baldurs-gate-dark-alliance-cube-complet-jeux-video-gamecube",
+      "platform": "Zelda platform unconfirmed",
+      "url": "https://www.vinted.pt/items/10805871540",
       "components": [
         {
-          "label": "Baldur's Gate: Dark Alliance",
+          "label": "The Legend of Zelda: Phantom Hourglass",
           "type": "game",
-          "platform": "GameCube",
+          "platform": "DS",
           "edition": null,
           "region": "PAL",
           "confidence": 0.99,
@@ -448,8 +234,8 @@
       "visualBundleParse": {
         "components": [
           {
-            "title": "Baldur's Gate: Dark Alliance",
-            "platform": "GameCube",
+            "title": "The Legend of Zelda: Phantom Hourglass",
+            "platform": "DS",
             "completeness": "Unknown",
             "mediaCondition": "unknown",
             "condition": "Unknown",
@@ -496,7 +282,7 @@
         }
       },
       "visualPlatformCorrection": null,
-      "visualInputFingerprint": "d3cd8dcd62554f9884e53ec231b663f8f7a3d99d45fb5a920b5c00579b83bc44"
+      "visualInputFingerprint": "f6c89c4d4af50294b0c2e9230f48f13fa822fa7621483b8285a440f9ab04dbb2"
     }
   ]
 }
