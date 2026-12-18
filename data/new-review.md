@@ -1,20 +1,20 @@
 # New Vinted candidates — detailed review
 
-Generated: 2026-12-17T23:23:08.345Z
+Generated: 2026-12-18T07:23:35.941Z
 Detail provider: direct-browser
-New candidates received: 101
+New candidates received: 172
 Carried from previous queue: 299
-Review queue considered: 400
-Uncached candidates before retention: 399
+Review queue considered: 471
+Uncached candidates before retention: 469
 Retained for detail queue: 300/300 max
-Evicted by queue retention: 99 (0 stale + 99 over capacity)
+Evicted by queue retention: 169 (0 stale + 169 over capacity)
 Reviewed with item details: 1
 Enriched now: 1
 Reused cached details: 0
 Pending after run: 299
 Deferred for detail budget: 299
 Detail attempts: 1/1
-Skipped before detail request: 1
+Skipped before detail request: 2
 Non-terminal detail failures retained: 0
 Terminal detail failures evicted: 0
 
@@ -22,13 +22,12 @@ Terminal detail failures evicted: 0
 
 | Target | Title | Price | Category | Platform check | Description | Seller | Link |
 |---|---|---:|---|---|---|---|---|
-| Zelda GameCube | Zelda collection edition game cube | 78.00 EUR | — | GameCube explicit/inferred in search listing | Zelda collection edition game cube - Juego de Zelda de la game cube en buen estado | — | [Open on Vinted](https://www.vinted.pt/items/11245143285-zelda-collection-edition-game-cube) |
+| Zelda Game Boy | Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) | 115.00 EUR | — | Game Boy confirmed | Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) - Je vends ma console Nintendo Game Boy Pocket (modèle argenté) accompagnée de 3 jeux Game Boy : Console Game Boy Pock… | — | [Open on Vinted](https://www.vinted.pt/items/11238477992-console-nintendo-game-boy-pocket-argentee-3-jeux-zelda-tetris-bust-a-move) |
 
 ## Deferred
 
 - The Legend of Zelda Collection GBA 7 jeux en 1 version vintage — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Collection GBA 7 jeux en 1 — remains in bounded persistent queue; detail budget exhausted for this run
-- Console Nintendo Game Boy Pocket argentée + 3 jeux (Zelda, Tetris, Bust-A-Move ) — remains in bounded persistent queue; detail budget exhausted for this run
 - The Legend of Zelda Nes Nintendo — remains in bounded persistent queue; detail budget exhausted for this run
 - The legend of Zelda nes — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda II The Adventure of Link NES version FR cartouche dorée — remains in bounded persistent queue; detail budget exhausted for this run
@@ -322,10 +321,12 @@ Terminal detail failures evicted: 0
 - Console de jeux Game Cube — remains in bounded persistent queue; detail budget exhausted for this run
 - Legend of Zelda: The Minish Cap gba 🇪🇸 — remains in bounded persistent queue; detail budget exhausted for this run
 - Reproduction Game Boy Color - Zelda : Link's Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Twilight Princess - Nintendo Wii - Pal fr - Complet — remains in bounded persistent queue; detail budget exhausted for this run
+- The Legend of Zelda Skyward Sword Edition limitée - Nintendo Wii - Pal fr — remains in bounded persistent queue; detail budget exhausted for this run
 - Zelda Ocarina of Time 3D Nintendo 3DS – cartouche EUR + boîtier d’un autre Zelda — remains in bounded persistent queue; detail budget exhausted for this run
 - Gameboy Zelda link’s Awakening DX — remains in bounded persistent queue; detail budget exhausted for this run
-- New Nintendo 3DS XL Édition Collector Zelda Hyrule + Boîte d'origine — remains in bounded persistent queue; detail budget exhausted for this run
 
 ## Skipped before details
 
-- Chargeur pour Ds (ds lite / 2ds / 3ds /Dsi) — Obvious non-game/accessory/packaging listing
+- Oportunidades Lote número 1 juegos de pc precio 4e por unidad — Explicit unsupported platform in title
+- Lote 2 Juegos PC Pro Cycling Manager 08 Snowboard — Explicit unsupported platform in title
